@@ -10,7 +10,7 @@ import {
 import { EXERCISE_TYPES } from "@/lib/practice/types";
 import { ROADMAP_CATEGORIES } from "@/lib/vocabulary/constants";
 
-export const GET = route(async () => ({ session: await getResumableSession() }));
+export const GET = route(async (_req, _params, user) => ({ session: await getResumableSession(user.id) }));
 
 const schema = z.discriminatedUnion("type", [
   z.object({
@@ -40,15 +40,15 @@ const schema = z.discriminatedUnion("type", [
   }),
 ]);
 
-export const POST = route(async (req) => {
+export const POST = route(async (req, _params, user) => {
   const body = await readJson(req, schema);
   const session =
     body.type === "DAILY"
-      ? await startDailySession(body)
+      ? await startDailySession(user, body)
       : body.type === "TOPIC"
-        ? await startTopicSession(body)
+        ? await startTopicSession(user, body)
         : body.type === "WEAK"
-          ? await startWeakSession(body)
-          : await startPracticeSession(body);
+          ? await startWeakSession(user, body)
+          : await startPracticeSession(user, body);
   return { id: session.id };
 });

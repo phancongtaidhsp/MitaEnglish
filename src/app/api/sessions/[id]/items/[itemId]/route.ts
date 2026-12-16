@@ -35,6 +35,6 @@ const schema = z.discriminatedUnion("action", [
   }),
 ]);
 
-export const POST = route<{ id: string; itemId: string }>(async (req, { id, itemId }) =>
-  performItemAction(id, itemId, await readJson(req, schema)),
+export const POST = route<{ id: string; itemId: string }>(async (req, { id, itemId }, user) =>
+  performItemAction(user.id, id, itemId, await readJson(req, schema)),
 );

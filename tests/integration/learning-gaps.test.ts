@@ -11,14 +11,18 @@ import { getSessionState, performItemAction, sessionControl, startDailySession }
 import type { ItemPayload } from "@/server/session/types";
 import { updateSettings } from "@/server/settings/service";
 import { introduceVocabulary } from "@/server/srs/review-service";
-import { answerCurrent, requestId, seedTestData, vocabId } from "./helpers";
+import { answerCurrent, createTestUser, requestId, seedTestData, vocabId } from "./helpers";
+
+type TestUser = Awaited<ReturnType<typeof createTestUser>>;
 
 describe("daily session: context step, extra practice, previous words, exact XP", () => {
   let sessionId: string;
+  let user: TestUser;
   beforeAll(async () => {
     await seedTestData(16);
-    await updateSettings({ dailyNewTarget: 6, newWordGroupSize: 3, dailyMinutes: 30, gamification: true });
-    sessionId = (await startDailySession()).id;
+    user = await createTestUser();
+    await updateSettings(user.id, { dailyNewTarget: 6, newWordGroupSize: 3, dailyMinutes: 30, gamification: true });
+    sessionId = (await startDailySession(user)).id;
   });
 
   it("covers workplace, daily-conversation, reading and IELTS contexts in step 5", async () => {
@@ -29,39 +33,39 @@ describe("daily session: context step, extra practice, previous words, exact XP"
   });
 
   it("'Practise more' appends exactly one extra exercise for the word, idempotently", async () => {
-    const state = await getSessionState(sessionId);
+    const state = await getSessionState(user.id, sessionId);
     expect(state.current?.kind).toBe("INTRODUCE");
     const before = await prisma.learningSessionItem.count({ where: { sessionId } });
-    await performItemAction(sessionId, state.current!.id, { action: "extra" });
-    await performItemAction(sessionId, state.current!.id, { action: "extra" });
+    await performItemAction(user.id, sessionId, state.current!.id, { action: "extra" });
+    await performItemAction(user.id, sessionId, state.current!.id, { action: "extra" });
     expect(await prisma.learningSessionItem.count({ where: { sessionId } })).toBe(before + 1);
-    const after = await getSessionState(sessionId);
+    const after = await getSessionState(user.id, sessionId);
     const introduceVocab = (await prisma.learningSessionItem.findUniqueOrThrow({ where: { id: state.current!.id } })).vocabularyId!;
     expect(after.extraPractice).toContain(introduceVocab);
   });
 
   it("lists words already introduced, for previous/next navigation", async () => {
-    await answerCurrent(sessionId); // completes the first INTRODUCE
-    const state = await getSessionState(sessionId);
+    await answerCurrent(user.id, sessionId); // completes the first INTRODUCE
+    const state = await getSessionState(user.id, sessionId);
     expect(state.introduced).toHaveLength(1);
   });
 
   it("stores the chosen option text (not its index) for wrong multiple-choice answers", async () => {
     let guard = 0;
     while (guard++ < 80) {
-      const state = await getSessionState(sessionId);
+      const state = await getSessionState(user.id, sessionId);
       if (!state.current) break;
       const item = await prisma.learningSessionItem.findUniqueOrThrow({ where: { id: state.current.id } });
       const p = item.payload as unknown as ItemPayload;
       if (p.kind === "EXERCISE" && p.exercise.private.kind === "choice" && p.exercise.public.type === "MCQ_MEANING") {
         const wrong = (p.exercise.private.correctIndex + 1) % 4;
-        await performItemAction(sessionId, item.id, { action: "answer", answer: wrong, clientRequestId: requestId() });
+        await performItemAction(user.id, sessionId, item.id, { action: "answer", answer: wrong, clientRequestId: requestId() });
         const attempt = await prisma.exerciseAttempt.findFirstOrThrow({ where: { sessionItemId: item.id } });
         const options = (p.exercise.public.data as { options: string[] }).options;
         expect(attempt.userAnswer).toBe(options[wrong]);
         return;
       }
-      await answerCurrent(sessionId);
+      await answerCurrent(user.id, sessionId);
     }
     throw new Error("no MCQ_MEANING item found");
   });
@@ -69,17 +73,17 @@ describe("daily session: context step, extra practice, previous words, exact XP"
   it("summary XP equals every XP event earned in the session (reviews, exercises, new words, completion)", async () => {
     let guard = 0;
     while (guard++ < 300) {
-      const state = await getSessionState(sessionId);
+      const state = await getSessionState(user.id, sessionId);
       if (!state.current) break;
-      await answerCurrent(sessionId);
+      await answerCurrent(user.id, sessionId);
     }
-    await sessionControl(sessionId, { action: "finish" });
+    await sessionControl(user.id, sessionId, { action: "finish" });
     const done = await prisma.learningSession.findUniqueOrThrow({ where: { id: sessionId } });
     const summary = done.summary as { xpEarned: number };
-    // Fresh database: every XP event so far was earned in this session.
-    const total = (await prisma.xpEvent.aggregate({ _sum: { amount: true } }))._sum.amount ?? 0;
+    // Fresh database: every XP event of this user so far was earned in this session.
+    const total = (await prisma.xpEvent.aggregate({ where: { userId: user.id }, _sum: { amount: true } }))._sum.amount ?? 0;
     expect(summary.xpEarned).toBe(total);
-    const attemptXp = await prisma.xpEvent.count({ where: { key: { startsWith: "attempt:item:" } } });
+    const attemptXp = await prisma.xpEvent.count({ where: { userId: user.id, key: { startsWith: "attempt:item:" } } });
     expect(attemptXp).toBeGreaterThan(0);
   });
 });
@@ -193,30 +197,38 @@ describe("AI budgets and output validation", () => {
 });
 
 describe("progress refresh and gamification switch", () => {
+  let user: TestUser;
   beforeAll(async () => {
     await seedTestData(4);
+    user = await createTestUser();
   });
 
   it("reclassifies introduced words in a daily pass, at most once per learning day", async () => {
     const id = await vocabId("mitigate");
-    await introduceVocabulary(id);
-    expect(await refreshAllProgress()).toBeGreaterThanOrEqual(1);
-    expect(await refreshProgressIfStale()).toBe(false);
-    expect(await prisma.vocabularyProgress.findUnique({ where: { vocabularyId: id } })).not.toBeNull();
+    await introduceVocabulary(user.id, id);
+    expect(await refreshAllProgress(user.id)).toBeGreaterThanOrEqual(1);
+    expect(await refreshProgressIfStale(user.id)).toBe(false);
+    expect(
+      await prisma.vocabularyProgress.findUnique({ where: { userId_vocabularyId: { userId: user.id, vocabularyId: id } } }),
+    ).not.toBeNull();
   });
 
   it("does not unlock achievements while gamification is off", async () => {
-    await updateSettings({ gamification: false });
-    const unlocked = await prisma.$transaction((tx) => unlockAchievement(tx, "words-10"));
+    await updateSettings(user.id, { gamification: false });
+    const unlocked = await prisma.$transaction((tx) => unlockAchievement(tx, user.id, "words-10"));
     expect(unlocked).toBe(false);
-    await updateSettings({ gamification: true });
-    expect(await prisma.$transaction((tx) => unlockAchievement(tx, "words-10"))).toBe(true);
+    await updateSettings(user.id, { gamification: true });
+    expect(await prisma.$transaction((tx) => unlockAchievement(tx, user.id, "words-10"))).toBe(true);
   });
 });
 
 describe("AI reading answers are saved to exercise history", () => {
+  let user: TestUser;
+  let other: TestUser;
   beforeAll(async () => {
     await seedTestData(2);
+    user = await createTestUser();
+    other = await createTestUser();
   });
 
   it("grades on the server and is idempotent", async () => {
@@ -224,6 +236,7 @@ describe("AI reading answers are saved to exercise history", () => {
       data: {
         type: "AI_READING",
         source: "AI",
+        userId: user.id,
         payload: {
           title: "T",
           passage: "P",
@@ -234,7 +247,7 @@ describe("AI reading answers are saved to exercise history", () => {
       },
     });
     const id = requestId("reading");
-    const first = await recordReadingAnswer({
+    const first = await recordReadingAnswer(user.id, {
       exerciseId: ex.id,
       questionIndex: 0,
       chosenIndex: 2,
@@ -242,7 +255,7 @@ describe("AI reading answers are saved to exercise history", () => {
       timezone: "Asia/Ho_Chi_Minh",
     });
     expect(first).toMatchObject({ correct: true, duplicate: false });
-    const again = await recordReadingAnswer({
+    const again = await recordReadingAnswer(user.id, {
       exerciseId: ex.id,
       questionIndex: 0,
       chosenIndex: 2,
@@ -250,7 +263,7 @@ describe("AI reading answers are saved to exercise history", () => {
       timezone: "Asia/Ho_Chi_Minh",
     });
     expect(again.duplicate).toBe(true);
-    const wrong = await recordReadingAnswer({
+    const wrong = await recordReadingAnswer(user.id, {
       exerciseId: ex.id,
       questionIndex: 0,
       chosenIndex: 0,
@@ -258,7 +271,20 @@ describe("AI reading answers are saved to exercise history", () => {
       timezone: "Asia/Ho_Chi_Minh",
     });
     expect(wrong.correct).toBe(false);
-    const attempts = await prisma.exerciseAttempt.findMany({ where: { exerciseId: ex.id }, orderBy: { createdAt: "asc" } });
+    // Another user can neither answer this passage nor collide on the same clientRequestId.
+    await expect(
+      recordReadingAnswer(other.id, {
+        exerciseId: ex.id,
+        questionIndex: 0,
+        chosenIndex: 2,
+        clientRequestId: id,
+        timezone: "Asia/Ho_Chi_Minh",
+      }),
+    ).rejects.toMatchObject({ status: 404 });
+    const attempts = await prisma.exerciseAttempt.findMany({
+      where: { exerciseId: ex.id, userId: user.id },
+      orderBy: { createdAt: "asc" },
+    });
     expect(attempts.map((a) => [a.userAnswer, a.isCorrect])).toEqual([
       ["c", true],
       ["a", false],

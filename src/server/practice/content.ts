@@ -1,11 +1,19 @@
-import { prisma } from "@/server/db";
 import type { PoolItem, TargetItem } from "@/lib/practice/generators";
+import type { Actor } from "@/server/auth/types";
+import { prisma } from "@/server/db";
+import { SHARED_SCOPE, readableVocabularyWhere } from "@/server/vocabulary/access";
 import { documentInclude, rowToDocument } from "@/server/vocabulary/mapper";
 
-/** Light-weight pool of READY entries used for distractors. */
-export async function loadDistractorPool(): Promise<PoolItem[]> {
+/**
+ * Light-weight pool of READY entries used for distractors: every non-archived shared entry plus the
+ * actor's own entries (never another user's private words).
+ */
+export async function loadDistractorPool(actor: Actor): Promise<PoolItem[]> {
   const rows = await prisma.vocabulary.findMany({
-    where: { contentStatus: "READY" },
+    where: {
+      contentStatus: "READY",
+      OR: [{ ownerScope: SHARED_SCOPE, archivedAt: null }, { ownerId: actor.id }],
+    },
     select: {
       id: true,
       headword: true,
@@ -42,10 +50,16 @@ export async function loadDistractorPool(): Promise<PoolItem[]> {
     });
 }
 
-/** Full documents for the given ids, in the given order. */
-export async function loadTargets(ids: string[]): Promise<TargetItem[]> {
+/**
+ * Full documents for the given ids, in the given order. Ids the actor cannot read (another user's
+ * private word, a shared word they never learned and that is no longer visible) are dropped.
+ */
+export async function loadTargets(actor: Actor, ids: string[]): Promise<TargetItem[]> {
   if (ids.length === 0) return [];
-  const rows = await prisma.vocabulary.findMany({ where: { id: { in: ids } }, include: documentInclude });
+  const rows = await prisma.vocabulary.findMany({
+    where: { AND: [{ id: { in: ids } }, readableVocabularyWhere(actor)] },
+    include: documentInclude,
+  });
   const byId = new Map(rows.map((r) => [r.id, { id: r.id, doc: rowToDocument(r) }]));
   return ids.map((id) => byId.get(id)).filter((x): x is TargetItem => !!x);
 }

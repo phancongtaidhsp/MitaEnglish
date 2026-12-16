@@ -12,10 +12,11 @@ const schema = z.object({ itemId: z.string(), answer: z.string().trim().min(1).m
  * AI evaluation of a subjective answer (translation, own sentence, workplace or IELTS task).
  * The structured evaluation is stored with the attempt. Scores are formative feedback only.
  */
-export const POST = route<{ id: string }>(async (req, { id }) => {
+export const POST = route<{ id: string }>(async (req, { id }, user) => {
   const body = await readJson(req, schema);
-  const item = await prisma.learningSessionItem.findUnique({ where: { id: body.itemId } });
-  if (!item || item.sessionId !== id) throw notFound("Session item");
+  // Owner check first: another user's session or item is a 404 before any AI call is made.
+  const item = await prisma.learningSessionItem.findFirst({ where: { id: body.itemId, sessionId: id, session: { userId: user.id } } });
+  if (!item) throw notFound("Session item");
   const payload = item.payload as unknown as ItemPayload;
   if (payload.kind !== "EXERCISE" || payload.exercise.private.kind !== "subjective")
     throw new AppError("BAD_ACTION", "Only open-ended exercises can be evaluated by AI.", 400);
@@ -38,12 +39,12 @@ export const POST = route<{ id: string }>(async (req, { id }) => {
           meaningVi,
           task: `${ex.public.instruction}. ${String(data.scenario ?? data.question ?? data.prompt ?? "")}`,
         });
-  const result = await performItemAction(id, body.itemId, {
+  const result = await performItemAction(user.id, id, body.itemId, {
     action: "self",
     correct: evaluation.isCorrect && evaluation.targetWordUsedCorrectly,
     answer: body.answer,
     clientRequestId: body.clientRequestId,
     aiFeedback: evaluation,
-  } as Parameters<typeof performItemAction>[2]);
+  } as Parameters<typeof performItemAction>[3]);
   return { evaluation, ...result };
 });

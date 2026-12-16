@@ -1,5 +1,6 @@
 import type { LearningSessionItem, Prisma } from "@/generated/prisma/client";
 import { prisma, withWriteLock } from "@/server/db";
+import type { Actor } from "@/server/auth/types";
 import { AppError, notFound } from "@/server/errors";
 import { getProfile, getSettings } from "@/server/settings/service";
 import { loadDistractorPool, loadTargets } from "@/server/practice/content";
@@ -14,6 +15,7 @@ import {
   markAsKnown,
   submitReview,
 } from "@/server/srs/review-service";
+import { actorById, readableVocabularyWhere, visibleVocabularyWhere } from "@/server/vocabulary/access";
 import { getVocabularyView } from "@/server/vocabulary/queries";
 import { generateExercise, generateFirstAvailable, type GenerateContext, type TargetItem } from "@/lib/practice/generators";
 import { EXERCISE_META, type ExerciseFeedback, type ExerciseType, type GeneratedExercise } from "@/lib/practice/types";
@@ -54,16 +56,19 @@ export interface DailyPlan {
 
 /** Decide how many reviews and new words fit today's available time. */
 export async function planDailySession(
+  userId: string,
   opts: { now?: Date; availableMinutes?: number; newTarget?: number; extra?: boolean } = {},
 ): Promise<DailyPlan> {
-  const settings = await getSettings();
+  const settings = await getSettings(userId);
   const now = opts.now ?? new Date();
   const today = dayKey(now, settings.timezone);
-  const [{ summary }, progress, available] = await Promise.all([
-    getReviewQueue({ now }),
-    prisma.dailyProgress.findUnique({ where: { dayKey: today } }),
-    prisma.vocabulary.count({ where: { contentStatus: "READY", introducedAt: null, knownAt: null } }),
+  const actor = await actorById(userId);
+  const [{ summary }, progress, candidates] = await Promise.all([
+    getReviewQueue(userId, { now }),
+    prisma.dailyProgress.findUnique({ where: { userId_dayKey: { userId, dayKey: today } } }),
+    newWordCandidates(actor),
   ]);
+  const available = candidates.length;
   const reviewCount = Math.min(summary.total, settings.dailyReviewLimit);
   const learnedToday = progress?.newWords ?? 0;
   const target = opts.newTarget ?? settings.dailyNewTarget;
@@ -94,37 +99,67 @@ export async function planDailySession(
 }
 
 /**
- * New-word selection: queued entries first, then enabled roadmap categories by
- * priority, B1–B2 before C1 (C1/C2 share grows as you learn more), interleaved
- * across categories.
+ * READY entries the actor may still be taught: visible to them, not archived, and neither introduced,
+ * marked known nor hidden in their own progress. Roadmap categories the user (or, without a personal
+ * preference, the system default) disabled are left out. `priority` is the effective category priority.
  */
-export async function pickNewWords(count: number, filter: { categoryKey?: string | null; topic?: string | null } = {}): Promise<string[]> {
-  if (count <= 0) return [];
-  const [rows, learned] = await Promise.all([
+async function newWordCandidates(actor: Actor, filter: { categoryKey?: string | null; topic?: string | null } = {}) {
+  const [rows, prefs] = await Promise.all([
     prisma.vocabulary.findMany({
       where: {
-        contentStatus: "READY",
-        introducedAt: null,
-        knownAt: null,
-        ...(filter.categoryKey ? { categoryKey: filter.categoryKey } : {}),
-        ...(filter.topic ? { topic: { name: filter.topic } } : {}),
-        OR: [{ categoryKey: null }, { category: { enabled: true } }],
+        AND: [
+          visibleVocabularyWhere(actor),
+          {
+            contentStatus: "READY",
+            archivedAt: null,
+            progress: {
+              none: { userId: actor.id, OR: [{ introducedAt: { not: null } }, { knownAt: { not: null } }, { hiddenAt: { not: null } }] },
+            },
+            ...(filter.categoryKey ? { categoryKey: filter.categoryKey } : {}),
+            ...(filter.topic ? { topic: { name: filter.topic } } : {}),
+          },
+        ],
       },
       select: {
         id: true,
-        queuedAt: true,
         cefr: true,
         priority: true,
         categoryKey: true,
         createdAt: true,
-        category: { select: { priority: true, name: true } },
+        category: { select: { enabled: true, priority: true, name: true } },
         topic: { select: { name: true } },
+        progress: { where: { userId: actor.id }, select: { queuedAt: true } },
       },
     }),
-    prisma.vocabulary.count({ where: { introducedAt: { not: null } } }),
+    prisma.userCategoryPref.findMany({ where: { userId: actor.id }, select: { categoryKey: true, enabled: true, priority: true } }),
+  ]);
+  const pref = new Map(prefs.map((p) => [p.categoryKey, p]));
+  return rows
+    .filter((r) => !r.category || (pref.get(r.categoryKey!)?.enabled ?? r.category.enabled))
+    .map((r) => ({
+      ...r,
+      queuedAt: r.progress[0]?.queuedAt ?? null,
+      categoryPriority: r.category ? (pref.get(r.categoryKey!)?.priority ?? r.category.priority) : null,
+    }));
+}
+
+/**
+ * New-word selection for `actor`: queued entries first, then enabled roadmap categories by
+ * priority, B1–B2 before C1 (C1/C2 share grows as you learn more), interleaved
+ * across categories.
+ */
+export async function pickNewWords(
+  actor: Actor,
+  count: number,
+  filter: { categoryKey?: string | null; topic?: string | null } = {},
+): Promise<string[]> {
+  if (count <= 0) return [];
+  const [rows, learned] = await Promise.all([
+    newWordCandidates(actor, filter),
+    prisma.vocabularyProgress.count({ where: { userId: actor.id, introducedAt: { not: null } } }),
   ]);
   // Preferred topics from the learner profile (category or topic names) come first within a category.
-  const preferred = (await getProfile()).preferredTopics.map((t) => t.toLowerCase());
+  const preferred = (await getProfile(actor.id)).preferredTopics.map((t) => t.toLowerCase());
   const isPreferred = (r: (typeof rows)[number]) => {
     const names = [r.topic?.name, r.category?.name].filter((n): n is string => !!n).map((n) => n.toLowerCase());
     return names.some((n) => preferred.some((p) => n === p || n.includes(p) || p.includes(n)));
@@ -134,7 +169,7 @@ export async function pickNewWords(count: number, filter: { categoryKey?: string
     .filter((r) => !r.queuedAt)
     .sort(
       (a, b) =>
-        (b.category?.priority ?? 3) - (a.category?.priority ?? 3) ||
+        (b.categoryPriority ?? 3) - (a.categoryPriority ?? 3) ||
         Number(isPreferred(b)) - Number(isPreferred(a)) ||
         (CEFR_RANK[a.cefr ?? ""] ?? 3) - (CEFR_RANK[b.cefr ?? ""] ?? 3) ||
         b.priority - a.priority ||
@@ -255,28 +290,38 @@ function learningItems(targets: TargetItem[], ctx: GenerateContext, groupSize: n
   return drafts;
 }
 
-async function warmUpItems(now: Date, tz: string, ctx: GenerateContext, exclude: Set<string>): Promise<ItemDraft[]> {
+async function warmUpItems(actor: Actor, now: Date, tz: string, ctx: GenerateContext, exclude: Set<string>): Promise<ItemDraft[]> {
   const since = new Date(now.getTime() - 7 * 86_400_000);
   const today = dayKey(now, tz);
   const [wrong, recent] = await Promise.all([
     prisma.exerciseAttempt.findMany({
-      where: { isCorrect: false, createdAt: { gte: since }, vocabularyId: { not: null }, vocabulary: { contentStatus: "READY" } },
+      where: {
+        userId: actor.id,
+        isCorrect: false,
+        createdAt: { gte: since },
+        vocabularyId: { not: null },
+        vocabulary: { contentStatus: "READY" },
+      },
       orderBy: { createdAt: "desc" },
       select: { vocabularyId: true, exerciseType: true },
       take: 40,
     }),
-    prisma.vocabulary.findMany({
-      where: { introducedAt: { gte: startOfDayKey(addDaysToKey(today, -3), tz), lt: startOfDayKey(today, tz) }, contentStatus: "READY" },
-      select: { id: true },
+    prisma.vocabularyProgress.findMany({
+      where: {
+        userId: actor.id,
+        introducedAt: { gte: startOfDayKey(addDaysToKey(today, -3), tz), lt: startOfDayKey(today, tz) },
+        vocabulary: { contentStatus: "READY" },
+      },
+      select: { vocabularyId: true },
       take: 10,
     }),
   ]);
   const wrongIds = [...new Set(wrong.map((w) => w.vocabularyId!))].filter((id) => !exclude.has(id)).slice(0, 3);
   const recentIds = recent
-    .map((r) => r.id)
+    .map((r) => r.vocabularyId)
     .filter((id) => !exclude.has(id) && !wrongIds.includes(id))
     .slice(0, 2);
-  const targets = await loadTargets([...wrongIds, ...recentIds]);
+  const targets = await loadTargets(actor, [...wrongIds, ...recentIds]);
   return targets
     .map((t) => {
       const failedTypes = wrong.filter((w) => w.vocabularyId === t.id).map((w) => w.exerciseType);
@@ -290,6 +335,7 @@ async function warmUpItems(now: Date, tz: string, ctx: GenerateContext, exclude:
 }
 
 async function createSession(
+  userId: string,
   type: "DAILY" | "PRACTICE" | "WEAK" | "TOPIC",
   title: string,
   config: SessionConfig,
@@ -302,7 +348,7 @@ async function createSession(
     prisma.$transaction(
       async (tx) => {
         const session = await tx.learningSession.create({
-          data: { type, title, dayKey: dayKey(now, tz), config: config as unknown as Prisma.InputJsonValue, startedAt: now },
+          data: { userId, type, title, dayKey: dayKey(now, tz), config: config as unknown as Prisma.InputJsonValue, startedAt: now },
         });
         await tx.learningSessionItem.createMany({
           data: drafts.map((d, order) => ({
@@ -324,39 +370,42 @@ async function createSession(
 }
 
 /** The resumable session (active or paused), most recent first. */
-export async function getResumableSession() {
+export async function getResumableSession(userId: string) {
   return prisma.learningSession.findFirst({
-    where: { status: { in: ["ACTIVE", "PAUSED"] } },
+    where: { userId, status: { in: ["ACTIVE", "PAUSED"] } },
     orderBy: { updatedAt: "desc" },
     include: { _count: { select: { items: true } } },
   });
 }
 
-export async function startDailySession(opts: { now?: Date; availableMinutes?: number; newTarget?: number; extra?: boolean } = {}) {
+export async function startDailySession(
+  actor: Actor,
+  opts: { now?: Date; availableMinutes?: number; newTarget?: number; extra?: boolean } = {},
+) {
   // Under the (re-entrant) write lock so two concurrent requests cannot both create today's session.
-  return withWriteLock(() => startDailySessionLocked(opts));
+  return withWriteLock(() => startDailySessionLocked(actor, opts));
 }
 
-async function startDailySessionLocked(opts: { now?: Date; availableMinutes?: number; newTarget?: number; extra?: boolean }) {
-  const settings = await getSettings();
+async function startDailySessionLocked(actor: Actor, opts: { now?: Date; availableMinutes?: number; newTarget?: number; extra?: boolean }) {
+  const settings = await getSettings(actor.id);
   const now = opts.now ?? new Date();
   const today = dayKey(now, settings.timezone);
   const existing = await prisma.learningSession.findFirst({
-    where: { type: "DAILY", status: { in: ["ACTIVE", "PAUSED"] }, dayKey: today },
+    where: { userId: actor.id, type: "DAILY", status: { in: ["ACTIVE", "PAUSED"] }, dayKey: today },
   });
   if (existing && !opts.extra) return existing;
 
-  const plan = await planDailySession({ ...opts, now });
+  const plan = await planDailySession(actor.id, { ...opts, now });
   const [newIds, pool, { cards }] = await Promise.all([
-    pickNewWords(plan.newCount),
-    loadDistractorPool(),
-    getReviewQueue({ now, limit: plan.reviewCount }),
+    pickNewWords(actor, plan.newCount),
+    loadDistractorPool(actor),
+    getReviewQueue(actor.id, { now, limit: plan.reviewCount }),
   ]);
-  const targets = await loadTargets(newIds);
+  const targets = await loadTargets(actor, newIds);
   const ctx: GenerateContext = { pool, seed: `${today}:${now.getTime()}` };
 
   const drafts: ItemDraft[] = [];
-  if (!opts.extra) drafts.push(...(await warmUpItems(now, settings.timezone, ctx, new Set(cards.map((c) => c.vocabularyId)))));
+  if (!opts.extra) drafts.push(...(await warmUpItems(actor, now, settings.timezone, ctx, new Set(cards.map((c) => c.vocabularyId)))));
   if (cards.length)
     drafts.push({ step: "REVIEW", kind: "REVIEW_BLOCK", payload: { kind: "REVIEW_BLOCK", cardIds: cards.map((c) => c.id) } });
   drafts.push(...learningItems(targets, ctx, settings.newWordGroupSize, ctx.seed));
@@ -368,15 +417,18 @@ async function startDailySessionLocked(opts: { now?: Date; availableMinutes?: nu
     mistakesGenerated: false,
     plannedReviews: cards.length,
   };
-  return createSession("DAILY", opts.extra ? "Extra learning" : "Today's learning", config, drafts, now, settings.timezone);
+  return createSession(actor.id, "DAILY", opts.extra ? "Extra learning" : "Today's learning", config, drafts, now, settings.timezone);
 }
 
-export async function startTopicSession(opts: { categoryKey?: string | null; topic?: string | null; count?: number; now?: Date }) {
-  const settings = await getSettings();
+export async function startTopicSession(
+  actor: Actor,
+  opts: { categoryKey?: string | null; topic?: string | null; count?: number; now?: Date },
+) {
+  const settings = await getSettings(actor.id);
   const now = opts.now ?? new Date();
-  const ids = await pickNewWords(opts.count ?? settings.newWordGroupSize, { categoryKey: opts.categoryKey, topic: opts.topic });
+  const ids = await pickNewWords(actor, opts.count ?? settings.newWordGroupSize, { categoryKey: opts.categoryKey, topic: opts.topic });
   if (ids.length === 0) throw new AppError("NOTHING_TO_STUDY", "No new READY vocabulary in this topic.", 409);
-  const [targets, pool] = await Promise.all([loadTargets(ids), loadDistractorPool()]);
+  const [targets, pool] = await Promise.all([loadTargets(actor, ids), loadDistractorPool(actor)]);
   const ctx: GenerateContext = { pool, seed: `topic:${now.getTime()}` };
   const config: SessionConfig = {
     newWordIds: ids,
@@ -388,6 +440,7 @@ export async function startTopicSession(opts: { categoryKey?: string | null; top
     topic: opts.topic ?? null,
   };
   return createSession(
+    actor.id,
     "TOPIC",
     opts.topic ? `Topic: ${opts.topic}` : "Topic session",
     config,
@@ -399,35 +452,55 @@ export async function startTopicSession(opts: { categoryKey?: string | null; top
 
 export type PracticeSource = "recent" | "weak" | "due-soon" | "all" | "selected" | "favorites";
 
-export async function startPracticeSession(opts: {
-  types: ExerciseType[];
-  source: PracticeSource;
-  vocabularyIds?: string[];
-  count?: number;
-  categoryKey?: string | null;
-  now?: Date;
-}) {
-  const settings = await getSettings();
+export async function startPracticeSession(
+  actor: Actor,
+  opts: {
+    types: ExerciseType[];
+    source: PracticeSource;
+    vocabularyIds?: string[];
+    count?: number;
+    categoryKey?: string | null;
+    now?: Date;
+  },
+) {
+  const settings = await getSettings(actor.id);
   const now = opts.now ?? new Date();
   const count = Math.min(Math.max(opts.count ?? 10, 1), 40);
-  const where: Prisma.VocabularyWhereInput = { contentStatus: "READY" };
-  if (opts.categoryKey) where.categoryKey = opts.categoryKey;
-  if (opts.source === "selected" && opts.vocabularyIds?.length) where.id = { in: opts.vocabularyIds };
-  else if (opts.source === "weak") where.progress = { is: { isWeak: true } };
-  else if (opts.source === "recent") where.introducedAt = { not: null };
-  else if (opts.source === "due-soon") where.progress = { is: { nextDueAt: { lt: new Date(now.getTime() + 3 * 86_400_000) } } };
-  else if (opts.source === "favorites") where.isFavorite = true;
-  const candidates = await prisma.vocabulary.findMany({
-    where,
-    orderBy: opts.source === "recent" ? { introducedAt: "desc" } : { updatedAt: "desc" },
-    select: { id: true },
-    take: 200,
-  });
+  // Only READY entries the learner can read (their own words, shared words, shared words they already learn).
+  const vocabWhere: Prisma.VocabularyWhereInput = { AND: [{ contentStatus: "READY" }, readableVocabularyWhere(actor)] };
+  if (opts.categoryKey) (vocabWhere.AND as Prisma.VocabularyWhereInput[]).push({ categoryKey: opts.categoryKey });
+  // Sources about the learner's own state read their VocabularyProgress; "selected" and "all" read the library.
+  const progressWhere: Prisma.VocabularyProgressWhereInput | null =
+    opts.source === "selected" && opts.vocabularyIds?.length
+      ? null
+      : opts.source === "weak"
+        ? { isWeak: true }
+        : opts.source === "recent"
+          ? { introducedAt: { not: null } }
+          : opts.source === "due-soon"
+            ? { nextDueAt: { lt: new Date(now.getTime() + 3 * 86_400_000) } }
+            : opts.source === "favorites"
+              ? { isFavorite: true }
+              : null;
+  let candidates: { id: string }[];
+  if (progressWhere) {
+    const rows = await prisma.vocabularyProgress.findMany({
+      where: { userId: actor.id, ...progressWhere, vocabulary: vocabWhere },
+      orderBy: opts.source === "recent" ? { introducedAt: "desc" } : { updatedAt: "desc" },
+      select: { vocabularyId: true },
+      take: 200,
+    });
+    candidates = rows.map((r) => ({ id: r.vocabularyId }));
+  } else {
+    if (opts.source === "selected" && opts.vocabularyIds?.length)
+      (vocabWhere.AND as Prisma.VocabularyWhereInput[]).push({ id: { in: opts.vocabularyIds } });
+    candidates = await prisma.vocabulary.findMany({ where: vocabWhere, orderBy: { updatedAt: "desc" }, select: { id: true }, take: 200 });
+  }
   if (candidates.length === 0) throw new AppError("NOTHING_TO_STUDY", "No vocabulary matches this practice selection yet.", 409);
   const rng = createRng(`practice:${now.getTime()}`);
   const chosen = (opts.source === "recent" ? candidates.slice(0, 30) : rng.shuffle(candidates)).map((c) => c.id);
-  const targets = await loadTargets(rng.shuffle(chosen).slice(0, Math.max(4, Math.ceil(count / 2))));
-  const pool = await loadDistractorPool();
+  const targets = await loadTargets(actor, rng.shuffle(chosen).slice(0, Math.max(4, Math.ceil(count / 2))));
+  const pool = await loadDistractorPool(actor);
   const ctx: GenerateContext = { pool, seed: `practice:${now.getTime()}`, companions: targets };
   const types = opts.types.length
     ? opts.types
@@ -436,7 +509,7 @@ export async function startPracticeSession(opts: {
   // Adaptive difficulty: each word starts at the demand level it is ready for (recognise → produce with a
   // cue → produce freely), based on its status, weak flag and practice accuracy.
   const progress = await prisma.vocabularyProgress.findMany({
-    where: { vocabularyId: { in: targets.map((t) => t.id) } },
+    where: { userId: actor.id, vocabularyId: { in: targets.map((t) => t.id) } },
     select: { vocabularyId: true, learningStatus: true, isWeak: true, attempts: true, correctAttempts: true },
   });
   const orderFor = new Map(
@@ -465,6 +538,7 @@ export async function startPracticeSession(opts: {
   }
   const config: SessionConfig = { newWordIds: [], groupSize: 0, availableMinutes: 0, mistakesGenerated: false, plannedReviews: 0 };
   return createSession(
+    actor.id,
     opts.source === "weak" ? "WEAK" : "PRACTICE",
     opts.source === "weak" ? "Weak words practice" : "Practice",
     config,
@@ -475,13 +549,14 @@ export async function startPracticeSession(opts: {
 }
 
 /** Remedial session for weak words: revisit content, then varied exercises. */
-export async function startWeakSession(opts: { vocabularyIds?: string[]; count?: number; now?: Date } = {}) {
-  const settings = await getSettings();
+export async function startWeakSession(actor: Actor, opts: { vocabularyIds?: string[]; count?: number; now?: Date } = {}) {
+  const settings = await getSettings(actor.id);
   const now = opts.now ?? new Date();
   const weak = await prisma.vocabularyProgress.findMany({
     where: {
+      userId: actor.id,
       isWeak: true,
-      vocabulary: { contentStatus: "READY" },
+      vocabulary: { AND: [{ contentStatus: "READY" }, readableVocabularyWhere(actor)] },
       ...(opts.vocabularyIds ? { vocabularyId: { in: opts.vocabularyIds } } : {}),
     },
     orderBy: { weakScore: "desc" },
@@ -489,8 +564,11 @@ export async function startWeakSession(opts: { vocabularyIds?: string[]; count?:
     select: { vocabularyId: true, weakReasons: true },
   });
   if (weak.length === 0) throw new AppError("NOTHING_TO_STUDY", "You have no weak words right now. Great work!", 409);
-  const targets = await loadTargets(weak.map((w) => w.vocabularyId));
-  const pool = await loadDistractorPool();
+  const targets = await loadTargets(
+    actor,
+    weak.map((w) => w.vocabularyId),
+  );
+  const pool = await loadDistractorPool(actor);
   const ctx: GenerateContext = { pool, seed: `weak:${now.getTime()}`, companions: targets };
   const drafts: ItemDraft[] = [];
   for (const t of targets) {
@@ -505,6 +583,7 @@ export async function startWeakSession(opts: { vocabularyIds?: string[]; count?:
   // it was recently answered wrongly in, so the learner meets it in a new way.
   const failed = await prisma.exerciseAttempt.findMany({
     where: {
+      userId: actor.id,
       vocabularyId: { in: targets.map((t) => t.id) },
       isCorrect: false,
       createdAt: { gte: new Date(now.getTime() - 14 * 86_400_000) },
@@ -530,7 +609,7 @@ export async function startWeakSession(opts: { vocabularyIds?: string[]; count?:
   const sentence = targets[0] && generateExercise("SENTENCE_BUILD", targets[0], ctx);
   if (sentence) drafts.push(exerciseDraft("PRODUCTION", sentence, true));
   const config: SessionConfig = { newWordIds: [], groupSize: 0, availableMinutes: 0, mistakesGenerated: false, plannedReviews: 0 };
-  return createSession("WEAK", "Weak words", config, drafts, now, settings.timezone);
+  return createSession(actor.id, "WEAK", "Weak words", config, drafts, now, settings.timezone);
 }
 
 // ───────────────────────── State ─────────────────────────
@@ -545,19 +624,27 @@ function payloadOf(item: LearningSessionItem): ItemPayload {
  * always moves forward. Introduction items need a READY entry; other items need
  * the entry to still exist and not be archived.
  */
-async function skipUnavailableItems(sessionId: string) {
+async function skipUnavailableItems(actor: Actor, sessionId: string) {
   const pending = await prisma.learningSessionItem.findMany({
     where: { sessionId, status: "PENDING", vocabularyId: { not: null } },
     select: { id: true, kind: true, vocabularyId: true },
   });
   if (pending.length === 0) return 0;
   const ids = [...new Set(pending.map((p) => p.vocabularyId!))];
-  const vocab = await prisma.vocabulary.findMany({ where: { id: { in: ids } }, select: { id: true, contentStatus: true } });
-  const status = new Map(vocab.map((v) => [v.id, v.contentStatus]));
+  // Items need a word the learner can still read; introductions also need one they may still be taught.
+  const [readable, visible] = await Promise.all([
+    prisma.vocabulary.findMany({
+      where: { AND: [{ id: { in: ids } }, readableVocabularyWhere(actor)] },
+      select: { id: true, contentStatus: true },
+    }),
+    prisma.vocabulary.findMany({ where: { AND: [{ id: { in: ids } }, visibleVocabularyWhere(actor)] }, select: { id: true } }),
+  ]);
+  const status = new Map(readable.map((v) => [v.id, v.contentStatus]));
+  const visibleIds = new Set(visible.map((v) => v.id));
   const unavailable = pending.filter((p) => {
     const st = status.get(p.vocabularyId!);
     if (!st || st === "ARCHIVED") return true;
-    return p.kind === "INTRODUCE" && st !== "READY";
+    return p.kind === "INTRODUCE" && (st !== "READY" || !visibleIds.has(p.vocabularyId!));
   });
   if (unavailable.length === 0) return 0;
   await withWriteLock(() =>
@@ -569,23 +656,24 @@ async function skipUnavailableItems(sessionId: string) {
   return unavailable.length;
 }
 
-async function resolveCard(vocabularyId: string, senseIndex: number, kind: "RECOGNITION" | "PRODUCTION") {
+async function resolveCard(userId: string, vocabularyId: string, senseIndex: number, kind: "RECOGNITION" | "PRODUCTION") {
   return (
-    (await prisma.flashcard.findFirst({ where: { vocabularyId, kind, sense: { order: senseIndex } } })) ??
-    (await prisma.flashcard.findFirst({ where: { vocabularyId, kind }, orderBy: { sense: { order: "asc" } } }))
+    (await prisma.flashcard.findFirst({ where: { userId, vocabularyId, kind, sense: { order: senseIndex } } })) ??
+    (await prisma.flashcard.findFirst({ where: { userId, vocabularyId, kind }, orderBy: { sense: { order: "asc" } } }))
   );
 }
 
-async function itemView(item: LearningSessionItem, sessionId: string) {
+async function itemView(actor: Actor, item: LearningSessionItem, sessionId: string) {
+  const userId = actor.id;
   const p = payloadOf(item);
   const base = { id: item.id, step: item.step, kind: item.kind, optional: item.optional, status: item.status };
   switch (p.kind) {
     case "INTRODUCE":
-      return { ...base, introduce: { vocabulary: await getVocabularyView(p.vocabularyId), group: p.group, revisit: !!p.revisit } };
+      return { ...base, introduce: { vocabulary: await getVocabularyView(actor, p.vocabularyId), group: p.group, revisit: !!p.revisit } };
     case "FLASHCARD": {
-      const card = await resolveCard(p.vocabularyId, p.senseIndex, p.cardKind);
+      const card = await resolveCard(userId, p.vocabularyId, p.senseIndex, p.cardKind);
       if (!card) return { ...base, missingCard: true };
-      const view = await getVocabularyView(p.vocabularyId);
+      const view = await getVocabularyView(actor, p.vocabularyId);
       const senseIndex = view.doc.senses.findIndex((s) => s.id === card.senseId);
       const cv = buildCardView({
         cardId: card.id,
@@ -605,13 +693,13 @@ async function itemView(item: LearningSessionItem, sessionId: string) {
           lapses: card.lapses,
           isLeech: card.isLeech,
           ...cv,
-          intervals: await getIntervalPreview(card),
+          intervals: await getIntervalPreview(userId, card),
           vocabulary: view,
         },
       };
     }
     case "REVIEW_BLOCK": {
-      const next = await getNextDueCard({ cardIds: p.cardIds });
+      const next = await getNextDueCard(userId, { cardIds: p.cardIds });
       if (!next.card)
         return {
           ...base,
@@ -622,7 +710,7 @@ async function itemView(item: LearningSessionItem, sessionId: string) {
             total: p.cardIds.length,
           },
         };
-      const view = await getVocabularyView(next.card.vocabularyId);
+      const view = await getVocabularyView(actor, next.card.vocabularyId);
       const senseIndex = view.doc.senses.findIndex((s) => s.id === next.card!.senseId);
       const cv = buildCardView({
         cardId: next.card.id,
@@ -631,7 +719,7 @@ async function itemView(item: LearningSessionItem, sessionId: string) {
         doc: view.doc,
         senseIndex: Math.max(0, senseIndex),
       });
-      const reviewedInSession = await prisma.reviewLog.count({ where: { sessionId, cardId: { in: p.cardIds } } });
+      const reviewedInSession = await prisma.reviewLog.count({ where: { userId, sessionId, cardId: { in: p.cardIds } } });
       return {
         ...base,
         reviewBlock: {
@@ -647,7 +735,7 @@ async function itemView(item: LearningSessionItem, sessionId: string) {
             lapses: next.card.lapses,
             isLeech: next.card.isLeech,
             ...cv,
-            intervals: await getIntervalPreview(next.card),
+            intervals: await getIntervalPreview(userId, next.card),
             vocabulary: view,
           },
         },
@@ -658,16 +746,24 @@ async function itemView(item: LearningSessionItem, sessionId: string) {
   }
 }
 
-export async function getSessionState(id: string) {
-  await skipUnavailableItems(id);
-  const session = await prisma.learningSession.findUnique({ where: { id }, include: { items: { orderBy: { order: "asc" } } } });
+/** 404 unless the session belongs to `userId`. */
+async function assertSessionOwner(userId: string, sessionId: string) {
+  const owned = await prisma.learningSession.findFirst({ where: { id: sessionId, userId }, select: { id: true } });
+  if (!owned) throw notFound("Session");
+}
+
+export async function getSessionState(userId: string, id: string) {
+  await assertSessionOwner(userId, id);
+  const actor = await actorById(userId);
+  await skipUnavailableItems(actor, id);
+  const session = await prisma.learningSession.findFirst({ where: { id, userId }, include: { items: { orderBy: { order: "asc" } } } });
   if (!session) throw notFound("Session");
   const config = session.config as unknown as SessionConfig;
   if (session.status === "ACTIVE" || session.status === "PAUSED") {
     const pendingMain = session.items.filter((i) => i.status === "PENDING" && i.step !== "MISTAKES");
     if (pendingMain.length === 0 && !config.mistakesGenerated) {
-      await generateMistakeItems(id);
-      return getSessionState(id);
+      await generateMistakeItems(actor, id);
+      return getSessionState(userId, id);
     }
   }
   const steps = SESSION_STEPS.map((step) => {
@@ -688,7 +784,7 @@ export async function getSessionState(id: string) {
       doneItems: done,
     },
     steps,
-    current: current ? await itemView(current, id) : null,
+    current: current ? await itemView(actor, current, id) : null,
     // Words already introduced in this session, in order: the learning screen's previous/next navigation.
     introduced: session.items
       .filter((i) => i.kind === "INTRODUCE" && i.status === "DONE" && i.vocabularyId && !(payloadOf(i) as { revisit?: boolean }).revisit)
@@ -736,14 +832,19 @@ async function markItem(tx: Tx, itemId: string, status: "DONE" | "SKIPPED", resu
 }
 
 export async function performItemAction(
+  userId: string,
   sessionId: string,
   itemId: string,
   input: ItemAction,
 ): Promise<{ feedback?: ExerciseFeedback; review?: unknown; done: boolean }> {
-  const settings = await getSettings();
-  await skipUnavailableItems(sessionId);
-  const item = await prisma.learningSessionItem.findUnique({ where: { id: itemId }, include: { session: true } });
-  if (!item || item.sessionId !== sessionId) throw notFound("Session item");
+  await assertSessionOwner(userId, sessionId);
+  const [settings, actor] = await Promise.all([getSettings(userId), actorById(userId)]);
+  await skipUnavailableItems(actor, sessionId);
+  const item = await prisma.learningSessionItem.findFirst({
+    where: { id: itemId, sessionId, session: { userId } },
+    include: { session: true },
+  });
+  if (!item) throw notFound("Session item");
   if (item.session.status === "COMPLETED" || item.session.status === "ABANDONED")
     throw new AppError("SESSION_CLOSED", "This session has ended.", 409);
   const p = payloadOf(item);
@@ -756,7 +857,7 @@ export async function performItemAction(
 
   switch (input.action) {
     case "skip": {
-      const missingCard = p.kind === "FLASHCARD" && !(await resolveCard(p.vocabularyId, p.senseIndex, p.cardKind));
+      const missingCard = p.kind === "FLASHCARD" && !(await resolveCard(userId, p.vocabularyId, p.senseIndex, p.cardKind));
       if (!item.optional && p.kind !== "INTRODUCE" && !missingCard)
         throw new AppError("NOT_OPTIONAL", "Only optional exercises can be skipped.", 400);
       await withWriteLock(() => prisma.$transaction((tx) => markItem(tx, itemId, "SKIPPED")));
@@ -765,7 +866,7 @@ export async function performItemAction(
 
     case "complete": {
       if (p.kind !== "INTRODUCE") throw new AppError("BAD_ACTION", "Unsupported action", 400);
-      if (!p.revisit) await introduceVocabulary(p.vocabularyId);
+      if (!p.revisit) await introduceVocabulary(userId, p.vocabularyId);
       await withWriteLock(() => prisma.$transaction((tx) => markItem(tx, itemId, "DONE")));
       return { done: true };
     }
@@ -775,12 +876,12 @@ export async function performItemAction(
       if (!vocabularyId) throw new AppError("BAD_ACTION", "This item has no word to practise.", 400);
       await withWriteLock(() =>
         prisma.$transaction(async (tx) => {
-          const session = await tx.learningSession.findUniqueOrThrow({ where: { id: sessionId } });
+          const session = await tx.learningSession.findFirstOrThrow({ where: { id: sessionId, userId } });
           const config = session.config as unknown as SessionConfig;
           if (config.extra?.[vocabularyId]) return; // idempotent: one extra exercise per word
-          const [target] = await loadTargets([vocabularyId]);
+          const [target] = await loadTargets(actor, [vocabularyId]);
           if (!target) return;
-          const pool = await loadDistractorPool();
+          const pool = await loadDistractorPool(actor);
           const order: ExerciseType[] = ["FILL_BLANK", "COLLOCATION", "RECALL_WORD", "CONTEXT_SELECTION", "MCQ_WORD"];
           const ex = generateFirstAvailable(order, target, { pool, seed: `extra:${sessionId}:${vocabularyId}` });
           if (!ex) return;
@@ -807,7 +908,7 @@ export async function performItemAction(
 
     case "known": {
       if (p.kind !== "INTRODUCE") throw new AppError("BAD_ACTION", "Unsupported action", 400);
-      await markAsKnown(p.vocabularyId);
+      await markAsKnown(userId, p.vocabularyId);
       await withWriteLock(() =>
         prisma.$transaction(async (tx) => {
           await markItem(tx, itemId, "DONE", { known: true });
@@ -824,9 +925,9 @@ export async function performItemAction(
     case "review": {
       if (p.kind === "FLASHCARD") {
         if (item.status !== "PENDING") return { done: true, review: item.result };
-        const card = await resolveCard(p.vocabularyId, p.senseIndex, p.cardKind);
+        const card = await resolveCard(userId, p.vocabularyId, p.senseIndex, p.cardKind);
         if (!card) throw new AppError("CARD_MISSING", "This word has not been introduced yet.", 409);
-        const r = await submitReview({
+        const r = await submitReview(userId, {
           cardId: card.id,
           rating: input.rating,
           // One review per session item, whatever the client sends (retries, double submits, two tabs).
@@ -844,7 +945,7 @@ export async function performItemAction(
       if (p.kind === "REVIEW_BLOCK") {
         if (!input.cardId || !p.cardIds.includes(input.cardId))
           throw new AppError("BAD_CARD", "Card is not part of this review block", 400);
-        const r = await submitReview({
+        const r = await submitReview(userId, {
           cardId: input.cardId,
           rating: input.rating,
           clientRequestId: input.clientRequestId,
@@ -853,7 +954,7 @@ export async function performItemAction(
           expectedVersion: input.expectedVersion,
           variant: input.variant,
         });
-        const next = await getNextDueCard({ cardIds: p.cardIds });
+        const next = await getNextDueCard(userId, { cardIds: p.cardIds });
         if (!next.card && next.waitingLearning === 0) {
           await withWriteLock(() => prisma.$transaction((tx) => markItem(tx, itemId, "DONE")));
         }
@@ -889,7 +990,7 @@ export async function performItemAction(
             const fresh = await tx.learningSessionItem.findUnique({ where: { id: itemId } });
             if (fresh?.status !== "PENDING")
               return { duplicate: true as const, stored: fresh?.result as { feedback?: ExerciseFeedback } | null };
-            await recordAttempt(tx, {
+            await recordAttempt(tx, userId, {
               exercise: p.exercise,
               answerText,
               graded,
@@ -902,7 +1003,7 @@ export async function performItemAction(
               timezone: settings.timezone,
             });
             await markItem(tx, itemId, "DONE", { answer: answerText, feedback: graded.feedback });
-            if (item.step === "MISTAKES" && graded.feedback.correct === false) await appendRetry(tx, sessionId, item, p.exercise);
+            if (item.step === "MISTAKES" && graded.feedback.correct === false) await appendRetry(tx, actor, sessionId, item, p.exercise);
             return { duplicate: false as const, stored: null };
           },
           { timeout: 20_000 },
@@ -926,7 +1027,7 @@ export async function performItemAction(
         prisma.$transaction(async (tx) => {
           const fresh = await tx.learningSessionItem.findUnique({ where: { id: itemId } });
           if (fresh?.status !== "PENDING") return false;
-          await recordAttempt(tx, {
+          await recordAttempt(tx, userId, {
             exercise: p.exercise,
             answerText,
             graded: {
@@ -958,16 +1059,16 @@ export async function performItemAction(
   }
 }
 
-async function appendRetry(tx: Tx, sessionId: string, item: LearningSessionItem, failed: GeneratedExercise) {
-  const session = await tx.learningSession.findUniqueOrThrow({ where: { id: sessionId } });
+async function appendRetry(tx: Tx, actor: Actor, sessionId: string, item: LearningSessionItem, failed: GeneratedExercise) {
+  const session = await tx.learningSession.findFirstOrThrow({ where: { id: sessionId, userId: actor.id } });
   const config = session.config as unknown as SessionConfig;
   const vocabularyId = failed.public.vocabularyId;
   if (!vocabularyId) return;
   const retries = config.retries ?? {};
   if ((retries[vocabularyId] ?? 0) >= 2) return;
-  const [target] = await loadTargets([vocabularyId]);
+  const [target] = await loadTargets(actor, [vocabularyId]);
   if (!target) return;
-  const pool = await loadDistractorPool();
+  const pool = await loadDistractorPool(actor);
   const order: ExerciseType[] = (["RECALL_WORD", "MCQ_MEANING", "FILL_BLANK", "MCQ_WORD", "COLLOCATION"] as ExerciseType[]).filter(
     (t) => t !== failed.public.type,
   );
@@ -993,21 +1094,22 @@ async function appendRetry(tx: Tx, sessionId: string, item: LearningSessionItem,
 }
 
 /** Build the mistake-review step from this session's wrong answers and Again ratings. */
-async function generateMistakeItems(sessionId: string) {
+async function generateMistakeItems(actor: Actor, sessionId: string) {
+  const userId = actor.id;
   await withWriteLock(async () => {
-    const session = await prisma.learningSession.findUniqueOrThrow({ where: { id: sessionId }, include: { items: true } });
+    const session = await prisma.learningSession.findFirstOrThrow({ where: { id: sessionId, userId }, include: { items: true } });
     const config = session.config as unknown as SessionConfig;
     if (config.mistakesGenerated) return;
     const [wrong, again] = await Promise.all([
       prisma.exerciseAttempt.findMany({
-        where: { sessionId, isCorrect: false, vocabularyId: { not: null } },
+        where: { userId, sessionId, isCorrect: false, vocabularyId: { not: null } },
         select: { vocabularyId: true, exerciseType: true },
       }),
-      prisma.reviewLog.findMany({ where: { sessionId, rating: 1 }, select: { vocabularyId: true } }),
+      prisma.reviewLog.findMany({ where: { userId, sessionId, rating: 1 }, select: { vocabularyId: true } }),
     ]);
     const ids = [...new Set([...wrong.map((w) => w.vocabularyId!), ...again.map((a) => a.vocabularyId)])].slice(0, 8);
-    const targets = await loadTargets(ids);
-    const pool = targets.length ? await loadDistractorPool() : [];
+    const targets = await loadTargets(actor, ids);
+    const pool = targets.length ? await loadDistractorPool(actor) : [];
     const drafts: ItemDraft[] = [];
     for (const t of targets) {
       const failed = wrong.filter((w) => w.vocabularyId === t.id).map((w) => w.exerciseType);
@@ -1046,12 +1148,13 @@ async function generateMistakeItems(sessionId: string) {
 const MAX_HEARTBEAT_MS = 60_000;
 
 export async function sessionControl(
+  userId: string,
   sessionId: string,
   input: { action: "pause" | "resume" | "heartbeat" | "finish" | "abandon"; activeMs?: number },
 ) {
-  const settings = await getSettings();
+  const settings = await getSettings(userId);
   return withWriteLock(async () => {
-    const session = await prisma.learningSession.findUnique({ where: { id: sessionId } });
+    const session = await prisma.learningSession.findFirst({ where: { id: sessionId, userId } });
     if (!session) throw notFound("Session");
     const now = new Date();
     const delta = Math.max(0, Math.min(input.activeMs ?? 0, MAX_HEARTBEAT_MS));
@@ -1059,7 +1162,7 @@ export async function sessionControl(
     if (delta > 0 && !closed) {
       await prisma.$transaction(async (tx) => {
         await tx.learningSession.update({ where: { id: sessionId }, data: { activeMs: { increment: delta } } });
-        await bumpDailyProgress(tx, dayKey(now, settings.timezone), { studyMs: delta });
+        await bumpDailyProgress(tx, userId, dayKey(now, settings.timezone), { studyMs: delta });
       });
     }
     switch (input.action) {
@@ -1073,7 +1176,7 @@ export async function sessionControl(
         if (!closed) await prisma.learningSession.update({ where: { id: sessionId }, data: { status: "ABANDONED", completedAt: now } });
         break;
       case "finish":
-        if (!closed) return completeSession(sessionId, now);
+        if (!closed) return completeSession(userId, sessionId, now);
         break;
       case "heartbeat":
         break;
@@ -1082,22 +1185,22 @@ export async function sessionControl(
   });
 }
 
-async function completeSession(sessionId: string, now: Date) {
-  const settings = await getSettings();
-  const summary = await buildSessionSummary(sessionId, now);
+async function completeSession(userId: string, sessionId: string, now: Date) {
+  const settings = await getSettings(userId);
+  const summary = await buildSessionSummary(userId, sessionId, now);
   await prisma.$transaction(async (tx) => {
     await tx.learningSessionItem.updateMany({
       where: { sessionId, status: "PENDING", optional: true },
       data: { status: "SKIPPED", completedAt: now },
     });
     const key = dayKey(now, settings.timezone);
-    const session = await tx.learningSession.findUniqueOrThrow({ where: { id: sessionId } });
-    await bumpDailyProgress(tx, key, { sessionsCompleted: 1 });
-    const xp = await awardXp(tx, `session:${sessionId}`, XP_RULES.sessionComplete, "Session completed", now);
+    const session = await tx.learningSession.findFirstOrThrow({ where: { id: sessionId, userId } });
+    await bumpDailyProgress(tx, userId, key, { sessionsCompleted: 1 });
+    const xp = await awardXp(tx, userId, `session:${sessionId}`, XP_RULES.sessionComplete, "Session completed", now);
     let goalXp = 0;
-    if (session.type === "DAILY") goalXp = await awardXp(tx, `daily-goal:${key}`, XP_RULES.dailyGoal, "Daily goal", now);
-    await unlockAchievement(tx, "first-session", now);
-    const achievements = await checkAchievements(tx, now);
+    if (session.type === "DAILY") goalXp = await awardXp(tx, userId, `daily-goal:${key}`, XP_RULES.dailyGoal, "Daily goal", now);
+    await unlockAchievement(tx, userId, "first-session", now);
+    const achievements = await checkAchievements(tx, userId, now);
     await tx.learningSession.update({
       where: { id: sessionId },
       data: {
@@ -1110,12 +1213,13 @@ async function completeSession(sessionId: string, now: Date) {
   return { ok: true };
 }
 
-export async function buildSessionSummary(sessionId: string, now = new Date()) {
-  const settings = await getSettings();
-  const session = await prisma.learningSession.findUniqueOrThrow({ where: { id: sessionId }, include: { items: true } });
+export async function buildSessionSummary(userId: string, sessionId: string, now = new Date()) {
+  const settings = await getSettings(userId);
+  const session = await prisma.learningSession.findFirst({ where: { id: sessionId, userId }, include: { items: true } });
+  if (!session) throw notFound("Session");
   const [logs, attempts] = await Promise.all([
-    prisma.reviewLog.findMany({ where: { sessionId } }),
-    prisma.exerciseAttempt.findMany({ where: { sessionId } }),
+    prisma.reviewLog.findMany({ where: { userId, sessionId } }),
+    prisma.exerciseAttempt.findMany({ where: { userId, sessionId } }),
   ]);
   const introducedIds = session.items
     .filter((i) => i.kind === "INTRODUCE" && i.status === "DONE" && !(payloadOf(i) as { revisit?: boolean }).revisit)
@@ -1135,17 +1239,18 @@ export async function buildSessionSummary(sessionId: string, now = new Date()) {
       select: { id: true, headword: true },
     }),
     prisma.vocabularyProgress.findMany({
-      where: { vocabularyId: { in: involved }, isWeak: true },
+      where: { userId, vocabularyId: { in: involved }, isWeak: true },
       select: { vocabularyId: true, weakReasons: true },
     }),
     prisma.flashcard.findMany({
-      where: { vocabularyId: { in: involved }, suspended: false },
+      where: { userId, vocabularyId: { in: involved }, suspended: false },
       orderBy: { due: "asc" },
       select: { due: true, vocabularyId: true },
       take: 200,
     }),
     prisma.xpEvent.findMany({
       where: {
+        userId,
         key: {
           in: [
             ...logs.map((l) => `review:${l.id}`),

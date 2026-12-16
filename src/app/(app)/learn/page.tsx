@@ -14,6 +14,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { PageContainer, PageHeader, Section } from "@/components/common/page";
 import { DailyStart, TopicStartButton } from "@/components/learn/start-session";
+import { requirePageUser } from "@/server/auth/current-user";
 import { getRoadmap } from "@/server/roadmap/service";
 import { getResumableSession, planDailySession } from "@/server/session/service";
 import { getSettings } from "@/server/settings/service";
@@ -33,7 +34,13 @@ const STEPS = [
 ];
 
 export default async function LearnPage() {
-  const [plan, resumable, settings, roadmap] = await Promise.all([planDailySession(), getResumableSession(), getSettings(), getRoadmap()]);
+  const user = await requirePageUser();
+  const [plan, resumable, settings, roadmap] = await Promise.all([
+    planDailySession(user.id),
+    getResumableSession(user.id),
+    getSettings(user.id),
+    getRoadmap(),
+  ]);
   const hasWork = plan.newCount > 0 || plan.reviewCount > 0;
   const resumeDaily = resumable?.type === "DAILY" ? resumable : null;
   return (

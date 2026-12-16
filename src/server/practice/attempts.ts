@@ -6,6 +6,7 @@ import { normalizedKey } from "@/lib/vocabulary/schema";
 import { prisma, withWriteLock } from "@/server/db";
 import { AppError, notFound } from "@/server/errors";
 import { awardXp, bumpDailyProgress, checkAchievements, recomputeVocabularyProgress } from "@/server/progress/service";
+import { actorById, visibleVocabularyWhere } from "@/server/vocabulary/access";
 import type { GradedAnswer } from "./grade";
 
 type Tx = Prisma.TransactionClient;
@@ -32,9 +33,9 @@ export interface RecordAttemptInput {
  * history is separate from FSRS scheduling: attempts never change cards, but
  * they feed weak-word detection and statistics. Idempotent per clientRequestId.
  */
-export async function recordAttempt(tx: Tx, input: RecordAttemptInput): Promise<{ duplicate: boolean; xp: number }> {
+export async function recordAttempt(tx: Tx, userId: string, input: RecordAttemptInput): Promise<{ duplicate: boolean; xp: number }> {
   const existing = await tx.exerciseAttempt.findFirst({
-    where: { clientRequestId: { startsWith: input.clientRequestId } },
+    where: { userId, clientRequestId: { startsWith: input.clientRequestId } },
     select: { id: true },
   });
   if (existing) return { duplicate: true, xp: 0 };
@@ -56,7 +57,13 @@ export async function recordAttempt(tx: Tx, input: RecordAttemptInput): Promise<
   let confusedWithId: string | null = null;
   if (fb.correct === false && answerText && ["MCQ_WORD", "MCQ_DEFINITION", "READING", "SYNONYM_CHOICE"].includes(pub.type)) {
     const chosen = answerText;
-    const match = await tx.vocabulary.findUnique({ where: { normalizedKey: normalizedKey(chosen) }, select: { id: true } });
+    const actor = await actorById(userId, tx);
+    const matches = await tx.vocabulary.findMany({
+      where: { AND: [{ normalizedKey: normalizedKey(chosen) }, visibleVocabularyWhere(actor)] },
+      select: { id: true, ownerId: true },
+    });
+    // The learner's own entry wins over a shared one with the same headword.
+    const match = matches.find((m) => m.ownerId === userId) ?? matches[0];
     if (match && match.id !== pub.vocabularyId) confusedWithId = match.id;
   }
 
@@ -66,6 +73,7 @@ export async function recordAttempt(tx: Tx, input: RecordAttemptInput): Promise<
     if (correct) anyCorrect = true;
     await tx.exerciseAttempt.create({
       data: {
+        userId,
         exerciseType: pub.type,
         vocabularyId: t.vocabularyId,
         senseId: null,
@@ -92,16 +100,17 @@ export async function recordAttempt(tx: Tx, input: RecordAttemptInput): Promise<
   }
 
   const correctOverall = fb.correct ?? anyCorrect;
-  await bumpDailyProgress(tx, key, { attempts: 1, correctAttempts: correctOverall ? 1 : 0 });
+  await bumpDailyProgress(tx, userId, key, { attempts: 1, correctAttempts: correctOverall ? 1 : 0 });
   const xp = await awardXp(
     tx,
+    userId,
     `attempt:${input.clientRequestId}`,
     correctOverall ? XP_RULES.exerciseCorrect : XP_RULES.exerciseAttempt,
     "Practice",
     now,
   );
-  for (const t of targets) await recomputeVocabularyProgress(tx, t.vocabularyId, now);
-  await checkAchievements(tx, now);
+  for (const t of targets) await recomputeVocabularyProgress(tx, userId, t.vocabularyId, now);
+  await checkAchievements(tx, userId, now);
   return { duplicate: false, xp };
 }
 
@@ -119,17 +128,23 @@ export function choiceAnswerText(options: unknown, answer: string | null): strin
  * passage (the client only sends the chosen option), saved to exercise history and statistics, and
  * idempotent per clientRequestId. The passage is not tied to a single word, so no word progress changes.
  */
-export async function recordReadingAnswer(input: {
-  exerciseId: string;
-  questionIndex: number;
-  chosenIndex: number;
-  clientRequestId: string;
-  responseMs?: number | null;
-  timezone: string;
-  now?: Date;
-}) {
-  const exercise = await prisma.exercise.findUnique({ where: { id: input.exerciseId } });
-  if (!exercise || exercise.type !== "AI_READING") throw notFound("Reading passage");
+export async function recordReadingAnswer(
+  userId: string,
+  input: {
+    exerciseId: string;
+    questionIndex: number;
+    chosenIndex: number;
+    clientRequestId: string;
+    responseMs?: number | null;
+    timezone: string;
+    now?: Date;
+  },
+) {
+  // Only passages generated for this learner (or shared ones) can be answered.
+  const exercise = await prisma.exercise.findFirst({
+    where: { id: input.exerciseId, type: "AI_READING", OR: [{ userId }, { userId: null }] },
+  });
+  if (!exercise) throw notFound("Reading passage");
   const payload = exercise.payload as { questions?: { question: string; options: string[]; correctIndex: number }[] };
   const q = payload.questions?.[input.questionIndex];
   if (!q || input.chosenIndex < 0 || input.chosenIndex >= q.options.length)
@@ -139,10 +154,13 @@ export async function recordReadingAnswer(input: {
   const key = dayKey(now, input.timezone);
   return withWriteLock(() =>
     prisma.$transaction(async (tx) => {
-      const existing = await tx.exerciseAttempt.findUnique({ where: { clientRequestId: input.clientRequestId } });
+      const existing = await tx.exerciseAttempt.findUnique({
+        where: { userId_clientRequestId: { userId, clientRequestId: input.clientRequestId } },
+      });
       if (existing) return { correct: existing.isCorrect === true, duplicate: true, xp: 0 };
       await tx.exerciseAttempt.create({
         data: {
+          userId,
           exerciseType: "READING",
           exerciseId: exercise.id,
           vocabularyId: null,
@@ -160,9 +178,10 @@ export async function recordReadingAnswer(input: {
           createdAt: now,
         },
       });
-      await bumpDailyProgress(tx, key, { attempts: 1, correctAttempts: correct ? 1 : 0 });
+      await bumpDailyProgress(tx, userId, key, { attempts: 1, correctAttempts: correct ? 1 : 0 });
       const xp = await awardXp(
         tx,
+        userId,
         `attempt:${input.clientRequestId}`,
         correct ? XP_RULES.exerciseCorrect : XP_RULES.exerciseAttempt,
         "Reading",
