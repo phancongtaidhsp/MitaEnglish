@@ -1,13 +1,13 @@
 import { prisma, withWriteLock } from "@/server/db";
-import { appSettingsSchema, DEFAULT_PROFILE, profileSchema, type AppSettings, type LearnerProfile } from "@/lib/settings-schema";
+import { DEFAULT_PROFILE, profileSchema, userSettingsSchema, type LearnerProfile, type UserSettings } from "@/lib/settings-schema";
 
 const APP_KEY = "app";
 
-/** Read settings; invalid or missing values fall back to defaults field by field. */
-export async function getSettings(): Promise<AppSettings> {
-  const row = await prisma.setting.findUnique({ where: { key: APP_KEY } });
+/** Read a user's settings; invalid or missing values fall back to defaults field by field. */
+export async function getSettings(userId: string): Promise<UserSettings> {
+  const row = await prisma.setting.findUnique({ where: { userId_key: { userId, key: APP_KEY } } });
   const stored = (row?.value ?? {}) as Record<string, unknown>;
-  const parsed = appSettingsSchema.safeParse(stored);
+  const parsed = userSettingsSchema.safeParse(stored);
   if (parsed.success) return parsed.data;
   // Drop only the invalid keys so one bad value never resets everything.
   const cleaned = { ...stored };
@@ -15,50 +15,43 @@ export async function getSettings(): Promise<AppSettings> {
     const top = issue.path[0];
     if (typeof top === "string") delete cleaned[top];
   }
-  return appSettingsSchema.parse(cleaned);
+  return userSettingsSchema.parse(cleaned);
 }
 
-export async function updateSettings(patch: Partial<AppSettings>): Promise<AppSettings> {
+export async function updateSettings(userId: string, patch: Partial<UserSettings>): Promise<UserSettings> {
   return withWriteLock(async () => {
-    const current = await getSettings();
-    const next = appSettingsSchema.parse({
+    const current = await getSettings(userId);
+    const next = userSettingsSchema.parse({
       ...current,
       ...patch,
       classification: { ...current.classification, ...(patch.classification ?? {}) },
     });
     await prisma.setting.upsert({
-      where: { key: APP_KEY },
-      create: { key: APP_KEY, value: next },
+      where: { userId_key: { userId, key: APP_KEY } },
+      create: { userId, key: APP_KEY, value: next },
       update: { value: next },
     });
     return next;
   });
 }
 
-export async function getProfile(): Promise<LearnerProfile> {
-  const row = await prisma.userProfile.findUnique({ where: { id: 1 } });
+export async function getProfile(userId: string): Promise<LearnerProfile> {
+  const row = await prisma.userProfile.findUnique({ where: { userId } });
   if (!row) return DEFAULT_PROFILE;
-  const parsed = profileSchema.safeParse({
-    ...row,
-    technicalInterests: row.technicalInterests,
-    personalInterests: row.personalInterests,
-    preferredTopics: row.preferredTopics,
-  });
+  const parsed = profileSchema.safeParse(row);
   return parsed.success ? parsed.data : DEFAULT_PROFILE;
 }
 
-export async function updateProfile(input: LearnerProfile): Promise<LearnerProfile> {
+export async function updateProfile(userId: string, input: LearnerProfile): Promise<LearnerProfile> {
   const data = profileSchema.parse(input);
   return withWriteLock(async () => {
-    await prisma.userProfile.upsert({ where: { id: 1 }, create: { id: 1, ...data }, update: data });
+    await prisma.userProfile.upsert({ where: { userId }, create: { userId, ...data }, update: data });
     return data;
   });
 }
 
-export async function ensureProfile(): Promise<void> {
-  await prisma.userProfile.upsert({
-    where: { id: 1 },
-    create: { id: 1, ...DEFAULT_PROFILE },
-    update: {},
+export async function ensureProfile(userId: string): Promise<void> {
+  await withWriteLock(async () => {
+    await prisma.userProfile.upsert({ where: { userId }, create: { userId, ...DEFAULT_PROFILE }, update: {} });
   });
 }

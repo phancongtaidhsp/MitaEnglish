@@ -1,4 +1,7 @@
+import { canUseAi } from "@/server/auth/current-user";
+import type { Actor } from "@/server/auth/types";
 import { getSettings } from "@/server/settings/service";
+import { getSystemSettings } from "@/server/settings/system";
 
 export interface AiConfig {
   enabled: boolean;
@@ -25,10 +28,12 @@ const numberFromEnv = (v: string | undefined) => {
 /**
  * Resolve AI configuration. Secrets come only from server-side environment
  * variables; non-secret options can be overridden in Settings.
+ * Without `actor` this is the system view; with one, `enabled` also needs the user's AI access and
+ * their own `aiEnabled` switch.
  * `AI_PROVIDER=mock` (tests only) uses deterministic fixtures and never calls the network.
  */
-export async function getAiConfig(): Promise<AiConfig> {
-  const settings = await getSettings();
+export async function getAiConfig(actor?: Actor): Promise<AiConfig> {
+  const settings = await getSystemSettings();
   const provider = process.env.AI_PROVIDER === "mock" ? "mock" : "openai";
   const apiKey = process.env.OPENAI_API_KEY?.trim() ?? "";
   const model = (settings.aiModel || process.env.OPENAI_MODEL || "").trim() || (provider === "mock" ? "mock-model" : "");
@@ -36,7 +41,8 @@ export async function getAiConfig(): Promise<AiConfig> {
   const hasKey = provider === "mock" || apiKey.length > 0;
 
   let reason: string | null = null;
-  if (!settings.aiEnabled) reason = "AI features are turned off in Settings.";
+  if (actor && !canUseAi(actor)) reason = "Your account has not been granted AI access.";
+  else if (actor && !(await getSettings(actor.id)).aiEnabled) reason = "AI features are turned off in Settings.";
   else if (!hasKey) reason = "No OPENAI_API_KEY is configured on the server.";
   else if (!model) reason = "No AI model is configured (set OPENAI_MODEL or choose a model in Settings).";
 

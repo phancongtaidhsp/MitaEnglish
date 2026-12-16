@@ -1,7 +1,7 @@
 import "server-only";
 import type { Prisma } from "@/generated/prisma/client";
 import { prisma, withWriteLock } from "@/server/db";
-import { DEFAULT_PROFILE, appSettingsSchema } from "@/lib/settings-schema";
+import { DEFAULT_PROFILE, userSettingsSchema } from "@/lib/settings-schema";
 
 const APP_SETTINGS_KEY = "app";
 
@@ -15,7 +15,7 @@ export async function ensureUserDefaults(userId: string, tx?: Prisma.Transaction
     await db.userProfile.upsert({ where: { userId }, create: { userId, ...DEFAULT_PROFILE }, update: {} });
     await db.setting.upsert({
       where: { userId_key: { userId, key: APP_SETTINGS_KEY } },
-      create: { userId, key: APP_SETTINGS_KEY, value: appSettingsSchema.parse({}) },
+      create: { userId, key: APP_SETTINGS_KEY, value: userSettingsSchema.parse({}) },
       update: {},
     });
   };

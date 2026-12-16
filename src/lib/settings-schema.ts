@@ -2,8 +2,8 @@ import { z } from "zod";
 import { isValidTimezone } from "./time";
 
 /**
- * Application settings (non-secret). Stored in the `Setting` table under the key
- * "app" and validated on every read and write. API keys never live here — they
+ * Application settings (non-secret): per-user settings in the `Setting` table (key "app") and
+ * system AI settings in `SystemSetting` (key "ai"), validated on every read and write. API keys never live here — they
  * are read from server-side environment variables only.
  */
 
@@ -44,7 +44,8 @@ export const learningPathSchema = z.object({
   steps: z.array(learningPathStepSchema).max(40),
 });
 
-export const appSettingsSchema = z.object({
+/** Per-user settings: stored in `Setting(userId, "app")`. */
+export const userSettingsSchema = z.object({
   // Learning goals
   dailyNewTarget: z.number().int().min(0).max(50).default(10),
   dailyReviewLimit: z.number().int().min(10).max(1000).default(200),
@@ -77,8 +78,19 @@ export const appSettingsSchema = z.object({
     .string()
     .regex(/^([01]\d|2[0-3]):[0-5]\d$/)
     .default("20:00"),
-  // AI (non-secret; key comes from env)
+  // AI: the user's own switch. Provider, model and budgets are system settings.
   aiEnabled: z.boolean().default(true),
+  classification: classificationRulesSchema.default(classificationRulesSchema.parse({})),
+  // Custom learning paths (roadmap)
+  learningPaths: z.array(learningPathSchema).max(20).default([]),
+  activePathId: z.string().nullable().default(null),
+});
+
+/**
+ * System-wide AI settings (non-secret; the key comes from env). Stored once in
+ * `SystemSetting("ai")` and editable by administrators only.
+ */
+export const systemSettingsSchema = z.object({
   aiProvider: z.enum(["openai"]).default("openai"),
   /** Overrides OPENAI_MODEL when set. */
   aiModel: z.string().trim().max(100).default(""),
@@ -92,18 +104,30 @@ export const appSettingsSchema = z.object({
   aiMonthlyBudgetUsd: z.number().min(0).max(10000).nullable().default(null),
   aiMaxOutputTokens: z.number().int().min(256).max(32000).default(4000),
   aiTimeoutSeconds: z.number().int().min(5).max(300).default(90),
-  classification: classificationRulesSchema.default(classificationRulesSchema.parse({})),
-  // Custom learning paths (roadmap)
-  learningPaths: z.array(learningPathSchema).max(20).default([]),
-  activePathId: z.string().nullable().default(null),
 });
 
-export type AppSettings = z.infer<typeof appSettingsSchema>;
+export type UserSettings = z.infer<typeof userSettingsSchema>;
+export type SystemSettings = z.infer<typeof systemSettingsSchema>;
+export const SYSTEM_SETTING_KEYS = Object.keys(systemSettingsSchema.shape) as (keyof SystemSettings)[];
+
+/**
+ * Body of a settings update: every field optional and *without* its default, so a field the client
+ * left out stays untouched (plain `.partial()` would re-apply the defaults and reset it).
+ */
+export const userSettingsPatchSchema: z.ZodType<Partial<UserSettings>> = z.object(
+  Object.fromEntries(
+    Object.entries(userSettingsSchema.shape).map(([k, v]) => [k, (v instanceof z.ZodDefault ? v.removeDefault() : v).optional()]),
+  ),
+);
+
+/** Aliases kept so existing imports keep working. */
+export const appSettingsSchema = userSettingsSchema;
+export type AppSettings = UserSettings;
 export type ClassificationRules = z.infer<typeof classificationRulesSchema>;
 export type LearningPath = z.infer<typeof learningPathSchema>;
 export type LearningPathStep = z.infer<typeof learningPathStepSchema>;
 
-export const DEFAULT_SETTINGS: AppSettings = appSettingsSchema.parse({});
+export const DEFAULT_SETTINGS: UserSettings = userSettingsSchema.parse({});
 
 export const profileSchema = z.object({
   displayName: z.string().trim().min(1).max(60),
