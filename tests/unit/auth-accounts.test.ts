@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { normalizeEmail } from "@/server/auth/email";
 import { createGoogleAuthorization, exchangeGoogleCode, googleConfigured, googleRedirectUri } from "@/server/auth/google";
+import { promoteAdmin } from "@/server/auth/promote";
 
 const CLIENT_ID = "client-123.apps.googleusercontent.com";
 const NOW_S = () => Math.floor(Date.now() / 1000);
@@ -137,5 +138,40 @@ describe("exchangeGoogleCode", () => {
     await expect(exchangeGoogleCode("c", "v", "http://127.0.0.1:3000")).rejects.toThrow();
     stubTokenEndpoint({ error: "invalid_grant" }, 400);
     await expect(exchangeGoogleCode("c", "v", "http://127.0.0.1:3000")).rejects.toThrow();
+  });
+});
+
+describe("promoteAdmin", () => {
+  type Row = { id: string; email: string; claimedAt: Date | null };
+  function fakeDb(row: Row | null) {
+    const update = vi.fn(async (args: { where: { id: string }; data: Record<string, unknown> }) => ({
+      id: args.where.id,
+      email: row!.email,
+      role: "ADMIN",
+      claimedAt: (args.data.claimedAt as Date | undefined) ?? row!.claimedAt,
+      disabledAt: null,
+    }));
+    const findUnique = vi.fn(async () => row);
+    return { db: { user: { findUnique, update } } as unknown as Parameters<typeof promoteAdmin>[0], update, findUnique };
+  }
+
+  it("refuses the unclaimed legacy owner without writing", async () => {
+    for (const row of [
+      { id: "legacy-owner", email: "owner@vocabflow.invalid", claimedAt: null },
+      { id: "legacy-owner", email: "someone@example.com", claimedAt: null },
+      { id: "other", email: "x@host.invalid", claimedAt: null },
+    ]) {
+      const { db, update } = fakeDb(row);
+      expect(await promoteAdmin(db, row.email)).toEqual({ status: "legacy_unclaimed" });
+      expect(update).not.toHaveBeenCalled();
+    }
+  });
+
+  it("promotes a claimed user, normalizing the email, and reports unknown emails", async () => {
+    const { db, update, findUnique } = fakeDb({ id: "u1", email: "a@example.com", claimedAt: new Date("2026-12-01T00:00:00Z") });
+    expect(await promoteAdmin(db, "  A@Example.com ")).toMatchObject({ status: "promoted", user: { id: "u1", role: "ADMIN" } });
+    expect(findUnique).toHaveBeenCalledWith(expect.objectContaining({ where: { email: "a@example.com" } }));
+    expect(update).toHaveBeenCalledWith(expect.objectContaining({ data: { role: "ADMIN", disabledAt: null } }));
+    expect(await promoteAdmin(fakeDb(null).db, "ghost@example.com")).toEqual({ status: "not_found" });
   });
 });

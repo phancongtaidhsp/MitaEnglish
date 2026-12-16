@@ -1,13 +1,16 @@
 import "server-only";
 import type { NextRequest, NextResponse } from "next/server";
 import { prisma, withWriteLock } from "@/server/db";
-import { SESSION_COOKIE, createSession, sessionCookieOptions } from "./session";
+import { SESSION_COOKIE, createSession, invalidateSessionToken, sessionCookieOptions } from "./session";
 
 /**
  * Sign the user in on `res`: a new session (with the request's user agent), `lastLoginAt = now`
- * and the session cookie.
+ * and the session cookie. A session the request's old cookie still pointed to (of any user) is
+ * deleted first, so signing in again never leaves an orphaned session row behind.
  */
 export async function startUserSession(res: NextResponse, req: NextRequest, userId: string): Promise<void> {
+  const previous = req.cookies.get(SESSION_COOKIE)?.value;
+  if (previous) await invalidateSessionToken(previous);
   const now = new Date();
   const { token, expiresAt } = await createSession(userId, req.headers.get("user-agent"), now);
   await withWriteLock(() => prisma.user.update({ where: { id: userId }, data: { lastLoginAt: now } }));

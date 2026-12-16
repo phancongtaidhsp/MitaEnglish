@@ -585,9 +585,62 @@ describe("admin:promote", () => {
     const u = await createTestUser({ email: "promote@example.com" });
     await prisma.user.update({ where: { id: u.id }, data: { disabledAt: new Date() } });
     const r = await promoteAdmin(prisma, "  PROMOTE@example.com ");
-    expect(r).toMatchObject({ id: u.id, email: "promote@example.com", role: "ADMIN" });
+    expect(r).toMatchObject({ status: "promoted", user: { id: u.id, email: "promote@example.com", role: "ADMIN" } });
     const row = await prisma.user.findUniqueOrThrow({ where: { id: u.id } });
     expect(row).toMatchObject({ role: "ADMIN", disabledAt: null });
-    expect(await promoteAdmin(prisma, "ghost@example.com")).toBeNull();
+    expect(await promoteAdmin(prisma, "ghost@example.com")).toEqual({ status: "not_found" });
+  });
+
+  it("refuses the unclaimed legacy owner and changes nothing", async () => {
+    await resetDatabase({ claimLegacy: false });
+    expect(await promoteAdmin(prisma, LEGACY_OWNER_EMAIL)).toEqual({ status: "legacy_unclaimed" });
+    expect(await prisma.user.findUniqueOrThrow({ where: { id: LEGACY_OWNER_ID } })).toMatchObject({ claimedAt: null, role: "ADMIN" });
+    expect(await isLegacyOwnerUnclaimed()).toBe(true);
+  });
+});
+
+describe("signing in again", () => {
+  it("login, register and the Google callback delete the session the old cookie pointed to", async () => {
+    await registerWithPassword({ email: "next@example.com", password: PASSWORD });
+    const a = await createTestUser();
+    const viaLogin = await call(
+      loginPOST,
+      publicRequest("POST", "/api/auth/login", { email: "next@example.com", password: PASSWORD }, { [SESSION_COOKIE]: a.token }),
+    );
+    expect(viaLogin.status).toBe(200);
+    expect(await prisma.authSession.findUnique({ where: { id: a.sessionId } })).toBeNull();
+    expect(await validateSessionToken(setCookie(viaLogin.res, SESSION_COOKIE)!.value)).not.toBeNull();
+
+    const b = await createTestUser();
+    const viaRegister = await call(
+      registerPOST,
+      publicRequest("POST", "/api/auth/register", { email: "third@example.com", password: PASSWORD }, { [SESSION_COOKIE]: b.token }),
+    );
+    expect(viaRegister.status).toBe(201);
+    expect(await validateSessionToken(b.token)).toBeNull();
+    expect(await prisma.authSession.count({ where: { userId: b.id } })).toBe(0);
+
+    process.env.GOOGLE_CLIENT_ID = "cid";
+    process.env.GOOGLE_CLIENT_SECRET = "secret";
+    exchangeMock.mockResolvedValue(googleId());
+    const c = await createTestUser();
+    const viaGoogle = await call(
+      callbackGET,
+      publicRequest("GET", "/api/auth/google/callback?code=c&state=abc", undefined, {
+        vf_oauth_state: "abc",
+        vf_oauth_verifier: "ver",
+        [SESSION_COOKIE]: c.token,
+      }),
+    );
+    expect(viaGoogle.status).toBe(307);
+    expect(await validateSessionToken(c.token)).toBeNull();
+    expect(await validateSessionToken(setCookie(viaGoogle.res, SESSION_COOKIE)!.value)).toMatchObject({ email: "gina@example.com" });
+
+    // An unknown or garbage cookie is simply ignored.
+    const junk = await call(
+      loginPOST,
+      publicRequest("POST", "/api/auth/login", { email: "next@example.com", password: PASSWORD }, { [SESSION_COOKIE]: "garbage" }),
+    );
+    expect(junk.status).toBe(200);
   });
 });

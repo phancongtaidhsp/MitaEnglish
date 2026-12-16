@@ -112,6 +112,12 @@ export async function invalidateSession(sessionId: string): Promise<void> {
   await withWriteLock(() => prisma.authSession.deleteMany({ where: { id: sessionId } }));
 }
 
+/** Delete the session a raw cookie token refers to, whoever it belongs to (no-op when unknown). */
+export async function invalidateSessionToken(token: string): Promise<void> {
+  if (!token) return;
+  await invalidateSession(hashToken(token));
+}
+
 /** Sign the user out everywhere, optionally keeping the session the request came from. */
 export async function invalidateUserSessions(userId: string, exceptSessionId?: string): Promise<void> {
   await withWriteLock(() =>
