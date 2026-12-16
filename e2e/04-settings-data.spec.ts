@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { failOnPageErrors } from "./helpers";
+import { failOnPageErrors, introduce, readyUnlearned } from "./helpers";
 
 test.describe("settings & data", () => {
   test("settings changes persist", async ({ page }) => {
@@ -17,19 +17,28 @@ test.describe("settings & data", () => {
 
   test("backup download and merge restore", async ({ page, request }) => {
     const check = failOnPageErrors(page);
+    // Make sure this user has learning data of their own, even when this file runs alone.
+    await introduce(
+      request,
+      (await readyUnlearned(request, 1)).map((w) => w.id),
+    );
     const res = await request.get("/api/backup");
     expect(res.ok()).toBeTruthy();
     const body = await res.text();
     expect(body).not.toMatch(/OPENAI_API_KEY|\bsk-(proj-)?[A-Za-z0-9]{20,}/);
     const backup = JSON.parse(body) as { format: string; tables: Record<string, unknown[]> };
     expect(backup.format).toBe("vocabflow-backup");
-    expect(backup.tables.vocabulary!.length).toBeGreaterThanOrEqual(100);
+    // A backup holds only this user's data: their progress and cards on the shared seeded words,
+    // but not the shared library entries themselves (the admin has no private words here).
+    expect(backup.tables.vocabulary).toEqual([]);
+    expect(backup.tables.vocabularyProgress!.length).toBeGreaterThanOrEqual(1);
+    expect(backup.tables.flashcard!.length).toBeGreaterThanOrEqual(1);
 
     await page.goto("/settings#data");
     await page
       .locator("#data input[type=file]")
       .setInputFiles({ name: "backup.json", mimeType: "application/json", buffer: Buffer.from(body) });
-    await expect(page.getByText(/entries already exist/)).toBeVisible();
+    await expect(page.getByText(/already exist/)).toBeVisible();
     await page.getByRole("button", { name: "Merge backup…" }).click();
     await page.getByRole("button", { name: "Merge", exact: true }).click();
     await expect(page.getByText("Backup restored")).toBeVisible({ timeout: 30_000 });
@@ -49,10 +58,11 @@ test.describe("settings & data", () => {
     await page
       .locator("#data input[type=file]")
       .setInputFiles({ name: "backup.json", mimeType: "application/json", buffer: Buffer.from(body) });
-    await expect(page.getByText(/entries already exist/)).toBeVisible();
-    await page.getByText("Replace — delete all current data").click();
-    await page.getByRole("button", { name: "Replace all data…" }).click();
-    await expect(page.getByRole("alertdialog")).toContainText("A safety backup of the current data is written first");
+    await expect(page.getByText(/already exist/)).toBeVisible();
+    await page.getByText("Replace — delete your own learning data").click();
+    await page.getByRole("button", { name: "Replace my data…" }).click();
+    await expect(page.getByRole("alertdialog")).toContainText("Shared library words and other people's data are not touched");
+    await expect(page.getByRole("alertdialog")).toContainText("A safety backup of your current data is written first");
     await page.getByRole("button", { name: "Replace data", exact: true }).click();
     await expect(page.getByText("Backup restored")).toBeVisible({ timeout: 30_000 });
 

@@ -75,7 +75,8 @@ test.describe("vocabulary", () => {
     const aiSwitch = page.getByRole("switch", { name: "Generate complete entries" });
     if ((await aiSwitch.getAttribute("aria-checked")) === "true") await aiSwitch.click();
     await page.getByRole("button", { name: "Create preview" }).click();
-    await expect(page.getByText("already in library")).toBeVisible();
+    // "mitigate" is a seeded word, which lives in the shared library.
+    await expect(page.getByText("already in the shared library")).toBeVisible();
     await expect(page.getByText(/3\/3 processed/)).toBeVisible({ timeout: 20_000 });
     await page.getByRole("radio", { name: "Skip existing" }).click();
     await page.getByRole("button", { name: "Save selected" }).click();

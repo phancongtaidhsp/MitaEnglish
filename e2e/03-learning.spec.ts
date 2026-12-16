@@ -97,7 +97,8 @@ test.describe.serial("learning", () => {
     const list = await apiJson<{ items: { id: string; headword: string }[] }>(
       request,
       "GET",
-      "/api/vocabulary?learningStatus=LEARNING&pageSize=5&sort=headword&order=asc",
+      // pageSize below 6 is invalid and would silently drop every filter.
+      "/api/vocabulary?learningStatus=LEARNING&pageSize=6&sort=headword&order=asc",
     );
     const target = list.items[0]!;
     const detail = await apiJson<{ learning: { cards: { id: string }[] } }>(request, "GET", `/api/vocabulary/${target.id}`);

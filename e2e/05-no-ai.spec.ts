@@ -1,8 +1,9 @@
 import { expect, test } from "@playwright/test";
+import { ADMIN_NOAI_STATE, NOAI_URL } from "./accounts";
 import { failOnPageErrors } from "./helpers";
 
-// This server runs without any AI credentials.
-test.use({ baseURL: "http://127.0.0.1:3101" });
+// This server runs without any AI credentials, on its own database with its own admin.
+test.use({ baseURL: NOAI_URL, storageState: ADMIN_NOAI_STATE, extraHTTPHeaders: { origin: NOAI_URL } });
 
 test.describe("without AI credentials", () => {
   test("AI features explain they are unavailable", async ({ page }) => {
