@@ -8,7 +8,7 @@ export const DEFAULT_DATABASE_URL = "file:./data/vocabflow.db";
 /** Resolve a `file:` URL to an absolute path (relative paths are relative to the project root). */
 export function databaseFilePath(url = process.env.DATABASE_URL ?? DEFAULT_DATABASE_URL): string {
   const raw = url.replace(/^file:/, "");
-  return path.isAbsolute(raw) ? raw : path.join(process.cwd(), raw);
+  return path.isAbsolute(raw) ? raw : path.join(/* turbopackIgnore: true */ process.cwd(), raw);
 }
 
 /**

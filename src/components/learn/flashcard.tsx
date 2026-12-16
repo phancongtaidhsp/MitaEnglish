@@ -96,8 +96,15 @@ export function Flashcard({
     "2": () => rate(2),
     "3": () => rate(3),
     "4": () => rate(4),
-    p: () => speak(card.answer.headword),
-    "mod+z": () => canUndo && onUndo?.(),
+    // Before the reveal, P must not give away the answer on production-style prompts.
+    p: () => {
+      if (revealed || f.kind === "RECOGNITION") speak(card.answer.headword);
+      else if (f.variant === "LISTEN" && f.audioText) speak(f.audioText);
+    },
+    "mod+z": () => {
+      if (!canUndo || !onUndo) return false;
+      onUndo();
+    },
   });
 
   const suggested = useMemo(() => (checked ? (checked.correct ? (checked.typo ? 2 : 3) : 1) : null), [checked]);

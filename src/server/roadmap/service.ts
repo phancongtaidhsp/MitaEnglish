@@ -3,17 +3,36 @@ import { AppError } from "@/server/errors";
 import { loadDistractorPool, loadTargets } from "@/server/practice/content";
 import { markAsKnown } from "@/server/srs/review-service";
 import { generateExercise } from "@/lib/practice/generators";
+import { getSettings } from "@/server/settings/service";
 import { CEFR_LEVELS } from "@/lib/vocabulary/constants";
+import { computePathProgress, type PathVocabRow } from "./path-progress";
 
-/** Roadmap progress per category and topic. "Learned" = introduced or marked known. */
+interface Counts {
+  total: number;
+  learned: number;
+  ready: number;
+}
+
+const emptyCounts = (): Counts => ({ total: 0, learned: 0, ready: 0 });
+
+/** Placeholder name for entries without a subtopic; sorted last. */
+export const NO_SUBTOPIC = "Other";
+
+/**
+ * Roadmap progress per category → topic → subtopic. "Learned" = introduced or
+ * marked known; "ready" = READY and not yet learned. The recommended next topic
+ * prefers the learner's active custom path when it still has words to learn.
+ */
 export async function getRoadmap() {
-  const [categories, vocab] = await Promise.all([
+  const [categories, vocab, settings] = await Promise.all([
     prisma.roadmapCategory.findMany({ orderBy: { sortOrder: "asc" } }),
     prisma.vocabulary.findMany({
       where: { contentStatus: { not: "ARCHIVED" } },
       select: {
+        id: true,
         categoryKey: true,
         cefr: true,
+        subtopic: true,
         contentStatus: true,
         introducedAt: true,
         knownAt: true,
@@ -21,17 +40,26 @@ export async function getRoadmap() {
         progress: { select: { learningStatus: true } },
       },
     }),
+    getSettings(),
   ]);
   const result = categories.map((c) => {
     const items = vocab.filter((v) => v.categoryKey === c.key);
     const learned = items.filter((v) => v.introducedAt || v.knownAt);
-    const topics = new Map<string, { total: number; learned: number; ready: number }>();
+    const topics = new Map<string, Counts & { assigned: boolean; subtopics: Map<string, Counts> }>();
     for (const v of items) {
       const name = v.topic?.name ?? "General";
-      const t = topics.get(name) ?? { total: 0, learned: 0, ready: 0 };
-      t.total++;
-      if (v.introducedAt || v.knownAt) t.learned++;
-      if (v.contentStatus === "READY" && !v.introducedAt && !v.knownAt) t.ready++;
+      const t = topics.get(name) ?? { ...emptyCounts(), assigned: false, subtopics: new Map<string, Counts>() };
+      if (v.topic) t.assigned = true;
+      const subName = v.subtopic?.trim() || NO_SUBTOPIC;
+      const sub = t.subtopics.get(subName) ?? emptyCounts();
+      const isLearned = !!(v.introducedAt || v.knownAt);
+      const isReady = v.contentStatus === "READY" && !isLearned;
+      for (const counts of [t, sub]) {
+        counts.total++;
+        if (isLearned) counts.learned++;
+        if (isReady) counts.ready++;
+      }
+      t.subtopics.set(subName, sub);
       topics.set(name, t);
     }
     const byCefr = Object.fromEntries(CEFR_LEVELS.map((l) => [l, items.filter((v) => v.cefr === l).length]));
@@ -48,22 +76,84 @@ export async function getRoadmap() {
       active: items.filter((v) => v.progress?.learningStatus === "ACTIVE" || v.progress?.learningStatus === "MASTERED").length,
       availableNew: items.filter((v) => v.contentStatus === "READY" && !v.introducedAt && !v.knownAt).length,
       byCefr,
-      topics: [...topics.entries()].map(([name, t]) => ({ name, ...t })).sort((a, b) => b.ready - a.ready || a.name.localeCompare(b.name)),
+      topics: [...topics.entries()]
+        .map(([name, t]) => ({
+          name,
+          total: t.total,
+          learned: t.learned,
+          ready: t.ready,
+          /** False for the "General" bucket of entries without a topic (cannot start a topic session). */
+          assigned: t.assigned,
+          subtopics: [...t.subtopics.entries()]
+            .map(([sub, counts]) => ({ name: sub, ...counts }))
+            .sort((a, b) => Number(a.name === NO_SUBTOPIC) - Number(b.name === NO_SUBTOPIC) || a.name.localeCompare(b.name)),
+        }))
+        .sort((a, b) => b.ready - a.ready || a.name.localeCompare(b.name)),
     };
   });
+
+  // Custom learning paths: progress is derived from the same vocabulary rows.
+  const pathVocab: PathVocabRow[] = vocab.map((v) => ({
+    id: v.id,
+    categoryKey: v.categoryKey,
+    topicName: v.topic?.name ?? null,
+    ready: v.contentStatus === "READY",
+    learned: !!(v.introducedAt || v.knownAt),
+  }));
+  const activePathId = settings.learningPaths.some((p) => p.id === settings.activePathId) ? settings.activePathId : null;
+  const paths = settings.learningPaths.map((p) => computePathProgress(p, pathVocab, categories, activePathId));
+  const activePath = paths.find((p) => p.active) ?? null;
+  const pathStep = activePath && activePath.nextStepIndex !== null ? activePath.steps[activePath.nextStepIndex]! : null;
+
   const enabled = result.filter((r) => r.enabled && r.availableNew > 0);
   const nextTopic = enabled
     .sort((a, b) => b.priority - a.priority || a.learned / Math.max(1, a.target) - b.learned / Math.max(1, b.target))
     .map((c) => ({ category: c, topic: c.topics.find((t) => t.ready > 0) }))[0];
+
+  let recommended: {
+    source: "path" | "roadmap";
+    pathId: string | null;
+    pathName: string | null;
+    categoryKey: string | null;
+    categoryName: string | null;
+    topic: string | null;
+  } | null = null;
+  if (activePath && pathStep) {
+    const cat = categories.find((c) => c.key === pathStep.categoryKey);
+    recommended = {
+      source: "path",
+      pathId: activePath.id,
+      pathName: activePath.name,
+      categoryKey: pathStep.type === "category" ? pathStep.value : null,
+      categoryName: cat?.name ?? null,
+      topic: pathStep.type === "topic" ? pathStep.value : null,
+    };
+  } else if (nextTopic?.topic) {
+    recommended = {
+      source: "roadmap",
+      pathId: null,
+      pathName: null,
+      categoryKey: nextTopic.category.key,
+      categoryName: nextTopic.category.name,
+      topic: nextTopic.topic.name,
+    };
+  }
+
   return {
     categories: result,
     totalTarget: result.reduce((n, c) => n + c.target, 0),
     totalLearned: result.reduce((n, c) => n + c.learned, 0),
-    recommended: nextTopic?.topic
-      ? { categoryKey: nextTopic.category.key, categoryName: nextTopic.category.name, topic: nextTopic.topic.name }
-      : null,
+    recommended,
+    paths,
+    activePathId,
+    /** Every topic with its category, for the path editor. */
+    topicOptions: result.flatMap((c) =>
+      c.topics.filter((t) => t.assigned).map((t) => ({ name: t.name, categoryKey: c.key, categoryName: c.name, total: t.total })),
+    ),
   };
 }
+
+export type RoadmapData = Awaited<ReturnType<typeof getRoadmap>>;
 
 export async function updateRoadmapCategory(key: string, data: { priority?: number; enabled?: boolean; target?: number }) {
   if (data.priority !== undefined && (data.priority < 1 || data.priority > 5)) throw new AppError("BAD_REQUEST", "Priority must be 1–5");

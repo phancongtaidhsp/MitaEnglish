@@ -1,5 +1,6 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { CheckCircle2, Hourglass, Loader2, RefreshCw, X } from "lucide-react";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
@@ -19,6 +20,7 @@ interface ReviewResponse {
 
 /** Standalone review queue (outside the daily session), with recovery: the queue lives on the server. */
 export function ReviewRunner() {
+  const router = useRouter();
   const [data, setData] = useState<ReviewResponse | null>(null);
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState(0);
@@ -48,7 +50,7 @@ export function ReviewRunner() {
     return () => clearTimeout(t);
   }, [data, load]);
 
-  useShortcuts({ escape: () => (window.location.href = "/review") });
+  useShortcuts({ escape: () => router.push("/review") });
 
   const rate = async (rating: 1 | 2 | 3 | 4, meta: { durationMs: number; variant: string }) => {
     if (!data?.card) return;

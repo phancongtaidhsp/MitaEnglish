@@ -1,7 +1,7 @@
 import type { LearningSessionItem, Prisma } from "@/generated/prisma/client";
 import { prisma, withWriteLock } from "@/server/db";
 import { AppError, notFound } from "@/server/errors";
-import { getSettings } from "@/server/settings/service";
+import { getProfile, getSettings } from "@/server/settings/service";
 import { loadDistractorPool, loadTargets } from "@/server/practice/content";
 import { gradeExercise } from "@/server/practice/grade";
 import { recordAttempt } from "@/server/practice/attempts";
@@ -21,6 +21,7 @@ import { createRng } from "@/lib/practice/random";
 import { XP_RULES } from "@/lib/gamification";
 import { addDaysToKey, dayKey, startOfDayKey } from "@/lib/time";
 import { buildCardView } from "./card-view";
+import { orderByLevel, remedialTypes, wordLevel } from "@/lib/practice/adaptive";
 import { SESSION_STEPS, STEP_LABELS, type ItemPayload, type SessionConfig, type SessionStep } from "./types";
 
 type Tx = Prisma.TransactionClient;
@@ -116,17 +117,25 @@ export async function pickNewWords(count: number, filter: { categoryKey?: string
         priority: true,
         categoryKey: true,
         createdAt: true,
-        category: { select: { priority: true } },
+        category: { select: { priority: true, name: true } },
+        topic: { select: { name: true } },
       },
     }),
     prisma.vocabulary.count({ where: { introducedAt: { not: null } } }),
   ]);
+  // Preferred topics from the learner profile (category or topic names) come first within a category.
+  const preferred = (await getProfile()).preferredTopics.map((t) => t.toLowerCase());
+  const isPreferred = (r: (typeof rows)[number]) => {
+    const names = [r.topic?.name, r.category?.name].filter((n): n is string => !!n).map((n) => n.toLowerCase());
+    return names.some((n) => preferred.some((p) => n === p || n.includes(p) || p.includes(n)));
+  };
   const queued = rows.filter((r) => r.queuedAt).sort((a, b) => a.queuedAt!.getTime() - b.queuedAt!.getTime());
   const rest = rows
     .filter((r) => !r.queuedAt)
     .sort(
       (a, b) =>
         (b.category?.priority ?? 3) - (a.category?.priority ?? 3) ||
+        Number(isPreferred(b)) - Number(isPreferred(a)) ||
         (CEFR_RANK[a.cefr ?? ""] ?? 3) - (CEFR_RANK[b.cefr ?? ""] ?? 3) ||
         b.priority - a.priority ||
         a.createdAt.getTime() - b.createdAt.getTime(),
@@ -197,13 +206,30 @@ function learningItems(targets: TargetItem[], ctx: GenerateContext, groupSize: n
     for (const r of rounds) drafts.push(...rng.shuffle(r));
   }
 
-  // Contextual practice across all new words.
-  const contextTypes: ExerciseType[] = ["CONTEXT_SELECTION", "SYNONYM_CHOICE", "READING", "WORD_FAMILY", "ERROR_CORRECTION"];
+  // Contextual practice across all new words: workplace sentences, daily conversation, IELTS sentences,
+  // a short reading, then nuance types. Rotation runs over emitted items so the first ones cover each context.
+  const contextTypes: ExerciseType[] = [
+    "WORKPLACE_CLOZE",
+    "CONVERSATION",
+    "IELTS_CLOZE",
+    "READING",
+    "CONTEXT_SELECTION",
+    "SYNONYM_CHOICE",
+    "WORD_FAMILY",
+    "ERROR_CORRECTION",
+  ];
+  let contextCount = 0;
   targets.forEach((t, i) => {
-    if (i % 2 === 1 && targets.length > 3) return; // about one context item per two words
-    const order = [...contextTypes.slice(i % contextTypes.length), ...contextTypes.slice(0, i % contextTypes.length)];
+    // The four core contexts (workplace, conversation, IELTS, reading) always come first; after that,
+    // about one context item per two words keeps the session within its time budget.
+    if (contextCount >= 4 && i % 2 === 1 && targets.length > 3) return;
+    const k = contextCount % contextTypes.length;
+    const order = [...contextTypes.slice(k), ...contextTypes.slice(0, k)];
     const ex = generateFirstAvailable(order, t, { ...ctx, companions: targets });
-    if (ex) drafts.push(exerciseDraft("CONTEXT", ex));
+    if (ex) {
+      drafts.push(exerciseDraft("CONTEXT", ex));
+      contextCount++;
+    }
   });
   if (targets.length >= 3) {
     const m = generateExercise("MATCHING", targets[0]!, { ...ctx, companions: targets.slice(0, 5) });
@@ -407,11 +433,32 @@ export async function startPracticeSession(opts: {
     ? opts.types
     : (["MCQ_WORD", "FILL_BLANK", "COLLOCATION", "RECALL_WORD", "CONTEXT_SELECTION"] as ExerciseType[]);
 
+  // Adaptive difficulty: each word starts at the demand level it is ready for (recognise → produce with a
+  // cue → produce freely), based on its status, weak flag and practice accuracy.
+  const progress = await prisma.vocabularyProgress.findMany({
+    where: { vocabularyId: { in: targets.map((t) => t.id) } },
+    select: { vocabularyId: true, learningStatus: true, isWeak: true, attempts: true, correctAttempts: true },
+  });
+  const orderFor = new Map(
+    targets.map((t) => {
+      const p = progress.find((x) => x.vocabularyId === t.id);
+      const level = wordLevel({
+        learningStatus: p?.learningStatus ?? null,
+        isWeak: p?.isWeak ?? false,
+        accuracy: p && p.attempts >= 4 ? p.correctAttempts / p.attempts : null,
+      });
+      return [t.id, orderByLevel(types, level)] as const;
+    }),
+  );
+  const perWord = new Map<string, number>();
   const drafts: ItemDraft[] = [];
   let guard = 0;
   while (drafts.length < count && guard < count * 6) {
     const t = targets[guard % targets.length]!;
-    const type = types[(guard + Math.floor(guard / targets.length)) % types.length]!;
+    const k = perWord.get(t.id) ?? 0;
+    const ordered = orderFor.get(t.id) ?? types;
+    const type = ordered[k % ordered.length]!;
+    perWord.set(t.id, k + 1);
     guard++;
     const ex = generateExercise(type, t, { ...ctx, seed: `${ctx.seed}:${guard}` });
     if (ex) drafts.push(exerciseDraft("CONTEXT", ex, false));
@@ -439,7 +486,7 @@ export async function startWeakSession(opts: { vocabularyIds?: string[]; count?:
     },
     orderBy: { weakScore: "desc" },
     take: opts.count ?? 6,
-    select: { vocabularyId: true },
+    select: { vocabularyId: true, weakReasons: true },
   });
   if (weak.length === 0) throw new AppError("NOTHING_TO_STUDY", "You have no weak words right now. Great work!", 409);
   const targets = await loadTargets(weak.map((w) => w.vocabularyId));
@@ -454,22 +501,32 @@ export async function startWeakSession(opts: { vocabularyIds?: string[]; count?:
       payload: { kind: "INTRODUCE", vocabularyId: t.id, group: 1, revisit: true },
     });
   }
-  const remedial: ExerciseType[] = [
-    "MCQ_MEANING",
-    "RECALL_WORD",
-    "FILL_BLANK",
-    "COLLOCATION",
-    "CONTEXT_SELECTION",
-    "ERROR_CORRECTION",
-    "SYNONYM_CHOICE",
-  ];
-  targets.forEach((t, i) => {
-    const picks = [remedial[i % remedial.length]!, remedial[(i + 2) % remedial.length]!, remedial[(i + 4) % remedial.length]!];
-    for (const type of picks) {
-      const ex = generateFirstAvailable([type, "RECALL_WORD", "MCQ_WORD"], t, ctx);
-      if (ex) drafts.push(exerciseDraft("RETRIEVAL", ex));
-    }
+  // Personalised remediation: exercise types follow the reasons each word is weak, avoiding the types
+  // it was recently answered wrongly in, so the learner meets it in a new way.
+  const failed = await prisma.exerciseAttempt.findMany({
+    where: {
+      vocabularyId: { in: targets.map((t) => t.id) },
+      isCorrect: false,
+      createdAt: { gte: new Date(now.getTime() - 14 * 86_400_000) },
+    },
+    select: { vocabularyId: true, exerciseType: true },
   });
+  for (const t of targets) {
+    const reasons = (weak.find((w) => w.vocabularyId === t.id)?.weakReasons as string[] | null) ?? [];
+    const order = remedialTypes(
+      reasons,
+      failed.filter((f) => f.vocabularyId === t.id).map((f) => f.exerciseType),
+    );
+    let added = 0;
+    for (const type of order) {
+      if (added >= 3) break;
+      const ex = generateExercise(type, t, { ...ctx, seed: `${ctx.seed}:${t.id}:${type}` });
+      if (ex) {
+        drafts.push(exerciseDraft("RETRIEVAL", ex));
+        added++;
+      }
+    }
+  }
   const sentence = targets[0] && generateExercise("SENTENCE_BUILD", targets[0], ctx);
   if (sentence) drafts.push(exerciseDraft("PRODUCTION", sentence, true));
   const config: SessionConfig = { newWordIds: [], groupSize: 0, availableMinutes: 0, mistakesGenerated: false, plannedReviews: 0 };
@@ -632,6 +689,11 @@ export async function getSessionState(id: string) {
     },
     steps,
     current: current ? await itemView(current, id) : null,
+    // Words already introduced in this session, in order: the learning screen's previous/next navigation.
+    introduced: session.items
+      .filter((i) => i.kind === "INTRODUCE" && i.status === "DONE" && i.vocabularyId && !(payloadOf(i) as { revisit?: boolean }).revisit)
+      .map((i) => i.vocabularyId!),
+    extraPractice: Object.keys(config.extra ?? {}),
     finished: !current,
     summary: session.summary ?? null,
   };
@@ -662,7 +724,9 @@ export type ItemAction =
       responseMs?: number;
       aiFeedback?: unknown;
     }
-  | { action: "finish-block" };
+  | { action: "finish-block" }
+  /** "Add to practice" from the learning screen: append one extra exercise for this word to the session. */
+  | { action: "extra" };
 
 async function markItem(tx: Tx, itemId: string, status: "DONE" | "SKIPPED", result?: unknown) {
   await tx.learningSessionItem.update({
@@ -704,6 +768,41 @@ export async function performItemAction(
       if (!p.revisit) await introduceVocabulary(p.vocabularyId);
       await withWriteLock(() => prisma.$transaction((tx) => markItem(tx, itemId, "DONE")));
       return { done: true };
+    }
+
+    case "extra": {
+      const vocabularyId = item.vocabularyId;
+      if (!vocabularyId) throw new AppError("BAD_ACTION", "This item has no word to practise.", 400);
+      await withWriteLock(() =>
+        prisma.$transaction(async (tx) => {
+          const session = await tx.learningSession.findUniqueOrThrow({ where: { id: sessionId } });
+          const config = session.config as unknown as SessionConfig;
+          if (config.extra?.[vocabularyId]) return; // idempotent: one extra exercise per word
+          const [target] = await loadTargets([vocabularyId]);
+          if (!target) return;
+          const pool = await loadDistractorPool();
+          const order: ExerciseType[] = ["FILL_BLANK", "COLLOCATION", "RECALL_WORD", "CONTEXT_SELECTION", "MCQ_WORD"];
+          const ex = generateFirstAvailable(order, target, { pool, seed: `extra:${sessionId}:${vocabularyId}` });
+          if (!ex) return;
+          const last = await tx.learningSessionItem.findFirst({ where: { sessionId }, orderBy: { order: "desc" } });
+          const created = await tx.learningSessionItem.create({
+            data: {
+              sessionId,
+              order: (last?.order ?? 0) + 1,
+              step: "MISTAKES",
+              kind: "EXERCISE",
+              vocabularyId,
+              exerciseType: ex.public.type,
+              payload: { kind: "EXERCISE", exercise: ex } as unknown as Prisma.InputJsonValue,
+            },
+          });
+          await tx.learningSession.update({
+            where: { id: sessionId },
+            data: { config: { ...config, extra: { ...config.extra, [vocabularyId]: created.id } } as unknown as Prisma.InputJsonValue },
+          });
+        }),
+      );
+      return { done: false };
     }
 
     case "known": {
@@ -1050,7 +1149,8 @@ export async function buildSessionSummary(sessionId: string, now = new Date()) {
         key: {
           in: [
             ...logs.map((l) => `review:${l.id}`),
-            ...attempts.map((a) => `attempt:${a.clientRequestId.split(":")[0]}`),
+            // Multi-target attempts store `<requestId>:<n>`; the XP event is keyed by the request id itself.
+            ...attempts.map((a) => `attempt:${a.clientRequestId.replace(/:\d+$/, "")}`),
             ...introducedIds.map((id) => `new-word:${id}`),
           ],
         },

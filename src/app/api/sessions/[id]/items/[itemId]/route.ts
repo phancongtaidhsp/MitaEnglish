@@ -8,6 +8,7 @@ const schema = z.discriminatedUnion("action", [
   z.object({ action: z.literal("known") }),
   z.object({ action: z.literal("skip") }),
   z.object({ action: z.literal("finish-block") }),
+  z.object({ action: z.literal("extra") }),
   z.object({
     action: z.literal("review"),
     rating: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4)]),

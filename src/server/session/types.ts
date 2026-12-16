@@ -30,4 +30,6 @@ export interface SessionConfig {
   plannedReviews: number;
   /** Retry counts per vocabulary in the mistakes step. */
   retries?: Record<string, number>;
+  /** Words the learner asked to practise more ("Add to practice"): vocabularyId → appended item id. */
+  extra?: Record<string, string>;
 }

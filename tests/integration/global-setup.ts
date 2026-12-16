@@ -2,8 +2,11 @@ import { execSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 
-/** Isolated integration database: never touches data/vocabflow.db. */
-export const TEST_DB = path.resolve(__dirname, "../.data/integration.db");
+/**
+ * Isolated integration database: never touches data/vocabflow.db.
+ * INTEGRATION_DB_NAME lets parallel runs (e.g. several worktrees or agents) use separate files.
+ */
+export const TEST_DB = path.resolve(__dirname, "../.data", process.env.INTEGRATION_DB_NAME ?? "integration.db");
 
 export default function setup() {
   fs.mkdirSync(path.dirname(TEST_DB), { recursive: true });

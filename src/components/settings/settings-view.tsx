@@ -150,10 +150,10 @@ function ProfileForm({ profile }: { profile: LearnerProfile }) {
     defaultValues: profile,
     resolver: zodResolver(profileSchema) as unknown as Resolver<LearnerProfile>,
   });
-  const { register, handleSubmit, formState, setValue, watch } = form;
+  const { register, handleSubmit, formState, setValue, getValues } = form;
   const list = (k: "technicalInterests" | "personalInterests" | "preferredTopics") => (
     <Textarea
-      defaultValue={watch(k).join(", ")}
+      defaultValue={getValues(k).join(", ")}
       rows={2}
       onBlur={(e) =>
         setValue(

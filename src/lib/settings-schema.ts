@@ -28,6 +28,22 @@ export const classificationRulesSchema = z.object({
   leechThreshold: z.number().int().min(3).max(30).default(8),
 });
 
+/** One step of a learner-defined learning path: a topic (by name) or a whole roadmap category. */
+export const learningPathStepSchema = z.object({
+  type: z.enum(["topic", "category"]),
+  value: z.string().trim().min(1).max(80),
+});
+
+/** Learner-defined ordered learning path (§19). Stored in the settings JSON. */
+export const learningPathSchema = z.object({
+  id: z
+    .string()
+    .trim()
+    .regex(/^[a-z0-9-]{1,40}$/),
+  name: z.string().trim().min(1).max(60),
+  steps: z.array(learningPathStepSchema).max(40),
+});
+
 export const appSettingsSchema = z.object({
   // Learning goals
   dailyNewTarget: z.number().int().min(0).max(50).default(10),
@@ -77,10 +93,15 @@ export const appSettingsSchema = z.object({
   aiMaxOutputTokens: z.number().int().min(256).max(32000).default(4000),
   aiTimeoutSeconds: z.number().int().min(5).max(300).default(90),
   classification: classificationRulesSchema.default(classificationRulesSchema.parse({})),
+  // Custom learning paths (roadmap)
+  learningPaths: z.array(learningPathSchema).max(20).default([]),
+  activePathId: z.string().nullable().default(null),
 });
 
 export type AppSettings = z.infer<typeof appSettingsSchema>;
 export type ClassificationRules = z.infer<typeof classificationRulesSchema>;
+export type LearningPath = z.infer<typeof learningPathSchema>;
+export type LearningPathStep = z.infer<typeof learningPathStepSchema>;
 
 export const DEFAULT_SETTINGS: AppSettings = appSettingsSchema.parse({});
 

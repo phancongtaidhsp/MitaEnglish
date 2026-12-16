@@ -179,6 +179,8 @@ export async function revokeXp(tx: Tx, key: string) {
 
 export async function unlockAchievement(tx: Tx, key: string, now = new Date()): Promise<boolean> {
   if (!ACHIEVEMENTS.some((a) => a.key === key)) return false;
+  // Gamification off: no XP and no achievements. Count-based achievements unlock once it is back on.
+  if (!(await getSettings()).gamification) return false;
   const existing = await tx.userAchievement.findUnique({ where: { achievementKey: key } });
   if (existing) return false;
   await tx.achievement.upsert({

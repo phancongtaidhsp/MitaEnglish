@@ -1,5 +1,6 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import {
   ArrowUpRight,
   BookMarked,
@@ -70,7 +71,11 @@ function SectionTitle({
   );
 }
 
-async function quickAdd(headword: string, extra: { meaningVi?: string; example?: string; exampleVi?: string; queue: boolean }) {
+async function quickAdd(
+  headword: string,
+  extra: { meaningVi?: string; example?: string; exampleVi?: string; queue: boolean },
+  navigate: (href: string) => void,
+) {
   try {
     const r = await api<{ id: string; status: string; existed: boolean }>("/api/vocabulary/quick-add", {
       method: "POST",
@@ -89,7 +94,7 @@ async function quickAdd(headword: string, extra: { meaningVi?: string; example?:
           !r.existed && r.status !== "READY"
             ? "Saved as an incomplete entry. Complete it (manually or with AI) before it can be learned."
             : undefined,
-        action: { label: "Open", onClick: () => (window.location.href = `/library/${r.id}`) },
+        action: { label: "Open", onClick: () => navigate(`/library/${r.id}`) },
       },
     );
   } catch (e) {
@@ -98,6 +103,7 @@ async function quickAdd(headword: string, extra: { meaningVi?: string; example?:
 }
 
 function SynonymChip({ syn, view }: { syn: Sense["synonyms"][number]; view: VocabularyView }) {
+  const router = useRouter();
   const link = view.links[normalizedKey(syn.word)];
   const [busy, setBusy] = useState(false);
   return (
@@ -140,7 +146,7 @@ function SynonymChip({ syn, view }: { syn: Sense["synonyms"][number]; view: Voca
               disabled={busy}
               onClick={async () => {
                 setBusy(true);
-                await quickAdd(syn.word, { meaningVi: syn.meaningVi, example: syn.example, queue: false });
+                await quickAdd(syn.word, { meaningVi: syn.meaningVi, example: syn.example, queue: false }, router.push);
                 setBusy(false);
               }}
             >
@@ -153,7 +159,7 @@ function SynonymChip({ syn, view }: { syn: Sense["synonyms"][number]; view: Voca
             disabled={busy}
             onClick={async () => {
               setBusy(true);
-              await quickAdd(syn.word, { meaningVi: syn.meaningVi, example: syn.example, queue: true });
+              await quickAdd(syn.word, { meaningVi: syn.meaningVi, example: syn.example, queue: true }, router.push);
               setBusy(false);
             }}
           >
@@ -220,6 +226,7 @@ function GrammarDetails({ sense }: { sense: Sense }) {
 }
 
 function SenseContent({ sense, view, defaultShowVi }: { sense: Sense; view: VocabularyView; defaultShowVi: boolean }) {
+  const router = useRouter();
   const doc = view.doc;
   const [busyPhrase, setBusyPhrase] = useState<string | null>(null);
   return (
@@ -296,7 +303,11 @@ function SenseContent({ sense, view, defaultShowVi }: { sense: Sense; view: Voca
                       disabled={busyPhrase === c.phrase}
                       onClick={async () => {
                         setBusyPhrase(c.phrase);
-                        await quickAdd(c.phrase, { meaningVi: c.meaningVi, example: c.example, exampleVi: c.exampleVi, queue: true });
+                        await quickAdd(
+                          c.phrase,
+                          { meaningVi: c.meaningVi, example: c.example, exampleVi: c.exampleVi, queue: true },
+                          router.push,
+                        );
                         setBusyPhrase(null);
                       }}
                     >

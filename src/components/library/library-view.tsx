@@ -6,11 +6,14 @@ import {
   ChevronLeft,
   ChevronRight,
   Download,
+  FolderMinus,
+  FolderOpen,
   Heart,
   LayoutGrid,
   List,
   ListPlus,
   Loader2,
+  Pencil,
   Search,
   SlidersHorizontal,
   Sparkles,
@@ -36,6 +39,7 @@ import {
 } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
@@ -69,7 +73,7 @@ interface ListData {
 interface Facets {
   topics: { name: string; categoryKey: string | null }[];
   tags: string[];
-  collections: { name: string; count: number }[];
+  collections: { id: string; name: string; description: string | null; count: number }[];
   statusCounts: Record<string, number>;
 }
 
@@ -84,6 +88,7 @@ const SORTS: { value: string; label: string }[] = [
   { value: "accuracy:asc", label: "Lowest accuracy" },
   { value: "lastReview:desc", label: "Last reviewed" },
   { value: "completeness:asc", label: "Least complete" },
+  { value: "introduced:desc", label: "Recently introduced" },
 ];
 
 function useQueryState() {
@@ -368,7 +373,44 @@ function FiltersSheet({ facets }: { facets: Facets }) {
   );
 }
 
-function BulkBar({ ids, onDone, facets }: { ids: string[]; onDone: () => void; facets: Facets }) {
+function BulkSelect({
+  label,
+  disabled,
+  options,
+  onPick,
+}: {
+  label: string;
+  disabled: boolean;
+  options: { value: string; label: string }[];
+  onPick: (value: string) => void;
+}) {
+  return (
+    <Select value="" onValueChange={onPick} disabled={disabled}>
+      <SelectTrigger size="sm" className="h-7 w-auto min-w-28 text-[13px]" aria-label={label}>
+        <SelectValue placeholder={label} />
+      </SelectTrigger>
+      <SelectContent>
+        {options.map((o) => (
+          <SelectItem key={o.value} value={o.value}>
+            {o.label}
+          </SelectItem>
+        ))}
+      </SelectContent>
+    </Select>
+  );
+}
+
+function BulkBar({
+  ids,
+  onDone,
+  facets,
+  activeCollection,
+}: {
+  ids: string[];
+  onDone: () => void;
+  facets: Facets;
+  activeCollection: Facets["collections"][number] | null;
+}) {
   const prefs = usePreferences();
   const router = useRouter();
   const [busy, setBusy] = useState<string | null>(null);
@@ -376,10 +418,10 @@ function BulkBar({ ids, onDone, facets }: { ids: string[]; onDone: () => void; f
   const [tag, setTag] = useState("");
   const [enrich, setEnrich] = useState<{ done: number; total: number } | null>(null);
 
-  const run = async (label: string, body: Record<string, unknown>) => {
+  const run = async (label: string, body: Record<string, unknown>, url = "/api/vocabulary/bulk", method = "POST") => {
     setBusy(label);
     try {
-      await api("/api/vocabulary/bulk", { method: "POST", body: { ids, ...body } });
+      await api(url, { method, body: url === "/api/vocabulary/bulk" ? { ids, ...body } : body });
       toast.success(`${label}: ${ids.length} entr${ids.length === 1 ? "y" : "ies"}`);
       onDone();
       router.refresh();
@@ -393,18 +435,20 @@ function BulkBar({ ids, onDone, facets }: { ids: string[]; onDone: () => void; f
   const bulkEnrich = async () => {
     setEnrich({ done: 0, total: ids.length });
     let ok = 0;
+    let unchanged = 0;
     for (const [i, id] of ids.entries()) {
       try {
-        await api(`/api/vocabulary/${id}/enrich`, { method: "POST", body: { autoSave: true } });
-        ok++;
+        const r = await api<{ skipped?: boolean }>(`/api/vocabulary/${id}/enrich`, { method: "POST", body: { autoSave: true } });
+        if (r.skipped) unchanged++;
+        else ok++;
       } catch (e) {
         toast.error(errorMessage(e));
         if (/budget/i.test(errorMessage(e))) break;
       }
       setEnrich({ done: i + 1, total: ids.length });
     }
-    toast.success(`AI completed ${ok} of ${ids.length} entries`, {
-      description: "Manually edited sections were preserved. AI content is marked unverified.",
+    toast.success(`AI filled missing information in ${ok} of ${ids.length} entries`, {
+      description: `${unchanged ? `${unchanged} had nothing to fill. ` : ""}Existing content and your edits were kept. AI content is marked unverified.`,
     });
     setEnrich(null);
     onDone();
@@ -429,6 +473,40 @@ function BulkBar({ ids, onDone, facets }: { ids: string[]; onDone: () => void; f
       <Button size="sm" variant="outline" disabled={!!busy} onClick={() => run("Favorited", { action: "update", favorite: true })}>
         <Star /> Favorite
       </Button>
+      <BulkSelect
+        label="Set CEFR"
+        disabled={!!busy}
+        options={[...CEFR_LEVELS.map((l) => ({ value: l, label: `CEFR ${l}` })), { value: "__none", label: "Clear CEFR" }]}
+        onPick={(v) => run(v === "__none" ? "CEFR cleared" : `CEFR set to ${v}`, { action: "update", cefr: v === "__none" ? null : v })}
+      />
+      <BulkSelect
+        label="Set category"
+        disabled={!!busy}
+        options={[
+          ...ROADMAP_CATEGORIES.map((c) => ({ value: c, label: ROADMAP_CATEGORY_DEFAULTS[c].name })),
+          { value: "__none", label: "No category" },
+        ]}
+        onPick={(v) =>
+          run(
+            v === "__none"
+              ? "Category cleared"
+              : `Category set to ${ROADMAP_CATEGORY_DEFAULTS[v as (typeof ROADMAP_CATEGORIES)[number]].name}`,
+            {
+              action: "update",
+              category: v === "__none" ? null : v,
+            },
+          )
+        }
+      />
+      <BulkSelect
+        label="Set priority"
+        disabled={!!busy}
+        options={[5, 4, 3, 2, 1].map((n) => ({
+          value: String(n),
+          label: `Priority ${n}${n === 5 ? " (essential)" : n === 1 ? " (low)" : ""}`,
+        }))}
+        onPick={(v) => run(`Priority set to ${v}`, { action: "update", priority: Number(v) })}
+      />
       <div className="flex items-center gap-1">
         <Input
           value={tag}
@@ -459,6 +537,23 @@ function BulkBar({ ids, onDone, facets }: { ids: string[]; onDone: () => void; f
           Collection
         </Button>
       </div>
+      {activeCollection && (
+        <Button
+          size="sm"
+          variant="outline"
+          disabled={!!busy}
+          onClick={() =>
+            run(
+              `Removed from "${activeCollection.name}"`,
+              { vocabularyIds: ids },
+              `/api/collections/${activeCollection.id}/items`,
+              "DELETE",
+            )
+          }
+        >
+          <FolderMinus /> Remove from collection
+        </Button>
+      )}
       <Button size="sm" variant="outline" asChild>
         <a href={`/api/export?format=json&ids=${ids.join(",")}`}>
           <Download /> Export
@@ -504,6 +599,120 @@ function BulkBar({ ids, onDone, facets }: { ids: string[]; onDone: () => void; f
   );
 }
 
+function CollectionBar({ collection, onCleared }: { collection: Facets["collections"][number]; onCleared: () => void }) {
+  const router = useRouter();
+  const q = useQueryState();
+  const [renameOpen, setRenameOpen] = useState(false);
+  const [confirmDelete, setConfirmDelete] = useState(false);
+  const [name, setName] = useState(collection.name);
+  const [description, setDescription] = useState(collection.description ?? "");
+  const [busy, setBusy] = useState(false);
+
+  const rename = async () => {
+    setBusy(true);
+    try {
+      await api(`/api/collections/${collection.id}`, {
+        method: "PATCH",
+        body: { name: name.trim(), description: description.trim() || null },
+      });
+      toast.success("Collection updated");
+      setRenameOpen(false);
+      if (name.trim() !== collection.name) q.set({ collection: name.trim() });
+      router.refresh();
+    } catch (e) {
+      toast.error(errorMessage(e));
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const remove = async () => {
+    setBusy(true);
+    try {
+      await api(`/api/collections/${collection.id}`, { method: "DELETE" });
+      toast.success(`Collection "${collection.name}" deleted`, { description: "Its vocabulary entries are still in your library." });
+      onCleared();
+      q.set({ collection: null });
+      router.refresh();
+    } catch (e) {
+      toast.error(errorMessage(e));
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <div className="bg-muted/50 mb-3 flex flex-wrap items-center gap-2 rounded-xl border px-3 py-2">
+      <FolderOpen className="text-muted-foreground size-4" />
+      <div className="min-w-0 flex-1">
+        <div className="text-[13.5px] font-medium">
+          Collection: {collection.name}{" "}
+          <span className="text-muted-foreground font-normal">
+            · {collection.count} entr{collection.count === 1 ? "y" : "ies"}
+          </span>
+        </div>
+        {collection.description && <div className="text-muted-foreground truncate text-[12.5px]">{collection.description}</div>}
+      </div>
+      <Button
+        size="sm"
+        variant="outline"
+        onClick={() => (setName(collection.name), setDescription(collection.description ?? ""), setRenameOpen(true))}
+      >
+        <Pencil /> Rename
+      </Button>
+      <Button size="sm" variant="outline" className="text-destructive" onClick={() => setConfirmDelete(true)}>
+        <Trash2 /> Delete collection
+      </Button>
+      <Button size="sm" variant="ghost" onClick={() => q.set({ collection: null })}>
+        <X /> Show all
+      </Button>
+      <Dialog open={renameOpen} onOpenChange={setRenameOpen}>
+        <DialogContent className="sm:max-w-md">
+          <DialogHeader>
+            <DialogTitle>Edit collection</DialogTitle>
+            <DialogDescription>Rename the collection or change its description.</DialogDescription>
+          </DialogHeader>
+          <div className="space-y-3">
+            <div className="space-y-1.5">
+              <Label htmlFor="collection-name">Name</Label>
+              <Input id="collection-name" value={name} maxLength={60} onChange={(e) => setName(e.target.value)} />
+            </div>
+            <div className="space-y-1.5">
+              <Label htmlFor="collection-description">Description (optional)</Label>
+              <Input id="collection-description" value={description} maxLength={300} onChange={(e) => setDescription(e.target.value)} />
+            </div>
+          </div>
+          <DialogFooter>
+            <Button variant="ghost" onClick={() => setRenameOpen(false)}>
+              Cancel
+            </Button>
+            <Button onClick={rename} disabled={busy || !name.trim()}>
+              {busy ? <Loader2 className="animate-spin" /> : null} Save
+            </Button>
+          </DialogFooter>
+        </DialogContent>
+      </Dialog>
+      <AlertDialog open={confirmDelete} onOpenChange={setConfirmDelete}>
+        <AlertDialogContent>
+          <AlertDialogHeader>
+            <AlertDialogTitle>Delete the collection “{collection.name}”?</AlertDialogTitle>
+            <AlertDialogDescription>
+              The collection is removed. Its {collection.count} vocabulary entr{collection.count === 1 ? "y stays" : "ies stay"} in your
+              library with all learning history.
+            </AlertDialogDescription>
+          </AlertDialogHeader>
+          <AlertDialogFooter>
+            <AlertDialogCancel>Cancel</AlertDialogCancel>
+            <AlertDialogAction className="bg-destructive hover:bg-destructive/90 text-white" onClick={remove} disabled={busy}>
+              Delete collection
+            </AlertDialogAction>
+          </AlertDialogFooter>
+        </AlertDialogContent>
+      </AlertDialog>
+    </div>
+  );
+}
+
 export function LibraryView({ list, facets, view }: { list: ListData; facets: Facets; view: "list" | "grid" }) {
   const prefs = usePreferences();
   const q = useQueryState();
@@ -528,6 +737,7 @@ export function LibraryView({ list, facets, view }: { list: ListData; facets: Fa
       return n;
     });
   const ids = useMemo(() => [...selected], [selected]);
+  const activeCollection = facets.collections.find((c) => c.name === q.params.get("collection")) ?? null;
 
   return (
     <div>
@@ -590,7 +800,18 @@ export function LibraryView({ list, facets, view }: { list: ListData; facets: Fa
         </div>
       </div>
 
-      {ids.length > 0 && <BulkBar ids={ids} facets={facets} onDone={() => setSelected(new Set())} />}
+      {activeCollection && (
+        <CollectionBar key={activeCollection.id} collection={activeCollection} onCleared={() => setSelected(new Set())} />
+      )}
+      {q.params.get("collection") && !activeCollection && (
+        <div className="bg-muted/50 text-muted-foreground mb-3 flex items-center gap-2 rounded-xl border px-3 py-2 text-[13px]">
+          The collection “{q.params.get("collection")}” no longer exists.
+          <Button size="sm" variant="ghost" onClick={() => q.set({ collection: null })}>
+            <X /> Show all
+          </Button>
+        </div>
+      )}
+      {ids.length > 0 && <BulkBar ids={ids} facets={facets} activeCollection={activeCollection} onDone={() => setSelected(new Set())} />}
 
       <div className={cn("transition-opacity", q.pending && "opacity-60")}>
         {list.items.length === 0 ? (

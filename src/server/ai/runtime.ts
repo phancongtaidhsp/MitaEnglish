@@ -45,7 +45,19 @@ export async function spentUsd(now = new Date()) {
 /** Throws AI_BUDGET_EXCEEDED when the worst-case cost of the next request would exceed a limit. */
 export async function assertWithinBudget(config: AiConfig, estimatedInputTokens: number, maxOutputTokens: number) {
   const worst = estimateCostUsd({ inputTokens: estimatedInputTokens, outputTokens: maxOutputTokens }, config);
-  if (worst === null) return; // pricing unknown: cannot enforce dollar budgets (shown as a warning in Settings)
+  if (worst === null) {
+    // Without token prices spend cannot be measured. A configured budget must not be silently ignored:
+    // fail closed for real providers (the mock provider never costs money).
+    const budgetSet = config.dailyBudgetUsd !== null || config.monthlyBudgetUsd !== null;
+    if (budgetSet && config.provider !== "mock") {
+      // Same code as an exhausted budget, so callers (e.g. import batches) pause the same way.
+      throw new AIError(
+        "AI_BUDGET_EXCEEDED",
+        "An AI budget is set, but token prices are unknown, so spending cannot be checked. Enter your model's prices in Settings → AI (or clear the budget) to use AI.",
+      );
+    }
+    return;
+  }
   const spent = await spentUsd();
   if (config.dailyBudgetUsd !== null && spent.today + worst > config.dailyBudgetUsd) {
     throw new AIError("AI_BUDGET_EXCEEDED", `Daily AI budget reached ($${spent.today.toFixed(2)} of $${config.dailyBudgetUsd}).`);

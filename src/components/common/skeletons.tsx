@@ -21,3 +21,17 @@ export function PageSkeleton({ tiles = 4, blocks = 2 }: { tiles?: number; blocks
     </PageContainer>
   );
 }
+
+/** Skeleton for the distraction-free session/review layout: a thin header and one card. */
+export function FocusSkeleton() {
+  return (
+    <div aria-busy="true" aria-label="Loading" className="mx-auto w-full max-w-3xl px-4 pt-4">
+      <div className="flex items-center gap-3 border-b pb-3">
+        <Skeleton className="size-8 rounded-lg" />
+        <Skeleton className="h-2 flex-1 rounded-full" />
+        <Skeleton className="size-8 rounded-lg" />
+      </div>
+      <Skeleton className="mx-auto mt-10 h-80 max-w-2xl rounded-3xl" />
+    </div>
+  );
+}

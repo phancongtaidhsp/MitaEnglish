@@ -4,7 +4,7 @@ import { DEFAULT_PROFILE } from "@/lib/settings-schema";
 import { CONTENT_SECTIONS, ROADMAP_CATEGORIES, ROADMAP_CATEGORY_DEFAULTS } from "@/lib/vocabulary/constants";
 import { normalizedKey } from "@/lib/vocabulary/schema";
 import type { ProvenanceMap } from "@/lib/vocabulary/sections";
-import { saveVocabularyTx } from "@/server/vocabulary/repository";
+import { revalidateAllContent, saveVocabularyTx } from "@/server/vocabulary/repository";
 import { loadLinguisticReview, loadSeedEntries, type SeedEntryResult } from "./load-seed";
 
 export interface SeedSummary {
@@ -13,6 +13,8 @@ export interface SeedSummary {
   unchanged: number;
   skippedEdited: number;
   invalid: { file: string; reason: string }[];
+  /** Existing entries whose completeness/status changed when revalidated against the current rules. */
+  revalidated: number;
 }
 
 function seedProvenance(): ProvenanceMap {
@@ -45,10 +47,12 @@ export async function seedReferenceData(db: PrismaClient) {
  * - New entries are created as SEED content.
  * - Existing seed entries are refreshed only if the learner has not edited them.
  * - Entries edited by the learner (manual provenance) or not from the seed are never touched.
+ * - A learner's HUMAN_VERIFIED mark is kept on entries whose content did not change.
+ * - Finally every entry is revalidated against the current completeness rules.
  */
 export async function seedVocabulary(db: PrismaClient, entries: SeedEntryResult[] = loadSeedEntries()): Promise<SeedSummary> {
   const review = loadLinguisticReview();
-  const summary: SeedSummary = { created: 0, updated: 0, unchanged: 0, skippedEdited: 0, invalid: [] };
+  const summary: SeedSummary = { created: 0, updated: 0, unchanged: 0, skippedEdited: 0, invalid: [], revalidated: 0 };
 
   for (const entry of entries) {
     if (!entry.doc || !entry.completeness?.ready) {
@@ -63,7 +67,7 @@ export async function seedVocabulary(db: PrismaClient, entries: SeedEntryResult[
     const verification = review[key]?.status ?? "UNREVIEWED";
     const existing = await db.vocabulary.findUnique({
       where: { normalizedKey: key },
-      select: { id: true, contentSource: true, fieldProvenance: true, updatedAt: true },
+      select: { id: true, contentSource: true, fieldProvenance: true, updatedAt: true, verification: true },
     });
 
     if (existing) {
@@ -84,7 +88,9 @@ export async function seedVocabulary(db: PrismaClient, entries: SeedEntryResult[
           const strip = (d: unknown) => JSON.stringify(d, (k, v) => (k === "id" ? undefined : v));
           if (current && strip(current) === strip(doc)) {
             summary.unchanged++;
-            await tx.vocabulary.update({ where: { id: existing.id }, data: { verification } });
+            // Never downgrade the learner's own verification of content that did not change.
+            const keep = existing.verification === "HUMAN_VERIFIED" ? "HUMAN_VERIFIED" : verification;
+            if (keep !== existing.verification) await tx.vocabulary.update({ where: { id: existing.id }, data: { verification: keep } });
             return;
           }
           // Keep sense ids (and therefore flashcards) aligned by position.
@@ -110,5 +116,7 @@ export async function seedVocabulary(db: PrismaClient, entries: SeedEntryResult[
       { timeout: 60_000 },
     );
   }
+  // Every existing record (seed or not) is revalidated so rule changes are reflected in its status.
+  summary.revalidated = (await revalidateAllContent(db)).changed;
   return summary;
 }

@@ -1,4 +1,4 @@
-import type { Prisma } from "@/generated/prisma/client";
+import type { Prisma, PrismaClient } from "@/generated/prisma/client";
 import { prisma, withWriteLock } from "@/server/db";
 import { AppError, conflict, notFound } from "@/server/errors";
 import { assessCompleteness, type CompletenessReport } from "@/lib/vocabulary/completeness";
@@ -143,9 +143,13 @@ export async function saveVocabularyTx(tx: Tx, input: SaveVocabularyInput): Prom
   }
 
   const before = existing ? rowToDocument(existing) : null;
+  const changed = changedSections(before, doc);
   const currentProvenance = (existing?.fieldProvenance ?? {}) as ProvenanceMap;
-  const provenance =
-    input.provenance ?? updateProvenance(currentProvenance, changedSections(before, doc), input.source, input.aiModel ?? null);
+  const provenance = input.provenance ?? updateProvenance(currentProvenance, changed, input.source, input.aiModel ?? null);
+  // Content changed by AI or an import is no longer what the learner verified.
+  const verification: VerificationStatus | undefined =
+    input.verification ??
+    (existing && (input.source === "AI" || input.source === "IMPORT") && changed.length > 0 ? "UNREVIEWED" : undefined);
 
   const keepAsDraft = input.keepAsDraft ?? existing?.keepAsDraft ?? false;
   const status = deriveContentStatus(report, { keepAsDraft, archived: existing?.contentStatus === "ARCHIVED" });
@@ -174,7 +178,7 @@ export async function saveVocabularyTx(tx: Tx, input: SaveVocabularyInput): Prom
     fieldProvenance: provenance as Prisma.InputJsonValue,
     ...(input.aiModel !== undefined ? { aiModel: input.aiModel } : {}),
     ...(input.promptVersion !== undefined ? { promptVersion: input.promptVersion } : {}),
-    ...(input.verification ? { verification: input.verification } : {}),
+    ...(verification ? { verification } : {}),
     ...(input.queue ? { queuedAt: new Date() } : {}),
   };
 
@@ -263,17 +267,53 @@ export async function setVerification(id: string, verification: VerificationStat
   return withWriteLock(() => prisma.vocabulary.update({ where: { id }, data: { verification }, select: { id: true } }));
 }
 
-/** Recompute status from the stored content (e.g. after restore or schema changes). */
+/**
+ * Recompute completeness and content status from the stored content (after bulk edits,
+ * restores or rule changes). The row is only written when something changed, so
+ * `updatedAt` stays meaningful.
+ */
 export async function recomputeStatus(id: string, tx: Tx = prisma as unknown as Tx) {
   const row = await tx.vocabulary.findUnique({ where: { id }, include: documentInclude });
   if (!row) throw notFound("Vocabulary");
   const report = assessCompleteness(rowToDocument(row));
   const status = deriveContentStatus(report, { keepAsDraft: row.keepAsDraft, archived: row.contentStatus === "ARCHIVED" });
-  await tx.vocabulary.update({
-    where: { id },
-    data: { contentStatus: status, completenessScore: report.score, missingFields: report.errors as unknown as Prisma.InputJsonValue },
-  });
-  return { status, report };
+  const changed =
+    status !== row.contentStatus ||
+    report.score !== row.completenessScore ||
+    JSON.stringify(report.errors) !== JSON.stringify(row.missingFields ?? []);
+  if (changed) {
+    await tx.vocabulary.update({
+      where: { id },
+      data: { contentStatus: status, completenessScore: report.score, missingFields: report.errors as unknown as Prisma.InputJsonValue },
+    });
+  }
+  return { status, report, changed, previousStatus: row.contentStatus as ContentStatus };
+}
+
+/**
+ * Revalidate every entry against the current completeness rules (e.g. after the
+ * rules or the seed change). Runs in small transactions; returns how many rows changed.
+ */
+export async function revalidateAllContent(db: PrismaClient = prisma): Promise<{ checked: number; changed: number; demoted: number }> {
+  const ids = (await db.vocabulary.findMany({ select: { id: true }, orderBy: { id: "asc" } })).map((r) => r.id);
+  let changed = 0;
+  let demoted = 0;
+  for (let i = 0; i < ids.length; i += 50) {
+    const chunk = ids.slice(i, i + 50);
+    await withWriteLock(() =>
+      db.$transaction(
+        async (tx) => {
+          for (const id of chunk) {
+            const r = await recomputeStatus(id, tx as Tx);
+            if (r.changed) changed++;
+            if (r.previousStatus === "READY" && r.status !== "READY") demoted++;
+          }
+        },
+        { timeout: 60_000 },
+      ),
+    );
+  }
+  return { checked: ids.length, changed, demoted };
 }
 
 export async function archiveVocabulary(ids: string[]) {
@@ -328,7 +368,19 @@ export async function bulkUpdateVocabulary(input: BulkUpdateInput) {
       if (input.priority !== undefined) data.priority = input.priority;
       if (input.favorite !== undefined) data.isFavorite = input.favorite;
       if (input.queue !== undefined) data.queuedAt = input.queue ? new Date() : null;
-      if (Object.keys(data).length) await tx.vocabulary.updateMany({ where: { id: { in: input.ids } }, data });
+      const contentChanged = input.category !== undefined || input.cefr !== undefined || input.priority !== undefined;
+      if (contentChanged) {
+        // A learner's bulk edit of basics is a manual edit (the seed must not overwrite it), and
+        // completeness/status must follow the new values (e.g. clearing CEFR cannot leave an entry READY).
+        const rows = await tx.vocabulary.findMany({ where: { id: { in: input.ids } }, select: { id: true, fieldProvenance: true } });
+        for (const row of rows) {
+          const provenance = updateProvenance((row.fieldProvenance ?? {}) as ProvenanceMap, ["basics"], "MANUAL");
+          await tx.vocabulary.update({ where: { id: row.id }, data: { ...data, fieldProvenance: provenance as Prisma.InputJsonValue } });
+          await recomputeStatus(row.id, tx);
+        }
+      } else if (Object.keys(data).length) {
+        await tx.vocabulary.updateMany({ where: { id: { in: input.ids } }, data });
+      }
       for (const name of input.addTags ?? []) {
         const tag = await tx.tag.upsert({ where: { name: name.toLowerCase() }, create: { name: name.toLowerCase() }, update: {} });
         for (const vocabularyId of input.ids) {

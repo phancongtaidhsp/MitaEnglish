@@ -429,6 +429,23 @@ export function LearningPanel({ view, learning }: { view: VocabularyView; learni
         <h2 className="text-[15px] font-semibold">Learning</h2>
         <LearningStatusBadge status={p?.learningStatus ?? "NEW"} weak={p?.isWeak} />
       </div>
+      <dl className="mt-3 grid grid-cols-2 gap-x-3 gap-y-2 text-[13px]">
+        {(
+          [
+            ["Introduced", learning.milestones.introducedAt],
+            ["Known", learning.milestones.knownAt],
+            ["Weak since", learning.milestones.weakSince],
+            ["Recovered", learning.milestones.recoveredAt],
+          ] as const
+        )
+          .filter(([k, v]) => v !== null || k === "Introduced")
+          .map(([k, v]) => (
+            <div key={k}>
+              <dt className="text-muted-foreground text-[11.5px]">{k}</dt>
+              <dd className="tabular font-medium">{v ? fmt(v) : "—"}</dd>
+            </div>
+          ))}
+      </dl>
       {!view.introducedAt ? (
         <p className="text-muted-foreground mt-2 text-[13px]">
           Not learned yet.{" "}
@@ -468,9 +485,37 @@ export function LearningPanel({ view, learning }: { view: VocabularyView; learni
       <Tabs defaultValue="cards" className="mt-4">
         <TabsList className="w-full">
           <TabsTrigger value="cards">Cards</TabsTrigger>
+          <TabsTrigger value="history">History</TabsTrigger>
           <TabsTrigger value="reviews">Reviews</TabsTrigger>
           <TabsTrigger value="mistakes">Practice</TabsTrigger>
         </TabsList>
+        <TabsContent value="history">
+          {learning.timeline.length === 0 ? (
+            <p className="text-muted-foreground py-3 text-center text-[12.5px]">No learning history yet.</p>
+          ) : (
+            <ol className="max-h-72 space-y-0 overflow-y-auto border-l pl-3 text-[12.5px]" aria-label="Learning timeline">
+              {learning.timeline.map((e, i) => (
+                <li key={`${e.kind}-${"id" in e ? e.id : e.label}-${i}`} className="relative py-1.5">
+                  <span
+                    aria-hidden
+                    className={cn(
+                      "absolute top-[11px] -left-[17px] size-2 rounded-full",
+                      e.tone === "good" ? "bg-success" : e.tone === "bad" ? "bg-status-weak" : "bg-muted-foreground/50",
+                    )}
+                  />
+                  <div className={cn(e.kind === "milestone" && "font-medium")}>
+                    {e.kind === "attempt"
+                      ? `Practice · ${EXERCISE_META[e.exerciseType as ExerciseType]?.label ?? e.exerciseType}${
+                          e.tone === "good" ? " ✓" : e.tone === "bad" ? " ✗" : ""
+                        }`
+                      : e.label}
+                  </div>
+                  <div className="text-muted-foreground tabular text-[11.5px]">{formatDateTime(e.at, prefs.timezone)}</div>
+                </li>
+              ))}
+            </ol>
+          )}
+        </TabsContent>
         <TabsContent value="cards" className="space-y-2">
           {learning.cards.length === 0 && <p className="text-muted-foreground py-3 text-center text-[12.5px]">No cards yet.</p>}
           {learning.cards.map((c) => (
@@ -521,15 +566,20 @@ export function LearningPanel({ view, learning }: { view: VocabularyView; learni
             <ul className="max-h-72 space-y-1.5 overflow-y-auto text-[12.5px]">
               {learning.attempts.map((a) => (
                 <li key={a.id} className="border-b pb-1.5 last:border-0">
-                  <div className="flex justify-between">
-                    <span>{EXERCISE_META[a.type as ExerciseType]?.label ?? a.type}</span>
+                  <div className="flex justify-between gap-2">
+                    <span>
+                      {EXERCISE_META[a.type as ExerciseType]?.label ?? a.type}
+                      <span className="text-muted-foreground tabular ml-1.5 text-[11.5px]">
+                        {formatDateTime(a.createdAt, prefs.timezone)}
+                      </span>
+                    </span>
                     <span className={a.isCorrect ? "text-success" : a.isCorrect === false ? "text-status-weak" : "text-muted-foreground"}>
                       {a.isCorrect ? "✓" : a.isCorrect === false ? "✗" : "–"}
                     </span>
                   </div>
                   {a.isCorrect === false && (
                     <div className="text-muted-foreground">
-                      You: “{a.userAnswer}” · expected: “{a.expectedAnswer}”
+                      You: “{a.userAnswer ?? "—"}” · expected: “{a.expectedAnswer ?? "—"}”
                     </div>
                   )}
                 </li>

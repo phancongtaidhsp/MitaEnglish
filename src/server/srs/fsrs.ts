@@ -1,4 +1,15 @@
-import { fsrs, generatorParameters, Rating, State, type Card as FsrsCard, type FSRS, type Grade, type RecordLogItem } from "ts-fsrs";
+import {
+  fsrs,
+  generatorParameters,
+  Rating,
+  State,
+  StrategyMode,
+  type AbstractScheduler,
+  type Card as FsrsCard,
+  type FSRS,
+  type Grade,
+  type RecordLogItem,
+} from "ts-fsrs";
 import { formatInterval } from "@/lib/time";
 
 /**
@@ -45,8 +56,19 @@ export interface StoredSchedule {
   lastReview: Date | null;
 }
 
+/**
+ * Fuzz seed that depends on the card's stored state only, not on the exact review time.
+ * ts-fsrs' default seed uses the review timestamp, so the interval shown on a rating button
+ * (computed when the card loads) could differ from the one applied at submit time.
+ */
+function stableFuzzSeed(this: AbstractScheduler): string {
+  // `last` is the card as stored (`current.last_review` has already been set to the review time).
+  const c = this.last;
+  return `${c.last_review ? new Date(c.last_review).getTime() : 0}_${c.reps}_${c.difficulty * c.stability}`;
+}
+
 export function createScheduler(options: SchedulerOptions): FSRS {
-  return fsrs(
+  const scheduler = fsrs(
     generatorParameters({
       request_retention: options.desiredRetention,
       maximum_interval: options.maximumIntervalDays,
@@ -56,6 +78,7 @@ export function createScheduler(options: SchedulerOptions): FSRS {
       relearning_steps: ["10m"],
     }),
   );
+  return scheduler.useStrategy(StrategyMode.SEED, stableFuzzSeed);
 }
 
 export function toFsrsCard(s: StoredSchedule): FsrsCard {

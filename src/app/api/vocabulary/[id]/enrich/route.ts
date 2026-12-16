@@ -8,7 +8,7 @@ const previewSchema = z.object({
   sections: z.array(z.enum(CONTENT_SECTIONS)).optional(),
   overwrite: z.array(z.enum(CONTENT_SECTIONS)).optional(),
   regenerate: z.boolean().optional(),
-  /** Bulk mode: generate and save immediately (empty sections only; manual edits preserved). */
+  /** Bulk mode: generate and save immediately. Fill-only: existing content and manual edits are never replaced. */
   autoSave: z.boolean().optional(),
 });
 

@@ -3,6 +3,8 @@ import { XP_RULES } from "@/lib/gamification";
 import { dayKey } from "@/lib/time";
 import type { ExerciseFeedback, GeneratedExercise } from "@/lib/practice/types";
 import { normalizedKey } from "@/lib/vocabulary/schema";
+import { prisma, withWriteLock } from "@/server/db";
+import { AppError, notFound } from "@/server/errors";
 import { awardXp, bumpDailyProgress, checkAchievements, recomputeVocabularyProgress } from "@/server/progress/service";
 import type { GradedAnswer } from "./grade";
 
@@ -47,11 +49,13 @@ export async function recordAttempt(tx: Tx, input: RecordAttemptInput): Promise<
       ? [{ vocabularyId: pub.vocabularyId, correct: fb.correct ?? false }]
       : [];
 
+  // Choice exercises submit an option index; store the chosen option's text so mistake history is readable.
+  const answerText = choiceAnswerText(pub.data.options, input.answerText);
+
   // Confusion tracking: a wrong choice that is itself a library entry.
   let confusedWithId: string | null = null;
-  if (fb.correct === false && input.answerText && ["MCQ_WORD", "MCQ_DEFINITION", "READING", "SYNONYM_CHOICE"].includes(pub.type)) {
-    const options = (pub.data.options as string[] | undefined) ?? [];
-    const chosen = options[Number(input.answerText)] ?? input.answerText;
+  if (fb.correct === false && answerText && ["MCQ_WORD", "MCQ_DEFINITION", "READING", "SYNONYM_CHOICE"].includes(pub.type)) {
+    const chosen = answerText;
     const match = await tx.vocabulary.findUnique({ where: { normalizedKey: normalizedKey(chosen) }, select: { id: true } });
     if (match && match.id !== pub.vocabularyId) confusedWithId = match.id;
   }
@@ -70,7 +74,7 @@ export async function recordAttempt(tx: Tx, input: RecordAttemptInput): Promise<
         sessionId: input.sessionId ?? null,
         sessionItemId: input.sessionItemId ?? null,
         prompt: pub as unknown as Prisma.InputJsonValue,
-        userAnswer: input.answerText,
+        userAnswer: answerText,
         expectedAnswer: fb.expected || null,
         isCorrect: correct,
         score: fb.score,
@@ -99,4 +103,72 @@ export async function recordAttempt(tx: Tx, input: RecordAttemptInput): Promise<
   for (const t of targets) await recomputeVocabularyProgress(tx, t.vocabularyId, now);
   await checkAchievements(tx, now);
   return { duplicate: false, xp };
+}
+
+/** Map a submitted option index ("2" or 2) to the option text; other answers pass through unchanged. */
+export function choiceAnswerText(options: unknown, answer: string | null): string | null {
+  if (answer === null || !Array.isArray(options) || !/^\d+$/.test(answer.trim())) return answer;
+  const chosen: unknown = options[Number(answer.trim())];
+  if (typeof chosen === "string") return chosen;
+  if (chosen && typeof chosen === "object" && "text" in chosen && typeof chosen.text === "string") return chosen.text;
+  return answer;
+}
+
+/**
+ * Record one answer to an AI reading-comprehension question. Graded on the server from the stored
+ * passage (the client only sends the chosen option), saved to exercise history and statistics, and
+ * idempotent per clientRequestId. The passage is not tied to a single word, so no word progress changes.
+ */
+export async function recordReadingAnswer(input: {
+  exerciseId: string;
+  questionIndex: number;
+  chosenIndex: number;
+  clientRequestId: string;
+  responseMs?: number | null;
+  timezone: string;
+  now?: Date;
+}) {
+  const exercise = await prisma.exercise.findUnique({ where: { id: input.exerciseId } });
+  if (!exercise || exercise.type !== "AI_READING") throw notFound("Reading passage");
+  const payload = exercise.payload as { questions?: { question: string; options: string[]; correctIndex: number }[] };
+  const q = payload.questions?.[input.questionIndex];
+  if (!q || input.chosenIndex < 0 || input.chosenIndex >= q.options.length)
+    throw new AppError("BAD_ANSWER", "Unknown question or option.", 400);
+  const correct = input.chosenIndex === q.correctIndex;
+  const now = input.now ?? new Date();
+  const key = dayKey(now, input.timezone);
+  return withWriteLock(() =>
+    prisma.$transaction(async (tx) => {
+      const existing = await tx.exerciseAttempt.findUnique({ where: { clientRequestId: input.clientRequestId } });
+      if (existing) return { correct: existing.isCorrect === true, duplicate: true, xp: 0 };
+      await tx.exerciseAttempt.create({
+        data: {
+          exerciseType: "READING",
+          exerciseId: exercise.id,
+          vocabularyId: null,
+          skill: "RECOGNITION",
+          context: "PRACTICE",
+          prompt: { question: q.question, options: q.options, source: "AI_READING" } as Prisma.InputJsonValue,
+          userAnswer: q.options[input.chosenIndex] ?? null,
+          expectedAnswer: q.options[q.correctIndex] ?? null,
+          isCorrect: correct,
+          score: correct ? 100 : 0,
+          gradingMethod: correct ? "EXACT" : "INCORRECT",
+          responseMs: input.responseMs ?? null,
+          clientRequestId: input.clientRequestId,
+          dayKey: key,
+          createdAt: now,
+        },
+      });
+      await bumpDailyProgress(tx, key, { attempts: 1, correctAttempts: correct ? 1 : 0 });
+      const xp = await awardXp(
+        tx,
+        `attempt:${input.clientRequestId}`,
+        correct ? XP_RULES.exerciseCorrect : XP_RULES.exerciseAttempt,
+        "Reading",
+        now,
+      );
+      return { correct, duplicate: false, xp };
+    }),
+  );
 }

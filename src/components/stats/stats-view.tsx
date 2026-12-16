@@ -8,7 +8,7 @@ import { cn } from "cn";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Section, StatTile } from "@/components/common/page";
-import { BarSeriesChart, ChartFrame, pct, shortDay, TrendChart } from "@/components/charts/charts";
+import { BarSeriesChart, ChartFrame, monthLabel, pct, shortDay, TrendChart } from "@/components/charts/charts";
 import { EXERCISE_META, type ExerciseType } from "@/lib/practice/types";
 import { ROADMAP_CATEGORY_DEFAULTS, type RoadmapCategoryKey } from "@/lib/vocabulary/constants";
 import type { StatisticsData } from "@/server/stats/service";
@@ -71,15 +71,21 @@ function GroupTable({
   );
 }
 
-export function StatsView({ stats, preset }: { stats: StatisticsData; preset: string }) {
+const GRANULARITY_LABEL = { day: "day", week: "week", month: "month" } as const;
+
+export function StatsView({ stats, preset, children }: { stats: StatisticsData; preset: string; children?: React.ReactNode }) {
   const router = useRouter();
   const pathname = usePathname();
-  const [from, setFrom] = useState(stats.range.from === "2000-01-01" ? "" : stats.range.from);
+  const [from, setFrom] = useState(stats.range.from);
   const [to, setTo] = useState(stats.range.to);
   const min = stats.minSample;
   const hasDaily = stats.daily.some((d) => d.reviews || d.newWords || d.attempts);
   const o = stats.observed;
   const catName = (k: string) => ROADMAP_CATEGORY_DEFAULTS[k as RoadmapCategoryKey]?.name ?? k;
+  const unit = GRANULARITY_LABEL[stats.granularity];
+  const perUnit = `per ${unit}`;
+  const bucketLabel = stats.granularity === "day" ? "Day" : stats.granularity === "week" ? "Week of" : "Month";
+  const bucketFormat = stats.granularity === "month" ? monthLabel : shortDay;
 
   return (
     <div className="space-y-4">
@@ -166,7 +172,11 @@ export function StatsView({ stats, preset }: { stats: StatisticsData; preset: st
       <p className="text-muted-foreground text-[12px]">
         Values marked “—” need at least {min} answers. Observed accuracy counts Hard/Good/Easy as recalled; estimated retention is
         FSRS&apos;s predicted recall probability for review cards today.
+        {stats.granularity !== "day" &&
+          ` This range spans ${stats.consistency.totalDays} days (from ${shortDay(stats.range.from)}), so charts are grouped ${perUnit}.`}
       </p>
+
+      {children}
 
       <div className="grid gap-4 lg:grid-cols-2">
         <ChartFrame
@@ -174,20 +184,20 @@ export function StatsView({ stats, preset }: { stats: StatisticsData; preset: st
           description="Learned words, cumulative"
           data={stats.growth}
           columns={[
-            { key: "day", label: "Day" },
+            { key: "day", label: bucketLabel },
             { key: "total", label: "Learned" },
-            { key: "newWords", label: "New that day" },
+            { key: "newWords", label: `New that ${unit}` },
           ]}
           empty={stats.growth.some((g) => g.total) ? undefined : "No learned words yet."}
         >
-          <TrendChart area data={stats.growth} xKey="day" xFormatter={shortDay} series={[{ key: "total", label: "Learned words" }]} />
+          <TrendChart area data={stats.growth} xKey="day" xFormatter={bucketFormat} series={[{ key: "total", label: "Learned words" }]} />
         </ChartFrame>
         <ChartFrame
-          title="Daily activity"
-          description="Reviews and new words per day"
+          title={stats.granularity === "day" ? "Daily activity" : `Activity ${perUnit}`}
+          description={`Reviews and new words ${perUnit}`}
           data={stats.daily}
           columns={[
-            { key: "day", label: "Day" },
+            { key: "day", label: bucketLabel },
             { key: "reviews", label: "Reviews" },
             { key: "newWords", label: "New words" },
             { key: "attempts", label: "Exercises" },
@@ -198,7 +208,7 @@ export function StatsView({ stats, preset }: { stats: StatisticsData; preset: st
           <BarSeriesChart
             data={stats.daily}
             xKey="day"
-            xFormatter={shortDay}
+            xFormatter={bucketFormat}
             stacked
             series={[
               { key: "reviews", label: "Reviews" },
@@ -207,11 +217,11 @@ export function StatsView({ stats, preset }: { stats: StatisticsData; preset: st
           />
         </ChartFrame>
         <ChartFrame
-          title="Review accuracy per day"
+          title={`Review accuracy ${perUnit}`}
           description="Observed share of recalled reviews"
           data={stats.daily}
           columns={[
-            { key: "day", label: "Day" },
+            { key: "day", label: bucketLabel },
             { key: "accuracy", label: "Accuracy", format: pct },
           ]}
           empty={stats.daily.some((d) => d.accuracy !== null) ? undefined : "No reviews in this range."}
@@ -219,7 +229,7 @@ export function StatsView({ stats, preset }: { stats: StatisticsData; preset: st
           <TrendChart
             data={stats.daily.map((d) => ({ ...d, accuracy: d.accuracy === null ? null : Math.round(d.accuracy * 100) }))}
             xKey="day"
-            xFormatter={shortDay}
+            xFormatter={bucketFormat}
             valueFormatter={(v) => `${v}%`}
             domain={[0, 100]}
             series={[{ key: "accuracy", label: "Accuracy" }]}
@@ -227,15 +237,15 @@ export function StatsView({ stats, preset }: { stats: StatisticsData; preset: st
         </ChartFrame>
         <ChartFrame
           title="Learning duration"
-          description="Minutes studied per day"
+          description={`Minutes studied ${perUnit}`}
           data={stats.daily}
           columns={[
-            { key: "day", label: "Day" },
+            { key: "day", label: bucketLabel },
             { key: "minutes", label: "Minutes" },
           ]}
           empty={stats.daily.some((d) => d.minutes) ? undefined : "No study time recorded in this range."}
         >
-          <BarSeriesChart data={stats.daily} xKey="day" xFormatter={shortDay} series={[{ key: "minutes", label: "Minutes" }]} />
+          <BarSeriesChart data={stats.daily} xKey="day" xFormatter={bucketFormat} series={[{ key: "minutes", label: "Minutes" }]} />
         </ChartFrame>
         <ChartFrame
           title="Weekly activity"

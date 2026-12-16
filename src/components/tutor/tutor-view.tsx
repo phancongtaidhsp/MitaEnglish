@@ -1,10 +1,12 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import {
   Bot,
   BookPlus,
   ListChecks,
   ListPlus,
+  Quote,
   Loader2,
   MessageSquarePlus,
   NotebookPen,
@@ -33,6 +35,7 @@ import {
   AlertDialogTitle,
 } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
@@ -53,6 +56,21 @@ interface Message {
   content: string;
   task: string | null;
   createdAt: string;
+  structured?: TutorStructured | null;
+}
+type TutorStructured =
+  | { kind: "generated"; term: string; headword: string; complete: boolean; missing: string[] }
+  | {
+      kind: "evaluation";
+      target: string;
+      vocabularyId: string | null;
+      evaluation: { correctedSentence: string; originalSentence: string };
+    };
+interface SavedQuiz {
+  id: string;
+  title: string;
+  createdAt: string;
+  questions: QuizQuestion[];
 }
 interface VocabRef {
   id: string;
@@ -157,12 +175,12 @@ function VocabPicker({ value, onChange }: { value: VocabRef[]; onChange: (v: Voc
   );
 }
 
-function QuizView({ questions }: { questions: QuizQuestion[] }) {
+function QuizView({ questions, title = "Quiz from this conversation" }: { questions: QuizQuestion[]; title?: string }) {
   const [answers, setAnswers] = useState<Record<string, number>>({});
   return (
     <div className="bg-card space-y-3 rounded-2xl border p-4">
       <div className="flex items-center gap-2 font-semibold">
-        <ListChecks className="text-primary size-4" /> Quiz from this conversation
+        <ListChecks className="text-primary size-4" /> {title}
       </div>
       {questions.map((q, qi) => (
         <div key={q.id}>
@@ -199,9 +217,146 @@ function QuizView({ questions }: { questions: QuizQuestion[] }) {
           )}
         </div>
       ))}
-      <p className="text-muted-foreground text-[11.5px]">Saved as reusable exercises.</p>
+      <p className="text-muted-foreground text-[11.5px]">Saved: reopen it any time from “Saved quizzes”, without another AI request.</p>
     </div>
   );
+}
+
+type SaveMode = "notes" | "example" | "word";
+
+const SAVE_COPY: Record<SaveMode, { title: string; description: string; action: string }> = {
+  notes: {
+    title: "Save explanation to a word's notes",
+    description: "The text is appended to the personal notes of the word you choose. Edit it first if you like.",
+    action: "Save to notes",
+  },
+  example: {
+    title: "Save as a personal example",
+    description: "Pick the word, check the sentence and add a natural Vietnamese translation. The word must appear in the sentence.",
+    action: "Save example",
+  },
+  word: {
+    title: "Add a word or phrase to your library",
+    description:
+      "The complete entry is generated with AI (cached when you generated it here before). You can review and edit it in the library.",
+    action: "Add to library",
+  },
+};
+
+/** Tutor direct actions that need a target word and editable text: save explanation, save example, add word. */
+function SaveDialog({
+  mode,
+  initialText,
+  context,
+  onClose,
+  onSavedWord,
+}: {
+  mode: SaveMode;
+  initialText: string;
+  context: VocabRef[];
+  onClose: () => void;
+  onSavedWord: (id: string) => void;
+}) {
+  const [targets, setTargets] = useState<VocabRef[]>(context.slice(0, 1));
+  const [text, setText] = useState(initialText);
+  const [vi, setVi] = useState("");
+  const [saving, setSaving] = useState(false);
+  const copy = SAVE_COPY[mode];
+  const target = targets[targets.length - 1];
+
+  const save = async () => {
+    setSaving(true);
+    try {
+      if (mode === "word") {
+        const r = await api<{ id: string }>("/api/vocabulary/quick-add", { method: "POST", body: { headword: text.trim(), useAi: true } });
+        toast.success(`Added “${text.trim()}” to your library`);
+        onSavedWord(r.id);
+      } else if (!target) {
+        toast.info("Choose the word first.");
+        return;
+      } else if (mode === "notes") {
+        const r = await api<{ view: { personalNotes: string | null } }>(`/api/vocabulary/${target.id}`);
+        const stamp = new Date().toISOString().slice(0, 10);
+        const notes = [r.view.personalNotes, `— Tutor (${stamp}):\n${text.trim()}`].filter(Boolean).join("\n\n");
+        await api(`/api/vocabulary/${target.id}/actions`, { method: "POST", body: { action: "notes", value: notes.slice(0, 5000) } });
+        toast.success(`Saved to the notes of “${target.headword}”`);
+      } else {
+        await api("/api/tutor/examples", { method: "POST", body: { vocabularyId: target.id, en: text.trim(), vi: vi.trim() } });
+        toast.success(`Example saved to “${target.headword}”`);
+      }
+      onClose();
+    } catch (e) {
+      toast.error(errorMessage(e));
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  const valid =
+    mode === "word" ? text.trim().length > 0 : !!target && text.trim().length > 0 && (mode !== "example" || vi.trim().length > 0);
+  return (
+    <Dialog open onOpenChange={(o) => !o && onClose()}>
+      <DialogContent className="sm:max-w-lg">
+        <DialogHeader>
+          <DialogTitle>{copy.title}</DialogTitle>
+          <DialogDescription>{copy.description}</DialogDescription>
+        </DialogHeader>
+        <div className="space-y-3">
+          {mode !== "word" && (
+            <div className="space-y-1.5">
+              <span className="text-[13px] font-medium">Word</span>
+              <VocabPicker value={target ? [target] : []} onChange={(v) => setTargets(v.slice(-1))} />
+              {context.length > 1 && (
+                <div className="flex flex-wrap gap-1">
+                  {context.map((c) => (
+                    <button
+                      key={c.id}
+                      type="button"
+                      onClick={() => setTargets([c])}
+                      className={cn("rounded-full border px-2.5 py-0.5 text-[12px]", target?.id === c.id && "border-primary bg-primary/10")}
+                    >
+                      {c.headword}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
+          <label className="block space-y-1.5">
+            <span className="text-[13px] font-medium">
+              {mode === "word" ? "Word or phrase" : mode === "example" ? "English sentence" : "Text"}
+            </span>
+            {mode === "word" ? (
+              <Input value={text} onChange={(e) => setText(e.target.value)} maxLength={120} autoFocus />
+            ) : (
+              <Textarea value={text} onChange={(e) => setText(e.target.value)} rows={mode === "example" ? 2 : 8} />
+            )}
+          </label>
+          {mode === "example" && (
+            <label className="block space-y-1.5">
+              <span className="text-[13px] font-medium">Vietnamese translation</span>
+              <Textarea value={vi} onChange={(e) => setVi(e.target.value)} rows={2} lang="vi" />
+            </label>
+          )}
+        </div>
+        <DialogFooter>
+          <Button variant="outline" onClick={onClose}>
+            Cancel
+          </Button>
+          <Button onClick={save} disabled={!valid || saving}>
+            {saving && <Loader2 className="animate-spin" />} {copy.action}
+          </Button>
+        </DialogFooter>
+      </DialogContent>
+    </Dialog>
+  );
+}
+
+/** First English sentence of a reply, as a starting point for "Save example" (the learner edits it). */
+function firstSentence(text: string): string {
+  const plain = text.replace(/[*_`#>~]/g, "").replace(/\[(.*?)\]\(.*?\)/g, "$1");
+  const m = plain.match(/[A-Z][^.!?\n]{8,}[.!?]/);
+  return m?.[0]?.trim() ?? "";
 }
 
 export function TutorView({
@@ -214,6 +369,7 @@ export function TutorView({
   initial: { task: string; message: string; vocabulary: VocabRef[]; conversationId: string | null };
 }) {
   const prefs = usePreferences();
+  const router = useRouter();
   const [conversations, setConversations] = useState(initialConversations);
   const [conversationId, setConversationId] = useState<string | null>(initial.conversationId);
   const [messages, setMessages] = useState<Message[]>([]);
@@ -221,7 +377,17 @@ export function TutorView({
   const [input, setInput] = useState(initial.message);
   const [vocab, setVocab] = useState<VocabRef[]>(initial.vocabulary);
   const [sending, setSending] = useState(false);
-  const [quiz, setQuiz] = useState<QuizQuestion[] | null>(null);
+  const [quiz, setQuiz] = useState<{ title?: string; questions: QuizQuestion[] } | null>(null);
+  const [saveDialog, setSaveDialog] = useState<{ mode: SaveMode; text: string } | null>(null);
+  const [savedQuizzes, setSavedQuizzes] = useState<SavedQuiz[] | null>(null);
+
+  const loadSavedQuizzes = async () => {
+    try {
+      setSavedQuizzes((await api<{ quizzes: SavedQuiz[] }>("/api/tutor/quizzes")).quizzes);
+    } catch (e) {
+      toast.error(errorMessage(e));
+    }
+  };
   const [toDelete, setToDelete] = useState<string | null>(null);
   const bottom = useRef<HTMLDivElement>(null);
 
@@ -270,19 +436,6 @@ export function TutorView({
       toast.error(errorMessage(e));
     } finally {
       setSending(false);
-    }
-  };
-
-  const saveToNotes = async (content: string) => {
-    const target = vocab[0];
-    if (!target) return toast.info("Add a vocabulary context first to save into its notes.");
-    try {
-      const r = await api<{ view: { personalNotes: string | null } }>(`/api/vocabulary/${target.id}`);
-      const notes = [r.view.personalNotes, `— Tutor (${new Date().toLocaleDateString("en-GB")}):\n${content}`].filter(Boolean).join("\n\n");
-      await api(`/api/vocabulary/${target.id}/actions`, { method: "POST", body: { action: "notes", value: notes.slice(0, 5000) } });
-      toast.success(`Saved to the notes of “${target.headword}”`);
-    } catch (e) {
-      toast.error(errorMessage(e));
     }
   };
 
@@ -342,6 +495,30 @@ export function TutorView({
           ))}
           {conversations.length === 0 && <li className="text-muted-foreground px-2.5 py-2 text-[12.5px]">No conversations yet.</li>}
         </ul>
+        <div className="mt-3 border-t pt-3">
+          <Button variant="ghost" size="sm" className="w-full justify-start" onClick={loadSavedQuizzes}>
+            <ListChecks /> Saved quizzes
+          </Button>
+          {savedQuizzes && (
+            <ul className="mt-1 space-y-0.5">
+              {savedQuizzes.map((q) => (
+                <li key={q.id}>
+                  <button
+                    onClick={() => setQuiz({ title: q.title, questions: q.questions })}
+                    className="hover:bg-muted w-full truncate rounded-lg px-2.5 py-1.5 text-left text-[13px]"
+                  >
+                    {q.title} <span className="text-muted-foreground">· {q.questions.length}</span>
+                  </button>
+                </li>
+              ))}
+              {savedQuizzes.length === 0 && (
+                <li className="text-muted-foreground px-2.5 py-1.5 text-[12.5px]">
+                  No saved quizzes yet. Use “Create a quiz” in a conversation.
+                </li>
+              )}
+            </ul>
+          )}
+        </div>
       </aside>
 
       <div className="bg-card flex min-h-[60dvh] flex-col rounded-2xl border">
@@ -391,52 +568,43 @@ export function TutorView({
                 {m.role === "user" ? <p className="text-[14.5px] whitespace-pre-wrap">{m.content}</p> : <Markdown text={m.content} />}
                 {m.role === "assistant" && (
                   <div className="mt-2 flex flex-wrap gap-1 border-t pt-2">
-                    <Button size="xs" variant="ghost" onClick={() => saveToNotes(m.content)}>
-                      <NotebookPen /> Save to word notes
+                    {m.structured?.kind === "generated" && (
+                      <Button
+                        size="xs"
+                        variant="secondary"
+                        onClick={() =>
+                          setSaveDialog({ mode: "word", text: m.structured!.kind === "generated" ? m.structured!.headword : "" })
+                        }
+                      >
+                        <BookPlus /> Add “{m.structured.headword}” to library
+                      </Button>
+                    )}
+                    <Button size="xs" variant="ghost" onClick={() => setSaveDialog({ mode: "notes", text: m.content })}>
+                      <NotebookPen /> Save explanation
                     </Button>
                     <Button
                       size="xs"
                       variant="ghost"
-                      onClick={async () => {
-                        const word = window.prompt("Add which word or phrase to your library?");
-                        if (!word?.trim()) return;
-                        try {
-                          const r = await api<{ id: string; status: string }>("/api/vocabulary/quick-add", {
-                            method: "POST",
-                            body: { headword: word.trim(), useAi: true },
-                          });
-                          toast.success(`Added “${word.trim()}”`, {
-                            action: { label: "Open", onClick: () => (window.location.href = `/library/${r.id}`) },
-                          });
-                        } catch (e) {
-                          toast.error(errorMessage(e));
-                        }
-                      }}
+                      onClick={() =>
+                        setSaveDialog({
+                          mode: "example",
+                          text:
+                            m.structured?.kind === "evaluation"
+                              ? m.structured.evaluation.correctedSentence || m.structured.evaluation.originalSentence
+                              : firstSentence(m.content),
+                        })
+                      }
                     >
-                      <BookPlus /> Add word to library
+                      <Quote /> Save example
                     </Button>
+                    {m.structured?.kind !== "generated" && (
+                      <Button size="xs" variant="ghost" onClick={() => setSaveDialog({ mode: "word", text: "" })}>
+                        <BookPlus /> Add word to library
+                      </Button>
+                    )}
                     {vocab.length > 0 && (
-                      <Button
-                        size="xs"
-                        variant="ghost"
-                        onClick={async () => {
-                          try {
-                            await api("/api/vocabulary/bulk", {
-                              method: "POST",
-                              body: { action: "update", ids: vocab.map((v) => v.id), queue: true },
-                            });
-                            toast.success("Context words added to practice queue", {
-                              action: {
-                                label: "Practise",
-                                onClick: () => (window.location.href = `/practice?ids=${vocab.map((v) => v.id).join(",")}`),
-                              },
-                            });
-                          } catch (e) {
-                            toast.error(errorMessage(e));
-                          }
-                        }}
-                      >
-                        <ListPlus /> Add to practice
+                      <Button size="xs" variant="ghost" onClick={() => router.push(`/practice?ids=${vocab.map((v) => v.id).join(",")}`)}>
+                        <ListPlus /> Practise these words
                       </Button>
                     )}
                   </div>
@@ -449,7 +617,7 @@ export function TutorView({
               <Loader2 className="size-4 animate-spin" /> Thinking…
             </div>
           )}
-          {quiz && <QuizView questions={quiz} />}
+          {quiz && <QuizView questions={quiz.questions} title={quiz.title} />}
           <div ref={bottom} />
         </div>
         <div className="border-t p-3 sm:p-4">
@@ -475,7 +643,8 @@ export function TutorView({
                 onClick={async () => {
                   try {
                     const r = await api<{ questions: QuizQuestion[] }>(`/api/tutor/${conversationId}/quiz`, { method: "POST" });
-                    setQuiz(r.questions);
+                    setQuiz({ questions: r.questions });
+                    setSavedQuizzes(null);
                   } catch (e) {
                     toast.error(errorMessage(e));
                   }
@@ -509,6 +678,16 @@ export function TutorView({
           </p>
         </div>
       </div>
+
+      {saveDialog && (
+        <SaveDialog
+          mode={saveDialog.mode}
+          initialText={saveDialog.text}
+          context={vocab}
+          onClose={() => setSaveDialog(null)}
+          onSavedWord={(id) => router.push(`/library/${id}`)}
+        />
+      )}
 
       <AlertDialog open={!!toDelete} onOpenChange={(o) => !o && setToDelete(null)}>
         <AlertDialogContent>

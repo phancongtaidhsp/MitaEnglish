@@ -15,14 +15,17 @@ tutor — all running locally with SQLite.
   undo, leech detection, sibling burying and review forecasting.
 - **Guided daily session** (~30 min): warm-up → reviews → new words in groups → immediate recall →
   context practice → active production → mistake review → summary. Pause, resume, survive refreshes.
-- **Practice Center** with 20 exercise types (multiple choice, cloze, collocations, dictation, error
-  correction, matching, reading, synonyms, word family, translation, sentence writing, workplace
-  simulation, IELTS Speaking/Writing, read-aloud with transcript comparison).
-- **Weak-word detection** with transparent reasons and remedial practice; passive vs active vocabulary.
+- **Practice Center** with 23 exercise types (multiple choice, cloze, collocations, dictation, error
+  correction, matching, reading comprehension, synonyms, word family, workplace/conversation/IELTS sentence
+  completion, translation, sentence writing, workplace simulation, IELTS Speaking/Writing, read-aloud and
+  spoken recall), with adaptive difficulty per word.
+- **Weak-word detection** with transparent, configurable reasons, reason-based remedial practice and study
+  material that works without AI; passive vs active vocabulary.
 - **AI (optional)**: complete entries, smart import from text, tutor, sentence/translation evaluation,
   reading passages, quizzes — cached, budgeted and never required.
-- Dashboard, statistics, roadmap, placement check, gamification, backup/restore, light/dark/system theme,
-  keyboard shortcuts, responsive desktop/tablet/mobile layout.
+- Dashboard, statistics (month calendar, personal records), roadmap with custom learning paths, placement check,
+  gamification (weekly goal, badges), backup/restore, light/dark/system theme, keyboard shortcuts, responsive
+  desktop/tablet/mobile layout.
 
 ## Quick start (local, macOS)
 

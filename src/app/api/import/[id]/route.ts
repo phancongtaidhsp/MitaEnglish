@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { readJson, route } from "@/server/http";
 import {
+  completeImportItemsWithAi,
   getImportJob,
   processNextImportItem,
   retryImportItem,
@@ -18,6 +19,11 @@ const schema = z.discriminatedUnion("action", [
   z.object({ action: z.literal("cancel") }),
   z.object({ action: z.literal("retry"), itemId: z.string() }),
   z.object({ action: z.literal("update"), itemId: z.string(), doc: z.unknown().optional(), reject: z.boolean().optional() }),
+  z.object({
+    action: z.literal("complete"),
+    itemIds: z.array(z.string()).min(1).max(50),
+    privacyConfirmed: z.boolean().default(false),
+  }),
   z.object({
     action: z.literal("save"),
     itemIds: z.array(z.string()).min(1).max(500),
@@ -41,6 +47,8 @@ export const POST = route<{ id: string }>(async (req, { id }) => {
       return retryImportItem(id, body.itemId);
     case "update":
       return updateImportItem(id, body.itemId, { doc: body.doc, reject: body.reject });
+    case "complete":
+      return completeImportItemsWithAi(id, { itemIds: body.itemIds, privacyConfirmed: body.privacyConfirmed });
     case "save":
       return { results: await saveImportItems(id, body) };
   }

@@ -30,6 +30,7 @@ export const SORT_FIELDS = [
   "accuracy",
   "lastReview",
   "completeness",
+  "introduced",
 ] as const;
 
 export const vocabularyFilterSchema = z.object({

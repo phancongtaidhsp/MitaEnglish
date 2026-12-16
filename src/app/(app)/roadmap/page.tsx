@@ -3,6 +3,8 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { PageContainer, PageHeader, Section } from "@/components/common/page";
 import { TopicStartButton } from "@/components/learn/start-session";
+import { CategoryTopics } from "@/components/roadmap/category-topics";
+import { LearningPaths } from "@/components/roadmap/learning-paths";
 import { RoadmapCategoryControls } from "@/components/roadmap/roadmap-controls";
 import { getRoadmap } from "@/server/roadmap/service";
 
@@ -34,12 +36,23 @@ export default async function RoadmapPage() {
             </div>
           </div>
           {r.recommended && (
-            <div className="bg-accent/60 flex items-center gap-3 rounded-xl px-3.5 py-2.5">
-              <Sparkles className="text-primary size-4" />
-              <div className="text-[13.5px]">
-                Recommended next: <b>{r.recommended.topic}</b> <span className="text-muted-foreground">({r.recommended.categoryName})</span>
+            <div className="bg-accent/60 flex max-w-full min-w-0 items-center gap-3 rounded-xl px-3.5 py-2.5">
+              <Sparkles className="text-primary size-4 shrink-0" />
+              <div className="min-w-0 text-[13.5px]">
+                Recommended next: <b>{r.recommended.topic ?? r.recommended.categoryName}</b>{" "}
+                <span className="text-muted-foreground">
+                  {r.recommended.source === "path"
+                    ? `(path: ${r.recommended.pathName})`
+                    : r.recommended.categoryName
+                      ? `(${r.recommended.categoryName})`
+                      : ""}
+                </span>
               </div>
-              <TopicStartButton topic={r.recommended.topic} label="Start" />
+              <TopicStartButton
+                topic={r.recommended.topic}
+                categoryKey={r.recommended.topic ? null : r.recommended.categoryKey}
+                label={r.recommended.source === "path" ? "Continue path" : "Start"}
+              />
             </div>
           )}
         </div>
@@ -47,6 +60,8 @@ export default async function RoadmapPage() {
           <div className="bg-primary h-full rounded-full" style={{ width: `${Math.max(0.5, overall * 100)}%` }} />
         </div>
       </section>
+
+      <LearningPaths paths={r.paths} topics={r.topicOptions} categories={r.categories.map((c) => ({ key: c.key, name: c.name }))} />
 
       <div className="mt-4 grid gap-4 lg:grid-cols-2">
         {r.categories.map((c) => {
@@ -57,7 +72,15 @@ export default async function RoadmapPage() {
               className={c.enabled ? "" : "opacity-60"}
               title={c.name}
               description={c.description}
-              actions={<RoadmapCategoryControls categoryKey={c.key} priority={c.priority} enabled={c.enabled} />}
+              actions={
+                <RoadmapCategoryControls
+                  categoryKey={c.key}
+                  categoryName={c.name}
+                  priority={c.priority}
+                  enabled={c.enabled}
+                  target={c.target}
+                />
+              }
             >
               <div className="flex items-baseline justify-between text-[13px]">
                 <span>
@@ -78,22 +101,7 @@ export default async function RoadmapPage() {
                     </span>
                   ))}
               </div>
-              <ul className="mt-3 divide-y">
-                {c.topics.slice(0, 6).map((t) => (
-                  <li key={t.name} className="flex items-center justify-between gap-2 py-2 text-[13.5px]">
-                    <Link href={`/library?topic=${encodeURIComponent(t.name)}`} className="min-w-0 truncate hover:underline">
-                      {t.name}
-                    </Link>
-                    <span className="text-muted-foreground tabular flex shrink-0 items-center gap-2">
-                      {t.learned}/{t.total}
-                      {t.ready > 0 && c.enabled && <TopicStartButton topic={t.name} label="Learn" />}
-                    </span>
-                  </li>
-                ))}
-                {c.topics.length === 0 && (
-                  <li className="text-muted-foreground py-2 text-[13px]">No entries yet — import or create words in this area.</li>
-                )}
-              </ul>
+              <CategoryTopics topics={c.topics} enabled={c.enabled} />
             </Section>
           );
         })}

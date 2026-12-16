@@ -3,7 +3,8 @@
 import { useEffect, useRef } from "react";
 import { usePreferences } from "@/components/preferences";
 
-type Handler = (event: KeyboardEvent) => void;
+/** Return `false` to signal "not handled": the browser default (e.g. native undo) then runs. */
+type Handler = (event: KeyboardEvent) => unknown;
 
 /** True when focus is in a text field, so single-key shortcuts must not fire. */
 export function isTypingTarget(target: EventTarget | null): boolean {
@@ -15,7 +16,8 @@ export function isTypingTarget(target: EventTarget | null): boolean {
 
 /**
  * Register keyboard shortcuts. Keys: "space", "1".."4", "p", "mod+z", "enter", "escape", "arrowleft"...
- * Single-key shortcuts are ignored while typing; "mod+" shortcuts and "escape" always work.
+ * Shortcuts are ignored while typing (so native editing, including Cmd/Ctrl+Z, keeps working); only
+ * "escape" always fires.
  */
 export function useShortcuts(map: Record<string, Handler | undefined>, enabled = true) {
   const prefs = usePreferences();
@@ -31,11 +33,18 @@ export function useShortcuts(map: Record<string, Handler | undefined>, enabled =
       const combo = mod ? `mod+${key}` : key;
       const handler = ref.current[combo];
       if (!handler) return;
-      if (!mod && key !== "escape" && isTypingTarget(e.target)) return;
+      if (key !== "escape" && isTypingTarget(e.target)) return;
+      // Escape belongs to an open dialog/popover: Radix marks the event handled (defaultPrevented) when it
+      // dismisses a layer, so page-level Escape shortcuts must not also fire.
+      if (
+        key === "escape" &&
+        (e.defaultPrevented || document.querySelector('[role="dialog"][data-state="open"], [role="alertdialog"][data-state="open"]'))
+      )
+        return;
       if (e.altKey) return;
       if (e.repeat && key !== "arrowleft" && key !== "arrowright") return;
+      if (handler(e) === false) return;
       e.preventDefault();
-      handler(e);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);

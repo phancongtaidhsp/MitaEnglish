@@ -10,7 +10,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Section } from "@/components/common/page";
 import { usePreferences } from "@/components/preferences";
 import { useStartSession } from "@/components/learn/start-session";
-import { api, errorMessage } from "@/lib/client/api";
+import { api, errorMessage, requestId } from "@/lib/client/api";
 import { EXERCISE_META, EXERCISE_TYPES, type ExerciseType } from "@/lib/practice/types";
 import { ROADMAP_CATEGORIES, ROADMAP_CATEGORY_DEFAULTS } from "@/lib/vocabulary/constants";
 
@@ -38,9 +38,9 @@ const PRESETS: {
   {
     key: "context",
     title: "Context & nuance",
-    description: "Natural sentences, synonyms, word family, reading",
+    description: "Natural sentences, daily conversation, synonyms, word family, reading",
     icon: BookOpen,
-    types: ["CONTEXT_SELECTION", "SYNONYM_CHOICE", "WORD_FAMILY", "READING"],
+    types: ["CONTEXT_SELECTION", "SYNONYM_CHOICE", "WORD_FAMILY", "READING", "CONVERSATION"],
   },
   { key: "listening", title: "Listening & dictation", description: "Type what you hear (browser speech)", icon: Ear, types: ["DICTATION"] },
   {
@@ -55,18 +55,19 @@ const PRESETS: {
     title: "Workplace simulation",
     description: "Realistic messages for meetings, Slack and email",
     icon: Briefcase,
-    types: ["WORKPLACE_SIM", "TRANSLATE_VI_EN"],
+    types: ["WORKPLACE_CLOZE", "WORKPLACE_SIM", "TRANSLATE_VI_EN"],
   },
   {
     key: "ielts",
     title: "IELTS practice",
     description: "Speaking and Writing Task 2 with your words",
     icon: GraduationCap,
-    types: ["IELTS_SPEAKING", "IELTS_WRITING"],
+    types: ["IELTS_CLOZE", "IELTS_SPEAKING", "IELTS_WRITING"],
   },
 ];
 
 interface Reading {
+  id: string;
   title: string;
   passage: string;
   passageVi: string;
@@ -80,7 +81,25 @@ function AiReading({ words }: { words: { id: string; headword: string }[] }) {
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [busy, setBusy] = useState(false);
   const [showVi, setShowVi] = useState(false);
+  const [shownAt, setShownAt] = useState(0);
   if (!prefs.aiEnabled || words.length < 2) return null;
+
+  // Answers are graded on the server from the stored passage and saved to exercise history (idempotent).
+  const answer = (qi: number, oi: number) => {
+    if (!reading) return;
+    setAnswers((a) => ({ ...a, [qi]: oi }));
+    void api("/api/ai/reading/answer", {
+      method: "POST",
+      body: {
+        exerciseId: reading.id,
+        questionIndex: qi,
+        chosenIndex: oi,
+        clientRequestId: requestId(),
+        // eslint-disable-next-line react-hooks/purity -- event handler, not render
+        responseMs: shownAt ? Math.min(3_600_000, Date.now() - shownAt) : undefined,
+      },
+    }).catch((e) => toast.error(errorMessage(e)));
+  };
   return (
     <Section
       title="AI reading passage"
@@ -94,6 +113,7 @@ function AiReading({ words }: { words: { id: string; headword: string }[] }) {
             setBusy(true);
             try {
               setReading(await api<Reading>("/api/ai/reading", { method: "POST", body: { vocabularyIds: words.map((w) => w.id) } }));
+              setShownAt(Date.now());
             } catch (e) {
               toast.error(errorMessage(e));
             } finally {
@@ -128,7 +148,7 @@ function AiReading({ words }: { words: { id: string; headword: string }[] }) {
                     <button
                       key={oi}
                       disabled={chosen !== undefined}
-                      onClick={() => setAnswers((a) => ({ ...a, [qi]: oi }))}
+                      onClick={() => answer(qi, oi)}
                       className={cn(
                         "rounded-lg border px-3 py-2 text-left text-[14px]",
                         state === "correct" && "border-success/50 bg-success/10",

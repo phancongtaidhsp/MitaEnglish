@@ -4,10 +4,27 @@ import { activeDayKeys, computeStreaks } from "@/server/progress/service";
 import { createScheduler, retrievability, State } from "@/server/srs/fsrs";
 import { getReviewForecast, getReviewQueue } from "@/server/srs/review-service";
 import { getResumableSession, planDailySession } from "@/server/session/service";
-import { levelFromXp } from "@/lib/gamification";
+import { levelFromXp, weeklyGoalProgress } from "@/lib/gamification";
 import { addDaysToKey, dayKey, dayKeyRange, hourInTimezone, startOfDayKey } from "@/lib/time";
+import {
+  allDayKeys,
+  bucketCumulative,
+  bucketDailySeries,
+  buildMonthCalendar,
+  chooseGranularity,
+  computePersonalRecords,
+  isMonthKey,
+  type MonthCalendar,
+} from "./aggregate";
 
 const MIN_SAMPLE = 10;
+
+export interface RecommendationHint {
+  title: string;
+  description: string;
+  href: string;
+  cta: string;
+}
 
 export interface Recommendation {
   title: string;
@@ -15,17 +32,52 @@ export interface Recommendation {
   href: string;
   cta: string;
   kind: "resume" | "overdue" | "daily" | "weak" | "add" | "done" | "practice";
+  /** Optional second suggestion, e.g. weak-word remediation while reviews are still pending. */
+  secondary: RecommendationHint | null;
+}
+
+/** Weak words become a secondary suggestion from this count, even when reviews or new words are pending. */
+export const WEAK_SUGGESTION_MIN = 5;
+/** Planner estimates (kept in line with the daily session planner). */
+const SECONDS_PER_REVIEW = 12;
+const WEAK_ROUND_WORDS = 6;
+const MINUTES_PER_WEAK_WORD = 2.5;
+
+const minutesLabel = (m: number) => `${Math.max(1, Math.round(m))} min`;
+
+/** Time-budget phrase relative to the learner's daily goal. */
+function budgetPhrase(estimated: number, dailyMinutes: number): string {
+  return estimated <= dailyMinutes
+    ? `about ${minutesLabel(estimated)} of your ${dailyMinutes}-min daily goal`
+    : `about ${minutesLabel(estimated)}, more than your ${dailyMinutes}-min daily goal`;
 }
 
 /** Deterministic "what should I do next" (no AI). */
 export async function recommendNextAction(now = new Date()): Promise<Recommendation> {
-  const [resumable, queue, plan, weak, readyLeft] = await Promise.all([
+  const [settings, resumable, queue, plan, weak, readyLeft] = await Promise.all([
+    getSettings(),
     getResumableSession(),
     getReviewQueue({ now }),
     planDailySession({ now }),
-    prisma.vocabularyProgress.count({ where: { isWeak: true } }),
+    prisma.vocabularyProgress.count({ where: { isWeak: true, vocabulary: { contentStatus: { not: "ARCHIVED" } } } }),
     prisma.vocabulary.count({ where: { contentStatus: "READY", introducedAt: null, knownAt: null } }),
   ]);
+  const dailyMinutes = settings.dailyMinutes;
+  const weakMinutes = Math.min(weak, WEAK_ROUND_WORDS) * MINUTES_PER_WEAK_WORD;
+  const weakTitle = `Strengthen ${weak} weak word${weak > 1 ? "s" : ""}`;
+  const weakHint = (afterMinutes: number): RecommendationHint | null =>
+    weak >= WEAK_SUGGESTION_MIN
+      ? {
+          title: weakTitle,
+          description:
+            afterMinutes + weakMinutes <= dailyMinutes
+              ? `A ${minutesLabel(weakMinutes)} remedial round still fits in your ${dailyMinutes}-min daily goal afterwards.`
+              : `A ${minutesLabel(weakMinutes)} remedial round — worth doing once today's reviews are done, or tomorrow.`,
+          href: "/practice?mode=weak",
+          cta: "Practise weak words",
+        }
+      : null;
+
   if (resumable) {
     return {
       kind: "resume",
@@ -33,15 +85,18 @@ export async function recommendNextAction(now = new Date()): Promise<Recommendat
       description: `${resumable.title} is waiting for you.`,
       href: `/session/${resumable.id}`,
       cta: "Resume session",
+      secondary: null,
     };
   }
   if (queue.summary.overdue > 20) {
+    const overdueMinutes = (queue.summary.overdue * SECONDS_PER_REVIEW) / 60;
     return {
       kind: "overdue",
       title: `Clear ${queue.summary.overdue} overdue reviews`,
-      description: "Overdue cards are the fastest way to protect long-term memory. New words are reduced today.",
+      description: `Overdue cards are the fastest way to protect long-term memory — ${budgetPhrase(overdueMinutes, dailyMinutes)}. New words are reduced today.`,
       href: "/review",
       cta: "Review now",
+      secondary: weakHint(overdueMinutes),
     };
   }
   if (queue.summary.total > 0 || plan.newCount > 0) {
@@ -52,18 +107,20 @@ export async function recommendNextAction(now = new Date()): Promise<Recommendat
     return {
       kind: "daily",
       title: "Start today's learning",
-      description: `${parts.join(" and ")} · about ${plan.estimatedMinutes} min.`,
+      description: `${parts.join(" and ")} · ${budgetPhrase(plan.estimatedMinutes, dailyMinutes)}.`,
       href: "/learn",
       cta: "Continue learning",
+      secondary: weakHint(plan.estimatedMinutes),
     };
   }
   if (weak > 0) {
     return {
       kind: "weak",
-      title: `Strengthen ${weak} weak word${weak > 1 ? "s" : ""}`,
-      description: "Short remedial practice with new examples and different question types.",
+      title: weakTitle,
+      description: `Short remedial practice with new examples and different question types · ${budgetPhrase(weakMinutes, dailyMinutes)}.`,
       href: "/practice?mode=weak",
       cta: "Practise weak words",
+      secondary: null,
     };
   }
   if (readyLeft === 0) {
@@ -73,6 +130,7 @@ export async function recommendNextAction(now = new Date()): Promise<Recommendat
       description: "All complete entries have been introduced. Import or create new words.",
       href: "/import",
       cta: "Import vocabulary",
+      secondary: null,
     };
   }
   return {
@@ -81,6 +139,7 @@ export async function recommendNextAction(now = new Date()): Promise<Recommendat
     description: "Nice work. Optional: practise production or learn a few extra words.",
     href: "/practice",
     cta: "Extra practice",
+    secondary: null,
   };
 }
 
@@ -190,6 +249,8 @@ export async function getDashboard(now = new Date()) {
     today,
     streak,
     gamification: settings.gamification ? { xp: xpTotal, ...levelFromXp(xpTotal), xpToday: progressToday?.xp ?? 0 } : null,
+    /** Weekly study-day goal for the current learning week; hidden with the rest of gamification. */
+    weeklyGoal: settings.gamification ? weeklyGoalProgress(days, today, settings.weeklyGoalDays) : null,
     todayProgress: {
       percent: goalParts.length ? Math.round((goalParts.reduce((a, b) => a + b, 0) / goalParts.length) * 100) : 100,
       newWords: newToday,
@@ -253,6 +314,21 @@ export type DashboardData = Awaited<ReturnType<typeof getDashboard>>;
 export interface StatsRange {
   from: string;
   to: string;
+  preset?: string;
+}
+
+/** Sentinel start of the "All time" preset; replaced by the first day with recorded activity. */
+export const ALL_TIME_FROM = "2000-01-01";
+
+/** Earliest learning day with any persisted activity (daily progress, reviews or exercise attempts). */
+export async function firstActivityDay(): Promise<string | null> {
+  const [daily, log, attempt] = await Promise.all([
+    prisma.dailyProgress.findFirst({ orderBy: { dayKey: "asc" }, select: { dayKey: true } }),
+    prisma.reviewLog.findFirst({ orderBy: { dayKey: "asc" }, select: { dayKey: true } }),
+    prisma.exerciseAttempt.findFirst({ orderBy: { dayKey: "asc" }, select: { dayKey: true } }),
+  ]);
+  const keys = [daily?.dayKey, log?.dayKey, attempt?.dayKey].filter((k): k is string => !!k).sort();
+  return keys[0] ?? null;
 }
 
 export function resolveRange(
@@ -269,7 +345,7 @@ export function resolveRange(
     case "90d":
       return { from: addDaysToKey(today, -89), to: today, preset };
     case "all":
-      return { from: "2000-01-01", to: today, preset };
+      return { from: ALL_TIME_FROM, to: today, preset };
     case "custom":
       if (from && to && /^\d{4}-\d{2}-\d{2}$/.test(from) && /^\d{4}-\d{2}-\d{2}$/.test(to) && from <= to) return { from, to, preset };
       return { from: addDaysToKey(today, -29), to: today, preset: "30d" };
@@ -283,9 +359,16 @@ const bucket = (value: number, edges: number[], labels: string[]) => {
   return labels[i === -1 ? labels.length - 1 : i]!;
 };
 
-export async function getStatistics(range: StatsRange, now = new Date()) {
+export async function getStatistics(requested: StatsRange, now = new Date()) {
   const settings = await getSettings();
   const tz = settings.timezone;
+  // "All time" covers the true range from the first recorded activity (no silent cap).
+  let range: StatsRange = requested;
+  if (requested.preset === "all" || requested.from === ALL_TIME_FROM) {
+    const first = await firstActivityDay();
+    const from = first && first < requested.to ? first : requested.to;
+    range = { ...requested, from };
+  }
   const scheduler = createScheduler(settings);
   const start = startOfDayKey(range.from, tz);
   const end = startOfDayKey(addDaysToKey(range.to, 1), tz);
@@ -336,7 +419,8 @@ export async function getStatistics(range: StatsRange, now = new Date()) {
       })
     : [];
   const meta = new Map(vocabMeta.map((v) => [v.id, v]));
-  const keys = dayKeyRange(range.from, range.to).slice(-366);
+  const keys = allDayKeys(range.from, range.to);
+  const granularity = chooseGranularity(keys.length);
   const dmap = new Map(daily.map((d) => [d.dayKey, d]));
 
   // Vocabulary growth (cumulative introduced)
@@ -344,10 +428,11 @@ export async function getStatistics(range: StatsRange, now = new Date()) {
   let cursor = introducedKeys.filter((k) => k < keys[0]!).length;
   const perDayNew = new Map<string, number>();
   for (const k of introducedKeys) perDayNew.set(k, (perDayNew.get(k) ?? 0) + 1);
-  const growth = keys.map((k) => {
+  const growthDaily = keys.map((k) => {
     cursor += perDayNew.get(k) ?? 0;
     return { day: k, total: cursor, newWords: perDayNew.get(k) ?? 0 };
   });
+  const growth = bucketCumulative(growthDaily, granularity, ["newWords"]);
 
   const acc = (items: { ok: boolean }[]) => ({
     accuracy: items.length ? items.filter((i) => i.ok).length / items.length : null,
@@ -425,6 +510,14 @@ export async function getStatistics(range: StatsRange, now = new Date()) {
     usageByTask.set(u.task, e);
   }
 
+  const reviewOutcomes = new Map<string, { total: number; ok: number }>();
+  for (const r of reviewItems) {
+    const e = reviewOutcomes.get(r.day) ?? { total: 0, ok: 0 };
+    e.total++;
+    if (r.ok) e.ok++;
+    reviewOutcomes.set(r.day, e);
+  }
+
   const status = Object.fromEntries(statusCounts.map((s) => [s.learningStatus, s._count])) as Record<string, number>;
   const activeDaysInRange = days.filter((d) => d >= range.from && d <= range.to).length;
   const weekBuckets = new Map<string, { reviews: number; newWords: number; minutes: number }>();
@@ -450,18 +543,9 @@ export async function getStatistics(range: StatsRange, now = new Date()) {
     range,
     minSample: MIN_SAMPLE,
     growth,
-    daily: keys.map((k) => {
-      const d = dmap.get(k);
-      const dayLogs = reviewItems.filter((r) => r.day === k);
-      return {
-        day: k,
-        reviews: d?.reviews ?? 0,
-        newWords: d?.newWords ?? 0,
-        attempts: d?.attempts ?? 0,
-        minutes: Math.round((d?.studyMs ?? 0) / 60000),
-        accuracy: dayLogs.length ? dayLogs.filter((l) => l.ok).length / dayLogs.length : null,
-      };
-    }),
+    /** Chart points: per day for short ranges, per week/month (bucket start) for long ones. */
+    granularity,
+    daily: bucketDailySeries(keys, dmap, reviewOutcomes, granularity),
     weekly: [...weekBuckets.entries()].map(([week, v]) => ({ week, ...v })),
     monthly: [...monthBuckets.entries()].map(([month, v]) => ({ month, ...v })),
     observed: {
@@ -541,3 +625,58 @@ export async function getStatistics(range: StatsRange, now = new Date()) {
 }
 
 export type StatisticsData = Awaited<ReturnType<typeof getStatistics>>;
+
+// ───────────────────────── Calendar & personal records ─────────────────────────
+
+const dailyRowSelect = {
+  dayKey: true,
+  newWords: true,
+  reviews: true,
+  correctReviews: true,
+  attempts: true,
+  studyMs: true,
+  sessionsCompleted: true,
+} as const;
+
+/** Month grid of learning activity (learning timezone). Defaults to the current month. */
+export async function getMonthCalendar(month?: string | null, now = new Date()): Promise<MonthCalendar> {
+  const settings = await getSettings();
+  const today = dayKey(now, settings.timezone);
+  const first = await firstActivityDay();
+  const firstMonth = first ? first.slice(0, 7) : null;
+  const todayMonth = today.slice(0, 7);
+  let target = isMonthKey(month) ? month : todayMonth;
+  if (target > todayMonth) target = todayMonth;
+  if (firstMonth && target < firstMonth) target = firstMonth;
+  const rows = await prisma.dailyProgress.findMany({
+    where: { dayKey: { gte: `${target}-01`, lte: `${target}-31` } },
+    select: dailyRowSelect,
+  });
+  return buildMonthCalendar(target, rows, today, firstMonth);
+}
+
+/** All-time personal records from persisted daily progress, streaks and XP. */
+export async function getPersonalRecords(now = new Date()) {
+  const settings = await getSettings();
+  const [rows, days, xp] = await Promise.all([
+    prisma.dailyProgress.findMany({ select: dailyRowSelect }),
+    activeDayKeys(),
+    prisma.xpEvent.aggregate({ _sum: { amount: true } }),
+  ]);
+  const streak = computeStreaks(days, dayKey(now, settings.timezone));
+  return {
+    ...computePersonalRecords(rows, streak.longest, MIN_SAMPLE),
+    currentStreak: streak.current,
+    /** Null when gamification is disabled (XP is hidden with the rest of gamification). */
+    totalXp: settings.gamification ? (xp._sum.amount ?? 0) : null,
+  };
+}
+
+export type PersonalRecordsData = Awaited<ReturnType<typeof getPersonalRecords>>;
+
+/** Weekly goal for the current learning week, or null when gamification is off. */
+export async function getWeeklyGoal(now = new Date()) {
+  const settings = await getSettings();
+  if (!settings.gamification) return null;
+  return weeklyGoalProgress(await activeDayKeys(), dayKey(now, settings.timezone), settings.weeklyGoalDays);
+}

@@ -13,7 +13,8 @@ async function main() {
     const summary = await seedVocabulary(db);
     console.log(
       `Seed complete: ${summary.created} created, ${summary.updated} updated, ${summary.unchanged} unchanged, ` +
-        `${summary.skippedEdited} kept (edited by you), ${summary.invalid.length} invalid.`,
+        `${summary.skippedEdited} kept (edited by you), ${summary.invalid.length} invalid, ` +
+        `${summary.revalidated} revalidated.`,
     );
     for (const i of summary.invalid) console.warn(`  skipped ${i.file}: ${i.reason}`);
     if (summary.invalid.length > 0) process.exitCode = 1;

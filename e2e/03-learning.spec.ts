@@ -13,6 +13,15 @@ test.describe.serial("learning", () => {
     await expect(page.getByRole("article").getByRole("heading", { level: 2 })).not.toHaveText(firstWord);
     const secondWord = await page.getByRole("article").getByRole("heading", { level: 2 }).innerText();
 
+    // Learning-screen actions: practise more (extra exercise) and look back at the previous word.
+    await page.getByRole("button", { name: "Practise more" }).click();
+    await expect(page.getByRole("button", { name: "Extra practice added" })).toBeDisabled();
+    await page.getByRole("button", { name: /Previous words \(1\)/ }).click();
+    await expect(page.getByRole("dialog").getByRole("heading", { level: 2, name: firstWord, exact: true })).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(page.getByRole("dialog")).toBeHidden();
+    await expect(page.getByRole("alertdialog")).toBeHidden(); // Escape closed the dialog only, not "leave session"
+
     // Session recovery after a full reload.
     await page.reload();
     await expect(page.getByRole("article").getByRole("heading", { level: 2 })).toHaveText(secondWord);

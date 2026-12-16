@@ -17,10 +17,18 @@ import {
   vocabularyDocumentSchema,
   type VocabularyDocument,
 } from "@/lib/vocabulary/schema";
-import { mergeGenerated, type ProvenanceMap } from "@/lib/vocabulary/sections";
+import { changedSections, fillMissing, type ProvenanceMap } from "@/lib/vocabulary/sections";
 
 export const IMPORT_KINDS = ["LIST", "TEXT", "CSV", "JSON"] as const;
 export type ImportKind = (typeof IMPORT_KINDS)[number];
+
+/** Stored in ImportJob.options. */
+interface ImportJobOptions {
+  useAi?: boolean;
+  note?: string | null;
+  /** CSV/JSON items the learner completed with AI from the preview (saved with AI provenance). */
+  aiCompletedItems?: string[];
+}
 
 export const createImportSchema = z.object({
   kind: z.enum(IMPORT_KINDS),
@@ -272,13 +280,17 @@ export async function processNextImportItem(jobId: string) {
     ]),
   );
   const useAi = (job.options as { useAi?: boolean }).useAi === true;
+  // CSV/JSON rows (and earlier edits) already carry a parsed payload: a retry must never replace it with an empty draft.
+  const parsedExisting = item.payload ? safeParseVocabularyDocument(item.payload) : null;
+  const existingPayload = parsedExisting?.success ? parsedExisting.data : null;
   let payload: VocabularyDocument | null = null;
   let error: string | null = null;
   try {
     if (useAi) {
-      payload = (await generateVocabulary(item.term, { context: item.sourceContext })).doc;
+      const generated = (await generateVocabulary(item.term, { context: item.sourceContext })).doc;
+      payload = existingPayload ? fillMissing(existingPayload, generated).doc : generated;
     } else {
-      payload = { ...draftDocument(item.term), sourceContext: item.sourceContext };
+      payload = existingPayload ?? { ...draftDocument(item.term), sourceContext: item.sourceContext };
     }
   } catch (e) {
     error = e instanceof AIError || e instanceof AppError ? e.message : "Generation failed";
@@ -330,13 +342,16 @@ export async function updateImportItem(jobId: string, itemId: string, input: { d
 
 /**
  * Save selected items. New terms are created (READY when complete, otherwise
- * INCOMPLETE or DRAFT); existing terms are merged (empty sections filled,
- * manually edited sections preserved) or skipped.
+ * INCOMPLETE or DRAFT); existing terms are merged or skipped. Merging only fills
+ * fields and sections that are empty in the existing entry: existing content is
+ * never replaced, and an entry is not re-saved when nothing new was added.
  */
 export async function saveImportItems(jobId: string, input: { itemIds: string[]; duplicates: "merge" | "skip"; keepAsDraft?: boolean }) {
   const job = await prisma.importJob.findUnique({ where: { id: jobId } });
   if (!job) throw notFound("Import job");
-  const useAi = (job.options as { useAi?: boolean }).useAi === true;
+  const options = job.options as ImportJobOptions;
+  const useAi = options.useAi === true;
+  const aiItems = new Set(options.aiCompletedItems ?? []);
   const items = await prisma.importJobItem.findMany({ where: { jobId, id: { in: input.itemIds }, status: "GENERATED" } });
   const results: {
     itemId: string;
@@ -344,6 +359,8 @@ export async function saveImportItems(jobId: string, input: { itemIds: string[];
     outcome: "created" | "merged" | "skipped" | "failed";
     vocabularyId?: string;
     status?: string;
+    /** Sections filled in an existing entry (merge only). */
+    changedSections?: string[];
     error?: string;
   }[] = [];
   for (const item of items) {
@@ -351,23 +368,39 @@ export async function saveImportItems(jobId: string, input: { itemIds: string[];
       const doc = parseVocabularyDocument(item.payload);
       const existing = await prisma.vocabulary.findUnique({
         where: { normalizedKey: normalizedKey(doc.headword) },
-        select: { id: true, fieldProvenance: true },
+        select: { id: true, fieldProvenance: true, contentStatus: true },
       });
       if (existing) {
         if (input.duplicates === "skip") {
           results.push({ itemId: item.id, term: item.term, outcome: "skipped", vocabularyId: existing.id });
           continue;
         }
+        // Fill-only merge: existing content is never replaced, only empty fields and sections are filled.
         const current = await getVocabularyDocument(existing.id);
-        const merged = mergeGenerated(current, doc, (existing.fieldProvenance ?? {}) as ProvenanceMap);
-        merged.doc.senses = merged.doc.senses.map((s, i) => ({ ...s, id: current.senses[i]?.id }));
-        const saved = await saveVocabulary({ id: existing.id, doc: merged.doc, source: useAi ? "AI" : "IMPORT" });
+        const merged = fillMissing(current, doc, { provenance: (existing.fieldProvenance ?? {}) as ProvenanceMap });
+        const tagsChanged = merged.doc.tags.join("|") !== current.tags.join("|");
+        let status = existing.contentStatus;
+        if (changedSections(current, merged.doc).length > 0 || tagsChanged) {
+          const saved = await saveVocabulary({ id: existing.id, doc: merged.doc, source: aiItems.has(item.id) || useAi ? "AI" : "IMPORT" });
+          status = saved.status;
+        }
         await withWriteLock(() =>
-          prisma.importJobItem.update({ where: { id: item.id }, data: { status: "SAVED", savedVocabularyId: saved.id } }),
+          prisma.importJobItem.update({ where: { id: item.id }, data: { status: "SAVED", savedVocabularyId: existing.id } }),
         );
-        results.push({ itemId: item.id, term: item.term, outcome: "merged", vocabularyId: saved.id, status: saved.status });
+        results.push({
+          itemId: item.id,
+          term: item.term,
+          outcome: "merged",
+          vocabularyId: existing.id,
+          status,
+          changedSections: merged.applied,
+        });
       } else {
-        const saved = await saveVocabulary({ doc, source: useAi ? "AI" : "IMPORT", keepAsDraft: input.keepAsDraft });
+        const saved = await saveVocabulary({
+          doc,
+          source: aiItems.has(item.id) || useAi ? "AI" : "IMPORT",
+          keepAsDraft: input.keepAsDraft,
+        });
         await withWriteLock(() =>
           prisma.importJobItem.update({ where: { id: item.id }, data: { status: "SAVED", savedVocabularyId: saved.id } }),
         );
@@ -378,4 +411,53 @@ export async function saveImportItems(jobId: string, input: { itemIds: string[];
     }
   }
   return results;
+}
+
+export const completeImportItemsSchema = z.object({
+  itemIds: z.array(z.string()).min(1).max(50),
+  /** Learner confirmed that these terms (and their source sentences) may be sent to the AI provider. */
+  privacyConfirmed: z.boolean().default(false),
+});
+
+/**
+ * Complete CSV/JSON draft items with AI from the import preview.
+ * Only the headword and its source sentence are sent; the generated entry fills
+ * blanks in the imported payload and never replaces imported content.
+ */
+export async function completeImportItemsWithAi(jobId: string, input: z.input<typeof completeImportItemsSchema>) {
+  const opts = completeImportItemsSchema.parse(input);
+  const ai = await getAiConfig();
+  if (!ai.enabled) throw new AppError("AI_DISABLED", ai.reason ?? "AI is not available.", 409);
+  if (!opts.privacyConfirmed)
+    throw new AppError("PRIVACY_CONFIRMATION_REQUIRED", "Please confirm that these terms may be sent to the AI provider.", 400);
+  const job = await prisma.importJob.findUnique({ where: { id: jobId } });
+  if (!job) throw notFound("Import job");
+  const items = await prisma.importJobItem.findMany({
+    where: { jobId, id: { in: opts.itemIds }, status: "GENERATED" },
+    orderBy: { order: "asc" },
+  });
+  const results: { itemId: string; term: string; ok: boolean; score?: number; ready?: boolean; error?: string }[] = [];
+  for (const item of items) {
+    try {
+      const current = parseVocabularyDocument(item.payload ?? { headword: item.term });
+      const generated = (await generateVocabulary(item.term, { context: item.sourceContext ?? current.sourceContext })).doc;
+      const merged = fillMissing(current, generated).doc;
+      const report = assessCompleteness(merged);
+      await withWriteLock(() =>
+        prisma.$transaction(async (tx) => {
+          const fresh = await tx.importJob.findUniqueOrThrow({ where: { id: jobId }, select: { options: true } });
+          const o = fresh.options as ImportJobOptions;
+          const aiCompletedItems = [...new Set([...(o.aiCompletedItems ?? []), item.id])];
+          await tx.importJobItem.update({ where: { id: item.id }, data: { payload: merged as Prisma.InputJsonValue, error: null } });
+          await tx.importJob.update({ where: { id: jobId }, data: { options: { ...o, aiCompletedItems } as Prisma.InputJsonValue } });
+        }),
+      );
+      results.push({ itemId: item.id, term: item.term, ok: true, score: report.score, ready: report.ready });
+    } catch (e) {
+      const message = e instanceof AIError || e instanceof AppError ? e.message : "Generation failed";
+      results.push({ itemId: item.id, term: item.term, ok: false, error: message });
+      if (e instanceof AIError && (e.code === "AI_BUDGET_EXCEEDED" || e.code === "AI_DISABLED")) break;
+    }
+  }
+  return { results };
 }

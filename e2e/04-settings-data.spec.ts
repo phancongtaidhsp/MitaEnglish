@@ -36,6 +36,31 @@ test.describe("settings & data", () => {
     check();
   });
 
+  test("replace restore brings back the exact backed-up state", async ({ page, request }) => {
+    const check = failOnPageErrors(page);
+    const list = await (await request.get("/api/vocabulary?q=encounter&pageSize=10")).json();
+    const id = (list.items as { id: string; headword: string }[]).find((i) => i.headword === "encounter")!.id;
+    // State A: favourite. Back it up, then change to state B (not favourite).
+    await request.post(`/api/vocabulary/${id}/actions`, { data: { action: "favorite", value: true } });
+    const body = await (await request.get("/api/backup")).text();
+    await request.post(`/api/vocabulary/${id}/actions`, { data: { action: "favorite", value: false } });
+
+    await page.goto("/settings#data");
+    await page
+      .locator("#data input[type=file]")
+      .setInputFiles({ name: "backup.json", mimeType: "application/json", buffer: Buffer.from(body) });
+    await expect(page.getByText(/entries already exist/)).toBeVisible();
+    await page.getByText("Replace — delete all current data").click();
+    await page.getByRole("button", { name: "Replace all data…" }).click();
+    await expect(page.getByRole("alertdialog")).toContainText("A safety backup of the current data is written first");
+    await page.getByRole("button", { name: "Replace data", exact: true }).click();
+    await expect(page.getByText("Backup restored")).toBeVisible({ timeout: 30_000 });
+
+    const after = await (await request.get(`/api/vocabulary/${id}`)).json();
+    expect(after.view.isFavorite).toBe(true);
+    check();
+  });
+
   test("dark mode", async ({ page }) => {
     await page.goto("/");
     await page.getByRole("button", { name: "Change theme" }).first().click();

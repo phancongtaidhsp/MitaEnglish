@@ -14,19 +14,19 @@ Read `AGENTS.md` too: this is Next.js 16 — check `node_modules/next/dist/docs/
 
 ## Commands
 
-| Task                                       | Command                                                                        |
-| ------------------------------------------ | ------------------------------------------------------------------------------ |
-| Dev server (real data, 127.0.0.1:3000)     | `pnpm dev`                                                                     |
-| QA dev server (data/qa.db, mock AI, :3001) | `pnpm db:setup:qa && pnpm dev:qa`                                              |
-| First setup                                | `pnpm install && pnpm db:setup`                                                |
-| Prisma client / migrations                 | `pnpm db:generate`, `pnpm db:migrate` (deploy), `pnpm db:migrate:dev` (create) |
-| Seed (idempotent)                          | `pnpm db:seed`                                                                 |
-| Validate seed content                      | `pnpm db:validate` (`--verbose`), report: `pnpm db:report`                     |
-| Types / lint / format                      | `pnpm typecheck`, `pnpm lint`, `pnpm format`                                   |
-| Unit / integration tests                   | `pnpm test`, `pnpm test:integration`                                           |
-| E2E (builds if needed)                     | `pnpm test:e2e` (visual capture: `pnpm test:visual`)                           |
-| Everything except E2E                      | `pnpm verify`                                                                  |
-| Docker                                     | `docker compose up -d --build`                                                 |
+| Task                                       | Command                                                                                  |
+| ------------------------------------------ | ---------------------------------------------------------------------------------------- |
+| Dev server (real data, 127.0.0.1:3000)     | `pnpm dev`                                                                               |
+| QA dev server (data/qa.db, mock AI, :3001) | `pnpm db:setup:qa && pnpm dev:qa`                                                        |
+| First setup                                | `pnpm install && pnpm db:setup`                                                          |
+| Prisma client / migrations                 | `pnpm db:generate`, `pnpm db:migrate` (deploy), `pnpm db:migrate:dev` (create)           |
+| Seed (idempotent)                          | `pnpm db:seed`                                                                           |
+| Validate seed content                      | `pnpm db:validate` (`--verbose`), report: `pnpm db:report`                               |
+| Types / lint / format                      | `pnpm typecheck`, `pnpm lint`, `pnpm format`                                             |
+| Unit / integration tests                   | `pnpm test`, `pnpm test:integration` (`INTEGRATION_DB_NAME=x.db` for a separate test DB) |
+| E2E (builds if needed)                     | `pnpm test:e2e` (visual capture: `pnpm test:visual`)                                     |
+| Everything except E2E                      | `pnpm verify`                                                                            |
+| Docker                                     | `docker compose up -d --build`                                                           |
 
 ## Architecture conventions
 
@@ -68,6 +68,9 @@ translation and highlights that occur in the sentence. A DB trigger forbids READ
 
 - FSRS via ts-fsrs 5.4.2 (FSRS-6). Two independent cards per sense: RECOGNITION and PRODUCTION.
 - Reviews are idempotent (`clientRequestId`), optimistic-locked (`version`), atomic, undoable (snapshot).
-- Practice attempts never change FSRS state. Learning status/weak rules: `src/server/progress/classification.ts`.
+- Practice attempts never change FSRS state. Learning status/weak rules: `src/server/progress/classification.ts`
+  (refreshed daily and on rule changes: `src/server/progress/refresh.ts`). Adaptive/remedial selection: `src/lib/practice/adaptive.ts`.
+- Merges of imported or AI content are fill-only (`fillMissing` in `src/lib/vocabulary/sections.ts`): never replace existing content.
+- Before claiming a feature is done, check it against the original spec in code; `docs/PROGRESS.md` records the 2026-12-16 re-audit.
 - AI is optional. Core learning must work without `OPENAI_API_KEY`. Tests use `AI_PROVIDER=mock`.
   Never make paid AI calls without the user's explicit authorization.

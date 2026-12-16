@@ -132,6 +132,104 @@ function ItemDialog({ job, item, onClose, onSaved }: { job: Job; item: JobItem; 
   );
 }
 
+function AiCompleteDialog({
+  job,
+  items,
+  ai,
+  onClose,
+  onDone,
+}: {
+  job: Job;
+  items: JobItem[];
+  ai: { provider: string; baseUrl: string; model: string };
+  onClose: () => void;
+  onDone: () => Promise<unknown>;
+}) {
+  const [confirmed, setConfirmed] = useState(false);
+  const [progress, setProgress] = useState<{ done: number; total: number } | null>(null);
+  const run = async () => {
+    setProgress({ done: 0, total: items.length });
+    let ok = 0;
+    let failed = 0;
+    try {
+      for (let i = 0; i < items.length; i += 5) {
+        const chunk = items.slice(i, i + 5);
+        const r = await api<{ results: { ok: boolean; error?: string }[] }>(`/api/import/${job.id}`, {
+          method: "POST",
+          body: { action: "complete", itemIds: chunk.map((c) => c.id), privacyConfirmed: true },
+        });
+        ok += r.results.filter((x) => x.ok).length;
+        const errors = r.results.filter((x) => !x.ok);
+        failed += errors.length;
+        setProgress({ done: Math.min(items.length, i + chunk.length), total: items.length });
+        if (errors.some((x) => /budget/i.test(x.error ?? ""))) {
+          toast.error(errors[0]?.error ?? "AI budget reached");
+          break;
+        }
+      }
+      toast.success(`AI completed ${ok} of ${items.length} items`, {
+        description: `${failed ? `${failed} failed · ` : ""}Imported content was kept; AI only filled what was missing. Review before saving.`,
+      });
+    } catch (e) {
+      toast.error(errorMessage(e));
+    } finally {
+      await onDone();
+      onClose();
+    }
+  };
+  return (
+    <Dialog open onOpenChange={(o) => !o && !progress && onClose()}>
+      <DialogContent className="max-h-[90dvh] overflow-y-auto sm:max-w-xl">
+        <DialogHeader>
+          <DialogTitle>
+            Complete {items.length} draft{items.length === 1 ? "" : "s"} with AI
+          </DialogTitle>
+          <DialogDescription>
+            AI fills only the fields that are still empty. Content from your file is never replaced, and AI content stays unverified.
+          </DialogDescription>
+        </DialogHeader>
+        <div className="border-warning/40 bg-warning/8 rounded-xl border p-3.5">
+          <div className="flex items-center gap-2 text-[13.5px] font-semibold">
+            <ShieldAlert className="text-warning size-4" /> These terms will be sent to an external AI provider
+          </div>
+          <p className="text-muted-foreground mt-1 text-[12.5px]">
+            Destination: {ai.provider === "mock" ? "mock provider (tests, nothing leaves this computer)" : ai.baseUrl} · model {ai.model}.
+            Each headword is sent with its source sentence, if any.
+          </p>
+          <ul className="bg-background mt-2 max-h-40 space-y-0.5 overflow-auto rounded-lg p-2.5 text-[12px]">
+            {items.map((i) => (
+              <li key={i.id}>
+                <b>{i.term}</b>
+                {i.sourceContext ? <span className="text-muted-foreground"> — “{i.sourceContext}”</span> : null}
+              </li>
+            ))}
+          </ul>
+          <label className="mt-2 flex items-center gap-2 text-[13px]">
+            <Checkbox checked={confirmed} onCheckedChange={(v) => setConfirmed(!!v)} disabled={!!progress} /> I reviewed this list and
+            confirm it may be sent.
+          </label>
+        </div>
+        {progress && (
+          <div className="flex items-center gap-3">
+            <Progress value={Math.round((progress.done / progress.total) * 100)} className="flex-1" />
+            <span className="tabular text-muted-foreground text-[13px]">
+              {progress.done}/{progress.total}
+            </span>
+          </div>
+        )}
+        <DialogFooter>
+          <Button variant="ghost" onClick={onClose} disabled={!!progress}>
+            Cancel
+          </Button>
+          <Button onClick={run} disabled={!confirmed || !!progress}>
+            {progress ? <Loader2 className="animate-spin" /> : <Sparkles />} Complete with AI
+          </Button>
+        </DialogFooter>
+      </DialogContent>
+    </Dialog>
+  );
+}
+
 export function ImportWizard({
   initialJobId,
   recentJobs,
@@ -155,6 +253,7 @@ export function ImportWizard({
   const [keepAsDraft, setKeepAsDraft] = useState(false);
   const [saving, setSaving] = useState(false);
   const [openItem, setOpenItem] = useState<JobItem | null>(null);
+  const [aiComplete, setAiComplete] = useState<JobItem[] | null>(null);
   const stopRef = useRef(false);
   const fileRef = useRef<HTMLInputElement>(null);
 
@@ -238,6 +337,8 @@ export function ImportWizard({
   if (job) {
     const pct = job.total ? Math.round((job.processed / job.total) * 100) : 0;
     const selectable = job.items.filter((i) => i.status === "GENERATED");
+    // CSV/JSON drafts (and any other incomplete preview) can be completed with AI when it is configured.
+    const completable = selectable.filter((i) => selected.has(i.id) && i.completeness && !i.completeness.ready);
     return (
       <div className="space-y-4">
         <Section
@@ -300,6 +401,17 @@ export function ImportWizard({
               <label className="flex items-center gap-1.5">
                 <Switch checked={keepAsDraft} onCheckedChange={setKeepAsDraft} /> Save as drafts
               </label>
+              {ai.enabled && !job.options.useAi && (
+                <Button
+                  size="sm"
+                  variant="outline"
+                  disabled={completable.length === 0 || saving || running}
+                  onClick={() => setAiComplete(completable)}
+                  title="Fill missing information in the selected incomplete drafts with AI"
+                >
+                  <Sparkles /> Complete {completable.length || ""} with AI
+                </Button>
+              )}
               <Button size="sm" disabled={selected.size === 0 || saving || running} onClick={save}>
                 {saving ? <Loader2 className="animate-spin" /> : <Check />} Save selected
               </Button>
@@ -399,6 +511,9 @@ export function ImportWizard({
           </ul>
         </div>
         {openItem && <ItemDialog job={job} item={openItem} onClose={() => setOpenItem(null)} onSaved={() => load(job.id)} />}
+        {aiComplete && (
+          <AiCompleteDialog job={job} items={aiComplete} ai={ai} onClose={() => setAiComplete(null)} onDone={() => load(job.id)} />
+        )}
       </div>
     );
   }

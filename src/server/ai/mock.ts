@@ -1,4 +1,4 @@
-import type { AIProvider, ChatRequest, StructuredRequest } from "./provider";
+import { AIError, type AIProvider, type ChatRequest, type StructuredRequest } from "./provider";
 
 /**
  * Deterministic provider for automated tests and offline demos (AI_PROVIDER=mock).
@@ -6,9 +6,14 @@ import type { AIProvider, ChatRequest, StructuredRequest } from "./provider";
  * as mock output, so verification never pretends live AI was exercised.
  */
 
+/** First <untrusted_text> block after a label (prompts wrap learner data; see prompts.ts `untrusted`). */
+function wrappedAfter(text: string, label: string): string | null {
+  const m = text.match(new RegExp(`${label}[\\s\\S]{0,60}?<untrusted_text>([\\s\\S]*?)</untrusted_text>`));
+  return m?.[1] ?? null;
+}
+
 function extractTerm(text: string): string {
-  const m = text.match(/TERM:\s*"?([^"\n]+)"?/);
-  return (m?.[1] ?? "sample term").trim();
+  return (wrappedAfter(text, "TERM") ?? "sample term").trim();
 }
 
 function mockVocabulary(term: string) {
@@ -104,8 +109,7 @@ const fixtures: Record<string, (req: StructuredRequest<unknown>) => unknown> = {
   "vocabulary.generate": (req) => mockVocabulary(extractTerm(req.user)),
   "vocabulary.enrich": (req) => mockVocabulary(extractTerm(req.user)),
   "evaluate.sentence": (req) => {
-    const m = req.user.match(/SENTENCE:\s*"([^"]*)"/);
-    const sentence = m?.[1] ?? "";
+    const sentence = wrappedAfter(req.user, "Learner sentence:") ?? "";
     const ok = !/\babout the risks\b/i.test(sentence);
     return {
       isCorrect: ok,
@@ -180,8 +184,11 @@ export class MockProvider implements AIProvider {
   async generateStructured<T>(_model: string, req: StructuredRequest<T>) {
     const make = fixtures[req.task];
     if (!make) throw new Error(`No mock fixture for task ${req.task}`);
-    const data = req.schema.parse(make(req as StructuredRequest<unknown>));
-    return { data, usage: { inputTokens: Math.ceil(req.user.length / 4), outputTokens: 200 } };
+    const usage = { inputTokens: Math.ceil(req.user.length / 4), outputTokens: 200 };
+    // Same contract as the real provider: off-schema output is AI_INVALID_OUTPUT (with usage), never a raw ZodError.
+    const parsed = req.schema.safeParse(make(req as StructuredRequest<unknown>));
+    if (!parsed.success) throw new AIError("AI_INVALID_OUTPUT", "The AI response did not match the expected structure.", false, usage);
+    return { data: parsed.data, usage };
   }
   async chat(_model: string, req: ChatRequest) {
     const last = req.messages.at(-1)?.content ?? "";

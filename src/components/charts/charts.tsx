@@ -339,5 +339,8 @@ export function ActivityHeatmap({ days, label = "activities" }: { days: { day: s
 
 export const shortDay = (k: string) =>
   new Date(`${k}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+/** "Dec 2026" from a YYYY-MM or YYYY-MM-DD key. */
+export const monthLabel = (k: string) =>
+  new Date(`${k.slice(0, 7)}-01T00:00:00Z`).toLocaleDateString("en-GB", { month: "short", year: "numeric", timeZone: "UTC" });
 export const weekday = (k: string) => new Date(`${k}T00:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", timeZone: "UTC" });
 export const pct = (v: unknown) => (typeof v === "number" ? `${Math.round(v * 100)}%` : "—");

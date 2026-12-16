@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, CheckCircle2, Hourglass, Loader2, Pause, Play, X } from "lucide-react";
+import { Check, CheckCircle2, ChevronLeft, ChevronRight, Dumbbell, Heart, Hourglass, Loader2, Pause, Play, X } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -17,6 +17,7 @@ import {
   AlertDialogTitle,
 } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Kbd } from "@/components/learn/kbd";
 import { VocabularyLearningView } from "@/components/vocab/vocabulary-view";
 import { useShortcuts } from "@/hooks/use-shortcuts";
@@ -69,6 +70,10 @@ export interface SessionState {
   };
   steps: StepInfo[];
   current: CurrentItem | null;
+  /** Words already introduced in this session (for previous/next navigation). */
+  introduced: string[];
+  /** Words with an extra exercise queued via "Practise more". */
+  extraPractice: string[];
   finished: boolean;
   summary: SessionSummary | null;
 }
@@ -280,8 +285,16 @@ export function SessionRunner({ initial }: { initial: SessionState }) {
                 view={current.introduce.vocabulary}
                 revisit={current.introduce.revisit}
                 busy={busy}
+                introduced={state.introduced ?? []}
+                extraQueued={(state.extraPractice ?? []).includes(current.introduce.vocabulary.id)}
                 onContinue={() => act(current.id, { action: "complete" })}
                 onKnown={() => act(current.id, { action: "known" })}
+                onExtra={async () => {
+                  if (await act(current.id, { action: "extra" }))
+                    toast.success("Added to practice", {
+                      description: "An extra exercise for this word is waiting at the end of the session.",
+                    });
+                }}
               />
             )}
 
@@ -422,20 +435,107 @@ export function SessionRunner({ initial }: { initial: SessionState }) {
   );
 }
 
+/** Favorite toggle for the learning screen (same endpoint as the library detail page). */
+function FavoriteButton({ id, initial }: { id: string; initial: boolean }) {
+  const [fav, setFav] = useState(initial);
+  return (
+    <Button
+      size="icon-sm"
+      variant="outline"
+      aria-label={fav ? "Remove from favorites" : "Add to favorites"}
+      aria-pressed={fav}
+      onClick={async () => {
+        setFav(!fav);
+        try {
+          await api(`/api/vocabulary/${id}/actions`, { method: "POST", body: { action: "favorite", value: !fav } });
+        } catch (e) {
+          setFav(fav);
+          toast.error(errorMessage(e));
+        }
+      }}
+    >
+      <Heart className={cn(fav && "fill-status-weak text-status-weak")} />
+    </Button>
+  );
+}
+
+/**
+ * Read-only previous/next browser over the words already introduced in this session,
+ * so the learner can look back without changing the session's position.
+ */
+function IntroducedBrowser({ ids, open, onOpenChange }: { ids: string[]; open: boolean; onOpenChange: (open: boolean) => void }) {
+  const [index, setIndex] = useState(ids.length - 1);
+  const [views, setViews] = useState<Record<string, VocabularyView>>({});
+  const [error, setError] = useState<string | null>(null);
+  const id = ids[index];
+  useEffect(() => {
+    if (!open || !id || views[id]) return;
+    let cancelled = false;
+    api<{ view: VocabularyView }>(`/api/vocabulary/${id}`)
+      .then((r) => !cancelled && setViews((v) => ({ ...v, [id]: r.view })))
+      .catch((e) => !cancelled && setError(errorMessage(e)));
+    return () => {
+      cancelled = true;
+    };
+  }, [open, id, views]);
+  const view = id ? views[id] : undefined;
+  return (
+    <Dialog open={open} onOpenChange={onOpenChange}>
+      <DialogContent className="max-h-[90dvh] overflow-y-auto sm:max-w-2xl">
+        <DialogHeader>
+          <DialogTitle>Words from this session</DialogTitle>
+          <DialogDescription>
+            Word {index + 1} of {ids.length}. Looking back does not change your place in the session.
+          </DialogDescription>
+        </DialogHeader>
+        <div className="flex items-center justify-between gap-2">
+          <Button variant="outline" size="sm" disabled={index <= 0} onClick={() => setIndex((i) => i - 1)}>
+            <ChevronLeft /> Previous
+          </Button>
+          <Button variant="outline" size="sm" disabled={index >= ids.length - 1} onClick={() => setIndex((i) => i + 1)}>
+            Next <ChevronRight />
+          </Button>
+        </div>
+        {error ? (
+          <p className="text-destructive text-sm">{error}</p>
+        ) : view ? (
+          <VocabularyLearningView view={view} mode="learn" />
+        ) : (
+          <div className="text-muted-foreground flex items-center gap-2 py-10 text-sm">
+            <Loader2 className="size-4 animate-spin" /> Loading…
+          </div>
+        )}
+      </DialogContent>
+    </Dialog>
+  );
+}
+
 function IntroduceItem({
   view,
   revisit,
   busy,
+  introduced,
+  extraQueued,
   onContinue,
   onKnown,
+  onExtra,
 }: {
   view: VocabularyView;
   revisit: boolean;
   busy: boolean;
+  introduced: string[];
+  extraQueued: boolean;
   onContinue: () => void;
   onKnown: () => void;
+  onExtra: () => void;
 }) {
-  useShortcuts({ enter: () => !busy && onContinue() });
+  const [browsing, setBrowsing] = useState(false);
+  const previous = introduced.filter((x) => x !== view.id);
+  useShortcuts({
+    enter: () => {
+      if (!busy && !browsing) onContinue();
+    },
+  });
   return (
     <div className="mx-auto max-w-2xl">
       <div className="bg-card rounded-3xl border p-6 shadow-[0_1px_3px_rgb(0_0_0/0.04),0_8px_24px_-12px_rgb(0_0_0/0.08)] sm:p-8">
@@ -444,8 +544,29 @@ function IntroduceItem({
             You&apos;ve found this word difficult. Read it again slowly — notice the examples, collocations and common mistakes.
           </p>
         )}
-        <VocabularyLearningView view={view} mode="learn" />
+        <VocabularyLearningView
+          view={view}
+          mode="learn"
+          actions={
+            <>
+              <FavoriteButton id={view.id} initial={view.isFavorite} />
+              <Button size="sm" variant="outline" disabled={busy || extraQueued} onClick={onExtra}>
+                <Dumbbell /> {extraQueued ? "Extra practice added" : "Practise more"}
+              </Button>
+            </>
+          }
+        />
       </div>
+      {previous.length > 0 && (
+        <>
+          <div className="mt-3 flex justify-start">
+            <Button variant="ghost" size="sm" onClick={() => setBrowsing(true)}>
+              <ChevronLeft /> Previous words ({previous.length})
+            </Button>
+          </div>
+          {browsing && <IntroducedBrowser ids={previous} open={browsing} onOpenChange={setBrowsing} />}
+        </>
+      )}
       <div className="from-background via-background to-background/0 sticky bottom-0 mt-4 flex items-center gap-2 bg-gradient-to-t pt-3 pb-[max(env(safe-area-inset-bottom),12px)]">
         {!revisit && (
           <Button

@@ -145,7 +145,47 @@ function examplesOf(item: TargetItem, kinds?: ExampleSentence["kind"][]): Exampl
   const s = sense(item);
   const all = item.doc.senses.flatMap((x) => x.examples);
   const own = s.examples.length ? s.examples : all;
-  return kinds ? own.filter((e) => kinds.includes(e.kind)).concat(kinds ? [] : []) : own;
+  return kinds ? own.filter((e) => kinds.includes(e.kind)) : own;
+}
+
+/**
+ * Sentence completion restricted to one context (workplace, daily conversation, IELTS).
+ * Same data shape and grading as FILL_BLANK, so the same UI renders it.
+ */
+function contextCloze(
+  type: ExerciseType,
+  item: TargetItem,
+  rng: Rng,
+  kinds: ExampleSentence["kind"][],
+  instruction: string,
+): GeneratedExercise | null {
+  const candidates = examplesOf(item, kinds).filter((e) => e.highlights.length > 0);
+  if (!candidates.length) return null;
+  const ex = rng.pick(candidates);
+  const cloze = makeCloze(ex.en, ex.highlights);
+  if (!cloze) return null;
+  return {
+    public: {
+      type,
+      instruction,
+      skill: "PRODUCTION",
+      vocabularyId: item.id,
+      headword: null,
+      data: {
+        sentence: cloze.cloze,
+        translationVi: ex.vi,
+        blanks: cloze.answers.length,
+        context: ex.context,
+        kind: EXAMPLE_KIND_LABELS[ex.kind],
+        dialogue: type === "CONVERSATION",
+      },
+      hint: hintFor(cloze.answers.join(" ")),
+    },
+    private: { kind: "blanks", accepted: cloze.answers.map(acceptedForSurface), otherForms: wordForms(item.doc) },
+    explanationVi: explanation(item, `Câu đầy đủ: ${ex.en}`),
+    senseIndex: item.senseIndex ?? 0,
+    vocabularyIds: [item.id],
+  };
 }
 
 // ───────────────────────── Generators ─────────────────────────
@@ -228,6 +268,14 @@ const generators: Record<ExerciseType, (item: TargetItem, ctx: GenerateContext, 
       vocabularyIds: [item.id],
     };
   },
+
+  WORKPLACE_CLOZE: (item, _ctx, rng) => contextCloze("WORKPLACE_CLOZE", item, rng, ["WORKPLACE"], "Complete the workplace message"),
+
+  CONVERSATION: (item, _ctx, rng) =>
+    contextCloze("CONVERSATION", item, rng, ["DAILY", "GENERAL"], "Complete what you would say in this conversation"),
+
+  IELTS_CLOZE: (item, _ctx, rng) =>
+    contextCloze("IELTS_CLOZE", item, rng, ["IELTS_SPEAKING", "IELTS_WRITING"], "Complete the IELTS sentence"),
 
   RECALL_WORD(item, _ctx, rng) {
     const s = sense(item);
@@ -450,6 +498,26 @@ const generators: Record<ExerciseType, (item: TargetItem, ctx: GenerateContext, 
       .filter((x): x is { item: TargetItem; ex: ExampleSentence } => x !== null);
     if (sentences.length < 2) return null;
     const passage = sentences.map((x) => x.ex.en).join(" ");
+
+    // Comprehension variant: which statement is NOT in the passage? Options are Vietnamese renderings of
+    // the passage's sentences plus one real example of the same words that the passage does not contain,
+    // so answering requires understanding each sentence, not spotting a word.
+    const used = new Set(sentences.map((x) => x.ex.en));
+    const outside = group.flatMap((g) => examplesOf(g).filter((e) => !used.has(e.en) && e.vi.trim()));
+    if (rng.int(2) === 0 && outside.length > 0) {
+      const notSaid = rng.pick(outside);
+      return choiceExercise(
+        "READING",
+        item,
+        rng,
+        notSaid.vi,
+        sentences.map((x) => x.ex.vi),
+        { passage, question: "Which statement is NOT said in the passage?", comprehension: true },
+        "Read the short passage and answer the comprehension question",
+        `Không có trong đoạn văn: ${notSaid.en}\n` + sentences.map((x) => `${x.ex.en}\n→ ${x.ex.vi}`).join("\n"),
+      );
+    }
+
     const target = sentences[0]!;
     const correct = target.ex.highlights[0]!;
     const distractors = sentences.slice(1).map((x) => x.ex.highlights[0]!);

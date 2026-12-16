@@ -51,6 +51,9 @@ export interface AiEvaluation {
   targetWordUsedCorrectly: boolean;
 }
 
+/** Sentence-completion types that share the blanks UI and grading. */
+const BLANK_TYPES = new Set(["FILL_BLANK", "WORKPLACE_CLOZE", "CONVERSATION", "IELTS_CLOZE"]);
+
 const CHOICE_TYPES = new Set([
   "MCQ_MEANING",
   "MCQ_WORD",
@@ -178,7 +181,8 @@ function AiEvaluationView({ evaluation }: { evaluation: AiEvaluation }) {
 }
 
 function SpeechInput({ onText, expected }: { onText: (t: string) => void; expected?: string }) {
-  const rec = useSpeechRecognition("en-US");
+  const prefs = usePreferences();
+  const rec = useSpeechRecognition(prefs.preferredAccent === "UK" ? "en-GB" : "en-US");
   const last = useRef("");
   useEffect(() => {
     if (rec.transcript && rec.transcript !== last.current) {
@@ -280,7 +284,7 @@ export function ExerciseCard({
 
   const canSubmit = useMemo(() => {
     if (CHOICE_TYPES.has(type)) return choice !== null;
-    if (type === "FILL_BLANK") return blanks.some((b) => b.trim());
+    if (BLANK_TYPES.has(type)) return blanks.some((b) => b.trim());
     if (type === "MATCHING") return pairs.every((p) => p !== null);
     return text.trim().length > 0;
   }, [type, choice, blanks, pairs, text]);
@@ -289,7 +293,7 @@ export function ExerciseCard({
     if (busy || feedback) return;
     if (overrideChoice !== undefined) setChoice(overrideChoice);
     const c = overrideChoice ?? choice;
-    const answer = CHOICE_TYPES.has(type) ? c : type === "FILL_BLANK" ? blanks : type === "MATCHING" ? pairs : text;
+    const answer = CHOICE_TYPES.has(type) ? c : BLANK_TYPES.has(type) ? blanks : type === "MATCHING" ? pairs : text;
     if (!CHOICE_TYPES.has(type) && !canSubmit) return;
     if (CHOICE_TYPES.has(type) && c === null) return;
     setBusy(true);
@@ -375,14 +379,15 @@ export function ExerciseCard({
               <p className="font-medium">{String(d.question)}</p>
             </div>
           )}
-          {type === "FILL_BLANK" && (
+          {BLANK_TYPES.has(type) && (
             <div className="space-y-2">
               {typeof d.context === "string" && (
                 <div className="text-muted-foreground text-[12px] font-medium tracking-wide uppercase">
                   {String(d.kind ?? "")} · {d.context}
                 </div>
               )}
-              <p className="text-[17px] leading-loose">
+              <p className={cn("text-[17px] leading-loose", d.dialogue === true && "bg-muted/50 rounded-2xl rounded-tl-sm px-4 py-2")}>
+                {d.dialogue === true && <span className="text-muted-foreground mr-1.5 text-[13px] font-medium">You:</span>}
                 {String(d.sentence)
                   .split("_____")
                   .map((part, i, arr) => (
@@ -617,6 +622,12 @@ export function ExerciseCard({
                 spellCheck={false}
                 className="h-11 text-[16px]"
               />
+              {/* Recall through speech: say the word instead of typing it (no expected text: it would reveal the answer). */}
+              {(type === "RECALL_WORD" || type === "COLLOCATION") && !feedback && (
+                <div className="mt-2">
+                  <SpeechInput onText={(t) => setText(t.replace(/[.!?,]+$/, "").trim())} />
+                </div>
+              )}
             </form>
           )}
 

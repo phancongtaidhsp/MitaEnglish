@@ -132,8 +132,9 @@ export function buildCardView(opts: {
       const col = sense.collocations[seed % Math.max(1, sense.collocations.length)];
       if (col) {
         const c = makeCloze(col.example, col.highlights);
-        front.cloze = c?.cloze ?? col.example;
-        front.clozeVi = col.exampleVi;
+        // Never fall back to the full example: it contains the answer. The Vietnamese meaning still prompts.
+        front.cloze = c?.cloze;
+        front.clozeVi = c ? col.exampleVi : undefined;
         front.meaningVi = col.meaningVi;
         clozeAnswer = c?.answers.join(" … ") ?? null;
       }

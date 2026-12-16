@@ -62,3 +62,68 @@ export const ACHIEVEMENTS: AchievementDefinition[] = [
   { key: "weak-recovery", name: "Comeback", description: "Recover a word that was marked weak.", icon: "heart-pulse", sortOrder: 8 },
   { key: "active-25", name: "Active vocabulary 25", description: "Reach 25 words in your active vocabulary.", icon: "zap", sortOrder: 9 },
 ];
+
+// ───────────────────────── Weekly goal ─────────────────────────
+
+export interface WeeklyGoalDay {
+  day: string;
+  active: boolean;
+  isToday: boolean;
+  isFuture: boolean;
+}
+
+export interface WeeklyGoalProgress {
+  /** Monday of the current learning week (YYYY-MM-DD, learning timezone). */
+  weekStart: string;
+  weekEnd: string;
+  goalDays: number;
+  activeDays: number;
+  met: boolean;
+  /** Days still needed to reach the goal (0 when met). */
+  remaining: number;
+  /** Days left in the week that can still count, including today when it is not active yet. */
+  daysLeft: number;
+  /** False when the goal can no longer be reached this week. */
+  reachable: boolean;
+  days: WeeklyGoalDay[];
+}
+
+const keyToUtc = (key: string) => {
+  const [y, m, d] = key.split("-").map(Number) as [number, number, number];
+  return Date.UTC(y, m - 1, d);
+};
+const shiftKey = (key: string, days: number) => new Date(keyToUtc(key) + days * 86_400_000).toISOString().slice(0, 10);
+
+/** Monday-based start of the week that contains `day` (day keys are calendar dates, so UTC arithmetic is exact). */
+export function weekStartOf(day: string): string {
+  const dow = (new Date(keyToUtc(day)).getUTCDay() + 6) % 7;
+  return shiftKey(day, -dow);
+}
+
+/**
+ * Progress toward the weekly study-day goal for the learning week (Mon–Sun) containing `today`.
+ * `activeDays` are learning-day keys (learning timezone) that count as studied.
+ */
+export function weeklyGoalProgress(activeDays: Iterable<string>, today: string, goalDays: number): WeeklyGoalProgress {
+  const goal = Math.min(7, Math.max(1, Math.round(goalDays)));
+  const set = new Set(activeDays);
+  const weekStart = weekStartOf(today);
+  const days = Array.from({ length: 7 }, (_, i) => {
+    const day = shiftKey(weekStart, i);
+    return { day, active: day <= today && set.has(day), isToday: day === today, isFuture: day > today };
+  });
+  const active = days.filter((d) => d.active).length;
+  const daysLeft = days.filter((d) => d.isFuture || (d.isToday && !d.active)).length;
+  const remaining = Math.max(0, goal - active);
+  return {
+    weekStart,
+    weekEnd: days[6]!.day,
+    goalDays: goal,
+    activeDays: active,
+    met: active >= goal,
+    remaining,
+    daysLeft,
+    reachable: remaining <= daysLeft,
+    days,
+  };
+}
