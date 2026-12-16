@@ -37,6 +37,15 @@ describe("isSameOriginWrite", () => {
     expect(isSameOriginWrite(method, h, new URL("http://127.0.0.1:3000/api/x"), undefined)).toBe(ok);
   });
 
+  it("compares with the Host header, not NextRequest's loopback-normalized URL", () => {
+    // NextRequest rewrites 127.0.0.1 to localhost in nextUrl; the browser still sends the real origin.
+    const normalized = new URL("http://localhost:3000/api/x");
+    const h = new Headers({ origin: "http://127.0.0.1:3000", host: "127.0.0.1:3000" });
+    expect(isSameOriginWrite("POST", h, normalized, undefined)).toBe(true);
+    const evil = new Headers({ origin: "https://evil.com", host: "127.0.0.1:3000" });
+    expect(isSameOriginWrite("POST", evil, normalized, undefined)).toBe(false);
+  });
+
   it("uses APP_URL when given", () => {
     const h = new Headers({ origin: "https://vocab.example.com" });
     expect(isSameOriginWrite("POST", h, new URL("http://10.0.0.5:3000/api/x"), "https://vocab.example.com")).toBe(true);

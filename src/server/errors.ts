@@ -16,6 +16,8 @@ export class AppError extends Error {
 export const notFound = (what: string) => new AppError("NOT_FOUND", `${what} not found`, 404);
 export const conflict = (message: string, details?: unknown) => new AppError("CONFLICT", message, 409, details);
 export const badRequest = (message: string, details?: unknown) => new AppError("BAD_REQUEST", message, 400, details);
+export const unauthorized = () => new AppError("UNAUTHORIZED", "Please sign in to continue.", 401);
+export const forbidden = (code = "FORBIDDEN", message = "You do not have permission to do this.") => new AppError(code, message, 403);
 
 export interface ErrorBody {
   error: { code: string; message: string; details?: unknown };

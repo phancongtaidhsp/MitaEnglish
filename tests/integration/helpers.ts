@@ -1,16 +1,96 @@
+import { NextRequest } from "next/server";
 import { prisma } from "@/server/db";
+import { hashPassword } from "@/server/auth/password";
+import { SESSION_COOKIE, createSession, validateSessionToken } from "@/server/auth/session";
+import type { AuthUser, Role } from "@/server/auth/types";
 import { getSessionState, performItemAction } from "@/server/session/service";
 import type { ItemPayload } from "@/server/session/types";
 import { TABLES } from "@/server/backup/service";
 import { seedReferenceData, seedVocabulary } from "@/server/seed/run-seed";
 import { loadSeedEntries } from "@/server/seed/load-seed";
 
-/** Wipe every table in the isolated integration database. */
-export async function resetDatabase() {
+export const LEGACY_OWNER_ID = "legacy-owner";
+/** Test-only credentials of the claimed legacy owner, the admin fixture of integration tests. */
+export const TEST_ADMIN_EMAIL = "admin@example.com";
+export const TEST_ADMIN_PASSWORD = "admin-test-password";
+export const TEST_USER_PASSWORD = "user-test-password";
+export const TEST_ORIGIN = "http://127.0.0.1:3000";
+
+// scrypt is deliberately slow: hash each fixed test password once per test file.
+const hashCache = new Map<string, Promise<string>>();
+const cachedHash = (password: string) => {
+  if (!hashCache.has(password)) hashCache.set(password, hashPassword(password));
+  return hashCache.get(password)!;
+};
+
+/**
+ * Wipe every table in the isolated integration database, including the auth tables, then
+ * re-create `legacy-owner`. By default it is a claimed admin (TEST_ADMIN_EMAIL /
+ * TEST_ADMIN_PASSWORD); `claimLegacy: false` leaves it unclaimed exactly as the migration does.
+ */
+export async function resetDatabase(opts: { claimLegacy?: boolean } = {}) {
   for (const t of [...TABLES].reverse()) {
     await (prisma as unknown as Record<string, { deleteMany: () => Promise<unknown> }>)[t.name]!.deleteMany();
   }
   await prisma.aIResponseCache.deleteMany();
+  await prisma.authSession.deleteMany();
+  await prisma.oAuthAccount.deleteMany();
+  await prisma.systemSetting.deleteMany();
+  // Cascades to every remaining per-user row (e.g. UserCategoryPref).
+  await prisma.user.deleteMany();
+  const claimed = opts.claimLegacy ?? true;
+  await prisma.user.create({
+    data: claimed
+      ? {
+          id: LEGACY_OWNER_ID,
+          email: TEST_ADMIN_EMAIL,
+          role: "ADMIN",
+          passwordHash: await cachedHash(TEST_ADMIN_PASSWORD),
+          claimedAt: new Date(),
+        }
+      : { id: LEGACY_OWNER_ID, email: "owner@vocabflow.invalid", role: "ADMIN" },
+  });
+}
+
+let userCounter = 0;
+
+/**
+ * Create a claimed user with an open session. `password: null` makes a Google-only account;
+ * otherwise the password defaults to TEST_USER_PASSWORD.
+ */
+export async function createTestUser(
+  opts: { email?: string; role?: Role; aiAccess?: boolean; password?: string | null } = {},
+): Promise<AuthUser & { token: string }> {
+  const password = opts.password === undefined ? TEST_USER_PASSWORD : opts.password;
+  const row = await prisma.user.create({
+    data: {
+      email: opts.email ?? `user-${Date.now()}-${++userCounter}@example.com`,
+      role: opts.role ?? "USER",
+      aiAccess: opts.aiAccess ?? false,
+      passwordHash: password === null ? null : await cachedHash(password),
+      claimedAt: new Date(),
+    },
+  });
+  const { token } = await createSession(row.id, "vitest");
+  const user = await validateSessionToken(token);
+  if (!user) throw new Error("createTestUser: session did not validate");
+  return { ...user, token };
+}
+
+/** Same-origin API request carrying the user's session cookie. */
+export function authedRequest(user: { token: string }, method: string, path: string, body?: unknown): NextRequest {
+  // Like a browser: Host + Origin of the real address (NextRequest rewrites 127.0.0.1 to localhost in nextUrl).
+  const headers: Record<string, string> = {
+    cookie: `${SESSION_COOKIE}=${user.token}`,
+    origin: TEST_ORIGIN,
+    host: new URL(TEST_ORIGIN).host,
+  };
+  if (body !== undefined) headers["content-type"] = "application/json";
+  return new NextRequest(`${TEST_ORIGIN}${path}`, {
+    method,
+    headers,
+    ...(body !== undefined ? { body: JSON.stringify(body) } : {}),
+  });
 }
 
 /** Reset and seed reference data plus `count` seed vocabulary entries. */

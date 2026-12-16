@@ -42,7 +42,14 @@ export interface AIProvider {
 export class AIError extends Error {
   constructor(
     public readonly code:
-      "AI_DISABLED" | "AI_BUDGET_EXCEEDED" | "AI_TIMEOUT" | "AI_RATE_LIMITED" | "AI_PROVIDER_ERROR" | "AI_INVALID_OUTPUT" | "AI_REFUSED",
+      | "AI_DISABLED"
+      | "AI_NOT_ALLOWED"
+      | "AI_BUDGET_EXCEEDED"
+      | "AI_TIMEOUT"
+      | "AI_RATE_LIMITED"
+      | "AI_PROVIDER_ERROR"
+      | "AI_INVALID_OUTPUT"
+      | "AI_REFUSED",
     message: string,
     public readonly retryable = false,
     /** Tokens consumed by a failed call (e.g. truncated or invalid output), so budgets still count them. */
