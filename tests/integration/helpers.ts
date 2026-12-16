@@ -1,3 +1,5 @@
+import { readdirSync, statSync } from "node:fs";
+import path from "node:path";
 import { NextRequest } from "next/server";
 import { prisma } from "@/server/db";
 import { hashPassword } from "@/server/auth/password";
@@ -159,4 +161,41 @@ export async function answerCurrent(userId: string, sessionId: string, wrong = f
     await performItemAction(userId, sessionId, item.id, { action: "answer", answer, clientRequestId: requestId() });
   }
   return true;
+}
+
+// ───────────────────────── Route discovery ─────────────────────────
+
+export const API_DIR = path.join(process.cwd(), "src/app/api");
+export const HTTP_METHODS = ["GET", "HEAD", "OPTIONS", "POST", "PUT", "PATCH", "DELETE"] as const;
+export type HttpMethod = (typeof HTTP_METHODS)[number];
+export type RouteHandler = (req: NextRequest, ctx: { params: Promise<Record<string, string>> }) => Promise<Response> | Response;
+
+/** Every `route.ts` below `dir` (default: all of src/app/api), as absolute paths. */
+export function routeFiles(dir = API_DIR): string[] {
+  return readdirSync(dir)
+    .sort()
+    .flatMap((name) => {
+      const full = path.join(dir, name);
+      if (statSync(full).isDirectory()) return routeFiles(full);
+      return name === "route.ts" ? [full] : [];
+    });
+}
+
+/** URL pattern of a route file: `src/app/api/collections/[id]/route.ts` → `/api/collections/[id]`. */
+export function routePattern(file: string): string {
+  const rel = path.relative(path.join(process.cwd(), "src/app"), path.dirname(file)).replace(/\\/g, "/");
+  return `/${rel}`;
+}
+
+/** The route module behind a URL pattern (`/api/collections/[id]`). */
+export async function routeModule(pattern: string): Promise<Partial<Record<HttpMethod, RouteHandler>>> {
+  return (await import(/* @vite-ignore */ path.join(process.cwd(), "src/app", pattern, "route.ts"))) as Partial<
+    Record<HttpMethod, RouteHandler>
+  >;
+}
+
+/** The HTTP methods a route file exports. */
+export async function exportedMethods(file: string): Promise<HttpMethod[]> {
+  const mod = await routeModule(routePattern(file));
+  return HTTP_METHODS.filter((m) => typeof mod[m] === "function");
 }

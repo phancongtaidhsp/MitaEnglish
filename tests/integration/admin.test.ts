@@ -1,4 +1,3 @@
-import { readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { NextRequest } from "next/server";
 import { beforeEach, describe, expect, it } from "vitest";
@@ -12,6 +11,7 @@ import { PATCH as userPATCH } from "@/app/api/admin/users/[id]/route";
 import { POST as passwordPOST } from "@/app/api/admin/users/[id]/password/route";
 import { GET as settingsGET, PUT as settingsPUT } from "@/app/api/admin/settings/route";
 import {
+  API_DIR,
   LEGACY_OWNER_ID,
   TEST_ADMIN_PASSWORD,
   TEST_ORIGIN,
@@ -19,6 +19,9 @@ import {
   authedRequest,
   createTestUser,
   resetDatabase,
+  routeFiles,
+  routeModule,
+  routePattern,
 } from "./helpers";
 
 type Handler<P extends Record<string, string> = Record<string, string>> = (
@@ -163,23 +166,14 @@ describe("adminResetPassword", () => {
 });
 
 describe("admin routes", () => {
-  function adminRouteFiles(dir = path.join(process.cwd(), "src/app/api/admin")): string[] {
-    return readdirSync(dir).flatMap((name) => {
-      const full = path.join(dir, name);
-      if (statSync(full).isDirectory()) return adminRouteFiles(full);
-      return name === "route.ts" ? [full] : [];
-    });
-  }
-
   it("answers 403 to a USER and 401 without a session on every api/admin route", async () => {
     const u = await createTestUser({ aiAccess: true });
-    const files = adminRouteFiles();
+    const files = routeFiles(path.join(API_DIR, "admin"));
     expect(files.length).toBeGreaterThanOrEqual(4);
     let checked = 0;
     for (const file of files) {
-      const rel = path.relative(path.join(process.cwd(), "src/app"), file).replace(/\\/g, "/");
-      const mod = (await import(/* @vite-ignore */ file)) as Record<string, Handler>;
-      const urlPath = `/${path.dirname(rel)}`.replace(/\[id\]/g, LEGACY_OWNER_ID);
+      const mod = (await routeModule(routePattern(file))) as Record<string, Handler>;
+      const urlPath = routePattern(file).replace(/\[id\]/g, LEGACY_OWNER_ID);
       for (const method of ["GET", "POST", "PUT", "PATCH", "DELETE"]) {
         const handler = mod[method];
         if (!handler) continue;
