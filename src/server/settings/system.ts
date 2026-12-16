@@ -37,8 +37,8 @@ export async function getSystemSettings(): Promise<SystemSettings> {
 }
 
 export async function updateSystemSettings(patch: Partial<SystemSettings>): Promise<SystemSettings> {
-  const current = await getSystemSettings();
   return withWriteLock(async () => {
+    const current = await getSystemSettings();
     const next = systemSettingsSchema.parse({ ...current, ...patch });
     await prisma.systemSetting.upsert({
       where: { key: AI_KEY },

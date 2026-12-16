@@ -115,6 +115,11 @@ describe("system settings", () => {
     expect(await prisma.systemSetting.count({ where: { key: "ai" } })).toBe(1);
   });
 
+  it("keeps both of two concurrent patches touching different keys", async () => {
+    await Promise.all([updateSystemSettings({ aiModel: "m-conc" }), updateSystemSettings({ aiDailyBudgetUsd: 4 })]);
+    expect(await getSystemSettings()).toMatchObject({ aiModel: "m-conc", aiDailyBudgetUsd: 4 });
+  });
+
   it("updateSystemSettings merges a patch", async () => {
     await updateSystemSettings({ aiModel: "m1", aiMonthlyBudgetUsd: 10 });
     const s = await updateSystemSettings({ aiDailyBudgetUsd: 1 });
