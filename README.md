@@ -1,8 +1,15 @@
 # VocabFlow
 
-A personal English vocabulary learning app for a Vietnamese-speaking software engineer aiming for C1 and
+An English vocabulary learning app for Vietnamese-speaking software engineers aiming for C1 and
 IELTS 6.5–7.5. It combines FSRS spaced repetition, active recall, contextual practice and an optional AI
-tutor — all running locally with SQLite.
+tutor, running on SQLite. Each person has their own account (email + password or Google) and their own
+progress; the seeded library is shared, and only administrators can edit it or grant AI access.
+
+> **Do not expose VocabFlow to the Internet yet.** This is phase 1 of multi-user support: there is no
+> rate limiting of sign-in attempts, no email verification and no HTTPS, and data lives in SQLite. Keep it
+> bound to `127.0.0.1` (the default for `pnpm dev`, `pnpm start` and Docker) until phase 2 (email
+> verification, password reset by email, sign-in rate limiting, account deletion) and phase 3 (HTTPS, a
+> domain, PostgreSQL, Amazon SES) are done.
 
 ![Dashboard](docs/screenshots/dashboard-desktop-light.png)
 
@@ -22,7 +29,10 @@ tutor — all running locally with SQLite.
 - **Weak-word detection** with transparent, configurable reasons, reason-based remedial practice and study
   material that works without AI; passive vs active vocabulary.
 - **AI (optional)**: complete entries, smart import from text, tutor, sentence/translation evaluation,
-  reading passages, quizzes — cached, budgeted and never required.
+  reading passages, quizzes — cached, budgeted and never required. Only administrators and the people they
+  grant access to can use it.
+- **Accounts**: sign-up with email + password or Google, sessions you can review and sign out on the Account
+  page, an Admin page for users (AI access, roles, disabling, temporary passwords) and the AI provider.
 - Dashboard, statistics (month calendar, personal records), roadmap with custom learning paths, placement check,
   gamification (weekly goal, badges), backup/restore, light/dark/system theme, keyboard shortcuts, responsive
   desktop/tablet/mobile layout.
@@ -38,8 +48,64 @@ pnpm dev
 ```
 
 Open http://127.0.0.1:3000. Stop with `Ctrl+C`. The database lives in `data/vocabflow.db`.
+Then create the administrator account (next section).
 
 Production mode: `pnpm build && pnpm start` (also bound to 127.0.0.1:3000).
+
+## First run: claim the administrator account
+
+Every database starts with a pre-created administrator, the "legacy owner", that owns the existing learning
+data (on an upgraded database: all your words, cards and history). Nobody can sign in to it until it is
+claimed:
+
+1. Start the server. While the account is unclaimed, the console prints a one-time **setup code**:
+
+   ```text
+   ============================================================
+     VocabFlow setup code (admin claim): ABCD-EFGH
+   ```
+
+   The code is single-use and changes on every server start; only its hash is stored. With Docker, read it
+   with `docker compose logs vocabflow`.
+
+2. Open `/register`, enter your name, email and password, and the code in **Setup code (administrators only)**.
+   (With Google configured, you can instead enter the code and press "Continue with Google".)
+3. You are signed in as the administrator and own the existing data. The setup field disappears.
+
+Anyone who signs up without the code gets a normal account with an empty learning history.
+
+- `ADMIN_EMAIL` (optional, in `.env`): when set, only that email can use the setup code.
+- Lost the code? Restart the server for a new one. Need another admin, or locked yourself out?
+  From a shell on the server: `pnpm admin:promote <email>` makes an existing account an administrator and
+  re-enables it (it refuses the unclaimed legacy owner: claim that one with the setup code).
+- Forgotten passwords: there is no email in phase 1. Users sign in with Google or ask an administrator, who
+  sets a temporary password on the Admin page.
+
+## Google sign-in (optional)
+
+The Google button is hidden until both variables are set.
+
+1. In Google Cloud Console → **APIs & Services → Credentials**, create an **OAuth client ID** of type
+   **Web application** (configure the OAuth consent screen first if asked; scopes: `openid`, `email`,
+   `profile`).
+2. Add the authorized redirect URI `${APP_URL}/api/auth/google/callback`, for example
+   `http://localhost:3000/api/auth/google/callback`. Google only accepts `http://localhost` or an `https://`
+   domain, so locally set `APP_URL=http://localhost:3000` and open the app at that address (not
+   `127.0.0.1`).
+3. Put the values in `.env` and restart:
+
+   ```bash
+   APP_URL=http://localhost:3000
+   GOOGLE_CLIENT_ID=...
+   GOOGLE_CLIENT_SECRET=...
+   ```
+
+Google accounts are accepted only with a verified email. A Google sign-in with the email of an existing
+account links Google to that account. If that account's email had never been verified, its password is
+removed and its sessions are signed out, so whoever registered someone else's email first loses access.
+
+`APP_URL` is also the origin that writes must come from (CSRF check), and when it starts with `https://` the
+session cookie is marked `Secure`. Leave it empty locally without Google: the request's own origin is used.
 
 ## Docker
 
@@ -48,7 +114,10 @@ docker compose up -d --build
 ```
 
 Open http://127.0.0.1:3000. Stop with `docker compose down` (data is kept in the `vocabflow-data`
-volume; `docker compose down -v` would delete it). Migrations and the idempotent seed run on start.
+volume; `docker compose down -v` would delete it). Migrations and the idempotent seed run on start; when
+migrations are pending, the database is first copied to `data/backups/` in the volume. Read the setup code
+with `docker compose logs vocabflow`. `APP_URL`, `ADMIN_EMAIL`, `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`
+are passed through from your `.env`. The port stays bound to `127.0.0.1`.
 
 ## AI configuration (optional)
 
@@ -62,18 +131,28 @@ AI_DAILY_BUDGET_USD=1
 AI_MONTHLY_BUDGET_USD=10
 ```
 
-Restart the server. In **Settings → AI provider & budget** enter your provider's token prices so costs can
-be estimated and budgets enforced. Without a key, every core feature still works and AI buttons explain
-why they are unavailable. AI responses are cached in SQLite; opening a page never triggers an AI call.
+Restart the server. As an administrator, open **Admin → AI provider & budget** and enter your provider's
+token prices so costs can be estimated and budgets enforced. The key, model and budgets are shared by
+everyone; budgets cover all users' spend together.
+
+AI runs on your key, so it is off for new accounts: administrators always have it, and you grant it to
+others with the **AI access** switch on the Admin page. Each person can still turn AI off for themselves in
+**Settings → AI features**. Without a key, every core feature still works and AI buttons explain why they
+are unavailable. AI responses are cached in SQLite per user; opening a page never triggers an AI call.
 
 ## Backups
 
-- **Settings → Backup & data → Download full backup** (or `GET /api/backup`) — one JSON file with
-  vocabulary, cards, FSRS state, history, sessions, settings, achievements, notes and collections.
-  API keys are never included.
+- **Settings → Backup & data → Download full backup** (or `GET /api/backup`) — one JSON file with **your own**
+  data: your private words, cards, FSRS state, history, sessions, settings, achievements, notes and
+  collections, plus your progress on shared library words (not the shared entries themselves). Emails,
+  passwords, sessions, Google links and API keys are never included.
 - Restore from the same screen: the file is validated and previewed; choose **Merge** or **Replace**.
-  A safety backup of current data is written to `data/backups/` first.
-- The SQLite file `data/vocabflow.db` can also be copied while the app is stopped.
+  Replace only touches your own data. A safety backup of your current data is written to
+  `data/backups/<your user id>/` first. Older single-user backups can still be restored into the signed-in
+  account.
+- There is no whole-system backup in the interface. To move or back up everything (all users and the shared
+  library), copy `data/vocabflow.db` while the app is stopped. `pnpm db:migrate` copies it to
+  `data/backups/pre-migrate-<time>.db` before applying migrations.
 
 ## Development
 
@@ -85,7 +164,8 @@ pnpm test:e2e            # Playwright (production build, isolated DBs)
 pnpm db:validate         # seed content validation
 ```
 
-Manual testing should use the QA database: `pnpm db:setup:qa && pnpm dev:qa` (port 3001, mocked AI).
+Manual testing should use the QA database: `pnpm db:setup:qa && pnpm dev:qa` (port 3001, mocked AI). Claim
+its admin with the setup code printed by `pnpm dev:qa`.
 
 Documentation: [`docs/`](docs) — architecture, database design (ER diagram), learning engine, vocabulary
 schema, AI architecture, design system, testing, decisions, progress and the verification report.

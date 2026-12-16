@@ -1,12 +1,65 @@
 # VocabFlow — Progress
 
-_Last updated: 2026-12-16 (re-audit and gap closure)_
+_Last updated: 2026-12-16 (multi-user phase 1)_
 
 ## Current phase
 
-All phases complete. After the first delivery, the implementation was **re-audited against the original
-specification** (every bullet of §4–§27, checked in code rather than in these docs). The gaps found were fixed,
-tested and re-verified; results are in `docs/VERIFICATION_REPORT.md`.
+**Multi-user accounts, phase 1 of 3: done** on branch `multi-user-auth` (design:
+`docs/superpowers/specs/2026-12-16-multi-user-auth-design.md`, plan: `docs/superpowers/plans/2026-12-16-multi-user-auth.md`).
+Phase 2 (ready for strangers) and phase 3 (AWS) are next; see "Next actions".
+
+The single-user app before it was complete and **re-audited against the original specification** (every bullet
+of §4–§27, checked in code). Those results are in `docs/VERIFICATION_REPORT.md` and the re-audit section below.
+
+## Multi-user phase 1 (2026-12-16)
+
+**Built**
+
+- Self-written auth in `src/server/auth/**`: email + password (scrypt), Google OAuth 2.0 + OIDC over `fetch`
+  (PKCE, verified emails only, safe linking rules), database sessions in the `vf_session` cookie (30 days,
+  renewed under 15), same-origin check on every write, `/login`, `/register`, `/account` (name, password,
+  Google link, open sessions), `/admin` (users: AI access, role, disable, temporary password; AI provider and
+  budget).
+- Every service takes the user first and filters by it; `route()` / `adminRoute()` / `publicRoute()` on every
+  API route; every page requires a session (`requirePageUser`).
+- Shared library (admin-edited, `ownerScope = "shared"`) and private entries; per-learner fields moved to
+  `VocabularyProgress`; shared entries that anyone learned cannot be deleted.
+- AI only for admins and users granted it (one gate in the AI runtime); system-wide AI settings and budgets;
+  per-user AI cache and usage logs.
+- Per-user backup/restore (older single-user backups still restore), per-user settings and timezone, stats,
+  roadmap, gamification, imports and tutor.
+- One migration (`20261216082212_multi_user`): legacy owner `legacy-owner` (ADMIN, unclaimed) owns all existing
+  data, the library becomes shared, triggers are re-created. Claimed with a one-time setup code printed on the
+  server console (`ADMIN_EMAIL` optional); `pnpm admin:promote <email>` as fallback. `pnpm db:migrate` backs the
+  database up first.
+- Docker compose passes `APP_URL`, `ADMIN_EMAIL`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` and stays bound to
+  127.0.0.1; the entrypoint backs the database up when migrations are pending.
+
+**Verified**
+
+- `pnpm verify` green (typecheck, lint, unit, integration incl. the route-by-route isolation suite, build);
+  `pnpm test:e2e` green: the 20 existing tests signed in as an admin claimed by global setup, plus `06-auth`
+  (redirect to `/login?next=…`, register, sign out and back in, two users with separate progress, admin grants AI).
+- Docker image builds (`docker compose -p vocabflow-auth build`).
+- Upgrade dry run on a **copy** of `data/vocabflow.db`: migration applied, all 106 words shared, the existing
+  sessions, XP and daily progress owned by `legacy-owner`, a wrong setup code rejected (422), the printed code
+  claimed the account, and the dashboard showed 106 words, the 1-day streak and today's study time; a second user
+  started from zero. The copy was deleted afterwards.
+- **Not yet done:** upgrading the real `data/vocabflow.db` (waits for the owner's go-ahead; `pnpm db:migrate`
+  makes a backup first). Google sign-in was tested with a mocked code exchange (unit + integration), never against Google itself.
+
+**Open follow-ups (deferred from phase 1 reviews)**
+
+- `AIUsageLog` rows are deleted with their user (cascade): deleting a user lowers the recorded system-wide spend.
+  Keep the logs (set null or anonymise) before user deletion exists (phase 2).
+- The "last admin" guard runs inside the process-wide write lock but outside a `$transaction`; make it
+  transactional (or a DB constraint) before running more than one app instance (phase 3).
+- An admin's bulk delete of shared entries writes a safety backup of the admin's own data, which does not include
+  shared content; a shared-library export or snapshot is needed for that case.
+- Sessions are renewed only by API calls (pages cannot re-send the cookie); a user who only navigates pages for 15+
+  days without any API call is not renewed and is signed out at expiry.
+- Next.js answers `/admin` for non-admins with the not-found page but HTTP 200 (the app shell has already streamed
+  behind `loading.tsx`); the content is hidden, only the status differs.
 
 ## Re-audit (2026-12-16): what was found and fixed
 
@@ -92,7 +145,7 @@ The earlier "all done" claim was partly wrong. The test suite was green, but the
 
 ## Blockers
 
-None.
+None. The real-database upgrade waits for the owner's explicit go-ahead.
 
 ## Known issues / limitations
 
@@ -101,9 +154,16 @@ and no paid call was made.
 
 ## Next actions
 
-1. Human linguistic verification of the seed: Library → entry → "I checked this entry". Then resolve the notes
+1. With the owner's go-ahead: `pnpm db:migrate` on `data/vocabflow.db` (backup first), start the server and
+   claim the admin with the printed setup code.
+2. **Phase 2 — ready for strangers:** email verification, password reset by email, sign-in rate limiting and
+   lockout, self-service account deletion (with the `AIUsageLog` follow-up above), privacy page.
+3. **Phase 3 — AWS:** PostgreSQL (migrate SQLite data with a dedicated script), Amazon SES, HTTPS and a domain
+   (`APP_URL=https://…`, Secure cookies, Google redirect URI), multi-instance safety (last-admin guard, write lock).
+   Only after phases 2–3 may the app be exposed to the Internet.
+4. Human linguistic verification of the seed: Library → entry → "I checked this entry". Then resolve the notes
    in `content/seed/REVIEW_NOTES.md`.
-2. Optional: configure an AI key, model and token prices, then verify live AI with one small, authorised
+5. Optional: configure an AI key, model and token prices, then verify live AI with one small, authorised
    request.
-3. Grow the dataset towards the 2,400-entry roadmap: import, or `scripts/ai-generate-batch.ts` in small,
+6. Grow the dataset towards the 2,400-entry roadmap: import, or `scripts/ai-generate-batch.ts` in small,
    budgeted batches.

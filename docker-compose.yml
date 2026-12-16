@@ -4,7 +4,8 @@ services:
     image: vocabflow:local
     container_name: vocabflow
     restart: unless-stopped
-    # Bound to localhost only: the app has no authentication and is for personal use.
+    # Bound to localhost only. Phase 1 of multi-user sign-in has no rate limiting, email
+    # verification or HTTPS: do not expose it to the Internet (see README).
     ports:
       - "127.0.0.1:3000:3000"
     environment:
@@ -17,6 +18,11 @@ services:
       OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
       AI_DAILY_BUDGET_USD: ${AI_DAILY_BUDGET_USD:-1}
       AI_MONTHLY_BUDGET_USD: ${AI_MONTHLY_BUDGET_USD:-10}
+      # Accounts (see .env.example). The admin setup code is printed in `docker compose logs`.
+      APP_URL: ${APP_URL:-}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}
     volumes:
       - vocabflow-data:/app/data
 

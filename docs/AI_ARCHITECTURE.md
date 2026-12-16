@@ -3,15 +3,24 @@
 AI is optional. Dashboard, library, flashcards, FSRS, objective quizzes, stored exercises, statistics, roadmap,
 speech synthesis and backup never call AI. Opening a page never triggers an AI request.
 
+## Who may use AI
+
+AI runs on the owner's key, so it is a permission: **admins, and users an admin granted `aiAccess`** on the Admin
+page (`canUseAi` in `src/server/auth/current-user.ts`). Everyone else gets 403 `AI_NOT_ALLOWED` ("Your account
+has not been granted AI access.") and the interface hides or disables AI controls with that message. The check is
+`requireAiAccess(actor)` at the top of the AI runtime, before the cache, the budget or the provider, so it covers
+every AI feature (import, enrichment, evaluation, reading, quizzes, tutor) without each route having to remember
+it. A permitted user can still turn AI off for themselves (`aiEnabled` in their Settings).
+
 ## Components (`src/server/ai/`)
 
 | File          | Role                                                                                                                                                                                                                                                                                                                                                                    |
 | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `config.ts`   | Resolves availability: `OPENAI_API_KEY` (env only), model (`OPENAI_MODEL` or Settings), base URL, prices, budgets, token limit, timeout. No model name or price is hard-coded.                                                                                                                                                                                          |
+| `config.ts`   | Resolves availability: `OPENAI_API_KEY` (env only), model (`OPENAI_MODEL` or the admin's system settings), base URL, prices, budgets, token limit, timeout; with a user, also their AI access and own switch. No model name or price is hard-coded.                                                                                                                     |
 | `provider.ts` | `AIProvider` interface (`generateStructured`, `chat`) and `AIError` codes.                                                                                                                                                                                                                                                                                              |
 | `openai.ts`   | OpenAI-compatible Chat Completions over `fetch`: strict JSON-schema structured outputs (converted from Zod), retries with exponential backoff on 429/5xx/network/timeout, `max_completion_tokens` with `max_tokens` fallback for compatible servers.                                                                                                                    |
 | `mock.ts`     | Deterministic fixtures (`AI_PROVIDER=mock`) for tests and offline QA. Output is labelled `[mock]`. Same failure contract as the real provider (off-schema output → `AI_INVALID_OUTPUT`).                                                                                                                                                                                |
-| `runtime.ts`  | Orchestration: availability → persistent cache → budget check → in-flight dedupe → provider → Zod validation → usage log → cache write.                                                                                                                                                                                                                                 |
+| `runtime.ts`  | Orchestration: access gate (`requireAiAccess`) → availability → persistent cache → budget check → in-flight dedupe → provider → Zod validation → usage log → cache write.                                                                                                                                                                                               |
 | `prompts.ts`  | Version-controlled prompt templates; the version is part of the cache key.                                                                                                                                                                                                                                                                                              |
 | `schemas.ts`  | Strict output schemas (vocabulary entry, sentence/translation evaluation, extraction, reading, quiz, recommendations).                                                                                                                                                                                                                                                  |
 | `services.ts` | VocabularyGenerator, VocabularyEnrichmentService (preview → apply; bulk mode fills only empty/failing sections), SentenceEvaluator, TranslationEvaluator, extraction, reading/quiz generation (stored as reusable `Exercise` rows; the same quiz input reuses its rows), recommendations.                                                                               |
@@ -19,11 +28,15 @@ speech synthesis and backup never call AI. Opening a page never triggers an AI r
 
 ## Caching and cost control
 
-- `AIResponseCache` key = SHA-256 of task, prompt version, provider, model and normalized input. TTL per task
-  (vocabulary generation: no expiry; evaluations 90 days; extraction 30 days). Hits are counted and logged.
+- `AIResponseCache` key = SHA-256 of task, prompt version, provider, model and normalized input, stored **per
+  user** (one user's cached answer is never served to another). TTL per task (vocabulary generation: no expiry;
+  evaluations 90 days; extraction 30 days). Hits are counted and logged.
 - Identical concurrent requests share one in-flight promise (dedupe).
-- `AIUsageLog` records task, model, tokens, estimated cost, cache hit, success/error code and latency.
-- Budgets: daily and monthly USD limits (env `AI_DAILY_BUDGET_USD` / `AI_MONTHLY_BUDGET_USD` or Settings).
+- `AIUsageLog` records the user, task, model, tokens, estimated cost, cache hit, success/error code and latency.
+- Provider, model, base URL, token prices, budgets, token limit and timeout are **system settings**
+  (`SystemSetting`, `src/server/settings/system.ts`), edited by admins under Admin → AI provider & budget.
+- Budgets: daily and monthly USD limits (env `AI_DAILY_BUDGET_USD` / `AI_MONTHLY_BUDGET_USD` or the system
+  settings) are **system-wide**: they cap the spend of all users together, counted in the app's default timezone.
   Before each request the worst-case cost (estimated input + max output tokens × configured prices) is checked.
   If a budget is set but token prices are not configured, spending cannot be measured, so requests to a real
   provider are **blocked** (fail closed) with a message asking for prices or for the budget to be cleared.

@@ -45,7 +45,7 @@ export async function getAiConfig(actor?: Actor): Promise<AiConfig> {
   if (actor && !canUseAi(actor)) reason = AI_NOT_ALLOWED_MESSAGE;
   else if (actor && !(await getSettings(actor.id)).aiEnabled) reason = "AI features are turned off in Settings.";
   else if (!hasKey) reason = "No OPENAI_API_KEY is configured on the server.";
-  else if (!model) reason = "No AI model is configured (set OPENAI_MODEL or choose a model in Settings).";
+  else if (!model) reason = "No AI model is configured (set OPENAI_MODEL, or an administrator chooses one on the Admin page).";
 
   return {
     enabled: reason === null,

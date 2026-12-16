@@ -73,7 +73,7 @@ export async function assertWithinBudget(config: AiConfig, estimatedInputTokens:
       // Same code as an exhausted budget, so callers (e.g. import batches) pause the same way.
       throw new AIError(
         "AI_BUDGET_EXCEEDED",
-        "An AI budget is set, but token prices are unknown, so spending cannot be checked. Enter your model's prices in Settings → AI (or clear the budget) to use AI.",
+        "An AI budget is set, but token prices are unknown, so spending cannot be checked. An administrator must enter the model's prices in Admin → AI provider & budget (or clear the budget) to use AI.",
       );
     }
     return;
