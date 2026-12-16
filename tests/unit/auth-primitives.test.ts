@@ -80,3 +80,26 @@ describe("safeNextPath", () => {
     ["/loginx", "/loginx"],
   ])("safeNextPath(%s) = %s", (input, out) => expect(safeNextPath(input)).toBe(out));
 });
+
+describe("LEGACY_OWNER_ID", () => {
+  it("is defined once, in a module scripts can import (no server-only)", async () => {
+    const fs = await import("node:fs");
+    const path = await import("node:path");
+    const root = path.resolve(import.meta.dirname, "../..");
+    const files = (dir: string): string[] =>
+      fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
+        const full = path.join(dir, e.name);
+        if (e.isDirectory()) return e.name === "generated" ? [] : files(full);
+        return /\.tsx?$/.test(e.name) ? [full] : [];
+      });
+    const literal = /["']legacy-owner["']/;
+    const offenders = [...files(path.join(root, "src")), ...files(path.join(root, "scripts"))]
+      .filter((f) => literal.test(fs.readFileSync(f, "utf8")))
+      .map((f) => path.relative(root, f));
+    expect(offenders).toEqual(["src/server/auth/constants.ts"]);
+    const constants = fs.readFileSync(path.join(root, "src/server/auth/constants.ts"), "utf8");
+    expect(constants).not.toMatch(/^import /m);
+    const { LEGACY_OWNER_ID } = await import("@/server/auth/constants");
+    expect(LEGACY_OWNER_ID).toBe("legacy-owner");
+  });
+});

@@ -16,6 +16,7 @@ import path from "node:path";
 import { getAiConfig } from "../src/server/ai/config";
 import { generateVocabulary } from "../src/server/ai/services";
 import { actorById } from "../src/server/vocabulary/access";
+import { LEGACY_OWNER_ID } from "../src/server/auth/constants";
 import { ROADMAP_CATEGORIES } from "../src/lib/vocabulary/constants";
 
 async function main() {
@@ -36,7 +37,7 @@ async function main() {
   if (!terms.length) throw new Error("No terms given (use --file or positional terms)");
 
   // Usage and cache rows belong to a user: the script runs as the operator account (an admin).
-  const actor = await actorById("legacy-owner");
+  const actor = await actorById(LEGACY_OWNER_ID);
   const ai = await getAiConfig(actor);
   if (!ai.enabled) throw new Error(`AI unavailable: ${ai.reason}`);
 

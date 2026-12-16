@@ -12,14 +12,8 @@ import {
   signInWithGoogle,
   type GoogleIdentity,
 } from "@/server/auth/accounts";
-import {
-  LEGACY_OWNER_EMAIL,
-  LEGACY_OWNER_ID,
-  SETUP_CODE_KEY,
-  ensureSetupCode,
-  isLegacyOwnerUnclaimed,
-  verifySetupCode,
-} from "@/server/auth/setup-code";
+import { LEGACY_OWNER_EMAIL, LEGACY_OWNER_ID } from "@/server/auth/constants";
+import { SETUP_CODE_KEY, ensureSetupCode, isLegacyOwnerUnclaimed, verifySetupCode } from "@/server/auth/setup-code";
 import { ensureUserDefaults } from "@/server/auth/defaults";
 import { promoteAdmin } from "@/server/auth/promote";
 import { exchangeGoogleCode } from "@/server/auth/google";

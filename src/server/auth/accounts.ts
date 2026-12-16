@@ -6,7 +6,8 @@ import { ensureUserDefaults } from "./defaults";
 import { isReservedEmail, normalizeEmail } from "./email";
 import type { GoogleIdentity } from "./google";
 import { hashPassword, verifyPassword } from "./password";
-import { LEGACY_OWNER_ID, claimLegacyOwner, verifySetupCode } from "./setup-code";
+import { LEGACY_OWNER_ID } from "./constants";
+import { claimLegacyOwner, verifySetupCode } from "./setup-code";
 
 export { normalizeEmail } from "./email";
 export type { GoogleIdentity } from "./google";

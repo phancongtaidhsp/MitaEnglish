@@ -2,11 +2,9 @@ import "server-only";
 import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
 import type { Prisma } from "@/generated/prisma/client";
 import { prisma, withWriteLock } from "@/server/db";
+import { LEGACY_OWNER_ID } from "./constants";
 import { normalizeEmail } from "./email";
 
-/** Pre-created by the multi-user migration; owns all pre-existing learner data until claimed. */
-export const LEGACY_OWNER_ID = "legacy-owner";
-export const LEGACY_OWNER_EMAIL = "owner@vocabflow.invalid";
 /** `SystemSetting` key holding the SHA-256 (hex) of the current setup code; never the code itself. */
 export const SETUP_CODE_KEY = "auth.setupCodeHash";
 

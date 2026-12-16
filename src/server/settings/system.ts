@@ -1,8 +1,8 @@
 import { prisma, withWriteLock } from "@/server/db";
 import { SYSTEM_SETTING_KEYS, systemSettingsSchema, type SystemSettings } from "@/lib/settings-schema";
+import { LEGACY_OWNER_ID } from "@/server/auth/constants";
 
 const AI_KEY = "ai";
-const LEGACY_OWNER_ID = "legacy-owner";
 
 /** Parse stored JSON; drop only invalid keys so one bad value never resets everything. */
 function parseSystem(stored: Record<string, unknown>): SystemSettings {

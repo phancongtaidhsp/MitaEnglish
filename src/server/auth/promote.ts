@@ -1,7 +1,6 @@
 import type { PrismaClient } from "@/generated/prisma/client";
+import { LEGACY_OWNER_ID } from "./constants";
 import { isReservedEmail, normalizeEmail } from "./email";
-
-const LEGACY_OWNER_ID = "legacy-owner";
 
 type PromoteDb = Pick<PrismaClient, "user">;
 

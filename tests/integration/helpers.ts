@@ -2,6 +2,7 @@ import { readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { NextRequest } from "next/server";
 import { prisma } from "@/server/db";
+import { LEGACY_OWNER_EMAIL, LEGACY_OWNER_ID } from "@/server/auth/constants";
 import { hashPassword } from "@/server/auth/password";
 import { SESSION_COOKIE, createSession, validateSessionToken } from "@/server/auth/session";
 import type { AuthUser, Role } from "@/server/auth/types";
@@ -11,7 +12,7 @@ import { TABLES } from "@/server/backup/service";
 import { seedReferenceData, seedVocabulary } from "@/server/seed/run-seed";
 import { loadSeedEntries } from "@/server/seed/load-seed";
 
-export const LEGACY_OWNER_ID = "legacy-owner";
+export { LEGACY_OWNER_ID };
 /** Test-only credentials of the claimed legacy owner, the admin fixture of integration tests. */
 export const TEST_ADMIN_EMAIL = "admin@example.com";
 export const TEST_ADMIN_PASSWORD = "admin-test-password";
@@ -50,7 +51,7 @@ export async function resetDatabase(opts: { claimLegacy?: boolean } = {}) {
           passwordHash: await cachedHash(TEST_ADMIN_PASSWORD),
           claimedAt: new Date(),
         }
-      : { id: LEGACY_OWNER_ID, email: "owner@vocabflow.invalid", role: "ADMIN" },
+      : { id: LEGACY_OWNER_ID, email: LEGACY_OWNER_EMAIL, role: "ADMIN" },
   });
 }
 
