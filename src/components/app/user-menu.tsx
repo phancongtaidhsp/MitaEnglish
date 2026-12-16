@@ -14,7 +14,7 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { api, ApiError, errorMessage } from "@/lib/client/api";
+import { api, errorMessage } from "@/lib/client/api";
 
 /** What the app shell shows about the signed-in user. */
 export interface ShellUser {
@@ -45,8 +45,8 @@ async function signOut() {
   try {
     await api("/api/auth/logout", { method: "POST" });
   } catch (e) {
-    // An expired session is already signed out; anything else is worth mentioning.
-    if (!(e instanceof ApiError && e.status === 401)) toast.error(errorMessage(e));
+    // Sign-out always clears the cookie (even for an expired session); a failure is worth mentioning.
+    toast.error(errorMessage(e));
   }
   // Full navigation so no page rendered for the old session stays in the client router cache.
   // eslint-disable-next-line @next/next/no-location-assign-relative-destination

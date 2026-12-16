@@ -20,7 +20,8 @@ import { requestId, vocabId } from "./helpers";
  * Route-by-route data isolation manifest (Task 13). Every exported handler of every
  * `src/app/api/**\/route.ts` has at least one case; `isolation.test.ts` fails when a route is added
  * without one. Kinds:
- * - `public`: works without a session (sign-in flow, `/api/auth/me` GET, health);
+ * - `public`: works without a session (sign-in flow, sign-out, `/api/auth/me` GET, health); called
+ *   with B's session it must not leak A's markers or change A's rows either;
  * - `admin`: `adminRoute` — 403 for a USER, 401 without a session;
  * - `own-list`: answers with (or acts on) the caller's own data only — B's response never contains
  *   A's markers or ids, and A's rows stay unchanged;
@@ -196,6 +197,8 @@ export const MANIFEST: IsolationCase[] = [
   { route: "/api/auth/google", method: "GET", kind: "public" },
   { route: "/api/auth/google", method: "POST", kind: "public" },
   { route: "/api/auth/google/callback", method: "GET", kind: "public" },
+  // Public so a stale cookie can always be cleared; B signing out never touches A (checked below).
+  { route: "/api/auth/logout", method: "POST", kind: "public", body: () => ({}) },
 
   // ── admin ──
   { route: "/api/admin/settings", method: "GET", kind: "admin" },
@@ -212,7 +215,6 @@ export const MANIFEST: IsolationCase[] = [
   { route: "/api/ai/cache", method: "DELETE", kind: "admin" },
 
   // ── auth (signed-in) ──
-  { route: "/api/auth/logout", method: "POST", kind: "own-list", body: () => ({}) },
   { route: "/api/auth/me", method: "PATCH", kind: "own-list", body: () => ({ name: "Bee" }) },
   {
     route: "/api/auth/password",

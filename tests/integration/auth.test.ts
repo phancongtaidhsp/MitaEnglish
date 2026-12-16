@@ -548,7 +548,37 @@ describe("signed-in account routes", () => {
     expect(c.attrs).toContain("max-age=0");
     expect(await prisma.authSession.findUnique({ where: { id: u.sessionId } })).toBeNull();
     expect(await validateSessionToken(u.token)).toBeNull();
-    expect((await call(logoutPOST, authedRequest(u, "POST", "/api/auth/logout"))).status).toBe(401);
+    // Signing out again with the stale cookie still succeeds and clears it.
+    const again = await call(logoutPOST, authedRequest(u, "POST", "/api/auth/logout"));
+    expect(again.status).toBe(200);
+    expect(setCookie(again.res, SESSION_COOKIE)!.attrs).toContain("max-age=0");
+  });
+
+  it("logout with an expired session, or a disabled account, deletes the row and clears the cookie", async () => {
+    const expired = await createTestUser();
+    await prisma.authSession.update({ where: { id: expired.sessionId }, data: { expiresAt: new Date(Date.now() - 1000) } });
+    const r = await call(logoutPOST, authedRequest(expired, "POST", "/api/auth/logout"));
+    expect(r.status).toBe(200);
+    expect(setCookie(r.res, SESSION_COOKIE)).toMatchObject({ value: "" });
+    expect(setCookie(r.res, SESSION_COOKIE)!.attrs).toContain("max-age=0");
+    expect(await prisma.authSession.findUnique({ where: { id: expired.sessionId } })).toBeNull();
+
+    const disabled = await createTestUser();
+    await prisma.user.update({ where: { id: disabled.id }, data: { disabledAt: new Date() } });
+    const d = await call(logoutPOST, authedRequest(disabled, "POST", "/api/auth/logout"));
+    expect(d.status).toBe(200);
+    expect(setCookie(d.res, SESSION_COOKIE)!.attrs).toContain("max-age=0");
+    expect(await prisma.authSession.findUnique({ where: { id: disabled.sessionId } })).toBeNull();
+
+    // No cookie at all: still 200 and a cleared cookie; a cross-site sign-out is refused.
+    const anon = await call(logoutPOST, publicRequest("POST", "/api/auth/logout"));
+    expect(anon.status).toBe(200);
+    expect(setCookie(anon.res, SESSION_COOKIE)!.attrs).toContain("max-age=0");
+    const cross = new NextRequest(`${TEST_ORIGIN}/api/auth/logout`, {
+      method: "POST",
+      headers: { origin: "https://evil.example", host: new URL(TEST_ORIGIN).host, cookie: `${SESSION_COOKIE}=${disabled.token}` },
+    });
+    expect((await call(logoutPOST, cross)).status).toBe(403);
   });
 
   it("me returns the user without the session id and renames", async () => {

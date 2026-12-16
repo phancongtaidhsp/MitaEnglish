@@ -202,7 +202,7 @@ describe("user B against user A's data", () => {
     },
   );
 
-  it.each(MANIFEST.filter((c) => c.kind === "own-list").map((c) => [label(c), c] as const))(
+  it.each(MANIFEST.filter((c) => c.kind === "own-list" || c.kind === "public").map((c) => [label(c), c] as const))(
     "B's %s never contains A's markers or ids, and A is unchanged",
     async (_name, c) => {
       const before = await snapshotOf(a.id);
