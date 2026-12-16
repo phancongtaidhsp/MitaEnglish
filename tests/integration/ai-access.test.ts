@@ -219,6 +219,22 @@ describe("AI access gate", () => {
     const admin = await createTestUser({ role: "ADMIN" });
     expect((await clearCacheRoute(authedRequest(admin, "DELETE", "/api/ai/cache"), ctx())).status).toBe(200);
   });
+
+  it("AI status shows server details (base URL, budgets, system-wide spend) to admins only", async () => {
+    const granted = await createTestUser({ aiAccess: true });
+    const forUser = await (await statusRoute(authedRequest(granted, "GET", "/api/ai/status"), ctx())).json();
+    expect(Object.keys(forUser).sort()).toEqual(["canUseAi", "enabled", "reason"]);
+    expect(forUser.canUseAi).toBe(true);
+    const forNoAi = await (await statusRoute(authedRequest(noAi, "GET", "/api/ai/status"), ctx())).json();
+    expect(forNoAi).toEqual({ enabled: false, reason: NOT_ALLOWED, canUseAi: false });
+
+    const admin = await createTestUser({ role: "ADMIN" });
+    const forAdmin = await (await statusRoute(authedRequest(admin, "GET", "/api/ai/status"), ctx())).json();
+    expect(forAdmin).toMatchObject({ canUseAi: true, spentToday: expect.any(Number), spentMonth: expect.any(Number) });
+    for (const key of ["baseUrl", "dailyBudgetUsd", "monthlyBudgetUsd", "provider", "model", "hasKey", "pricingConfigured"]) {
+      expect(forAdmin).toHaveProperty(key);
+    }
+  });
 });
 
 describe("per-user AI data", () => {
