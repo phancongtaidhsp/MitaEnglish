@@ -78,7 +78,11 @@ interface RestoreContext {
   maps: Record<MapName, Map<string, string>>;
   stats: RestoreStats;
   shared: { linked: number; missing: number };
+  /** Backup ids of sessions that were still open and are restored as ABANDONED. */
+  abandonedSessions: Set<string>;
 }
+
+const FINISHED_SESSION = ["COMPLETED", "ABANDONED"];
 
 const count = (ctx: RestoreContext, table: string, outcome: "inserted" | "skipped") => {
   ctx.stats[table] ??= { inserted: 0, skipped: 0 };
@@ -289,7 +293,7 @@ interface LearnerTable {
   existing: (row: Row, userId: string) => Row[];
   /** Reference data the row needs (roadmap category, achievement). */
   requires?: (row: Row, tx: Tx) => Promise<boolean>;
-  transform?: (row: Row, ctx: RestoreContext) => Row;
+  transform?: (row: Row, ctx: RestoreContext, original: Row) => Row;
 }
 
 const idOwned = (r: Row, userId: string) => (typeof r.id === "string" ? [{ id: r.id, userId }] : []);
@@ -351,6 +355,13 @@ const LEARNER_TABLES: LearnerTable[] = [
     hasId: true,
     idMap: "learningSession",
     existing: idOwned,
+    // Ids inside an open session's JSON (config, item payloads) are not remapped, so it cannot be
+    // resumed safely: it is restored as abandoned, like a session the learner left.
+    transform: (r, ctx, original) => {
+      if (FINISHED_SESSION.includes(String(r.status))) return r;
+      if (typeof original.id === "string") ctx.abandonedSessions.add(original.id);
+      return { ...r, status: "ABANDONED", completedAt: r.completedAt ?? new Date().toISOString() };
+    },
   },
   {
     name: "learningSessionItem",
@@ -360,6 +371,8 @@ const LEARNER_TABLES: LearnerTable[] = [
     idMap: "learningSessionItem",
     refs: { sessionId: ["learningSession", "cascade"], vocabularyId: ["vocabulary", "setNull"], cardId: ["flashcard", "setNull"] },
     existing: (r) => [{ sessionId: r.sessionId, order: r.order }],
+    transform: (r, ctx, original) =>
+      r.status === "PENDING" && ctx.abandonedSessions.has(String(original.sessionId)) ? { ...r, status: "SKIPPED" } : r,
   },
   {
     name: "exercise",
@@ -459,7 +472,7 @@ const LEARNER_TABLES: LearnerTable[] = [
 async function restoreLearnerTable(ctx: RestoreContext, spec: LearnerTable) {
   const d = delegate(ctx.tx, spec.name);
   rows: for (const original of ctx.plan.tables[spec.name] ?? []) {
-    let row: Row = Object.fromEntries(Object.entries(original).filter(([k]) => k in spec.fields && k !== "userId"));
+    let row: Row = Object.fromEntries(Object.entries(original).filter(([k]) => Object.hasOwn(spec.fields, k) && k !== "userId"));
     for (const [field, [map, rule]] of Object.entries(spec.refs ?? {})) {
       const ref = row[field];
       if (ref === null || ref === undefined) continue;
@@ -471,7 +484,7 @@ async function restoreLearnerTable(ctx: RestoreContext, spec: LearnerTable) {
         continue rows;
       }
     }
-    if (spec.transform) row = spec.transform(row, ctx);
+    if (spec.transform) row = spec.transform(row, ctx, original);
     if (spec.requires && !(await spec.requires(row, ctx.tx))) {
       count(ctx, spec.name, "skipped");
       continue;
@@ -542,6 +555,7 @@ export async function applyRestore(tx: Tx, actor: Actor, plan: RestorePlan, mode
     },
     stats: {},
     shared: { linked: 0, missing: 0 },
+    abandonedSessions: new Set(),
   };
   // What the actor may read is decided before their cards are deleted (archived words they learned stay readable).
   const candidates = await readableSharedFor(tx, actor, plan.sharedVocabulary);

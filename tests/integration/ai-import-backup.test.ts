@@ -23,7 +23,10 @@ import { createImportJob, getImportJob, processNextImportItem, saveImportItems }
 import { getVocabularyDocument, saveVocabulary } from "@/server/vocabulary/repository";
 import { draftDocument, parseVocabularyDocument } from "@/lib/vocabulary/schema";
 import { loadSeedEntries } from "@/server/seed/load-seed";
-import { LEGACY_OWNER_ID, authedRequest, createTestUser, seedTestData } from "./helpers";
+import { recordAttempt } from "@/server/practice/attempts";
+import type { GradedAnswer } from "@/server/practice/grade";
+import type { GeneratedExercise } from "@/lib/practice/types";
+import { LEGACY_OWNER_ID, authedRequest, createTestUser, requestId, seedTestData } from "./helpers";
 import v1Fixture from "../fixtures/backup-v1.json";
 
 /** The claimed legacy owner (an admin): imports and saved entries go to the shared library. */
@@ -224,6 +227,7 @@ async function snapshot(userId: string) {
       prisma.aIConversation.findMany({ where: { userId }, include: { messages: true } }),
       prisma.setting.findMany({ where: { userId } }),
       prisma.userProfile.findMany({ where: { userId } }),
+      prisma.learningSession.findMany({ where: { userId }, include: { items: { orderBy: { order: "asc" } } }, orderBy: { id: "asc" } }),
     ]),
   );
 }
@@ -355,6 +359,133 @@ describe("per-user backup and restore", () => {
     await expect(
       previewRestore(a, { format: "vocabflow-backup", schemaVersion: 2, exportedAt: "x", tables: { user: [] } }),
     ).rejects.toMatchObject({ code: "INVALID_BACKUP" });
+  });
+
+  it("restores an open session as abandoned with its pending items skipped", async () => {
+    const word = await prisma.vocabulary.findFirstOrThrow({ where: { ownerId: a.id } });
+    await prisma.learningSession.create({
+      data: {
+        userId: a.id,
+        type: "DAILY",
+        status: "ACTIVE",
+        dayKey: "2026-12-16",
+        title: "Open session",
+        config: { vocabularyIds: [word.id] },
+        items: {
+          create: [
+            {
+              order: 0,
+              step: "NEW",
+              kind: "INTRODUCE",
+              vocabularyId: word.id,
+              payload: { kind: "INTRODUCE", vocabularyId: word.id },
+              status: "DONE",
+            },
+            { order: 1, step: "RETRIEVAL", kind: "EXERCISE", vocabularyId: word.id, payload: { kind: "EXERCISE", vocabularyId: word.id } },
+          ],
+        },
+      },
+    });
+    const backup = await createBackup(a.id);
+    const c = await createTestUser();
+    for (const user of [a, c]) {
+      await restoreBackup(user, backup, "replace");
+      const restoredWord = await prisma.vocabulary.findFirstOrThrow({ where: { ownerId: user.id, normalizedKey: "alphaword" } });
+      expect(restoredWord.id).not.toBe(word.id);
+      const session = await prisma.learningSession.findFirstOrThrow({
+        where: { userId: user.id, title: "Open session" },
+        include: { items: { orderBy: { order: "asc" } } },
+      });
+      expect(session.status).toBe("ABANDONED");
+      expect(session.completedAt).not.toBeNull();
+      expect(session.items.map((i) => [i.status, i.vocabularyId])).toEqual([
+        ["DONE", restoredWord.id],
+        ["SKIPPED", restoredWord.id],
+      ]);
+      expect(await prisma.learningSession.count({ where: { userId: user.id, status: { in: ["ACTIVE", "PAUSED"] } } })).toBe(0);
+    }
+  });
+
+  it("ignores user ids, foreign parents and nested writes in a crafted file", async () => {
+    const bConversation = await prisma.aIConversation.findFirstOrThrow({ where: { userId: b.id } });
+    const bCollection = await prisma.collection.findFirstOrThrow({ where: { userId: b.id } });
+    const bSession = await prisma.learningSession.create({
+      data: { userId: b.id, type: "DAILY", status: "COMPLETED", dayKey: "2026-12-02", title: "B session", config: {} },
+    });
+    const bWord = await prisma.vocabulary.findFirstOrThrow({ where: { ownerId: b.id } });
+    const bCard = await prisma.flashcard.findFirstOrThrow({ where: { userId: b.id } });
+    const bBefore = await snapshot(b.id);
+    const now = new Date().toISOString();
+
+    const backup = await createBackup(a.id);
+    const t = backup.tables;
+    // Every row claims to belong to B.
+    for (const rows of Object.values(t)) for (const row of rows) row.userId = b.id;
+    for (const v of t.vocabulary!) Object.assign(v, { ownerId: b.id, ownerScope: b.id });
+    // Rows whose parent is B's, with no such parent in the file.
+    t.aIMessage!.push({ id: "crafted-msg", conversationId: bConversation.id, role: "user", content: "injected", createdAt: now });
+    t.collectionItem!.push({ collectionId: bCollection.id, vocabularyId: t.vocabulary![0]!.id, addedAt: now });
+    t.learningSessionItem = [
+      ...(t.learningSessionItem ?? []),
+      { id: "crafted-item", sessionId: bSession.id, order: 99, step: "NEW", kind: "INTRODUCE", payload: {}, status: "PENDING" },
+    ];
+    t.vocabularyProgress!.push({ ...t.vocabularyProgress![0]!, vocabularyId: bWord.id });
+    t.reviewLog!.push({ ...t.reviewLog![0]!, id: "crafted-log", cardId: bCard.id, clientRequestId: "crafted-req" });
+    backup.sharedVocabulary.push({ id: bWord.id, normalizedKey: bWord.normalizedKey, headword: bWord.headword, senses: [] });
+    // Nested writes.
+    Object.assign(t.flashcard![0]!, {
+      user: { connect: { id: b.id } },
+      reviewLogs: { create: [{ userId: b.id, clientRequestId: "nested-req", rating: 3 }] },
+    });
+    Object.assign(t.aIConversation![0]!, { user: { connect: { id: b.id } }, messages: { create: [{ role: "user", content: "nested" }] } });
+    Object.assign(t.collection![0]!, { user: { connect: { id: b.id } } });
+
+    const result = await restoreBackup(a, backup, "replace");
+    expect(await snapshot(b.id)).toEqual(bBefore);
+    expect(await prisma.aIMessage.count({ where: { content: { in: ["injected", "nested"] } } })).toBe(0);
+    expect(await prisma.learningSessionItem.count({ where: { sessionId: bSession.id } })).toBe(0);
+    expect(await prisma.vocabularyProgress.count({ where: { userId: a.id, vocabularyId: bWord.id } })).toBe(0);
+    expect(await prisma.reviewLog.count({ where: { clientRequestId: { in: ["crafted-req", "nested-req"] } } })).toBe(0);
+    // What was restored belongs to A.
+    expect(await prisma.vocabulary.findMany({ where: { ownerId: a.id }, select: { ownerScope: true } })).toEqual([{ ownerScope: a.id }]);
+    expect(await prisma.flashcard.count({ where: { userId: a.id } })).toBe(2);
+    expect(await prisma.aIConversation.count({ where: { userId: a.id } })).toBe(1);
+    expect(await prisma.collection.count({ where: { userId: a.id } })).toBe(1);
+    expect(result.stats.aIMessage!.skipped).toBe(1);
+    expect(result.stats.collectionItem!.skipped).toBe(1);
+    expect(result.stats.learningSessionItem!.skipped).toBe(1);
+    expect(result.stats.vocabularyProgress!.skipped).toBe(1);
+    expect(result.stats.reviewLog!.skipped).toBe(1);
+    expect(result.stats.sharedVocabulary).toMatchObject({ missing: 1 });
+  });
+
+  it("practice attempts refuse a word the learner cannot read", async () => {
+    const aWord = await prisma.vocabulary.findFirstOrThrow({ where: { ownerId: a.id } });
+    const exercise = {
+      public: { type: "CLOZE", skill: "PRODUCTION", vocabularyId: aWord.id, data: {} },
+      private: {},
+      explanationVi: "",
+      senseIndex: 0,
+      vocabularyIds: [aWord.id],
+    } as unknown as GeneratedExercise;
+    const graded: GradedAnswer = {
+      feedback: { correct: true, score: 100, expected: "x", explanationVi: "", method: "EXACT", typo: false, wrongForm: false },
+      perVocabulary: [],
+    };
+    const attempt = (userId: string) =>
+      prisma.$transaction((tx) =>
+        recordAttempt(tx, userId, {
+          exercise,
+          answerText: "x",
+          graded,
+          context: "PRACTICE",
+          clientRequestId: requestId("guard"),
+          timezone: "Asia/Ho_Chi_Minh",
+        }),
+      );
+    await expect(attempt(b.id)).rejects.toMatchObject({ code: "NOT_FOUND" });
+    expect(await prisma.exerciseAttempt.count({ where: { userId: b.id, vocabularyId: aWord.id } })).toBe(0);
+    await expect(attempt(a.id)).resolves.toMatchObject({ duplicate: false });
   });
 
   it("GET /api/backup downloads only the caller's data", async () => {

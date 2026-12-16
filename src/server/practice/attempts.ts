@@ -6,7 +6,7 @@ import { normalizedKey } from "@/lib/vocabulary/schema";
 import { prisma, withWriteLock } from "@/server/db";
 import { AppError, notFound } from "@/server/errors";
 import { awardXp, bumpDailyProgress, checkAchievements, recomputeVocabularyProgress } from "@/server/progress/service";
-import { actorById, visibleVocabularyWhere } from "@/server/vocabulary/access";
+import { actorById, readableVocabularyWhere, visibleVocabularyWhere } from "@/server/vocabulary/access";
 import type { GradedAnswer } from "./grade";
 
 type Tx = Prisma.TransactionClient;
@@ -49,6 +49,13 @@ export async function recordAttempt(tx: Tx, userId: string, input: RecordAttempt
     : pub.vocabularyId
       ? [{ vocabularyId: pub.vocabularyId, correct: fb.correct ?? false }]
       : [];
+  const actor = await actorById(userId, tx);
+  // Defence in depth: attempts may only reference entries the learner can read (stale or foreign ids → 404).
+  const targetIds = [...new Set(targets.map((t) => t.vocabularyId))];
+  if (targetIds.length) {
+    const readable = await tx.vocabulary.count({ where: { AND: [{ id: { in: targetIds } }, readableVocabularyWhere(actor)] } });
+    if (readable !== targetIds.length) throw notFound("Vocabulary");
+  }
 
   // Choice exercises submit an option index; store the chosen option's text so mistake history is readable.
   const answerText = choiceAnswerText(pub.data.options, input.answerText);
@@ -57,7 +64,6 @@ export async function recordAttempt(tx: Tx, userId: string, input: RecordAttempt
   let confusedWithId: string | null = null;
   if (fb.correct === false && answerText && ["MCQ_WORD", "MCQ_DEFINITION", "READING", "SYNONYM_CHOICE"].includes(pub.type)) {
     const chosen = answerText;
-    const actor = await actorById(userId, tx);
     const matches = await tx.vocabulary.findMany({
       where: { AND: [{ normalizedKey: normalizedKey(chosen) }, visibleVocabularyWhere(actor)] },
       select: { id: true, ownerId: true },
