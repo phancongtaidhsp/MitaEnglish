@@ -407,6 +407,7 @@ function BulkBar({
   facets,
   activeCollection,
   canEditContent,
+  includesShared,
 }: {
   ids: string[];
   onDone: () => void;
@@ -414,6 +415,8 @@ function BulkBar({
   activeCollection: Facets["collections"][number] | null;
   /** Every selected entry is editable by the viewer (shared entries are admin-only). */
   canEditContent: boolean;
+  /** The selection contains shared library entries (only admins can select those for deletion). */
+  includesShared: boolean;
 }) {
   const prefs = usePreferences();
   const router = useRouter();
@@ -596,7 +599,10 @@ function BulkBar({
               Delete {ids.length} entr{ids.length === 1 ? "y" : "ies"} permanently?
             </AlertDialogTitle>
             <AlertDialogDescription>
-              This removes the vocabulary, its cards, review history and practice history. A safety backup of your data is saved first.
+              This removes the vocabulary, its cards, review history and practice history.{" "}
+              {includesShared
+                ? "Shared words that anyone else has learned or saved (favourite, notes, collections, practice) cannot be deleted: archive them instead. The safety backup saved first covers your own data only, not the shared words."
+                : "A safety backup of your data is saved first."}{" "}
               Archiving is the reversible alternative.
             </AlertDialogDescription>
           </AlertDialogHeader>
@@ -758,6 +764,10 @@ export function LibraryView({ list, facets, view }: { list: ListData; facets: Fa
     const editable = new Set(list.items.filter((i) => i.canEdit).map((i) => i.id));
     return ids.every((id) => editable.has(id));
   }, [ids, list.items]);
+  const selectionIncludesShared = useMemo(() => {
+    const shared = new Set(list.items.filter((i) => i.ownership === "shared").map((i) => i.id));
+    return ids.some((id) => shared.has(id));
+  }, [ids, list.items]);
   const activeCollection = facets.collections.find((c) => c.name === q.params.get("collection")) ?? null;
 
   return (
@@ -838,6 +848,7 @@ export function LibraryView({ list, facets, view }: { list: ListData; facets: Fa
           facets={facets}
           activeCollection={activeCollection}
           canEditContent={canEditSelection}
+          includesShared={selectionIncludesShared}
           onDone={() => setSelected(new Set())}
         />
       )}

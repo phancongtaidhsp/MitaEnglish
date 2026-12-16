@@ -182,8 +182,10 @@ export function DetailActions({ view }: { view: VocabularyView }) {
           <AlertDialogHeader>
             <AlertDialogTitle>Delete “{view.doc.headword}”?</AlertDialogTitle>
             <AlertDialogDescription>
-              This permanently removes the entry with its cards, review history and practice history. Archive it instead if you might want
-              it back.
+              This permanently removes the entry with its cards, review history and practice history.{" "}
+              {view.ownership === "shared"
+                ? "A shared word that anyone else has learned or saved cannot be deleted: archive it instead. The safety backup saved first covers your own data only, not the shared word."
+                : "A safety backup of your data is saved first. Archive it instead if you might want it back."}
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>

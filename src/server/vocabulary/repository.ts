@@ -499,13 +499,14 @@ export async function restoreVocabulary(actor: Actor, ids: string | string[]) {
 
 /**
  * Throws unless `actor` may permanently delete every entry: edit rights (404 / 403), and for
- * shared entries nobody may have cards or reviews (409). Routes call it before the safety backup.
+ * shared entries nobody may have cards or reviews, and nobody but `actor` personal data (409).
+ * Routes call it before the safety backup.
  */
 export async function assertVocabularyDeletable(actor: Actor, ids: string | string[], db: Db = prisma): Promise<void> {
   for (const id of toIds(ids)) {
     const row = await findVisibleVocabulary(actor, id, { db });
     assertCanEdit(actor, row);
-    if (row.ownerId === null) await assertSharedRemovable(id, undefined, db);
+    if (row.ownerId === null) await assertSharedRemovable(id, undefined, db, { actorId: actor.id });
   }
 }
 

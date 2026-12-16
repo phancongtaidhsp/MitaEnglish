@@ -34,6 +34,7 @@ import { authedRequest, createTestUser, requestId, seedTestData, vocabId } from 
 const ctx = <P extends Record<string, string>>(params: P) => ({ params: Promise.resolve(params) });
 const filters = (input: Record<string, unknown> = {}) => vocabularyFilterSchema.parse(input);
 const REMOVE_MESSAGE = "People are learning this word; archive it instead.";
+const SAVED_MESSAGE = "People have saved data on this word; archive it instead.";
 
 type TestUser = Awaited<ReturnType<typeof createTestUser>>;
 let admin: TestUser;
@@ -53,6 +54,18 @@ async function giveCard(userId: string, vocabularyId: string, senseOrder = 0) {
   const due = new Date("2030-01-01T00:00:00Z");
   const card = await prisma.flashcard.create({ data: { userId, senseId: sense.id, vocabularyId, kind: "RECOGNITION", due } });
   return card;
+}
+
+/** Ids of READY shared entries other than "mitigate". */
+async function otherSharedIds(count: number): Promise<string[]> {
+  const rows = await prisma.vocabulary.findMany({
+    where: { ownerScope: "shared", contentStatus: "READY", headword: { not: "mitigate" } },
+    orderBy: { headword: "asc" },
+    take: count,
+    select: { id: true },
+  });
+  expect(rows).toHaveLength(count);
+  return rows.map((r) => r.id);
 }
 
 async function headwords(actor: Actor, input: Record<string, unknown> = {}) {
@@ -256,6 +269,74 @@ describe("shared and private library", () => {
     await giveCard(alice.id, mine.id);
     await deleteVocabulary(alice, mine.id);
     expect(await prisma.vocabulary.findUnique({ where: { id: mine.id } })).toBeNull();
+  });
+
+  it("admin cannot delete a shared word another user favourited or noted (no cards); B's data stays intact", async () => {
+    const id = await vocabId("mitigate");
+    await setFavorite(bob.id, id, true);
+    await setPersonalNotes(bob.id, id, "bob's mnemonic");
+    expect(await prisma.flashcard.count({ where: { vocabularyId: id } })).toBe(0);
+
+    await expect(deleteVocabulary(admin, id)).rejects.toMatchObject({ code: "CONFLICT", status: 409, message: SAVED_MESSAGE });
+    const single = await deleteVocabularyRoute(authedRequest(admin, "DELETE", `/api/vocabulary/${id}`), ctx({ id }));
+    expect(single.status).toBe(409);
+    expect((await single.json()).error.message).toBe(SAVED_MESSAGE);
+    const bulk = await bulkRoute(authedRequest(admin, "POST", "/api/vocabulary/bulk", { action: "delete", ids: [id] }), ctx({}));
+    expect(bulk.status).toBe(409);
+    expect((await bulk.json()).error.message).toBe(SAVED_MESSAGE);
+
+    expect(await prisma.vocabulary.findUnique({ where: { id } })).not.toBeNull();
+    expect(await getVocabularyView(bob, id)).toMatchObject({ isFavorite: true, personalNotes: "bob's mnemonic" });
+  });
+
+  it("another user's collection item, exercise or practice attempt on a shared word also blocks deletion", async () => {
+    const inCollection = await vocabId("mitigate");
+    const collection = await createCollection(bob.id, { name: "Bob's words" });
+    await prisma.collectionItem.create({ data: { collectionId: collection.id, vocabularyId: inCollection } });
+
+    const [withExercise, withAttempt] = await otherSharedIds(2);
+    await prisma.exercise.create({ data: { userId: bob.id, type: "CLOZE", vocabularyId: withExercise, payload: {} } });
+
+    await prisma.exerciseAttempt.create({
+      data: {
+        userId: bob.id,
+        exerciseType: "CLOZE",
+        vocabularyId: withAttempt,
+        skill: "RECOGNITION",
+        context: "PRACTICE",
+        prompt: {},
+        gradingMethod: "EXACT",
+        clientRequestId: requestId(),
+        dayKey: "2026-12-16",
+      },
+    });
+
+    for (const id of [inCollection, withExercise, withAttempt]) {
+      await expect(deleteVocabulary(admin, id)).rejects.toMatchObject({ code: "CONFLICT", message: SAVED_MESSAGE });
+    }
+    const bulk = await bulkRoute(
+      authedRequest(admin, "POST", "/api/vocabulary/bulk", { action: "delete", ids: [inCollection, withExercise, withAttempt] }),
+      ctx({}),
+    );
+    expect(bulk.status).toBe(409);
+    expect(await prisma.vocabulary.count({ where: { id: { in: [inCollection, withExercise, withAttempt] } } })).toBe(3);
+    expect(await prisma.collectionItem.count({ where: { collectionId: collection.id } })).toBe(1);
+  });
+
+  it("an unused shared word (or one only the deleting admin used) can still be deleted", async () => {
+    const unused = await vocabId("mitigate");
+    const res = await bulkRoute(authedRequest(admin, "POST", "/api/vocabulary/bulk", { action: "delete", ids: [unused] }), ctx({}));
+    expect(res.status).toBe(200);
+    expect(await prisma.vocabulary.findUnique({ where: { id: unused } })).toBeNull();
+
+    // The admin's own personal data does not block (it is covered by the admin's own safety backup).
+    const [own] = await otherSharedIds(1);
+    await setFavorite(admin.id, own, true);
+    await setPersonalNotes(admin.id, own, "admin note");
+    await prisma.exercise.create({ data: { userId: null, type: "CLOZE", vocabularyId: own, payload: {} } });
+    const single = await deleteVocabularyRoute(authedRequest(admin, "DELETE", `/api/vocabulary/${own}`), ctx({ id: own }));
+    expect(single.status).toBe(200);
+    expect(await prisma.vocabulary.findUnique({ where: { id: own } })).toBeNull();
   });
 
   it("archived shared word: not introduced to new learners, existing cards still due for reviewers", async () => {

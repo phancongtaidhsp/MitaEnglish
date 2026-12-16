@@ -74,8 +74,18 @@ export async function assertContentEditable(actor: Actor, vocabularyId: string, 
 /**
  * Deleting a shared entry, or some of its senses, would cascade to other learners' cards and
  * review history. Refused (409) as soon as anyone has a card or a review for it / for those senses.
+ *
+ * Deleting a whole entry also cascades to personal data (favourite, notes, source context, queue,
+ * hide markers, collection membership, exercises and practice attempts). That is refused (409)
+ * when the data belongs to anyone other than `actorId` (the deleting admin, whose own data is
+ * covered by their safety backup). Senses are only referenced by cards and reviews.
  */
-export async function assertSharedRemovable(vocabularyId: string, senseIds?: string[], db: Db = prisma): Promise<void> {
+export async function assertSharedRemovable(
+  vocabularyId: string,
+  senseIds?: string[],
+  db: Db = prisma,
+  opts: { actorId?: string } = {},
+): Promise<void> {
   if (senseIds && senseIds.length === 0) return;
   const cardWhere: Prisma.FlashcardWhereInput = senseIds ? { senseId: { in: senseIds } } : { vocabularyId };
   const logWhere: Prisma.ReviewLogWhereInput = senseIds ? { card: { senseId: { in: senseIds } } } : { vocabularyId };
@@ -84,4 +94,15 @@ export async function assertSharedRemovable(vocabularyId: string, senseIds?: str
     db.reviewLog.findFirst({ where: logWhere, select: { id: true } }),
   ]);
   if (card || log) throw conflict("People are learning this word; archive it instead.");
+  if (senseIds) return;
+
+  const others = opts.actorId ? { not: opts.actorId } : undefined;
+  const [progress, item, attempt, exercise] = await Promise.all([
+    db.vocabularyProgress.findFirst({ where: { vocabularyId, userId: others }, select: { userId: true } }),
+    db.collectionItem.findFirst({ where: { vocabularyId, collection: { userId: others } }, select: { collectionId: true } }),
+    db.exerciseAttempt.findFirst({ where: { vocabularyId, userId: others }, select: { id: true } }),
+    // Shared exercises (userId null) are content, not personal data.
+    db.exercise.findFirst({ where: { vocabularyId, AND: [{ userId: { not: null } }, { userId: others }] }, select: { id: true } }),
+  ]);
+  if (progress || item || attempt || exercise) throw conflict("People have saved data on this word; archive it instead.");
 }
