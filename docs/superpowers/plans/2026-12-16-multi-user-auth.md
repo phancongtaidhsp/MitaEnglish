@@ -111,11 +111,13 @@ Callers (route handlers, pages, other services) pass the user along. No global, 
 ### Task 1: Auth primitives (password, session token, origin, next-path)
 
 **Files:**
+
 - Create: `src/server/auth/types.ts`, `password.ts`, `origin.ts`, `redirect.ts`
 - Modify: `.env.example`
 - Test: `tests/unit/auth-primitives.test.ts`
 
 **Interfaces:**
+
 - Produces:
   - `type Role = "USER" | "ADMIN"`;
   - `interface AuthUser { id: string; email: string; name: string | null; image: string | null; role: Role; aiAccess: boolean; hasPassword: boolean; sessionId: string }`;
@@ -139,8 +141,11 @@ it("same password hashes differently (salted)", async () => {
   expect(await hashPassword("abcdefghij")).not.toBe(await hashPassword("abcdefghij"));
 });
 it.each([
-  ["GET", null, true], ["POST", "http://127.0.0.1:3000", true], ["POST", null, false],
-  ["POST", "https://evil.com", false], ["DELETE", "http://127.0.0.1:3000.evil.com", false],
+  ["GET", null, true],
+  ["POST", "http://127.0.0.1:3000", true],
+  ["POST", null, false],
+  ["POST", "https://evil.com", false],
+  ["DELETE", "http://127.0.0.1:3000.evil.com", false],
 ])("origin %s %s → %s", (method, origin, ok) => {
   const h = new Headers(origin ? { origin } : {});
   expect(isSameOriginWrite(method, h, new URL("http://127.0.0.1:3000/api/x"), undefined)).toBe(ok);
@@ -149,9 +154,17 @@ it("uses APP_URL when given", () => {
   const h = new Headers({ origin: "https://vocab.example.com" });
   expect(isSameOriginWrite("POST", h, new URL("http://10.0.0.5:3000/api/x"), "https://vocab.example.com")).toBe(true);
 });
-it.each([["/learn", "/learn"], ["/library?q=a", "/library?q=a"], ["//evil.com", "/"], ["https://evil.com", "/"],
-  ["/\\evil.com", "/"], ["javascript:alert(1)", "/"], [null, "/"], ["/login", "/"], ["/register", "/"]])(
-  "safeNextPath(%s) = %s", (input, out) => expect(safeNextPath(input)).toBe(out));
+it.each([
+  ["/learn", "/learn"],
+  ["/library?q=a", "/library?q=a"],
+  ["//evil.com", "/"],
+  ["https://evil.com", "/"],
+  ["/\\evil.com", "/"],
+  ["javascript:alert(1)", "/"],
+  [null, "/"],
+  ["/login", "/"],
+  ["/register", "/"],
+])("safeNextPath(%s) = %s", (input, out) => expect(safeNextPath(input)).toBe(out));
 ```
 
 - [ ] **Step 2: Run them and confirm they fail.** Run `pnpm vitest run --project unit tests/unit/auth-primitives.test.ts`. Expected: FAIL (module not found).
@@ -168,11 +181,13 @@ git commit -m "Add auth primitives: scrypt passwords, same-origin check, safe ne
 ### Task 2: Schema and data migration
 
 **Files:**
+
 - Modify: `prisma/schema.prisma`, `package.json` (`db:migrate`, `db:setup`, `db:setup:qa` run `tsx scripts/backup-db.ts` first)
 - Create: `prisma/migrations/<timestamp>_multi_user/migration.sql`, `scripts/backup-db.ts`
 - Test: `tests/integration/migration.test.ts`
 
 **Interfaces:**
+
 - Produces the schema for every later task:
   - **New tables:** `User`, `OAuthAccount`, `AuthSession`, `SystemSetting`, `UserCategoryPref(userId, categoryKey, enabled Boolean?, priority Int?, target Int?, @@id([userId, categoryKey]))`. All fields follow spec §7.2.
   - **Per-table changes:** follow spec §7.3 exactly. Composite keys get Prisma's default names (`userId_vocabularyId`, `userId_key`, `userId_dayKey`, `userId_achievementKey`, `userId_senseId_kind`, `userId_clientRequestId`, `ownerScope_normalizedKey`, `ownerScope_name`, `userId_name`).
@@ -186,22 +201,54 @@ git commit -m "Add auth primitives: scrypt passwords, same-origin check, safe ne
 ```ts
 it("assigns all existing learner rows to legacy-owner and keeps vocabulary shared", async () => {
   expect(await db.user.findUnique({ where: { id: "legacy-owner" } })).toMatchObject({
-    email: "owner@vocabflow.invalid", role: "ADMIN", claimedAt: null, passwordHash: null });
-  for (const t of ["flashcard", "reviewLog", "learningSession", "xpEvent", "dailyProgress", "vocabularyProgress", "setting", "collection", "aIConversation", "importJob", "exerciseAttempt", "userAchievement", "userProfile"])
+    email: "owner@vocabflow.invalid",
+    role: "ADMIN",
+    claimedAt: null,
+    passwordHash: null,
+  });
+  for (const t of [
+    "flashcard",
+    "reviewLog",
+    "learningSession",
+    "xpEvent",
+    "dailyProgress",
+    "vocabularyProgress",
+    "setting",
+    "collection",
+    "aIConversation",
+    "importJob",
+    "exerciseAttempt",
+    "userAchievement",
+    "userProfile",
+  ])
     expect(await (db as any)[t].count({ where: { NOT: { userId: "legacy-owner" } } })).toBe(0);
   expect(await db.vocabulary.count({ where: { ownerScope: "shared", ownerId: null } })).toBe(await db.vocabulary.count());
 });
 it("moves per-learner vocabulary fields into VocabularyProgress", async () => {
-  const p = await db.vocabularyProgress.findUnique({ where: { userId_vocabularyId: { userId: "legacy-owner", vocabularyId: fx.favoriteWordId } } });
+  const p = await db.vocabularyProgress.findUnique({
+    where: { userId_vocabularyId: { userId: "legacy-owner", vocabularyId: fx.favoriteWordId } },
+  });
   expect(p).toMatchObject({ isFavorite: true, personalNotes: "my note", sourceContext: "seen in standup", introducedAt: expect.any(Date) });
 });
 it("re-creates every integrity trigger", async () => {
-  await expect(db.$executeRawUnsafe(`UPDATE "Vocabulary" SET "contentStatus"='READY', "completeness"=50 WHERE id='${fx.draftId}'`)).rejects.toThrow();
+  await expect(
+    db.$executeRawUnsafe(`UPDATE "Vocabulary" SET "contentStatus"='READY', "completeness"=50 WHERE id='${fx.draftId}'`),
+  ).rejects.toThrow();
   await expect(db.$executeRawUnsafe(`INSERT INTO "ReviewLog" (... rating ...) VALUES (... 7 ...)`)).rejects.toThrow();
   const names = await db.$queryRawUnsafe<{ name: string }[]>(`SELECT name FROM sqlite_master WHERE type='trigger'`);
-  expect(names.map((n) => n.name).sort()).toEqual(["Flashcard_state_insert_check", "Flashcard_state_update_check", "ReviewLog_rating_check", "Vocabulary_priority_check", "Vocabulary_priority_update_check", "Vocabulary_ready_insert_check", "Vocabulary_ready_update_check"]);
+  expect(names.map((n) => n.name).sort()).toEqual([
+    "Flashcard_state_insert_check",
+    "Flashcard_state_update_check",
+    "ReviewLog_rating_check",
+    "Vocabulary_priority_check",
+    "Vocabulary_priority_update_check",
+    "Vocabulary_ready_insert_check",
+    "Vocabulary_ready_update_check",
+  ]);
 });
-it("creates legacy-owner on an empty database too", async () => { /* fresh DB, apply all, expect the user row */ });
+it("creates legacy-owner on an empty database too", async () => {
+  /* fresh DB, apply all, expect the user row */
+});
 ```
 
 - [ ] **Step 2: Run it and confirm it fails.** Run `pnpm vitest run --project integration tests/integration/migration.test.ts`. Expected: FAIL.
@@ -222,6 +269,7 @@ cp data/vocabflow.db /private/tmp/vf-copy.db && DATABASE_URL=file:/private/tmp/v
 ```
 
 Then run `sqlite3 /private/tmp/vf-copy.db 'select count(*) from Vocabulary; select count(*) from User;'`. Expected: 106 and 1.
+
 - [ ] **Step 8: Commit.**
 
 ```bash
@@ -232,11 +280,13 @@ git commit -m "Add multi-user schema and migrate existing data to a legacy owner
 ### Task 3: Sessions, current user, and route guards
 
 **Files:**
+
 - Create: `src/server/auth/session.ts`, `src/server/auth/current-user.ts`
 - Modify: `src/server/errors.ts`, `src/server/http.ts`, `src/server/ai/provider.ts` (add `AI_NOT_ALLOWED` to the `AIError` code union), `src/server/logger.ts` call sites in `http.ts` (log `userId` only)
 - Test: `tests/integration/auth-session.test.ts`, `tests/integration/helpers.ts`
 
 **Interfaces:**
+
 - Consumes: Task 1 types, Task 2 schema.
 - Produces:
   - `SESSION_COOKIE = "vf_session"`, `SESSION_DAYS = 30`;
@@ -285,6 +335,7 @@ it("changing password invalidates other sessions but not the current one", async
 ### Task 4: Accounts, setup code, and Google sign-in
 
 **Files:**
+
 - Create: `src/server/auth/accounts.ts`, `setup-code.ts`, `google.ts`, `defaults.ts`, `src/instrumentation.ts`, `scripts/admin-promote.ts` (script `admin:promote`)
 - Create routes:
   - `api/auth/register`: POST, public;
@@ -298,6 +349,7 @@ it("changing password invalidates other sessions but not the current one", async
 - Test: `tests/unit/auth-accounts.test.ts`, `tests/integration/auth.test.ts`
 
 **Interfaces:**
+
 - Consumes: Tasks 1 and 3.
 - Produces:
   - `normalizeEmail(raw: string): string`: trims and lowercases;
@@ -353,11 +405,13 @@ it("DELETE /api/auth/sessions/:id of another user's session → 404", async () =
 ### Task 5: Settings, profile, and system settings
 
 **Files:**
+
 - Modify: `src/lib/settings-schema.ts`, `src/server/settings/service.ts`, `src/server/preferences.ts`, `src/server/ai/config.ts`, `src/app/api/settings/route.ts`, `src/app/api/profile/route.ts`
 - Create: `src/server/settings/system.ts`
 - Test: `tests/integration/settings-system.test.ts`
 
 **Interfaces:**
+
 - Produces:
   - `userSettingsSchema`: today's `appSettingsSchema` minus `aiProvider`, `aiModel`, `aiBaseUrl`, `aiInputPricePerMTok`, `aiOutputPricePerMTok`, `aiDailyBudgetUsd`, `aiMonthlyBudgetUsd`, `aiMaxOutputTokens` and `aiTimeoutSeconds`. It keeps `aiEnabled`;
   - `systemSettingsSchema`: exactly those nine fields with their current defaults;
@@ -379,11 +433,13 @@ it("DELETE /api/auth/sessions/:id of another user's session → 404", async () =
 ### Task 6: Vocabulary library ownership and shared-library rules
 
 **Files:**
+
 - Create: `src/server/vocabulary/access.ts`
 - Modify: `src/server/vocabulary/{repository,queries,collections,mapper}.ts`, `src/server/seed/run-seed.ts`, routes under `api/vocabulary/**`, `api/collections/**` and `api/export`, plus library pages and components that show favourite, notes or archive actions
 - Test: `tests/integration/shared-library.test.ts`, plus updates to `vocabulary.test.ts` and `library-content.test.ts`
 
 **Interfaces:**
+
 - Produces:
   - `visibleVocabularyWhere(actor: Actor): Prisma.VocabularyWhereInput`. For a USER this is `OR [{ ownerScope: "shared", contentStatus: "READY", archivedAt: null }, { ownerId: actor.id }]`. For an ADMIN it is `OR [{ ownerScope: "shared" }, { ownerId: actor.id }]`;
   - `ownerScopeFor(actor: Actor, target: "shared" | "private"): string`;
@@ -420,10 +476,12 @@ it("a USER-created tag is not listed for another user", …);
 ### Task 7: Reviews, cards, progress, XP, and daily refresh
 
 **Files:**
+
 - Modify: `src/server/srs/{review-service,review-view}.ts`, `src/server/progress/{service,refresh}.ts`, `src/server/vocabulary/repository.ts` (`ensureCardsForVocabulary`), routes `api/review/**`
 - Test: `review.test.ts` (update), `tests/integration/multi-user-review.test.ts`
 
 **Interfaces:**
+
 - Produces:
   - `ensureCardsForVocabulary(tx, userId, vocabularyId, now?)`;
   - `introduceVocabulary(userId, vocabularyId)`, `markAsKnown(userId, …)`;
@@ -449,10 +507,12 @@ it("a USER-created tag is not listed for another user", …);
 ### Task 8: Learning sessions and practice
 
 **Files:**
+
 - Modify: `src/server/session/service.ts`, `src/server/practice/{attempts,content}.ts`, routes `api/sessions/**` and `api/plan`, plus `src/app/(focus)/session/[id]/page.tsx`, `(focus)/review/session/page.tsx` and `(app)/learn/page.tsx`
 - Test: update `session.test.ts` and `learning-gaps.test.ts`, and `tests/integration/helpers.ts` (`answerCurrent(userId, sessionId, wrong?)`)
 
 **Interfaces:**
+
 - Produces:
   - `planDailySession(userId)`, `pickNewWords(actor, …)`, `getResumableSession(userId)`;
   - `startDailySession(actor, …)`, `startTopicSession(actor, …)`, `startPracticeSession(actor, …)`, `startWeakSession(actor, …)`;
@@ -467,7 +527,7 @@ it("a USER-created tag is not listed for another user", …);
   - A's daily session never introduces B's private words;
   - disabling a category for A does not change B's new-word picks;
   - the favorites session uses only A's favourites.
-  Also adapt the existing session tests to the new signatures.
+    Also adapt the existing session tests to the new signatures.
 - [ ] **Step 2: Run them and confirm they fail.**
 - [ ] **Step 3: Implement the changes and convert all callers.**
 - [ ] **Step 4: Run** `session` and `learning-gaps`. Expected: PASS.
@@ -476,10 +536,12 @@ it("a USER-created tag is not listed for another user", …);
 ### Task 9: Stats, roadmap, and learning paths
 
 **Files:**
+
 - Modify: `src/server/stats/service.ts`, `src/server/roadmap/{service,paths}.ts`, routes `api/stats/**` and `api/roadmap/**`
 - Test: update `stats-overview.test.ts` and `roadmap-paths.test.ts`
 
 **Interfaces:**
+
 - Produces:
   - every function in `stats/service.ts` takes `userId` first;
   - `getRoadmap(userId)` merges `RoadmapCategory` defaults with `UserCategoryPref`;
@@ -496,10 +558,12 @@ it("a USER-created tag is not listed for another user", …);
 ### Task 10: AI access gate, tutor, AI services, and import
 
 **Files:**
+
 - Modify: `src/server/ai/{runtime,services,tutor}.ts`, `src/server/import/service.ts`, routes `api/ai/**`, `api/tutor/**` and `api/import/**`, and AI-facing components (hide or disable AI buttons when `prefs.aiEnabled` is false, and show the `AI_NOT_ALLOWED` message)
 - Test: `tests/integration/ai-access.test.ts`, update `ai-import-backup.test.ts`
 
 **Interfaces:**
+
 - Produces:
   - `runStructured<T>(actor: Actor, t: StructuredTask<T>)`, `runChat(actor, task, system, messages, maxOutputTokens?)`. Both throw `AIError("AI_NOT_ALLOWED")` before any cache lookup or provider call when `!canUseAi(actor)`;
   - `generateReadingExercise` and `generateQuizFromText` set `Exercise.userId = actor.id`; shared exercises keep `userId = null` and stay readable by everyone;
@@ -522,7 +586,8 @@ it("USER import of a shared headword queues it with sourceContext, creates no du
 it("USER import of a new headword creates a private entry invisible to others", …);
 ```
 
-  `AI_ROUTES` lists every route under `api/ai/**`, `api/tutor/**` (POST) and `api/vocabulary/[id]/enrich`, plus `api/import` with `useAi`.
+`AI_ROUTES` lists every route under `api/ai/**`, `api/tutor/**` (POST) and `api/vocabulary/[id]/enrich`, plus `api/import` with `useAi`.
+
 - [ ] **Step 2: Run them and confirm they fail.**
 - [ ] **Step 3: Implement the changes and convert all callers.**
 - [ ] **Step 4: Run the tests.** Expected: PASS.
@@ -531,10 +596,12 @@ it("USER import of a new headword creates a private entry invisible to others", 
 ### Task 11: Backup and restore per user
 
 **Files:**
+
 - Modify: `src/server/backup/service.ts`, `src/app/api/backup/route.ts`, the settings backup UI
 - Test: update `ai-import-backup.test.ts`, and add fixture `tests/fixtures/backup-v1.json` (a small single-user backup in today's format)
 
 **Interfaces:**
+
 - Produces:
   - `BACKUP_FORMAT_VERSION = 2`;
   - `createBackup(userId): Promise<BackupV2>`. It contains that user's rows from every per-user table, their private vocabulary with its content, and their private tags. It never contains `User`, `OAuthAccount`, `AuthSession`, `SystemSetting`, email or password hash;
@@ -557,6 +624,7 @@ it("USER import of a new headword creates a private entry invisible to others", 
 ### Task 12: Pages, proxy, account and admin UI
 
 **Files:**
+
 - Create:
   - `src/proxy.ts`;
   - the `(auth)` group: layout, `login/page.tsx`, `register/page.tsx`;
@@ -572,6 +640,7 @@ it("USER import of a new headword creates a private entry invisible to others", 
 - Test: `tests/integration/admin.test.ts`, `tests/unit/components.test.tsx` (login form renders the Google button only when `googleEnabled`)
 
 **Interfaces:**
+
 - Produces:
   - `listUsers(query: { q?: string; page?: number }): Promise<{ users: AdminUserRow[]; total: number }>`. Each `AdminUserRow` has `{ id, email, name, role, aiAccess, createdAt, lastLoginAt, disabled, hasPassword, hasGoogle }`, and the unclaimed legacy owner is excluded;
   - `updateUser(adminId: string, userId: string, patch: { role?: Role; aiAccess?: boolean; disabled?: boolean }): Promise<AdminUserRow>`. It throws 409 when the change would leave no enabled, claimed ADMIN. Disabling a user calls `invalidateUserSessions`;
@@ -595,9 +664,11 @@ it("USER import of a new headword creates a private entry invisible to others", 
 ### Task 13: Route isolation suite
 
 **Files:**
+
 - Create: `tests/integration/isolation.manifest.ts`, `tests/integration/isolation.test.ts`
 
 **Interfaces:**
+
 - Consumes: `createTestUser`, `authedRequest` and every route module.
 - Produces:
   - `type IsolationCase = { route: string; method: "GET"|"POST"|"PUT"|"PATCH"|"DELETE"; kind: "public" | "admin" | "own-list" | "by-id"; params?: (fx: Fixture) => Record<string,string>; body?: (fx: Fixture) => unknown; query?: string }`;
@@ -624,17 +695,20 @@ it.each(MANIFEST.filter(c => c.kind === "own-list"))("B's $method $route never c
 it.each(MANIFEST.filter(c => c.kind !== "public"))("no cookie → 401: $method $route", …);
 ```
 
-  `snapshotOf(userId)` returns the row counts and the max `updatedAt` per per-user table for that user. `exportedMethods` reads the module's exports.
+`snapshotOf(userId)` returns the row counts and the max `updatedAt` per per-user table for that user. `exportedMethods` reads the module's exports.
+
 - [ ] **Step 2: Run it.** Run `pnpm vitest run --project integration tests/integration/isolation.test.ts`. Any failure is a real leak: fix it in the owning service, not in the test.
 - [ ] **Step 3: Commit** with message "Add route-by-route data isolation suite".
 
 ### Task 14: End-to-end tests, docs, Docker
 
 **Files:**
+
 - Modify: `e2e/global-setup.ts`, `e2e/helpers.ts`, every existing `e2e/*.spec.ts`, `docker-compose.yml`, `Dockerfile` (if env passthrough is needed), `README.md`, `CLAUDE.md`, `docs/DECISIONS.md`, `docs/PROGRESS.md`, `docs/TESTING.md`, `docs/AI_ARCHITECTURE.md`
 - Create: `e2e/06-auth.spec.ts`
 
 **Interfaces:**
+
 - `global-setup` registers `e2e-admin@example.com` with the setup code. It reads the code by calling `ensureSetupCode()` directly against the e2e DB before the server starts. It saves `storageState` to `e2e/.data/admin.json`, which the existing specs use.
 
 - [ ] **Step 1: Write `06-auth.spec.ts`.** Cover:
