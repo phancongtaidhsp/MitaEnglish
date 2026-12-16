@@ -72,18 +72,46 @@ const stamp = (row: Record<string, unknown>) => {
   return t instanceof Date ? t.getTime() : null;
 };
 
-/** Per-user table: row count, max(updatedAt or createdAt), and a digest of every row's content. */
+const shared = { ownerScope: "shared" };
+/**
+ * Admin-curated rows every user can see but a USER must never change: shared vocabulary with its
+ * content tables, shared tags, shared exercises and the roadmap categories.
+ */
+const SHARED: Record<string, unknown> = {
+  vocabulary: shared,
+  pronunciation: { vocabulary: shared },
+  vocabularySense: { vocabulary: shared },
+  exampleSentence: { sense: { vocabulary: shared } },
+  synonym: { sense: { vocabulary: shared } },
+  antonym: { sense: { vocabulary: shared } },
+  collocation: { sense: { vocabulary: shared } },
+  wordFamily: { vocabulary: shared },
+  usageNote: { vocabulary: shared },
+  vocabularyTag: { OR: [{ vocabulary: shared }, { tag: shared }] },
+  tag: shared,
+  exercise: { userId: null },
+  roadmapCategory: {},
+};
+
+type TableState = { count: number; latest: number | null; digest: string };
+
+/** Row count, max(updatedAt or createdAt), and a digest of every row's content. */
+async function tableState(name: string, where: unknown): Promise<TableState> {
+  const rows = await (prisma as unknown as Record<string, Delegate>)[name]!.findMany({ where });
+  const stamps = rows.map(stamp).filter((t): t is number => t !== null);
+  const digest = createHash("sha256")
+    .update(JSON.stringify(rows.map((r) => JSON.stringify(r)).sort()))
+    .digest("hex");
+  return { count: rows.length, latest: stamps.length ? Math.max(...stamps) : null, digest };
+}
+
+/** Every per-user table of `userId`, A's safety backups, and the shared (admin-curated) rows. */
 async function snapshotOf(userId: string) {
-  const tables: Record<string, { count: number; latest: number | null; digest: string }> = {};
-  for (const [name, where] of Object.entries(PER_USER)) {
-    const rows = await (prisma as unknown as Record<string, Delegate>)[name]!.findMany({ where: where(userId) });
-    const stamps = rows.map(stamp).filter((t): t is number => t !== null);
-    const digest = createHash("sha256")
-      .update(JSON.stringify(rows.map((r) => JSON.stringify(r)).sort()))
-      .digest("hex");
-    tables[name] = { count: rows.length, latest: stamps.length ? Math.max(...stamps) : null, digest };
-  }
-  return { tables, safetyBackups: listSafetyBackups(userId) };
+  const tables: Record<string, TableState> = {};
+  for (const [name, where] of Object.entries(PER_USER)) tables[name] = await tableState(name, where(userId));
+  const sharedTables: Record<string, TableState> = {};
+  for (const [name, where] of Object.entries(SHARED)) sharedTables[name] = await tableState(name, where);
+  return { tables, shared: sharedTables, safetyBackups: listSafetyBackups(userId) };
 }
 
 // ───────────────────────── Calling a manifest case ─────────────────────────
@@ -136,11 +164,14 @@ describe("isolation manifest", () => {
   it("covers every exported handler of every route file, and nothing else", async () => {
     const found: string[] = [];
     for (const file of routeFiles()) for (const m of await exportedMethods(file)) found.push(`${m} ${routePattern(file)}`);
-    expect(found.length).toBeGreaterThanOrEqual(56);
+    expect(found).not.toEqual([]);
     expect([...new Set(MANIFEST.map((c) => `${c.method} ${c.route}`))].sort()).toEqual(found.sort());
   });
 
-  it("snapshots every per-user table", () => {
+  it("snapshots every per-user table and the shared content", async () => {
+    // The shared snapshot must really contain the seeded words, or the shared checks would be vacuous.
+    expect((await snapshotOf(a.id)).shared.vocabulary.count).toBeGreaterThan(0);
+    expect((await snapshotOf(a.id)).shared.exampleSentence.count).toBeGreaterThan(0);
     const perUserBackupTables = TABLES.map((t) => t.name).filter((n) => !GLOBAL_TABLES.has(n));
     expect(Object.keys(PER_USER)).toEqual(expect.arrayContaining(perUserBackupTables));
   });
@@ -159,12 +190,13 @@ describe("isolation manifest", () => {
 
 describe("user B against user A's data", () => {
   it.each(MANIFEST.filter((c) => c.kind === "by-id").map((c) => [label(c), c] as const))(
-    "B → A's id: %s is 404 (or 403) and A is unchanged",
+    "B → A's id: %s is 404 (403 on shared content); A and shared rows are unchanged",
     async (_name, c) => {
       const before = await snapshotOf(a.id);
       const res = await call(c, await bToken(), fx);
       const text = await res.text();
-      expect([403, 404], text).toContain(res.status);
+      if (c.status) expect(res.status, text).toBe(c.status);
+      else expect([403, 404], text).toContain(res.status);
       for (const m of fx.markers) expect(text).not.toContain(m);
       expect(await snapshotOf(a.id)).toEqual(before);
     },

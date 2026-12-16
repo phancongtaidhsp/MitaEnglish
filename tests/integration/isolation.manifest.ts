@@ -40,6 +40,8 @@ export interface IsolationCase {
   params?: (fx: Fixture) => Record<string, string>;
   body?: (fx: Fixture) => unknown;
   query?: string | ((fx: Fixture) => string);
+  /** by-id only: the exact status expected (403 for a USER changing visible shared content); default 403 or 404. */
+  status?: number;
 }
 
 /** A's data (the victim), plus a few of B's own rows for mixed-owner cases (B's container, A's child id). */
@@ -498,6 +500,53 @@ export const MANIFEST: IsolationCase[] = [
     note,
     params: id,
     body,
+  })),
+  // A USER may see shared (admin-curated) words but never change their content: 403, shared rows unchanged.
+  ...(
+    [
+      ["edit", "/api/vocabulary/[id]", "PUT", () => ({ doc: draftDocument("mitigate") })],
+      ["delete", "/api/vocabulary/[id]", "DELETE", undefined],
+      ["enrich preview", "/api/vocabulary/[id]/enrich", "POST", () => ({})],
+      ["enrich autoSave", "/api/vocabulary/[id]/enrich", "POST", () => ({ autoSave: true })],
+      ["enrich apply", "/api/vocabulary/[id]/enrich", "PUT", () => ({ doc: draftDocument("mitigate"), model: null })],
+      ["verify", "/api/vocabulary/[id]/actions", "POST", () => ({ action: "verify", value: "HUMAN_VERIFIED" })],
+      ["archive", "/api/vocabulary/[id]/actions", "POST", () => ({ action: "archive" })],
+      ["restore", "/api/vocabulary/[id]/actions", "POST", () => ({ action: "restore" })],
+    ] as const
+  ).map(([name, route, method, body]): IsolationCase => ({
+    route,
+    method,
+    kind: "by-id",
+    status: 403,
+    note: `shared word: ${name}`,
+    params: (fx) => ({ id: fx.sharedId }),
+    ...(body ? { body } : {}),
+  })),
+  {
+    route: "/api/tutor/examples",
+    method: "POST",
+    kind: "by-id",
+    status: 403,
+    note: "shared word",
+    body: (fx) => ({ vocabularyId: fx.sharedId, en: "We mitigate the risk early.", vi: "Chúng tôi giảm thiểu rủi ro sớm." }),
+  },
+  ...(
+    [
+      ["archive", () => ({})],
+      ["restore", () => ({})],
+      ["delete", () => ({})],
+      ["update category", () => ({ category: ROADMAP_CATEGORIES[1] })],
+      ["update cefr", () => ({ cefr: "A1" })],
+      ["update priority", () => ({ priority: 5 })],
+      ["update tags", () => ({ addTags: ["b-tag"] })],
+    ] as const
+  ).map(([note, extra]): IsolationCase => ({
+    route: "/api/vocabulary/bulk",
+    method: "POST",
+    kind: "by-id",
+    status: 403,
+    note: `shared word: ${note}`,
+    body: (fx) => ({ action: note.startsWith("update") ? "update" : note, ids: [fx.sharedId], ...extra() }),
   })),
   {
     route: "/api/vocabulary/[id]/actions",
