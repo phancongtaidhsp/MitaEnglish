@@ -1,18 +1,40 @@
 /**
- * Runs once when a Next.js server instance starts. While the legacy owner account is unclaimed,
- * prints a fresh one-time setup code (spec §7.6) to the server console. It goes through
- * `console.log` on purpose, not the structured logger, so it is never written to log files
- * that collect JSON events. Only its hash is stored.
+ * Runs once when a Next.js server instance starts.
+ *
+ * 1. Seeds the system-wide AI settings, so an upgraded install copies the legacy owner's old
+ *    per-user AI keys (model, budgets, base URL) before anyone changes their own settings.
+ * 2. While the legacy owner account is unclaimed, prints a fresh one-time setup code (spec §7.6)
+ *    to the server console. It goes through `console.log` on purpose, not the structured logger,
+ *    so it is never written to log files that collect JSON events. Only its hash is stored.
+ *
+ * Failures are reported by error name only (never the message, which could carry secrets) and
+ * never stop the server from starting.
  */
 export async function register() {
   if (process.env.NEXT_RUNTIME !== "nodejs") return;
-  // Imported here so the edge bundle never pulls in Node or Prisma code.
-  const { ensureSetupCode } = await import("@/server/auth/setup-code");
+  await seedSystemSettings();
+  await printSetupCode();
+}
+
+const errorName = (error: unknown) => (error instanceof Error ? error.name : "error");
+
+async function seedSystemSettings() {
+  try {
+    // Imported here so the edge bundle never pulls in Node or Prisma code.
+    const { getSystemSettings } = await import("@/server/settings/system");
+    await getSystemSettings();
+  } catch (error) {
+    console.error(`VocabFlow: could not initialise the system AI settings (${errorName(error)}).`);
+  }
+}
+
+async function printSetupCode() {
   let code: string | null;
   try {
+    const { ensureSetupCode } = await import("@/server/auth/setup-code");
     code = await ensureSetupCode();
   } catch (error) {
-    console.error(`VocabFlow: could not create the admin setup code (${error instanceof Error ? error.name : "error"}).`);
+    console.error(`VocabFlow: could not create the admin setup code (${errorName(error)}).`);
     return;
   }
   if (!code) return;
