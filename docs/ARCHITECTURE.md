@@ -47,6 +47,7 @@ flowchart LR
 | Sessions                | `server/session/{service,card-view,types}.ts`                                                                                      |
 | Practice                | `lib/practice/{generators,grading,types,random}.ts`, `server/practice/{content,grade,attempts}.ts`                                 |
 | Progress & gamification | `server/progress/{classification,service}.ts`, `lib/gamification.ts`                                                               |
+| Auth & admin            | `server/auth/{session,cookies,accounts,google,password,setup-code,admin,current-user,constants}.ts`, `src/proxy.ts`                |
 | AI                      | `server/ai/{config,provider,openai,mock,runtime,prompts,schemas,services,tutor}.ts`                                                |
 | Import / backup         | `server/import/service.ts`, `server/backup/service.ts`, `lib/csv.ts`                                                               |
 | Stats / roadmap         | `server/stats/service.ts`, `server/roadmap/service.ts`                                                                             |
@@ -61,8 +62,17 @@ flowchart LR
   Reviews add idempotency keys and optimistic locking.
 - **Time** — UTC storage, learning days computed in the configured IANA timezone (`lib/time.ts`).
 - **Logging** — structured JSON lines; no learner content or secrets (`server/logger.ts`).
-- **Security** — bound to 127.0.0.1, no auth (personal use), secrets only in env, imported text treated as
-  untrusted in prompts, privacy confirmation before sending text to AI, security headers in `next.config.ts`.
+- **Authentication & authorization** — multi-user accounts written in-house (`server/auth/**`): email + password
+  (scrypt) and Google OAuth/OIDC, database sessions (`AuthSession`, `vf_session` httpOnly cookie), roles ADMIN /
+  USER and a per-user AI grant. Every API route uses `route()` / `adminRoute()` / `publicRoute()`
+  (`server/http.ts`), every page `requirePageUser()`; services take the user (actor) first and filter by it.
+  Vocabulary is either shared (admin-curated, `ownerScope = "shared"`) or private to its owner
+  (`server/vocabulary/access.ts`); learner state is always per user. The route-by-route isolation suite
+  (`tests/integration/isolation.*`) checks that no user can read or change another user's data.
+- **Security** — bound to 127.0.0.1 by default (put a TLS proxy in front and set `APP_URL` before exposing it),
+  same-origin check on every write (CSRF), Secure cookies on `https://`, secrets only in env, imported text
+  treated as untrusted in prompts, privacy confirmation before sending text to AI, security headers in
+  `next.config.ts`.
 - **Rendering** — all app pages are dynamic (`force-dynamic`); `cacheComponents` is disabled (see DECISIONS).
 
 ## Request flow examples

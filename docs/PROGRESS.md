@@ -23,7 +23,9 @@ of §4–§27, checked in code). Those results are in `docs/VERIFICATION_REPORT.
 - Every service takes the user first and filters by it; `route()` / `adminRoute()` / `publicRoute()` on every
   API route; every page requires a session (`requirePageUser`).
 - Shared library (admin-edited, `ownerScope = "shared"`) and private entries; per-learner fields moved to
-  `VocabularyProgress`; shared entries that anyone learned cannot be deleted.
+  `VocabularyProgress`; shared entries that anyone learned (cards, reviews) or that anyone but the deleting admin
+  saved data on (favourite, notes, queue/hide, collections, exercises, practice attempts) cannot be deleted
+  (409: archive instead).
 - AI only for admins and users granted it (one gate in the AI runtime); system-wide AI settings and budgets;
   per-user AI cache and usage logs.
 - Per-user backup/restore (older single-user backups still restore), per-user settings and timezone, stats,
@@ -45,8 +47,18 @@ of §4–§27, checked in code). Those results are in `docs/VERIFICATION_REPORT.
   sessions, XP and daily progress owned by `legacy-owner`, a wrong setup code rejected (422), the printed code
   claimed the account, and the dashboard showed 106 words, the 1-day streak and today's study time; a second user
   started from zero. The copy was deleted afterwards.
-- **Not yet done:** upgrading the real `data/vocabflow.db` (waits for the owner's go-ahead; `pnpm db:migrate`
-  makes a backup first). Google sign-in was tested with a mocked code exchange (unit + integration), never against Google itself.
+- **Not yet done:** upgrading the real `data/vocabflow.db` (waits for the owner's go-ahead; `pnpm db:setup`
+  makes a backup first, see "Next actions"). Google sign-in was tested with a mocked code exchange (unit + integration), never against Google itself.
+
+**Final branch review fixes (2026-12-16)**
+
+- Shared-word delete guard also covers other users' personal data (progress fields, collection items,
+  exercises, practice attempts); delete dialogs no longer promise a backup of shared words.
+- System AI settings are seeded from the legacy owner's old keys at server start (`src/instrumentation.ts`).
+- `/api/ai/status` returns base URL, budgets and system-wide spend to admins only.
+- `POST /api/auth/logout` is public: it always clears the cookie, also for an expired session.
+- `LEGACY_OWNER_ID` is defined once (`src/server/auth/constants.ts`). Docs updated (upgrade steps, setup-code
+  caveat, architecture, requirements, database design).
 
 **Open follow-ups (deferred from phase 1 reviews)**
 
@@ -54,8 +66,9 @@ of §4–§27, checked in code). Those results are in `docs/VERIFICATION_REPORT.
   Keep the logs (set null or anonymise) before user deletion exists (phase 2).
 - The "last admin" guard runs inside the process-wide write lock but outside a `$transaction`; make it
   transactional (or a DB constraint) before running more than one app instance (phase 3).
-- An admin's bulk delete of shared entries writes a safety backup of the admin's own data, which does not include
-  shared content; a shared-library export or snapshot is needed for that case.
+- An admin's delete of shared entries writes a safety backup of the admin's own data only, which does not include
+  the shared content (the delete dialogs say so); a shared-library export or snapshot is needed for that case.
+  Deleting is refused as soon as anyone else has cards, reviews or personal data on the word.
 - Sessions are renewed only by API calls (pages cannot re-send the cookie); a user who only navigates pages for 15+
   days without any API call is not renewed and is signed out at expiry.
 - Next.js answers `/admin` for non-admins with the not-found page but HTTP 200 (the app shell has already streamed
@@ -152,10 +165,29 @@ None. The real-database upgrade waits for the owner's explicit go-ahead.
 See "Known limitations" in `docs/VERIFICATION_REPORT.md`. Live AI is still unverified; no key was provided
 and no paid call was made.
 
+## Phase 3 port notes
+
+Things that are SQLite- or single-instance-specific and must change when moving to PostgreSQL / several instances:
+
+- JSON path filter: `payload: { path: "$.quizKey", equals: … }` in `src/server/ai/services.ts` is the SQLite
+  syntax; PostgreSQL uses an array path (`path: ["quizKey"]`).
+- Admin user search (`src/server/auth/admin.ts`) relies on SQLite's case-insensitive `LIKE` for names; on
+  PostgreSQL add `mode: "insensitive"` to the `contains` filters.
+- The last-admin check (`updateUser`) runs under the process-wide write lock, outside a transaction: move it into
+  a `$transaction` with a conditional update (or a DB constraint) before running more than one instance.
+- `APP_URL` is required behind a TLS-terminating proxy (load balancer): without it the same-origin check sees the
+  internal origin and every write is refused with 403.
+- `AIUsageLog` cascades with its user: switch to `onDelete: SetNull` (or anonymise) before account deletion lands.
+- `ImportJobItem.status` is a string on SQLite; if it becomes an enum on PostgreSQL, include `EXISTS_SHARED`.
+- The write lock (`src/server/write-lock.ts`) is per process; PostgreSQL transactions/row locks must take over.
+
 ## Next actions
 
-1. With the owner's go-ahead: `pnpm db:migrate` on `data/vocabflow.db` (backup first), start the server and
-   claim the admin with the printed setup code.
+1. With the owner's go-ahead, upgrade `data/vocabflow.db`: stop the server; run `pnpm db:setup` (regenerates the
+   Prisma client, backs the database up to `data/backups/pre-migrate-<time>.db`, migrates, seeds); start the
+   server; claim the admin on `/register` with the printed setup code **using the email you intend to keep**
+   (the code only works for an email without an account); then open Admin → AI provider & budget once to confirm
+   the carried-over settings.
 2. **Phase 2 — ready for strangers:** email verification, password reset by email, sign-in rate limiting and
    lockout, self-service account deletion (with the `AIUsageLog` follow-up above), privacy page.
 3. **Phase 3 — AWS:** PostgreSQL (migrate SQLite data with a dedicated script), Amazon SES, HTTPS and a domain

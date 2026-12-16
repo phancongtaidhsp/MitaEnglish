@@ -74,12 +74,29 @@ claimed:
 
 Anyone who signs up without the code gets a normal account with an empty learning history.
 
+The setup code only works for an email that has **no account yet**: signing up with an email that already
+exists is refused (409 "An account with this email already exists") before the code is checked, and a Google
+sign-in with an existing account signs in to that account and ignores the code. So claim the administrator
+first, with the email you intend to keep, before you or anyone else signs up. If your email already has an
+account, claim with another email, or make the existing account an administrator with
+`pnpm admin:promote <email>` (that does not move the legacy owner's learning data to it).
+
 - `ADMIN_EMAIL` (optional, in `.env`): when set, only that email can use the setup code.
 - Lost the code? Restart the server for a new one. Need another admin, or locked yourself out?
   From a shell on the server: `pnpm admin:promote <email>` makes an existing account an administrator and
   re-enables it (it refuses the unclaimed legacy owner: claim that one with the setup code).
 - Forgotten passwords: there is no email in phase 1. Users sign in with Google or ask an administrator, who
   sets a temporary password on the Admin page.
+
+## Upgrading from the single-user version
+
+1. Stop the server.
+2. Run `pnpm db:setup`: it regenerates the Prisma client, copies the database to
+   `data/backups/pre-migrate-<time>.db`, applies the migrations (all existing data goes to the legacy owner)
+   and runs the idempotent seed.
+3. Start the server and note the setup code it prints.
+4. Claim the administrator on `/register` with that code, using the email you intend to keep (see above).
+5. Open **Admin → AI provider & budget** once and check the settings carried over from your old AI settings.
 
 ## Google sign-in (optional)
 
@@ -151,8 +168,8 @@ are unavailable. AI responses are cached in SQLite per user; opening a page neve
   `data/backups/<your user id>/` first. Older single-user backups can still be restored into the signed-in
   account.
 - There is no whole-system backup in the interface. To move or back up everything (all users and the shared
-  library), copy `data/vocabflow.db` while the app is stopped. `pnpm db:migrate` copies it to
-  `data/backups/pre-migrate-<time>.db` before applying migrations.
+  library), copy `data/vocabflow.db` while the app is stopped. `pnpm db:setup` and `pnpm db:migrate` copy it
+  to `data/backups/pre-migrate-<time>.db` before applying migrations.
 
 ## Development
 
