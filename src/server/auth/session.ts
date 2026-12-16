@@ -48,12 +48,22 @@ export interface ValidatedSession {
   renewed: boolean;
 }
 
+export interface ValidateOptions {
+  /**
+   * Extend the session when fewer than 15 days remain (default true). Pass false where the
+   * caller cannot re-send the cookie (pages), so the renewal is left to the next API call,
+   * whose route wrapper refreshes the cookie with the new expiry.
+   */
+  renew?: boolean;
+}
+
 /**
  * Resolve a session token to its user. Returns null when the session is missing or expired
  * (an expired row is deleted), or when the user is disabled or is the unclaimed legacy owner.
- * Extends the session when fewer than 15 days remain and throttles `lastSeenAt` writes.
+ * Extends the session when fewer than 15 days remain (unless `renew: false`) and throttles
+ * `lastSeenAt` writes.
  */
-export async function validateSession(token: string, now: Date = new Date()): Promise<ValidatedSession | null> {
+export async function validateSession(token: string, now: Date = new Date(), opts: ValidateOptions = {}): Promise<ValidatedSession | null> {
   if (!token) return null;
   const id = hashToken(token);
   const session = await prisma.authSession.findUnique({ where: { id }, include: { user: true } });
@@ -67,7 +77,7 @@ export async function validateSession(token: string, now: Date = new Date()): Pr
   if (u.disabledAt !== null || u.claimedAt === null) return null;
 
   let expiresAt = session.expiresAt;
-  const renewed = expiresAt.getTime() - now.getTime() < RENEW_BELOW_MS;
+  const renewed = (opts.renew ?? true) && expiresAt.getTime() - now.getTime() < RENEW_BELOW_MS;
   const touch = now.getTime() - session.lastSeenAt.getTime() >= LAST_SEEN_THROTTLE_MS;
   if (renewed || touch) {
     if (renewed) expiresAt = new Date(now.getTime() + SESSION_MS);
@@ -93,8 +103,8 @@ export async function validateSession(token: string, now: Date = new Date()): Pr
   };
 }
 
-export async function validateSessionToken(token: string, now: Date = new Date()): Promise<AuthUser | null> {
-  return (await validateSession(token, now))?.user ?? null;
+export async function validateSessionToken(token: string, now: Date = new Date(), opts: ValidateOptions = {}): Promise<AuthUser | null> {
+  return (await validateSession(token, now, opts))?.user ?? null;
 }
 
 export async function invalidateSession(sessionId: string): Promise<void> {

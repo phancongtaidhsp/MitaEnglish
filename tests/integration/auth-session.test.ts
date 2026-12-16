@@ -283,6 +283,47 @@ describe("route wrappers", () => {
   });
 });
 
+describe("session renewal reaches the cookie", () => {
+  it("a page validation inside the renewal window does not renew; the next API call renews and sends Set-Cookie", async () => {
+    const u = await createTestUser();
+    const oldExpiry = new Date(Date.now() + 10 * DAY);
+    await prisma.authSession.update({ where: { id: u.sessionId }, data: { expiresAt: oldExpiry } });
+
+    // Page render (server component) first.
+    cookieStore.set(SESSION_COOKIE, u.token);
+    expect(await requirePageUser()).toMatchObject({ id: u.id });
+    expect(await getUserFromRequest(authedRequest(u, "GET", "/"))).toMatchObject({ id: u.id });
+    let row = await prisma.authSession.findUniqueOrThrow({ where: { id: u.sessionId } });
+    expect(row.expiresAt.getTime()).toBe(oldExpiry.getTime());
+
+    // Then an API call: renewed in the DB and the cookie carries the same new expiry.
+    const before = Date.now();
+    const { res } = await call(
+      route(async () => ({ ok: true })),
+      authedRequest(u, "GET", "/api/x"),
+    );
+    row = await prisma.authSession.findUniqueOrThrow({ where: { id: u.sessionId } });
+    expect(row.expiresAt.getTime()).toBeGreaterThanOrEqual(before + 30 * DAY);
+    const setCookie = res.headers.get("set-cookie") ?? "";
+    expect(setCookie).toContain(`${SESSION_COOKIE}=${u.token}`);
+    const expires = /Expires=([^;]+)/i.exec(setCookie)?.[1];
+    expect(expires).toBeDefined();
+    // Cookie dates have second precision.
+    expect(new Date(expires!).getTime()).toBe(Math.floor(row.expiresAt.getTime() / 1000) * 1000);
+  });
+
+  it("validateSessionToken with renew: false still updates lastSeenAt on the throttle", async () => {
+    const u = await createTestUser();
+    const t0 = new Date("2026-12-01T00:00:00.000Z");
+    const { token, expiresAt } = await createSession(u.id, null, t0);
+    const t20 = new Date(t0.getTime() + 20 * DAY);
+    expect(await validateSessionToken(token, t20, { renew: false })).not.toBeNull();
+    const row = await prisma.authSession.findUniqueOrThrow({ where: { id: sha256(token) } });
+    expect(row.expiresAt.getTime()).toBe(expiresAt.getTime());
+    expect(row.lastSeenAt.getTime()).toBe(t20.getTime());
+  });
+});
+
 describe("current user helpers", () => {
   it("getUserFromRequest reads the session cookie", async () => {
     const u = await createTestUser({ aiAccess: true });

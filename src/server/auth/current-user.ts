@@ -9,15 +9,20 @@ import type { Actor, AuthUser } from "./types";
 /** Header set by `src/proxy.ts` with the requested path + query, used for the login redirect. */
 export const PATH_HEADER = "x-vf-path";
 
+/**
+ * These helpers cannot re-send the cookie, so they never renew the session (renewing here
+ * would extend the DB row while the browser cookie keeps its old expiry). Renewal happens in
+ * the route wrappers of `src/server/http.ts`, which refresh the cookie at the same time.
+ */
 export async function getUserFromRequest(req: NextRequest): Promise<AuthUser | null> {
   const token = req.cookies.get(SESSION_COOKIE)?.value;
-  return token ? validateSessionToken(token) : null;
+  return token ? validateSessionToken(token, new Date(), { renew: false }) : null;
 }
 
 /** Current user for server components and server actions. */
 export async function getCurrentUser(): Promise<AuthUser | null> {
   const token = (await cookies()).get(SESSION_COOKIE)?.value;
-  return token ? validateSessionToken(token) : null;
+  return token ? validateSessionToken(token, new Date(), { renew: false }) : null;
 }
 
 /** Pages: the signed-in user, or a redirect to `/login?next=<current path>`. */
