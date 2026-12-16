@@ -1,6 +1,7 @@
 import "server-only";
 import { createHash, randomBytes } from "node:crypto";
 import { prisma, withWriteLock } from "@/server/db";
+import { notFound } from "@/server/errors";
 import type { AuthUser, Role } from "./types";
 
 export const SESSION_COOKIE = "vf_session";
@@ -118,6 +119,51 @@ export async function invalidateUserSessions(userId: string, exceptSessionId?: s
       where: { userId, ...(exceptSessionId ? { id: { not: exceptSessionId } } : {}) },
     }),
   );
+}
+
+/**
+ * Opaque, non-reversible handle for a session row. The row id is the token hash, which is never
+ * sent to the browser; the account page addresses sessions by this handle instead.
+ */
+export function sessionHandle(sessionId: string): string {
+  return createHash("sha256").update(`${sessionId}:handle`).digest("hex").slice(0, 16);
+}
+
+export interface SessionSummary {
+  /** `sessionHandle(row id)`, never the row id itself. */
+  id: string;
+  createdAt: Date;
+  lastSeenAt: Date;
+  userAgent: string | null;
+  current: boolean;
+}
+
+/** The user's unexpired sessions, most recently used first. */
+export async function listUserSessions(userId: string, currentSessionId: string, now: Date = new Date()): Promise<SessionSummary[]> {
+  const rows = await prisma.authSession.findMany({
+    where: { userId, expiresAt: { gt: now } },
+    orderBy: { lastSeenAt: "desc" },
+    select: { id: true, createdAt: true, lastSeenAt: true, userAgent: true },
+  });
+  return rows.map((r) => ({
+    id: sessionHandle(r.id),
+    createdAt: r.createdAt,
+    lastSeenAt: r.lastSeenAt,
+    userAgent: r.userAgent,
+    current: r.id === currentSessionId,
+  }));
+}
+
+/**
+ * Sign out one of the user's own sessions by its handle. Sessions of other users are never
+ * matched, so their handles are reported as not found. Returns whether it was the caller's own.
+ */
+export async function revokeUserSession(userId: string, handle: string, currentSessionId: string): Promise<{ current: boolean }> {
+  const rows = await prisma.authSession.findMany({ where: { userId }, select: { id: true } });
+  const match = rows.find((r) => sessionHandle(r.id) === handle);
+  if (!match) throw notFound("Session");
+  await withWriteLock(() => prisma.authSession.deleteMany({ where: { id: match.id, userId } }));
+  return { current: match.id === currentSessionId };
 }
 
 export interface SessionCookieOptions {
