@@ -257,10 +257,12 @@ describe("setup code and legacy owner", () => {
       dailyNewTarget: 7,
     });
 
-    // Code already used: a second sign-up with it is a normal user.
-    const again = await registerWithPassword({ email: "second@example.com", password: PASSWORD, setupCode: code });
-    expect(again.claimedLegacy).toBe(false);
-    expect(await prisma.user.findUniqueOrThrow({ where: { id: again.userId } })).toMatchObject({ role: "USER" });
+    // Code already used: a second sign-up with it is refused and creates nothing.
+    const again = await register({ email: "second@example.com", password: PASSWORD, setupCode: code });
+    expect(again.status).toBe(422);
+    expect(again.body).toMatchObject({ error: { code: "INVALID_SETUP_CODE", message: "The setup code is not valid." } });
+    expect(setCookie(again.res, SESSION_COOKIE)).toBeUndefined();
+    expect(await prisma.user.count({ where: { email: "second@example.com" } })).toBe(0);
     // No new code once the owner is claimed.
     expect(await ensureSetupCode()).toBeNull();
     expect(await (await call(meGET, publicRequest("GET", "/api/auth/me"))).body).toMatchObject({ setupPending: false });
@@ -268,25 +270,39 @@ describe("setup code and legacy owner", () => {
 
   it("only one of two racing claims wins", async () => {
     const code = (await ensureSetupCode())!;
-    const results = await Promise.all([
+    const results = await Promise.allSettled([
       registerWithPassword({ email: "race1@example.com", password: PASSWORD, setupCode: code }),
       registerWithPassword({ email: "race2@example.com", password: PASSWORD, setupCode: code }),
     ]);
-    expect(results.filter((r) => r.claimedLegacy)).toHaveLength(1);
-    expect(results.filter((r) => r.userId === LEGACY_OWNER_ID)).toHaveLength(1);
+    const won = results.filter((r) => r.status === "fulfilled");
+    expect(won).toHaveLength(1);
+    expect(won[0]!.value).toEqual({ userId: LEGACY_OWNER_ID, claimedLegacy: true });
+    const lost = results.find((r) => r.status === "rejected");
+    expect(lost?.reason).toMatchObject({ code: "INVALID_SETUP_CODE", status: 422 });
+    // The loser created nothing.
+    expect(await prisma.user.count()).toBe(1);
   });
 
-  it("wrong code → normal USER; ADMIN_EMAIL set and different email → code rejected", async () => {
+  it("wrong code → 422 and nothing created; ADMIN_EMAIL set and different email → code rejected", async () => {
     const code = (await ensureSetupCode())!;
-    const wrong = await registerWithPassword({ email: "wrong@example.com", password: PASSWORD, setupCode: "ZZZZ-ZZZZ" });
-    expect(wrong.claimedLegacy).toBe(false);
+    const wrong = await register({ email: "wrong@example.com", password: PASSWORD, setupCode: "ZZZZ-ZZZZ" });
+    expect(wrong.status).toBe(422);
+    expect(wrong.body).toMatchObject({ error: { code: "INVALID_SETUP_CODE" } });
+    expect(await prisma.user.count({ where: { email: "wrong@example.com" } })).toBe(0);
     expect(await isLegacyOwnerUnclaimed()).toBe(true);
+
+    // A blank code is the same as none: a normal user.
+    const blank = await registerWithPassword({ email: "blank@example.com", password: PASSWORD, setupCode: "   " });
+    expect(blank.claimedLegacy).toBe(false);
+    expect(await prisma.user.findUniqueOrThrow({ where: { id: blank.userId } })).toMatchObject({ role: "USER" });
 
     process.env.ADMIN_EMAIL = " Boss@Example.com ";
     expect(await verifySetupCode(code, "other@example.com")).toBe(false);
-    const other = await registerWithPassword({ email: "other@example.com", password: PASSWORD, setupCode: code });
-    expect(other.claimedLegacy).toBe(false);
-    expect(await prisma.user.findUniqueOrThrow({ where: { id: other.userId } })).toMatchObject({ role: "USER" });
+    await expect(registerWithPassword({ email: "other@example.com", password: PASSWORD, setupCode: code })).rejects.toMatchObject({
+      code: "INVALID_SETUP_CODE",
+      status: 422,
+    });
+    expect(await prisma.user.count({ where: { email: "other@example.com" } })).toBe(0);
     expect(await isLegacyOwnerUnclaimed()).toBe(true);
 
     expect(await verifySetupCode(code, "boss@example.com")).toBe(true);
@@ -310,6 +326,16 @@ describe("setup code and legacy owner", () => {
       claimedLegacy: false,
       created: false,
     });
+  });
+
+  it("Google sign-up with a wrong code is refused and creates nothing", async () => {
+    await ensureSetupCode();
+    await expect(signInWithGoogle(googleId(), "ZZZZ-ZZZZ")).rejects.toMatchObject({ code: "INVALID_SETUP_CODE", status: 422 });
+    expect(await prisma.user.count({ where: { email: "gina@example.com" } })).toBe(0);
+    expect(await prisma.oAuthAccount.count()).toBe(0);
+    expect(await isLegacyOwnerUnclaimed()).toBe(true);
+    // A blank code is the same as none.
+    expect(await signInWithGoogle(googleId(), "  ")).toMatchObject({ created: true, claimedLegacy: false });
   });
 
   it("unclaimed legacy owner cannot log in by any route", async () => {
@@ -381,6 +407,34 @@ describe("signInWithGoogle", () => {
   it("Google: emailVerified=false is refused with 403", async () => {
     await expect(signInWithGoogle(googleId({ emailVerified: false }))).rejects.toMatchObject({ status: 403 });
     expect(await prisma.user.count({ where: { email: "gina@example.com" } })).toBe(0);
+  });
+
+  it("Google: never attaches a second Google identity to a user", async () => {
+    const first = await signInWithGoogle(googleId({ sub: "first-sub" }));
+    const before = await prisma.user.findUniqueOrThrow({ where: { id: first.userId } });
+    await expect(signInWithGoogle(googleId({ sub: "second-sub" }))).rejects.toMatchObject({ status: 403, code: "GOOGLE_ACCOUNT_MISMATCH" });
+    expect((await prisma.oAuthAccount.findMany({ where: { userId: first.userId } })).map((a) => a.providerAccountId)).toEqual([
+      "first-sub",
+    ]);
+    expect(await prisma.user.findUniqueOrThrow({ where: { id: first.userId } })).toEqual(before);
+
+    // Through the callback it goes back to the login page.
+    process.env.GOOGLE_CLIENT_ID = "cid";
+    process.env.GOOGLE_CLIENT_SECRET = "secret";
+    exchangeMock.mockResolvedValue(googleId({ sub: "second-sub" }));
+    const r = await call(
+      callbackGET,
+      publicRequest("GET", "/api/auth/google/callback?code=c&state=abc", undefined, { vf_oauth_state: "abc", vf_oauth_verifier: "ver" }),
+    );
+    expect(r.res.headers.get("location")).toBe(`${TEST_ORIGIN}/login?error=google`);
+    expect(setCookie(r.res, SESSION_COOKIE)).toBeUndefined();
+    expect(await prisma.oAuthAccount.count({ where: { userId: first.userId } })).toBe(1);
+  });
+
+  it("Google: rule 1 refuses a disabled user with an existing OAuthAccount", async () => {
+    const first = await signInWithGoogle(googleId());
+    await prisma.user.update({ where: { id: first.userId }, data: { disabledAt: new Date() } });
+    await expect(signInWithGoogle(googleId())).rejects.toMatchObject({ status: 403, code: "ACCOUNT_DISABLED" });
   });
 
   it("Google: disabled users are refused", async () => {

@@ -40,17 +40,25 @@ export const registerInputSchema = z.object({
     .max(80, "Name must be at most 80 characters.")
     .optional()
     .transform((v) => v || null),
-  setupCode: z.string().max(64).optional(),
+  // An empty or blank setup code is the same as none.
+  setupCode: z
+    .string()
+    .max(64)
+    .optional()
+    .transform((v) => v?.trim() || undefined),
 });
 
 export type RegisterInput = z.input<typeof registerInputSchema>;
 
 const duplicateEmail = () => conflict("An account with this email already exists.");
+/** A setup code was given but is wrong, already used, or not allowed for this email (ADMIN_EMAIL). */
+const invalidSetupCode = () => new AppError("INVALID_SETUP_CODE", "The setup code is not valid.", 422);
 
 /**
  * Open sign-up with email + password (spec §7.5). With the right setup code (§7.6) the account
- * claims the legacy owner instead of creating a new user. Throws 409 for a duplicate email and
- * a ZodError (422) for an invalid or `.invalid` email or a password outside 10–128 characters.
+ * claims the legacy owner instead of creating a new user; a non-empty code that does not verify
+ * creates nothing and throws 422 `INVALID_SETUP_CODE`. Throws 409 for a duplicate email and a
+ * ZodError (422) for an invalid or `.invalid` email or a password outside 10–128 characters.
  */
 export async function registerWithPassword(input: RegisterInput): Promise<{ userId: string; claimedLegacy: boolean }> {
   const data = registerInputSchema.parse(input);
@@ -58,10 +66,13 @@ export async function registerWithPassword(input: RegisterInput): Promise<{ user
   const passwordHash = await hashPassword(data.password);
   return withWriteLock(async () => {
     if (await prisma.user.findUnique({ where: { email: data.email }, select: { id: true } })) throw duplicateEmail();
-    const claim = data.setupCode ? await verifySetupCode(data.setupCode, data.email) : false;
+    if (data.setupCode && !(await verifySetupCode(data.setupCode, data.email))) throw invalidSetupCode();
     const now = new Date();
     return prisma.$transaction(async (tx) => {
-      if (claim && (await claimLegacyOwner(tx, { email: data.email, name: data.name, passwordHash, emailVerified: null }, now))) {
+      if (data.setupCode) {
+        // Throwing rolls the transaction back, so a lost claim race creates nothing.
+        const claimed = await claimLegacyOwner(tx, { email: data.email, name: data.name, passwordHash, emailVerified: null }, now);
+        if (!claimed) throw invalidSetupCode();
         await ensureUserDefaults(LEGACY_OWNER_ID, tx);
         return { userId: LEGACY_OWNER_ID, claimedLegacy: true };
       }
@@ -96,9 +107,13 @@ function assertCanSignIn(user: { disabledAt: Date | null; claimedAt: Date | null
  * 1. a known `OAuthAccount(google, sub)` signs in its user;
  * 2. a user with the same email gets the Google account linked and `emailVerified` set; if that
  *    email was never verified, its password is removed and all its sessions are revoked (blocks
- *    an account squatted by someone who registered another person's email first);
- * 3. otherwise a new user is created (or, with the right setup code, the legacy owner is claimed).
- * Throws 403 when Google has not verified the email, or the user is disabled.
+ *    an account squatted by someone who registered another person's email first). A user that
+ *    already has a different Google identity is refused: a second one is never attached;
+ * 3. otherwise a new user is created (or, with a setup code, the legacy owner is claimed; a
+ *    non-empty code that does not verify creates nothing and throws 422 `INVALID_SETUP_CODE`).
+ * The setup code is ignored by rules 1 and 2 (signing in, not signing up).
+ * Throws 403 when Google has not verified the email, the user is disabled, or (rule 2) the
+ * user is linked to another Google account.
  */
 export async function signInWithGoogle(
   id: GoogleIdentity,
@@ -124,6 +139,9 @@ export async function signInWithGoogle(
     const existing = await prisma.user.findUnique({ where: { email } });
     if (existing) {
       assertCanSignIn(existing);
+      if (await prisma.oAuthAccount.findFirst({ where: { userId: existing.id, provider: GOOGLE }, select: { id: true } })) {
+        throw forbidden("GOOGLE_ACCOUNT_MISMATCH", "This email is already linked to a different Google account.");
+      }
       const unverified = existing.emailVerified === null;
       await prisma.$transaction(async (tx) => {
         await tx.oAuthAccount.create({ data: { userId: existing.id, provider: GOOGLE, providerAccountId: id.sub } });
@@ -141,9 +159,12 @@ export async function signInWithGoogle(
       return { userId: existing.id, created: false, linked: true, claimedLegacy: false };
     }
 
-    const claim = setupCode ? await verifySetupCode(setupCode, email) : false;
+    const code = setupCode?.trim();
+    if (code && !(await verifySetupCode(code, email))) throw invalidSetupCode();
     return prisma.$transaction(async (tx) => {
-      if (claim && (await claimLegacyOwner(tx, { email, name: id.name, emailVerified: now, image: id.picture }, now))) {
+      if (code) {
+        const claimed = await claimLegacyOwner(tx, { email, name: id.name, emailVerified: now, image: id.picture }, now);
+        if (!claimed) throw invalidSetupCode();
         await tx.oAuthAccount.create({ data: { userId: LEGACY_OWNER_ID, provider: GOOGLE, providerAccountId: id.sub } });
         await ensureUserDefaults(LEGACY_OWNER_ID, tx);
         return { userId: LEGACY_OWNER_ID, created: false, linked: false, claimedLegacy: true };
