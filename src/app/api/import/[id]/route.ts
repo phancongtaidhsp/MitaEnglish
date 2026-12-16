@@ -10,7 +10,7 @@ import {
   updateImportItem,
 } from "@/server/import/service";
 
-export const GET = route<{ id: string }>(async (_req, { id }) => getImportJob(id));
+export const GET = route<{ id: string }>(async (_req, { id }, user) => getImportJob(user.id, id));
 
 const schema = z.discriminatedUnion("action", [
   z.object({ action: z.literal("process") }),
@@ -32,24 +32,24 @@ const schema = z.discriminatedUnion("action", [
   }),
 ]);
 
-export const POST = route<{ id: string }>(async (req, { id }) => {
+export const POST = route<{ id: string }>(async (req, { id }, user) => {
   const body = await readJson(req, schema);
   switch (body.action) {
     case "process":
-      return processNextImportItem(id);
+      return processNextImportItem(user.id, id);
     case "pause":
-      return setImportJobStatus(id, "PAUSED");
+      return setImportJobStatus(user.id, id, "PAUSED");
     case "resume":
-      return setImportJobStatus(id, "PENDING");
+      return setImportJobStatus(user.id, id, "PENDING");
     case "cancel":
-      return setImportJobStatus(id, "CANCELLED");
+      return setImportJobStatus(user.id, id, "CANCELLED");
     case "retry":
-      return retryImportItem(id, body.itemId);
+      return retryImportItem(user.id, id, body.itemId);
     case "update":
-      return updateImportItem(id, body.itemId, { doc: body.doc, reject: body.reject });
+      return updateImportItem(user.id, id, body.itemId, { doc: body.doc, reject: body.reject });
     case "complete":
-      return completeImportItemsWithAi(id, { itemIds: body.itemIds, privacyConfirmed: body.privacyConfirmed });
+      return completeImportItemsWithAi(user, id, { itemIds: body.itemIds, privacyConfirmed: body.privacyConfirmed });
     case "save":
-      return { results: await saveImportItems(id, body) };
+      return { results: await saveImportItems(user, id, body) };
   }
 });

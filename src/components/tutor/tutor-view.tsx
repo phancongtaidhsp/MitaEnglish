@@ -41,6 +41,7 @@ import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
 import { EmptyState } from "@/components/common/page";
+import { AI_NOT_ALLOWED_MESSAGE } from "@/lib/ai-access";
 import { usePreferences } from "@/components/preferences";
 import { api, errorMessage } from "@/lib/client/api";
 
@@ -438,6 +439,16 @@ export function TutorView({
       setSending(false);
     }
   };
+
+  if (!prefs.aiEnabled && prefs.aiReason === AI_NOT_ALLOWED_MESSAGE) {
+    return (
+      <EmptyState
+        icon={Bot}
+        title="AI Tutor is not available for your account"
+        description={`${AI_NOT_ALLOWED_MESSAGE} Ask an administrator to grant it. Everything else in VocabFlow works without AI.`}
+      />
+    );
+  }
 
   if (!prefs.aiEnabled) {
     return (

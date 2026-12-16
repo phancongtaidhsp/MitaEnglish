@@ -115,6 +115,8 @@ enum ImportItemStatus {
   FAILED
   SAVED
   REJECTED
+  /// A USER imported a word that is a visible shared entry: queued for them, no copy made (spec §7.4).
+  EXISTS_SHARED
 }
 
 // ───────────────────────── Accounts & auth ─────────────────────────

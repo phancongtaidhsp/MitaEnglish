@@ -1,4 +1,5 @@
-import { route } from "@/server/http";
+import { adminRoute } from "@/server/http";
 import { clearAiCache } from "@/server/ai/runtime";
 
-export const DELETE = route(async (req) => clearAiCache(req.nextUrl.searchParams.get("task") ?? undefined));
+/** The AI cache is shared infrastructure (every user's entries): only administrators may clear it. */
+export const DELETE = adminRoute(async (req) => clearAiCache(req.nextUrl.searchParams.get("task") ?? undefined));

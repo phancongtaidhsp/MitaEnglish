@@ -10,8 +10,10 @@ import { unlockAchievement } from "@/server/progress/service";
 import { getSessionState, performItemAction, sessionControl, startDailySession } from "@/server/session/service";
 import type { ItemPayload } from "@/server/session/types";
 import { updateSettings } from "@/server/settings/service";
+import { updateSystemSettings } from "@/server/settings/system";
+import type { Actor } from "@/server/auth/types";
 import { introduceVocabulary } from "@/server/srs/review-service";
-import { answerCurrent, createTestUser, requestId, seedTestData, vocabId } from "./helpers";
+import { answerCurrent, createTestUser, LEGACY_OWNER_ID, requestId, seedTestData, vocabId } from "./helpers";
 
 type TestUser = Awaited<ReturnType<typeof createTestUser>>;
 
@@ -89,19 +91,21 @@ describe("daily session: context step, extra practice, previous words, exact XP"
 });
 
 describe("AI tutor: structured tasks, recent words and saved examples (mocked provider)", () => {
+  /** The claimed legacy owner: an admin, so AI is allowed and shared entries are editable. */
+  const admin: Actor = { id: LEGACY_OWNER_ID, role: "ADMIN", aiAccess: true };
   beforeAll(async () => {
     await seedTestData(6);
   });
 
   it("generates a complete entry as a structured reply", async () => {
-    const r = await sendTutorMessage({ message: "streamline", task: "generate" });
+    const r = await sendTutorMessage(admin, { message: "streamline", task: "generate" });
     expect(r.assistantMessage.structured).toMatchObject({ kind: "generated", headword: "streamline" });
     expect(r.assistantMessage.content).toContain("streamline");
   });
 
   it("evaluates an original sentence with the spec's JSON shape", async () => {
     const id = await vocabId("mitigate");
-    const r = await sendTutorMessage({ message: "We need to mitigate about the risks.", task: "evaluate", vocabularyIds: [id] });
+    const r = await sendTutorMessage(admin, { message: "We need to mitigate about the risks.", task: "evaluate", vocabularyIds: [id] });
     const s = r.assistantMessage.structured as { kind: string; evaluation: Record<string, unknown> };
     expect(s.kind).toBe("evaluation");
     for (const k of [
@@ -122,23 +126,23 @@ describe("AI tutor: structured tasks, recent words and saved examples (mocked pr
   });
 
   it("requires a target word for evaluation", async () => {
-    await expect(sendTutorMessage({ message: "Some sentence.", task: "evaluate" })).rejects.toMatchObject({ code: "NO_TARGET" });
+    await expect(sendTutorMessage(admin, { message: "Some sentence.", task: "evaluate" })).rejects.toMatchObject({ code: "NO_TARGET" });
   });
 
   it("adds recently learned words as context when none are selected", async () => {
     const id = await vocabId("mitigate");
-    await introduceVocabulary(id);
-    expect(await buildContext([], "conversation")).toMatch(/Recently learned words \(use these\): mitigate/);
+    await introduceVocabulary(admin.id, id);
+    expect(await buildContext(admin, [], "conversation")).toMatch(/Recently learned words \(use these\): mitigate/);
     // Not for tasks where recent words are irrelevant, nor when the learner picked context words.
-    expect(await buildContext([], "correct")).not.toMatch(/Recently learned/);
-    expect(await buildContext([id], "conversation")).not.toMatch(/Recently learned/);
-    const r = await sendTutorMessage({ message: "Use my recent words", task: "conversation" });
+    expect(await buildContext(admin, [], "correct")).not.toMatch(/Recently learned/);
+    expect(await buildContext(admin, [id], "conversation")).not.toMatch(/Recently learned/);
+    const r = await sendTutorMessage(admin, { message: "Use my recent words", task: "conversation" });
     expect(r.assistantMessage.content).toContain("[mock tutor]");
   });
 
   it("saves a reviewed sentence as a personal example and keeps the entry READY", async () => {
     const id = await vocabId("mitigate");
-    const r = await saveTutorExample({
+    const r = await saveTutorExample(admin, {
       vocabularyId: id,
       en: "Clear runbooks mitigated the outage quickly.",
       vi: "Runbook rõ ràng giúp giảm thiểu sự cố nhanh chóng.",
@@ -149,24 +153,30 @@ describe("AI tutor: structured tasks, recent words and saved examples (mocked pr
     const ex = await prisma.exampleSentence.findFirstOrThrow({ where: { en: "Clear runbooks mitigated the outage quickly." } });
     expect(ex.highlights).toEqual(["mitigated"]);
     await expect(
-      saveTutorExample({ vocabularyId: id, en: "This sentence lacks the word.", vi: "Câu này thiếu từ." }),
+      saveTutorExample(admin, { vocabularyId: id, en: "This sentence lacks the word.", vi: "Câu này thiếu từ." }),
     ).rejects.toMatchObject({ code: "WORD_NOT_IN_SENTENCE" });
-    await expect(saveTutorExample({ vocabularyId: id, en: "Clear runbooks mitigated the outage quickly.", vi: "x" })).rejects.toMatchObject(
-      { code: "DUPLICATE_EXAMPLE" },
-    );
+    await expect(
+      saveTutorExample(admin, { vocabularyId: id, en: "Clear runbooks mitigated the outage quickly.", vi: "x" }),
+    ).rejects.toMatchObject({ code: "DUPLICATE_EXAMPLE" });
   });
 });
 
 describe("AI budgets and output validation", () => {
+  const admin: Actor = { id: LEGACY_OWNER_ID, role: "ADMIN", aiAccess: true };
   beforeAll(async () => {
     await seedTestData(2);
   });
 
   it("enforces the monthly budget", async () => {
-    await updateSettings({ aiInputPricePerMTok: 1000, aiOutputPricePerMTok: 1000, aiDailyBudgetUsd: 100, aiMonthlyBudgetUsd: 0.0001 });
+    await updateSystemSettings({
+      aiInputPricePerMTok: 1000,
+      aiOutputPricePerMTok: 1000,
+      aiDailyBudgetUsd: 100,
+      aiMonthlyBudgetUsd: 0.0001,
+    });
     const config = await getAiConfig();
     await expect(assertWithinBudget(config, 1000, 1000)).rejects.toMatchObject({ code: "AI_BUDGET_EXCEEDED", message: /Monthly/ });
-    await updateSettings({ aiInputPricePerMTok: null, aiOutputPricePerMTok: null, aiDailyBudgetUsd: null, aiMonthlyBudgetUsd: null });
+    await updateSystemSettings({ aiInputPricePerMTok: null, aiOutputPricePerMTok: null, aiDailyBudgetUsd: null, aiMonthlyBudgetUsd: null });
   });
 
   it("blocks paid providers when a budget is set but prices are unknown (fail closed)", async () => {
@@ -180,7 +190,7 @@ describe("AI budgets and output validation", () => {
 
   it("rejects off-schema AI output as AI_INVALID_OUTPUT and logs the failed call", async () => {
     await expect(
-      runStructured({
+      runStructured(admin, {
         task: "evaluate.sentence",
         promptVersion: "test@1",
         system: "s",

@@ -2,9 +2,9 @@ import { route } from "@/server/http";
 import { getAiConfig } from "@/server/ai/config";
 import { spentUsd } from "@/server/ai/runtime";
 
-/** AI availability and spend. Never returns the API key. */
-export const GET = route(async () => {
-  const [config, spent] = await Promise.all([getAiConfig(), spentUsd()]);
+/** AI availability for the signed-in user (access, own switch, server setup) and system-wide spend. Never returns the API key. */
+export const GET = route(async (_req, _params, user) => {
+  const [config, spent] = await Promise.all([getAiConfig(user), spentUsd()]);
   return {
     enabled: config.enabled,
     reason: config.reason,

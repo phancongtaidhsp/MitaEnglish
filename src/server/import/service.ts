@@ -1,11 +1,20 @@
 import { z } from "zod";
 import type { Prisma } from "@/generated/prisma/client";
+import type { Actor } from "@/server/auth/types";
 import { prisma, withWriteLock } from "@/server/db";
-import { AppError, notFound } from "@/server/errors";
+import { AppError, badRequest, notFound } from "@/server/errors";
 import { getAiConfig } from "@/server/ai/config";
 import { AIError } from "@/server/ai/provider";
+import { requireAiAccess } from "@/server/ai/runtime";
 import { extractVocabulary, generateVocabulary } from "@/server/ai/services";
-import { getVocabularyDocument, saveVocabulary } from "@/server/vocabulary/repository";
+import { actorById, SHARED_SCOPE } from "@/server/vocabulary/access";
+import {
+  existingHeadwords,
+  findVocabularyByHeadword,
+  getVocabularyDocument,
+  saveVocabulary,
+  setQueued,
+} from "@/server/vocabulary/repository";
 import { csvToObjects } from "@/lib/csv";
 import { assessCompleteness } from "@/lib/vocabulary/completeness";
 import { CEFR_LEVELS, PARTS_OF_SPEECH, ROADMAP_CATEGORIES, VOCAB_TYPES } from "@/lib/vocabulary/constants";
@@ -148,10 +157,60 @@ export function jsonToDocuments(text: string): { docs: VocabularyDocument[]; err
   return { docs, errors };
 }
 
-export async function createImportJob(input: z.input<typeof createImportSchema>) {
+/**
+ * Which entry an imported headword already is, for this actor. An ADMIN imports into the shared
+ * library, so only the shared entry counts; a USER has their own entry, else a visible shared one
+ * (spec §7.4: a shared entry the USER cannot see does not count, and becomes a private entry).
+ */
+async function existingForActor(actor: Actor, terms: string[]): Promise<Map<string, string>> {
+  if (actor.role === "ADMIN") {
+    const keys = [...new Set(terms.map(normalizedKey))];
+    const rows = await prisma.vocabulary.findMany({
+      where: { ownerScope: SHARED_SCOPE, normalizedKey: { in: keys } },
+      select: { id: true, normalizedKey: true },
+    });
+    return new Map(rows.map((r) => [r.normalizedKey, r.id]));
+  }
+  const found = await existingHeadwords(actor, terms);
+  return new Map([...found].map(([key, v]) => [key, v.id]));
+}
+
+/** The entry an import of `headword` lands on for this actor (same rule as `existingForActor`). */
+async function importTarget(actor: Actor, headword: string) {
+  const select = { id: true, ownerId: true, contentStatus: true, fieldProvenance: true } as const;
+  if (actor.role === "ADMIN") {
+    return prisma.vocabulary.findUnique({
+      where: { ownerScope_normalizedKey: { ownerScope: SHARED_SCOPE, normalizedKey: normalizedKey(headword) } },
+      select,
+    });
+  }
+  const found = await findVocabularyByHeadword(actor, headword);
+  return found ? prisma.vocabulary.findUniqueOrThrow({ where: { id: found.id }, select }) : null;
+}
+
+/** Same rule as `saveVocabulary`: a USER may only use existing topics. Checked before paying for AI. */
+async function assertTopicUsable(actor: Actor, topic: string | null | undefined) {
+  if (!topic || actor.role === "ADMIN") return;
+  const found = await prisma.topic.findUnique({ where: { name: topic }, select: { id: true } });
+  if (!found) throw badRequest(`The topic "${topic}" does not exist. Choose one of the existing topics.`);
+}
+
+/** A USER's word they can already see needs no AI: it is queued (shared) or merged (own) on save. */
+async function knownToUser(actor: Actor, headword: string): Promise<boolean> {
+  return actor.role !== "ADMIN" && (await findVocabularyByHeadword(actor, headword)) !== null;
+}
+
+async function ownJob(userId: string, jobId: string) {
+  const job = await prisma.importJob.findFirst({ where: { id: jobId, userId } });
+  if (!job) throw notFound("Import job");
+  return job;
+}
+
+export async function createImportJob(actor: Actor, input: z.input<typeof createImportSchema>) {
   const opts = createImportSchema.parse(input);
-  const ai = await getAiConfig();
   if (opts.useAi) {
+    requireAiAccess(actor);
+    const ai = await getAiConfig(actor);
     if (!ai.enabled) throw new AppError("AI_DISABLED", ai.reason ?? "AI is not available.", 409);
     if (!opts.privacyConfirmed)
       throw new AppError("PRIVACY_CONFIRMATION_REQUIRED", "Please confirm that this text may be sent to the AI provider.", 400);
@@ -173,7 +232,7 @@ export async function createImportJob(input: z.input<typeof createImportSchema>)
       .map((term) => ({ term, sourceContext: null, payload: null, status: "PENDING" }));
   } else if (opts.kind === "TEXT") {
     if (opts.useAi) {
-      const items = await extractVocabulary(opts.text, opts.maxItems);
+      const items = await extractVocabulary(actor, opts.text, opts.maxItems);
       drafts = items
         .sort((a, b) => b.relevance - a.relevance)
         .map((i) => ({ term: i.term, sourceContext: i.sourceSentence || null, payload: null, status: "PENDING" as const }));
@@ -211,15 +270,15 @@ export async function createImportJob(input: z.input<typeof createImportSchema>)
     return true;
   });
   if (drafts.length === 0) throw new AppError("NOTHING_TO_IMPORT", note ?? "No vocabulary found in the input.", 422);
-  const existing = await prisma.vocabulary.findMany({
-    where: { normalizedKey: { in: drafts.map((d) => normalizedKey(d.term)) } },
-    select: { id: true, normalizedKey: true },
-  });
-  const existingMap = new Map(existing.map((e) => [e.normalizedKey, e.id]));
+  const existingMap = await existingForActor(
+    actor,
+    drafts.map((d) => d.term),
+  );
 
   return withWriteLock(() =>
     prisma.importJob.create({
       data: {
+        userId: actor.id,
         kind: opts.kind,
         title: opts.title || `${opts.kind === "TEXT" ? "Text" : opts.kind} import · ${drafts.length} items`,
         sourceText: opts.kind === "TEXT" ? opts.text.slice(0, 20_000) : null,
@@ -243,27 +302,39 @@ export async function createImportJob(input: z.input<typeof createImportSchema>)
   );
 }
 
-export async function getImportJob(id: string) {
-  const job = await prisma.importJob.findUnique({ where: { id }, include: { items: { orderBy: { order: "asc" } } } });
+export async function getImportJob(userId: string, id: string) {
+  const job = await prisma.importJob.findFirst({ where: { id, userId }, include: { items: { orderBy: { order: "asc" } } } });
   if (!job) throw notFound("Import job");
+  const existingIds = [...new Set(job.items.flatMap((i) => (i.existingVocabularyId ? [i.existingVocabularyId] : [])))];
+  const shared = new Set(
+    existingIds.length
+      ? (await prisma.vocabulary.findMany({ where: { id: { in: existingIds }, ownerScope: SHARED_SCOPE }, select: { id: true } })).map(
+          (r) => r.id,
+        )
+      : [],
+  );
   return {
     ...job,
     items: job.items.map((i) => {
       const doc = i.payload ? safeParseVocabularyDocument(i.payload) : null;
       const report = doc?.success ? assessCompleteness(doc.data) : null;
-      return { ...i, completeness: report ? { ready: report.ready, score: report.score, missing: report.errors.length } : null };
+      return {
+        ...i,
+        /** The headword is already in the shared library (spec §7.4: saving queues it instead of copying it). */
+        existingInSharedLibrary: i.existingVocabularyId !== null && shared.has(i.existingVocabularyId),
+        completeness: report ? { ready: report.ready, score: report.score, missing: report.errors.length } : null,
+      };
     }),
   };
 }
 
-export async function listImportJobs() {
-  return prisma.importJob.findMany({ orderBy: { createdAt: "desc" }, take: 20 });
+export async function listImportJobs(userId: string) {
+  return prisma.importJob.findMany({ where: { userId }, orderBy: { createdAt: "desc" }, take: 20 });
 }
 
 /** Process the next pending item (one per call, so progress persists and jobs resume after restarts). */
-export async function processNextImportItem(jobId: string) {
-  const job = await prisma.importJob.findUnique({ where: { id: jobId } });
-  if (!job) throw notFound("Import job");
+export async function processNextImportItem(userId: string, jobId: string) {
+  const job = await ownJob(userId, jobId);
   if (job.status === "CANCELLED" || job.status === "PAUSED") return { done: true, job };
   const item = await prisma.importJobItem.findFirst({
     where: { jobId, status: { in: ["PENDING", "PROCESSING"] } },
@@ -283,18 +354,27 @@ export async function processNextImportItem(jobId: string) {
   // CSV/JSON rows (and earlier edits) already carry a parsed payload: a retry must never replace it with an empty draft.
   const parsedExisting = item.payload ? safeParseVocabularyDocument(item.payload) : null;
   const existingPayload = parsedExisting?.success ? parsedExisting.data : null;
+  const draft = () => existingPayload ?? { ...draftDocument(item.term), sourceContext: item.sourceContext };
   let payload: VocabularyDocument | null = null;
   let error: string | null = null;
   try {
     if (useAi) {
-      const generated = (await generateVocabulary(item.term, { context: item.sourceContext })).doc;
-      payload = existingPayload ? fillMissing(existingPayload, generated).doc : generated;
+      const actor = await actorById(userId);
+      // Cheap failure cases first: no AI call for a word the user already has, nor for a topic their save would reject.
+      if (await knownToUser(actor, item.term)) {
+        payload = draft();
+      } else {
+        await assertTopicUsable(actor, existingPayload?.topic);
+        const generated = (await generateVocabulary(actor, item.term, { context: item.sourceContext })).doc;
+        payload = existingPayload ? fillMissing(existingPayload, generated).doc : generated;
+      }
     } else {
-      payload = existingPayload ?? { ...draftDocument(item.term), sourceContext: item.sourceContext };
+      payload = draft();
     }
   } catch (e) {
     error = e instanceof AIError || e instanceof AppError ? e.message : "Generation failed";
-    if (e instanceof AIError && e.code === "AI_BUDGET_EXCEEDED") {
+    // Stop the batch when no further item can succeed either (budget used up, AI access removed or turned off).
+    if (e instanceof AIError && (e.code === "AI_BUDGET_EXCEEDED" || e.code === "AI_NOT_ALLOWED" || e.code === "AI_DISABLED")) {
       await withWriteLock(() => prisma.importJob.update({ where: { id: jobId }, data: { status: "PAUSED" } }));
     }
   }
@@ -313,15 +393,18 @@ export async function processNextImportItem(jobId: string) {
   return { done: false, job: updated, itemId: item.id, error };
 }
 
-export async function setImportJobStatus(jobId: string, status: "PAUSED" | "PENDING" | "CANCELLED") {
-  return withWriteLock(() => prisma.importJob.update({ where: { id: jobId }, data: { status } }));
+export async function setImportJobStatus(userId: string, jobId: string, status: "PAUSED" | "PENDING" | "CANCELLED") {
+  return withWriteLock(async () => {
+    await ownJob(userId, jobId);
+    return prisma.importJob.update({ where: { id: jobId }, data: { status } });
+  });
 }
 
-export async function retryImportItem(jobId: string, itemId: string) {
+export async function retryImportItem(userId: string, jobId: string, itemId: string) {
   return withWriteLock(() =>
     prisma.$transaction(async (tx) => {
-      const item = await tx.importJobItem.findUnique({ where: { id: itemId } });
-      if (!item || item.jobId !== jobId) throw notFound("Import item");
+      const item = await tx.importJobItem.findFirst({ where: { id: itemId, jobId, job: { userId } } });
+      if (!item) throw notFound("Import item");
       await tx.importJobItem.update({ where: { id: itemId }, data: { status: "PENDING", error: null } });
       await tx.importJob.update({
         where: { id: jobId },
@@ -331,9 +414,9 @@ export async function retryImportItem(jobId: string, itemId: string) {
   );
 }
 
-export async function updateImportItem(jobId: string, itemId: string, input: { doc?: unknown; reject?: boolean }) {
-  const item = await prisma.importJobItem.findUnique({ where: { id: itemId } });
-  if (!item || item.jobId !== jobId) throw notFound("Import item");
+export async function updateImportItem(userId: string, jobId: string, itemId: string, input: { doc?: unknown; reject?: boolean }) {
+  const item = await prisma.importJobItem.findFirst({ where: { id: itemId, jobId, job: { userId } } });
+  if (!item) throw notFound("Import item");
   const data: Prisma.ImportJobItemUpdateInput = {};
   if (input.reject !== undefined) data.status = input.reject ? "REJECTED" : item.payload ? "GENERATED" : "PENDING";
   if (input.doc !== undefined) data.payload = vocabularyDocumentSchema.parse(input.doc) as Prisma.InputJsonValue;
@@ -341,14 +424,21 @@ export async function updateImportItem(jobId: string, itemId: string, input: { d
 }
 
 /**
- * Save selected items. New terms are created (READY when complete, otherwise
- * INCOMPLETE or DRAFT); existing terms are merged or skipped. Merging only fills
- * fields and sections that are empty in the existing entry: existing content is
- * never replaced, and an entry is not re-saved when nothing new was added.
+ * Save selected items. New terms are created (READY when complete, otherwise INCOMPLETE or DRAFT):
+ * in the shared library for an ADMIN, as private entries for a USER. Existing terms are merged or
+ * skipped. Merging only fills fields and sections that are empty in the existing entry: existing
+ * content is never replaced, and an entry is not re-saved when nothing new was added.
+ *
+ * Spec §7.4: when a USER imports a word that is a visible shared entry, no private copy is made
+ * and the shared content is left alone: the word joins their learning queue, the pasted context
+ * becomes their own `sourceContext`, and the item is marked EXISTS_SHARED.
  */
-export async function saveImportItems(jobId: string, input: { itemIds: string[]; duplicates: "merge" | "skip"; keepAsDraft?: boolean }) {
-  const job = await prisma.importJob.findUnique({ where: { id: jobId } });
-  if (!job) throw notFound("Import job");
+export async function saveImportItems(
+  actor: Actor,
+  jobId: string,
+  input: { itemIds: string[]; duplicates: "merge" | "skip"; keepAsDraft?: boolean },
+) {
+  const job = await ownJob(actor.id, jobId);
   const options = job.options as ImportJobOptions;
   const useAi = options.useAi === true;
   const aiItems = new Set(options.aiCompletedItems ?? []);
@@ -356,7 +446,7 @@ export async function saveImportItems(jobId: string, input: { itemIds: string[];
   const results: {
     itemId: string;
     term: string;
-    outcome: "created" | "merged" | "skipped" | "failed";
+    outcome: "created" | "merged" | "skipped" | "queued" | "failed";
     vocabularyId?: string;
     status?: string;
     /** Sections filled in an existing entry (merge only). */
@@ -366,22 +456,30 @@ export async function saveImportItems(jobId: string, input: { itemIds: string[];
   for (const item of items) {
     try {
       const doc = parseVocabularyDocument(item.payload);
-      const existing = await prisma.vocabulary.findUnique({
-        where: { normalizedKey: normalizedKey(doc.headword) },
-        select: { id: true, fieldProvenance: true, contentStatus: true },
-      });
+      const existing = await importTarget(actor, doc.headword);
+      if (existing && existing.ownerId === null && actor.role !== "ADMIN") {
+        await setQueued(actor.id, existing.id, true, { sourceContext: item.sourceContext ?? doc.sourceContext });
+        await withWriteLock(() =>
+          prisma.importJobItem.update({ where: { id: item.id }, data: { status: "EXISTS_SHARED", savedVocabularyId: existing.id } }),
+        );
+        results.push({ itemId: item.id, term: item.term, outcome: "queued", vocabularyId: existing.id, status: existing.contentStatus });
+        continue;
+      }
       if (existing) {
         if (input.duplicates === "skip") {
           results.push({ itemId: item.id, term: item.term, outcome: "skipped", vocabularyId: existing.id });
           continue;
         }
         // Fill-only merge: existing content is never replaced, only empty fields and sections are filled.
-        const current = await getVocabularyDocument(existing.id);
+        const current = await getVocabularyDocument(actor, existing.id);
         const merged = fillMissing(current, doc, { provenance: (existing.fieldProvenance ?? {}) as ProvenanceMap });
         const tagsChanged = merged.doc.tags.join("|") !== current.tags.join("|");
         let status = existing.contentStatus;
         if (changedSections(current, merged.doc).length > 0 || tagsChanged) {
-          const saved = await saveVocabulary({ id: existing.id, doc: merged.doc, source: aiItems.has(item.id) || useAi ? "AI" : "IMPORT" });
+          const saved = await saveVocabulary(actor, merged.doc, {
+            id: existing.id,
+            source: aiItems.has(item.id) || useAi ? "AI" : "IMPORT",
+          });
           status = saved.status;
         }
         await withWriteLock(() =>
@@ -396,8 +494,7 @@ export async function saveImportItems(jobId: string, input: { itemIds: string[];
           changedSections: merged.applied,
         });
       } else {
-        const saved = await saveVocabulary({
-          doc,
+        const saved = await saveVocabulary(actor, doc, {
           source: aiItems.has(item.id) || useAi ? "AI" : "IMPORT",
           keepAsDraft: input.keepAsDraft,
         });
@@ -424,14 +521,14 @@ export const completeImportItemsSchema = z.object({
  * Only the headword and its source sentence are sent; the generated entry fills
  * blanks in the imported payload and never replaces imported content.
  */
-export async function completeImportItemsWithAi(jobId: string, input: z.input<typeof completeImportItemsSchema>) {
+export async function completeImportItemsWithAi(actor: Actor, jobId: string, input: z.input<typeof completeImportItemsSchema>) {
   const opts = completeImportItemsSchema.parse(input);
-  const ai = await getAiConfig();
+  requireAiAccess(actor);
+  const ai = await getAiConfig(actor);
   if (!ai.enabled) throw new AppError("AI_DISABLED", ai.reason ?? "AI is not available.", 409);
   if (!opts.privacyConfirmed)
     throw new AppError("PRIVACY_CONFIRMATION_REQUIRED", "Please confirm that these terms may be sent to the AI provider.", 400);
-  const job = await prisma.importJob.findUnique({ where: { id: jobId } });
-  if (!job) throw notFound("Import job");
+  await ownJob(actor.id, jobId);
   const items = await prisma.importJobItem.findMany({
     where: { jobId, id: { in: opts.itemIds }, status: "GENERATED" },
     orderBy: { order: "asc" },
@@ -440,7 +537,12 @@ export async function completeImportItemsWithAi(jobId: string, input: z.input<ty
   for (const item of items) {
     try {
       const current = parseVocabularyDocument(item.payload ?? { headword: item.term });
-      const generated = (await generateVocabulary(item.term, { context: item.sourceContext ?? current.sourceContext })).doc;
+      // Cheap failure cases first, so nothing is paid for content that cannot be saved.
+      if (await knownToUser(actor, current.headword)) {
+        throw new AppError("ALREADY_IN_LIBRARY", `"${current.headword}" is already in your library or the shared library.`, 409);
+      }
+      await assertTopicUsable(actor, current.topic);
+      const generated = (await generateVocabulary(actor, item.term, { context: item.sourceContext ?? current.sourceContext })).doc;
       const merged = fillMissing(current, generated).doc;
       const report = assessCompleteness(merged);
       await withWriteLock(() =>
@@ -456,7 +558,7 @@ export async function completeImportItemsWithAi(jobId: string, input: z.input<ty
     } catch (e) {
       const message = e instanceof AIError || e instanceof AppError ? e.message : "Generation failed";
       results.push({ itemId: item.id, term: item.term, ok: false, error: message });
-      if (e instanceof AIError && (e.code === "AI_BUDGET_EXCEEDED" || e.code === "AI_DISABLED")) break;
+      if (e instanceof AIError && (e.code === "AI_BUDGET_EXCEEDED" || e.code === "AI_DISABLED" || e.code === "AI_NOT_ALLOWED")) break;
     }
   }
   return { results };

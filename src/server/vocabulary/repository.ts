@@ -358,7 +358,13 @@ export async function existingHeadwords(actor: Actor, words: string[]): Promise<
   return result;
 }
 
-type PersonalData = { isFavorite?: boolean; personalNotes?: string | null; queuedAt?: Date | null; hiddenAt?: Date | null };
+type PersonalData = {
+  isFavorite?: boolean;
+  personalNotes?: string | null;
+  queuedAt?: Date | null;
+  hiddenAt?: Date | null;
+  sourceContext?: string | null;
+};
 
 /** Upsert the user's own progress row for an entry they can see (no edit rights needed). */
 async function writePersonal(userId: string, vocabularyId: string, data: PersonalData) {
@@ -383,8 +389,16 @@ export async function setPersonalNotes(userId: string, vocabularyId: string, per
   return { id: r.vocabularyId };
 }
 
-export async function setQueued(userId: string, vocabularyId: string, queued: boolean) {
-  const r = await writePersonal(userId, vocabularyId, { queuedAt: queued ? new Date() : null });
+/**
+ * Queue (or unqueue) an entry for the user. `sourceContext`, when given, becomes their own context
+ * for the word (spec §7.4: importing or quick-adding a shared word keeps the pasted context).
+ */
+export async function setQueued(userId: string, vocabularyId: string, queued: boolean, opts: { sourceContext?: string | null } = {}) {
+  const context = opts.sourceContext?.trim();
+  const r = await writePersonal(userId, vocabularyId, {
+    queuedAt: queued ? new Date() : null,
+    ...(context ? { sourceContext: context } : {}),
+  });
   return { id: r.vocabularyId, queuedAt: r.queuedAt };
 }
 

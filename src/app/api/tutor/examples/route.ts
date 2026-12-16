@@ -10,5 +10,5 @@ const schema = z.object({
   senseIndex: z.number().int().min(0).max(7).optional(),
 });
 
-/** Save a sentence from a tutor conversation as a personal example of a library word. */
-export const POST = route(async (req) => saveTutorExample(await readJson(req, schema)));
+/** Save a sentence from a tutor conversation as an example of a word the user may edit (their own; shared entries: admins). */
+export const POST = route(async (req, _params, user) => saveTutorExample(user, await readJson(req, schema)));

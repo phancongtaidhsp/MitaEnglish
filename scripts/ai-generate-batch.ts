@@ -6,7 +6,8 @@
  *
  * Generated documents are written as DRAFT seed candidates to content/seed/generated/ for human review —
  * they are NOT seeded automatically. Move reviewed files into content/seed/entries/<folder>/ and run
- * `pnpm db:validate`. Requires OPENAI_API_KEY and OPENAI_MODEL; every request is cached, budgeted and logged.
+ * `pnpm db:validate`. Requires OPENAI_API_KEY and OPENAI_MODEL; every request is cached, budgeted and logged
+ * (as the operator account, `legacy-owner`, an administrator).
  * Never run this without intending to spend API credits.
  */
 import "dotenv/config";
@@ -14,6 +15,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { getAiConfig } from "../src/server/ai/config";
 import { generateVocabulary } from "../src/server/ai/services";
+import { actorById } from "../src/server/vocabulary/access";
 import { ROADMAP_CATEGORIES } from "../src/lib/vocabulary/constants";
 
 async function main() {
@@ -33,14 +35,16 @@ async function main() {
     .slice(0, limit);
   if (!terms.length) throw new Error("No terms given (use --file or positional terms)");
 
-  const ai = await getAiConfig();
+  // Usage and cache rows belong to a user: the script runs as the operator account (an admin).
+  const actor = await actorById("legacy-owner");
+  const ai = await getAiConfig(actor);
   if (!ai.enabled) throw new Error(`AI unavailable: ${ai.reason}`);
 
   const outDir = path.join(process.cwd(), "content", "seed", "generated");
   fs.mkdirSync(outDir, { recursive: true });
   for (const term of terms) {
     try {
-      const r = await generateVocabulary(term);
+      const r = await generateVocabulary(actor, term);
       const doc = { ...r.doc, category: category ?? r.doc.category };
       const target = path.join(outDir, `${term.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.json`);
       fs.writeFileSync(target, JSON.stringify(doc, null, 2) + "\n");

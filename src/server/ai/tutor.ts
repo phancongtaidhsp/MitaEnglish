@@ -1,61 +1,99 @@
 import type { Prisma } from "@/generated/prisma/client";
+import type { Actor } from "@/server/auth/types";
 import { prisma, withWriteLock } from "@/server/db";
 import { notFound } from "@/server/errors";
 import { getProfile, getSettings } from "@/server/settings/service";
 import { wordForms } from "@/lib/practice/generators";
 import { findWholeWord } from "@/lib/vocabulary/highlight";
+import { assertContentEditable, readableVocabularyWhere } from "@/server/vocabulary/access";
 import { getVocabularyDocument, saveVocabulary } from "@/server/vocabulary/repository";
 import type { VocabularyDocument } from "@/lib/vocabulary/schema";
 import { AppError } from "@/server/errors";
 import { STRUCTURED_TUTOR_TASKS, TUTOR_TASKS, tutorSystemPrompt, untrusted, usesRecentWords, type TutorTask } from "./prompts";
-import { runChat } from "./runtime";
-import { evaluateSentence, generateVocabulary } from "./services";
+import { requireAiAccess, runChat } from "./runtime";
+import { evaluateSentence, generateQuizFromText, generateVocabulary } from "./services";
 
 const MAX_HISTORY = 12;
 
-export async function listConversations() {
+/** Conversations, messages and quizzes belong to one learner: another user's id is a 404. */
+export async function listConversations(userId: string) {
   return prisma.aIConversation.findMany({
+    where: { userId },
     orderBy: { updatedAt: "desc" },
     select: { id: true, title: true, updatedAt: true, _count: { select: { messages: true } } },
     take: 100,
   });
 }
 
-export async function getConversation(id: string) {
-  const c = await prisma.aIConversation.findUnique({ where: { id }, include: { messages: { orderBy: { createdAt: "asc" } } } });
+/** Only the context words the actor can (still) read: never another user's private entries. */
+async function readableVocabulary(actor: Actor, ids: string[]) {
+  if (ids.length === 0) return [];
+  const rows = await prisma.vocabulary.findMany({
+    where: { AND: [{ id: { in: ids } }, readableVocabularyWhere(actor)] },
+    select: { id: true, headword: true },
+  });
+  return ids.flatMap((id) => rows.filter((r) => r.id === id));
+}
+
+export async function getConversation(actor: Actor, id: string) {
+  const c = await prisma.aIConversation.findFirst({
+    where: { id, userId: actor.id },
+    include: { messages: { orderBy: { createdAt: "asc" } } },
+  });
   if (!c) throw notFound("Conversation");
-  const ids = (c.contextVocabularyIds as string[]) ?? [];
-  const vocab = ids.length ? await prisma.vocabulary.findMany({ where: { id: { in: ids } }, select: { id: true, headword: true } }) : [];
+  const vocab = await readableVocabulary(actor, (c.contextVocabularyIds as string[]) ?? []);
   return { ...c, contextVocabulary: vocab };
 }
 
-export async function deleteConversation(id: string) {
-  return withWriteLock(() => prisma.aIConversation.delete({ where: { id } }));
+export async function deleteConversation(userId: string, id: string) {
+  return withWriteLock(async () => {
+    const { count } = await prisma.aIConversation.deleteMany({ where: { id, userId } });
+    if (count === 0) throw notFound("Conversation");
+    return { id };
+  });
 }
 
-/** Compact learner context for the tutor (no AI calls; data from the database). */
-export async function buildContext(vocabularyIds: string[], task: TutorTask): Promise<string> {
+/** Create a reusable quiz (stored as the learner's exercises) from one of their conversations. */
+export async function generateConversationQuiz(actor: Actor, conversationId: string, count = 5) {
+  requireAiAccess(actor);
+  const c = await getConversation(actor, conversationId);
+  const text = c.messages.map((m) => `${m.role.toUpperCase()}: ${m.content}`).join("\n\n");
+  return generateQuizFromText(actor, text, count);
+}
+
+/** Compact learner context for the tutor (no AI calls; the actor's own data from the database). */
+export async function buildContext(actor: Actor, vocabularyIds: string[], task: TutorTask): Promise<string> {
   const lines: string[] = [];
   for (const id of vocabularyIds.slice(0, 5)) {
-    const doc = await getVocabularyDocument(id).catch(() => null);
+    const doc = await getVocabularyDocument(actor, id).catch(() => null);
     if (!doc) continue;
     const s = doc.senses[0];
     lines.push(`- ${doc.headword} (${s?.partOfSpeech ?? ""}): ${s?.meaningVi ?? ""} — ${s?.definitionEn ?? ""}`);
   }
   if (usesRecentWords(task) && vocabularyIds.length === 0) {
     // "Use my recent words": the most recently introduced words, so the request has real data behind it.
-    const recent = await prisma.vocabulary.findMany({
-      where: { introducedAt: { not: null }, contentStatus: "READY" },
+    const recent = await prisma.vocabularyProgress.findMany({
+      where: {
+        userId: actor.id,
+        introducedAt: { not: null },
+        vocabulary: { AND: [{ contentStatus: "READY" }, readableVocabularyWhere(actor)] },
+      },
       orderBy: { introducedAt: "desc" },
       take: 10,
-      select: { headword: true, senses: { take: 1, orderBy: { order: "asc" }, select: { meaningVi: true } } },
+      select: {
+        vocabulary: { select: { headword: true, senses: { take: 1, orderBy: { order: "asc" }, select: { meaningVi: true } } } },
+      },
     });
     if (recent.length)
-      lines.push(`Recently learned words (use these): ${recent.map((r) => `${r.headword} (${r.senses[0]?.meaningVi ?? ""})`).join("; ")}`);
+      lines.push(
+        `Recently learned words (use these): ${recent
+          .map(({ vocabulary: v }) => `${v.headword} (${v.senses[0]?.meaningVi ?? ""})`)
+          .join("; ")}`,
+      );
   }
   if (task === "patterns" || task === "recommend" || task === "mistake") {
     const mistakes = await prisma.exerciseAttempt.findMany({
-      where: { isCorrect: false },
+      where: { userId: actor.id, isCorrect: false },
       orderBy: { createdAt: "desc" },
       take: 15,
       include: { vocabulary: { select: { headword: true } } },
@@ -68,7 +106,7 @@ export async function buildContext(vocabularyIds: string[], task: TutorTask): Pr
         );
     }
     const weak = await prisma.vocabularyProgress.findMany({
-      where: { isWeak: true },
+      where: { userId: actor.id, isWeak: true, vocabulary: readableVocabularyWhere(actor) },
       take: 10,
       include: { vocabulary: { select: { headword: true } } },
     });
@@ -77,30 +115,35 @@ export async function buildContext(vocabularyIds: string[], task: TutorTask): Pr
   return lines.join("\n");
 }
 
-export async function sendTutorMessage(input: {
-  conversationId?: string | null;
-  message: string;
-  task?: TutorTask;
-  vocabularyIds?: string[];
-}) {
+export async function sendTutorMessage(
+  actor: Actor,
+  input: {
+    conversationId?: string | null;
+    message: string;
+    task?: TutorTask;
+    vocabularyIds?: string[];
+  },
+) {
+  requireAiAccess(actor);
   const task: TutorTask = input.task ?? "free";
-  const [profile, settings] = await Promise.all([getProfile(), getSettings()]);
+  const [profile, settings] = await Promise.all([getProfile(actor.id), getSettings(actor.id)]);
 
   const conversation = input.conversationId
-    ? await prisma.aIConversation.findUnique({
-        where: { id: input.conversationId },
+    ? await prisma.aIConversation.findFirst({
+        where: { id: input.conversationId, userId: actor.id },
         include: { messages: { orderBy: { createdAt: "asc" } } },
       })
     : null;
   if (input.conversationId && !conversation) throw notFound("Conversation");
-  const vocabularyIds = [...new Set([...(input.vocabularyIds ?? []), ...((conversation?.contextVocabularyIds as string[]) ?? [])])];
+  const requested = [...new Set([...(input.vocabularyIds ?? []), ...((conversation?.contextVocabularyIds as string[]) ?? [])])];
+  const vocabularyIds = (await readableVocabulary(actor, requested)).map((v) => v.id);
 
   if (STRUCTURED_TUTOR_TASKS.includes(task)) {
-    const reply = await structuredReply(task, input.message, vocabularyIds);
-    return saveExchange(conversation, input.message, task, vocabularyIds, reply);
+    const reply = await structuredReply(actor, task, input.message, vocabularyIds);
+    return saveExchange(actor.id, conversation, input.message, task, vocabularyIds, reply);
   }
 
-  const context = await buildContext(vocabularyIds, task);
+  const context = await buildContext(actor, vocabularyIds, task);
   const system = tutorSystemPrompt(profile, context, settings.explanationLanguage);
   const instruction = TUTOR_TASKS[task].instruction;
   const userContent = instruction ? `${instruction}\n\n${untrusted(input.message)}` : input.message;
@@ -108,8 +151,12 @@ export async function sendTutorMessage(input: {
     .slice(-MAX_HISTORY)
     .map((m) => ({ role: m.role as "user" | "assistant", content: m.content }));
 
-  const reply = await runChat(`tutor.${task}`, system, [...history, { role: "user", content: userContent }]);
-  return saveExchange(conversation, input.message, task, vocabularyIds, { text: reply.text, model: reply.model, structured: null });
+  const reply = await runChat(actor, `tutor.${task}`, system, [...history, { role: "user", content: userContent }]);
+  return saveExchange(actor.id, conversation, input.message, task, vocabularyIds, {
+    text: reply.text,
+    model: reply.model,
+    structured: null,
+  });
 }
 
 type ConversationWithMessages = Prisma.AIConversationGetPayload<{ include: { messages: true } }>;
@@ -125,10 +172,10 @@ export type TutorStructured =
   | { kind: "generated"; term: string; headword: string; complete: boolean; missing: string[] }
   | { kind: "evaluation"; target: string; vocabularyId: string | null; evaluation: Awaited<ReturnType<typeof evaluateSentence>> };
 
-async function structuredReply(task: TutorTask, message: string, vocabularyIds: string[]): Promise<TutorReply> {
+async function structuredReply(actor: Actor, task: TutorTask, message: string, vocabularyIds: string[]): Promise<TutorReply> {
   if (task === "generate") {
     const term = message.trim().split("\n")[0]!.slice(0, 120);
-    const r = await generateVocabulary(term);
+    const r = await generateVocabulary(actor, term);
     return {
       text: generatedMarkdown(r.doc, r.uncertainties),
       model: r.model ?? null,
@@ -144,8 +191,8 @@ async function structuredReply(task: TutorTask, message: string, vocabularyIds: 
   // evaluate: the target is the first context word; the message is the learner's sentence.
   const targetId = vocabularyIds[0];
   if (!targetId) throw new AppError("NO_TARGET", "Add the target word from your library as context, then write your sentence.", 400);
-  const doc = await getVocabularyDocument(targetId);
-  const evaluation = await evaluateSentence({
+  const doc = await getVocabularyDocument(actor, targetId);
+  const evaluation = await evaluateSentence(actor, {
     sentence: message.trim(),
     target: doc.headword,
     meaningVi: doc.senses[0]?.meaningVi ?? "",
@@ -191,6 +238,7 @@ function evaluationMarkdown(target: string, e: Awaited<ReturnType<typeof evaluat
 }
 
 async function saveExchange(
+  userId: string,
   existing: ConversationWithMessages | null,
   message: string,
   task: TutorTask,
@@ -203,7 +251,7 @@ async function saveExchange(
       if (!conversation) {
         const title = message.replace(/\s+/g, " ").trim().slice(0, 60) || TUTOR_TASKS[task].label;
         conversation = await tx.aIConversation.create({
-          data: { title, contextVocabularyIds: vocabularyIds as Prisma.InputJsonValue },
+          data: { userId, title, contextVocabularyIds: vocabularyIds as Prisma.InputJsonValue },
           include: { messages: true },
         });
       } else {
@@ -228,11 +276,15 @@ async function saveExchange(
 }
 
 /**
- * "Save example" from the tutor: append a sentence the learner reviewed (and may have edited) as a personal
+ * "Save example" from the tutor: append a sentence the learner reviewed (and may have edited) as an
  * example of one sense. The target word must occur in the sentence so it can be highlighted and practised.
+ * It changes the entry's content, so it needs edit rights: a USER's own private words only; shared
+ * library entries are admin-curated (a USER gets 403).
  */
-export async function saveTutorExample(input: { vocabularyId: string; en: string; vi: string; senseIndex?: number }) {
-  const doc = await getVocabularyDocument(input.vocabularyId);
+export async function saveTutorExample(actor: Actor, input: { vocabularyId: string; en: string; vi: string; senseIndex?: number }) {
+  requireAiAccess(actor);
+  await assertContentEditable(actor, input.vocabularyId);
+  const doc = await getVocabularyDocument(actor, input.vocabularyId);
   const senseIndex = Math.min(Math.max(0, input.senseIndex ?? 0), Math.max(0, doc.senses.length - 1));
   const sense = doc.senses[senseIndex];
   if (!sense) throw new AppError("NO_SENSE", "This entry has no sense to attach the example to yet.", 400);
@@ -258,6 +310,6 @@ export async function saveTutorExample(input: { vocabularyId: string; en: string
     ),
   };
   // The learner reviewed and confirmed the sentence, so it is recorded as their own (manual) edit.
-  const r = await saveVocabulary({ id: input.vocabularyId, doc: next, source: "MANUAL" });
+  const r = await saveVocabulary(actor, next, { id: input.vocabularyId, source: "MANUAL" });
   return { id: r.id, headword: doc.headword };
 }

@@ -3,7 +3,7 @@ import { readJson, route } from "@/server/http";
 import { listConversations, sendTutorMessage } from "@/server/ai/tutor";
 import { TUTOR_TASKS } from "@/server/ai/prompts";
 
-export const GET = route(async () => ({ conversations: await listConversations() }));
+export const GET = route(async (_req, _params, user) => ({ conversations: await listConversations(user.id) }));
 
 const schema = z.object({
   conversationId: z.string().nullable().optional(),
@@ -12,4 +12,4 @@ const schema = z.object({
   vocabularyIds: z.array(z.string()).max(10).optional(),
 });
 
-export const POST = route(async (req) => sendTutorMessage(await readJson(req, schema)));
+export const POST = route(async (req, _params, user) => sendTutorMessage(user, await readJson(req, schema)));

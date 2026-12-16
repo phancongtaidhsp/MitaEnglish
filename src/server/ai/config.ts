@@ -2,6 +2,7 @@ import { canUseAi } from "@/server/auth/current-user";
 import type { Actor } from "@/server/auth/types";
 import { getSettings } from "@/server/settings/service";
 import { getSystemSettings } from "@/server/settings/system";
+import { AI_NOT_ALLOWED_MESSAGE } from "@/lib/ai-access";
 
 export interface AiConfig {
   enabled: boolean;
@@ -41,7 +42,7 @@ export async function getAiConfig(actor?: Actor): Promise<AiConfig> {
   const hasKey = provider === "mock" || apiKey.length > 0;
 
   let reason: string | null = null;
-  if (actor && !canUseAi(actor)) reason = "Your account has not been granted AI access.";
+  if (actor && !canUseAi(actor)) reason = AI_NOT_ALLOWED_MESSAGE;
   else if (actor && !(await getSettings(actor.id)).aiEnabled) reason = "AI features are turned off in Settings.";
   else if (!hasKey) reason = "No OPENAI_API_KEY is configured on the server.";
   else if (!model) reason = "No AI model is configured (set OPENAI_MODEL or choose a model in Settings).";

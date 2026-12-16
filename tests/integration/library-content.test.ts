@@ -51,16 +51,15 @@ describe("import merge never replaces existing content", () => {
     await seedTestData(6);
   });
 
-  // Task 10 restores: the import service is converted to per-user ownership there.
-  it.skip("merging a minimal CSV row into a complete entry leaves it unchanged and READY", async () => {
+  it("merging a minimal CSV row into a complete entry leaves it unchanged and READY", async () => {
     const id = await vocabId("mitigate");
     await setVerification(admin, id, "HUMAN_VERIFIED");
     const before = await snapshot(id);
     const csv =
       "headword,meaning_vi,definition_en,cefr,part_of_speech,example\nmitigate,làm dịu,to make less bad,A2,noun,We mitigate it.\n";
-    const job = await createImportJob({ kind: "CSV", text: csv });
+    const job = await createImportJob(admin, { kind: "CSV", text: csv });
     expect(job.items[0]?.existingVocabularyId).toBe(id);
-    const results = await saveImportItems(job.id, { itemIds: job.items.map((i) => i.id), duplicates: "merge" });
+    const results = await saveImportItems(admin, job.id, { itemIds: job.items.map((i) => i.id), duplicates: "merge" });
     expect(results[0]).toMatchObject({ outcome: "merged", vocabularyId: id, status: "READY", changedSections: [] });
     expect(await snapshot(id)).toBe(before);
     const row = await prisma.vocabulary.findUniqueOrThrow({ where: { id } });
@@ -68,13 +67,12 @@ describe("import merge never replaces existing content", () => {
     expect(row.verification).toBe("HUMAN_VERIFIED"); // nothing changed, so the learner's verification stays
   });
 
-  // Task 10 restores: the import service is converted to per-user ownership there.
-  it.skip("merging fills empty sections of an incomplete entry and resets verification", async () => {
+  it("merging fills empty sections of an incomplete entry and resets verification", async () => {
     const created = await saveVocabulary(admin, draftDocument("resilient"), { source: "MANUAL" });
     await setVerification(admin, created.id, "HUMAN_VERIFIED");
     const csv = "headword,meaning_vi,definition_en,ipa_uk\nresilient,kiên cường,able to recover quickly,/rɪˈzɪl.i.ənt/\n";
-    const job = await createImportJob({ kind: "CSV", text: csv });
-    const [r] = await saveImportItems(job.id, { itemIds: job.items.map((i) => i.id), duplicates: "merge" });
+    const job = await createImportJob(admin, { kind: "CSV", text: csv });
+    const [r] = await saveImportItems(admin, job.id, { itemIds: job.items.map((i) => i.id), duplicates: "merge" });
     expect(r?.changedSections).toEqual(expect.arrayContaining(["pronunciation", "meaning"]));
     const doc = await getVocabularyDocument(admin, created.id);
     expect(doc.senses[0]?.meaningVi).toBe("kiên cường");
@@ -83,34 +81,32 @@ describe("import merge never replaces existing content", () => {
     expect(row.verification).toBe("UNREVIEWED");
   });
 
-  // Task 10 restores: the import service is converted to per-user ownership there.
-  it.skip("retrying a CSV item keeps its parsed payload", async () => {
+  it("retrying a CSV item keeps its parsed payload", async () => {
     const csv = "headword,meaning_vi,definition_en\nstakeholder,bên liên quan,a person with an interest in a project\n";
-    const job = await createImportJob({ kind: "CSV", text: csv });
+    const job = await createImportJob(admin, { kind: "CSV", text: csv });
     const item = job.items[0]!;
-    await retryImportItem(job.id, item.id);
-    await processNextImportItem(job.id);
-    const loaded = await getImportJob(job.id);
+    await retryImportItem(admin.id, job.id, item.id);
+    await processNextImportItem(admin.id, job.id);
+    const loaded = await getImportJob(admin.id, job.id);
     const doc = parseVocabularyDocument(loaded.items[0]!.payload);
     expect(doc.senses[0]?.meaningVi).toBe("bên liên quan");
     expect(loaded.items[0]!.status).toBe("GENERATED");
   });
 
-  // Task 10 restores: the import service is converted to per-user ownership there.
-  it.skip("completes CSV drafts with AI only after privacy confirmation, keeping imported content", async () => {
+  it("completes CSV drafts with AI only after privacy confirmation, keeping imported content", async () => {
     const csv = "headword,meaning_vi\nbacklog,việc tồn đọng\n";
-    const job = await createImportJob({ kind: "CSV", text: csv });
+    const job = await createImportJob(admin, { kind: "CSV", text: csv });
     const itemIds = job.items.map((i) => i.id);
-    await expect(completeImportItemsWithAi(job.id, { itemIds, privacyConfirmed: false })).rejects.toMatchObject({
+    await expect(completeImportItemsWithAi(admin, job.id, { itemIds, privacyConfirmed: false })).rejects.toMatchObject({
       code: "PRIVACY_CONFIRMATION_REQUIRED",
     });
-    const { results } = await completeImportItemsWithAi(job.id, { itemIds, privacyConfirmed: true });
+    const { results } = await completeImportItemsWithAi(admin, job.id, { itemIds, privacyConfirmed: true });
     expect(results[0]).toMatchObject({ ok: true });
-    const loaded = await getImportJob(job.id);
+    const loaded = await getImportJob(admin.id, job.id);
     const doc = parseVocabularyDocument(loaded.items[0]!.payload);
     expect(doc.senses[0]?.meaningVi).toBe("việc tồn đọng"); // imported meaning kept
     expect(doc.senses[0]?.synonyms.length).toBeGreaterThan(0); // filled by AI
-    const [saved] = await saveImportItems(job.id, { itemIds, duplicates: "skip" });
+    const [saved] = await saveImportItems(admin, job.id, { itemIds, duplicates: "skip" });
     const row = await prisma.vocabulary.findUniqueOrThrow({ where: { id: saved!.vocabularyId! } });
     expect(row.contentSource).toBe("AI");
     expect(row.verification).toBe("UNREVIEWED");
@@ -122,8 +118,7 @@ describe("bulk AI enrichment is fill-only", () => {
     await seedTestData(4);
   });
 
-  // Task 10 restores: AI services (enrichOne) are converted to per-user ownership there.
-  it.skip("does not touch a complete entry", async () => {
+  it("does not touch a complete entry", async () => {
     const id = await vocabId("mitigate");
     const before = await snapshot(id);
     const res = await enrichRoute(
@@ -135,8 +130,7 @@ describe("bulk AI enrichment is fill-only", () => {
     expect(await snapshot(id)).toBe(before);
   });
 
-  // Task 10 restores: AI services (enrichOne) are converted to per-user ownership there.
-  it.skip("fills failing sections without replacing populated ones", async () => {
+  it("fills failing sections without replacing populated ones", async () => {
     const source = loadSeedEntries().find((e) => e.doc?.headword === "mitigate")!.doc!;
     const doc = parseVocabularyDocument({ ...source, headword: "mitigate-bulk", lemma: "mitigate-bulk" });
     doc.senses[0]!.meaningVi = "nghĩa của tôi";
@@ -153,7 +147,7 @@ describe("bulk AI enrichment is fill-only", () => {
     expect(saved.status).toBe("INCOMPLETE");
     await setVerification(admin, saved.id, "HUMAN_VERIFIED");
 
-    const r = await enrichOne(saved.id);
+    const r = await enrichOne(admin, saved.id);
     expect(r.applied).toContain("examples");
     const after = await getVocabularyDocument(admin, saved.id);
     expect(after.senses[0]!.meaningVi).toBe("nghĩa của tôi");
@@ -166,13 +160,12 @@ describe("bulk AI enrichment is fill-only", () => {
     expect((row.fieldProvenance as ProvenanceMap).mnemonic?.manual).toBe(true);
   });
 
-  // Task 10 restores: AI services (enrichOne) are converted to per-user ownership there.
-  it.skip("leaves manually edited sections alone", async () => {
+  it("leaves manually edited sections alone", async () => {
     const created = await saveVocabulary(admin, { ...draftDocument("hand-written"), mnemonic: "Mine" }, { source: "MANUAL" });
     const doc = await getVocabularyDocument(admin, created.id);
     doc.senses = parseVocabularyDocument({ headword: "x", senses: [{ partOfSpeech: "NOUN", meaningVi: "của tôi" }] }).senses;
     await saveVocabulary(admin, doc, { id: created.id, source: "MANUAL" });
-    const r = await enrichOne(created.id);
+    const r = await enrichOne(admin, created.id);
     expect(r.applied).not.toContain("meaning");
     expect(r.applied).not.toContain("mnemonic");
     const after = await getVocabularyDocument(admin, created.id);
@@ -365,16 +358,15 @@ describe("AI quizzes", () => {
     await seedTestData(2);
   });
 
-  // Task 10 restores: AI quizzes are converted to per-user ownership there.
-  it.skip("does not store duplicate quiz rows for the same input and lists saved quizzes", async () => {
-    const first = await generateQuizFromText("Tutor: let's practise the word mock.", 5);
-    const again = await generateQuizFromText("Tutor: let's practise the word mock.", 5);
+  it("does not store duplicate quiz rows for the same input and lists saved quizzes", async () => {
+    const first = await generateQuizFromText(admin, "Tutor: let's practise the word mock.", 5);
+    const again = await generateQuizFromText(admin, "Tutor: let's practise the word mock.", 5);
     expect(again.map((q) => q.id)).toEqual(first.map((q) => q.id));
     expect(await prisma.exercise.count({ where: { type: "AI_QUIZ" } })).toBe(first.length);
     expect(first[0]).not.toHaveProperty("quizKey");
 
-    await generateQuizFromText("A different conversation.", 5);
-    const quizzes = await listSavedQuizzes(10);
+    await generateQuizFromText(admin, "A different conversation.", 5);
+    const quizzes = await listSavedQuizzes(admin.id, 10);
     expect(quizzes).toHaveLength(2);
     expect(quizzes[0]!.questions[0]).toMatchObject({ question: expect.any(String), options: expect.any(Array) });
     expect(quizzes[0]!.title).toMatch(/^Quiz: /);

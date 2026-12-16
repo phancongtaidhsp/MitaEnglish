@@ -9,4 +9,4 @@ const schema = z.object({
   task: z.string().max(400).default("Write an original sentence using the target vocabulary."),
 });
 
-export const POST = route(async (req) => evaluateSentence(await readJson(req, schema)));
+export const POST = route(async (req, _params, user) => evaluateSentence(user, await readJson(req, schema)));

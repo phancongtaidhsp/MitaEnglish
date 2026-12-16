@@ -31,9 +31,11 @@ interface JobItem {
   order: number;
   term: string;
   sourceContext: string | null;
-  status: "PENDING" | "PROCESSING" | "GENERATED" | "FAILED" | "SAVED" | "REJECTED";
+  status: "PENDING" | "PROCESSING" | "GENERATED" | "FAILED" | "SAVED" | "REJECTED" | "EXISTS_SHARED";
   payload: unknown;
   existingVocabularyId: string | null;
+  /** The headword is a shared library entry: saving queues it for you instead of copying it. */
+  existingInSharedLibrary?: boolean;
   savedVocabularyId: string | null;
   error: string | null;
   completeness: { ready: boolean; score: number; missing: number } | null;
@@ -244,9 +246,12 @@ export function ImportWizard({
 }) {
   const router = useRouter();
   const prefs = usePreferences();
+  // AI needs the server setup and this user's access and own switch (prefs reflect both).
+  const aiOn = ai.enabled && prefs.aiEnabled;
+  const aiReason = prefs.aiEnabled ? ai.reason : (prefs.aiReason ?? ai.reason);
   const [kind, setKind] = useState<Kind>("LIST");
   const [text, setText] = useState("");
-  const [useAi, setUseAi] = useState(ai.enabled);
+  const [useAi, setUseAi] = useState(aiOn);
   const [privacyConfirmed, setPrivacyConfirmed] = useState(false);
   const [job, setJob] = useState<Job | null>(null);
   const [creating, setCreating] = useState(false);
@@ -298,7 +303,7 @@ export function ImportWizard({
     try {
       const j = await api<Job>("/api/import", {
         method: "POST",
-        body: { kind, text, useAi: useAi && ai.enabled && (kind === "LIST" || kind === "TEXT"), privacyConfirmed },
+        body: { kind, text, useAi: useAi && aiOn && (kind === "LIST" || kind === "TEXT"), privacyConfirmed },
       });
       router.replace(`/import?job=${j.id}`, { scroll: false });
       const loaded = await load(j.id);
@@ -321,10 +326,13 @@ export function ImportWizard({
       const created = r.results.filter((x) => x.outcome === "created").length;
       const merged = r.results.filter((x) => x.outcome === "merged").length;
       const skipped = r.results.filter((x) => x.outcome === "skipped").length;
+      const queued = r.results.filter((x) => x.outcome === "queued").length;
       const failed = r.results.filter((x) => x.outcome === "failed");
       const ready = r.results.filter((x) => x.status === "READY").length;
       toast.success(`Saved: ${created} new, ${merged} merged, ${skipped} skipped`, {
-        description: `${ready} ready to learn${failed.length ? ` · ${failed.length} failed` : ""}`,
+        description: `${ready} ready to learn${queued ? ` · ${queued} already in the shared library (added to your queue)` : ""}${
+          failed.length ? ` · ${failed.length} failed` : ""
+        }`,
       });
       await load(job.id);
     } catch (e) {
@@ -334,7 +342,7 @@ export function ImportWizard({
     }
   };
 
-  const willUseAi = useAi && ai.enabled && (kind === "LIST" || kind === "TEXT");
+  const willUseAi = useAi && aiOn && (kind === "LIST" || kind === "TEXT");
   const needsPrivacy = willUseAi;
 
   if (job) {
@@ -404,7 +412,7 @@ export function ImportWizard({
               <label className="flex items-center gap-1.5">
                 <Switch checked={keepAsDraft} onCheckedChange={setKeepAsDraft} /> Save as drafts
               </label>
-              {ai.enabled && !job.options.useAi && (
+              {aiOn && !job.options.useAi && (
                 <Button
                   size="sm"
                   variant="outline"
@@ -447,7 +455,7 @@ export function ImportWizard({
                         href={`/library/${i.existingVocabularyId}`}
                         className="bg-warning/12 text-warning rounded px-1.5 text-[11px] font-medium"
                       >
-                        already in library
+                        {i.existingInSharedLibrary ? "already in the shared library" : "already in library"}
                       </Link>
                     )}
                   </div>
@@ -459,10 +467,12 @@ export function ImportWizard({
                     ? i.completeness.ready
                       ? "complete"
                       : `${i.completeness.score}% · ${i.completeness.missing} missing`
-                    : i.status.toLowerCase()}
+                    : i.status === "EXISTS_SHARED"
+                      ? "in the shared library · added to your queue"
+                      : i.status.toLowerCase()}
                 </span>
                 {i.status === "PROCESSING" && <Loader2 className="text-muted-foreground size-4 animate-spin" />}
-                {i.status === "SAVED" && i.savedVocabularyId && (
+                {(i.status === "SAVED" || i.status === "EXISTS_SHARED") && i.savedVocabularyId && (
                   <Link className="text-primary text-[12.5px] hover:underline" href={`/library/${i.savedVocabularyId}`}>
                     Open
                   </Link>
@@ -595,19 +605,14 @@ export function ImportWizard({
             <Label htmlFor="use-ai" className="text-[13.5px]">
               Generate complete entries
             </Label>
-            <Switch
-              id="use-ai"
-              checked={useAi && ai.enabled}
-              disabled={!ai.enabled || kind === "CSV" || kind === "JSON"}
-              onCheckedChange={setUseAi}
-            />
+            <Switch id="use-ai" checked={useAi && aiOn} disabled={!aiOn || kind === "CSV" || kind === "JSON"} onCheckedChange={setUseAi} />
           </div>
           <p className="text-muted-foreground mt-2 text-[12.5px]">
-            {ai.enabled ? (
+            {aiOn ? (
               "Each entry is generated in one request, cached, and counted against your AI budget. Processing can be paused and resumed."
             ) : (
               <span className="flex gap-1.5">
-                <CircleAlert className="mt-0.5 size-3.5 shrink-0" /> {ai.reason} Without AI, words are saved as drafts to complete manually;
+                <CircleAlert className="mt-0.5 size-3.5 shrink-0" /> {aiReason} Without AI, words are saved as drafts to complete manually;
                 text uses a simple frequency heuristic.
               </span>
             )}

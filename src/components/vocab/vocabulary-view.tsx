@@ -77,13 +77,13 @@ async function quickAdd(
   navigate: (href: string) => void,
 ) {
   try {
-    const r = await api<{ id: string; status: string; existed: boolean }>("/api/vocabulary/quick-add", {
+    const r = await api<{ id: string; status: string; existed: boolean; queued?: boolean }>("/api/vocabulary/quick-add", {
       method: "POST",
       body: { headword, ...extra },
     });
     toast.success(
       r.existed
-        ? extra.queue
+        ? (r.queued ?? extra.queue)
           ? `"${headword}" is in your library and was added to the learning queue`
           : `"${headword}" is already in your library`
         : extra.queue

@@ -1,10 +1,5 @@
 import { route } from "@/server/http";
-import { getConversation } from "@/server/ai/tutor";
-import { generateQuizFromText } from "@/server/ai/services";
+import { generateConversationQuiz } from "@/server/ai/tutor";
 
-/** Create a reusable quiz (stored as exercises) from a tutor conversation. */
-export const POST = route<{ id: string }>(async (_req, { id }) => {
-  const c = await getConversation(id);
-  const text = c.messages.map((m) => `${m.role.toUpperCase()}: ${m.content}`).join("\n\n");
-  return { questions: await generateQuizFromText(text, 5) };
-});
+/** Create a reusable quiz (stored as the user's exercises) from one of their tutor conversations. */
+export const POST = route<{ id: string }>(async (_req, { id }, user) => ({ questions: await generateConversationQuiz(user, id, 5) }));

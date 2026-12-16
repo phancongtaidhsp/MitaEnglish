@@ -49,7 +49,7 @@ import { Switch } from "@/components/ui/switch";
 import { EmptyState } from "@/components/common/page";
 import { usePreferences } from "@/components/preferences";
 import { CefrBadge, CompletenessBar, ContentStatusBadge, LearningStatusBadge, posLabel } from "@/components/vocab/primitives";
-import { api, errorMessage } from "@/lib/client/api";
+import { ApiError, api, errorMessage } from "@/lib/client/api";
 import { formatDate } from "@/lib/format";
 import {
   CEFR_LEVELS,
@@ -447,6 +447,8 @@ function BulkBar({
         else ok++;
       } catch (e) {
         toast.error(errorMessage(e));
+        // Stop when no further entry can succeed either (no AI access, AI off, budget used up).
+        if (e instanceof ApiError && ["AI_NOT_ALLOWED", "AI_DISABLED", "AI_BUDGET_EXCEEDED"].includes(e.code)) break;
         if (/budget/i.test(errorMessage(e))) break;
       }
       setEnrich({ done: i + 1, total: ids.length });

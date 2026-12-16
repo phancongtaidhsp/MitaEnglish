@@ -1,7 +1,9 @@
 import type { Prisma } from "@/generated/prisma/client";
+import type { Actor } from "@/server/auth/types";
 import { prisma, withWriteLock } from "@/server/db";
 import { notFound } from "@/server/errors";
 import { getProfile, getSettings } from "@/server/settings/service";
+import { assertContentEditable, readableVocabularyWhere } from "@/server/vocabulary/access";
 import { getVocabularyDocument, saveVocabulary } from "@/server/vocabulary/repository";
 import { assessCompleteness } from "@/lib/vocabulary/completeness";
 import { CONTENT_SECTIONS, type ContentSection } from "@/lib/vocabulary/constants";
@@ -18,7 +20,7 @@ import {
   vocabularyEnrichPrompt,
   vocabularyGeneratePrompt,
 } from "./prompts";
-import { cacheKey, runStructured } from "./runtime";
+import { cacheKey, requireAiAccess, runStructured } from "./runtime";
 import {
   aiVocabularySchema,
   extractionSchema,
@@ -42,12 +44,24 @@ export function aiToDocument(ai: AiVocabulary, sourceContext: string | null = nu
   });
 }
 
+/**
+ * Topics are global and admin-managed: a USER's entry may only use an existing one (a save with
+ * an unknown topic is a 400). AI suggests free-text topics, so for a USER an unknown suggestion
+ * is dropped (the entry stays incomplete until they pick a topic) instead of failing the save.
+ */
+async function fitTopic(actor: Actor, doc: VocabularyDocument): Promise<VocabularyDocument> {
+  if (actor.role === "ADMIN" || !doc.topic) return doc;
+  const known = await prisma.topic.findUnique({ where: { name: doc.topic }, select: { id: true } });
+  return known ? doc : { ...doc, topic: null };
+}
+
 // ───────────────────────── VocabularyGenerator ─────────────────────────
 
-export async function generateVocabulary(term: string, opts: { context?: string | null; regenerate?: boolean } = {}) {
-  const profile = await getProfile();
+export async function generateVocabulary(actor: Actor, term: string, opts: { context?: string | null; regenerate?: boolean } = {}) {
+  requireAiAccess(actor);
+  const profile = await getProfile(actor.id);
   const prompt = vocabularyGeneratePrompt(profile, term.trim(), opts.context ?? null);
-  const result = await runStructured({
+  const result = await runStructured(actor, {
     task: "vocabulary.generate",
     promptVersion: PROMPT_VERSIONS.vocabularyGenerate,
     ...prompt,
@@ -57,7 +71,7 @@ export async function generateVocabulary(term: string, opts: { context?: string 
     ttlDays: null,
     bypassCache: opts.regenerate,
   });
-  const doc = aiToDocument(result.data, opts.context ?? null);
+  const doc = await fitTopic(actor, aiToDocument(result.data, opts.context ?? null));
   return { doc, report: assessCompleteness(doc), uncertainties: result.data.uncertainties, cached: result.cached, model: result.model };
 }
 
@@ -68,13 +82,16 @@ export async function generateVocabulary(term: string, opts: { context?: string 
  * merged result first. Manually edited sections are preserved unless listed in `overwrite`.
  */
 export async function previewEnrichment(
+  actor: Actor,
   id: string,
   opts: { sections?: ContentSection[]; overwrite?: ContentSection[]; regenerate?: boolean } = {},
 ) {
+  requireAiAccess(actor);
+  await assertContentEditable(actor, id);
   const [existing, row, profile] = await Promise.all([
-    getVocabularyDocument(id),
+    getVocabularyDocument(actor, id),
     prisma.vocabulary.findUnique({ where: { id }, select: { fieldProvenance: true } }),
-    getProfile(),
+    getProfile(actor.id),
   ]);
   if (!row) throw notFound("Vocabulary");
   const before = assessCompleteness(existing);
@@ -86,7 +103,7 @@ export async function previewEnrichment(
     before.errors.map((e) => `${e.path}: ${e.message}`),
     sections,
   );
-  const result = await runStructured({
+  const result = await runStructured(actor, {
     task: "vocabulary.enrich",
     promptVersion: PROMPT_VERSIONS.vocabularyEnrich,
     ...prompt,
@@ -96,7 +113,7 @@ export async function previewEnrichment(
     ttlDays: 30,
     bypassCache: opts.regenerate,
   });
-  const generated = aiToDocument(result.data, existing.sourceContext);
+  const generated = await fitTopic(actor, aiToDocument(result.data, existing.sourceContext));
   const merged = mergeGenerated(existing, generated, (row.fieldProvenance ?? {}) as ProvenanceMap, { sections, overwrite: opts.overwrite });
   // Keep sense ids so flashcards stay attached.
   merged.doc.senses = merged.doc.senses.map((s, i) => ({ ...s, id: existing.senses[i]?.id }));
@@ -113,9 +130,10 @@ export async function previewEnrichment(
   };
 }
 
-/** Save an accepted AI preview (sections are recorded with AI provenance). */
-export async function applyEnrichment(id: string, doc: VocabularyDocument, model: string | null) {
-  return saveVocabulary({ id, doc, source: "AI", aiModel: model, promptVersion: PROMPT_VERSIONS.vocabularyEnrich });
+/** Save an accepted AI preview (sections are recorded with AI provenance). Needs edit rights on the entry. */
+export async function applyEnrichment(actor: Actor, id: string, doc: VocabularyDocument, model: string | null) {
+  requireAiAccess(actor);
+  return saveVocabulary(actor, doc, { id, source: "AI", aiModel: model, promptVersion: PROMPT_VERSIONS.vocabularyEnrich });
 }
 
 /**
@@ -126,11 +144,13 @@ export async function applyEnrichment(id: string, doc: VocabularyDocument, model
  * receive additional items / blank fields). Manually edited sections are not touched.
  * Nothing is saved (and no AI call is made) when there is nothing to fill.
  */
-export async function enrichOne(id: string) {
+export async function enrichOne(actor: Actor, id: string) {
+  requireAiAccess(actor);
+  await assertContentEditable(actor, id);
   const [existing, row, profile] = await Promise.all([
-    getVocabularyDocument(id),
+    getVocabularyDocument(actor, id),
     prisma.vocabulary.findUnique({ where: { id }, select: { fieldProvenance: true, contentStatus: true } }),
-    getProfile(),
+    getProfile(actor.id),
   ]);
   if (!row) throw notFound("Vocabulary");
   const provenance = (row.fieldProvenance ?? {}) as ProvenanceMap;
@@ -151,7 +171,7 @@ export async function enrichOne(id: string) {
     before.errors.map((e) => `${e.path}: ${e.message}`),
     targets,
   );
-  const result = await runStructured({
+  const result = await runStructured(actor, {
     task: "vocabulary.enrich",
     promptVersion: PROMPT_VERSIONS.vocabularyEnrich,
     ...prompt,
@@ -160,21 +180,22 @@ export async function enrichOne(id: string) {
     cacheInput: { id, existing, sections: targets },
     ttlDays: 30,
   });
-  const generated = aiToDocument(result.data, existing.sourceContext);
+  const generated = await fitTopic(actor, aiToDocument(result.data, existing.sourceContext));
   const merged = fillMissing(existing, generated, { sections: targets, appendTo: failing, provenance });
   if (merged.applied.length === 0) {
     return { id, status: row.contentStatus, applied: [], preserved: merged.preserved, cached: result.cached, skipped: true };
   }
-  const saved = await applyEnrichment(id, merged.doc, result.model);
+  const saved = await applyEnrichment(actor, id, merged.doc, result.model);
   return { id, status: saved.status, applied: merged.applied, preserved: merged.preserved, cached: result.cached, skipped: false };
 }
 
 // ───────────────────────── Evaluators ─────────────────────────
 
-export async function evaluateSentence(input: { sentence: string; target: string; meaningVi: string; task: string }) {
-  const profile = await getProfile();
+export async function evaluateSentence(actor: Actor, input: { sentence: string; target: string; meaningVi: string; task: string }) {
+  requireAiAccess(actor);
+  const profile = await getProfile(actor.id);
   const prompt = sentenceEvaluationPrompt(profile, input.target, input.meaningVi, input.sentence, input.task);
-  const r = await runStructured({
+  const r = await runStructured(actor, {
     task: "evaluate.sentence",
     promptVersion: PROMPT_VERSIONS.evaluateSentence,
     ...prompt,
@@ -195,15 +216,19 @@ export async function evaluateSentence(input: { sentence: string; target: string
   };
 }
 
-export async function evaluateTranslation(input: {
-  direction: "VI_EN" | "EN_VI";
-  source: string;
-  reference: string;
-  answer: string;
-  target: string;
-}) {
+export async function evaluateTranslation(
+  actor: Actor,
+  input: {
+    direction: "VI_EN" | "EN_VI";
+    source: string;
+    reference: string;
+    answer: string;
+    target: string;
+  },
+) {
+  requireAiAccess(actor);
   const prompt = translationEvaluationPrompt(input.direction, input.source, input.reference, input.answer, input.target);
-  const r = await runStructured({
+  const r = await runStructured(actor, {
     task: "evaluate.translation",
     promptVersion: PROMPT_VERSIONS.evaluateTranslation,
     ...prompt,
@@ -218,10 +243,11 @@ export async function evaluateTranslation(input: {
 
 // ───────────────────────── Extraction / generation ─────────────────────────
 
-export async function extractVocabulary(text: string, max = 25) {
-  const profile = await getProfile();
+export async function extractVocabulary(actor: Actor, text: string, max = 25) {
+  requireAiAccess(actor);
+  const profile = await getProfile(actor.id);
   const prompt = extractionPrompt(profile, text, max);
-  const r = await runStructured({
+  const r = await runStructured(actor, {
     task: "import.extract",
     promptVersion: PROMPT_VERSIONS.extract,
     ...prompt,
@@ -234,12 +260,20 @@ export async function extractVocabulary(text: string, max = 25) {
   return r.data.items.slice(0, max);
 }
 
-/** AI reading passage, stored as a reusable Exercise. */
-export async function generateReadingExercise(vocabularyIds: string[]) {
-  const vocabs = await prisma.vocabulary.findMany({ where: { id: { in: vocabularyIds } }, select: { id: true, headword: true } });
+/**
+ * AI reading passage, stored as a reusable Exercise owned by the learner. A stored passage for
+ * the same words is reused: the learner's own, or a shared one (`userId = null`).
+ */
+export async function generateReadingExercise(actor: Actor, vocabularyIds: string[]) {
+  requireAiAccess(actor);
+  const vocabs = await prisma.vocabulary.findMany({
+    where: { AND: [{ id: { in: vocabularyIds } }, readableVocabularyWhere(actor)] },
+    select: { id: true, headword: true },
+  });
+  if (vocabs.length === 0) throw notFound("Vocabulary");
   const words = vocabs.map((v) => v.headword).sort();
   const stored = await prisma.exercise.findMany({
-    where: { type: "AI_READING", promptVersion: PROMPT_VERSIONS.reading },
+    where: { type: "AI_READING", promptVersion: PROMPT_VERSIONS.reading, OR: [{ userId: actor.id }, { userId: null }] },
     orderBy: { createdAt: "desc" },
     take: 200,
   });
@@ -248,8 +282,8 @@ export async function generateReadingExercise(vocabularyIds: string[]) {
     await withWriteLock(() => prisma.exercise.update({ where: { id: existing.id }, data: { usedCount: { increment: 1 } } }));
     return { id: existing.id, ...(existing.payload as object), reused: true };
   }
-  const profile = await getProfile();
-  const r = await runStructured({
+  const profile = await getProfile(actor.id);
+  const r = await runStructured(actor, {
     task: "generate.reading",
     promptVersion: PROMPT_VERSIONS.reading,
     ...readingPrompt(profile, words),
@@ -263,6 +297,7 @@ export async function generateReadingExercise(vocabularyIds: string[]) {
   const ex = await withWriteLock(() =>
     prisma.exercise.create({
       data: {
+        userId: actor.id,
         type: "AI_READING",
         vocabularyId: vocabs[0]?.id ?? null,
         source: "AI",
@@ -291,13 +326,20 @@ function publicQuestion(id: string, payload: StoredQuizQuestion) {
 }
 
 /**
- * Quiz from a tutor conversation. Questions are stored as AI_QUIZ exercises; the
- * same input (cache hit or not) reuses the stored rows instead of inserting duplicates.
+ * Quiz from a tutor conversation. Questions are stored as the learner's AI_QUIZ exercises; the
+ * same input (cache hit or not) reuses their stored rows instead of inserting duplicates.
  */
-export async function generateQuizFromText(conversation: string, count = 5) {
-  const quizKey = cacheKey({ task: "generate.quiz", v: PROMPT_VERSIONS.quiz, conversation: conversation.slice(-8000), count });
+export async function generateQuizFromText(actor: Actor, conversation: string, count = 5) {
+  requireAiAccess(actor);
+  const quizKey = cacheKey({
+    task: "generate.quiz",
+    v: PROMPT_VERSIONS.quiz,
+    conversation: conversation.slice(-8000),
+    count,
+    userId: actor.id,
+  });
   const stored = await prisma.exercise.findMany({
-    where: { type: "AI_QUIZ", payload: { path: "$.quizKey", equals: quizKey } },
+    where: { type: "AI_QUIZ", userId: actor.id, payload: { path: "$.quizKey", equals: quizKey } },
     orderBy: { createdAt: "asc" },
   });
   if (stored.length > 0) {
@@ -306,8 +348,8 @@ export async function generateQuizFromText(conversation: string, count = 5) {
     );
     return stored.map((e) => publicQuestion(e.id, e.payload as unknown as StoredQuizQuestion));
   }
-  const profile = await getProfile();
-  const r = await runStructured({
+  const profile = await getProfile(actor.id);
+  const r = await runStructured(actor, {
     task: "generate.quiz",
     promptVersion: PROMPT_VERSIONS.quiz,
     ...quizPrompt(profile, conversation.slice(-8000), count),
@@ -324,7 +366,7 @@ export async function generateQuizFromText(conversation: string, count = 5) {
     prisma.$transaction(async (tx) => {
       // Re-check inside the lock: a concurrent request for the same quiz may have stored it already.
       const again = await tx.exercise.findMany({
-        where: { type: "AI_QUIZ", payload: { path: "$.quizKey", equals: quizKey } },
+        where: { type: "AI_QUIZ", userId: actor.id, payload: { path: "$.quizKey", equals: quizKey } },
         orderBy: { createdAt: "asc" },
       });
       if (again.length > 0) return again;
@@ -335,6 +377,7 @@ export async function generateQuizFromText(conversation: string, count = 5) {
         rows.push(
           await tx.exercise.create({
             data: {
+              userId: actor.id,
               type: "AI_QUIZ",
               source: "AI",
               payload: payload as unknown as Prisma.InputJsonValue,
@@ -358,11 +401,11 @@ export interface SavedQuiz {
   questions: { id: string; targetWord: string; question: string; options: string[]; correctIndex: number; explanationVi: string }[];
 }
 
-/** Saved AI quizzes (most recent first), grouped from their AI_QUIZ exercise rows. */
-export async function listSavedQuizzes(limit = 20): Promise<SavedQuiz[]> {
+/** The learner's saved AI quizzes and shared ones (most recent first), grouped from their AI_QUIZ exercise rows. */
+export async function listSavedQuizzes(userId: string, limit = 20): Promise<SavedQuiz[]> {
   const take = Math.max(1, Math.min(100, Math.floor(limit)));
   const rows = await prisma.exercise.findMany({
-    where: { type: "AI_QUIZ" },
+    where: { type: "AI_QUIZ", OR: [{ userId }, { userId: null }] },
     orderBy: [{ createdAt: "desc" }, { id: "asc" }],
     take: take * 20,
   });
@@ -388,20 +431,21 @@ export async function listSavedQuizzes(limit = 20): Promise<SavedQuiz[]> {
 }
 
 /** AI vocabulary recommendations based on the learner's weak words and mistakes. */
-export async function recommendVocabulary() {
+export async function recommendVocabulary(actor: Actor) {
+  requireAiAccess(actor);
   const [profile, weak, settings] = await Promise.all([
-    getProfile(),
+    getProfile(actor.id),
     prisma.vocabularyProgress.findMany({
-      where: { isWeak: true },
+      where: { userId: actor.id, isWeak: true, vocabulary: readableVocabularyWhere(actor) },
       take: 15,
       include: { vocabulary: { select: { headword: true, categoryKey: true } } },
     }),
-    getSettings(),
+    getSettings(actor.id),
   ]);
   const summary = weak.length
     ? `Weak words: ${weak.map((w) => `${w.vocabulary.headword} (${w.vocabulary.categoryKey ?? "general"})`).join(", ")}`
     : "No weak words yet; recommend useful next vocabulary for my goals.";
-  const r = await runStructured({
+  const r = await runStructured(actor, {
     task: "recommend.vocabulary",
     promptVersion: PROMPT_VERSIONS.recommend,
     ...recommendPrompt(profile, `${summary}\nExplanation language: ${settings.explanationLanguage}`),

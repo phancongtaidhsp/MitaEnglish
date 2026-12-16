@@ -1,19 +1,38 @@
 import { createHash } from "node:crypto";
 import type { z } from "zod";
 import type { Prisma } from "@/generated/prisma/client";
+import { canUseAi } from "@/server/auth/current-user";
+import type { Actor } from "@/server/auth/types";
 import { prisma, withWriteLock } from "@/server/db";
 import { logger } from "@/server/logger";
-import { getSettings } from "@/server/settings/service";
-import { addDaysToKey, dayKey, startOfDayKey } from "@/lib/time";
+import { AI_NOT_ALLOWED_MESSAGE } from "@/lib/ai-access";
+import { addDaysToKey, dayKey, DEFAULT_TIMEZONE, startOfDayKey } from "@/lib/time";
 import { getAiConfig, type AiConfig } from "./config";
 import { MockProvider } from "./mock";
 import { OpenAIProvider } from "./openai";
 import { AIError, type AIProvider, type ChatMessage, type TokenUsage } from "./provider";
 
 /**
- * AI orchestration: availability → cache → budget → in-flight dedupe →
+ * AI orchestration: access gate → availability → cache → budget → in-flight dedupe →
  * provider call (with retries) → validation → usage logging → cache write.
+ *
+ * Every call is made on behalf of an actor. The access gate (spec §7.4: ADMIN or `aiAccess`)
+ * runs before anything else, so no route can reach the cache, the budget or the provider
+ * without it. Cache entries and usage logs belong to the caller; budgets stay system-wide.
  */
+
+/** Throws AI_NOT_ALLOWED (403) unless the actor may use AI. */
+export function requireAiAccess(actor: Actor): void {
+  if (!canUseAi(actor)) throw new AIError("AI_NOT_ALLOWED", AI_NOT_ALLOWED_MESSAGE);
+}
+
+/** Gate + configuration for a call: AI_NOT_ALLOWED first, then AI_DISABLED (no key, no model, or the user's own switch). */
+async function configFor(actor: Actor): Promise<AiConfig> {
+  requireAiAccess(actor);
+  const config = await getAiConfig(actor);
+  if (!config.enabled) throw new AIError("AI_DISABLED", config.reason ?? "AI is not available.");
+  return config;
+}
 
 const inflight = new Map<string, Promise<unknown>>();
 
@@ -30,11 +49,12 @@ export function estimateCostUsd(usage: TokenUsage, config: Pick<AiConfig, "input
   return (usage.inputTokens * config.inputPricePerMTok + usage.outputTokens * config.outputPricePerMTok) / 1_000_000;
 }
 
+/** System-wide AI spend (budgets cover every user), by days of the app's default timezone. */
 export async function spentUsd(now = new Date()) {
-  const settings = await getSettings();
-  const today = dayKey(now, settings.timezone);
-  const dayStart = startOfDayKey(today, settings.timezone);
-  const monthStart = startOfDayKey(`${today.slice(0, 8)}01`, settings.timezone);
+  const timezone = DEFAULT_TIMEZONE;
+  const today = dayKey(now, timezone);
+  const dayStart = startOfDayKey(today, timezone);
+  const monthStart = startOfDayKey(`${today.slice(0, 8)}01`, timezone);
   const [day, month] = await Promise.all([
     prisma.aIUsageLog.aggregate({ where: { createdAt: { gte: dayStart } }, _sum: { costUsd: true } }),
     prisma.aIUsageLog.aggregate({ where: { createdAt: { gte: monthStart } }, _sum: { costUsd: true } }),
@@ -68,6 +88,7 @@ export async function assertWithinBudget(config: AiConfig, estimatedInputTokens:
 }
 
 async function logUsage(entry: {
+  userId: string;
   task: string;
   config: AiConfig;
   usage: TokenUsage;
@@ -79,6 +100,7 @@ async function logUsage(entry: {
   await withWriteLock(() =>
     prisma.aIUsageLog.create({
       data: {
+        userId: entry.userId,
         task: entry.task,
         provider: entry.config.provider,
         model: entry.config.model || "unconfigured",
@@ -117,27 +139,37 @@ export interface TaskResult<T> {
   usage: TokenUsage;
 }
 
-export async function runStructured<T>(t: StructuredTask<T>): Promise<TaskResult<T>> {
-  const config = await getAiConfig();
-  if (!config.enabled) throw new AIError("AI_DISABLED", config.reason ?? "AI is not available.");
+export async function runStructured<T>(actor: Actor, t: StructuredTask<T>): Promise<TaskResult<T>> {
+  const config = await configFor(actor);
+  const userId = actor.id;
+  // The user id is part of the key: a cached answer is never served to another user.
   const key = cacheKey({
     task: t.task,
     v: t.promptVersion,
     model: config.model,
     provider: config.provider,
     input: t.cacheInput ?? [t.system, t.user],
+    userId,
   });
   const ttl = t.ttlDays === undefined ? null : t.ttlDays;
 
   if (!t.bypassCache && ttl !== 0) {
-    const hit = await prisma.aIResponseCache.findUnique({ where: { key } });
+    const hit = await prisma.aIResponseCache.findFirst({ where: { key, userId } });
     if (hit && (!hit.expiresAt || hit.expiresAt > new Date())) {
       const parsed = t.schema.safeParse(hit.response);
       if (parsed.success) {
         await withWriteLock(() =>
           prisma.aIResponseCache.update({ where: { key }, data: { hitCount: { increment: 1 }, lastHitAt: new Date() } }),
         );
-        await logUsage({ task: t.task, config, usage: { inputTokens: 0, outputTokens: 0 }, cached: true, success: true, latencyMs: 0 });
+        await logUsage({
+          userId,
+          task: t.task,
+          config,
+          usage: { inputTokens: 0, outputTokens: 0 },
+          cached: true,
+          success: true,
+          latencyMs: 0,
+        });
         return { data: parsed.data, cached: true, model: hit.model, usage: { inputTokens: 0, outputTokens: 0 } };
       }
     }
@@ -160,7 +192,7 @@ export async function runStructured<T>(t: StructuredTask<T>): Promise<TaskResult
         maxOutputTokens,
         timeoutMs: config.timeoutMs,
       });
-      await logUsage({ task: t.task, config, usage, cached: false, success: true, latencyMs: Date.now() - started });
+      await logUsage({ userId, task: t.task, config, usage, cached: false, success: true, latencyMs: Date.now() - started });
       if (ttl !== 0) {
         const expiresAt = ttl ? new Date(Date.now() + ttl * 86_400_000) : null;
         await withWriteLock(() =>
@@ -168,6 +200,7 @@ export async function runStructured<T>(t: StructuredTask<T>): Promise<TaskResult
             where: { key },
             create: {
               key,
+              userId,
               task: t.task,
               model: config.model,
               promptVersion: t.promptVersion,
@@ -189,6 +222,7 @@ export async function runStructured<T>(t: StructuredTask<T>): Promise<TaskResult
       const code = error instanceof AIError ? error.code : "AI_PROVIDER_ERROR";
       logger.warn("ai.task_failed", { task: t.task, code });
       await logUsage({
+        userId,
         task: t.task,
         config,
         usage: error instanceof AIError && error.usage ? error.usage : { inputTokens: 0, outputTokens: 0 },
@@ -208,9 +242,9 @@ export async function runStructured<T>(t: StructuredTask<T>): Promise<TaskResult
   }
 }
 
-export async function runChat(task: string, system: string, messages: ChatMessage[], maxOutputTokens?: number) {
-  const config = await getAiConfig();
-  if (!config.enabled) throw new AIError("AI_DISABLED", config.reason ?? "AI is not available.");
+export async function runChat(actor: Actor, task: string, system: string, messages: ChatMessage[], maxOutputTokens?: number) {
+  const config = await configFor(actor);
+  const userId = actor.id;
   const limit = maxOutputTokens ?? Math.min(config.maxOutputTokens, 1500);
   await assertWithinBudget(config, Math.ceil((system.length + messages.reduce((n, m) => n + m.content.length, 0)) / 3.5), limit);
   const started = Date.now();
@@ -222,11 +256,12 @@ export async function runChat(task: string, system: string, messages: ChatMessag
       maxOutputTokens: limit,
       timeoutMs: config.timeoutMs,
     });
-    await logUsage({ task, config, usage, cached: false, success: true, latencyMs: Date.now() - started });
+    await logUsage({ userId, task, config, usage, cached: false, success: true, latencyMs: Date.now() - started });
     return { text, model: config.model, usage };
   } catch (error) {
     const code = error instanceof AIError ? error.code : "AI_PROVIDER_ERROR";
     await logUsage({
+      userId,
       task,
       config,
       usage: { inputTokens: 0, outputTokens: 0 },
@@ -239,6 +274,7 @@ export async function runChat(task: string, system: string, messages: ChatMessag
   }
 }
 
+/** Clears the cache of every user (admin-only at the route). */
 export async function clearAiCache(task?: string) {
   return withWriteLock(() => prisma.aIResponseCache.deleteMany({ where: task ? { task } : {} }));
 }
