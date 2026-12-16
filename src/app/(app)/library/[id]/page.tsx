@@ -4,19 +4,25 @@ import { notFound } from "next/navigation";
 import { PageContainer } from "@/components/common/page";
 import { DetailActions, EntryStatusPanel, LearningPanel } from "@/components/library/detail-panels";
 import { VocabularyLearningView } from "@/components/vocab/vocabulary-view";
+import { requirePageUser } from "@/server/auth/current-user";
 import { getVocabularyLearning, getVocabularyView } from "@/server/vocabulary/queries";
 
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const view = await getVocabularyView(id).catch(() => null);
+  const user = await requirePageUser();
+  const view = await getVocabularyView(user, id).catch(() => null);
   return { title: view?.doc.headword ?? "Vocabulary" };
 }
 
 export default async function VocabularyDetailPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const [view, learning] = await Promise.all([getVocabularyView(id).catch(() => null), getVocabularyLearning(id).catch(() => null)]);
+  const user = await requirePageUser();
+  const [view, learning] = await Promise.all([
+    getVocabularyView(user, id).catch(() => null),
+    getVocabularyLearning(user, id).catch(() => null),
+  ]);
   if (!view || !learning) notFound();
   const data = JSON.parse(JSON.stringify({ view, learning })) as { view: typeof view; learning: typeof learning };
   return (

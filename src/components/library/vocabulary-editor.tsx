@@ -391,7 +391,18 @@ const emptySense = (): Doc["senses"][number] => ({
   antonyms: [],
 });
 
-export function VocabularyEditor({ id, initial, mode }: { id?: string; initial: Doc; mode: "create" | "edit" }) {
+export function VocabularyEditor({
+  id,
+  initial,
+  mode,
+  topics = [],
+}: {
+  id?: string;
+  initial: Doc;
+  mode: "create" | "edit";
+  /** Existing topics offered as suggestions (learners can only pick an existing topic). */
+  topics?: string[];
+}) {
   const router = useRouter();
   const prefs = usePreferences();
   const [saving, setSaving] = useState<null | "draft" | "save">(null);
@@ -501,7 +512,12 @@ export function VocabularyEditor({ id, initial, mode }: { id?: string; initial: 
               <Input type="number" min={1} max={5} {...register("priority", { valueAsNumber: true })} />
             </Field>
             <Field label="Topic *" className="sm:col-span-2">
-              <Input {...register("topic")} placeholder="e.g. Risk & problem solving" />
+              <Input {...register("topic")} placeholder="e.g. Risk & problem solving" list="vocabulary-topics" />
+              <datalist id="vocabulary-topics">
+                {topics.map((t) => (
+                  <option key={t} value={t} />
+                ))}
+              </datalist>
             </Field>
             <Field label="Subtopic" className="sm:col-span-2">
               <Input {...register("subtopic")} />

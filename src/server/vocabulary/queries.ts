@@ -1,4 +1,5 @@
 import type { Prisma } from "@/generated/prisma/client";
+import type { Actor } from "@/server/auth/types";
 import { prisma } from "@/server/db";
 import { notFound } from "@/server/errors";
 import { getSettings } from "@/server/settings/service";
@@ -9,9 +10,10 @@ import { normalizedKey, type VocabularyDocument } from "@/lib/vocabulary/schema"
 import type { ProvenanceMap } from "@/lib/vocabulary/sections";
 import { addDaysToKey, dayKey, endOfLearningDay, startOfDayKey, startOfLearningDay } from "@/lib/time";
 import { buildLearningTimeline, displayAnswer, overallAccuracy } from "@/lib/vocabulary/history";
+import { canEditContent, findVisibleVocabulary, readableVocabularyWhere, SHARED_SCOPE, visibleVocabularyWhere } from "./access";
 import { documentInclude, rowToDocument } from "./mapper";
 
-/** Everything the learning screen / detail page needs about one entry. */
+/** Everything the learning screen / detail page needs about one entry, for one learner. */
 export interface VocabularyView {
   id: string;
   doc: VocabularyDocument;
@@ -21,9 +23,15 @@ export interface VocabularyView {
   verification: string;
   provenance: ProvenanceMap;
   aiModel: string | null;
+  /** Shared library entry (admin-curated) or the learner's own private entry. */
+  ownership: "shared" | "private";
+  /** The viewer may edit, delete, archive, AI-complete and verify the content. */
+  canEdit: boolean;
   isFavorite: boolean;
   personalNotes: string | null;
   queued: boolean;
+  /** The learner asked not to be taught this entry. */
+  hidden: boolean;
   introducedAt: string | null;
   knownAt: string | null;
   createdAt: string;
@@ -33,13 +41,18 @@ export interface VocabularyView {
   collections: string[];
 }
 
-export async function getVocabularyView(id: string): Promise<VocabularyView> {
-  const row = await prisma.vocabulary.findUnique({
-    where: { id },
-    include: { ...documentInclude, collections: { include: { collection: true } } },
+export async function getVocabularyView(actor: Actor, id: string): Promise<VocabularyView> {
+  const row = await prisma.vocabulary.findFirst({
+    where: { AND: [{ id }, readableVocabularyWhere(actor)] },
+    include: {
+      ...documentInclude,
+      collections: { where: { collection: { userId: actor.id } }, include: { collection: true } },
+      progress: { where: { userId: actor.id } },
+    },
   });
   if (!row) throw notFound("Vocabulary");
-  const doc = rowToDocument(row);
+  const progress = row.progress[0] ?? null;
+  const doc = rowToDocument(row, { sourceContext: progress?.sourceContext ?? null });
   const linkWords = [
     ...doc.senses.flatMap((s) => [...s.synonyms.map((x) => x.word), ...s.antonyms.map((x) => x.word)]),
     ...doc.relatedWords,
@@ -50,10 +63,15 @@ export async function getVocabularyView(id: string): Promise<VocabularyView> {
   const keys = [...new Set(linkWords.map(normalizedKey))];
   const linked = keys.length
     ? await prisma.vocabulary.findMany({
-        where: { normalizedKey: { in: keys } },
-        select: { id: true, normalizedKey: true, contentStatus: true },
+        where: { AND: [{ normalizedKey: { in: keys } }, visibleVocabularyWhere(actor)] },
+        select: { id: true, normalizedKey: true, contentStatus: true, ownerId: true },
       })
     : [];
+  const links: VocabularyView["links"] = {};
+  for (const l of linked) {
+    // The learner's own entry wins over a shared one with the same headword.
+    if (l.id !== row.id && (!links[l.normalizedKey] || l.ownerId)) links[l.normalizedKey] = { id: l.id, status: l.contentStatus };
+  }
   return {
     id: row.id,
     doc,
@@ -63,33 +81,37 @@ export async function getVocabularyView(id: string): Promise<VocabularyView> {
     verification: row.verification,
     provenance: (row.fieldProvenance ?? {}) as ProvenanceMap,
     aiModel: row.aiModel,
-    isFavorite: row.isFavorite,
-    personalNotes: row.personalNotes,
-    queued: !!row.queuedAt,
-    introducedAt: row.introducedAt?.toISOString() ?? null,
-    knownAt: row.knownAt?.toISOString() ?? null,
+    ownership: row.ownerScope === SHARED_SCOPE ? "shared" : "private",
+    canEdit: canEditContent(actor, row),
+    isFavorite: progress?.isFavorite ?? false,
+    personalNotes: progress?.personalNotes ?? null,
+    queued: !!progress?.queuedAt,
+    hidden: !!progress?.hiddenAt,
+    introducedAt: progress?.introducedAt?.toISOString() ?? null,
+    knownAt: progress?.knownAt?.toISOString() ?? null,
     createdAt: row.createdAt.toISOString(),
     updatedAt: row.updatedAt.toISOString(),
-    links: Object.fromEntries(linked.filter((l) => l.id !== row.id).map((l) => [l.normalizedKey, { id: l.id, status: l.contentStatus }])),
+    links,
     collections: row.collections.map((c) => c.collection.name),
   };
 }
 
-/** Learning data for the detail page: cards, history, mistakes. */
-export async function getVocabularyLearning(id: string) {
-  const settings = await getSettings();
+/** The learner's own cards, history and mistakes for one entry (detail page). */
+export async function getVocabularyLearning(actor: Actor, id: string) {
+  await findVisibleVocabulary(actor, id, { readable: true });
+  const settings = await getSettings(actor.id);
   const scheduler = createScheduler(settings);
   const now = new Date();
   const [cards, logs, attempts, progress, vocab] = await Promise.all([
     prisma.flashcard.findMany({
-      where: { vocabularyId: id },
+      where: { vocabularyId: id, userId: actor.id },
       include: { sense: { select: { order: true, meaningVi: true } } },
       orderBy: [{ sense: { order: "asc" } }, { kind: "asc" }],
     }),
-    prisma.reviewLog.findMany({ where: { vocabularyId: id }, orderBy: { reviewedAt: "desc" }, take: 100 }),
-    prisma.exerciseAttempt.findMany({ where: { vocabularyId: id }, orderBy: { createdAt: "desc" }, take: 100 }),
-    prisma.vocabularyProgress.findUnique({ where: { vocabularyId: id } }),
-    prisma.vocabulary.findUnique({ where: { id }, select: { introducedAt: true, knownAt: true, createdAt: true } }),
+    prisma.reviewLog.findMany({ where: { vocabularyId: id, userId: actor.id }, orderBy: { reviewedAt: "desc" }, take: 100 }),
+    prisma.exerciseAttempt.findMany({ where: { vocabularyId: id, userId: actor.id }, orderBy: { createdAt: "desc" }, take: 100 }),
+    prisma.vocabularyProgress.findUnique({ where: { userId_vocabularyId: { userId: actor.id, vocabularyId: id } } }),
+    prisma.vocabulary.findUnique({ where: { id }, select: { createdAt: true } }),
   ]);
   const reviews = logs.map((l) => ({
     id: l.id,
@@ -114,8 +136,8 @@ export async function getVocabularyLearning(id: string) {
   }));
   const milestones = {
     createdAt: vocab?.createdAt.toISOString() ?? null,
-    introducedAt: vocab?.introducedAt?.toISOString() ?? null,
-    knownAt: vocab?.knownAt?.toISOString() ?? null,
+    introducedAt: progress?.introducedAt?.toISOString() ?? null,
+    knownAt: progress?.knownAt?.toISOString() ?? null,
     weakSince: progress?.weakSince?.toISOString() ?? null,
     recoveredAt: progress?.recoveredAt?.toISOString() ?? null,
   };
@@ -162,8 +184,11 @@ export interface LibraryRow {
   missingCount: number;
   contentSource: string;
   verification: string;
+  ownership: "shared" | "private";
+  canEdit: boolean;
   isFavorite: boolean;
   queued: boolean;
+  hidden: boolean;
   learningStatus: string;
   isWeak: boolean;
   nextDueAt: string | null;
@@ -176,9 +201,9 @@ export interface LibraryRow {
 }
 
 /** Ids of entries whose overall accuracy lies in [min, max] (entries without accuracy data are excluded). */
-async function vocabularyIdsByOverallAccuracy(min: number, max: number): Promise<string[]> {
+async function vocabularyIdsByOverallAccuracy(userId: string, min: number, max: number): Promise<string[]> {
   const rows = await prisma.vocabularyProgress.findMany({
-    where: { OR: [{ recognitionAccuracy: { not: null } }, { productionAccuracy: { not: null } }] },
+    where: { userId, OR: [{ recognitionAccuracy: { not: null } }, { productionAccuracy: { not: null } }] },
     select: { vocabularyId: true, recognitionAccuracy: true, productionAccuracy: true, recognitionReviews: true, productionReviews: true },
   });
   const eps = 1e-9;
@@ -190,11 +215,14 @@ async function vocabularyIdsByOverallAccuracy(min: number, max: number): Promise
     .map((r) => r.vocabularyId);
 }
 
-export async function buildLibraryWhere(f: VocabularyFilters): Promise<Prisma.VocabularyWhereInput> {
-  const settings = await getSettings();
+/** Library filter for `actor`: only entries they can see; personal conditions use their own progress. */
+export async function buildLibraryWhere(actor: Actor, f: VocabularyFilters): Promise<Prisma.VocabularyWhereInput> {
+  const userId = actor.id;
+  const settings = await getSettings(userId);
   const tz = settings.timezone;
   const now = new Date();
-  const and: Prisma.VocabularyWhereInput[] = [];
+  const mine = (where: Prisma.VocabularyProgressWhereInput = {}): Prisma.VocabularyProgressWhereInput => ({ userId, ...where });
+  const and: Prisma.VocabularyWhereInput[] = [visibleVocabularyWhere(actor)];
   if (!f.includeArchived && !f.contentStatus.includes("ARCHIVED")) and.push({ contentStatus: { not: "ARCHIVED" } });
   if (f.q) {
     and.push({
@@ -203,7 +231,7 @@ export async function buildLibraryWhere(f: VocabularyFilters): Promise<Prisma.Vo
         { lemma: { contains: f.q } },
         { senses: { some: { meaningVi: { contains: f.q } } } },
         { senses: { some: { definitionEn: { contains: f.q } } } },
-        { personalNotes: { contains: f.q } },
+        { progress: { some: mine({ personalNotes: { contains: f.q } }) } },
       ],
     });
   }
@@ -216,16 +244,27 @@ export async function buildLibraryWhere(f: VocabularyFilters): Promise<Prisma.Vo
   if (f.source.length) and.push({ contentSource: { in: f.source } });
   if (f.completeness === "complete") and.push({ completenessScore: 100 });
   if (f.completeness === "incomplete") and.push({ completenessScore: { lt: 100 } });
-  if (f.favorite !== undefined) and.push({ isFavorite: f.favorite });
-  if (f.tag) and.push({ tags: { some: { tag: { name: f.tag.toLowerCase() } } } });
-  if (f.collection) and.push({ collections: { some: { collection: { name: f.collection } } } });
+  // Entries without a progress row of this learner are "not favourite", "NEW", "not weak" and "not due".
+  if (f.favorite === true) and.push({ progress: { some: mine({ isFavorite: true }) } });
+  if (f.favorite === false) and.push({ progress: { none: mine({ isFavorite: true }) } });
+  if (f.tag) and.push({ tags: { some: { tag: { name: f.tag.toLowerCase(), ownerScope: { in: [SHARED_SCOPE, userId] } } } } });
+  if (f.collection) and.push({ collections: { some: { collection: { userId, name: f.collection } } } });
+  if (f.learningStatus.length) {
+    and.push({
+      OR: [
+        { progress: { some: mine({ learningStatus: { in: f.learningStatus } }) } },
+        ...(f.learningStatus.includes("NEW") ? [{ progress: { none: mine() } }] : []),
+      ],
+    });
+  }
+  if (f.weak === true) and.push({ progress: { some: mine({ isWeak: true }) } });
+  if (f.weak === false) and.push({ progress: { none: mine({ isWeak: true }) } });
+  if (f.due === "none") and.push({ progress: { none: mine({ nextDueAt: { not: null } }) } });
 
-  // Progress conditions are combined with AND (never overwrite each other).
+  // Conditions that need a progress row are combined with AND on the same row (never overwrite each other).
   const progress: Prisma.VocabularyProgressWhereInput[] = [];
-  if (f.learningStatus.length) progress.push({ learningStatus: { in: f.learningStatus } });
-  if (f.weak !== undefined) progress.push({ isWeak: f.weak });
   if (f.minAccuracy !== undefined || f.maxAccuracy !== undefined) {
-    const ids = await vocabularyIdsByOverallAccuracy((f.minAccuracy ?? 0) / 100, (f.maxAccuracy ?? 100) / 100);
+    const ids = await vocabularyIdsByOverallAccuracy(userId, (f.minAccuracy ?? 0) / 100, (f.maxAccuracy ?? 100) / 100);
     progress.push({ vocabularyId: { in: ids } });
   }
   if (f.minDifficulty !== undefined || f.maxDifficulty !== undefined)
@@ -237,7 +276,6 @@ export async function buildLibraryWhere(f: VocabularyFilters): Promise<Prisma.Vo
   if (f.due === "overdue") progress.push({ nextDueAt: { lt: startOfLearningDay(now, tz) } });
   if (f.due === "today") progress.push({ nextDueAt: { lt: endOfLearningDay(now, tz) } });
   if (f.due === "week") progress.push({ nextDueAt: { lt: startOfDayKey(addDaysToKey(dayKey(now, tz), 7), tz) } });
-  if (f.due === "none") progress.push({ nextDueAt: null });
   if (f.reviewedFrom || f.reviewedTo)
     progress.push({
       lastReviewedAt: {
@@ -245,7 +283,7 @@ export async function buildLibraryWhere(f: VocabularyFilters): Promise<Prisma.Vo
         ...(f.reviewedTo ? { lt: startOfDayKey(addDaysToKey(f.reviewedTo, 1), tz) } : {}),
       },
     });
-  if (progress.length) and.push({ progress: { is: { AND: progress } } });
+  if (progress.length) and.push({ progress: { some: mine({ AND: progress }) } });
   if (f.createdFrom || f.createdTo)
     and.push({
       createdAt: {
@@ -255,6 +293,16 @@ export async function buildLibraryWhere(f: VocabularyFilters): Promise<Prisma.Vo
     });
   return { AND: and };
 }
+
+/** Sorts on the learner's own progress (sorted in memory: Prisma cannot order by a filtered relation). */
+const PROGRESS_SORTS = {
+  nextDue: "nextDueAt",
+  difficulty: "difficulty",
+  accuracy: "recognitionAccuracy",
+  lastReview: "lastReviewedAt",
+  introduced: "introducedAt",
+} as const;
+type ProgressSortField = (typeof PROGRESS_SORTS)[keyof typeof PROGRESS_SORTS];
 
 function orderBy(f: VocabularyFilters): Prisma.VocabularyOrderByWithRelationInput[] {
   const dir = f.order;
@@ -269,86 +317,125 @@ function orderBy(f: VocabularyFilters): Prisma.VocabularyOrderByWithRelationInpu
       return [{ priority: dir }, { normalizedKey: "asc" }];
     case "completeness":
       return [{ completenessScore: dir }, { normalizedKey: "asc" }];
-    case "nextDue":
-      return [{ progress: { nextDueAt: { sort: dir, nulls: "last" } } }];
-    case "difficulty":
-      return [{ progress: { difficulty: { sort: dir, nulls: "last" } } }];
-    case "accuracy":
-      return [{ progress: { recognitionAccuracy: { sort: dir, nulls: "last" } } }];
-    case "lastReview":
-      return [{ progress: { lastReviewedAt: { sort: dir, nulls: "last" } } }];
-    case "introduced":
-      return [{ introducedAt: { sort: dir, nulls: "last" } }, { normalizedKey: "asc" }];
     default:
       return [{ updatedAt: dir }];
   }
 }
 
-export async function listVocabulary(f: VocabularyFilters) {
-  const where = await buildLibraryWhere(f);
+/** One page of ids ordered by a progress field of `userId` (nulls last, then by headword). */
+async function idsByProgressField(userId: string, where: Prisma.VocabularyWhereInput, field: ProgressSortField, f: VocabularyFilters) {
+  const rows = await prisma.vocabulary.findMany({
+    where,
+    select: {
+      id: true,
+      normalizedKey: true,
+      progress: {
+        where: { userId },
+        select: { nextDueAt: true, difficulty: true, recognitionAccuracy: true, lastReviewedAt: true, introducedAt: true },
+      },
+    },
+  });
+  const value = (r: (typeof rows)[number]) => {
+    const v = r.progress[0]?.[field] ?? null;
+    return v instanceof Date ? v.getTime() : v;
+  };
+  const sign = f.order === "asc" ? 1 : -1;
+  rows.sort((a, b) => {
+    const va = value(a);
+    const vb = value(b);
+    if (va !== vb) {
+      if (va === null) return 1;
+      if (vb === null) return -1;
+      return (va - vb) * sign;
+    }
+    return a.normalizedKey.localeCompare(b.normalizedKey);
+  });
+  return rows.slice((f.page - 1) * f.pageSize, f.page * f.pageSize).map((r) => r.id);
+}
+
+const listInclude = (userId: string) =>
+  ({
+    topic: true,
+    progress: { where: { userId } },
+    pronunciations: true,
+    senses: { orderBy: { order: "asc" }, take: 1, select: { partOfSpeech: true, meaningVi: true } },
+  }) satisfies Prisma.VocabularyInclude;
+
+export async function listVocabulary(actor: Actor, f: VocabularyFilters) {
+  const where = await buildLibraryWhere(actor, f);
+  const progressField = PROGRESS_SORTS[f.sort as keyof typeof PROGRESS_SORTS] as ProgressSortField | undefined;
+  const include = listInclude(actor.id);
   const [total, rows] = await Promise.all([
     prisma.vocabulary.count({ where }),
-    prisma.vocabulary.findMany({
-      where,
-      orderBy: orderBy(f),
-      skip: (f.page - 1) * f.pageSize,
-      take: f.pageSize,
-      include: {
-        topic: true,
-        progress: true,
-        pronunciations: true,
-        senses: { orderBy: { order: "asc" }, take: 1, select: { partOfSpeech: true, meaningVi: true } },
-      },
-    }),
+    progressField
+      ? idsByProgressField(actor.id, where, progressField, f).then(async (ids) => {
+          const found = await prisma.vocabulary.findMany({ where: { id: { in: ids } }, include });
+          const byId = new Map(found.map((r) => [r.id, r]));
+          return ids.map((id) => byId.get(id)).filter((r) => r !== undefined);
+        })
+      : prisma.vocabulary.findMany({ where, orderBy: orderBy(f), skip: (f.page - 1) * f.pageSize, take: f.pageSize, include }),
   ]);
-  const settings = await getSettings();
-  const items: LibraryRow[] = rows.map((r) => ({
-    id: r.id,
-    headword: r.headword,
-    type: r.type,
-    cefr: r.cefr,
-    cefrEstimated: r.cefrEstimated,
-    category: r.categoryKey,
-    topic: r.topic?.name ?? null,
-    partOfSpeech: r.senses[0]?.partOfSpeech ?? null,
-    meaningVi: r.senses[0]?.meaningVi ?? null,
-    ipa: r.pronunciations.find((p) => p.accent === settings.preferredAccent)?.ipa ?? r.pronunciations[0]?.ipa ?? null,
-    contentStatus: r.contentStatus,
-    completenessScore: r.completenessScore,
-    missingCount: Array.isArray(r.missingFields) ? r.missingFields.length : 0,
-    contentSource: r.contentSource,
-    verification: r.verification,
-    isFavorite: r.isFavorite,
-    queued: !!r.queuedAt,
-    learningStatus: r.progress?.learningStatus ?? "NEW",
-    isWeak: r.progress?.isWeak ?? false,
-    nextDueAt: r.progress?.nextDueAt?.toISOString() ?? null,
-    recognitionAccuracy: r.progress?.recognitionAccuracy ?? null,
-    productionAccuracy: r.progress?.productionAccuracy ?? null,
-    difficulty: r.progress?.difficulty ?? null,
-    lastReviewedAt: r.progress?.lastReviewedAt?.toISOString() ?? null,
-    createdAt: r.createdAt.toISOString(),
-    updatedAt: r.updatedAt.toISOString(),
-  }));
+  const settings = await getSettings(actor.id);
+  const items: LibraryRow[] = rows.map((r) => {
+    const p = r.progress[0] ?? null;
+    return {
+      id: r.id,
+      headword: r.headword,
+      type: r.type,
+      cefr: r.cefr,
+      cefrEstimated: r.cefrEstimated,
+      category: r.categoryKey,
+      topic: r.topic?.name ?? null,
+      partOfSpeech: r.senses[0]?.partOfSpeech ?? null,
+      meaningVi: r.senses[0]?.meaningVi ?? null,
+      ipa: r.pronunciations.find((x) => x.accent === settings.preferredAccent)?.ipa ?? r.pronunciations[0]?.ipa ?? null,
+      contentStatus: r.contentStatus,
+      completenessScore: r.completenessScore,
+      missingCount: Array.isArray(r.missingFields) ? r.missingFields.length : 0,
+      contentSource: r.contentSource,
+      verification: r.verification,
+      ownership: r.ownerScope === SHARED_SCOPE ? "shared" : "private",
+      canEdit: canEditContent(actor, r),
+      isFavorite: p?.isFavorite ?? false,
+      queued: !!p?.queuedAt,
+      hidden: !!p?.hiddenAt,
+      learningStatus: p?.learningStatus ?? "NEW",
+      isWeak: p?.isWeak ?? false,
+      nextDueAt: p?.nextDueAt?.toISOString() ?? null,
+      recognitionAccuracy: p?.recognitionAccuracy ?? null,
+      productionAccuracy: p?.productionAccuracy ?? null,
+      difficulty: p?.difficulty ?? null,
+      lastReviewedAt: p?.lastReviewedAt?.toISOString() ?? null,
+      createdAt: r.createdAt.toISOString(),
+      updatedAt: r.updatedAt.toISOString(),
+    };
+  });
   return { items, total, page: f.page, pageSize: f.pageSize, pages: Math.max(1, Math.ceil(total / f.pageSize)) };
 }
 
-export async function libraryFacets() {
+/** Filter options for `actor`: global topics, shared + own tags, own collections, counts of visible entries. */
+export async function libraryFacets(actor: Actor) {
   const [topics, tags, collections, counts] = await Promise.all([
     prisma.topic.findMany({ orderBy: { name: "asc" }, select: { name: true, categoryKey: true } }),
-    prisma.tag.findMany({ orderBy: { name: "asc" }, select: { name: true } }),
+    prisma.tag.findMany({ where: { ownerScope: { in: [SHARED_SCOPE, actor.id] } }, orderBy: { name: "asc" }, select: { name: true } }),
     prisma.collection.findMany({
+      where: { userId: actor.id },
       orderBy: { name: "asc" },
       select: { id: true, name: true, description: true, _count: { select: { items: true } } },
     }),
-    prisma.vocabulary.groupBy({ by: ["contentStatus"], _count: true }),
+    prisma.vocabulary.groupBy({ by: ["contentStatus"], where: visibleVocabularyWhere(actor), _count: true }),
   ]);
   return {
     topics,
-    tags: tags.map((t) => t.name),
+    tags: [...new Set(tags.map((t) => t.name))],
     collections: collections.map((c) => ({ id: c.id, name: c.name, description: c.description, count: c._count.items })),
     statusCounts: Object.fromEntries(counts.map((c) => [c.contentStatus, c._count])),
   };
+}
+
+/** Topic names (global, admin-managed) for editor suggestions. */
+export async function topicNames(): Promise<string[]> {
+  return (await prisma.topic.findMany({ orderBy: { name: "asc" }, select: { name: true } })).map((t) => t.name);
 }
 
 export const cefrRank = (cefr: string | null) => {

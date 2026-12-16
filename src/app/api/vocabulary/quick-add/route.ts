@@ -16,20 +16,21 @@ const schema = z.object({
 
 /**
  * Add a synonym / collocation / related word to the library (and optionally to
- * the learning queue). With AI, a complete entry is generated; otherwise a
- * draft is created and completeness checks list what is missing.
+ * the learning queue). A word the user can already see (their own, or a visible
+ * shared entry) is not duplicated: it is only queued for them. With AI, a
+ * complete entry is generated; otherwise a draft is created and completeness
+ * checks list what is missing. New entries are private for users, shared for admins.
  */
-export const POST = route(async (req) => {
+export const POST = route(async (req, _params, user) => {
   const body = await readJson(req, schema);
-  const existing = await findVocabularyByHeadword(body.headword);
+  const existing = await findVocabularyByHeadword(user, body.headword);
   if (existing) {
-    if (body.queue) await setQueued(existing.id, true);
+    if (body.queue) await setQueued(user.id, existing.id, true);
     return { id: existing.id, status: existing.contentStatus, existed: true };
   }
   if (body.useAi) {
     const gen = await generateVocabulary(body.headword, { context: body.example ?? null });
-    const saved = await saveVocabulary({
-      doc: gen.doc,
+    const saved = await saveVocabulary(user, gen.doc, {
       source: "AI",
       aiModel: gen.model,
       promptVersion: PROMPT_VERSIONS.vocabularyGenerate,
@@ -52,6 +53,6 @@ export const POST = route(async (req) => {
         ]
       : [],
   });
-  const saved = await saveVocabulary({ doc, source: "MANUAL", queue: body.queue });
+  const saved = await saveVocabulary(user, doc, { source: "MANUAL", queue: body.queue });
   return { id: saved.id, status: saved.status, existed: false };
 });

@@ -6,6 +6,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Download,
+  EyeOff,
   FolderMinus,
   FolderOpen,
   Heart,
@@ -405,11 +406,14 @@ function BulkBar({
   onDone,
   facets,
   activeCollection,
+  canEditContent,
 }: {
   ids: string[];
   onDone: () => void;
   facets: Facets;
   activeCollection: Facets["collections"][number] | null;
+  /** Every selected entry is editable by the viewer (shared entries are admin-only). */
+  canEditContent: boolean;
 }) {
   const prefs = usePreferences();
   const router = useRouter();
@@ -473,45 +477,49 @@ function BulkBar({
       <Button size="sm" variant="outline" disabled={!!busy} onClick={() => run("Favorited", { action: "update", favorite: true })}>
         <Star /> Favorite
       </Button>
-      <BulkSelect
-        label="Set CEFR"
-        disabled={!!busy}
-        options={[...CEFR_LEVELS.map((l) => ({ value: l, label: `CEFR ${l}` })), { value: "__none", label: "Clear CEFR" }]}
-        onPick={(v) => run(v === "__none" ? "CEFR cleared" : `CEFR set to ${v}`, { action: "update", cefr: v === "__none" ? null : v })}
-      />
-      <BulkSelect
-        label="Set category"
-        disabled={!!busy}
-        options={[
-          ...ROADMAP_CATEGORIES.map((c) => ({ value: c, label: ROADMAP_CATEGORY_DEFAULTS[c].name })),
-          { value: "__none", label: "No category" },
-        ]}
-        onPick={(v) =>
-          run(
-            v === "__none"
-              ? "Category cleared"
-              : `Category set to ${ROADMAP_CATEGORY_DEFAULTS[v as (typeof ROADMAP_CATEGORIES)[number]].name}`,
-            {
-              action: "update",
-              category: v === "__none" ? null : v,
-            },
-          )
-        }
-      />
-      <BulkSelect
-        label="Set priority"
-        disabled={!!busy}
-        options={[5, 4, 3, 2, 1].map((n) => ({
-          value: String(n),
-          label: `Priority ${n}${n === 5 ? " (essential)" : n === 1 ? " (low)" : ""}`,
-        }))}
-        onPick={(v) => run(`Priority set to ${v}`, { action: "update", priority: Number(v) })}
-      />
+      {canEditContent && (
+        <>
+          <BulkSelect
+            label="Set CEFR"
+            disabled={!!busy}
+            options={[...CEFR_LEVELS.map((l) => ({ value: l, label: `CEFR ${l}` })), { value: "__none", label: "Clear CEFR" }]}
+            onPick={(v) => run(v === "__none" ? "CEFR cleared" : `CEFR set to ${v}`, { action: "update", cefr: v === "__none" ? null : v })}
+          />
+          <BulkSelect
+            label="Set category"
+            disabled={!!busy}
+            options={[
+              ...ROADMAP_CATEGORIES.map((c) => ({ value: c, label: ROADMAP_CATEGORY_DEFAULTS[c].name })),
+              { value: "__none", label: "No category" },
+            ]}
+            onPick={(v) =>
+              run(
+                v === "__none"
+                  ? "Category cleared"
+                  : `Category set to ${ROADMAP_CATEGORY_DEFAULTS[v as (typeof ROADMAP_CATEGORIES)[number]].name}`,
+                {
+                  action: "update",
+                  category: v === "__none" ? null : v,
+                },
+              )
+            }
+          />
+          <BulkSelect
+            label="Set priority"
+            disabled={!!busy}
+            options={[5, 4, 3, 2, 1].map((n) => ({
+              value: String(n),
+              label: `Priority ${n}${n === 5 ? " (essential)" : n === 1 ? " (low)" : ""}`,
+            }))}
+            onPick={(v) => run(`Priority set to ${v}`, { action: "update", priority: Number(v) })}
+          />
+        </>
+      )}
       <div className="flex items-center gap-1">
         <Input
           value={tag}
           onChange={(e) => setTag(e.target.value)}
-          placeholder="tag or collection"
+          placeholder={canEditContent ? "tag or collection" : "collection"}
           className="h-7 w-36 text-[13px]"
           list="bulk-collections"
         />
@@ -520,14 +528,16 @@ function BulkBar({
             <option key={c.name} value={c.name} />
           ))}
         </datalist>
-        <Button
-          size="sm"
-          variant="outline"
-          disabled={!tag.trim() || !!busy}
-          onClick={() => run(`Tagged "${tag}"`, { action: "update", addTags: [tag.trim()] })}
-        >
-          <Tag /> Tag
-        </Button>
+        {canEditContent && (
+          <Button
+            size="sm"
+            variant="outline"
+            disabled={!tag.trim() || !!busy}
+            onClick={() => run(`Tagged "${tag}"`, { action: "update", addTags: [tag.trim()] })}
+          >
+            <Tag /> Tag
+          </Button>
+        )}
         <Button
           size="sm"
           variant="outline"
@@ -559,20 +569,24 @@ function BulkBar({
           <Download /> Export
         </a>
       </Button>
-      {prefs.aiEnabled && (
-        <Button size="sm" variant="outline" disabled={!!busy || !!enrich} onClick={bulkEnrich}>
-          {enrich ? <Loader2 className="animate-spin" /> : <Sparkles />} {enrich ? `AI ${enrich.done}/${enrich.total}` : "AI complete"}
-        </Button>
+      {canEditContent && (
+        <>
+          {prefs.aiEnabled && (
+            <Button size="sm" variant="outline" disabled={!!busy || !!enrich} onClick={bulkEnrich}>
+              {enrich ? <Loader2 className="animate-spin" /> : <Sparkles />} {enrich ? `AI ${enrich.done}/${enrich.total}` : "AI complete"}
+            </Button>
+          )}
+          <Button size="sm" variant="outline" disabled={!!busy} onClick={() => run("Archived", { action: "archive" })}>
+            <Archive /> Archive
+          </Button>
+          <Button size="sm" variant="outline" disabled={!!busy} onClick={() => run("Restored", { action: "restore" })}>
+            <ArchiveRestore /> Restore
+          </Button>
+          <Button size="sm" variant="destructive" disabled={!!busy} onClick={() => setConfirmDelete(true)}>
+            <Trash2 /> Delete
+          </Button>
+        </>
       )}
-      <Button size="sm" variant="outline" disabled={!!busy} onClick={() => run("Archived", { action: "archive" })}>
-        <Archive /> Archive
-      </Button>
-      <Button size="sm" variant="outline" disabled={!!busy} onClick={() => run("Restored", { action: "restore" })}>
-        <ArchiveRestore /> Restore
-      </Button>
-      <Button size="sm" variant="destructive" disabled={!!busy} onClick={() => setConfirmDelete(true)}>
-        <Trash2 /> Delete
-      </Button>
       <AlertDialog open={confirmDelete} onOpenChange={setConfirmDelete}>
         <AlertDialogContent>
           <AlertDialogHeader>
@@ -737,6 +751,11 @@ export function LibraryView({ list, facets, view }: { list: ListData; facets: Fa
       return n;
     });
   const ids = useMemo(() => [...selected], [selected]);
+  // Entries selected on another page are unknown here: content actions then stay hidden.
+  const canEditSelection = useMemo(() => {
+    const editable = new Set(list.items.filter((i) => i.canEdit).map((i) => i.id));
+    return ids.every((id) => editable.has(id));
+  }, [ids, list.items]);
   const activeCollection = facets.collections.find((c) => c.name === q.params.get("collection")) ?? null;
 
   return (
@@ -811,7 +830,15 @@ export function LibraryView({ list, facets, view }: { list: ListData; facets: Fa
           </Button>
         </div>
       )}
-      {ids.length > 0 && <BulkBar ids={ids} facets={facets} activeCollection={activeCollection} onDone={() => setSelected(new Set())} />}
+      {ids.length > 0 && (
+        <BulkBar
+          ids={ids}
+          facets={facets}
+          activeCollection={activeCollection}
+          canEditContent={canEditSelection}
+          onDone={() => setSelected(new Set())}
+        />
+      )}
 
       <div className={cn("transition-opacity", q.pending && "opacity-60")}>
         {list.items.length === 0 ? (
@@ -856,6 +883,10 @@ export function LibraryView({ list, facets, view }: { list: ListData; facets: Fa
                           <span className="headword group-hover:text-primary text-[17px] font-medium">{r.headword}</span>
                           {r.isFavorite && <Heart className="fill-status-weak text-status-weak size-3.5" aria-label="Favorite" />}
                           <CefrBadge cefr={r.cefr} estimated={r.cefrEstimated} />
+                          {r.ownership === "private" && (
+                            <span className="text-muted-foreground rounded-md border px-1.5 text-[11px] leading-5">Private</span>
+                          )}
+                          {r.hidden && <EyeOff className="text-muted-foreground size-3.5" aria-label="Hidden from your learning" />}
                         </span>
                         <span className="text-muted-foreground mt-0.5 block text-[12px]">
                           {r.partOfSpeech ? posLabel(r.partOfSpeech).en : VOCAB_TYPE_LABELS[r.type as keyof typeof VOCAB_TYPE_LABELS]?.en}

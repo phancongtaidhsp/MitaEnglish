@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { PageContainer, PageHeader } from "@/components/common/page";
 import { LibraryView } from "@/components/library/library-view";
+import { requirePageUser } from "@/server/auth/current-user";
 import { libraryFacets, listVocabulary } from "@/server/vocabulary/queries";
 import { parseFilters } from "@/lib/vocabulary/filters";
 
@@ -10,14 +11,19 @@ export const dynamic = "force-dynamic";
 export const metadata = { title: "Vocabulary Library" };
 
 export default async function LibraryPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+  const user = await requirePageUser();
   const params = await searchParams;
   const filters = parseFilters(params);
-  const [list, facets] = await Promise.all([listVocabulary(filters), libraryFacets()]);
+  const [list, facets] = await Promise.all([listVocabulary(user, filters), libraryFacets(user)]);
   return (
     <PageContainer size="wide">
       <PageHeader
         title="Vocabulary Library"
-        description="Every entry with its learning status, content completeness and source."
+        description={
+          user.role === "ADMIN"
+            ? "The shared library and your private entries, with learning status, content completeness and source."
+            : "Shared library words and your own entries, with your learning status and content completeness."
+        }
         actions={
           <>
             <Button asChild variant="outline">

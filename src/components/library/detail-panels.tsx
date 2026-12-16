@@ -5,6 +5,8 @@ import {
   ArchiveRestore,
   BadgeCheck,
   CircleDashed,
+  Eye,
+  EyeOff,
   GraduationCap,
   Heart,
   ListPlus,
@@ -119,12 +121,14 @@ export function DetailActions({ view }: { view: VocabularyView }) {
           </Button>
         </DropdownMenuTrigger>
         <DropdownMenuContent align="end" className="w-56">
-          <DropdownMenuItem asChild>
-            <Link href={`/library/${view.id}/edit`}>
-              <Pencil /> Edit entry
-            </Link>
-          </DropdownMenuItem>
-          {prefs.aiEnabled && (
+          {view.canEdit && (
+            <DropdownMenuItem asChild>
+              <Link href={`/library/${view.id}/edit`}>
+                <Pencil /> Edit entry
+              </Link>
+            </DropdownMenuItem>
+          )}
+          {view.canEdit && prefs.aiEnabled && (
             <DropdownMenuItem onSelect={() => setEnrichOpen(true)}>
               <Sparkles /> Complete / regenerate with AI
             </DropdownMenuItem>
@@ -139,19 +143,38 @@ export function DetailActions({ view }: { view: VocabularyView }) {
               </DropdownMenuItem>
             </>
           )}
-          <DropdownMenuSeparator />
-          {view.contentStatus === "ARCHIVED" ? (
-            <DropdownMenuItem onSelect={() => run({ action: "restore" }, "Restored")}>
-              <ArchiveRestore /> Restore
-            </DropdownMenuItem>
-          ) : (
-            <DropdownMenuItem onSelect={() => run({ action: "archive" }, "Archived")}>
-              <Archive /> Archive
-            </DropdownMenuItem>
-          )}
-          <DropdownMenuItem variant="destructive" onSelect={() => setConfirmDelete(true)}>
-            <Trash2 /> Delete permanently
+          <DropdownMenuItem
+            onSelect={() =>
+              run({ action: "hide", value: !view.hidden }, view.hidden ? "You will be taught this word again" : "Hidden from your learning")
+            }
+          >
+            {view.hidden ? (
+              <>
+                <Eye /> Show in my learning again
+              </>
+            ) : (
+              <>
+                <EyeOff /> Hide from my learning
+              </>
+            )}
           </DropdownMenuItem>
+          {view.canEdit && (
+            <>
+              <DropdownMenuSeparator />
+              {view.contentStatus === "ARCHIVED" ? (
+                <DropdownMenuItem onSelect={() => run({ action: "restore" }, "Restored")}>
+                  <ArchiveRestore /> Restore
+                </DropdownMenuItem>
+              ) : (
+                <DropdownMenuItem onSelect={() => run({ action: "archive" }, "Archived")}>
+                  <Archive /> Archive
+                </DropdownMenuItem>
+              )}
+              <DropdownMenuItem variant="destructive" onSelect={() => setConfirmDelete(true)}>
+                <Trash2 /> Delete permanently
+              </DropdownMenuItem>
+            </>
+          )}
         </DropdownMenuContent>
       </DropdownMenu>
       <AlertDialog open={confirmDelete} onOpenChange={setConfirmDelete}>
@@ -345,16 +368,22 @@ export function EntryStatusPanel({ view }: { view: VocabularyView }) {
             </li>
           ))}
           {c.errors.length > 8 && <li className="text-muted-foreground">+{c.errors.length - 8} more</li>}
-          <li>
-            <Link href={`/library/${view.id}/edit`} className="text-primary text-[13px] font-medium hover:underline">
-              Complete missing information →
-            </Link>
-          </li>
+          {view.canEdit && (
+            <li>
+              <Link href={`/library/${view.id}/edit`} className="text-primary text-[13px] font-medium hover:underline">
+                Complete missing information →
+              </Link>
+            </li>
+          )}
         </ul>
       ) : (
         <p className="text-muted-foreground mt-2 text-[12.5px]">All mandatory information is present.</p>
       )}
       <dl className="mt-4 space-y-2 border-t pt-3 text-[13px]">
+        <div className="flex justify-between gap-2">
+          <dt className="text-muted-foreground">Library</dt>
+          <dd>{view.ownership === "shared" ? "Shared library" : "Private (only you)"}</dd>
+        </div>
         <div className="flex justify-between gap-2">
           <dt className="text-muted-foreground">Source</dt>
           <dd>
@@ -369,7 +398,7 @@ export function EntryStatusPanel({ view }: { view: VocabularyView }) {
           </dd>
         </div>
         <div className="flex justify-between gap-2">
-          <dt className="text-muted-foreground">Edited by you</dt>
+          <dt className="text-muted-foreground">{view.canEdit ? "Edited by you" : "Edited by hand"}</dt>
           <dd className="text-right">
             {CONTENT_SECTIONS.filter((s) => view.provenance[s]?.manual)
               .map((s) => SECTION_LABELS[s])
@@ -390,26 +419,28 @@ export function EntryStatusPanel({ view }: { view: VocabularyView }) {
           <ShieldCheck className="size-3.5" /> Linguistic verification
         </div>
         <p className="text-muted-foreground mt-0.5 text-[12.5px]">{VERIFICATION_LABELS[verification]}</p>
-        <Button
-          size="xs"
-          variant="outline"
-          className="mt-2"
-          onClick={async () => {
-            const next = verification === "HUMAN_VERIFIED" ? "UNREVIEWED" : "HUMAN_VERIFIED";
-            if (
-              await action(
-                view.id,
-                { action: "verify", value: next },
-                next === "HUMAN_VERIFIED" ? "Marked as verified by you" : "Verification removed",
-              )
-            ) {
-              setVerification(next);
-              router.refresh();
-            }
-          }}
-        >
-          {verification === "HUMAN_VERIFIED" ? "Remove verification" : "I checked this entry"}
-        </Button>
+        {view.canEdit && (
+          <Button
+            size="xs"
+            variant="outline"
+            className="mt-2"
+            onClick={async () => {
+              const next = verification === "HUMAN_VERIFIED" ? "UNREVIEWED" : "HUMAN_VERIFIED";
+              if (
+                await action(
+                  view.id,
+                  { action: "verify", value: next },
+                  next === "HUMAN_VERIFIED" ? "Marked as verified by you" : "Verification removed",
+                )
+              ) {
+                setVerification(next);
+                router.refresh();
+              }
+            }}
+          >
+            {verification === "HUMAN_VERIFIED" ? "Remove verification" : "I checked this entry"}
+          </Button>
+        )}
       </div>
     </section>
   );

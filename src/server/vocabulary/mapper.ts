@@ -24,8 +24,11 @@ export type VocabularyWithDocument = Prisma.VocabularyGetPayload<{ include: type
 
 const asStrings = (value: unknown): string[] => (Array.isArray(value) ? value.filter((v): v is string => typeof v === "string") : []);
 
-/** Rebuild the canonical document from normalized rows. */
-export function rowToDocument(v: VocabularyWithDocument): VocabularyDocument {
+/**
+ * Rebuild the canonical document from normalized rows. `sourceContext` is per learner
+ * (VocabularyProgress), so callers pass the reader's own value; without it the field is null.
+ */
+export function rowToDocument(v: VocabularyWithDocument, personal: { sourceContext: string | null } | null = null): VocabularyDocument {
   const notes = (kind: string) => v.usageNotes.filter((n) => n.kind === kind);
   return parseVocabularyDocument({
     headword: v.headword,
@@ -88,8 +91,7 @@ export function rowToDocument(v: VocabularyWithDocument): VocabularyDocument {
     usageNotes: notes("USAGE_NOTE").map((n) => n.label),
     relatedWords: notes("RELATED_WORD").map((n) => n.label),
     tags: v.tags.map((t) => t.tag.name),
-    // Source context is per learner (VocabularyProgress) since the multi-user migration.
-    sourceContext: null,
+    sourceContext: personal?.sourceContext ?? null,
   });
 }
 

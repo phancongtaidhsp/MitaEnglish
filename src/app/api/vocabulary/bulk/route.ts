@@ -1,6 +1,12 @@
 import { z } from "zod";
 import { readJson, route } from "@/server/http";
-import { archiveVocabulary, bulkUpdateVocabulary, deleteVocabulary, restoreVocabulary } from "@/server/vocabulary/repository";
+import {
+  archiveVocabulary,
+  assertVocabularyDeletable,
+  bulkUpdateVocabulary,
+  deleteVocabulary,
+  restoreVocabulary,
+} from "@/server/vocabulary/repository";
 import { writeSafetyBackup } from "@/server/backup/service";
 import { CEFR_LEVELS, ROADMAP_CATEGORIES } from "@/lib/vocabulary/constants";
 
@@ -21,19 +27,23 @@ const bulkSchema = z.discriminatedUnion("action", [
   }),
 ]);
 
-export const POST = route(async (req) => {
+export const POST = route(async (req, _params, user) => {
   const body = await readJson(req, bulkSchema);
   switch (body.action) {
     case "archive":
-      return archiveVocabulary(body.ids);
+      return archiveVocabulary(user, body.ids);
     case "restore":
-      return restoreVocabulary(body.ids);
+      return restoreVocabulary(user, body.ids);
     case "delete": {
+      // Refuse (403/404/409) before writing a backup for a delete that cannot happen.
+      await assertVocabularyDeletable(user, body.ids);
       const safetyBackup = await writeSafetyBackup("before-delete");
-      const result = await deleteVocabulary(body.ids);
+      const result = await deleteVocabulary(user, body.ids);
       return { ...result, safetyBackup };
     }
-    case "update":
-      return bulkUpdateVocabulary(body);
+    case "update": {
+      const { action: _action, ...input } = body;
+      return bulkUpdateVocabulary(user, input);
+    }
   }
 });
