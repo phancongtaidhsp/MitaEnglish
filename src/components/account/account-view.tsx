@@ -31,6 +31,8 @@ export interface AccountInfo {
   role: "USER" | "ADMIN";
   hasPassword: boolean;
   googleLinked: boolean;
+  /** Google sign-in is configured on this server. */
+  googleEnabled: boolean;
   createdAt: string;
   /** The account has been granted AI access (admins always have it). */
   aiAllowed: boolean;
@@ -270,7 +272,13 @@ export function AccountView({ account, sessions }: { account: AccountInfo; sessi
           <dt className="text-muted-foreground">Email and password</dt>
           <dd>{account.hasPassword ? "Password set" : "No password yet"}</dd>
           <dt className="text-muted-foreground">Google</dt>
-          <dd>{account.googleLinked ? `Linked (${account.email})` : "Not linked. Sign in with Google using this email to link it."}</dd>
+          <dd>
+            {account.googleLinked
+              ? `Linked (${account.email})`
+              : account.googleEnabled
+                ? "Not linked. Sign in with Google using this email to link it."
+                : "Not linked"}
+          </dd>
         </dl>
         <div className="border-t pt-4">
           <h3 className="mb-3 text-[14px] font-medium">{account.hasPassword ? "Change password" : "Set a password"}</h3>

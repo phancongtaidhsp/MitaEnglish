@@ -1,14 +1,19 @@
+import type { Metadata } from "next";
 import { PageContainer, PageHeader } from "@/components/common/page";
 import { SystemSettingsForm } from "@/components/admin/system-settings-form";
 import { UsersTable } from "@/components/admin/users-table";
 import { getAiConfig } from "@/server/ai/config";
 import { spentUsd } from "@/server/ai/runtime";
 import { ADMIN_PAGE_SIZE, listUsers } from "@/server/auth/admin";
-import { requirePageAdmin } from "@/server/auth/current-user";
+import { getCurrentUser, requirePageAdmin } from "@/server/auth/current-user";
 import { getSystemSettings } from "@/server/settings/system";
 
 export const dynamic = "force-dynamic";
-export const metadata = { title: "Admin" };
+/** Non-admins get the 404 page; the title must not reveal the page either. */
+export async function generateMetadata(): Promise<Metadata> {
+  const user = await getCurrentUser();
+  return { title: user?.role === "ADMIN" ? "Admin" : "Page not found" };
+}
 
 export default async function AdminPage() {
   const admin = await requirePageAdmin();

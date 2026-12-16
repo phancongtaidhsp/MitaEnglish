@@ -2,6 +2,7 @@ import { PageContainer, PageHeader } from "@/components/common/page";
 import { AccountView } from "@/components/account/account-view";
 import { getAiConfig } from "@/server/ai/config";
 import { canUseAi, requirePageUser } from "@/server/auth/current-user";
+import { googleConfigured } from "@/server/auth/google";
 import { listUserSessions } from "@/server/auth/session";
 import { prisma } from "@/server/db";
 
@@ -29,6 +30,7 @@ export default async function AccountPage() {
           role: user.role,
           hasPassword: user.hasPassword,
           googleLinked: row.oauthAccounts.length > 0,
+          googleEnabled: googleConfigured(),
           createdAt: row.createdAt.toISOString(),
           aiAllowed: canUseAi(user),
           aiEnabled: ai.enabled,
