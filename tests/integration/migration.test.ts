@@ -49,6 +49,8 @@ INSERT INTO "UserProfile" ("id", "technicalInterests", "personalInterests", "pre
 INSERT INTO "Setting" ("key", "value", "updatedAt") VALUES ('app', '{"dailyNewWords":10}', ${T});
 INSERT INTO "Setting" ("key", "value", "updatedAt") VALUES ('progress.refreshedDay', '"2026-12-01"', ${T});
 INSERT INTO "RoadmapCategory" ("key", "name", "description", "target", "sortOrder") VALUES ('workplace', 'Workplace', 'd', 100, 1);
+INSERT INTO "RoadmapCategory" ("key", "name", "description", "target", "priority", "sortOrder", "enabled")
+  VALUES ('ielts', 'IELTS', 'd', 40, 5, 2, false);
 INSERT INTO "Achievement" ("key", "name", "description", "icon", "sortOrder") VALUES ('first-review', 'First', 'd', 'star', 1);
 
 INSERT INTO "Vocabulary" ("id", "headword", "normalizedKey", "lemma", "contentStatus", "completenessScore", "missingFields",
@@ -201,6 +203,15 @@ describe("multi-user migration on an existing single-user database", () => {
     expect(await db.userProfile.findUnique({ where: { userId: "legacy-owner" } })).toMatchObject({ displayName: "Learner" });
     const fkProblems = await db.$queryRawUnsafe<unknown[]>(`PRAGMA foreign_key_check`);
     expect(fkProblems).toEqual([]);
+  });
+
+  it("moves the owner's roadmap preferences into UserCategoryPref and keeps the catalog", async () => {
+    const prefs = await db.userCategoryPref.findMany({ where: { userId: "legacy-owner" }, orderBy: { categoryKey: "asc" } });
+    expect(prefs.map(({ categoryKey, enabled, priority, target }) => ({ categoryKey, enabled, priority, target }))).toEqual([
+      { categoryKey: "ielts", enabled: false, priority: 5, target: 40 },
+      { categoryKey: "workplace", enabled: true, priority: 3, target: 100 },
+    ]);
+    expect(await db.roadmapCategory.findUnique({ where: { key: "ielts" } })).toMatchObject({ enabled: false, priority: 5, target: 40 });
   });
 
   it("moves per-learner vocabulary fields into VocabularyProgress", async () => {

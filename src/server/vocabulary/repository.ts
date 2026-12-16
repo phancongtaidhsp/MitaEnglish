@@ -20,6 +20,7 @@ export interface SaveVocabularyInput {
   /** Replace provenance entirely (seed/import); otherwise changed sections are recorded. */
   provenance?: ProvenanceMap;
   verification?: VerificationStatus;
+  /** Currently ignored: queuedAt moved to per-user VocabularyProgress; per-user handling is restored in Task 6. */
   queue?: boolean;
 }
 
@@ -173,6 +174,7 @@ export async function saveVocabularyTx(tx: Tx, input: SaveVocabularyInput): Prom
     registerNote: doc.registerNote,
     ukUsNote: doc.ukUsNote,
     mnemonic: doc.mnemonic,
+    // doc.sourceContext is not stored here any more (it is per user now); per-user handling is restored in Task 6.
     contentStatus: status,
     keepAsDraft,
     completenessScore: report.score,

@@ -6,6 +6,7 @@
 --     are copied into legacy-owner's VocabularyProgress rows; VocabularyProgress is therefore rebuilt
 --     before Vocabulary, and entries with such data but no progress row get one;
 --   * the old single-row UserProfile (id = 1) becomes legacy-owner's profile;
+--   * the roadmap enabled/priority/target values are copied into legacy-owner's UserCategoryPref rows;
 --   * the seven integrity triggers of 20261216024947_integrity_checks are re-created at the end, because
 --     rebuilding Vocabulary, Flashcard and ReviewLog drops them.
 
@@ -68,6 +69,9 @@ CREATE TABLE "UserCategoryPref" (
     CONSTRAINT "UserCategoryPref_userId_fkey" FOREIGN KEY ("userId") REFERENCES "User" ("id") ON DELETE CASCADE ON UPDATE CASCADE,
     CONSTRAINT "UserCategoryPref_categoryKey_fkey" FOREIGN KEY ("categoryKey") REFERENCES "RoadmapCategory" ("key") ON DELETE CASCADE ON UPDATE CASCADE
 );
+
+-- The owner's roadmap choices become legacy-owner's preferences; RoadmapCategory keeps its values as the catalog defaults.
+INSERT INTO "UserCategoryPref" ("userId", "categoryKey", "enabled", "priority", "target") SELECT 'legacy-owner', "key", "enabled", "priority", "target" FROM "RoadmapCategory";
 
 -- RedefineTables
 PRAGMA defer_foreign_keys=ON;
