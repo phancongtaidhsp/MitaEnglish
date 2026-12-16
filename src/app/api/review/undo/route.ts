@@ -4,4 +4,4 @@ import { undoLastReview } from "@/server/srs/review-service";
 
 const schema = z.object({ sessionId: z.string().optional() });
 
-export const POST = route(async (req) => undoLastReview(await readJson(req, schema)));
+export const POST = route(async (req, _params, user) => undoLastReview(user.id, await readJson(req, schema)));

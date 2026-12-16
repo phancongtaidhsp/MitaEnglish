@@ -42,12 +42,11 @@ export const POST = route<{ id: string }>(async (req, { id }, user) => {
       return archiveVocabulary(user, id);
     case "restore":
       return restoreVocabulary(user, id);
-    // Card actions are converted with the review services (Task 7).
     case "known":
-      return markAsKnown(id);
+      return markAsKnown(user.id, id);
     case "introduce":
-      return introduceVocabulary(id);
+      return introduceVocabulary(user.id, id);
     case "suspend-card":
-      return setCardSuspended(body.cardId, body.value);
+      return setCardSuspended(user.id, body.cardId, body.value);
   }
 });

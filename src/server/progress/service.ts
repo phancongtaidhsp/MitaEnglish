@@ -14,22 +14,22 @@ const DAY_MS = 86_400_000;
  * cards, review history and practice attempts. Called after every review,
  * attempt, undo and introduction.
  */
-export async function recomputeVocabularyProgress(tx: Tx, vocabularyId: string, now = new Date()) {
-  const settings = await getSettings();
+export async function recomputeVocabularyProgress(tx: Tx, userId: string, vocabularyId: string, now = new Date()) {
+  const settings = await getSettings(userId);
   const rules = settings.classification;
   const tz = settings.timezone;
   const scheduler = createScheduler(settings);
 
   const [vocab, cards, logs, attempts, previous] = await Promise.all([
-    tx.vocabulary.findUnique({ where: { id: vocabularyId }, select: { introducedAt: true } }),
-    tx.flashcard.findMany({ where: { vocabularyId } }),
-    tx.reviewLog.findMany({ where: { vocabularyId }, orderBy: { reviewedAt: "asc" } }),
+    tx.vocabulary.findUnique({ where: { id: vocabularyId }, select: { id: true } }),
+    tx.flashcard.findMany({ where: { userId, vocabularyId } }),
+    tx.reviewLog.findMany({ where: { userId, vocabularyId }, orderBy: { reviewedAt: "asc" } }),
     tx.exerciseAttempt.findMany({
-      where: { vocabularyId, isCorrect: { not: null } },
+      where: { userId, vocabularyId, isCorrect: { not: null } },
       orderBy: { createdAt: "desc" },
       take: 30,
     }),
-    tx.vocabularyProgress.findUnique({ where: { vocabularyId } }),
+    tx.vocabularyProgress.findUnique({ where: { userId_vocabularyId: { userId, vocabularyId } } }),
   ]);
   if (!vocab) return null;
 
@@ -46,7 +46,7 @@ export async function recomputeVocabularyProgress(tx: Tx, vocabularyId: string, 
 
   const status = classifyLearningStatus(
     {
-      introduced: !!vocab.introducedAt,
+      introduced: !!previous?.introducedAt,
       cards: cards.map((c) => ({
         kind: c.kind,
         state: c.state,
@@ -116,14 +116,14 @@ export async function recomputeVocabularyProgress(tx: Tx, vocabularyId: string, 
     recoveredAt: recovered ? now : (previous?.recoveredAt ?? null),
   };
   await tx.vocabularyProgress.upsert({
-    where: { vocabularyId },
-    create: { vocabularyId, ...data },
+    where: { userId_vocabularyId: { userId, vocabularyId } },
+    create: { userId, vocabularyId, ...data },
     update: data,
   });
 
   if (recovered) {
-    await awardXp(tx, `weak-recovered:${vocabularyId}:${dayKey(now, tz)}`, XP_RULES.weakRecovered, "Recovered a weak word", now);
-    await unlockAchievement(tx, "weak-recovery", now);
+    await awardXp(tx, userId, `weak-recovered:${vocabularyId}:${dayKey(now, tz)}`, XP_RULES.weakRecovered, "Recovered a weak word", now);
+    await unlockAchievement(tx, userId, "weak-recovery", now);
   }
   return data;
 }
@@ -131,6 +131,7 @@ export async function recomputeVocabularyProgress(tx: Tx, vocabularyId: string, 
 /** Increment counters on the learning day of `at`. */
 export async function bumpDailyProgress(
   tx: Tx,
+  userId: string,
   key: string,
   delta: Partial<
     Record<
@@ -150,52 +151,52 @@ export async function bumpDailyProgress(
   const increments = Object.fromEntries(Object.entries(delta).map(([k, v]) => [k, { increment: v ?? 0 }]));
   const createData = Object.fromEntries(Object.entries(delta).map(([k, v]) => [k, Math.max(0, v ?? 0)]));
   await tx.dailyProgress.upsert({
-    where: { dayKey: key },
-    create: { dayKey: key, ...createData },
+    where: { userId_dayKey: { userId, dayKey: key } },
+    create: { userId, dayKey: key, ...createData },
     update: increments,
   });
 }
 
 /** Award XP once per unique key. Returns the amount awarded (0 for duplicates or when disabled). */
-export async function awardXp(tx: Tx, key: string, amount: number, reason: string, now = new Date()): Promise<number> {
-  const settings = await getSettings();
+export async function awardXp(tx: Tx, userId: string, key: string, amount: number, reason: string, now = new Date()): Promise<number> {
+  const settings = await getSettings(userId);
   if (!settings.gamification || amount <= 0) return 0;
-  const existing = await tx.xpEvent.findUnique({ where: { key } });
+  const existing = await tx.xpEvent.findUnique({ where: { userId_key: { userId, key } } });
   if (existing) return 0;
   const k = dayKey(now, settings.timezone);
-  await tx.xpEvent.create({ data: { key, amount, reason, dayKey: k } });
-  await bumpDailyProgress(tx, k, { xp: amount });
+  await tx.xpEvent.create({ data: { userId, key, amount, reason, dayKey: k } });
+  await bumpDailyProgress(tx, userId, k, { xp: amount });
   return amount;
 }
 
 /** Remove an XP award (used by undo). */
-export async function revokeXp(tx: Tx, key: string) {
-  const event = await tx.xpEvent.findUnique({ where: { key } });
+export async function revokeXp(tx: Tx, userId: string, key: string) {
+  const event = await tx.xpEvent.findUnique({ where: { userId_key: { userId, key } } });
   if (!event) return 0;
-  await tx.xpEvent.delete({ where: { key } });
-  await tx.dailyProgress.updateMany({ where: { dayKey: event.dayKey }, data: { xp: { decrement: event.amount } } });
+  await tx.xpEvent.delete({ where: { userId_key: { userId, key } } });
+  await tx.dailyProgress.updateMany({ where: { userId, dayKey: event.dayKey }, data: { xp: { decrement: event.amount } } });
   return event.amount;
 }
 
-export async function unlockAchievement(tx: Tx, key: string, now = new Date()): Promise<boolean> {
+export async function unlockAchievement(tx: Tx, userId: string, key: string, now = new Date()): Promise<boolean> {
   if (!ACHIEVEMENTS.some((a) => a.key === key)) return false;
   // Gamification off: no XP and no achievements. Count-based achievements unlock once it is back on.
-  if (!(await getSettings()).gamification) return false;
-  const existing = await tx.userAchievement.findUnique({ where: { achievementKey: key } });
+  if (!(await getSettings(userId)).gamification) return false;
+  const existing = await tx.userAchievement.findUnique({ where: { userId_achievementKey: { userId, achievementKey: key } } });
   if (existing) return false;
   await tx.achievement.upsert({
     where: { key },
     create: ACHIEVEMENTS.find((a) => a.key === key)!,
     update: {},
   });
-  await tx.userAchievement.create({ data: { achievementKey: key, unlockedAt: now } });
+  await tx.userAchievement.create({ data: { userId, achievementKey: key, unlockedAt: now } });
   return true;
 }
 
 /** Day keys with meaningful learning activity, ascending. */
-export async function activeDayKeys(db: Tx | typeof prisma = prisma): Promise<string[]> {
+export async function activeDayKeys(userId: string, db: Tx | typeof prisma = prisma): Promise<string[]> {
   const rows = await db.dailyProgress.findMany({
-    where: { OR: [{ reviews: { gte: 1 } }, { newWords: { gte: 1 } }, { attempts: { gte: 3 } }, { sessionsCompleted: { gte: 1 } }] },
+    where: { userId, OR: [{ reviews: { gte: 1 } }, { newWords: { gte: 1 } }, { attempts: { gte: 3 } }, { sessionsCompleted: { gte: 1 } }] },
     select: { dayKey: true },
     orderBy: { dayKey: "asc" },
   });
@@ -226,15 +227,15 @@ export function computeStreaks(days: string[], today: string): { current: number
 }
 
 /** Evaluate milestone achievements after learning activity. Returns newly unlocked keys. */
-export async function checkAchievements(tx: Tx, now = new Date()): Promise<string[]> {
-  const settings = await getSettings();
+export async function checkAchievements(tx: Tx, userId: string, now = new Date()): Promise<string[]> {
+  const settings = await getSettings(userId);
   const today = dayKey(now, settings.timezone);
   const [learned, reviews, production, active, days] = await Promise.all([
-    tx.vocabulary.count({ where: { introducedAt: { not: null } } }),
-    tx.reviewLog.count(),
-    tx.reviewLog.count({ where: { kind: "PRODUCTION", rating: { gte: 3 } } }),
-    tx.vocabularyProgress.count({ where: { learningStatus: { in: ["ACTIVE", "MASTERED"] } } }),
-    activeDayKeys(tx),
+    tx.vocabularyProgress.count({ where: { userId, introducedAt: { not: null } } }),
+    tx.reviewLog.count({ where: { userId } }),
+    tx.reviewLog.count({ where: { userId, kind: "PRODUCTION", rating: { gte: 3 } } }),
+    tx.vocabularyProgress.count({ where: { userId, learningStatus: { in: ["ACTIVE", "MASTERED"] } } }),
+    activeDayKeys(userId, tx),
   ]);
   const streak = computeStreaks(days, today);
   const checks: [string, boolean][] = [
@@ -247,6 +248,6 @@ export async function checkAchievements(tx: Tx, now = new Date()): Promise<strin
     ["streak-30", streak.longest >= 30],
   ];
   const unlocked: string[] = [];
-  for (const [key, ok] of checks) if (ok && (await unlockAchievement(tx, key, now))) unlocked.push(key);
+  for (const [key, ok] of checks) if (ok && (await unlockAchievement(tx, userId, key, now))) unlocked.push(key);
   return unlocked;
 }

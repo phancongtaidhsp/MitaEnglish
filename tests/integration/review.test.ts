@@ -1,10 +1,12 @@
 import { beforeEach, describe, expect, it } from "vitest";
 import { prisma } from "@/server/db";
 import { getReviewQueue, introduceVocabulary, markAsKnown, submitReview, undoLastReview } from "@/server/srs/review-service";
-import { requestId, seedTestData, vocabId } from "./helpers";
+import { createTestUser, requestId, seedTestData, vocabId } from "./helpers";
+
+let userId: string;
 
 async function cardsOf(id: string) {
-  const cards = await prisma.flashcard.findMany({ where: { vocabularyId: id } });
+  const cards = await prisma.flashcard.findMany({ where: { userId, vocabularyId: id } });
   return { rec: cards.find((c) => c.kind === "RECOGNITION")!, prod: cards.find((c) => c.kind === "PRODUCTION")! };
 }
 
@@ -12,8 +14,9 @@ describe("review transactions", () => {
   let id: string;
   beforeEach(async () => {
     await seedTestData(8);
+    userId = (await createTestUser()).id;
     id = await vocabId("mitigate");
-    await introduceVocabulary(id);
+    await introduceVocabulary(userId, id);
   });
 
   it("creates independent recognition and production cards on introduction", async () => {
@@ -26,7 +29,7 @@ describe("review transactions", () => {
 
   it("persists the review log, card update, counters and XP atomically", async () => {
     const { rec, prod } = await cardsOf(id);
-    const r = await submitReview({ cardId: rec.id, rating: 3, clientRequestId: requestId() });
+    const r = await submitReview(userId, { cardId: rec.id, rating: 3, clientRequestId: requestId() });
     expect(r.duplicate).toBe(false);
     const after = await cardsOf(id);
     expect(after.rec.reps).toBe(1);
@@ -41,7 +44,7 @@ describe("review transactions", () => {
   it("supports all four ratings", async () => {
     for (const rating of [1, 2, 3, 4] as const) {
       const { rec } = await cardsOf(id);
-      const r = await submitReview({ cardId: rec.id, rating, clientRequestId: requestId() });
+      const r = await submitReview(userId, { cardId: rec.id, rating, clientRequestId: requestId() });
       expect(r.rating).toBe(rating);
     }
     expect(await prisma.reviewLog.count()).toBe(4);
@@ -50,8 +53,8 @@ describe("review transactions", () => {
   it("treats a repeated clientRequestId as a duplicate (no double XP)", async () => {
     const { rec } = await cardsOf(id);
     const key = requestId();
-    const a = await submitReview({ cardId: rec.id, rating: 3, clientRequestId: key });
-    const b = await submitReview({ cardId: rec.id, rating: 3, clientRequestId: key });
+    const a = await submitReview(userId, { cardId: rec.id, rating: 3, clientRequestId: key });
+    const b = await submitReview(userId, { cardId: rec.id, rating: 3, clientRequestId: key });
     expect(b.duplicate).toBe(true);
     expect(b.reviewLogId).toBe(a.reviewLogId);
     expect(await prisma.reviewLog.count()).toBe(1);
@@ -61,8 +64,8 @@ describe("review transactions", () => {
   it("serialises concurrent submissions: a stale second submission is rejected", async () => {
     const { rec } = await cardsOf(id);
     const results = await Promise.allSettled([
-      submitReview({ cardId: rec.id, rating: 3, clientRequestId: requestId("a"), expectedVersion: rec.version }),
-      submitReview({ cardId: rec.id, rating: 4, clientRequestId: requestId("b"), expectedVersion: rec.version }),
+      submitReview(userId, { cardId: rec.id, rating: 3, clientRequestId: requestId("a"), expectedVersion: rec.version }),
+      submitReview(userId, { cardId: rec.id, rating: 4, clientRequestId: requestId("b"), expectedVersion: rec.version }),
     ]);
     expect(results.filter((r) => r.status === "fulfilled")).toHaveLength(1);
     expect(results.filter((r) => r.status === "rejected")).toHaveLength(1);
@@ -71,8 +74,8 @@ describe("review transactions", () => {
 
   it("undo restores the exact previous card state and removes XP and counters", async () => {
     const { rec } = await cardsOf(id);
-    await submitReview({ cardId: rec.id, rating: 4, clientRequestId: requestId() });
-    const undone = await undoLastReview();
+    await submitReview(userId, { cardId: rec.id, rating: 4, clientRequestId: requestId() });
+    const undone = await undoLastReview(userId);
     expect(undone.cardId).toBe(rec.id);
     const restored = (await cardsOf(id)).rec;
     expect({ ...restored, version: 0, updatedAt: null }).toEqual({ ...rec, version: 0, updatedAt: null });
@@ -82,7 +85,7 @@ describe("review transactions", () => {
   });
 
   it("buries sibling cards so recognition and production never appear together", async () => {
-    const queue = await getReviewQueue();
+    const queue = await getReviewQueue(userId);
     const forVocab = queue.cards.filter((c) => c.vocabularyId === id);
     expect(forVocab).toHaveLength(1);
     expect(queue.summary.buriedSiblings).toBeGreaterThanOrEqual(1);
@@ -102,17 +105,15 @@ describe("review transactions", () => {
         due: new Date(),
       },
     });
-    const r = await submitReview({ cardId: rec.id, rating: 1, clientRequestId: requestId() });
+    const r = await submitReview(userId, { cardId: rec.id, rating: 1, clientRequestId: requestId() });
     expect(r.isLeech).toBe(true);
-    const progress = await prisma.vocabularyProgress.findUniqueOrThrow({ where: { vocabularyId: id } });
+    const progress = await prisma.vocabularyProgress.findUniqueOrThrow({ where: { userId_vocabularyId: { userId, vocabularyId: id } } });
     expect(progress.isWeak).toBe(true);
   });
 
   it("marks a word as known with recognition scheduled and production deferred", async () => {
-    const other = await vocabId(
-      (await prisma.vocabulary.findFirstOrThrow({ where: { introducedAt: null, contentStatus: "READY" } })).headword,
-    );
-    await markAsKnown(other);
+    const other = (await prisma.vocabulary.findFirstOrThrow({ where: { id: { not: id }, contentStatus: "READY" } })).id;
+    await markAsKnown(userId, other);
     const { rec, prod } = await cardsOf(other);
     expect(rec.state).toBe(2);
     expect(prod.state).toBe(0);
@@ -123,30 +124,32 @@ describe("review transactions", () => {
 describe("review safeguards", () => {
   it("refuses a session undo that would discard a later review of the same card", async () => {
     await seedTestData(4);
+    userId = (await createTestUser()).id;
     const id = await vocabId("mitigate");
-    await introduceVocabulary(id);
-    const card = (await prisma.flashcard.findFirstOrThrow({ where: { vocabularyId: id, kind: "RECOGNITION" } }))!;
-    await submitReview({ cardId: card.id, rating: 1, clientRequestId: requestId(), sessionId: "session-x" });
-    await submitReview({ cardId: card.id, rating: 3, clientRequestId: requestId() });
-    await expect(undoLastReview({ sessionId: "session-x" })).rejects.toMatchObject({ code: "UNDO_CONFLICT" });
+    await introduceVocabulary(userId, id);
+    const card = (await prisma.flashcard.findFirstOrThrow({ where: { userId, vocabularyId: id, kind: "RECOGNITION" } }))!;
+    await submitReview(userId, { cardId: card.id, rating: 1, clientRequestId: requestId(), sessionId: "session-x" });
+    await submitReview(userId, { cardId: card.id, rating: 3, clientRequestId: requestId() });
+    await expect(undoLastReview(userId, { sessionId: "session-x" })).rejects.toMatchObject({ code: "UNDO_CONFLICT" });
     expect(await prisma.reviewLog.count({ where: { cardId: card.id } })).toBe(2);
   });
 
   it("always includes learning-step cards and respects the daily review limit for the rest", async () => {
     await seedTestData(12);
+    userId = (await createTestUser()).id;
     const { updateSettings } = await import("@/server/settings/service");
     const words = await prisma.vocabulary.findMany({ where: { contentStatus: "READY" }, take: 8, select: { id: true } });
-    for (const w of words) await introduceVocabulary(w.id);
-    const learning = await prisma.flashcard.findFirstOrThrow({ where: { vocabularyId: words[0]!.id, kind: "RECOGNITION" } });
-    await submitReview({ cardId: learning.id, rating: 1, clientRequestId: requestId() }); // now in learning steps
-    await updateSettings({ dailyReviewLimit: 10 });
+    for (const w of words) await introduceVocabulary(userId, w.id);
+    const learning = await prisma.flashcard.findFirstOrThrow({ where: { userId, vocabularyId: words[0]!.id, kind: "RECOGNITION" } });
+    await submitReview(userId, { cardId: learning.id, rating: 1, clientRequestId: requestId() }); // now in learning steps
+    await updateSettings(userId, { dailyReviewLimit: 10 });
     // Consume the allowance with reviews logged today.
     const others = await prisma.flashcard.findMany({
-      where: { vocabularyId: { in: words.slice(1).map((w) => w.id) }, kind: "RECOGNITION" },
+      where: { userId, vocabularyId: { in: words.slice(1).map((w) => w.id) }, kind: "RECOGNITION" },
     });
-    for (const c of others.slice(0, 7)) await submitReview({ cardId: c.id, rating: 4, clientRequestId: requestId() });
-    const queue = await getReviewQueue();
+    for (const c of others.slice(0, 7)) await submitReview(userId, { cardId: c.id, rating: 4, clientRequestId: requestId() });
+    const queue = await getReviewQueue(userId);
     expect(queue.cards.some((c) => c.id === learning.id)).toBe(true);
-    await updateSettings({ dailyReviewLimit: 200 });
+    await updateSettings(userId, { dailyReviewLimit: 200 });
   });
 });

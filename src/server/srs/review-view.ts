@@ -1,10 +1,11 @@
 import { buildCardView } from "@/server/session/card-view";
+import { actorById } from "@/server/vocabulary/access";
 import { getVocabularyView } from "@/server/vocabulary/queries";
 import { getIntervalPreview, getNextDueCard, type QueueOptions } from "./review-service";
 
 /** The next card to review, rendered for the flashcard UI. */
-export async function getReviewCard(opts: QueueOptions = {}) {
-  const next = await getNextDueCard(opts);
+export async function getReviewCard(userId: string, opts: QueueOptions = {}) {
+  const next = await getNextDueCard(userId, opts);
   if (!next.card) {
     return {
       card: null,
@@ -15,7 +16,7 @@ export async function getReviewCard(opts: QueueOptions = {}) {
     };
   }
   const c = next.card;
-  const vocabulary = await getVocabularyView(c.vocabularyId);
+  const vocabulary = await getVocabularyView(await actorById(userId), c.vocabularyId);
   const senseIndex = Math.max(
     0,
     vocabulary.doc.senses.findIndex((s) => s.id === c.senseId),
@@ -31,7 +32,7 @@ export async function getReviewCard(opts: QueueOptions = {}) {
       lapses: c.lapses,
       isLeech: c.isLeech,
       ...view,
-      intervals: await getIntervalPreview(c),
+      intervals: await getIntervalPreview(userId, c),
       vocabulary,
     },
     remaining: next.remaining,

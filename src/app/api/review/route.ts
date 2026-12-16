@@ -4,9 +4,9 @@ import { getReviewCard } from "@/server/srs/review-view";
 import { submitReview } from "@/server/srs/review-service";
 
 /** Next due card (with prompt, answer, interval previews and full vocabulary details). */
-export const GET = route(async (req) => {
+export const GET = route(async (req, _params, user) => {
   const kind = req.nextUrl.searchParams.get("kind");
-  return getReviewCard({ kinds: kind === "RECOGNITION" || kind === "PRODUCTION" ? [kind] : undefined });
+  return getReviewCard(user.id, { kinds: kind === "RECOGNITION" || kind === "PRODUCTION" ? [kind] : undefined });
 });
 
 const submitSchema = z.object({
@@ -18,4 +18,4 @@ const submitSchema = z.object({
   variant: z.string().max(30).optional(),
 });
 
-export const POST = route(async (req) => submitReview(await readJson(req, submitSchema)));
+export const POST = route(async (req, _params, user) => submitReview(user.id, await readJson(req, submitSchema)));

@@ -168,14 +168,14 @@ async function writeSenses(
   }
 }
 
-/** Ensure an introduced entry has recognition + production cards for every sense. */
-export async function ensureCardsForVocabulary(tx: Tx, vocabularyId: string, now = new Date()): Promise<number> {
-  const senses = await tx.vocabularySense.findMany({ where: { vocabularyId }, include: { flashcards: true } });
+/** Ensure `userId` has recognition + production cards for every sense of an introduced entry. */
+export async function ensureCardsForVocabulary(tx: Tx, userId: string, vocabularyId: string, now = new Date()): Promise<number> {
+  const senses = await tx.vocabularySense.findMany({ where: { vocabularyId }, include: { flashcards: { where: { userId } } } });
   let created = 0;
   for (const sense of senses) {
     for (const kind of ["RECOGNITION", "PRODUCTION"] as const) {
       if (!sense.flashcards.some((c) => c.kind === kind)) {
-        await tx.flashcard.create({ data: { senseId: sense.id, vocabularyId, kind, due: now } });
+        await tx.flashcard.create({ data: { userId, senseId: sense.id, vocabularyId, kind, due: now } });
         created++;
       }
     }

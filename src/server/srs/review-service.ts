@@ -4,6 +4,7 @@ import { AppError, conflict, notFound } from "@/server/errors";
 import { getSettings } from "@/server/settings/service";
 import { awardXp, bumpDailyProgress, checkAchievements, recomputeVocabularyProgress, revokeXp } from "@/server/progress/service";
 import { ensureCardsForVocabulary } from "@/server/vocabulary/repository";
+import { SHARED_SCOPE, actorById, findVisibleVocabulary } from "@/server/vocabulary/access";
 import { XP_RULES } from "@/lib/gamification";
 import { addDaysToKey, dayKey, endOfLearningDay, startOfDayKey, startOfLearningDay } from "@/lib/time";
 import {
@@ -69,14 +70,16 @@ function snapshot(card: Flashcard): StoredSchedule & { isLeech: boolean; suspend
  * progress recomputation are committed atomically. Re-submitting the same
  * `clientRequestId` returns the original result instead of reviewing twice.
  */
-export async function submitReview(input: SubmitReviewInput): Promise<SubmitReviewResult> {
+export async function submitReview(userId: string, input: SubmitReviewInput): Promise<SubmitReviewResult> {
   if (![Rating.Again, Rating.Hard, Rating.Good, Rating.Easy].includes(input.rating)) {
     throw new AppError("BAD_REQUEST", "Rating must be 1 (Again), 2 (Hard), 3 (Good) or 4 (Easy)");
   }
   return withWriteLock(async () => {
-    const duplicate = await prisma.reviewLog.findUnique({ where: { clientRequestId: input.clientRequestId } });
+    const duplicate = await prisma.reviewLog.findUnique({
+      where: { userId_clientRequestId: { userId, clientRequestId: input.clientRequestId } },
+    });
     if (duplicate) {
-      const card = await prisma.flashcard.findUniqueOrThrow({ where: { id: duplicate.cardId } });
+      const card = await prisma.flashcard.findFirstOrThrow({ where: { id: duplicate.cardId, userId } });
       return {
         duplicate: true,
         reviewLogId: duplicate.id,
@@ -91,13 +94,13 @@ export async function submitReview(input: SubmitReviewInput): Promise<SubmitRevi
       };
     }
 
-    const settings = await getSettings();
+    const settings = await getSettings(userId);
     const scheduler = createScheduler(settings);
     const now = input.now ?? new Date();
 
     return prisma.$transaction(
       async (tx) => {
-        const card = await tx.flashcard.findUnique({ where: { id: input.cardId } });
+        const card = await tx.flashcard.findFirst({ where: { id: input.cardId, userId } });
         if (!card) throw notFound("Card");
         if (card.suspended) throw new AppError("CARD_SUSPENDED", "This card is suspended", 409);
         if (input.expectedVersion !== undefined && input.expectedVersion !== card.version) {
@@ -110,7 +113,7 @@ export async function submitReview(input: SubmitReviewInput): Promise<SubmitRevi
         const isLeech = card.isLeech || next.lapses >= settings.classification.leechThreshold;
 
         const updated = await tx.flashcard.updateMany({
-          where: { id: card.id, version: card.version },
+          where: { id: card.id, userId, version: card.version },
           data: { ...next, isLeech, version: { increment: 1 } },
         });
         if (updated.count !== 1) throw conflict("This card changed while you were answering. Please retry.");
@@ -118,6 +121,7 @@ export async function submitReview(input: SubmitReviewInput): Promise<SubmitRevi
         const key = dayKey(now, settings.timezone);
         const log = await tx.reviewLog.create({
           data: {
+            userId,
             cardId: card.id,
             vocabularyId: card.vocabularyId,
             kind: card.kind,
@@ -142,16 +146,16 @@ export async function submitReview(input: SubmitReviewInput): Promise<SubmitRevi
         });
 
         const recalled = isRecalled(input.rating);
-        await bumpDailyProgress(tx, key, {
+        await bumpDailyProgress(tx, userId, key, {
           reviews: 1,
           correctReviews: recalled ? 1 : 0,
           productionSuccesses: card.kind === "PRODUCTION" && isConfidentRecall(input.rating) ? 1 : 0,
           studyMs: Math.min(input.durationMs ?? 0, MAX_COUNTED_DURATION_MS),
         });
         const xp = !recalled ? XP_RULES.reviewAgain : card.kind === "PRODUCTION" ? XP_RULES.productionPass : XP_RULES.reviewPass;
-        const xpAwarded = await awardXp(tx, `review:${log.id}`, xp, "Review", now);
-        await recomputeVocabularyProgress(tx, card.vocabularyId, now);
-        const newAchievements = await checkAchievements(tx, now);
+        const xpAwarded = await awardXp(tx, userId, `review:${log.id}`, xp, "Review", now);
+        await recomputeVocabularyProgress(tx, userId, card.vocabularyId, now);
+        const newAchievements = await checkAchievements(tx, userId, now);
 
         return {
           duplicate: false,
@@ -175,17 +179,17 @@ export async function submitReview(input: SubmitReviewInput): Promise<SubmitRevi
  * Undo the most recent review (optionally restricted to a session).
  * Restores the exact previous card state, removes the log, its XP and counters.
  */
-export async function undoLastReview(opts: { sessionId?: string } = {}) {
+export async function undoLastReview(userId: string, opts: { sessionId?: string } = {}) {
   return withWriteLock(() =>
     prisma.$transaction(async (tx) => {
       const log = await tx.reviewLog.findFirst({
-        where: opts.sessionId ? { sessionId: opts.sessionId } : {},
+        where: opts.sessionId ? { userId, sessionId: opts.sessionId } : { userId },
         orderBy: { reviewedAt: "desc" },
       });
       if (!log) throw new AppError("NOTHING_TO_UNDO", "There is no review to undo", 404);
       // Restoring this snapshot would silently discard a later review of the same card.
       const newer = await tx.reviewLog.findFirst({
-        where: { cardId: log.cardId, reviewedAt: { gt: log.reviewedAt } },
+        where: { userId, cardId: log.cardId, reviewedAt: { gt: log.reviewedAt } },
         select: { id: true },
       });
       if (newer)
@@ -209,9 +213,9 @@ export async function undoLastReview(opts: { sessionId?: string } = {}) {
         },
       });
       await tx.reviewLog.delete({ where: { id: log.id } });
-      await revokeXp(tx, `review:${log.id}`);
+      await revokeXp(tx, userId, `review:${log.id}`);
       await tx.dailyProgress.updateMany({
-        where: { dayKey: log.dayKey },
+        where: { userId, dayKey: log.dayKey },
         data: {
           reviews: { decrement: 1 },
           correctReviews: { decrement: isRecalled(log.rating) ? 1 : 0 },
@@ -219,7 +223,7 @@ export async function undoLastReview(opts: { sessionId?: string } = {}) {
           studyMs: { decrement: Math.min(log.durationMs ?? 0, MAX_COUNTED_DURATION_MS) },
         },
       });
-      await recomputeVocabularyProgress(tx, log.vocabularyId);
+      await recomputeVocabularyProgress(tx, userId, log.vocabularyId);
       // Re-open the session flashcard item that produced this review so it can be answered again.
       if (log.sessionId) {
         const items = await tx.learningSessionItem.findMany({
@@ -242,8 +246,12 @@ export async function undoLastReview(opts: { sessionId?: string } = {}) {
   );
 }
 
-export async function setCardSuspended(cardId: string, suspended: boolean) {
-  return withWriteLock(() => prisma.flashcard.update({ where: { id: cardId }, data: { suspended }, select: { id: true } }));
+export async function setCardSuspended(userId: string, cardId: string, suspended: boolean) {
+  return withWriteLock(async () => {
+    const updated = await prisma.flashcard.updateMany({ where: { id: cardId, userId }, data: { suspended } });
+    if (updated.count !== 1) throw notFound("Card");
+    return { id: cardId };
+  });
 }
 
 // ───────────────────────── Queue ─────────────────────────
@@ -272,8 +280,23 @@ export interface QueueSummary {
  * day, unless that card is already in progress today, so recognition and
  * production prompts never reveal each other's answers.
  */
-export async function getReviewQueue(opts: QueueOptions = {}) {
-  const settings = await getSettings();
+/**
+ * Cards of `userId` that take part in review: introduced and not hidden by the user. Shared words stay
+ * in the queue even when archived (their learners keep reviewing them); private entries leave it once archived.
+ */
+function activeCardWhere(userId: string): Prisma.FlashcardWhereInput {
+  return {
+    userId,
+    suspended: false,
+    vocabulary: {
+      OR: [{ ownerScope: SHARED_SCOPE }, { contentStatus: { not: "ARCHIVED" } }],
+      progress: { some: { userId, introducedAt: { not: null }, hiddenAt: null } },
+    },
+  };
+}
+
+export async function getReviewQueue(userId: string, opts: QueueOptions = {}) {
+  const settings = await getSettings(userId);
   const now = opts.now ?? new Date();
   const tz = settings.timezone;
   const todayStart = startOfLearningDay(now, tz);
@@ -282,9 +305,8 @@ export async function getReviewQueue(opts: QueueOptions = {}) {
 
   const cards = await prisma.flashcard.findMany({
     where: {
-      suspended: false,
+      ...activeCardWhere(userId),
       due: { lt: todayEnd },
-      vocabulary: { contentStatus: { not: "ARCHIVED" }, introducedAt: { not: null } },
       ...(opts.vocabularyIds ? { vocabularyId: { in: opts.vocabularyIds } } : {}),
       ...(opts.cardIds ? { id: { in: opts.cardIds } } : {}),
       ...(opts.kinds ? { kind: { in: opts.kinds } } : {}),
@@ -292,7 +314,7 @@ export async function getReviewQueue(opts: QueueOptions = {}) {
     orderBy: { due: "asc" },
   });
   const reviewedToday = await prisma.reviewLog.findMany({
-    where: { dayKey: today },
+    where: { userId, dayKey: today },
     select: { cardId: true, vocabularyId: true },
   });
   const cardsReviewedToday = new Set(reviewedToday.map((r) => r.cardId));
@@ -343,29 +365,31 @@ export async function getReviewQueue(opts: QueueOptions = {}) {
 }
 
 /** The next card that is actually due now (learning steps in the future wait). */
-export async function getNextDueCard(opts: QueueOptions = {}) {
+export async function getNextDueCard(userId: string, opts: QueueOptions = {}) {
   const now = opts.now ?? new Date();
-  const { cards, summary } = await getReviewQueue({ ...opts, now });
+  const { cards, summary } = await getReviewQueue(userId, { ...opts, now });
   const ready = cards.filter((c) => c.due <= now || c.state === State.Review || c.state === State.New);
   const next = ready[0] ?? null;
   const waiting = cards.filter((c) => !ready.includes(c));
   return { card: next, remaining: ready.length, waitingLearning: waiting.length, nextWaitingDue: waiting[0]?.due ?? null, summary };
 }
 
-export async function getIntervalPreview(card: Flashcard, now = new Date()) {
-  const settings = await getSettings();
+export async function getIntervalPreview(userId: string, cardOrId: Flashcard | string, now = new Date()) {
+  const card = typeof cardOrId === "string" ? await prisma.flashcard.findFirst({ where: { id: cardOrId, userId } }) : cardOrId;
+  if (!card || card.userId !== userId) throw notFound("Card");
+  const settings = await getSettings(userId);
   return previewIntervals(createScheduler(settings), card, now);
 }
 
 /** Review workload for the next `days` learning days (overdue counted today). */
-export async function getReviewForecast(days = 30, now = new Date()) {
-  const settings = await getSettings();
+export async function getReviewForecast(userId: string, days = 30, now = new Date()) {
+  const settings = await getSettings(userId);
   const tz = settings.timezone;
   const today = dayKey(now, tz);
   const lastKey = addDaysToKey(today, days - 1);
   const end = startOfDayKey(addDaysToKey(lastKey, 1), tz);
   const cards = await prisma.flashcard.findMany({
-    where: { suspended: false, due: { lt: end }, vocabulary: { introducedAt: { not: null }, contentStatus: { not: "ARCHIVED" } } },
+    where: { ...activeCardWhere(userId), due: { lt: end } },
     select: { due: true, state: true },
   });
   const counts = new Map<string, number>();
@@ -381,55 +405,69 @@ export async function getReviewForecast(days = 30, now = new Date()) {
 
 // ───────────────────────── Introduction ─────────────────────────
 
-/** Mark an entry as introduced (creates FSRS cards). Idempotent. */
-export async function introduceVocabularyTx(tx: Tx, vocabularyId: string, now = new Date()) {
-  const settings = await getSettings();
+/** Mark an entry as introduced for `userId` (creates their FSRS cards). Idempotent. The caller checks visibility. */
+export async function introduceVocabularyTx(tx: Tx, userId: string, vocabularyId: string, now = new Date()) {
+  const settings = await getSettings(userId);
   const vocab = await tx.vocabulary.findUnique({ where: { id: vocabularyId } });
   if (!vocab) throw notFound("Vocabulary");
   if (vocab.contentStatus !== "READY") {
     throw new AppError("NOT_READY", "Only complete (READY) vocabulary can be learned", 409);
   }
+  const where = { userId_vocabularyId: { userId, vocabularyId } };
+  const progress = await tx.vocabularyProgress.findUnique({ where, select: { introducedAt: true } });
   let firstTime = false;
-  if (!vocab.introducedAt) {
+  if (!progress?.introducedAt) {
     firstTime = true;
-    await tx.vocabulary.update({ where: { id: vocabularyId }, data: { introducedAt: now, queuedAt: null } });
+    await tx.vocabularyProgress.upsert({
+      where,
+      create: { userId, vocabularyId, weakReasons: [], introducedAt: now, queuedAt: null },
+      update: { introducedAt: now, queuedAt: null },
+    });
     const key = dayKey(now, settings.timezone);
-    await bumpDailyProgress(tx, key, { newWords: 1 });
-    await awardXp(tx, `new-word:${vocabularyId}`, XP_RULES.newWord, "Learned a new word", now);
+    await bumpDailyProgress(tx, userId, key, { newWords: 1 });
+    await awardXp(tx, userId, `new-word:${vocabularyId}`, XP_RULES.newWord, "Learned a new word", now);
   }
-  await ensureCardsForVocabulary(tx, vocabularyId, now);
-  await recomputeVocabularyProgress(tx, vocabularyId, now);
+  await ensureCardsForVocabulary(tx, userId, vocabularyId, now);
+  await recomputeVocabularyProgress(tx, userId, vocabularyId, now);
   return { firstTime };
 }
 
-export async function introduceVocabulary(vocabularyId: string, now = new Date()) {
-  return withWriteLock(() =>
-    prisma.$transaction(async (tx) => {
-      const r = await introduceVocabularyTx(tx, vocabularyId, now);
-      await checkAchievements(tx, now);
+/** Explicit introduction by the learner (404 unless the entry is visible to them; archived shared words are refused). */
+export async function introduceVocabulary(userId: string, vocabularyId: string, now = new Date()) {
+  return withWriteLock(async () => {
+    const actor = await actorById(userId);
+    return prisma.$transaction(async (tx) => {
+      await findVisibleVocabulary(actor, vocabularyId, { db: tx });
+      const r = await introduceVocabularyTx(tx, userId, vocabularyId, now);
+      await checkAchievements(tx, userId, now);
       return r;
-    }),
-  );
+    });
+  });
 }
 
 /**
  * "I already know this": recognition is scheduled as an Easy first review;
  * production is left new but deferred one day so it is still verified later.
  */
-export async function markAsKnown(vocabularyId: string, now = new Date()) {
+export async function markAsKnown(userId: string, vocabularyId: string, now = new Date()) {
   return withWriteLock(async () => {
-    const settings = await getSettings();
+    const settings = await getSettings(userId);
     const scheduler = createScheduler(settings);
+    const actor = await actorById(userId);
     return prisma.$transaction(async (tx) => {
+      await findVisibleVocabulary(actor, vocabularyId, { db: tx });
       const vocab = await tx.vocabulary.findUnique({ where: { id: vocabularyId } });
       if (!vocab) throw notFound("Vocabulary");
       if (vocab.contentStatus !== "READY") throw new AppError("NOT_READY", "Only complete vocabulary can be scheduled", 409);
-      await tx.vocabulary.update({
-        where: { id: vocabularyId },
-        data: { knownAt: now, introducedAt: vocab.introducedAt ?? now, queuedAt: null },
+      const where = { userId_vocabularyId: { userId, vocabularyId } };
+      const progress = await tx.vocabularyProgress.findUnique({ where, select: { introducedAt: true } });
+      await tx.vocabularyProgress.upsert({
+        where,
+        create: { userId, vocabularyId, weakReasons: [], knownAt: now, introducedAt: now, queuedAt: null },
+        update: { knownAt: now, introducedAt: progress?.introducedAt ?? now, queuedAt: null },
       });
-      await ensureCardsForVocabulary(tx, vocabularyId, now);
-      const cards = await tx.flashcard.findMany({ where: { vocabularyId } });
+      await ensureCardsForVocabulary(tx, userId, vocabularyId, now);
+      const cards = await tx.flashcard.findMany({ where: { userId, vocabularyId } });
       for (const card of cards) {
         if (card.state !== State.New) continue;
         if (card.kind === "RECOGNITION") {
@@ -439,7 +477,7 @@ export async function markAsKnown(vocabularyId: string, now = new Date()) {
           await tx.flashcard.update({ where: { id: card.id }, data: { due: new Date(now.getTime() + 86_400_000) } });
         }
       }
-      await recomputeVocabularyProgress(tx, vocabularyId, now);
+      await recomputeVocabularyProgress(tx, userId, vocabularyId, now);
       return { ok: true };
     });
   });
