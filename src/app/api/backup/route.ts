@@ -3,10 +3,13 @@ import { z } from "zod";
 import { readJson, route } from "@/server/http";
 import { createBackup, listSafetyBackups, previewRestore, restoreBackup } from "@/server/backup/service";
 
-/** Download a complete JSON backup (no secrets). `?list=1` lists automatic safety backups. */
-export const GET = route(async (req) => {
-  if (req.nextUrl.searchParams.get("list")) return { safetyBackups: listSafetyBackups() };
-  const backup = await createBackup();
+/**
+ * Download a JSON backup of the signed-in user's own data (no account data, no secrets).
+ * `?list=1` lists that user's automatic safety backups.
+ */
+export const GET = route(async (req, _params, user) => {
+  if (req.nextUrl.searchParams.get("list")) return { safetyBackups: listSafetyBackups(user.id) };
+  const backup = await createBackup(user.id);
   return new NextResponse(JSON.stringify(backup), {
     headers: {
       "Content-Type": "application/json",
@@ -20,8 +23,9 @@ const schema = z.discriminatedUnion("action", [
   z.object({ action: z.literal("restore"), data: z.unknown(), mode: z.enum(["replace", "merge"]), confirm: z.literal(true) }),
 ]);
 
-export const POST = route(async (req) => {
+/** Preview or restore a backup into the signed-in user's account only. */
+export const POST = route(async (req, _params, user) => {
   const body = await readJson(req, schema);
-  if (body.action === "preview") return previewRestore(body.data);
-  return restoreBackup(body.data, body.mode);
+  if (body.action === "preview") return previewRestore(user, body.data);
+  return restoreBackup(user, body.data, body.mode);
 });

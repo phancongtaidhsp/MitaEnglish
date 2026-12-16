@@ -1,0 +1,700 @@
+{
+  "format": "vocabflow-backup",
+  "schemaVersion": 1,
+  "appVersion": "0.1.0",
+  "exportedAt": "2026-12-03T10:00:00.000Z",
+  "tables": {
+    "userProfile": [
+      {
+        "id": 1,
+        "displayName": "Old Learner",
+        "nativeLanguage": "Vietnamese",
+        "targetLanguage": "English",
+        "currentLevel": "B1-B2",
+        "targetLevel": "C1",
+        "ieltsSpeakingGoal": "7.0",
+        "ieltsWritingGoal": "6.5",
+        "profession": "Software Engineer",
+        "experienceYears": 6,
+        "specialization": "Backend Engineering",
+        "location": "Da Nang, Vietnam",
+        "workEnvironment": "International technology company",
+        "technicalInterests": ["distributed systems"],
+        "personalInterests": ["football"],
+        "preferredTopics": ["WORKPLACE"],
+        "updatedAt": "2026-12-01T09:00:00.000Z"
+      }
+    ],
+    "setting": [
+      {
+        "key": "app",
+        "value": {
+          "dailyNewTarget": 7,
+          "timezone": "Asia/Ho_Chi_Minh",
+          "aiProvider": "openai",
+          "aiModel": "legacy-model",
+          "aiDailyBudgetUsd": 1
+        },
+        "updatedAt": "2026-12-01T09:00:00.000Z"
+      }
+    ],
+    "roadmapCategory": [
+      {
+        "key": "WORKPLACE",
+        "name": "Workplace",
+        "description": "Workplace English",
+        "target": 320,
+        "priority": 5,
+        "sortOrder": 2,
+        "enabled": true
+      },
+      {
+        "key": "IELTS_SPEAKING",
+        "name": "IELTS Speaking",
+        "description": "IELTS Speaking",
+        "target": 200,
+        "priority": 2,
+        "sortOrder": 4,
+        "enabled": false
+      }
+    ],
+    "topic": [
+      {
+        "id": "v1-topic-legacy",
+        "name": "Legacy APIs",
+        "categoryKey": "SOFTWARE_ENGINEERING"
+      }
+    ],
+    "tag": [
+      {
+        "id": "v1-tag-legacy",
+        "name": "legacy-api"
+      }
+    ],
+    "collection": [
+      {
+        "id": "v1-col-1",
+        "name": "Old favourites",
+        "description": "From the single-user days",
+        "createdAt": "2026-12-01T09:00:00.000Z"
+      }
+    ],
+    "achievement": [
+      {
+        "key": "first-session",
+        "name": "First session",
+        "description": "Complete your first learning session.",
+        "icon": "sparkles",
+        "sortOrder": 1
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v1-voc-deprecate",
+        "headword": "deprecate",
+        "normalizedKey": "deprecate",
+        "lemma": "deprecate",
+        "type": "WORD",
+        "cefr": "C1",
+        "cefrEstimated": true,
+        "categoryKey": "SOFTWARE_ENGINEERING",
+        "topicId": "v1-topic-legacy",
+        "subtopic": null,
+        "priority": 3,
+        "formality": null,
+        "registerNote": null,
+        "ukUsNote": null,
+        "mnemonic": "de-PRE-cate: mark as outdated",
+        "personalNotes": "Seen in API changelogs",
+        "sourceContext": "We will deprecate the v1 endpoints next quarter.",
+        "contentStatus": "INCOMPLETE",
+        "keepAsDraft": false,
+        "completenessScore": 55,
+        "missingFields": [],
+        "contentSource": "MANUAL",
+        "verification": "UNREVIEWED",
+        "fieldProvenance": {},
+        "aiModel": null,
+        "promptVersion": null,
+        "isFavorite": true,
+        "queuedAt": null,
+        "introducedAt": "2026-12-01T09:00:00.000Z",
+        "knownAt": null,
+        "archivedAt": null,
+        "createdAt": "2026-12-01T09:00:00.000Z",
+        "updatedAt": "2026-12-01T09:00:00.000Z"
+      },
+      {
+        "id": "v1-voc-throughput",
+        "headword": "throughput",
+        "normalizedKey": "throughput",
+        "lemma": "throughput",
+        "type": "WORD",
+        "cefr": "C1",
+        "cefrEstimated": true,
+        "categoryKey": "SOFTWARE_ENGINEERING",
+        "topicId": null,
+        "subtopic": null,
+        "priority": 3,
+        "formality": null,
+        "registerNote": null,
+        "ukUsNote": null,
+        "mnemonic": null,
+        "personalNotes": null,
+        "sourceContext": null,
+        "contentStatus": "DRAFT",
+        "keepAsDraft": false,
+        "completenessScore": 20,
+        "missingFields": [],
+        "contentSource": "MANUAL",
+        "verification": "UNREVIEWED",
+        "fieldProvenance": {},
+        "aiModel": null,
+        "promptVersion": null,
+        "isFavorite": false,
+        "queuedAt": null,
+        "introducedAt": null,
+        "knownAt": "2026-12-02T09:00:00.000Z",
+        "archivedAt": null,
+        "createdAt": "2026-12-01T09:00:00.000Z",
+        "updatedAt": "2026-12-01T09:00:00.000Z"
+      },
+      {
+        "id": "v1-voc-mitigate",
+        "headword": "mitigate",
+        "normalizedKey": "mitigate",
+        "lemma": "mitigate",
+        "type": "WORD",
+        "cefr": "C1",
+        "cefrEstimated": true,
+        "categoryKey": "WORKPLACE",
+        "topicId": null,
+        "subtopic": null,
+        "priority": 3,
+        "formality": null,
+        "registerNote": null,
+        "ukUsNote": null,
+        "mnemonic": "My own old mnemonic",
+        "personalNotes": null,
+        "sourceContext": null,
+        "contentStatus": "INCOMPLETE",
+        "keepAsDraft": false,
+        "completenessScore": 40,
+        "missingFields": [],
+        "contentSource": "MANUAL",
+        "verification": "UNREVIEWED",
+        "fieldProvenance": {},
+        "aiModel": null,
+        "promptVersion": null,
+        "isFavorite": false,
+        "queuedAt": null,
+        "introducedAt": "2026-12-01T09:00:00.000Z",
+        "knownAt": null,
+        "archivedAt": null,
+        "createdAt": "2026-12-01T09:00:00.000Z",
+        "updatedAt": "2026-12-01T09:00:00.000Z"
+      }
+    ],
+    "pronunciation": [
+      {
+        "id": "v1-pron-dep-uk",
+        "vocabularyId": "v1-voc-deprecate",
+        "accent": "UK",
+        "ipa": "/ˈdep.rə.keɪt/"
+      },
+      {
+        "id": "v1-pron-dep-us",
+        "vocabularyId": "v1-voc-deprecate",
+        "accent": "US",
+        "ipa": "/ˈdep.rə.keɪt/"
+      }
+    ],
+    "vocabularySense": [
+      {
+        "id": "v1-sense-deprecate",
+        "vocabularyId": "v1-voc-deprecate",
+        "order": 0,
+        "partOfSpeech": "VERB",
+        "grammar": {
+          "transitivity": "TRANSITIVE",
+          "countability": null,
+          "verbForms": null,
+          "plural": null,
+          "comparative": null,
+          "superlative": null,
+          "prepositions": [],
+          "notesVi": null
+        },
+        "meaningVi": "phản đối; đánh dấu là lỗi thời",
+        "definitionEn": "to mark a feature as outdated and discouraged",
+        "senseNoteVi": null,
+        "synonymException": null,
+        "collocationException": null
+      },
+      {
+        "id": "v1-sense-throughput",
+        "vocabularyId": "v1-voc-throughput",
+        "order": 0,
+        "partOfSpeech": "NOUN",
+        "grammar": {
+          "transitivity": null,
+          "countability": "UNCOUNTABLE",
+          "verbForms": null,
+          "plural": null,
+          "comparative": null,
+          "superlative": null,
+          "prepositions": [],
+          "notesVi": null
+        },
+        "meaningVi": "thông lượng",
+        "definitionEn": "the amount of work a system handles in a given time",
+        "senseNoteVi": null,
+        "synonymException": null,
+        "collocationException": null
+      },
+      {
+        "id": "v1-sense-mitigate",
+        "vocabularyId": "v1-voc-mitigate",
+        "order": 0,
+        "partOfSpeech": "VERB",
+        "grammar": {
+          "transitivity": "TRANSITIVE",
+          "countability": null,
+          "verbForms": null,
+          "plural": null,
+          "comparative": null,
+          "superlative": null,
+          "prepositions": [],
+          "notesVi": null
+        },
+        "meaningVi": "giảm nhẹ",
+        "definitionEn": "to make something bad less severe",
+        "senseNoteVi": null,
+        "synonymException": null,
+        "collocationException": null
+      }
+    ],
+    "exampleSentence": [
+      {
+        "id": "v1-ex-dep-1",
+        "senseId": "v1-sense-deprecate",
+        "order": 0,
+        "kind": "WORKPLACE",
+        "context": null,
+        "en": "We deprecated the old endpoint last month.",
+        "vi": "Chúng tôi đã đánh dấu lỗi thời endpoint cũ vào tháng trước.",
+        "highlights": ["deprecated"],
+        "source": "MANUAL"
+      }
+    ],
+    "synonym": [
+      {
+        "id": "v1-syn-dep-1",
+        "senseId": "v1-sense-deprecate",
+        "order": 0,
+        "word": "phase out",
+        "meaningVi": "loại bỏ dần",
+        "partOfSpeech": "VERB",
+        "note": "Focuses on gradual removal.",
+        "example": "We will phase out the old API.",
+        "source": "MANUAL"
+      }
+    ],
+    "antonym": [],
+    "collocation": [
+      {
+        "id": "v1-col-dep-1",
+        "senseId": "v1-sense-deprecate",
+        "order": 0,
+        "phrase": "deprecate an API",
+        "meaningVi": "đánh dấu API lỗi thời",
+        "example": "They deprecate an API before removing it.",
+        "exampleVi": "Họ đánh dấu API lỗi thời trước khi xóa nó.",
+        "highlights": ["deprecate an API"],
+        "source": "MANUAL"
+      }
+    ],
+    "wordFamily": [
+      {
+        "id": "v1-wf-dep-1",
+        "vocabularyId": "v1-voc-deprecate",
+        "order": 0,
+        "word": "deprecation",
+        "partOfSpeech": "NOUN",
+        "meaningVi": "sự lỗi thời"
+      }
+    ],
+    "usageNote": [
+      {
+        "id": "v1-note-dep-1",
+        "vocabularyId": "v1-voc-deprecate",
+        "kind": "USAGE_NOTE",
+        "order": 0,
+        "label": "Common in software release notes.",
+        "value": null,
+        "explanation": null
+      }
+    ],
+    "vocabularyTag": [
+      {
+        "vocabularyId": "v1-voc-deprecate",
+        "tagId": "v1-tag-legacy"
+      }
+    ],
+    "collectionItem": [
+      {
+        "collectionId": "v1-col-1",
+        "vocabularyId": "v1-voc-deprecate",
+        "addedAt": "2026-12-01T09:00:00.000Z"
+      }
+    ],
+    "vocabularyProgress": [
+      {
+        "vocabularyId": "v1-voc-deprecate",
+        "learningStatus": "LEARNING",
+        "isWeak": false,
+        "weakScore": 0,
+        "weakReasons": [],
+        "recognitionAccuracy": 1,
+        "productionAccuracy": null,
+        "recognitionReviews": 1,
+        "productionReviews": 0,
+        "productionSuccessDays": 0,
+        "attempts": 1,
+        "correctAttempts": 1,
+        "lapses": 0,
+        "hintRate": 0,
+        "medianResponseMs": 4200,
+        "retrievability": 0.95,
+        "stability": 4.5,
+        "difficulty": 5.1,
+        "nextDueAt": "2026-12-10T09:00:00.000Z",
+        "lastReviewedAt": "2026-12-02T09:00:00.000Z",
+        "weakSince": null,
+        "recoveredAt": null,
+        "updatedAt": "2026-12-02T09:00:00.000Z"
+      },
+      {
+        "vocabularyId": "v1-voc-mitigate",
+        "learningStatus": "FAMILIAR",
+        "isWeak": false,
+        "weakScore": 0,
+        "weakReasons": [],
+        "recognitionAccuracy": 1,
+        "productionAccuracy": null,
+        "recognitionReviews": 1,
+        "productionReviews": 0,
+        "productionSuccessDays": 0,
+        "attempts": 1,
+        "correctAttempts": 1,
+        "lapses": 0,
+        "hintRate": 0,
+        "medianResponseMs": 4200,
+        "retrievability": 0.95,
+        "stability": 4.5,
+        "difficulty": 5.1,
+        "nextDueAt": "2026-12-10T09:00:00.000Z",
+        "lastReviewedAt": "2026-12-02T09:00:00.000Z",
+        "weakSince": null,
+        "recoveredAt": null,
+        "updatedAt": "2026-12-02T09:00:00.000Z"
+      }
+    ],
+    "flashcard": [
+      {
+        "id": "v1-card-dep-r",
+        "senseId": "v1-sense-deprecate",
+        "vocabularyId": "v1-voc-deprecate",
+        "kind": "RECOGNITION",
+        "due": "2026-12-10T09:00:00.000Z",
+        "stability": 4.5,
+        "difficulty": 5.1,
+        "elapsedDays": 2,
+        "scheduledDays": 8,
+        "learningSteps": 0,
+        "reps": 3,
+        "lapses": 0,
+        "state": 2,
+        "lastReview": "2026-12-02T09:00:00.000Z",
+        "isLeech": false,
+        "suspended": false,
+        "version": 3,
+        "createdAt": "2026-12-01T09:00:00.000Z",
+        "updatedAt": "2026-12-02T09:00:00.000Z"
+      },
+      {
+        "id": "v1-card-dep-p",
+        "senseId": "v1-sense-deprecate",
+        "vocabularyId": "v1-voc-deprecate",
+        "kind": "PRODUCTION",
+        "due": "2026-12-10T09:00:00.000Z",
+        "stability": 4.5,
+        "difficulty": 5.1,
+        "elapsedDays": 2,
+        "scheduledDays": 8,
+        "learningSteps": 0,
+        "reps": 0,
+        "lapses": 0,
+        "state": 0,
+        "lastReview": "2026-12-02T09:00:00.000Z",
+        "isLeech": false,
+        "suspended": false,
+        "version": 0,
+        "createdAt": "2026-12-01T09:00:00.000Z",
+        "updatedAt": "2026-12-02T09:00:00.000Z"
+      },
+      {
+        "id": "v1-card-mit-r",
+        "senseId": "v1-sense-mitigate",
+        "vocabularyId": "v1-voc-mitigate",
+        "kind": "RECOGNITION",
+        "due": "2026-12-10T09:00:00.000Z",
+        "stability": 4.5,
+        "difficulty": 5.1,
+        "elapsedDays": 2,
+        "scheduledDays": 8,
+        "learningSteps": 0,
+        "reps": 3,
+        "lapses": 0,
+        "state": 2,
+        "lastReview": "2026-12-02T09:00:00.000Z",
+        "isLeech": false,
+        "suspended": false,
+        "version": 3,
+        "createdAt": "2026-12-01T09:00:00.000Z",
+        "updatedAt": "2026-12-02T09:00:00.000Z"
+      }
+    ],
+    "reviewLog": [
+      {
+        "id": "v1-log-1",
+        "cardId": "v1-card-dep-r",
+        "vocabularyId": "v1-voc-deprecate",
+        "kind": "RECOGNITION",
+        "rating": 3,
+        "state": 1,
+        "due": "2026-12-01T09:00:00.000Z",
+        "stability": 1.2,
+        "difficulty": 5.0,
+        "elapsedDays": 0,
+        "lastElapsedDays": 0,
+        "scheduledDays": 1,
+        "learningSteps": 0,
+        "reviewedAt": "2026-12-02T09:00:00.000Z",
+        "intervalDays": 8,
+        "durationMs": 4200,
+        "variant": null,
+        "sessionId": "v1-session-1",
+        "clientRequestId": "v1-req-1",
+        "previousCard": {
+          "state": 1,
+          "reps": 2
+        },
+        "dayKey": "2026-12-02"
+      },
+      {
+        "id": "v1-log-2",
+        "cardId": "v1-card-mit-r",
+        "vocabularyId": "v1-voc-mitigate",
+        "kind": "RECOGNITION",
+        "rating": 4,
+        "state": 1,
+        "due": "2026-12-01T09:00:00.000Z",
+        "stability": 1.2,
+        "difficulty": 5.0,
+        "elapsedDays": 0,
+        "lastElapsedDays": 0,
+        "scheduledDays": 1,
+        "learningSteps": 0,
+        "reviewedAt": "2026-12-02T09:00:00.000Z",
+        "intervalDays": 8,
+        "durationMs": 4200,
+        "variant": null,
+        "sessionId": "v1-session-1",
+        "clientRequestId": "v1-req-2",
+        "previousCard": {
+          "state": 1,
+          "reps": 2
+        },
+        "dayKey": "2026-12-02"
+      }
+    ],
+    "exercise": [
+      {
+        "id": "v1-exercise-1",
+        "type": "CLOZE",
+        "vocabularyId": "v1-voc-deprecate",
+        "source": "AI",
+        "payload": {
+          "sentence": "We ___ the old API."
+        },
+        "promptVersion": null,
+        "usedCount": 1,
+        "createdAt": "2026-12-01T09:00:00.000Z"
+      }
+    ],
+    "exerciseAttempt": [
+      {
+        "id": "v1-attempt-1",
+        "exerciseType": "CLOZE",
+        "exerciseId": "v1-exercise-1",
+        "vocabularyId": "v1-voc-deprecate",
+        "senseId": "v1-sense-deprecate",
+        "skill": "PRODUCTION",
+        "context": "PRACTICE",
+        "sessionId": null,
+        "sessionItemId": null,
+        "prompt": {
+          "text": "We ___ the old API."
+        },
+        "userAnswer": "deprecated",
+        "expectedAnswer": "deprecated",
+        "isCorrect": true,
+        "score": 100,
+        "gradingMethod": "EXACT",
+        "typoDetected": false,
+        "hintUsed": false,
+        "responseMs": 5100,
+        "feedback": null,
+        "confusedWithId": "v1-voc-mitigate",
+        "clientRequestId": "v1-attempt-req-1",
+        "dayKey": "2026-12-02",
+        "createdAt": "2026-12-02T09:00:00.000Z"
+      }
+    ],
+    "learningSession": [
+      {
+        "id": "v1-session-1",
+        "type": "DAILY",
+        "status": "COMPLETED",
+        "dayKey": "2026-12-02",
+        "title": "Daily session",
+        "config": {},
+        "currentIndex": 1,
+        "activeMs": 60000,
+        "startedAt": "2026-12-02T09:00:00.000Z",
+        "pausedAt": null,
+        "completedAt": "2026-12-02T09:00:00.000Z",
+        "summary": null,
+        "updatedAt": "2026-12-02T09:00:00.000Z"
+      }
+    ],
+    "learningSessionItem": [
+      {
+        "id": "v1-session-item-1",
+        "sessionId": "v1-session-1",
+        "order": 0,
+        "step": "REVIEW",
+        "kind": "FLASHCARD",
+        "vocabularyId": "v1-voc-deprecate",
+        "cardId": "v1-card-dep-r",
+        "exerciseType": null,
+        "payload": {
+          "kind": "FLASHCARD",
+          "cardId": "v1-card-dep-r"
+        },
+        "optional": false,
+        "status": "DONE",
+        "result": null,
+        "completedAt": "2026-12-02T09:00:00.000Z"
+      }
+    ],
+    "dailyProgress": [
+      {
+        "dayKey": "2026-12-02",
+        "newWords": 1,
+        "reviews": 2,
+        "correctReviews": 2,
+        "attempts": 1,
+        "correctAttempts": 1,
+        "productionSuccesses": 1,
+        "studyMs": 60000,
+        "xp": 25,
+        "sessionsCompleted": 1,
+        "updatedAt": "2026-12-02T09:00:00.000Z"
+      }
+    ],
+    "xpEvent": [
+      {
+        "id": "v1-xp-1",
+        "key": "review:v1-log-1",
+        "amount": 5,
+        "reason": "review",
+        "dayKey": "2026-12-02",
+        "createdAt": "2026-12-02T09:00:00.000Z"
+      }
+    ],
+    "userAchievement": [
+      {
+        "achievementKey": "first-session",
+        "unlockedAt": "2026-12-02T09:00:00.000Z"
+      }
+    ],
+    "aIConversation": [
+      {
+        "id": "v1-conv-1",
+        "title": "Deprecate vs remove",
+        "contextVocabularyIds": ["v1-voc-deprecate"],
+        "createdAt": "2026-12-01T09:00:00.000Z",
+        "updatedAt": "2026-12-01T09:00:00.000Z"
+      }
+    ],
+    "aIMessage": [
+      {
+        "id": "v1-msg-1",
+        "conversationId": "v1-conv-1",
+        "role": "user",
+        "content": "When do I say deprecate?",
+        "task": null,
+        "structured": null,
+        "createdAt": "2026-12-01T09:00:00.000Z"
+      }
+    ],
+    "aIUsageLog": [
+      {
+        "id": "v1-usage-1",
+        "task": "tutor.chat",
+        "provider": "mock",
+        "model": "mock-1",
+        "inputTokens": 120,
+        "outputTokens": 80,
+        "costUsd": null,
+        "cached": false,
+        "success": true,
+        "errorCode": null,
+        "latencyMs": 300,
+        "createdAt": "2026-12-01T09:00:00.000Z"
+      }
+    ],
+    "importJob": [
+      {
+        "id": "v1-job-1",
+        "kind": "LIST",
+        "status": "COMPLETED",
+        "title": "Old import",
+        "sourceText": "deprecate",
+        "options": {},
+        "total": 1,
+        "processed": 1,
+        "failed": 0,
+        "createdAt": "2026-12-01T09:00:00.000Z",
+        "updatedAt": "2026-12-01T09:00:00.000Z"
+      }
+    ],
+    "importJobItem": [
+      {
+        "id": "v1-job-item-1",
+        "jobId": "v1-job-1",
+        "order": 0,
+        "term": "deprecate",
+        "sourceContext": null,
+        "status": "SAVED",
+        "payload": null,
+        "existingVocabularyId": null,
+        "savedVocabularyId": "v1-voc-deprecate",
+        "error": null,
+        "updatedAt": "2026-12-01T09:00:00.000Z"
+      }
+    ]
+  }
+}

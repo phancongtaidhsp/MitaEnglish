@@ -270,9 +270,14 @@ function BackupSection({ safetyBackups }: { safetyBackups: { file: string; size:
   const [data, setData] = useState<unknown>(null);
   const [preview, setPreview] = useState<{
     exportedAt: string;
+    schemaVersion: number;
+    /** Where the file's words go: the shared library (old single-user file, admin) or the user's own words. */
+    target: "shared" | "private";
     counts: Record<string, number>;
     currentVocabulary: number;
     duplicateVocabulary: number;
+    sharedReferences: number;
+    missingSharedReferences: number;
   } | null>(null);
   const [mode, setMode] = useState<"merge" | "replace">("merge");
   const [confirm, setConfirm] = useState(false);
@@ -296,7 +301,8 @@ function BackupSection({ safetyBackups }: { safetyBackups: { file: string; size:
         method: "POST",
         body: { action: "restore", data, mode, confirm: true },
       });
-      toast.success("Backup restored", { description: `A safety backup of your previous data was saved to ${r.safetyBackup}.` });
+      const file = r.safetyBackup.split(/[\\/]/).pop();
+      toast.success("Backup restored", { description: `A safety backup of your previous data was saved first (${file}).` });
       setPreview(null);
       setData(null);
       router.refresh();
@@ -311,12 +317,12 @@ function BackupSection({ safetyBackups }: { safetyBackups: { file: string; size:
     <Card
       id="data"
       title="Backup & data"
-      description="Complete JSON backups include vocabulary, cards, FSRS state, history, sessions, settings, achievements, notes and collections — never API keys."
+      description="Your JSON backup holds your own words, cards, FSRS state, history, sessions, settings, achievements, notes and collections. Shared library words are referenced, not copied. It never contains your email, password, sign-in sessions or API keys."
     >
       <div className="flex flex-wrap gap-2">
         <Button asChild>
           <a href="/api/backup">
-            <Download /> Download full backup
+            <Download /> Download my backup
           </a>
         </Button>
         <Button asChild variant="outline">
@@ -333,7 +339,8 @@ function BackupSection({ safetyBackups }: { safetyBackups: { file: string; size:
       <div className="rounded-xl border p-4">
         <div className="text-[14px] font-medium">Restore from a backup</div>
         <p className="text-muted-foreground mt-0.5 text-[12.5px]">
-          The file is validated and previewed first. Before restoring, your current data is saved automatically to data/backups/.
+          The file is validated and previewed first. Only your own data is restored; other people&apos;s data and the shared library are
+          never replaced. Before restoring, a safety backup of your current data is saved automatically.
         </p>
         <input
           ref={fileRef}
@@ -353,42 +360,49 @@ function BackupSection({ safetyBackups }: { safetyBackups: { file: string; size:
               {preview.counts.learningSession} sessions.
             </p>
             <p className="text-muted-foreground">
-              Your library currently has {preview.currentVocabulary} entries; {preview.duplicateVocabulary} of the backup&apos;s entries
-              already exist.
+              {preview.target === "shared"
+                ? `This is an older single-user backup: its words go to the shared library, which has ${preview.currentVocabulary} entries; ${preview.duplicateVocabulary} of the backup's words already exist and are only filled in.`
+                : `You have ${preview.currentVocabulary} words of your own; ${preview.duplicateVocabulary} of the backup's words already exist (yours or in the shared library) and are kept as they are.`}
             </p>
+            {preview.missingSharedReferences > 0 && (
+              <p className="text-muted-foreground">
+                {preview.missingSharedReferences} of {preview.sharedReferences} shared library words in this backup are no longer available;
+                your progress on them will be skipped.
+              </p>
+            )}
             <RadioGroup value={mode} onValueChange={(v) => setMode(v as "merge" | "replace")} className="gap-2">
               <label className="flex items-start gap-2">
                 <RadioGroupItem value="merge" className="mt-0.5" />
                 <span>
-                  <b>Merge</b> — keep current data and add what is missing. Existing words are kept as they are.
+                  <b>Merge</b> — keep your current data and add what is missing. Existing words are kept as they are.
                 </span>
               </label>
               <label className="flex items-start gap-2">
                 <RadioGroupItem value="replace" className="mt-0.5" />
                 <span>
-                  <b>Replace</b> — delete all current data and restore the backup exactly.
+                  <b>Replace</b> — delete your own learning data and private words, then restore the backup.
                 </span>
               </label>
             </RadioGroup>
             <Button variant={mode === "replace" ? "destructive" : "default"} onClick={() => setConfirm(true)} disabled={busy}>
-              {busy ? <Loader2 className="animate-spin" /> : null} {mode === "replace" ? "Replace all data…" : "Merge backup…"}
+              {busy ? <Loader2 className="animate-spin" /> : null} {mode === "replace" ? "Replace my data…" : "Merge backup…"}
             </Button>
           </div>
         )}
       </div>
       {safetyBackups.length > 0 && (
         <div className="text-muted-foreground text-[12.5px]">
-          Automatic safety backups (data/backups): {safetyBackups.map((b) => b.file).join(", ")}
+          Automatic safety backups of your data: {safetyBackups.map((b) => b.file).join(", ")}
         </div>
       )}
       <AlertDialog open={confirm} onOpenChange={setConfirm}>
         <AlertDialogContent>
           <AlertDialogHeader>
-            <AlertDialogTitle>{mode === "replace" ? "Replace all learning data?" : "Merge this backup?"}</AlertDialogTitle>
+            <AlertDialogTitle>{mode === "replace" ? "Replace your learning data?" : "Merge this backup?"}</AlertDialogTitle>
             <AlertDialogDescription>
               {mode === "replace"
-                ? "All current vocabulary, cards, history and settings will be replaced by the backup. A safety backup of the current data is written first."
-                : "Missing items from the backup will be added. A safety backup of the current data is written first."}
+                ? "Your private words, cards, history and settings will be replaced by the backup. Shared library words and other people's data are not touched. A safety backup of your current data is written first."
+                : "Missing items from the backup will be added to your account. A safety backup of your current data is written first."}
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>
