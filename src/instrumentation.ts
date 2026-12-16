@@ -12,26 +12,26 @@
  */
 export async function register() {
   if (process.env.NEXT_RUNTIME !== "nodejs") return;
-  await seedSystemSettings();
-  await printSetupCode();
+  // Imported here, after the runtime check, so the edge bundle never pulls in Node or Prisma code.
+  const { getSystemSettings } = await import("@/server/settings/system");
+  const { ensureSetupCode } = await import("@/server/auth/setup-code");
+  await seedSystemSettings(getSystemSettings);
+  await printSetupCode(ensureSetupCode);
 }
 
 const errorName = (error: unknown) => (error instanceof Error ? error.name : "error");
 
-async function seedSystemSettings() {
+async function seedSystemSettings(getSystemSettings: () => Promise<unknown>) {
   try {
-    // Imported here so the edge bundle never pulls in Node or Prisma code.
-    const { getSystemSettings } = await import("@/server/settings/system");
     await getSystemSettings();
   } catch (error) {
     console.error(`VocabFlow: could not initialise the system AI settings (${errorName(error)}).`);
   }
 }
 
-async function printSetupCode() {
+async function printSetupCode(ensureSetupCode: () => Promise<string | null>) {
   let code: string | null;
   try {
-    const { ensureSetupCode } = await import("@/server/auth/setup-code");
     code = await ensureSetupCode();
   } catch (error) {
     console.error(`VocabFlow: could not create the admin setup code (${errorName(error)}).`);
