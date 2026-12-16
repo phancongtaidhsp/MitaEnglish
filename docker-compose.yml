@@ -1,0 +1,25 @@
+services:
+  vocabflow:
+    build: .
+    image: vocabflow:local
+    container_name: vocabflow
+    restart: unless-stopped
+    # Bound to localhost only: the app has no authentication and is for personal use.
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      DATABASE_URL: file:/app/data/vocabflow.db
+      APP_TIMEZONE: ${APP_TIMEZONE:-Asia/Ho_Chi_Minh}
+      TZ: ${APP_TIMEZONE:-Asia/Ho_Chi_Minh}
+      # Optional AI configuration (read from your local .env by docker compose).
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
+      AI_DAILY_BUDGET_USD: ${AI_DAILY_BUDGET_USD:-1}
+      AI_MONTHLY_BUDGET_USD: ${AI_MONTHLY_BUDGET_USD:-10}
+    volumes:
+      - vocabflow-data:/app/data
+
+volumes:
+  vocabflow-data:
+    name: vocabflow-data

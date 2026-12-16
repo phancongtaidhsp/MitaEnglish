@@ -1,0 +1,430 @@
+{
+  "headword": "afford",
+  "lemma": "afford",
+  "type": "WORD",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Money & spending",
+  "subtopic": "Budgets, risks and opportunities",
+  "priority": 5,
+  "pronunciation": { "uk": "/əˈfɔːd/", "us": "/əˈfɔːrd/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "affords",
+          "pastSimple": "afforded",
+          "pastParticiple": "afforded",
+          "presentParticiple": "affording",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Thường đi với can / could / be able to, nhất là ở câu phủ định và nghi vấn: can't afford, could afford, will be able to afford. Cấu trúc: afford + danh từ (afford a car) hoặc afford + to V (afford to travel). Không dùng ở thể bị động với nghĩa này."
+      },
+      "meaningVi": "Có đủ tiền (hoặc đủ thời gian) để mua hoặc làm việc gì.",
+      "definitionEn": "To have enough money or time to pay for something or to do something.",
+      "senseNoteVi": "Nghĩa phổ biến nhất, dùng hằng ngày khi nói về giá cả, tiền nhà, du lịch, ngân sách dự án. Cũng dùng với thời gian: \"can't afford the time\" = không có đủ thời gian.",
+      "synonyms": [
+        {
+          "word": "pay for",
+          "meaningVi": "trả tiền cho",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Describes the act of paying, not the ability to pay. \"I can't afford it\" means it is too expensive for your budget; \"Who paid for it?\" asks about the action.",
+          "example": "My grandparents paid for my first bicycle."
+        },
+        {
+          "word": "have the money for",
+          "meaningVi": "có tiền để (mua/làm gì)",
+          "partOfSpeech": "PHRASE",
+          "note": "A plain, neutral paraphrase; it only refers to money, not to time.",
+          "example": "We don't have the money for a bigger flat at the moment."
+        },
+        {
+          "word": "stretch to",
+          "meaningVi": "(ngân sách) đủ để chi cho",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and mainly British; the subject is usually the money or budget, not the person.",
+          "example": "Our holiday budget won't stretch to a five-star resort this year."
+        },
+        {
+          "word": "manage",
+          "meaningVi": "xoay xở được (khoản tiền)",
+          "partOfSpeech": "VERB",
+          "note": "Informal, with can/could and an amount or item; it suggests paying is possible but may be a little difficult.",
+          "example": "I can manage fifty dollars for the group gift, but not more than that."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "afford the rent",
+          "meaningVi": "đủ tiền trả tiền thuê nhà",
+          "example": "After the price increase, many students in the area can no longer afford the rent.",
+          "exampleVi": "Sau đợt tăng giá, nhiều sinh viên trong khu vực không còn đủ tiền trả tiền thuê nhà nữa.",
+          "highlights": ["afford the rent"]
+        },
+        {
+          "phrase": "can barely afford",
+          "meaningVi": "gần như không đủ tiền để",
+          "example": "When I first moved to the city, I could barely afford a bowl of noodles at the end of the month.",
+          "exampleVi": "Hồi mới lên thành phố, cuối tháng tôi gần như không đủ tiền ăn một tô mì.",
+          "highlights": ["could barely afford"]
+        },
+        {
+          "phrase": "can't afford the time",
+          "meaningVi": "không có đủ thời gian",
+          "example": "She'd love to learn the guitar, but she can't afford the time while she's studying for her master's.",
+          "exampleVi": "Cô ấy rất muốn học guitar nhưng không có đủ thời gian trong lúc đang học thạc sĩ.",
+          "highlights": ["can't afford the time"]
+        },
+        {
+          "phrase": "can easily afford",
+          "meaningVi": "dư sức chi trả",
+          "example": "With two incomes, they can easily afford a weekend away every couple of months.",
+          "exampleVi": "Với hai nguồn thu nhập, họ dư sức đi chơi cuối tuần vài tháng một lần.",
+          "highlights": ["can easily afford"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Annual budget planning",
+          "en": "We can't afford a dedicated QA engineer this year, so developers will need to own more of the testing.",
+          "vi": "Năm nay chúng ta không đủ ngân sách tuyển một kỹ sư QA chuyên trách, nên các developer sẽ phải tự đảm nhận nhiều phần kiểm thử hơn.",
+          "highlights": ["afford"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Choosing tools with a manager",
+          "en": "With the current cloud budget, we can afford either the larger database cluster or the monitoring tool, but not both.",
+          "vi": "Với ngân sách cloud hiện tại, chúng ta đủ tiền cho cụm database lớn hơn hoặc công cụ giám sát, chứ không đủ cho cả hai.",
+          "highlights": ["afford"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "I'd love to refactor the module properly, but we can't afford that much time before the release.",
+          "vi": "Mình rất muốn refactor module này cho đàng hoàng, nhưng trước đợt release thì không có nhiều thời gian đến thế.",
+          "highlights": ["afford"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Housing and young people",
+          "en": "In my city, a lot of young people simply can't afford to buy an apartment, so they rent with friends or live with their parents for longer.",
+          "vi": "Ở thành phố tôi, nhiều người trẻ đơn giản là không đủ tiền mua căn hộ, nên họ thuê chung với bạn hoặc ở với bố mẹ lâu hơn.",
+          "highlights": ["afford"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Cities – rising property prices",
+          "en": "As property prices continue to rise, fewer young families can afford homes near city centres, which pushes them towards the suburbs.",
+          "vi": "Khi giá bất động sản tiếp tục tăng, ngày càng ít gia đình trẻ có khả năng mua nhà gần trung tâm thành phố, điều này đẩy họ ra vùng ngoại ô.",
+          "highlights": ["afford"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "We couldn't afford a hotel in the old town, so we stayed at a cosy homestay by the river instead.",
+          "vi": "Chúng tôi không đủ tiền ở khách sạn trong phố cổ, nên đã ở một homestay ấm cúng bên bờ sông.",
+          "highlights": ["afford"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "be out of someone's price range",
+          "meaningVi": "vượt quá khả năng chi trả",
+          "note": "Used about the thing that is too expensive: \"That car is out of my price range.\""
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "affords",
+          "pastSimple": "afforded",
+          "pastParticiple": "afforded",
+          "presentParticiple": "affording",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Hầu như luôn ở phủ định: can't afford to + V (can't afford to wait), can't afford + danh từ (can't afford mistakes/delays). Dạng trang trọng: can ill afford (= khó mà chịu được)."
+      },
+      "meaningVi": "Có thể làm hoặc để xảy ra điều gì mà không gặp hậu quả nghiêm trọng — thường dùng ở phủ định: không thể để (điều gì) xảy ra.",
+      "definitionEn": "To be able to do or allow something without serious harm; usually used in the negative to say that something would be too risky.",
+      "senseNoteVi": "Không liên quan đến tiền. \"We can't afford to lose this client\" = chúng ta không thể để mất khách hàng này (hậu quả quá lớn). Rất hay dùng trong công việc và bài viết IELTS để nhấn mạnh tính cấp thiết.",
+      "synonyms": [
+        {
+          "word": "risk",
+          "meaningVi": "liều, chấp nhận rủi ro",
+          "partOfSpeech": "VERB",
+          "note": "Expresses the same idea by naming the danger: \"can't afford to lose\" ≈ \"can't risk losing\". Note that risk is followed by -ing, not to + verb.",
+          "example": "We can't risk missing the last ferry back to the mainland."
+        },
+        {
+          "word": "have the luxury of",
+          "meaningVi": "có điều kiện (thời gian, nguồn lực) để",
+          "partOfSpeech": "PHRASE",
+          "note": "Usually negative; it stresses that you lack the time or resources for something desirable, rather than that it is dangerous.",
+          "example": "Small restaurants don't have the luxury of throwing away unsold food every night."
+        },
+        {
+          "word": "be in a position to",
+          "meaningVi": "có điều kiện, có khả năng để",
+          "partOfSpeech": "PHRASE",
+          "note": "More formal; focuses on whether circumstances allow an action, without the strong sense of danger.",
+          "example": "The council is not in a position to cut local taxes this year."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "can't afford to lose",
+          "meaningVi": "không thể để mất",
+          "example": "The team is already two points behind, so they can't afford to lose another match.",
+          "exampleVi": "Đội đang bị dẫn hai điểm, nên không thể để thua thêm trận nào nữa.",
+          "highlights": ["can't afford to lose"]
+        },
+        {
+          "phrase": "can't afford to ignore",
+          "meaningVi": "không thể làm ngơ",
+          "example": "Parents can't afford to ignore the signs of stress in teenagers.",
+          "exampleVi": "Cha mẹ không thể làm ngơ trước những dấu hiệu căng thẳng ở trẻ vị thành niên.",
+          "highlights": ["can't afford to ignore"]
+        },
+        {
+          "phrase": "can't afford another mistake",
+          "meaningVi": "không thể mắc thêm sai lầm nào",
+          "example": "After the delay last month, the builders can't afford another mistake on this project.",
+          "exampleVi": "Sau đợt chậm trễ tháng trước, bên thi công không thể mắc thêm sai lầm nào trong dự án này.",
+          "highlights": ["can't afford another mistake"]
+        },
+        {
+          "phrase": "can ill afford",
+          "meaningVi": "khó mà chịu được (trang trọng)",
+          "example": "Farmers in the region can ill afford another year of drought.",
+          "exampleVi": "Nông dân trong vùng khó mà chịu nổi thêm một năm hạn hán nữa.",
+          "highlights": ["can ill afford"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Account management",
+          "en": "This client brings in a third of our revenue, so we can't afford to lose them over one delayed feature.",
+          "vi": "Khách hàng này mang lại một phần ba doanh thu, nên chúng ta không thể để mất họ chỉ vì một tính năng bị trễ.",
+          "highlights": ["afford"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "We can't afford another outage during the holiday sale, so let's freeze deployments from Friday.",
+          "vi": "Chúng ta không thể để xảy ra thêm một sự cố nào trong đợt sale dịp lễ, nên hãy đóng băng việc deploy từ thứ Sáu.",
+          "highlights": ["afford"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security discussion",
+          "en": "No company can afford to ignore vulnerability alerts in its third-party libraries these days.",
+          "vi": "Ngày nay không công ty nào có thể làm ngơ trước cảnh báo lỗ hổng trong các thư viện bên thứ ba mà họ dùng.",
+          "highlights": ["afford"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – climate change",
+          "en": "Governments can no longer afford to treat climate change as a distant problem, given the rising cost of extreme weather.",
+          "vi": "Các chính phủ không thể tiếp tục coi biến đổi khí hậu là vấn đề xa vời, khi chi phí do thời tiết cực đoan ngày càng tăng.",
+          "highlights": ["afford"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Health and fitness",
+          "en": "You can't afford to skip meals when you're training for a marathon.",
+          "vi": "Khi đang tập luyện cho cuộc chạy marathon thì bạn không thể bỏ bữa được.",
+          "highlights": ["afford"]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "affords",
+          "pastSimple": "afforded",
+          "pastParticiple": "afforded",
+          "presentParticiple": "affording",
+          "irregular": false
+        },
+        "prepositions": ["to"],
+        "notesVi": "Nghĩa trang trọng, dùng được ở mọi thì và cả bị động: afford somebody something (afford us an opportunity), afford something to somebody, be afforded something."
+      },
+      "meaningVi": "(Trang trọng) mang lại, cung cấp, tạo ra (cơ hội, tầm nhìn, sự bảo vệ, sự linh hoạt...).",
+      "definitionEn": "(formal) To give or provide something, such as an opportunity, a view or protection.",
+      "senseNoteVi": "Dùng chủ yếu trong văn viết trang trọng, báo cáo, bài luận IELTS và mô tả địa điểm (afford a view). Chủ ngữ thường là sự vật, tình huống chứ không phải người trả tiền.",
+      "synonyms": [
+        {
+          "word": "provide",
+          "meaningVi": "cung cấp",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and far more common; works in almost every context. Afford sounds more formal and literary.",
+          "example": "The library provides free internet access to all residents."
+        },
+        {
+          "word": "offer",
+          "meaningVi": "mang lại, đem đến",
+          "partOfSpeech": "VERB",
+          "note": "Neutral; very common with views, benefits and opportunities (\"The room offers a sea view\").",
+          "example": "The new train line offers commuters a faster route into the city."
+        },
+        {
+          "word": "give",
+          "meaningVi": "cho, đem lại",
+          "partOfSpeech": "VERB",
+          "note": "The most general and informal choice; it lacks the formal tone of afford.",
+          "example": "Living abroad gave me a completely different view of my own culture."
+        },
+        {
+          "word": "grant",
+          "meaningVi": "ban cho, cấp cho",
+          "partOfSpeech": "VERB",
+          "note": "Formal; usually something given officially by a person or authority (grant permission, grant a visa), not by a place or situation.",
+          "example": "The university granted her an extension on her thesis deadline."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "afford an opportunity",
+          "meaningVi": "mang lại cơ hội",
+          "example": "The exchange programme affords students an opportunity to experience a different education system.",
+          "exampleVi": "Chương trình trao đổi mang lại cho sinh viên cơ hội trải nghiệm một hệ thống giáo dục khác.",
+          "highlights": ["affords students an opportunity"]
+        },
+        {
+          "phrase": "afford a view of",
+          "meaningVi": "cho tầm nhìn ra",
+          "example": "The rooftop bar affords a stunning view of the Han River at night.",
+          "exampleVi": "Quán bar trên sân thượng cho tầm nhìn tuyệt đẹp ra sông Hàn về đêm.",
+          "highlights": ["affords a stunning view of"]
+        },
+        {
+          "phrase": "afford protection",
+          "meaningVi": "mang lại sự bảo vệ",
+          "example": "The thick walls of the old house afford some protection from the summer heat.",
+          "exampleVi": "Những bức tường dày của ngôi nhà cũ phần nào bảo vệ khỏi cái nóng mùa hè.",
+          "highlights": ["afford some protection"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "Splitting the monolith into a few services would afford us more flexibility in how we scale each part.",
+          "vi": "Tách hệ thống monolith thành vài service sẽ mang lại cho chúng ta nhiều linh hoạt hơn trong cách scale từng phần.",
+          "highlights": ["afford"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "Her six-month assignment in the Singapore office afforded her valuable experience with enterprise clients.",
+          "vi": "Sáu tháng công tác ở văn phòng Singapore đã mang lại cho cô ấy kinh nghiệm quý giá khi làm việc với khách hàng doanh nghiệp.",
+          "highlights": ["afforded"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – remote working",
+          "en": "Remote work affords employees greater control over their schedules, although it can blur the boundary between work and private life.",
+          "vi": "Làm việc từ xa mang lại cho nhân viên nhiều quyền chủ động hơn với lịch làm việc, mặc dù nó có thể làm mờ ranh giới giữa công việc và đời sống riêng.",
+          "highlights": ["affords"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "deny",
+          "meaningVi": "không cho, tước đi",
+          "note": "To refuse to give someone something they want or need (deny somebody an opportunity)."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "affordable", "partOfSpeech": "ADJECTIVE", "meaningVi": "giá cả phải chăng" },
+    { "word": "unaffordable", "partOfSpeech": "ADJECTIVE", "meaningVi": "quá đắt, không kham nổi" },
+    { "word": "affordability", "partOfSpeech": "NOUN", "meaningVi": "khả năng chi trả" },
+    { "word": "affordance", "partOfSpeech": "NOUN", "meaningVi": "(thiết kế UX) gợi ý công năng — đặc điểm cho người dùng biết có thể làm gì với một vật/giao diện" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "can/can't/could + afford + noun",
+      "example": "I can't afford a new laptop until my bonus comes through.",
+      "exampleVi": "Tôi chưa đủ tiền mua laptop mới cho đến khi nhận tiền thưởng."
+    },
+    {
+      "pattern": "can't afford + to V",
+      "example": "We can't afford to wait any longer for the supplier's answer.",
+      "exampleVi": "Chúng ta không thể chờ câu trả lời của nhà cung cấp lâu hơn được nữa."
+    },
+    {
+      "pattern": "afford + somebody + something (formal)",
+      "example": "The internship afforded me a chance to work with experienced researchers.",
+      "exampleVi": "Kỳ thực tập đã cho tôi cơ hội làm việc với các nhà nghiên cứu giàu kinh nghiệm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I can't afford for buying a car.",
+      "correct": "I can't afford to buy a car. / I can't afford a car.",
+      "explanationVi": "\"Afford\" đi trực tiếp với danh từ hoặc với \"to + động từ\", không dùng \"for + V-ing\"."
+    },
+    {
+      "incorrect": "This phone is very afford.",
+      "correct": "This phone is very affordable.",
+      "explanationVi": "\"Afford\" là động từ. Muốn nói giá phải chăng phải dùng tính từ \"affordable\"."
+    },
+    {
+      "incorrect": "I don't have enough money to afford it.",
+      "correct": "I can't afford it.",
+      "explanationVi": "Bản thân \"afford\" đã có nghĩa \"đủ tiền\", nên nói \"not enough money to afford\" bị lặp ý. Chỉ cần nói \"I can't afford it\"."
+    },
+    {
+      "incorrect": "The new car was afforded by my parents.",
+      "correct": "My parents paid for the new car.",
+      "explanationVi": "Với nghĩa \"đủ tiền mua\", \"afford\" không dùng ở bị động. Muốn nói ai trả tiền thì dùng \"pay for\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "effort",
+      "explanationVi": "\"Effort\" /ˈefət/ (danh từ: nỗ lực) có cách viết và cách đọc gần giống \"afford\" /əˈfɔːd/ (động từ). Chú ý trọng âm: EF-fort nhưng af-FORD.",
+      "example": "It took a lot of effort to save enough to afford the trip."
+    },
+    {
+      "word": "cheap",
+      "explanationVi": "\"Affordable\" mang nghĩa tích cực (giá hợp lý), còn \"cheap\" có thể ngụ ý kém chất lượng. Trong bài viết IELTS nên dùng \"affordable housing\" thay vì \"cheap housing\".",
+      "example": "The city needs more affordable housing, not cheap, poorly built flats."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Senses 1 and 2 are neutral and used everywhere, from casual chat to IELTS essays. Sense 3 (to provide) is formal and mostly written; in conversation people say \"give\" or \"offer\" instead.",
+  "ukUsNote": "Same spelling and meaning in British and American English. UK pronunciation is non-rhotic /əˈfɔːd/; US pronunciation has /r/: /əˈfɔːrd/. \"Our budget won't stretch to...\" as an alternative is mainly British.",
+  "mnemonic": "\"Afford\" nghe như \"a FORD\" — muốn mua một chiếc xe Ford thì phải đủ tiền đã: can you afford a Ford?",
+  "usageNotes": [
+    "Nghĩa 1 và 2 gần như luôn đi với can/could/be able to; hiếm khi nói \"I afforded it\".",
+    "\"Can't afford to + V\" có thể là về tiền (can't afford to travel) hoặc về rủi ro (can't afford to wait) — dựa vào ngữ cảnh để hiểu.",
+    "Trong IELTS Writing, \"affordable housing\", \"affordability\" và \"cannot afford to ignore\" là những cụm rất hữu ích."
+  ],
+  "relatedWords": ["affordable", "budget", "expense", "cost of living", "price range"],
+  "tags": ["money", "budget", "risk", "formal"]
+}

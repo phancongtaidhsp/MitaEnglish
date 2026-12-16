@@ -1,0 +1,285 @@
+{
+  "headword": "workload",
+  "lemma": "workload",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Workload & wellbeing",
+  "subtopic": "Managing capacity",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈwɜːk.ləʊd/", "us": "/ˈwɝːk.loʊd/" },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "workloads",
+        "prepositions": ["of"],
+        "notesVi": "Danh từ đếm được nhưng thường dùng ở số ít với a/the/my/our: a heavy workload, my workload. Số nhiều (workloads) dùng khi nói về nhiều người: teachers' workloads. Trong văn nói đôi khi bỏ mạo từ (due to high workload), nhưng trong văn viết nên giữ mạo từ hoặc tính từ sở hữu."
+      },
+      "meaningVi": "Khối lượng công việc mà một người hoặc một nhóm phải làm trong một khoảng thời gian.",
+      "definitionEn": "The amount of work that a person or team has to do in a particular period of time.",
+      "senseNoteVi": "Hay đi với tính từ chỉ mức độ (heavy, light, manageable, unrealistic). Dùng khi nói về áp lực công việc, phân chia việc trong nhóm, cân bằng công việc – cuộc sống.",
+      "synonyms": [
+        {
+          "word": "work",
+          "meaningVi": "công việc",
+          "partOfSpeech": "NOUN",
+          "note": "Uncountable and very general (I have a lot of work). Workload stresses the total amount and how heavy it feels; you say \"a heavy workload\" but not \"a heavy work\".",
+          "example": "I have too much work to go to the cinema tonight."
+        },
+        {
+          "word": "load",
+          "meaningVi": "gánh nặng, khối lượng (công việc)",
+          "partOfSpeech": "NOUN",
+          "note": "Less specific; often appears in fixed phrases such as a heavy load or a lighter load, and in teaching load or course load. Workload is clearer in most work contexts.",
+          "example": "She is taking a lighter course load this semester because of her part-time job."
+        },
+        {
+          "word": "caseload",
+          "meaningVi": "số hồ sơ/ca phải xử lý",
+          "partOfSpeech": "NOUN",
+          "note": "Only for professionals who handle cases, such as doctors, lawyers, social workers or support agents. It counts the number of cases, not general work.",
+          "example": "Each social worker in the district has a caseload of over forty families."
+        },
+        {
+          "word": "burden",
+          "meaningVi": "gánh nặng",
+          "partOfSpeech": "NOUN",
+          "note": "Negative and broader: any heavy duty, worry or cost (a financial burden). Use it only when the work feels like a problem.",
+          "example": "Looking after her sick father alone became a heavy burden for her."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "heavy workload",
+          "meaningVi": "khối lượng công việc nặng",
+          "example": "Nurses on the night shift often deal with a heavy workload and very few breaks.",
+          "exampleVi": "Y tá trực ca đêm thường phải gánh khối lượng công việc nặng và rất ít thời gian nghỉ.",
+          "highlights": ["heavy workload"]
+        },
+        {
+          "phrase": "manage your workload",
+          "meaningVi": "quản lý khối lượng công việc",
+          "example": "A simple to-do list helps me manage my workload when several deadlines overlap.",
+          "exampleVi": "Một danh sách việc cần làm đơn giản giúp tôi quản lý khối lượng công việc khi nhiều hạn chót trùng nhau.",
+          "highlights": ["manage my workload"]
+        },
+        {
+          "phrase": "ease the workload",
+          "meaningVi": "giảm bớt khối lượng công việc",
+          "example": "The restaurant hired two part-time staff to ease the workload during Tet.",
+          "exampleVi": "Nhà hàng thuê thêm hai nhân viên bán thời gian để giảm bớt khối lượng công việc dịp Tết.",
+          "highlights": ["ease the workload"]
+        },
+        {
+          "phrase": "share the workload",
+          "meaningVi": "chia sẻ khối lượng công việc",
+          "example": "My flatmates and I share the workload of cooking and cleaning.",
+          "exampleVi": "Tôi và các bạn cùng phòng chia nhau việc nấu ăn và dọn dẹp.",
+          "highlights": ["share the workload"]
+        },
+        {
+          "phrase": "increase in workload",
+          "meaningVi": "sự gia tăng khối lượng công việc",
+          "example": "The accounting team expects a sharp increase in workload at the end of the financial year.",
+          "exampleVi": "Nhóm kế toán dự đoán khối lượng công việc sẽ tăng mạnh vào cuối năm tài chính.",
+          "highlights": ["increase in workload"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "My workload is already quite full this sprint, so could someone else pick up the analytics ticket?",
+          "vi": "Sprint này khối lượng công việc của tôi đã khá đầy rồi, nên có ai khác nhận ticket phân tích dữ liệu được không?",
+          "highlights": ["workload"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "One-on-one with a manager",
+          "en": "I wanted to talk about my workload; between on-call and the migration, I've been working most weekends.",
+          "vi": "Tôi muốn nói về khối lượng công việc của mình; vừa trực on-call vừa làm migration, tôi đã phải làm việc gần như mọi cuối tuần.",
+          "highlights": ["workload"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team lead planning",
+          "en": "Before hiring, we tracked everyone's workload for a month to see whether the problem was capacity or priorities.",
+          "vi": "Trước khi tuyển người, chúng tôi đã theo dõi khối lượng công việc của mọi người trong một tháng để xem vấn đề là thiếu nhân lực hay do sắp xếp ưu tiên.",
+          "highlights": ["workload"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work or studies",
+          "en": "My workload gets pretty intense towards the end of each quarter, so I try to keep my evenings free for a run along the beach to switch off.",
+          "vi": "Khối lượng công việc của tôi khá căng vào cuối mỗi quý, nên tôi cố gắng giữ buổi tối trống để chạy bộ dọc bãi biển cho đầu óc thư giãn.",
+          "highlights": ["workload"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – teachers",
+          "en": "Excessive administrative workloads are one of the main reasons why experienced teachers leave the profession.",
+          "vi": "Khối lượng công việc hành chính quá lớn là một trong những lý do chính khiến các giáo viên có kinh nghiệm rời bỏ nghề.",
+          "highlights": ["workloads"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Talking with a friend",
+          "en": "Sorry I've been so quiet lately — my workload at the new job has been crazy.",
+          "vi": "Xin lỗi dạo này tôi ít liên lạc — khối lượng công việc ở chỗ làm mới nhiều kinh khủng.",
+          "highlights": ["workload"]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "workloads",
+        "prepositions": ["on", "to"],
+        "notesVi": "Trong điện toán đám mây và Kubernetes, workload là danh từ đếm được, thường ở số nhiều: run workloads on Kubernetes, migrate workloads to AWS. Khi nói về mức độ tải, dùng số ít: the system handles a peak workload of 5,000 requests per second."
+      },
+      "meaningVi": "(Điện toán) Lượng xử lý mà hệ thống phải đảm nhận; hoặc một ứng dụng, dịch vụ, tác vụ chạy trên hạ tầng (máy chủ, cloud, cụm Kubernetes).",
+      "definitionEn": "In computing, the amount of processing a system has to handle, or an application, service or job that runs on servers or in the cloud.",
+      "senseNoteVi": "Nghĩa kỹ thuật rất phổ biến với kỹ sư backend/DevOps: \"production workloads\" là các dịch vụ chạy thật trên production; \"workload type\" trong Kubernetes gồm Deployment, StatefulSet, Job... Không nhầm với nghĩa \"khối lượng công việc của con người\".",
+      "synonyms": [
+        {
+          "word": "load",
+          "meaningVi": "tải (lượng yêu cầu lên hệ thống)",
+          "partOfSpeech": "NOUN",
+          "note": "Refers only to the amount of demand on a system at a given time (high load, load testing). It cannot mean an application, which workload can.",
+          "example": "The database struggled under heavy load during the flash sale."
+        },
+        {
+          "word": "traffic",
+          "meaningVi": "lưu lượng truy cập",
+          "partOfSpeech": "NOUN",
+          "note": "Only for requests or data moving over a network or website. Batch jobs and background processing are workloads but not traffic.",
+          "example": "Traffic to the website doubled after the product was featured on the news."
+        },
+        {
+          "word": "job",
+          "meaningVi": "tác vụ (chạy theo lô hoặc theo lịch)",
+          "partOfSpeech": "NOUN",
+          "note": "A single task that runs and finishes, such as a nightly batch job. A workload can also be a long-running service, which is not called a job.",
+          "example": "The backup job runs every night at 2 a.m."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "production workloads",
+          "meaningVi": "các workload chạy trên production",
+          "example": "We don't run production workloads on spot instances because they can be terminated at any time.",
+          "exampleVi": "Chúng tôi không chạy các workload production trên spot instance vì chúng có thể bị dừng bất cứ lúc nào.",
+          "highlights": ["production workloads"]
+        },
+        {
+          "phrase": "migrate workloads",
+          "meaningVi": "di chuyển workload (sang hạ tầng khác)",
+          "example": "The bank plans to migrate most of its workloads to the cloud over the next three years.",
+          "exampleVi": "Ngân hàng dự định chuyển phần lớn workload lên cloud trong ba năm tới.",
+          "highlights": ["migrate most of its workloads"]
+        },
+        {
+          "phrase": "peak workload",
+          "meaningVi": "tải cao điểm",
+          "example": "The cluster must handle the peak workload on Black Friday without manual scaling.",
+          "exampleVi": "Cụm máy chủ phải xử lý được tải cao điểm vào Black Friday mà không cần scale thủ công.",
+          "highlights": ["peak workload"]
+        },
+        {
+          "phrase": "run workloads",
+          "meaningVi": "chạy workload",
+          "example": "Most of our teams now run their workloads on a shared Kubernetes platform.",
+          "exampleVi": "Hầu hết các nhóm của chúng tôi hiện chạy workload của họ trên một nền tảng Kubernetes dùng chung.",
+          "highlights": ["run their workloads"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "GPU nodes are expensive, so we should keep them for machine-learning workloads and move everything else to cheaper instances.",
+          "vi": "Node GPU rất đắt, nên chúng ta chỉ nên dùng cho các workload machine learning và chuyển mọi thứ khác sang instance rẻ hơn.",
+          "highlights": ["workloads"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Capacity planning",
+          "en": "The load test showed that the current setup can only support about half of the expected holiday workload.",
+          "vi": "Bài kiểm thử tải cho thấy cấu hình hiện tại chỉ đáp ứng được khoảng một nửa lượng tải dự kiến vào mùa lễ.",
+          "highlights": ["workload"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "work", "partOfSpeech": "NOUN", "meaningVi": "công việc" },
+    { "word": "load", "partOfSpeech": "NOUN", "meaningVi": "tải, gánh nặng" },
+    { "word": "workload", "partOfSpeech": "NOUN", "meaningVi": "khối lượng công việc; workload (điện toán)" },
+    { "word": "overloaded", "partOfSpeech": "ADJECTIVE", "meaningVi": "quá tải" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a heavy / light / manageable / unrealistic + workload",
+      "example": "Twelve projects at once is an unrealistic workload for one designer.",
+      "exampleVi": "Mười hai dự án cùng lúc là khối lượng công việc không thực tế cho một nhà thiết kế."
+    },
+    {
+      "pattern": "reduce / ease / share / balance + the workload",
+      "example": "Rotating the on-call schedule helps balance the workload across the team.",
+      "exampleVi": "Luân phiên lịch trực giúp cân bằng khối lượng công việc trong nhóm."
+    },
+    {
+      "pattern": "run / migrate + workloads + on / to + platform",
+      "example": "They migrated their legacy workloads to containers last year.",
+      "exampleVi": "Năm ngoái họ đã chuyển các workload cũ sang container."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I have a lot of workloads this week.",
+      "correct": "I have a heavy workload this week. / I have a lot of work this week.",
+      "explanationVi": "Khi nói về một người, workload thường ở số ít với tính từ heavy/light. Muốn nói \"nhiều việc\" thì dùng a lot of work."
+    },
+    {
+      "incorrect": "My workload is very much.",
+      "correct": "My workload is very heavy.",
+      "explanationVi": "Không dùng \"much\" làm vị ngữ để mô tả workload; dùng heavy, huge, too big, unmanageable."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "workflow",
+      "explanationVi": "Workflow = quy trình, chuỗi các bước làm việc. Workload = khối lượng công việc (hoặc tác vụ chạy trên hệ thống).",
+      "example": "We automated the approval workflow with a simple script."
+    },
+    {
+      "word": "overload",
+      "explanationVi": "Overload = sự quá tải / làm quá tải. Workload chỉ là lượng việc, có thể nhẹ hay nặng.",
+      "example": "Information overload makes it hard to focus."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; used in everyday conversation, HR discussions, academic writing and technical documentation. The computing sense is technical jargon used by engineers and cloud providers.",
+  "ukUsNote": "Same spelling and meaning in both varieties; the British vowel /ɜː/ corresponds to rhotic /ɝː/ in American English.",
+  "mnemonic": "work (công việc) + load (gánh, tải): cái \"tải\" công việc bạn phải gánh — với máy chủ thì là tải xử lý nó phải gánh.",
+  "usageNotes": [
+    "Khi xin giảm việc, nói tự nhiên: \"Can we talk about my workload?\" hoặc \"My plate is full\" (thân mật).",
+    "Trong tài liệu Kubernetes, \"workload resources\" là các đối tượng như Deployment, StatefulSet, DaemonSet, Job."
+  ],
+  "relatedWords": ["capacity", "burnout", "bandwidth", "overloaded", "load balancing"],
+  "tags": ["wellbeing", "capacity", "cloud"]
+}

@@ -1,0 +1,405 @@
+{
+  "headword": "redundant",
+  "lemma": "redundant",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability & code quality",
+  "subtopic": "Unnecessary vs. deliberate duplication",
+  "priority": 4,
+  "pronunciation": { "uk": "/rɪˈdʌn.dənt/", "us": "/rɪˈdʌn.dənt/" },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Thường không dùng dạng so sánh hơn; hay đi với completely/largely/somewhat redundant. Mẫu rất hay gặp: render/make something redundant (khiến cái gì trở nên thừa)."
+      },
+      "meaningVi": "Thừa, dư thừa, không còn cần thiết (vì đã có cái khác làm việc đó hoặc không còn tác dụng); lặp lại một cách không cần thiết.",
+      "definitionEn": "Not needed any more, or not needed because something else already does the same job; repeated without any useful purpose.",
+      "senseNoteVi": "Dùng cho code, kiểm tra, bước trong quy trình, thông tin, từ ngữ trong câu văn. Mang sắc thái phê bình nhẹ: thứ này nên bỏ đi. Rất hữu ích khi tự sửa bài IELTS Writing: loại bỏ các từ redundant (ví dụ \"return back\", \"repeat again\").",
+      "synonyms": [
+        {
+          "word": "unnecessary",
+          "meaningVi": "không cần thiết",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "General and neutral. Redundant is more specific: something is unnecessary because something else already covers it or because it repeats.",
+          "example": "Please remove the unnecessary logging before merging."
+        },
+        {
+          "word": "superfluous",
+          "meaningVi": "thừa thãi, vô ích",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Formal and literary; often about details, words or decoration that add nothing. Rare in casual engineering chat.",
+          "example": "The report was clear and contained no superfluous detail."
+        },
+        {
+          "word": "needless",
+          "meaningVi": "không cần thiết, vô cớ",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Usually describes something bad that could have been avoided (needless risk, needless delay), not duplicated items.",
+          "example": "Skipping the tests exposed us to needless risk."
+        },
+        {
+          "word": "obsolete",
+          "meaningVi": "lỗi thời",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Means no longer used because something newer has replaced it. Only overlaps with redundant when the reason is replacement, not repetition.",
+          "example": "Fax machines are almost obsolete in most offices."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "redundant code",
+          "meaningVi": "code thừa",
+          "example": "The linter flags redundant code such as imports that are never used.",
+          "exampleVi": "Linter đánh dấu code thừa, chẳng hạn như các import không bao giờ được dùng.",
+          "highlights": ["redundant code"]
+        },
+        {
+          "phrase": "render something redundant",
+          "meaningVi": "khiến cái gì trở nên thừa",
+          "example": "The new monitoring tool rendered our home-made scripts redundant.",
+          "exampleVi": "Công cụ giám sát mới đã khiến các script tự viết của chúng tôi trở nên thừa.",
+          "highlights": ["rendered", "redundant"]
+        },
+        {
+          "phrase": "completely redundant",
+          "meaningVi": "hoàn toàn thừa",
+          "example": "That meeting was completely redundant; everything was already in the email.",
+          "exampleVi": "Buổi họp đó hoàn toàn thừa; mọi thứ đã có trong email rồi.",
+          "highlights": ["completely redundant"]
+        },
+        {
+          "phrase": "a redundant check",
+          "meaningVi": "một bước kiểm tra thừa",
+          "example": "Removing a redundant check in the hot path saved a few milliseconds per request.",
+          "exampleVi": "Bỏ một bước kiểm tra thừa trong đoạn code chạy nhiều nhất đã tiết kiệm vài mili giây mỗi request.",
+          "highlights": ["a redundant check"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This null check is redundant; the function above already guarantees that the value is defined.",
+          "vi": "Bước kiểm tra null này là thừa; hàm phía trên đã đảm bảo giá trị luôn được định nghĩa.",
+          "highlights": ["redundant"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Reviewing documentation",
+          "en": "The second paragraph feels redundant because it repeats what the summary already says.",
+          "vi": "Đoạn thứ hai có vẻ thừa vì nó lặp lại những gì phần tóm tắt đã nói.",
+          "highlights": ["redundant"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Process improvement",
+          "en": "Once the new dashboard is live, the weekly status email will become redundant.",
+          "vi": "Khi dashboard mới chạy chính thức, email báo cáo tình hình hằng tuần sẽ trở nên thừa.",
+          "highlights": ["redundant"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and everyday life",
+          "en": "With GPS on every phone, paper maps feel pretty much redundant now, at least in big cities.",
+          "vi": "Với GPS trên mọi chiếc điện thoại, bản đồ giấy giờ gần như thừa, ít nhất là ở các thành phố lớn.",
+          "highlights": ["redundant"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work and automation",
+          "en": "Some argue that automation will render many traditional office skills redundant within a single generation.",
+          "vi": "Một số người cho rằng tự động hóa sẽ khiến nhiều kỹ năng văn phòng truyền thống trở nên thừa thãi chỉ trong vòng một thế hệ.",
+          "highlights": ["redundant"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Learning English",
+          "en": "My teacher circled \"return back\" in my essay and wrote that the word \"back\" was redundant.",
+          "vi": "Cô giáo khoanh tròn cụm \"return back\" trong bài luận của tôi và ghi rằng chữ \"back\" là thừa.",
+          "highlights": ["redundant"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "essential",
+          "meaningVi": "thiết yếu",
+          "note": "Absolutely necessary; cannot be removed."
+        },
+        {
+          "word": "necessary",
+          "meaningVi": "cần thiết",
+          "note": "Needed for a purpose."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": ["across"],
+        "notesVi": "Tính từ không so sánh; có thể dùng fully/partially redundant. Hay đi với across: redundant across availability zones/regions. Danh từ \"redundancy\" (sự dự phòng) dùng rất nhiều: build in redundancy, add redundancy."
+      },
+      "meaningVi": "Dự phòng (có chủ đích): được nhân bản hoặc trang bị thêm để khi một thành phần hỏng thì thành phần khác thay thế, giúp hệ thống không bị gián đoạn.",
+      "definitionEn": "In engineering, deliberately duplicated so that if one part fails, another identical part can take over and the system keeps working.",
+      "senseNoteVi": "Nghĩa này TÍCH CỰC, trái ngược sắc thái với nghĩa 1: sự trùng lặp là có chủ đích để tăng độ tin cậy. Ví dụ: hai nguồn điện, nhiều replica database, nhiều availability zone. Cần đọc ngữ cảnh để biết \"redundant\" đang khen hay chê.",
+      "synonyms": [
+        {
+          "word": "backup",
+          "meaningVi": "dự phòng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Used before a noun (a backup generator, a backup server). It usually means a spare that waits until needed, while redundant parts may all run at the same time.",
+          "example": "The office has a backup generator in case of power cuts."
+        },
+        {
+          "word": "standby",
+          "meaningVi": "ở chế độ chờ, dự bị",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Specifically a component that is ready but inactive until the main one fails (a standby database). Redundant is broader.",
+          "example": "If the primary fails, the standby replica is promoted automatically."
+        },
+        {
+          "word": "duplicate",
+          "meaningVi": "trùng lặp, nhân bản",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Neutral and literal: an exact copy. It does not by itself say the copy exists for reliability; context must make that clear.",
+          "example": "We keep duplicate copies of the contracts in two different offices."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "redundant power supply",
+          "meaningVi": "nguồn điện dự phòng",
+          "example": "Each rack has a redundant power supply, so one failed unit doesn't take the servers down.",
+          "exampleVi": "Mỗi tủ rack có nguồn điện dự phòng, nên một bộ nguồn hỏng sẽ không làm sập các máy chủ.",
+          "highlights": ["redundant power supply"]
+        },
+        {
+          "phrase": "fully redundant",
+          "meaningVi": "dự phòng hoàn toàn",
+          "example": "Our network is fully redundant, with two separate internet providers.",
+          "exampleVi": "Mạng của chúng tôi được dự phòng hoàn toàn, với hai nhà cung cấp internet riêng biệt.",
+          "highlights": ["fully redundant"]
+        },
+        {
+          "phrase": "redundant across zones/regions",
+          "meaningVi": "dự phòng trên nhiều vùng/region",
+          "example": "The storage layer is redundant across three availability zones.",
+          "exampleVi": "Tầng lưu trữ được dự phòng trên ba availability zone.",
+          "highlights": ["redundant across"]
+        },
+        {
+          "phrase": "redundant servers",
+          "meaningVi": "các máy chủ dự phòng",
+          "example": "The game company runs redundant servers in Tokyo and Singapore for launch day.",
+          "exampleVi": "Công ty game vận hành các máy chủ dự phòng ở Tokyo và Singapore cho ngày ra mắt.",
+          "highlights": ["redundant servers"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Infrastructure review",
+          "en": "The database is the only component that isn't redundant, so if that one node dies, the whole product goes down.",
+          "vi": "Database là thành phần duy nhất không có dự phòng, nên nếu node đó chết thì toàn bộ sản phẩm sẽ sập.",
+          "highlights": ["redundant"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem",
+          "en": "Fortunately the load balancer was redundant, so traffic failed over to the second instance within seconds.",
+          "vi": "May mắn là load balancer có dự phòng, nên lưu lượng đã được chuyển sang instance thứ hai chỉ trong vài giây.",
+          "highlights": ["redundant"]
+        },
+        {
+          "kind": "GENERAL",
+          "context": "Public infrastructure",
+          "en": "Hospitals usually have redundant power systems so that life-support machines keep running during a blackout.",
+          "vi": "Các bệnh viện thường có hệ thống điện dự phòng để máy hỗ trợ sự sống vẫn hoạt động khi mất điện.",
+          "highlights": ["redundant"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "single point of failure",
+          "meaningVi": "điểm lỗi duy nhất",
+          "note": "A component with no redundancy: if it fails, the whole system fails. A contrasting concept rather than an adjective antonym."
+        },
+        {
+          "word": "non-redundant",
+          "meaningVi": "không có dự phòng",
+          "note": "Technical term for a setup with only one copy of a component."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Gần như luôn dùng trong cấu trúc bị động \"be made redundant\" (người hoặc vị trí công việc). Danh từ: redundancy (đếm được khi chỉ từng trường hợp: 200 redundancies; còn redundancy pay = tiền trợ cấp thôi việc)."
+      },
+      "meaningVi": "(Chủ yếu Anh-Anh) bị cho thôi việc vì vị trí công việc không còn cần thiết (do cắt giảm, tái cơ cấu), không phải do lỗi của người lao động.",
+      "definitionEn": "Mainly British: having lost your job because your employer no longer needs anyone to do it, not because of anything you did wrong.",
+      "senseNoteVi": "Rất phổ biến trong tin tức và công ty ở Anh, Úc, châu Âu. Người Mỹ thường nói \"be laid off\". Khác với \"be fired\" (bị đuổi việc vì lỗi cá nhân). Người làm ở công ty quốc tế nên hiểu nghĩa này để đọc email thông báo tái cơ cấu.",
+      "synonyms": [
+        {
+          "word": "be laid off",
+          "meaningVi": "bị cho nghỉ việc (do cắt giảm)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "The usual American expression and also common in British English. Very close in meaning; it can also describe temporary job loss.",
+          "example": "Several of my friends were laid off when the startup ran out of money."
+        },
+        {
+          "word": "be let go",
+          "meaningVi": "bị cho thôi việc",
+          "partOfSpeech": "PHRASE",
+          "note": "A softer, more indirect expression. It can be used for job cuts or for dismissal, so it is less precise than \"made redundant\".",
+          "example": "She was let go after the two departments merged."
+        },
+        {
+          "word": "lose one's job",
+          "meaningVi": "mất việc",
+          "partOfSpeech": "PHRASE",
+          "note": "General and neutral; does not say why the person lost the job.",
+          "example": "Thousands of factory workers lost their jobs during the crisis."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "be made redundant",
+          "meaningVi": "bị cho thôi việc do cắt giảm",
+          "example": "My uncle was made redundant after twenty years at the same bank.",
+          "exampleVi": "Chú tôi bị cho thôi việc do cắt giảm sau hai mươi năm làm ở cùng một ngân hàng.",
+          "highlights": ["was made redundant"]
+        },
+        {
+          "phrase": "face being made redundant",
+          "meaningVi": "đứng trước nguy cơ bị cắt giảm",
+          "example": "Hundreds of airline staff face being made redundant this winter.",
+          "exampleVi": "Hàng trăm nhân viên hãng hàng không đứng trước nguy cơ bị cắt giảm trong mùa đông này.",
+          "highlights": ["face being made redundant"]
+        },
+        {
+          "phrase": "redundancy package",
+          "meaningVi": "gói trợ cấp thôi việc",
+          "example": "She used her redundancy package to pay for a data science course.",
+          "exampleVi": "Cô ấy dùng gói trợ cấp thôi việc để trả tiền cho một khóa học khoa học dữ liệu.",
+          "highlights": ["redundancy package"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Company news",
+          "en": "Around forty people were made redundant when the company closed its London office.",
+          "vi": "Khoảng bốn mươi người đã bị cho thôi việc khi công ty đóng cửa văn phòng ở London.",
+          "highlights": ["made redundant"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Conversation with HR",
+          "en": "If your role is made redundant, you're entitled to at least three months' pay and help finding a new position.",
+          "vi": "Nếu vị trí của bạn bị cắt giảm, bạn được hưởng ít nhất ba tháng lương và được hỗ trợ tìm vị trí mới.",
+          "highlights": ["made redundant"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "hire",
+          "meaningVi": "tuyển dụng",
+          "note": "To give someone a job; a contrasting action rather than an adjective antonym."
+        },
+        {
+          "word": "retained",
+          "meaningVi": "được giữ lại",
+          "note": "Used about staff who keep their jobs during cuts: \"Only half the team was retained.\""
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "redundant", "partOfSpeech": "ADJECTIVE", "meaningVi": "thừa; dự phòng; bị cắt giảm (việc làm)" },
+    { "word": "redundancy", "partOfSpeech": "NOUN", "meaningVi": "sự dư thừa; sự dự phòng; sự cắt giảm nhân sự" },
+    { "word": "redundantly", "partOfSpeech": "ADVERB", "meaningVi": "một cách thừa thãi; theo cách dự phòng" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "render/make + something + redundant",
+      "example": "Automatic formatting made our long style guide largely redundant.",
+      "exampleVi": "Định dạng tự động đã khiến bản hướng dẫn style dài của chúng tôi gần như thừa."
+    },
+    {
+      "pattern": "build in / add + redundancy (noun)",
+      "example": "We added redundancy at every layer after last year's outage.",
+      "exampleVi": "Chúng tôi đã thêm cơ chế dự phòng ở mọi tầng sau sự cố năm ngoái."
+    },
+    {
+      "pattern": "be made redundant (passive, job loss)",
+      "example": "Nobody in our team was made redundant during the restructure.",
+      "exampleVi": "Không ai trong nhóm chúng tôi bị cắt giảm trong đợt tái cơ cấu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I was redundant last year, so I started freelancing.",
+      "correct": "I was made redundant last year, so I started freelancing.",
+      "explanationVi": "Với nghĩa mất việc, cấu trúc chuẩn là \"be made redundant\". \"I was redundant\" nghe như \"tôi là người thừa\"."
+    },
+    {
+      "incorrect": "We have redundant resources, so we can afford a bigger team.",
+      "correct": "We have abundant resources, so we can afford a bigger team.",
+      "explanationVi": "Abundant = dồi dào (tích cực). Redundant = thừa, không cần (nghĩa 1) hoặc dự phòng (nghĩa 2). Hai từ có vần giống nhau nên dễ nhầm."
+    },
+    {
+      "incorrect": "This sentence has a redundancy word.",
+      "correct": "This sentence has a redundant word.",
+      "explanationVi": "Trước danh từ cần tính từ redundant; redundancy là danh từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "abundant",
+      "explanationVi": "Abundant = nhiều, dồi dào (thường là tốt). Redundant = thừa đến mức không cần, hoặc nhân bản để dự phòng.",
+      "example": "Data was abundant, but half of the columns were redundant."
+    },
+    {
+      "word": "fired",
+      "explanationVi": "Be fired = bị đuổi việc vì lỗi hoặc làm việc kém. Be made redundant = mất việc vì vị trí không còn cần, không phải lỗi của người đó.",
+      "example": "He wasn't fired; his whole department was made redundant."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral. Sense 1 is common in reviews, editing and essays; sense 2 is technical (infrastructure, engineering); sense 3 is standard in British workplace and news language and is the polite, official way to describe job cuts.",
+  "ukUsNote": "Senses 1 and 2 are the same in both varieties. Sense 3 (be made redundant) is mainly British, Irish and Australian; American English normally says \"be laid off\".",
+  "mnemonic": "Gốc Latin \"redundare\" = tràn ra (re- + unda = sóng). Nước tràn ra khỏi cốc là phần thừa (nghĩa 1); kỹ sư cố ý đổ thêm một cốc dự phòng (nghĩa 2); công ty \"tràn\" người thì cắt bớt (nghĩa 3).",
+  "usageNotes": [
+    "Đọc ngữ cảnh để biết sắc thái: \"redundant code\" là chê (nên xóa), \"redundant servers\" là khen (an toàn hơn).",
+    "Trong IELTS Writing, tránh các cụm thừa (redundant phrases) như \"return back\", \"repeat again\", \"future plans\", \"free gift\".",
+    "Khi giao tiếp với người Mỹ, nói \"laid off\" thay vì \"made redundant\" để tránh hiểu nhầm."
+  ],
+  "relatedWords": ["redundancy", "failover", "single point of failure", "high availability", "duplicate", "laid off"],
+  "tags": ["reliability", "infrastructure", "code-quality", "workplace"]
+}

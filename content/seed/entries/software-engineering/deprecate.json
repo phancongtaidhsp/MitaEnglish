@@ -1,0 +1,207 @@
+{
+  "headword": "deprecate",
+  "lemma": "deprecate",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "API & versioning",
+  "subtopic": "Phasing out features",
+  "priority": 4,
+  "pronunciation": { "uk": "/ˈdep.rə.keɪt/", "us": "/ˈdep.rə.keɪt/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "deprecates",
+          "pastSimple": "deprecated",
+          "pastParticiple": "deprecated",
+          "presentParticiple": "deprecating",
+          "irregular": false
+        },
+        "prepositions": ["in favour of", "in"],
+        "notesVi": "Rất hay dùng ở bị động hoặc dạng tính từ: \"This method is deprecated.\" / \"a deprecated API\". Mẫu: deprecated in favour of X (bị thay thế bởi X), deprecated in v2.0 (từ phiên bản 2.0)."
+      },
+      "meaningVi": "Đánh dấu (API, hàm, tính năng, phiên bản) là lỗi thời, không còn khuyến khích sử dụng và thường sẽ bị gỡ bỏ trong tương lai.",
+      "definitionEn": "In software, to officially mark a feature, function or API as outdated and no longer recommended, usually because it will be removed later.",
+      "senseNoteVi": "Deprecated KHÔNG có nghĩa là đã bị xóa: nó vẫn chạy, nhưng có cảnh báo và người dùng nên chuyển sang cách mới. Quy trình thường là: deprecate → thông báo thời hạn → remove. Kỹ sư Việt thường giữ nguyên từ \"deprecated\".",
+      "synonyms": [
+        {
+          "word": "phase out",
+          "meaningVi": "loại bỏ dần",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Describes the whole gradual process of stopping something over time. Deprecating is often the first, formal step of phasing something out.",
+          "example": "The bank is phasing out paper statements over the next two years."
+        },
+        {
+          "word": "sunset",
+          "meaningVi": "cho ngừng dần, khai tử (sản phẩm, tính năng)",
+          "partOfSpeech": "VERB",
+          "note": "Business and product jargon; usually refers to ending a whole product or service. Deprecate is the precise technical word for APIs and functions.",
+          "example": "The company decided to sunset its desktop app and focus on mobile."
+        },
+        {
+          "word": "retire",
+          "meaningVi": "ngừng sử dụng, cho \"nghỉ hưu\"",
+          "partOfSpeech": "VERB",
+          "note": "Means stopping using something completely (retire a server, retire a service). It usually describes the end point, while deprecate describes the warning stage.",
+          "example": "We finally retired the last on-premise server last month."
+        },
+        {
+          "word": "discontinue",
+          "meaningVi": "ngừng cung cấp, ngừng sản xuất",
+          "partOfSpeech": "VERB",
+          "note": "Formal and general; common for products and services that are no longer made or offered. It does not imply a transition period with warnings.",
+          "example": "That model of headphones has been discontinued, so spare parts are hard to find."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "deprecated in favour of",
+          "meaningVi": "bị thay thế (khuyến nghị dùng cái khác) bởi",
+          "example": "The old config format is deprecated in favour of YAML.",
+          "exampleVi": "Định dạng cấu hình cũ đã bị thay thế bởi YAML và không còn được khuyến khích dùng.",
+          "highlights": ["deprecated in favour of"]
+        },
+        {
+          "phrase": "deprecate an endpoint",
+          "meaningVi": "đánh dấu một endpoint là lỗi thời",
+          "example": "We plan to deprecate the search endpoint once all clients use the new query API.",
+          "exampleVi": "Chúng tôi dự định đánh dấu endpoint search là lỗi thời khi mọi client đã dùng API truy vấn mới.",
+          "highlights": ["deprecate the search endpoint"]
+        },
+        {
+          "phrase": "officially deprecated",
+          "meaningVi": "chính thức bị đánh dấu lỗi thời",
+          "example": "Python 2 was officially deprecated long before its final end-of-life date.",
+          "exampleVi": "Python 2 đã chính thức bị đánh dấu lỗi thời từ lâu trước ngày ngừng hỗ trợ cuối cùng.",
+          "highlights": ["officially deprecated"]
+        },
+        {
+          "phrase": "deprecation warning",
+          "meaningVi": "cảnh báo lỗi thời",
+          "example": "The build passes, but it prints dozens of deprecation warnings we should clean up.",
+          "exampleVi": "Build vẫn thành công, nhưng nó in ra hàng chục cảnh báo deprecated mà chúng ta nên dọn dẹp.",
+          "highlights": ["deprecation warnings"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to API integrators",
+          "en": "Version 1 of the orders API is deprecated and will be removed on 31 March, so please migrate to version 2 before then.",
+          "vi": "Phiên bản 1 của API orders đã bị đánh dấu lỗi thời và sẽ bị gỡ bỏ vào ngày 31 tháng 3, vì vậy vui lòng chuyển sang phiên bản 2 trước thời điểm đó.",
+          "highlights": ["deprecated"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "That helper was deprecated two releases ago; could you switch to the new date library instead?",
+          "vi": "Hàm helper đó đã bị deprecated từ hai bản phát hành trước rồi; bạn chuyển sang thư viện ngày tháng mới được không?",
+          "highlights": ["deprecated"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Product planning meeting",
+          "en": "Before we deprecate the old login flow, we need to check how many enterprise customers still depend on it.",
+          "vi": "Trước khi đánh dấu luồng đăng nhập cũ là lỗi thời, chúng ta cần kiểm tra còn bao nhiêu khách hàng doanh nghiệp đang phụ thuộc vào nó.",
+          "highlights": ["deprecate"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and consumers",
+          "en": "It really annoys me when a company deprecates a feature I rely on, like offline maps, and just tells everyone to upgrade.",
+          "vi": "Tôi thực sự bực mình khi một công ty khai tử một tính năng tôi đang dựa vào, như bản đồ ngoại tuyến, rồi chỉ bảo mọi người nâng cấp.",
+          "highlights": ["deprecates"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and older people",
+          "en": "When widely used digital services are deprecated without adequate notice, older citizens who depend on them may be cut off from essential support.",
+          "vi": "Khi các dịch vụ số được sử dụng rộng rãi bị loại bỏ dần mà không thông báo đầy đủ, những người cao tuổi phụ thuộc vào chúng có thể bị cắt đứt khỏi sự hỗ trợ thiết yếu.",
+          "highlights": ["deprecated"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "reinstate",
+          "meaningVi": "khôi phục, đưa trở lại",
+          "note": "To bring back something that was removed or stopped, for example a feature that users missed."
+        },
+        {
+          "word": "introduce",
+          "meaningVi": "giới thiệu, đưa vào (cái mới)",
+          "note": "To add a new feature or API, the opposite stage of its life cycle."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "deprecate", "partOfSpeech": "VERB", "meaningVi": "đánh dấu lỗi thời; (trang trọng) chê bai, phản đối" },
+    { "word": "deprecated", "partOfSpeech": "ADJECTIVE", "meaningVi": "lỗi thời, không còn khuyến khích dùng" },
+    { "word": "deprecation", "partOfSpeech": "NOUN", "meaningVi": "sự đánh dấu lỗi thời (deprecation notice/warning)" },
+    { "word": "self-deprecating", "partOfSpeech": "ADJECTIVE", "meaningVi": "tự trào, hay tự chê mình (self-deprecating humour)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "something + is deprecated (+ in version X)",
+      "example": "This flag is deprecated in version 4 and ignored in version 5.",
+      "exampleVi": "Cờ này bị đánh dấu lỗi thời ở phiên bản 4 và bị bỏ qua ở phiên bản 5."
+    },
+    {
+      "pattern": "deprecated in favour of + noun",
+      "example": "The callback API is deprecated in favour of promises.",
+      "exampleVi": "API dạng callback đã bị thay thế bởi promise."
+    },
+    {
+      "pattern": "a deprecated + noun (API / method / field)",
+      "example": "The scanner found three deprecated methods in the payment module.",
+      "exampleVi": "Công cụ quét tìm thấy ba phương thức lỗi thời trong module thanh toán."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This function has been depreciated.",
+      "correct": "This function has been deprecated.",
+      "explanationVi": "Depreciate (có chữ i) nghĩa là mất giá, khấu hao (xe, tiền tệ, tài sản). Với code dùng deprecate. Lỗi này rất phổ biến, kể cả với người bản xứ."
+    },
+    {
+      "incorrect": "We deprecated the endpoint, so now it returns 404.",
+      "correct": "We removed the endpoint, so now it returns 404. / We deprecated the endpoint, and it will be removed next quarter.",
+      "explanationVi": "Deprecated vẫn còn hoạt động; nếu đã gỡ bỏ thì dùng removed/deleted."
+    },
+    {
+      "incorrect": "This API is deprecate.",
+      "correct": "This API is deprecated.",
+      "explanationVi": "Sau \"is\" cần dạng phân từ/tính từ deprecated; deprecate là động từ nguyên mẫu."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "depreciate",
+      "explanationVi": "Depreciate = mất giá trị theo thời gian (xe, tài sản, tiền tệ); depreciation = khấu hao. Deprecate = đánh dấu lỗi thời (code) hoặc chê bai (trang trọng).",
+      "example": "Our laptops depreciate over three years, and the tool we use to track them is deprecated."
+    },
+    {
+      "word": "obsolete",
+      "explanationVi": "Obsolete = đã lỗi thời hoàn toàn, không còn được dùng. Deprecated = vẫn dùng được nhưng không khuyến khích, sắp bị loại bỏ.",
+      "example": "The flag is deprecated now and will be obsolete once v3 ships."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "The software sense is standard technical vocabulary in docs, changelogs and code reviews. Outside tech, \"deprecate\" means to express disapproval and is very formal and rare; the adjective \"self-deprecating\" (making fun of yourself) is much more common in everyday English.",
+  "ukUsNote": "Same spelling in both varieties. British English writes \"in favour of\", American English \"in favor of\".",
+  "mnemonic": "Gốc Latin \"deprecari\" = cầu xin cho điều gì đó tránh xa. Một API deprecated giống như được \"cầu mong\" rời đi: vẫn đang ở đây nhưng mọi người được khuyên tránh xa nó.",
+  "usageNotes": [
+    "Nhiều ngôn ngữ có cú pháp riêng để đánh dấu: @deprecated trong JSDoc/Java, #[deprecated] trong Rust.",
+    "Một thông báo deprecation tốt nên ghi rõ: cái gì bị deprecated, dùng gì thay thế, và hạn chót bị gỡ bỏ.",
+    "Nghĩa ngoài tech (chê bai, phản đối) rất trang trọng và hiếm; hãy dùng nghĩa này một cách thận trọng."
+  ],
+  "relatedWords": ["end-of-life", "breaking change", "migration", "backward compatible", "phase out", "legacy"],
+  "tags": ["api", "versioning", "release"]
+}

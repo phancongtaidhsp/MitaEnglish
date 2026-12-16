@@ -1,0 +1,245 @@
+{
+  "headword": "clarify",
+  "lemma": "clarify",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Communication & clarity",
+  "subtopic": "Explaining and checking understanding",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈklær.ɪ.faɪ/", "us": "/ˈkler.ə.faɪ/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "clarifies",
+          "pastSimple": "clarified",
+          "pastParticiple": "clarified",
+          "presentParticiple": "clarifying",
+          "irregular": false
+        },
+        "prepositions": ["with", "for"],
+        "notesVi": "Ngoại động từ: clarify + danh từ (clarify the requirements) hoặc clarify + mệnh đề wh- (clarify what/whether/how...). Không dùng \"clarify about\". Muốn nói làm rõ cho ai thì dùng \"clarify something for someone\", không nói \"clarify someone\". Trong văn nói, tân ngữ thường được lược khi đã rõ ngữ cảnh: \"Could you clarify?\", \"Just to clarify, ...\"."
+      },
+      "meaningVi": "Làm rõ, giải thích rõ hơn để người khác hiểu đúng; xác nhận lại cho rõ ràng.",
+      "definitionEn": "To make something easier to understand by explaining it in more detail or removing confusion about it.",
+      "senseNoteVi": "Dùng rất nhiều khi trao đổi yêu cầu (requirement), email, Slack, họp: hỏi lại cho chắc (\"Could you clarify...?\"), hoặc chủ động giải thích lại điều mình nói (\"Let me clarify\"). Sắc thái lịch sự, chuyên nghiệp — hay hơn nhiều so với hỏi thẳng \"What do you mean?\". Cũng dùng trong văn bản trang trọng: luật, chính sách, báo cáo.",
+      "synonyms": [
+        {
+          "word": "explain",
+          "meaningVi": "giải thích",
+          "partOfSpeech": "VERB",
+          "note": "The general word for helping someone understand something, even for the first time. Clarify suggests that something was already said but was unclear or could be misunderstood.",
+          "example": "Can you explain how the new leave policy works?"
+        },
+        {
+          "word": "make clear",
+          "meaningVi": "làm cho rõ, nói rõ",
+          "partOfSpeech": "PHRASE",
+          "note": "Neutral and very common; it can also mean stating your position firmly (\"She made it clear that she disagreed\"), which clarify does not usually express.",
+          "example": "The manager made it clear that overtime would be paid."
+        },
+        {
+          "word": "spell out",
+          "meaningVi": "nói rõ từng chi tiết",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; means explaining something very explicitly, often because someone has not understood. It can sound slightly impatient (\"Do I have to spell it out?\").",
+          "example": "The contract spells out exactly who owns the data."
+        },
+        {
+          "word": "clear up",
+          "meaningVi": "làm sáng tỏ, giải tỏa (hiểu lầm)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used mainly with confusion, a misunderstanding or a mystery. You clear up a misunderstanding, but you clarify a requirement or a rule.",
+          "example": "A quick call cleared up the misunderstanding about the delivery date."
+        },
+        {
+          "word": "elucidate",
+          "meaningVi": "làm sáng tỏ (trang trọng)",
+          "partOfSpeech": "VERB",
+          "note": "Very formal and academic; rare in everyday workplace talk. Use clarify in emails and meetings.",
+          "example": "The study aims to elucidate the causes of the decline in bee populations."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "clarify the requirements",
+          "meaningVi": "làm rõ yêu cầu",
+          "example": "Before estimating the task, I booked a call with the product owner to clarify the requirements.",
+          "exampleVi": "Trước khi ước lượng task, tôi đặt một cuộc gọi với product owner để làm rõ yêu cầu.",
+          "highlights": ["clarify the requirements"]
+        },
+        {
+          "phrase": "clarify the scope",
+          "meaningVi": "làm rõ phạm vi (công việc, dự án)",
+          "example": "The client asked us to clarify the scope of the second phase in writing.",
+          "exampleVi": "Khách hàng yêu cầu chúng tôi làm rõ phạm vi của giai đoạn hai bằng văn bản.",
+          "highlights": ["clarify the scope"]
+        },
+        {
+          "phrase": "just to clarify",
+          "meaningVi": "cho rõ thêm / xin làm rõ là (mở đầu câu)",
+          "example": "Just to clarify, are we presenting to the whole board or only to the finance team?",
+          "exampleVi": "Cho em hỏi lại cho rõ, mình sẽ thuyết trình trước toàn bộ ban giám đốc hay chỉ với nhóm tài chính?",
+          "highlights": ["Just to clarify"]
+        },
+        {
+          "phrase": "clarify a point",
+          "meaningVi": "làm rõ một ý",
+          "example": "Let me clarify one point from my earlier email: the budget covers travel but not hotels.",
+          "exampleVi": "Cho phép tôi làm rõ một ý trong email trước: ngân sách bao gồm chi phí đi lại nhưng không bao gồm khách sạn.",
+          "highlights": ["clarify one point"]
+        },
+        {
+          "phrase": "seek to clarify",
+          "meaningVi": "tìm cách làm rõ (trang trọng)",
+          "example": "The new guidelines seek to clarify how employees can claim remote-work expenses.",
+          "exampleVi": "Hướng dẫn mới nhằm làm rõ cách nhân viên có thể yêu cầu hoàn chi phí làm việc từ xa.",
+          "highlights": ["seek to clarify"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement clarification",
+          "en": "Could you clarify whether the export feature needs to support Excel files, or is CSV enough?",
+          "vi": "Anh có thể làm rõ giúp em là tính năng export cần hỗ trợ file Excel, hay chỉ CSV là đủ?",
+          "highlights": ["clarify"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to a teammate",
+          "en": "Sorry, my last message was a bit confusing, so let me clarify: the meeting has moved to Thursday, not canceled.",
+          "vi": "Xin lỗi, tin nhắn trước của mình hơi khó hiểu, để mình nói rõ lại: cuộc họp được dời sang thứ Năm chứ không bị hủy.",
+          "highlights": ["clarify"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to HR",
+          "en": "I would be grateful if you could clarify how many days of annual leave I can carry over to next year.",
+          "vi": "Tôi rất cảm ơn nếu chị có thể giải thích rõ tôi được chuyển bao nhiêu ngày phép năm sang năm sau.",
+          "highlights": ["clarify"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I renamed the variable and added a short comment to clarify why we skip the first record.",
+          "vi": "Tôi đã đổi tên biến và thêm một comment ngắn để làm rõ vì sao chúng ta bỏ qua bản ghi đầu tiên.",
+          "highlights": ["clarify"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Education and teachers",
+          "en": "I think a good teacher is someone who doesn't mind clarifying the same idea three or four times until everyone gets it.",
+          "vi": "Tôi nghĩ một giáo viên giỏi là người không ngại giải thích lại cùng một ý ba bốn lần cho đến khi ai cũng hiểu.",
+          "highlights": ["clarifying"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Consumer protection and online shopping",
+          "en": "Legislation should clarify the rights of online shoppers, particularly when goods arrive damaged or are never delivered.",
+          "vi": "Luật pháp cần làm rõ quyền lợi của người mua sắm trực tuyến, đặc biệt khi hàng hóa bị hư hỏng hoặc không bao giờ được giao.",
+          "highlights": ["clarify"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Renting a flat",
+          "en": "Before signing the lease, I asked the landlord to clarify who pays for repairs if the air conditioner breaks.",
+          "vi": "Trước khi ký hợp đồng thuê, tôi đã nhờ chủ nhà nói rõ ai sẽ trả tiền sửa nếu máy lạnh bị hỏng.",
+          "highlights": ["clarify"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "confuse",
+          "meaningVi": "làm rối, gây nhầm lẫn",
+          "note": "To make something harder to understand or make someone uncertain."
+        },
+        {
+          "word": "obscure",
+          "meaningVi": "làm mờ, che khuất (ý nghĩa)",
+          "note": "Formal; to make the meaning or truth of something difficult to see."
+        },
+        {
+          "word": "complicate",
+          "meaningVi": "làm phức tạp thêm",
+          "note": "To make something more difficult to understand or deal with."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "clarify", "partOfSpeech": "VERB", "meaningVi": "làm rõ" },
+    { "word": "clarification", "partOfSpeech": "NOUN", "meaningVi": "sự làm rõ, lời giải thích thêm" },
+    { "word": "clarity", "partOfSpeech": "NOUN", "meaningVi": "sự rõ ràng, mạch lạc" },
+    { "word": "clear", "partOfSpeech": "ADJECTIVE", "meaningVi": "rõ ràng" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "clarify + noun (the requirements / the scope / a point)",
+      "example": "We need to clarify the acceptance criteria before the sprint starts.",
+      "exampleVi": "Chúng ta cần làm rõ tiêu chí nghiệm thu trước khi sprint bắt đầu."
+    },
+    {
+      "pattern": "clarify + what / whether / how / why + clause",
+      "example": "Can you clarify what you mean by \"real-time\" in this ticket?",
+      "exampleVi": "Anh có thể làm rõ \"real-time\" trong ticket này nghĩa là gì không?"
+    },
+    {
+      "pattern": "clarify + something + with + someone",
+      "example": "I'll clarify the budget with the finance team and get back to you.",
+      "exampleVi": "Tôi sẽ làm rõ ngân sách với bộ phận tài chính rồi phản hồi lại anh."
+    },
+    {
+      "pattern": "ask for / seek clarification (on something)",
+      "example": "Several candidates asked for clarification on the salary range.",
+      "exampleVi": "Một vài ứng viên đã đề nghị làm rõ về khoảng lương."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Can you clarify about the deadline?",
+      "correct": "Can you clarify the deadline? / Can you give some clarification about the deadline?",
+      "explanationVi": "Clarify là ngoại động từ, đi thẳng với tân ngữ. Không thêm \"about\" sau clarify (khác với danh từ clarification có thể đi với \"about/on\")."
+    },
+    {
+      "incorrect": "Could you clarify me this point?",
+      "correct": "Could you clarify this point for me?",
+      "explanationVi": "Clarify không nhận người làm tân ngữ trực tiếp. Dùng \"clarify something for someone\" hoặc \"explain something to someone\"."
+    },
+    {
+      "incorrect": "I need some clarifies on the design.",
+      "correct": "I need some clarification on the design.",
+      "explanationVi": "Danh từ của clarify là \"clarification\", không phải \"clarify\". Clarification thường dùng không đếm được: \"some clarification\", \"for clarification\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "clarity",
+      "explanationVi": "Clarity là sự rõ ràng (tính chất của một bài viết, giọng nói, suy nghĩ), còn clarification là hành động hoặc lời giải thích để làm rõ. Khi xin giải thích thêm về một điểm cụ thể, cách nói chuẩn là \"ask for clarification\"; \"ask for/need more clarity\" cũng gặp trong công sở nhưng mang nghĩa chung chung hơn (cần mọi thứ rõ ràng hơn).",
+      "example": "Her writing has great clarity. / I emailed the client for clarification."
+    },
+    {
+      "word": "classify",
+      "explanationVi": "Classify = phân loại (sắp xếp vào nhóm). Âm đầu giống clarify nên người học hay nói nhầm.",
+      "example": "The system classifies tickets by urgency."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to slightly formal; safe in emails, meetings and documents. \"Could you clarify...?\" is a polite, professional way to say \"I don't understand\". In very casual chat people may just say \"What do you mean?\".",
+  "ukUsNote": "Same spelling and meaning in British and American English. The first vowel differs: /æ/ in British English, /e/ in American English.",
+  "mnemonic": "\"Clarify\" có gốc \"clar-\" giống \"clear\" (rõ ràng): clarify = make clear — làm cho trong suốt, rõ ràng như nước trong.",
+  "usageNotes": [
+    "\"Just to clarify, ...\" và \"Let me clarify ...\" là hai cách mở đầu rất tự nhiên khi muốn xác nhận lại hoặc giải thích lại trong cuộc họp.",
+    "Hỏi lại để làm rõ không phải là dấu hiệu kém; trong môi trường quốc tế, \"Could you clarify...?\" được xem là chuyên nghiệp và giúp tránh làm sai yêu cầu.",
+    "Danh từ clarification thường dùng trong cụm \"ask for / need / seek clarification (on something)\"."
+  ],
+  "relatedWords": ["clarification", "follow-up question", "requirement", "misunderstanding", "align"],
+  "tags": ["communication", "meetings", "requirements"]
+}

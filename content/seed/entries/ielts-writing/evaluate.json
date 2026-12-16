@@ -1,0 +1,208 @@
+{
+  "headword": "evaluate",
+  "lemma": "evaluate",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Academic vocabulary",
+  "subtopic": "Assessing and judging",
+  "priority": 5,
+  "pronunciation": { "uk": "/ɪˈvæl.ju.eɪt/", "us": "/ɪˈvæl.ju.eɪt/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "evaluates",
+          "pastSimple": "evaluated",
+          "pastParticiple": "evaluated",
+          "presentParticiple": "evaluating",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Ngoại động từ, theo sau trực tiếp là tân ngữ (evaluate the results), không thêm \"about\". Có thể theo sau bởi mệnh đề wh-: evaluate whether/how/what... Dạng bị động rất phổ biến: Students are evaluated on..."
+      },
+      "meaningVi": "Đánh giá, thẩm định (chất lượng, giá trị, hiệu quả của điều gì) sau khi xem xét kỹ.",
+      "definitionEn": "To think carefully about something in order to judge how good, useful, effective or important it is.",
+      "senseNoteVi": "Dùng khi xem xét một cách có hệ thống, thường dựa trên tiêu chí hoặc dữ liệu: đánh giá giải pháp, chính sách, hiệu quả công việc, công cụ mới. KHÔNG mang nghĩa \"đánh giá cao\" (khen ngợi) như trong tiếng Việt — nghĩa đó dùng \"appreciate\" hoặc \"think highly of\".",
+      "synonyms": [
+        {
+          "word": "assess",
+          "meaningVi": "đánh giá, ước định",
+          "partOfSpeech": "VERB",
+          "note": "Very close and often interchangeable; assess is especially common for measuring the size of a risk, damage or a student's level.",
+          "example": "Engineers were sent to assess the damage after the storm."
+        },
+        {
+          "word": "appraise",
+          "meaningVi": "thẩm định, đánh giá (giá trị)",
+          "partOfSpeech": "VERB",
+          "note": "More formal; often used for officially judging the value of property or an employee's performance.",
+          "example": "The flat was appraised at well below the asking price."
+        },
+        {
+          "word": "judge",
+          "meaningVi": "đánh giá, phán xét",
+          "partOfSpeech": "VERB",
+          "note": "More general and can be personal or subjective; evaluate suggests a careful, systematic process.",
+          "example": "It's too early to judge whether the new policy has worked."
+        },
+        {
+          "word": "weigh up",
+          "meaningVi": "cân nhắc",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Less formal; used when comparing advantages and disadvantages before making a decision.",
+          "example": "She weighed up the pros and cons before accepting the job offer."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "evaluate the effectiveness of",
+          "meaningVi": "đánh giá hiệu quả của",
+          "example": "Researchers are trying to evaluate the effectiveness of the new vaccine in older adults.",
+          "exampleVi": "Các nhà nghiên cứu đang cố gắng đánh giá hiệu quả của loại vắc-xin mới ở người cao tuổi.",
+          "highlights": ["evaluate the effectiveness of"]
+        },
+        {
+          "phrase": "carefully evaluate",
+          "meaningVi": "đánh giá cẩn thận",
+          "example": "Parents should carefully evaluate the apps their children use every day.",
+          "exampleVi": "Phụ huynh nên đánh giá cẩn thận những ứng dụng mà con mình dùng hằng ngày.",
+          "highlights": ["carefully evaluate"]
+        },
+        {
+          "phrase": "evaluate the options",
+          "meaningVi": "đánh giá các phương án",
+          "example": "We spent a week evaluating the options before choosing a new monitoring tool.",
+          "exampleVi": "Chúng tôi dành một tuần để đánh giá các phương án trước khi chọn công cụ giám sát mới.",
+          "highlights": ["evaluating the options"]
+        },
+        {
+          "phrase": "evaluate performance",
+          "meaningVi": "đánh giá hiệu suất, kết quả làm việc",
+          "example": "Many companies now evaluate performance twice a year instead of once.",
+          "exampleVi": "Nhiều công ty hiện đánh giá hiệu suất làm việc hai lần một năm thay vì một lần.",
+          "highlights": ["evaluate performance"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture decision",
+          "en": "Before we migrate, we need to evaluate how each message broker behaves under peak load.",
+          "vi": "Trước khi chuyển đổi, chúng ta cần đánh giá xem mỗi message broker hoạt động thế nào khi tải cao điểm.",
+          "highlights": ["evaluate"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager about AI tools",
+          "en": "I've been evaluating a few AI coding assistants, and I'll share a short comparison by Friday.",
+          "vi": "Em đang đánh giá thử vài công cụ AI hỗ trợ viết code, và sẽ gửi anh một bảng so sánh ngắn trước thứ Sáu.",
+          "highlights": ["evaluating"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "Engineers here are evaluated not only on delivery but also on how they support their teammates.",
+          "vi": "Kỹ sư ở đây được đánh giá không chỉ dựa trên kết quả bàn giao mà còn dựa trên cách họ hỗ trợ đồng đội.",
+          "highlights": ["evaluated"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe an important decision you made",
+          "en": "Before I accepted the offer, I sat down and evaluated everything — the salary, the commute and whether I'd actually learn anything.",
+          "vi": "Trước khi nhận lời mời làm việc, tôi đã ngồi xuống và cân nhắc mọi thứ — lương, đường đi làm và liệu mình có thực sự học hỏi được gì không.",
+          "highlights": ["evaluated"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education",
+          "en": "Schools should teach students to evaluate online information critically rather than accept it at face value.",
+          "vi": "Nhà trường nên dạy học sinh đánh giá thông tin trên mạng một cách có phản biện thay vì tin ngay vào bề ngoài của nó.",
+          "highlights": ["evaluate"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Crime",
+          "en": "When rehabilitation programmes are evaluated, the key measure is whether former prisoners go on to reoffend.",
+          "vi": "Khi đánh giá các chương trình cải tạo, thước đo quan trọng nhất là liệu những người từng ngồi tù có tái phạm hay không.",
+          "highlights": ["evaluated"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shopping",
+          "en": "I always read a few reviews to evaluate a camera lens before I spend that much money on it.",
+          "vi": "Mình luôn đọc vài bài review để đánh giá một ống kính máy ảnh trước khi bỏ ra nhiều tiền như thế.",
+          "highlights": ["evaluate"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "evaluate", "partOfSpeech": "VERB", "meaningVi": "đánh giá" },
+    { "word": "evaluation", "partOfSpeech": "NOUN", "meaningVi": "sự đánh giá" },
+    { "word": "evaluator", "partOfSpeech": "NOUN", "meaningVi": "người đánh giá" },
+    { "word": "evaluative", "partOfSpeech": "ADJECTIVE", "meaningVi": "mang tính đánh giá" },
+    { "word": "value", "partOfSpeech": "NOUN", "meaningVi": "giá trị" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "evaluate + noun",
+      "example": "The committee will evaluate all proposals next month.",
+      "exampleVi": "Hội đồng sẽ đánh giá tất cả các đề xuất vào tháng tới."
+    },
+    {
+      "pattern": "evaluate + whether/how/what + clause",
+      "example": "It is difficult to evaluate whether the campaign changed people's behaviour.",
+      "exampleVi": "Rất khó đánh giá liệu chiến dịch có thay đổi hành vi của mọi người hay không."
+    },
+    {
+      "pattern": "be evaluated on/by/according to + criteria",
+      "example": "Applicants are evaluated according to their experience and language skills.",
+      "exampleVi": "Ứng viên được đánh giá dựa trên kinh nghiệm và kỹ năng ngôn ngữ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to evaluate about the new tool.",
+      "correct": "We need to evaluate the new tool.",
+      "explanationVi": "Evaluate là ngoại động từ, đi thẳng với tân ngữ. Không dùng \"about\" dù tiếng Việt nói \"đánh giá về\"."
+    },
+    {
+      "incorrect": "My manager evaluated my work very high.",
+      "correct": "My manager thinks very highly of my work. / My manager really appreciated my work.",
+      "explanationVi": "\"Đánh giá cao\" (khen, trân trọng) trong tiếng Việt KHÔNG dịch là \"evaluate high\". Dùng \"think highly of\", \"appreciate\" hoặc \"rate highly\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "estimate",
+      "explanationVi": "Estimate = ước tính (con số, thời gian, chi phí) khi chưa có số liệu chính xác. Evaluate = đánh giá chất lượng, hiệu quả, giá trị.",
+      "example": "We estimated the task at three days, but the evaluation of the result took another week."
+    },
+    {
+      "word": "value",
+      "explanationVi": "Value (động từ) = coi trọng, quý trọng hoặc định giá bằng tiền. Evaluate = xem xét để đánh giá tốt/xấu, hiệu quả hay không.",
+      "example": "I really value honest feedback from my teammates."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Neutral to formal; standard in academic writing, reports and performance reviews. In casual speech people may say \"check out\", \"look at\" or \"see how good something is\".",
+  "ukUsNote": "Same spelling and meaning in both varieties. The noun is evaluation in both.",
+  "mnemonic": "e-VALU-ate chứa \"value\" (giá trị): evaluate = tìm ra giá trị thật của một thứ gì đó.",
+  "usageNotes": [
+    "Trong đề IELTS, \"evaluate\" thường xuất hiện trong yêu cầu đọc hiểu hoặc khi bàn về tư duy phản biện (critical thinking): evaluate sources, evaluate evidence.",
+    "Trong công việc, \"evaluate\" hay dùng khi thử nghiệm công cụ, thư viện, nhà cung cấp trước khi quyết định (vendor evaluation, tool evaluation)."
+  ],
+  "relatedWords": ["assessment", "criteria", "benchmark", "review", "critical thinking"],
+  "tags": ["academic", "judgement", "decision-making"]
+}

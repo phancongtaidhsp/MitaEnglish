@@ -1,0 +1,174 @@
+{
+  "headword": "stakeholder",
+  "lemma": "stakeholder",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Project management",
+  "subtopic": "People and roles",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈsteɪkˌhəʊl.də/", "us": "/ˈsteɪkˌhoʊl.dɚ/" },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "stakeholders",
+        "prepositions": ["in"],
+        "notesVi": "Danh từ đếm được, thường dùng số nhiều: key stakeholders, all stakeholders. Có thể dùng như tính từ đứng trước danh từ: stakeholder meeting, stakeholder management. \"A stakeholder in something\" = người có quyền lợi liên quan đến việc gì."
+      },
+      "meaningVi": "Bên liên quan: cá nhân, nhóm hoặc tổ chức có quyền lợi, trách nhiệm hoặc bị ảnh hưởng bởi một dự án, quyết định hay doanh nghiệp.",
+      "definitionEn": "A person, group or organisation that is involved in a project, business or decision, or is affected by its results, and therefore cares about what happens.",
+      "senseNoteVi": "Trong dự án phần mềm, stakeholder có thể là khách hàng, product owner, ban giám đốc, đội vận hành, bộ phận pháp chế, người dùng cuối... Trong xã hội, có thể là người dân, chính quyền, doanh nghiệp. Khác với shareholder (cổ đông) — người sở hữu cổ phần.",
+      "synonyms": [
+        {
+          "word": "interested party",
+          "meaningVi": "bên có quyền lợi liên quan",
+          "partOfSpeech": "PHRASE",
+          "note": "More formal and often legal or official; it focuses on having something to gain or lose. Stakeholder is the normal word in project and business management.",
+          "example": "All interested parties may submit comments on the planning application before 30 June."
+        },
+        {
+          "word": "party",
+          "meaningVi": "bên (trong một thỏa thuận, tranh chấp)",
+          "partOfSpeech": "NOUN",
+          "note": "Used for each side in an agreement, contract or dispute (both parties, the parties involved). It is narrower than stakeholder: someone affected by a project is a stakeholder but not necessarily a party to a contract.",
+          "example": "The contract can only be changed if both parties agree in writing."
+        }
+      ],
+      "synonymException": "English has no other single word with the same broad meaning. Words such as shareholder, investor, client or partner describe only specific kinds of stakeholder and would be inaccurate as general synonyms.",
+      "collocations": [
+        {
+          "phrase": "key stakeholders",
+          "meaningVi": "các bên liên quan chủ chốt",
+          "example": "We invited the key stakeholders to the demo so they could give feedback early.",
+          "exampleVi": "Chúng tôi đã mời các bên liên quan chủ chốt đến buổi demo để họ góp ý sớm.",
+          "highlights": ["key stakeholders"]
+        },
+        {
+          "phrase": "internal / external stakeholders",
+          "meaningVi": "các bên liên quan trong / ngoài tổ chức",
+          "example": "The report was written for external stakeholders such as regulators and local residents.",
+          "exampleVi": "Báo cáo được viết cho các bên liên quan bên ngoài như cơ quan quản lý và người dân địa phương.",
+          "highlights": ["external stakeholders"]
+        },
+        {
+          "phrase": "stakeholder management",
+          "meaningVi": "quản lý các bên liên quan",
+          "example": "Good stakeholder management is often harder than the technical work itself.",
+          "exampleVi": "Quản lý tốt các bên liên quan thường khó hơn cả phần việc kỹ thuật.",
+          "highlights": ["stakeholder management"]
+        },
+        {
+          "phrase": "consult stakeholders",
+          "meaningVi": "tham vấn các bên liên quan",
+          "example": "The council promised to consult stakeholders before closing the night market.",
+          "exampleVi": "Hội đồng thành phố hứa sẽ tham vấn các bên liên quan trước khi đóng cửa chợ đêm.",
+          "highlights": ["consult stakeholders"]
+        },
+        {
+          "phrase": "a stakeholder in something",
+          "meaningVi": "một bên có quyền lợi trong việc gì",
+          "example": "Every employee should feel like a stakeholder in the company's success.",
+          "exampleVi": "Mỗi nhân viên nên cảm thấy mình là người có quyền lợi gắn với thành công của công ty.",
+          "highlights": ["a stakeholder in"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture decision",
+          "en": "Before we replace the authentication service, we need sign-off from every stakeholder, including security and customer support.",
+          "vi": "Trước khi thay thế dịch vụ xác thực, chúng ta cần sự phê duyệt của mọi bên liên quan, bao gồm cả nhóm bảo mật và chăm sóc khách hàng.",
+          "highlights": ["stakeholder"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project management",
+          "en": "The project manager sends a one-page update to stakeholders every Friday, highlighting risks and upcoming milestones.",
+          "vi": "Quản lý dự án gửi bản cập nhật một trang cho các bên liên quan vào mỗi thứ Sáu, nêu bật các rủi ro và mốc sắp tới.",
+          "highlights": ["stakeholders"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Office relocation",
+          "en": "Moving the office affects many stakeholders, from employees with long commutes to the cleaning company we work with.",
+          "vi": "Việc chuyển văn phòng ảnh hưởng đến nhiều bên liên quan, từ những nhân viên phải đi làm xa đến công ty vệ sinh mà chúng tôi hợp tác.",
+          "highlights": ["stakeholders"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Tourism and local communities",
+          "en": "I think local people are the most important stakeholders in tourism, yet they're often the last ones to be asked what they want.",
+          "vi": "Tôi nghĩ người dân địa phương là bên liên quan quan trọng nhất trong du lịch, vậy mà họ thường là những người cuối cùng được hỏi ý kiến.",
+          "highlights": ["stakeholders"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – urban development",
+          "en": "Large infrastructure projects are more likely to succeed when all stakeholders, including residents and environmental groups, are consulted from the outset.",
+          "vi": "Các dự án hạ tầng lớn có nhiều khả năng thành công hơn khi tất cả các bên liên quan, kể cả người dân và các nhóm bảo vệ môi trường, được tham vấn ngay từ đầu.",
+          "highlights": ["stakeholders"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Apartment building meeting",
+          "en": "As owners, we're all stakeholders in how the building's maintenance fund is spent.",
+          "vi": "Là chủ căn hộ, tất cả chúng ta đều có quyền lợi liên quan đến cách sử dụng quỹ bảo trì của tòa nhà.",
+          "highlights": ["stakeholders"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "stake", "partOfSpeech": "NOUN", "meaningVi": "phần quyền lợi, cổ phần (have a stake in something)" },
+    { "word": "stakeholder", "partOfSpeech": "NOUN", "meaningVi": "bên liên quan" },
+    { "word": "stakes", "partOfSpeech": "NOUN", "meaningVi": "điều được ăn thua, mức độ quan trọng (the stakes are high)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "stakeholder + noun (meeting / feedback / management / map)",
+      "example": "We'll present the roadmap at next Tuesday's stakeholder meeting.",
+      "exampleVi": "Chúng ta sẽ trình bày lộ trình tại buổi họp với các bên liên quan vào thứ Ba tới."
+    },
+    {
+      "pattern": "be + a stakeholder + in + something",
+      "example": "Parents are important stakeholders in school reform.",
+      "exampleVi": "Phụ huynh là bên liên quan quan trọng trong cải cách giáo dục."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The stakeholders of our company received dividends this year.",
+      "correct": "The shareholders of our company received dividends this year.",
+      "explanationVi": "Người nhận cổ tức là shareholder (cổ đông). Stakeholder rộng hơn nhiều: bất kỳ ai bị ảnh hưởng hoặc có quyền lợi liên quan."
+    },
+    {
+      "incorrect": "We need to inform all stakeholder.",
+      "correct": "We need to inform all stakeholders.",
+      "explanationVi": "Stakeholder là danh từ đếm được; sau all/many/key phải dùng số nhiều."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "shareholder",
+      "explanationVi": "Shareholder (Mỹ: stockholder) = cổ đông, người sở hữu cổ phần công ty. Mọi cổ đông đều là stakeholder, nhưng không phải stakeholder nào cũng là cổ đông.",
+      "example": "Shareholders voted to approve the merger."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Standard in business, project management, government and academic writing. In casual speech people may say \"everyone involved\" or \"the people affected\".",
+  "ukUsNote": "Same spelling and meaning; the US pronunciation ends in /dɚ/ with a rhotic r, while the British ends in /də/.",
+  "mnemonic": "stake (phần lợi ích đặt cược) + holder (người nắm giữ): người nắm giữ một phần lợi ích trong dự án — dự án thành hay bại đều ảnh hưởng đến họ.",
+  "usageNotes": [
+    "Trong dự án phần mềm, \"stakeholder\" thường gồm cả những người không viết code: kinh doanh, pháp chế, chăm sóc khách hàng, người dùng cuối.",
+    "\"Stakeholder map\" là sơ đồ phân loại các bên liên quan theo mức độ ảnh hưởng và mức độ quan tâm."
+  ],
+  "relatedWords": ["shareholder", "sign-off", "product owner", "requirements", "stakeholder map"],
+  "tags": ["project management", "business"]
+}

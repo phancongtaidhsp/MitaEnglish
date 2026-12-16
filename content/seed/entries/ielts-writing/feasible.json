@@ -1,0 +1,214 @@
+{
+  "headword": "feasible",
+  "lemma": "feasible",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Academic vocabulary",
+  "subtopic": "Evaluating solutions",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈfiː.zə.bəl/", "us": "/ˈfiː.zə.bəl/" },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": "more feasible",
+        "superlative": "most feasible",
+        "prepositions": ["for"],
+        "notesVi": "Dùng trước danh từ (a feasible plan) hoặc sau \"be\" (The plan is feasible). Cấu trúc thường gặp: It is feasible (for somebody) to do something. Không dùng với người làm chủ ngữ: KHÔNG nói \"I am feasible to finish\"."
+      },
+      "meaningVi": "Khả thi, có thể thực hiện được trong thực tế.",
+      "definitionEn": "Possible to do or achieve in practice, given the time, money and resources available.",
+      "senseNoteVi": "Dùng khi đánh giá một kế hoạch, giải pháp, đề xuất có thể làm được hay không khi xét đến điều kiện thực tế (chi phí, thời gian, kỹ thuật). Hay đi với technically, financially, economically. Trong IELTS Writing rất hữu ích khi bàn về giải pháp cho một vấn đề.",
+      "synonyms": [
+        {
+          "word": "viable",
+          "meaningVi": "khả thi, có thể tồn tại và thành công",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stresses that something can work successfully over time, especially financially (a viable business). Feasible is more about whether it can be done at all.",
+          "example": "Without government subsidies, small organic farms are rarely commercially viable."
+        },
+        {
+          "word": "practicable",
+          "meaningVi": "có thể thực hiện được",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Very formal and close in meaning; mostly found in legal or official documents. Do not confuse it with practical, which means sensible or useful.",
+          "example": "The new safety rules should be introduced as soon as practicable."
+        },
+        {
+          "word": "workable",
+          "meaningVi": "có thể áp dụng được, làm được",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Less formal; suggests a solution that will work well enough in real use, even if it is not perfect.",
+          "example": "After two hours of discussion, we finally agreed on a workable compromise."
+        },
+        {
+          "word": "achievable",
+          "meaningVi": "có thể đạt được",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Used mainly with goals and targets; feasible is used more with plans, options and methods.",
+          "example": "Losing two kilos a month is an achievable goal for most people."
+        },
+        {
+          "word": "realistic",
+          "meaningVi": "thực tế, sát với thực tế",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Focuses on whether expectations are sensible rather than on technical or financial possibility.",
+          "example": "Is it realistic to expect a full refund after three months?"
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "technically feasible",
+          "meaningVi": "khả thi về mặt kỹ thuật",
+          "example": "Streaming every sensor reading in real time is technically feasible, but it would be very expensive.",
+          "exampleVi": "Truyền mọi dữ liệu cảm biến theo thời gian thực là khả thi về mặt kỹ thuật, nhưng sẽ rất tốn kém.",
+          "highlights": ["technically feasible"]
+        },
+        {
+          "phrase": "economically feasible",
+          "meaningVi": "khả thi về mặt kinh tế",
+          "example": "Solar panels have become economically feasible for many households thanks to falling prices.",
+          "exampleVi": "Pin mặt trời đã trở nên khả thi về mặt kinh tế đối với nhiều hộ gia đình nhờ giá giảm.",
+          "highlights": ["economically feasible"]
+        },
+        {
+          "phrase": "a feasible option",
+          "meaningVi": "một lựa chọn khả thi",
+          "example": "For students on a tight budget, sharing a flat is often the only feasible option.",
+          "exampleVi": "Với sinh viên có ngân sách eo hẹp, ở ghép thường là lựa chọn khả thi duy nhất.",
+          "highlights": ["feasible option"]
+        },
+        {
+          "phrase": "it is (not) feasible to",
+          "meaningVi": "(không) khả thi để làm gì",
+          "example": "It is not feasible to check every passenger's luggage by hand at such a busy airport.",
+          "exampleVi": "Ở một sân bay đông đúc như vậy, việc kiểm tra thủ công hành lý của mọi hành khách là không khả thi.",
+          "highlights": ["is not feasible to"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Given that two developers are on leave, I don't think it's feasible to finish the payment integration in this sprint.",
+          "vi": "Vì có hai developer đang nghỉ phép, tôi không nghĩ việc hoàn thành tích hợp thanh toán trong sprint này là khả thi.",
+          "highlights": ["feasible"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "Before we commit to an event-driven design, let's build a small prototype to check whether it's feasible with our current Kafka setup.",
+          "vi": "Trước khi chốt thiết kế hướng sự kiện, mình hãy làm một prototype nhỏ để kiểm tra xem nó có khả thi với cấu hình Kafka hiện tại không.",
+          "highlights": ["feasible"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement clarification with a product manager",
+          "en": "A full offline mode isn't feasible by March, but we could offer read-only access to recent orders.",
+          "vi": "Chế độ offline đầy đủ thì không khả thi trước tháng Ba, nhưng chúng ta có thể cho phép xem các đơn hàng gần đây ở chế độ chỉ đọc.",
+          "highlights": ["feasible"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Transport",
+          "en": "Cycling to work sounds great in theory, but in my city it's not really feasible because of the heat and the traffic.",
+          "vi": "Đạp xe đi làm nghe thì hay về lý thuyết, nhưng ở thành phố tôi thì không thật sự khả thi vì trời nóng và kẹt xe.",
+          "highlights": ["feasible"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment",
+          "en": "Banning private cars from city centres altogether may not be feasible, but charging drivers a congestion fee is a realistic first step.",
+          "vi": "Cấm hoàn toàn ô tô cá nhân vào trung tâm thành phố có thể không khả thi, nhưng thu phí chống ùn tắc là bước đi đầu tiên thực tế.",
+          "highlights": ["feasible"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education",
+          "en": "In rural areas with limited internet access, online learning is hardly a feasible substitute for classroom teaching.",
+          "vi": "Ở những vùng nông thôn hạn chế truy cập internet, học trực tuyến khó có thể là sự thay thế khả thi cho việc dạy học trên lớp.",
+          "highlights": ["feasible"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a trip",
+          "en": "Visiting three cities in four days is feasible, but we'd spend most of the time on trains.",
+          "vi": "Đi ba thành phố trong bốn ngày thì làm được, nhưng phần lớn thời gian mình sẽ ngồi trên tàu.",
+          "highlights": ["feasible"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "unfeasible",
+          "meaningVi": "không khả thi",
+          "note": "Also spelled infeasible, which is common in technical and mathematical writing."
+        },
+        {
+          "word": "impractical",
+          "meaningVi": "không thực tế, khó thực hiện",
+          "note": "Not sensible or too difficult to do in real life."
+        },
+        {
+          "word": "unrealistic",
+          "meaningVi": "không thực tế",
+          "note": "Based on hopes rather than facts; used for goals and expectations."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "feasible", "partOfSpeech": "ADJECTIVE", "meaningVi": "khả thi" },
+    { "word": "feasibility", "partOfSpeech": "NOUN", "meaningVi": "tính khả thi" },
+    { "word": "feasibly", "partOfSpeech": "ADVERB", "meaningVi": "một cách khả thi" },
+    { "word": "unfeasible", "partOfSpeech": "ADJECTIVE", "meaningVi": "không khả thi" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "It is feasible (for somebody) to + verb",
+      "example": "It is feasible for most offices to cut their paper use by half.",
+      "exampleVi": "Hầu hết các văn phòng hoàn toàn có thể cắt giảm một nửa lượng giấy sử dụng."
+    },
+    {
+      "pattern": "a feasibility study (into/of something)",
+      "example": "The council has ordered a feasibility study into a new metro line.",
+      "exampleVi": "Hội đồng thành phố đã yêu cầu thực hiện nghiên cứu khả thi cho một tuyến metro mới."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I am not feasible to join the meeting tomorrow.",
+      "correct": "I won't be able to join the meeting tomorrow. / It isn't feasible for me to join the meeting tomorrow.",
+      "explanationVi": "Feasible mô tả kế hoạch hoặc việc làm, không mô tả con người. Muốn nói bản thân không làm được thì dùng \"be able to\" hoặc \"It isn't feasible for me to...\"."
+    },
+    {
+      "incorrect": "This solution is very feasibility.",
+      "correct": "This solution is very feasible. / The feasibility of this solution is high.",
+      "explanationVi": "Feasibility là danh từ (tính khả thi), còn feasible là tính từ (khả thi). Sau \"is very\" cần tính từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "possible",
+      "explanationVi": "Possible = có thể xảy ra hoặc có thể làm (về lý thuyết). Feasible = có thể làm được trong thực tế khi xét đến chi phí, thời gian, nguồn lực. Một việc có thể \"possible\" nhưng không \"feasible\".",
+      "example": "Building a bridge to the island is possible, but with the current budget it isn't feasible."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Formal and common in reports, proposals and academic essays. In everyday speech people often say \"doable\" or \"it'll work\".",
+  "ukUsNote": "Same spelling and pronunciation in British and American English. The negative form unfeasible is more common in British English; infeasible is common in American and technical English.",
+  "mnemonic": "\"Fea-\" phát âm giống \"fee\" (chi phí), đuôi \"-sible\" giống \"possible\": một kế hoạch khả thi là kế hoạch \"possible\" sau khi đã tính đến \"fee\" — tức là làm được trong thực tế.",
+  "usageNotes": [
+    "Trong bài IELTS Task 2 dạng \"problem–solution\", dùng feasible để đánh giá giải pháp: \"The most feasible solution would be...\".",
+    "Trong môi trường công việc, \"feasibility study\" là nghiên cứu khả thi trước khi bắt đầu một dự án lớn."
+  ],
+  "relatedWords": ["feasibility study", "doable", "viable", "proof of concept", "practicable"],
+  "tags": ["academic", "problem-solution", "planning"]
+}

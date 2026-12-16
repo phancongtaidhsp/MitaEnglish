@@ -1,0 +1,17 @@
+node_modules
+.next
+.git
+data
+e2e/.data
+tests/.data
+test-results
+playwright-report
+blob-report
+coverage
+docs/screenshots
+.env
+.env.*
+!.env.example
+.claude
+*.log
+.DS_Store

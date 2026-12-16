@@ -1,0 +1,308 @@
+{
+  "headword": "roll back",
+  "lemma": "roll back",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Deployment & release",
+  "subtopic": "Undoing changes",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌrəʊl ˈbæk/", "us": "/ˌroʊl ˈbæk/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "rolls back",
+          "pastSimple": "rolled back",
+          "pastParticiple": "rolled back",
+          "presentParticiple": "rolling back",
+          "irregular": false
+        },
+        "prepositions": ["to"],
+        "notesVi": "Cụm động từ tách được: roll back the release = roll the release back; với đại từ BẮT BUỘC tách: roll it back (không nói \"roll back it\"). Có thể không cần tân ngữ: \"We rolled back.\" Dùng \"to\" cho phiên bản đích: roll back to v2.3. Danh từ viết liền: a rollback."
+      },
+      "meaningVi": "Rollback, quay lui: đưa phần mềm, bản deploy, database hoặc giao dịch trở về phiên bản/trạng thái ổn định trước đó, hủy bỏ những thay đổi gần nhất.",
+      "definitionEn": "In software, to return a system, deployment or database to an earlier working version or state, undoing the most recent changes.",
+      "senseNoteVi": "Hành động đầu tiên khi một bản deploy gây lỗi: rollback trước, điều tra sau. Trong database, roll back a transaction = hủy toàn bộ thay đổi của giao dịch chưa commit. Kỹ sư Việt thường nói nguyên \"rollback\".",
+      "synonyms": [
+        {
+          "word": "revert",
+          "meaningVi": "hoàn tác, quay về",
+          "partOfSpeech": "VERB",
+          "note": "Common for code: in Git, revert a commit creates a new commit that undoes it. Revert is often about specific changes; roll back is usually about a whole deployment or system state.",
+          "example": "I reverted the commit that broke the build."
+        },
+        {
+          "word": "undo",
+          "meaningVi": "hoàn tác",
+          "partOfSpeech": "VERB",
+          "note": "Very general everyday word (undo typing, undo a mistake). It does not suggest returning to a saved earlier version of a system.",
+          "example": "Press Ctrl+Z to undo the last change."
+        },
+        {
+          "word": "downgrade",
+          "meaningVi": "hạ cấp (về phiên bản cũ hơn)",
+          "partOfSpeech": "VERB",
+          "note": "Usually describes users or admins installing an older version of software or a dependency. It does not imply that a release failed.",
+          "example": "We had to downgrade the driver because the new one crashed on older GPUs."
+        },
+        {
+          "word": "restore",
+          "meaningVi": "khôi phục",
+          "partOfSpeech": "VERB",
+          "note": "Means bringing back data or a system from a backup or snapshot. Roll back undoes recent changes; restore rebuilds from a saved copy.",
+          "example": "We restored the database from last night's snapshot."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "roll back a deployment/release",
+          "meaningVi": "rollback một bản deploy/phát hành",
+          "example": "If error rates stay above 1%, the pipeline will roll back the deployment automatically.",
+          "exampleVi": "Nếu tỉ lệ lỗi vẫn trên 1%, pipeline sẽ tự động rollback bản deploy.",
+          "highlights": ["roll back the deployment"]
+        },
+        {
+          "phrase": "roll back to + version",
+          "meaningVi": "quay lại phiên bản",
+          "example": "Let's roll back to yesterday's build while we figure out what went wrong.",
+          "exampleVi": "Hãy quay lại bản build hôm qua trong lúc chúng ta tìm hiểu xem có gì sai.",
+          "highlights": ["roll back to"]
+        },
+        {
+          "phrase": "roll back a transaction",
+          "meaningVi": "hủy (rollback) một giao dịch database",
+          "example": "If any insert fails, the service rolls back the whole transaction.",
+          "exampleVi": "Nếu bất kỳ lệnh insert nào thất bại, service sẽ rollback toàn bộ giao dịch.",
+          "highlights": ["rolls back the whole transaction"]
+        },
+        {
+          "phrase": "trigger a rollback",
+          "meaningVi": "kích hoạt rollback",
+          "example": "A failed health check triggers a rollback within thirty seconds.",
+          "exampleVi": "Một lần health check thất bại sẽ kích hoạt rollback trong vòng ba mươi giây.",
+          "highlights": ["triggers a rollback"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel on Slack",
+          "en": "Error rates doubled after the release, so I'm rolling it back now; we can investigate once things are stable.",
+          "vi": "Tỉ lệ lỗi tăng gấp đôi sau khi phát hành, nên tôi đang rollback ngay; khi mọi thứ ổn định chúng ta sẽ điều tra.",
+          "highlights": ["rolling", "back"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem",
+          "en": "We rolled back to version 2.3 within ten minutes, but some orders had already been charged the wrong tax rate.",
+          "vi": "Chúng tôi đã quay về phiên bản 2.3 trong vòng mười phút, nhưng một số đơn hàng đã bị tính sai thuế suất.",
+          "highlights": ["rolled back"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Migration planning",
+          "en": "Every schema migration needs a down script, so that we can roll back the change if something goes wrong.",
+          "vi": "Mọi migration schema đều cần một script down để chúng ta có thể rollback thay đổi nếu có sự cố.",
+          "highlights": ["roll back"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "roll out",
+          "meaningVi": "triển khai (bản mới)",
+          "note": "To release a new version, often gradually; the direction opposite to rolling back."
+        },
+        {
+          "word": "roll forward",
+          "meaningVi": "sửa tiến (deploy bản sửa mới thay vì quay lui)",
+          "note": "Fixing a bad release by deploying a new fix on top, instead of returning to the old version."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "rolls back",
+          "pastSimple": "rolled back",
+          "pastParticiple": "rolled back",
+          "presentParticiple": "rolling back",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Ngoại động từ, tách được: roll back a policy / roll the policy back / roll it back. Rất hay dùng ở bị động (The rules were rolled back) và dạng V-ing làm chủ ngữ (Rolling back regulations...)."
+      },
+      "meaningVi": "Đảo ngược, bãi bỏ hoặc nới lỏng (chính sách, luật lệ, cải cách, quyền lợi) để quay về tình trạng trước; hoặc giảm (giá, thuế) về mức cũ.",
+      "definitionEn": "To cancel or weaken a policy, law or change so that things go back to how they were before; also to reduce prices or taxes to an earlier level.",
+      "senseNoteVi": "Hay gặp trong tin tức chính trị, kinh tế và quyết định của công ty: roll back regulations, reforms, rights, a decision. Thường mang hàm ý làm mất đi một tiến bộ hoặc thay đổi đã đạt được. Nghĩa giảm giá (roll back prices) phổ biến hơn trong tiếng Anh-Mỹ.",
+      "synonyms": [
+        {
+          "word": "reverse",
+          "meaningVi": "đảo ngược",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and common with decisions, trends and policies. It means changing to the opposite, while roll back can also mean only partly weakening something.",
+          "example": "The board reversed its decision after the shareholders' vote."
+        },
+        {
+          "word": "repeal",
+          "meaningVi": "bãi bỏ (luật)",
+          "partOfSpeech": "VERB",
+          "note": "Formal and legal; used only for laws officially cancelled by a parliament or government. Roll back is broader and less formal.",
+          "example": "Parliament voted to repeal the old housing law."
+        },
+        {
+          "word": "scale back",
+          "meaningVi": "thu hẹp, cắt giảm quy mô",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Means reducing the size or amount of something (plans, spending) rather than returning to a previous state.",
+          "example": "The city scaled back its plans for a new stadium because of the budget."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "roll back regulations",
+          "meaningVi": "nới lỏng/bãi bỏ các quy định",
+          "example": "Business groups lobbied the government to roll back safety regulations.",
+          "exampleVi": "Các hiệp hội doanh nghiệp vận động hành lang để chính phủ nới lỏng các quy định an toàn.",
+          "highlights": ["roll back safety regulations"]
+        },
+        {
+          "phrase": "roll back reforms",
+          "meaningVi": "đảo ngược các cải cách",
+          "example": "The new minister promised not to roll back the education reforms.",
+          "exampleVi": "Tân bộ trưởng hứa sẽ không đảo ngược các cải cách giáo dục.",
+          "highlights": ["roll back the education reforms"]
+        },
+        {
+          "phrase": "roll back prices",
+          "meaningVi": "giảm giá về mức cũ",
+          "example": "The supermarket has rolled back prices on fruit and vegetables this week.",
+          "exampleVi": "Siêu thị đã giảm giá trái cây và rau củ trong tuần này.",
+          "highlights": ["rolled back prices"]
+        },
+        {
+          "phrase": "roll back a decision",
+          "meaningVi": "rút lại một quyết định",
+          "example": "After the protests, the university rolled back its decision to raise tuition fees.",
+          "exampleVi": "Sau các cuộc phản đối, trường đại học đã rút lại quyết định tăng học phí.",
+          "highlights": ["rolled back its decision"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Company all-hands meeting",
+          "en": "After strong pushback from staff, management rolled back the plan to end remote Fridays.",
+          "vi": "Sau sự phản đối mạnh mẽ từ nhân viên, ban lãnh đạo đã rút lại kế hoạch bỏ ngày làm việc từ xa vào thứ Sáu.",
+          "highlights": ["rolled back"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email about internal policy",
+          "en": "The new expense rules were rolled back once finance realised they delayed every small purchase by a week.",
+          "vi": "Các quy định chi tiêu mới đã bị bãi bỏ khi bộ phận tài chính nhận ra chúng làm mọi khoản mua nhỏ chậm mất một tuần.",
+          "highlights": ["rolled back"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Transport and government",
+          "en": "My city tried charging cars to enter the centre, but they rolled it back after a few months because people complained so much.",
+          "vi": "Thành phố tôi từng thử thu phí ô tô vào trung tâm, nhưng họ đã bỏ chính sách đó sau vài tháng vì người dân phàn nàn quá nhiều.",
+          "highlights": ["rolled", "back"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment and economic policy",
+          "en": "Rolling back environmental regulations may boost short-term profits, but it often leaves future generations to bear the cost.",
+          "vi": "Nới lỏng các quy định về môi trường có thể làm tăng lợi nhuận ngắn hạn, nhưng thường để lại cái giá cho các thế hệ tương lai gánh chịu.",
+          "highlights": ["Rolling back"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "introduce",
+          "meaningVi": "ban hành, đưa vào",
+          "note": "To bring in a new law, rule or policy."
+        },
+        {
+          "word": "tighten",
+          "meaningVi": "siết chặt",
+          "note": "To make rules or controls stricter, the opposite of weakening them."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "roll back", "partOfSpeech": "PHRASAL_VERB", "meaningVi": "rollback, quay lui; đảo ngược (chính sách)" },
+    { "word": "rollback", "partOfSpeech": "NOUN", "meaningVi": "sự rollback, lần quay lui; sự đảo ngược/giảm (giá, chính sách)" },
+    { "word": "roll forward", "partOfSpeech": "PHRASAL_VERB", "meaningVi": "sửa tiến (deploy bản sửa thay vì quay lui)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "roll back + noun / roll + noun + back",
+      "example": "Can you roll the config change back? It's breaking the staging login.",
+      "exampleVi": "Bạn rollback thay đổi cấu hình được không? Nó đang làm hỏng chức năng đăng nhập trên staging."
+    },
+    {
+      "pattern": "roll + it/them + back (pronoun must go in the middle)",
+      "example": "The new filters confused users, so we rolled them back the next day.",
+      "exampleVi": "Bộ lọc mới làm người dùng bối rối, nên hôm sau chúng tôi đã gỡ chúng đi."
+    },
+    {
+      "pattern": "do / perform / trigger + a rollback (noun)",
+      "example": "We performed a rollback at 2 a.m. and service recovered immediately.",
+      "exampleVi": "Chúng tôi thực hiện rollback lúc 2 giờ sáng và dịch vụ phục hồi ngay lập tức."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We rollbacked the release last night.",
+      "correct": "We rolled back the release last night.",
+      "explanationVi": "Động từ là cụm hai từ \"roll back\" và chia ở \"roll\": rolled back. \"Rollback\" viết liền chỉ là danh từ."
+    },
+    {
+      "incorrect": "The deploy failed, so I rolled back it.",
+      "correct": "The deploy failed, so I rolled it back.",
+      "explanationVi": "Với đại từ (it, them), phải đặt giữa hai phần của cụm động từ: roll it back."
+    },
+    {
+      "incorrect": "We need to do a roll back.",
+      "correct": "We need to do a rollback.",
+      "explanationVi": "Danh từ viết liền (rollback), động từ viết rời (roll back). Quy tắc giống setup/set up, login/log in."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "roll out",
+      "explanationVi": "Roll out = triển khai, phát hành (thường dần dần). Roll back = quay lui, hủy bản đã triển khai. Hai cụm trái nghĩa, chỉ khác một chữ.",
+      "example": "We rolled out the new checkout on Monday and rolled it back on Tuesday."
+    },
+    {
+      "word": "revert",
+      "explanationVi": "Revert thường dùng cho commit/thay đổi cụ thể trong Git và tạo ra commit mới đảo ngược thay đổi. Roll back thường chỉ việc đưa cả hệ thống/bản deploy về phiên bản trước. Lưu ý: \"revert back\" bị coi là thừa từ.",
+      "example": "I reverted the bad commit, and the pipeline then rolled back the deployment."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Sense 1 is everyday engineering language at any level of formality. Sense 2 is common in journalism, politics and business writing and is suitable for IELTS Writing.",
+  "ukUsNote": "Both senses are used in British and American English. \"Roll back prices\" is especially associated with American retail; British English often says \"cut prices\". Note the spelling \"realised\" (UK) vs \"realized\" (US) in the examples.",
+  "mnemonic": "Hình ảnh cuộn băng video (roll) tua lại (back) về đoạn trước khi có lỗi. Roll back = tua ngược hệ thống về lúc mọi thứ còn ổn.",
+  "usageNotes": [
+    "Nguyên tắc vận hành phổ biến: \"Roll back first, debug later\" — khôi phục dịch vụ trước, tìm nguyên nhân sau.",
+    "Không phải lúc nào cũng rollback được: nếu migration đã xóa dữ liệu, bạn có thể phải \"roll forward\" bằng bản sửa mới.",
+    "Trong SQL: BEGIN → ... → COMMIT (lưu) hoặc ROLLBACK (hủy toàn bộ giao dịch)."
+  ],
+  "relatedWords": ["rollback", "revert", "roll out", "hotfix", "deploy", "transaction"],
+  "tags": ["deployment", "incident", "policy"]
+}

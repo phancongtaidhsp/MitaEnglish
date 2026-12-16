@@ -1,0 +1,204 @@
+{
+  "headword": "bottleneck",
+  "lemma": "bottleneck",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Capacity & flow",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈbɒt.əl.nek/", "us": "/ˈbɑː.t̬əl.nek/" },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "bottlenecks",
+        "prepositions": ["in", "at", "for"],
+        "notesVi": "Danh từ đếm được, cần mạo từ: a bottleneck / the bottleneck. \"A bottleneck in + hệ thống/quy trình\" (a bottleneck in the pipeline), \"at + vị trí\" (a bottleneck at the border), \"for + đối tượng bị chậm\" (a bottleneck for new releases)."
+      },
+      "meaningVi": "Điểm nghẽn, nút thắt cổ chai: chỗ trong hệ thống, quy trình hoặc đường sá làm chậm hay cản trở toàn bộ dòng chảy vì không xử lý kịp.",
+      "definitionEn": "A point in a system, process or road where things slow down or get stuck because it has less capacity than the parts around it.",
+      "senseNoteVi": "Hình ảnh cổ chai hẹp hơn thân chai nên nước chảy ra chậm. Trong kỹ thuật: thành phần giới hạn hiệu năng chung (CPU, database, mạng). Trong quy trình: một người hay một bước khiến mọi việc phải chờ. Ngoài đời: đoạn đường, cây cầu, quầy kiểm tra gây ùn tắc.",
+      "synonyms": [
+        {
+          "word": "choke point",
+          "meaningVi": "điểm nghẽn, điểm thắt",
+          "partOfSpeech": "NOUN",
+          "note": "Often used for physical or geographic places (a narrow sea route, a road junction) and in security. Bottleneck is more common for performance and processes.",
+          "example": "The single entrance became a choke point when the concert ended."
+        },
+        {
+          "word": "hold-up",
+          "meaningVi": "sự chậm trễ, sự ách tắc",
+          "partOfSpeech": "NOUN",
+          "note": "Informal; refers to a delay itself rather than the place or part that causes it. It can also mean a robbery, so context matters.",
+          "example": "Sorry I'm late, there was a hold-up on the motorway."
+        },
+        {
+          "word": "constraint",
+          "meaningVi": "ràng buộc, yếu tố giới hạn",
+          "partOfSpeech": "NOUN",
+          "note": "Broader and more formal: any limit on what you can do (budget, time, rules). A bottleneck is a specific constraint on flow or throughput.",
+          "example": "Our main constraint this quarter is the number of available reviewers."
+        },
+        {
+          "word": "limiting factor",
+          "meaningVi": "yếu tố giới hạn",
+          "partOfSpeech": "PHRASE",
+          "note": "Formal and analytical; common in science and reports. It names the factor that limits results, without the image of a narrow passage.",
+          "example": "Memory, not CPU, turned out to be the limiting factor for the batch job."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "performance bottleneck",
+          "meaningVi": "điểm nghẽn hiệu năng",
+          "example": "The flame graph made the performance bottleneck obvious within seconds.",
+          "exampleVi": "Biểu đồ flame graph làm điểm nghẽn hiệu năng lộ rõ chỉ trong vài giây.",
+          "highlights": ["performance bottleneck"]
+        },
+        {
+          "phrase": "create/cause a bottleneck",
+          "meaningVi": "gây ra điểm nghẽn",
+          "example": "Requiring two approvals for every small PR creates a bottleneck in our review process.",
+          "exampleVi": "Yêu cầu hai lượt duyệt cho mọi PR nhỏ tạo ra điểm nghẽn trong quy trình review của chúng ta.",
+          "highlights": ["creates a bottleneck"]
+        },
+        {
+          "phrase": "remove/eliminate a bottleneck",
+          "meaningVi": "loại bỏ điểm nghẽn",
+          "example": "Moving image resizing to a background job removed the main bottleneck in the upload flow.",
+          "exampleVi": "Chuyển việc resize ảnh sang background job đã loại bỏ điểm nghẽn chính trong luồng upload.",
+          "highlights": ["removed the main bottleneck"]
+        },
+        {
+          "phrase": "become a bottleneck",
+          "meaningVi": "trở thành điểm nghẽn",
+          "example": "If only one person knows how to deploy, that person will become a bottleneck.",
+          "exampleVi": "Nếu chỉ một người biết cách deploy, người đó sẽ trở thành điểm nghẽn.",
+          "highlights": ["become a bottleneck"]
+        },
+        {
+          "phrase": "traffic bottleneck",
+          "meaningVi": "điểm ùn tắc giao thông",
+          "example": "The roundabout near the airport is a notorious traffic bottleneck.",
+          "exampleVi": "Vòng xuyến gần sân bay là một điểm ùn tắc giao thông khét tiếng.",
+          "highlights": ["traffic bottleneck"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance investigation",
+          "en": "Profiling showed that the real bottleneck isn't the database; it's JSON serialization in the API layer.",
+          "vi": "Kết quả profiling cho thấy điểm nghẽn thật sự không phải database mà là việc serialize JSON ở tầng API.",
+          "highlights": ["bottleneck"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint retrospective",
+          "en": "To be honest, I've become the bottleneck: every PR waits for my approval, so we need more people who can review.",
+          "vi": "Thật lòng mà nói, tôi đã trở thành điểm nghẽn: PR nào cũng chờ tôi duyệt, nên chúng ta cần thêm người có thể review.",
+          "highlights": ["bottleneck"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Testing is the bottleneck this sprint, so let's not start new tickets until the QA backlog is cleared.",
+          "vi": "Khâu kiểm thử đang là điểm nghẽn trong sprint này, nên đừng bắt đầu ticket mới cho tới khi xử lý xong backlog của QA.",
+          "highlights": ["bottleneck"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Hometown",
+          "en": "The bridge into the city centre is a real bottleneck at rush hour; it can take forty minutes just to get across.",
+          "vi": "Cây cầu dẫn vào trung tâm thành phố là một điểm nghẽn thực sự vào giờ cao điểm; chỉ để qua cầu thôi cũng có thể mất bốn mươi phút.",
+          "highlights": ["bottleneck"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Transport and urban planning",
+          "en": "Building more roads rarely solves congestion, because new routes tend to shift the bottleneck elsewhere rather than remove it.",
+          "vi": "Xây thêm đường hiếm khi giải quyết được ùn tắc, vì các tuyến đường mới thường chỉ dời điểm nghẽn sang nơi khác chứ không loại bỏ nó.",
+          "highlights": ["bottleneck"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "Security was the bottleneck at the airport; we queued for an hour and nearly missed our flight.",
+          "vi": "Khâu kiểm tra an ninh là chỗ ách tắc ở sân bay; chúng tôi xếp hàng cả tiếng và suýt lỡ chuyến bay.",
+          "highlights": ["bottleneck"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "bottleneck", "partOfSpeech": "NOUN", "meaningVi": "điểm nghẽn, nút thắt cổ chai" },
+    { "word": "bottleneck", "partOfSpeech": "VERB", "meaningVi": "làm nghẽn, gây tắc nghẽn (ít gặp hơn danh từ)" },
+    { "word": "bottlenecked", "partOfSpeech": "ADJECTIVE", "meaningVi": "bị nghẽn (be bottlenecked on/by something)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the bottleneck + is + noun",
+      "example": "The bottleneck is disk I/O, not the network.",
+      "exampleVi": "Điểm nghẽn là I/O ổ đĩa, không phải mạng."
+    },
+    {
+      "pattern": "a bottleneck in/at + noun",
+      "example": "There's a bottleneck in the approval process for new vendors.",
+      "exampleVi": "Có một điểm nghẽn trong quy trình phê duyệt nhà cung cấp mới."
+    },
+    {
+      "pattern": "be bottlenecked on/by + noun",
+      "example": "The import job is bottlenecked on a single database connection.",
+      "exampleVi": "Job import đang bị nghẽn vì chỉ có một kết nối database."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The database is bottleneck of our system.",
+      "correct": "The database is the bottleneck in our system.",
+      "explanationVi": "Bottleneck là danh từ đếm được nên cần mạo từ (a/the). Giới từ tự nhiên là \"in\" khi nói bên trong một hệ thống."
+    },
+    {
+      "incorrect": "We have a bottle neck in the pipeline.",
+      "correct": "We have a bottleneck in the pipeline.",
+      "explanationVi": "Viết liền thành một từ: bottleneck."
+    },
+    {
+      "incorrect": "The CPU is very bottleneck.",
+      "correct": "The CPU is a big bottleneck. / The service is CPU-bound.",
+      "explanationVi": "Bottleneck không phải tính từ nên không đi với \"very\". Dùng \"a big/major bottleneck\" hoặc thuật ngữ CPU-bound/IO-bound."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "blocker",
+      "explanationVi": "Blocker = thứ chặn đứng hoàn toàn một công việc (không thể tiếp tục). Bottleneck = chỗ làm chậm dòng chảy; mọi thứ vẫn đi qua nhưng chậm.",
+      "example": "The missing API key is a blocker; the slow review process is a bottleneck."
+    },
+    {
+      "word": "deadlock",
+      "explanationVi": "Deadlock = hai (hoặc nhiều) tiến trình chờ nhau mãi mãi, không ai chạy tiếp được. Bottleneck chỉ là chậm, không phải đứng yên vĩnh viễn.",
+      "example": "The job didn't just slow down at the bottleneck; it hung because of a deadlock."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; used in engineering, business, logistics and news. Equally natural in a standup, a management report and an IELTS essay about transport.",
+  "ukUsNote": "Same spelling and meaning. Pronunciation differs in the first vowel and the t: British /ˈbɒt.əl.nek/, American /ˈbɑː.t̬əl.nek/ with a flapped t.",
+  "mnemonic": "Rót nước từ chai: thân chai to nhưng cổ chai (bottle-neck) hẹp, nên tốc độ nước chảy ra do cổ chai quyết định. Hệ thống cũng vậy: chạy nhanh bằng phần chậm nhất.",
+  "usageNotes": [
+    "Nguyên tắc tối ưu: tìm và xử lý bottleneck trước; tối ưu chỗ khác chỉ lãng phí công sức.",
+    "\"CPU-bound\", \"I/O-bound\", \"memory-bound\" là cách nói ngắn gọn để chỉ loại bottleneck.",
+    "\"Bus factor\" thấp (chỉ một người nắm kiến thức) thường biến người đó thành bottleneck của cả nhóm."
+  ],
+  "relatedWords": ["throughput", "latency", "congestion", "profiling", "capacity", "blocker"],
+  "tags": ["performance", "process", "transport"]
+}

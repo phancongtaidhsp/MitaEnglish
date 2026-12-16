@@ -1,0 +1,224 @@
+{
+  "headword": "follow up on",
+  "lemma": "follow up on",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Communication & coordination",
+  "subtopic": "Tracking tasks and requests",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌfɒl.əʊ ˈʌp ɒn/", "us": "/ˌfɑː.loʊ ˈʌp ɑːn/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "follows up on",
+          "pastSimple": "followed up on",
+          "pastParticiple": "followed up on",
+          "presentParticiple": "following up on",
+          "irregular": false
+        },
+        "prepositions": ["on", "with"],
+        "notesVi": "Cụm động từ ba thành phần, không tách rời: follow up on + việc (follow up on the request). Khi đối tượng là người, thường dùng follow up with + người (follow up with the client). Danh từ và tính từ viết có gạch nối: a follow-up, a follow-up email."
+      },
+      "meaningVi": "Xử lý tiếp, theo sát một việc đã bắt đầu hoặc đã được nhắc đến trước đó (hỏi lại, nhắc lại, kiểm tra tiến độ hoặc tìm hiểu thêm).",
+      "definitionEn": "To take further action on something that was started or mentioned earlier, for example by checking its progress, asking again, or finding out more.",
+      "senseNoteVi": "Dùng rất nhiều trong công việc: sau cuộc họp (follow up on action items), khi gửi email mà chưa nhận được phản hồi, khi khách hàng phàn nàn, hoặc khi cần tìm hiểu thêm một manh mối. Mang sắc thái chủ động, có trách nhiệm — không để việc bị bỏ dở giữa chừng.",
+      "synonyms": [
+        {
+          "word": "pursue",
+          "meaningVi": "theo đuổi, tiếp tục xử lý (một vấn đề)",
+          "partOfSpeech": "VERB",
+          "note": "More formal and stronger; suggests continuing to deal with a matter seriously, often a claim, complaint or opportunity. It does not usually mean just sending a reminder.",
+          "example": "The legal team decided to pursue the matter after the supplier missed three deliveries in a row."
+        },
+        {
+          "word": "chase up",
+          "meaningVi": "hối thúc, nhắc lại để có kết quả",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and mainly British; focuses on pushing someone who is slow to act (chase someone up, chase up an invoice). Follow up on is more neutral and polite.",
+          "example": "Could you chase up the finance team about my travel reimbursement?"
+        },
+        {
+          "word": "check on",
+          "meaningVi": "kiểm tra tình hình",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Only means finding out the current status of something; follow up on can also include doing something more about it.",
+          "example": "I'll check on the status of the visa application this afternoon."
+        },
+        {
+          "word": "look into",
+          "meaningVi": "xem xét, tìm hiểu (một vấn đề)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Means investigating a problem or question. It is close to follow up on only when the follow-up involves finding out more; it does not suggest that the matter was raised before.",
+          "example": "Customer support promised to look into why the refund had not reached my account."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "follow up on an email",
+          "meaningVi": "hỏi lại, nhắc lại về một email đã gửi",
+          "example": "If you don't hear back within two days, follow up on the email with a short, polite reminder.",
+          "exampleVi": "Nếu sau hai ngày vẫn chưa nhận được phản hồi, hãy hỏi lại về email đó bằng một lời nhắc ngắn gọn, lịch sự.",
+          "highlights": ["follow up on the email"]
+        },
+        {
+          "phrase": "follow up on action items",
+          "meaningVi": "theo sát các đầu việc cần làm (sau cuộc họp)",
+          "example": "Whoever takes the meeting notes should also follow up on the action items.",
+          "exampleVi": "Ai ghi biên bản cuộc họp thì cũng nên theo sát các đầu việc cần làm.",
+          "highlights": ["follow up on the action items"]
+        },
+        {
+          "phrase": "follow up on a request",
+          "meaningVi": "xử lý tiếp một yêu cầu",
+          "example": "Has anyone followed up on the customer's request for a copy of the invoice?",
+          "exampleVi": "Đã có ai xử lý tiếp yêu cầu xin bản sao hóa đơn của khách hàng chưa?",
+          "highlights": ["followed up on", "request"]
+        },
+        {
+          "phrase": "follow up on a complaint",
+          "meaningVi": "giải quyết tiếp một lời phàn nàn",
+          "example": "The hotel manager personally followed up on our complaint about the noisy air conditioner.",
+          "exampleVi": "Quản lý khách sạn đã đích thân giải quyết lời phàn nàn của chúng tôi về chiếc máy lạnh ồn ào.",
+          "highlights": ["followed up on our complaint"]
+        },
+        {
+          "phrase": "follow up on a lead",
+          "meaningVi": "liên hệ tiếp với khách hàng tiềm năng; lần theo một manh mối",
+          "example": "Sales reps are expected to follow up on every new lead within 24 hours.",
+          "exampleVi": "Nhân viên kinh doanh phải liên hệ lại với mọi khách hàng tiềm năng mới trong vòng 24 giờ.",
+          "highlights": ["follow up on every new lead"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "Yesterday I followed up on the flaky login test, and it turns out the staging database was running out of connections.",
+          "vi": "Hôm qua tôi đã tìm hiểu tiếp vụ test đăng nhập lúc chạy được lúc không, hóa ra database staging bị hết kết nối.",
+          "highlights": ["followed up on"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a vendor",
+          "en": "Just following up on the quote you mentioned last week — could you send it by Thursday so we can include it in the budget?",
+          "vi": "Tôi xin hỏi lại về bảng báo giá anh đã nhắc tuần trước — anh có thể gửi trước thứ Năm để chúng tôi đưa vào ngân sách được không?",
+          "highlights": ["following up on"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "I reported the access problem to IT last week, but nobody has followed up on it yet, so the new hire still can't log in.",
+          "vi": "Tuần trước tôi đã báo vấn đề quyền truy cập cho bộ phận IT, nhưng đến giờ vẫn chưa ai xử lý tiếp, nên nhân viên mới vẫn chưa đăng nhập được.",
+          "highlights": ["followed up on"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you helped someone",
+          "en": "My elderly neighbour had reported a broken streetlight months earlier, so I offered to follow up on it with the local council, and they finally fixed it.",
+          "vi": "Bà hàng xóm lớn tuổi của tôi đã báo đèn đường bị hỏng từ mấy tháng trước, nên tôi xin hỏi lại chuyện đó với chính quyền địa phương, và cuối cùng họ cũng sửa.",
+          "highlights": ["follow up on"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health care",
+          "en": "Clinics that systematically follow up on patients' test results are far less likely to miss early signs of serious illness.",
+          "vi": "Các phòng khám theo dõi kết quả xét nghiệm của bệnh nhân một cách có hệ thống sẽ ít có khả năng bỏ sót dấu hiệu sớm của bệnh nặng hơn nhiều.",
+          "highlights": ["follow up on"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Online shopping",
+          "en": "The parcel still hasn't arrived, so I'm going to follow up on the order with the courier tomorrow morning.",
+          "vi": "Gói hàng vẫn chưa tới, nên sáng mai tôi sẽ hỏi lại đơn hàng với bên giao hàng.",
+          "highlights": ["follow up on"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "neglect",
+          "meaningVi": "bỏ bê, sao nhãng",
+          "note": "To fail to give something the attention or action it needs."
+        },
+        {
+          "word": "drop",
+          "meaningVi": "bỏ dở, gác lại",
+          "note": "Informal in this sense: to stop dealing with a matter (drop the issue)."
+        },
+        {
+          "word": "let something slide",
+          "meaningVi": "để mặc, cho qua",
+          "note": "Informal idiom: to allow a matter to be ignored, often so that it gets worse."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "follow up on", "partOfSpeech": "PHRASAL_VERB", "meaningVi": "xử lý tiếp, theo sát" },
+    { "word": "follow-up", "partOfSpeech": "NOUN", "meaningVi": "việc làm tiếp theo, lần liên hệ lại" },
+    { "word": "follow-up", "partOfSpeech": "ADJECTIVE", "meaningVi": "tiếp theo (follow-up meeting, follow-up question)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "follow up on + something (a request / an issue / feedback)",
+      "example": "I'll follow up on your feedback after I've talked to the design team.",
+      "exampleVi": "Tôi sẽ phản hồi tiếp về góp ý của anh sau khi trao đổi với nhóm thiết kế."
+    },
+    {
+      "pattern": "follow up with + somebody (about / on + something)",
+      "example": "Let me follow up with HR about the start date.",
+      "exampleVi": "Để tôi hỏi lại bộ phận nhân sự về ngày bắt đầu làm việc."
+    },
+    {
+      "pattern": "a follow-up + noun (email / call / meeting / question)",
+      "example": "We scheduled a follow-up call to agree on the final scope.",
+      "exampleVi": "Chúng tôi đã đặt lịch một cuộc gọi tiếp theo để thống nhất phạm vi cuối cùng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I follow up the news about AI every day.",
+      "correct": "I follow the news about AI every day.",
+      "explanationVi": "\"Theo dõi tin tức\" trong tiếng Việt chỉ là follow. Follow up (on) nghĩa là xử lý tiếp một việc cụ thể đã bắt đầu, không phải theo dõi thông tin thường xuyên."
+    },
+    {
+      "incorrect": "I will follow up the ticket on tomorrow.",
+      "correct": "I will follow up on the ticket tomorrow.",
+      "explanationVi": "Tân ngữ (the ticket) đứng ngay sau \"follow up on\", và không dùng giới từ \"on\" trước tomorrow/today/next week. (Tiếng Anh-Anh cũng có thể nói \"follow the ticket up\" không có on.)"
+    },
+    {
+      "incorrect": "Please send me a follow up after the meeting.",
+      "correct": "Please send me a follow-up after the meeting.",
+      "explanationVi": "Khi là danh từ hoặc tính từ, follow-up viết có gạch nối; khi là động từ (follow up) thì không có gạch nối."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "follow through (on)",
+      "explanationVi": "Follow through (on) = làm đến cùng điều mình đã hứa hoặc kế hoạch đã đặt ra. Follow up on = xử lý tiếp, hỏi lại, kiểm tra tiến độ một việc đã khởi động.",
+      "example": "He promised to fix the documentation but never followed through."
+    },
+    {
+      "word": "follow",
+      "explanationVi": "Follow = đi theo, làm theo, theo dõi (tin tức, hướng dẫn). Không mang nghĩa \"xử lý tiếp một việc dang dở\".",
+      "example": "Please follow the setup guide in the README."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and very common in workplace emails and meetings. \"Just following up on...\" is a standard polite opener for a reminder email. In formal writing, \"pursue\" or \"take further action on\" may sound more academic.",
+  "ukUsNote": "Both varieties use follow up on and follow up with. British English also uses follow something up (without \"on\") and the informal chase up, which is much less common in American English.",
+  "mnemonic": "follow (đi theo) + up (đến cùng) + on (bám vào việc đó): bám theo việc đó cho đến khi có kết quả.",
+  "usageNotes": [
+    "\"Just following up on my last email\" là câu mở đầu lịch sự, phổ biến khi nhắc ai đó trả lời email.",
+    "Sau cuộc họp, người ta thường gửi \"follow-up email\" tóm tắt quyết định và action items."
+  ],
+  "relatedWords": ["follow-up", "follow through", "action item", "reminder", "chase up"],
+  "tags": ["communication", "email", "meetings"]
+}

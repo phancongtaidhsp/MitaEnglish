@@ -1,0 +1,215 @@
+{
+  "headword": "run out of",
+  "lemma": "run out of",
+  "type": "PHRASAL_VERB",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Resources & time",
+  "subtopic": "Having nothing left",
+  "priority": 4,
+  "pronunciation": { "uk": "/ˌrʌn ˈaʊt əv/", "us": "/ˌrʌn ˈaʊt̬ əv/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "runs out of",
+          "pastSimple": "ran out of",
+          "pastParticiple": "run out of",
+          "presentParticiple": "running out of",
+          "irregular": true
+        },
+        "prepositions": ["of"],
+        "notesVi": "Cụm động từ ba thành phần, KHÔNG tách được: run out of + danh từ (run out of it). Chủ ngữ là người/hệ thống dùng hết thứ đó. Nếu chủ ngữ là chính thứ bị hết thì bỏ \"of\" và dùng nội động từ: The money ran out. Không dùng ở bị động. Run bất quy tắc: run – ran – run; hiện tại hoàn thành: have run out of. Dạng tiếp diễn (be running out of) = sắp hết."
+      },
+      "meaningVi": "Hết, cạn (tiền, thời gian, đồ dùng, kiên nhẫn…), không còn chút nào.",
+      "definitionEn": "To use all of something so that there is none left.",
+      "senseNoteVi": "Dùng cho mọi thứ có thể dùng hết: thời gian, tiền, pin, bộ nhớ, dung lượng, ý tưởng, kiên nhẫn. Thì tiếp diễn \"we're running out of…\" diễn tả sắp hết, rất hay dùng trong họp: We're running out of time.",
+      "synonyms": [
+        {
+          "word": "use up",
+          "meaningVi": "dùng hết",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Focuses on the action of consuming something; the object is the thing used (use up all the milk). Run out of focuses on the result that none is left.",
+          "example": "The kids used up all the printer paper drawing pictures."
+        },
+        {
+          "word": "be out of",
+          "meaningVi": "hết (trạng thái)",
+          "partOfSpeech": "PHRASE",
+          "note": "Describes the state of having none now, rather than the process of running out. Informal and very common in shops and restaurants.",
+          "example": "Sorry, we're out of chicken soup today."
+        },
+        {
+          "word": "run short of",
+          "meaningVi": "sắp hết, thiếu",
+          "partOfSpeech": "PHRASE",
+          "note": "Means having too little, not necessarily none. American English often says \"run short on\" or \"run low on\".",
+          "example": "We're running short of chairs — can someone bring a few from the next room?"
+        },
+        {
+          "word": "exhaust",
+          "meaningVi": "dùng cạn, làm cạn kiệt",
+          "partOfSpeech": "VERB",
+          "note": "Formal; used for resources, supplies and options (exhaust all possibilities). Takes a direct object without \"of\".",
+          "example": "The rescue team had exhausted every other option before calling in a helicopter."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "run out of time",
+          "meaningVi": "hết thời gian",
+          "example": "I ran out of time in the exam and couldn't finish the last question.",
+          "exampleVi": "Tôi hết giờ làm bài thi và không kịp làm câu cuối.",
+          "highlights": ["ran out of time"]
+        },
+        {
+          "phrase": "run out of money",
+          "meaningVi": "hết tiền",
+          "example": "Many students run out of money long before the end of the month.",
+          "exampleVi": "Nhiều sinh viên hết tiền từ lâu trước khi tháng kết thúc.",
+          "highlights": ["run out of money"]
+        },
+        {
+          "phrase": "run out of patience",
+          "meaningVi": "hết kiên nhẫn",
+          "example": "After the third delay, the passengers were beginning to run out of patience.",
+          "exampleVi": "Sau lần hoãn chuyến thứ ba, hành khách bắt đầu mất kiên nhẫn.",
+          "highlights": ["run out of patience"]
+        },
+        {
+          "phrase": "run out of ideas",
+          "meaningVi": "cạn ý tưởng",
+          "example": "After an hour of brainstorming, we had completely run out of ideas for the slogan.",
+          "exampleVi": "Sau một giờ động não, chúng tôi hoàn toàn cạn ý tưởng cho câu khẩu hiệu.",
+          "highlights": ["run out of ideas"]
+        },
+        {
+          "phrase": "run out of steam",
+          "meaningVi": "hết hơi, đuối sức (thành ngữ)",
+          "example": "The fundraising campaign started strongly but ran out of steam after a few weeks.",
+          "exampleVi": "Chiến dịch gây quỹ khởi đầu rất mạnh nhưng đuối dần sau vài tuần.",
+          "highlights": ["ran out of steam"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident investigation",
+          "en": "The service crashed because the pod ran out of memory during the nightly import.",
+          "vi": "Service bị crash vì pod hết bộ nhớ trong lúc chạy import ban đêm.",
+          "highlights": ["ran out of"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint review meeting",
+          "en": "We're running out of time, so let's move the remaining questions to Slack.",
+          "vi": "Chúng ta sắp hết giờ rồi, nên các câu hỏi còn lại mình chuyển sang Slack nhé.",
+          "highlights": ["running out of"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project management",
+          "en": "The project ran out of budget before the mobile app was finished, so we launched the web version first.",
+          "vi": "Dự án hết ngân sách trước khi làm xong ứng dụng di động, nên chúng tôi ra mắt bản web trước.",
+          "highlights": ["ran out of"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem you had while travelling",
+          "en": "On a road trip to Da Lat, we ran out of petrol in the middle of nowhere and had to push the motorbike for two kilometres.",
+          "vi": "Trong một chuyến đi phượt Đà Lạt, chúng tôi hết xăng giữa nơi đồng không mông quạnh và phải dắt xe máy suốt hai cây số.",
+          "highlights": ["ran out of"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – Natural resources",
+          "en": "If current consumption continues, many regions could run out of fresh water within a few decades.",
+          "vi": "Nếu mức tiêu thụ hiện nay tiếp diễn, nhiều khu vực có thể cạn kiệt nước ngọt chỉ trong vài thập kỷ.",
+          "highlights": ["run out of"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shopping for groceries",
+          "en": "We've run out of eggs, so could you grab a dozen on your way home?",
+          "vi": "Nhà hết trứng rồi, trên đường về anh mua giúp em một chục nhé?",
+          "highlights": ["run out of"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "stock up on",
+          "meaningVi": "tích trữ, mua sẵn nhiều",
+          "note": "To buy a large amount of something so that you do not run out."
+        },
+        {
+          "word": "have plenty of",
+          "meaningVi": "có dư dả",
+          "note": "To have more than enough of something."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "somebody/something + run out of + noun",
+      "example": "My laptop ran out of battery halfway through the presentation.",
+      "exampleVi": "Laptop của tôi hết pin giữa chừng buổi thuyết trình."
+    },
+    {
+      "pattern": "something + run out (intransitive, no \"of\")",
+      "example": "Our free trial runs out next Monday.",
+      "exampleVi": "Thời gian dùng thử miễn phí của chúng ta hết hạn vào thứ Hai tới."
+    },
+    {
+      "pattern": "be running out of + noun (almost none left)",
+      "example": "Hurry up — the shop is running out of the limited-edition jerseys.",
+      "exampleVi": "Nhanh lên — cửa hàng sắp hết áo đấu phiên bản giới hạn rồi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We ran out the coffee this morning.",
+      "correct": "We ran out of coffee this morning. / The coffee ran out this morning.",
+      "explanationVi": "Khi chủ ngữ là người dùng, phải có \"of\". Khi chủ ngữ là thứ bị hết, dùng run out không có \"of\"."
+    },
+    {
+      "incorrect": "My phone is run out of battery.",
+      "correct": "My phone has run out of battery. / My phone's battery has run out.",
+      "explanationVi": "Không dùng \"be + run out\" như tính từ. Dùng thì hiện tại hoàn thành (has run out) hoặc quá khứ (ran out)."
+    },
+    {
+      "incorrect": "All the tickets were run out of.",
+      "correct": "All the tickets ran out. / They ran out of tickets.",
+      "explanationVi": "Run out of không dùng ở bị động. Đổi chủ ngữ sang thứ bị hết và dùng run out (nội động từ)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "run out",
+      "explanationVi": "Run out (không có of) là nội động từ; chủ ngữ là thứ bị hết hoặc hết hạn: Time ran out. / My visa runs out in May.",
+      "example": "My passport runs out next year, so I need to renew it."
+    },
+    {
+      "word": "run over",
+      "explanationVi": "Run over (time) = kéo dài quá giờ dự kiến. Ngược nghĩa với \"hết thời gian\".",
+      "example": "Sorry, the previous meeting ran over by fifteen minutes."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; suitable in conversation, workplace communication and essays. In formal academic writing, \"deplete\" or \"exhaust\" can be used for natural resources.",
+  "ukUsNote": "Used in the same way in both varieties. Related vocabulary differs: petrol (UK) / gas (US); \"run short of\" is more British, while American English often says \"run short on\" or \"run low on\".",
+  "mnemonic": "run (chạy) + out (ra ngoài) + of (khỏi): mọi thứ đã \"chạy ra khỏi\" túi bạn hết rồi → hết sạch.",
+  "usageNotes": [
+    "\"We're running out of time\" là câu rất hay dùng để kết thúc hoặc đẩy nhanh cuộc họp.",
+    "Trong kỹ thuật: run out of memory / disk space / connections / quota — mô tả tài nguyên cạn kiệt."
+  ],
+  "relatedWords": ["use up", "run short of", "exhaust", "deplete", "stock up on", "out of stock"],
+  "tags": ["phrasal-verb", "inseparable", "resources", "time"]
+}

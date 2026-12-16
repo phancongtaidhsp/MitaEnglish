@@ -1,0 +1,316 @@
+{
+  "headword": "bring up",
+  "lemma": "bring up",
+  "type": "PHRASAL_VERB",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication & meetings",
+  "subtopic": "Raising topics; raising children",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌbrɪŋ ˈʌp/", "us": "/ˌbrɪŋ ˈʌp/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "brings up",
+          "pastSimple": "brought up",
+          "pastParticiple": "brought up",
+          "presentParticiple": "bringing up",
+          "irregular": true
+        },
+        "prepositions": ["with", "at", "in"],
+        "notesVi": "Tách được: bring up the issue / bring the issue up / bring it up. Người nghe đi với \"with\": bring something up with your manager. Nơi nêu ra đi với at/in: bring it up at the meeting / in the standup. Bring là động từ bất quy tắc: bring – brought – brought."
+      },
+      "meaningVi": "Nêu ra, đề cập đến, khơi ra (một chủ đề, vấn đề) để mọi người bàn.",
+      "definitionEn": "To start talking about a particular subject or problem so that people can discuss it.",
+      "senseNoteVi": "Dùng khi chủ động đưa một chủ đề vào cuộc trò chuyện hoặc cuộc họp: vấn đề, mối lo ngại, ý kiến, chuyện cũ. Đôi khi mang sắc thái chủ đề nhạy cảm hoặc không ai muốn nhắc (Don't bring up the past).",
+      "synonyms": [
+        {
+          "word": "raise",
+          "meaningVi": "nêu ra",
+          "partOfSpeech": "VERB",
+          "note": "Very close but more formal; typical in business and official contexts (raise a concern, raise an issue). Raise is not separable like a phrasal verb.",
+          "example": "Several parents raised concerns about the new school timetable."
+        },
+        {
+          "word": "mention",
+          "meaningVi": "nhắc đến",
+          "partOfSpeech": "VERB",
+          "note": "Lighter; you can mention something briefly without starting a discussion. Bring up suggests introducing a topic for people to talk about.",
+          "example": "He mentioned that he'd been to Japan twice."
+        },
+        {
+          "word": "broach",
+          "meaningVi": "mở lời, khơi ra (chuyện tế nhị)",
+          "partOfSpeech": "VERB",
+          "note": "Formal; used for starting to talk about a difficult or sensitive subject carefully (broach the subject of money).",
+          "example": "I didn't know how to broach the subject of a pay rise with my boss."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "bring up the subject",
+          "meaningVi": "nhắc đến chuyện (gì)",
+          "example": "Every time we visit my aunt, she brings up the subject of marriage.",
+          "exampleVi": "Lần nào đến thăm dì, dì cũng nhắc đến chuyện cưới xin.",
+          "highlights": ["brings up the subject"]
+        },
+        {
+          "phrase": "bring up an issue",
+          "meaningVi": "nêu ra một vấn đề",
+          "example": "Several residents brought up the issue of parking at the community meeting.",
+          "exampleVi": "Nhiều cư dân đã nêu vấn đề chỗ đậu xe tại buổi họp tổ dân phố.",
+          "highlights": ["brought up the issue"]
+        },
+        {
+          "phrase": "bring something up with somebody",
+          "meaningVi": "nói chuyện (gì) với ai",
+          "example": "My brother finally brought the money problem up with our parents.",
+          "exampleVi": "Cuối cùng anh tôi cũng nói chuyện tiền bạc với bố mẹ.",
+          "highlights": ["brought the money problem up with"]
+        },
+        {
+          "phrase": "bring up the past",
+          "meaningVi": "nhắc lại chuyện cũ",
+          "example": "Please don't bring up the past every time we have an argument.",
+          "exampleVi": "Làm ơn đừng lôi chuyện cũ ra mỗi lần chúng ta cãi nhau.",
+          "highlights": ["bring up the past"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "If you have a blocker, bring it up in the standup instead of waiting until Friday.",
+          "vi": "Nếu bị vướng gì, hãy nêu ra trong buổi standup thay vì đợi đến thứ Sáu.",
+          "highlights": ["bring", "up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint retrospective",
+          "en": "Thanh brought up a good point about on-call fatigue, so we're going to review the rota.",
+          "vi": "Thanh đã nêu một ý hay về chuyện mệt mỏi khi trực on-call, nên chúng ta sẽ xem lại lịch trực.",
+          "highlights": ["brought up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "One-on-one with a manager",
+          "en": "I'd like to bring up the topic of remote work in our next one-on-one, if that's OK.",
+          "vi": "Em muốn trao đổi về chuyện làm việc từ xa trong buổi one-on-one tới, nếu anh thấy ổn.",
+          "highlights": ["bring up"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Family and conversation",
+          "en": "In my family, we try not to bring up politics at dinner because it always ends in an argument.",
+          "vi": "Trong gia đình tôi, chúng tôi cố không nhắc đến chính trị trong bữa tối vì lần nào cũng kết thúc bằng một cuộc tranh cãi.",
+          "highlights": ["bring up"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – Mental health",
+          "en": "Teachers should not avoid bringing up sensitive issues such as mental health, since students benefit from open discussion.",
+          "vi": "Giáo viên không nên né tránh việc đề cập đến những vấn đề nhạy cảm như sức khoẻ tinh thần, vì học sinh được lợi từ những cuộc thảo luận cởi mở.",
+          "highlights": ["bringing up"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Friends",
+          "en": "Don't bring up his exam results tonight — he's still upset about them.",
+          "vi": "Tối nay đừng nhắc đến kết quả thi của cậu ấy nhé — cậu ấy vẫn còn buồn lắm.",
+          "highlights": ["bring up"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "drop",
+          "meaningVi": "bỏ qua, thôi không nói (chủ đề)",
+          "note": "Used as \"drop the subject\": to stop talking about something."
+        },
+        {
+          "word": "avoid",
+          "meaningVi": "né tránh",
+          "note": "To deliberately not talk about a subject."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "brings up",
+          "pastSimple": "brought up",
+          "pastParticiple": "brought up",
+          "presentParticiple": "bringing up",
+          "irregular": true
+        },
+        "prepositions": ["by", "in", "as"],
+        "notesVi": "Tách được, và với đại từ thì bắt buộc ở giữa: bring them up / brought me up. Rất hay dùng ở bị động: be brought up in (nơi chốn) / by (người nuôi) / as (tôn giáo, danh tính) / to do something (được dạy để…). Chủ ngữ chủ động là cha mẹ, ông bà hoặc người nuôi dưỡng; đứa trẻ tự lớn lên thì dùng grow up."
+      },
+      "meaningVi": "Nuôi nấng, nuôi dạy (một đứa trẻ) cho đến khi trưởng thành, bao gồm cả việc dạy dỗ giá trị, cách cư xử.",
+      "definitionEn": "To look after a child until they are an adult and teach them how to behave and what to believe.",
+      "senseNoteVi": "Không chỉ là cho ăn uống mà còn là giáo dục, định hình tính cách. Hay dùng khi nói về tuổi thơ: I was brought up in Hue / by my grandparents. Danh từ: upbringing (sự nuôi dạy).",
+      "synonyms": [
+        {
+          "word": "raise",
+          "meaningVi": "nuôi, nuôi dạy",
+          "partOfSpeech": "VERB",
+          "note": "Same meaning; especially common in American English. Raise is also used for animals and crops, which bring up is not.",
+          "example": "They raised four children in a two-bedroom flat."
+        },
+        {
+          "word": "rear",
+          "meaningVi": "nuôi (con); chăn nuôi",
+          "partOfSpeech": "VERB",
+          "note": "Formal or slightly old-fashioned for children; more common today for animals (rear cattle).",
+          "example": "The farm rears free-range chickens for local restaurants."
+        }
+      ],
+      "synonymException": "Only \"raise\" and \"rear\" truly share this meaning. Words such as \"nurture\", \"educate\" or \"look after\" describe only one part of bringing up a child, so they are not accurate synonyms.",
+      "collocations": [
+        {
+          "phrase": "bring up children",
+          "meaningVi": "nuôi dạy con cái",
+          "example": "Bringing up three children on one salary was never easy for my parents.",
+          "exampleVi": "Nuôi ba đứa con bằng một đồng lương chưa bao giờ là dễ dàng với bố mẹ tôi.",
+          "highlights": ["Bringing up three children"]
+        },
+        {
+          "phrase": "be brought up by",
+          "meaningVi": "được (ai) nuôi dạy",
+          "example": "She was brought up by her grandparents in a small fishing village.",
+          "exampleVi": "Cô ấy được ông bà nuôi dạy ở một làng chài nhỏ.",
+          "highlights": ["was brought up by"]
+        },
+        {
+          "phrase": "be brought up to do something",
+          "meaningVi": "được dạy từ nhỏ để làm gì",
+          "example": "I was brought up to respect older people and greet them first.",
+          "exampleVi": "Từ nhỏ tôi đã được dạy phải kính trọng người lớn tuổi và chào họ trước.",
+          "highlights": ["was brought up to respect"]
+        },
+        {
+          "phrase": "well brought up",
+          "meaningVi": "được dạy dỗ tử tế, ngoan",
+          "example": "Their kids are so well brought up — they always say thank you without being reminded.",
+          "exampleVi": "Con nhà họ được dạy dỗ rất tử tế — lúc nào cũng nói cảm ơn mà không cần nhắc.",
+          "highlights": ["well brought up"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "HR policy discussion",
+          "en": "The new parental leave policy should make life easier for engineers who are bringing up young children.",
+          "vi": "Chính sách nghỉ phép cho cha mẹ mới sẽ giúp các kỹ sư đang nuôi con nhỏ đỡ vất vả hơn.",
+          "highlights": ["bringing up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Small talk during a coffee break",
+          "en": "Were you brought up in Da Nang, or did you move here for the job?",
+          "vi": "Bạn lớn lên ở Đà Nẵng hay chuyển vào đây vì công việc?",
+          "highlights": ["brought up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team scheduling",
+          "en": "Lan is bringing up two kids on her own, so let's avoid booking calls after six.",
+          "vi": "Lan đang một mình nuôi hai con, nên mình tránh xếp các cuộc gọi sau sáu giờ tối nhé.",
+          "highlights": ["bringing up"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe your childhood home",
+          "en": "I was brought up in a big, noisy family, so I learned to share everything from a very young age.",
+          "vi": "Tôi lớn lên trong một gia đình đông người và ồn ào, nên từ rất nhỏ tôi đã học được cách chia sẻ mọi thứ.",
+          "highlights": ["brought up"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Family – Rural vs urban childhood",
+          "en": "Some argue that children brought up in the countryside develop greater independence than those raised in large cities.",
+          "vi": "Một số người cho rằng trẻ em lớn lên ở nông thôn phát triển tính tự lập tốt hơn so với trẻ được nuôi dạy ở các thành phố lớn.",
+          "highlights": ["brought up"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Talking about parents",
+          "en": "My parents brought me up to be honest, even when the truth is uncomfortable.",
+          "vi": "Bố mẹ dạy tôi từ nhỏ phải trung thực, kể cả khi sự thật khiến người khác khó chịu.",
+          "highlights": ["brought", "up"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "upbringing", "partOfSpeech": "NOUN", "meaningVi": "sự nuôi dạy, giáo dưỡng (từ nhỏ)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "bring something up (with somebody / at a meeting)",
+      "example": "You should bring this up at the next all-hands meeting.",
+      "exampleVi": "Bạn nên nêu chuyện này ra trong buổi họp toàn công ty lần tới."
+    },
+    {
+      "pattern": "be brought up in + place / by + person",
+      "example": "He was brought up in Hai Phong by his mother.",
+      "exampleVi": "Anh ấy được mẹ nuôi dạy ở Hải Phòng."
+    },
+    {
+      "pattern": "be brought up to + verb / as + noun",
+      "example": "She was brought up as a Buddhist.",
+      "exampleVi": "Cô ấy được nuôi dạy theo đạo Phật."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I was grown up in Hue.",
+      "correct": "I grew up in Hue. / I was brought up in Hue.",
+      "explanationVi": "Grow up là nội động từ (đứa trẻ tự lớn lên) nên không dùng ở bị động. Muốn dùng bị động thì đổi sang be brought up."
+    },
+    {
+      "incorrect": "My grandmother brought up me after my parents moved abroad.",
+      "correct": "My grandmother brought me up after my parents moved abroad.",
+      "explanationVi": "Đại từ tân ngữ phải đứng giữa bring và up."
+    },
+    {
+      "incorrect": "Can I bring up about the deadline at the meeting?",
+      "correct": "Can I bring up the deadline at the meeting?",
+      "explanationVi": "Bring up đi thẳng với tân ngữ, không thêm \"about\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "grow up",
+      "explanationVi": "Grow up = (đứa trẻ) lớn lên, nội động từ. Bring up = (cha mẹ) nuôi dạy, ngoại động từ. I grew up in Hue = My parents brought me up in Hue.",
+      "example": "I grew up near the beach, so I learned to swim early."
+    },
+    {
+      "word": "bring about",
+      "explanationVi": "Bring about = gây ra, mang lại (một sự thay đổi). Không liên quan đến nêu chủ đề hay nuôi dạy.",
+      "example": "The internet has brought about huge changes in how we shop."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral in both senses. For sense 1, \"raise\" sounds more formal in business writing; for sense 2, \"raise\" is the common alternative, especially in American English.",
+  "ukUsNote": "Both senses are used in British and American English. For children, British English strongly favours \"bring up\", while American English often uses \"raise\".",
+  "mnemonic": "bring (mang) + up (lên): mang một chủ đề \"lên bàn\" để bàn → nêu ra; mang một đứa trẻ \"lớn lên\" → nuôi dạy.",
+  "usageNotes": [
+    "Bring up còn có các nghĩa khác không thuộc mục từ này: hiển thị trên màn hình (bring up the dashboard) và nôn ra (Anh, thân mật).",
+    "Trong công việc, \"I'd like to bring up…\" là cách lịch sự để mở đầu một chủ đề trong cuộc họp.",
+    "Nghĩa 2 thường xuất hiện ở bị động: I was brought up in…"
+  ],
+  "relatedWords": ["raise", "mention", "broach", "upbringing", "grow up", "raise a concern"],
+  "tags": ["phrasal-verb", "separable", "multi-sense", "family"]
+}

@@ -1,0 +1,335 @@
+{
+  "headword": "show up",
+  "lemma": "show up",
+  "type": "PHRASAL_VERB",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Plans & arrivals",
+  "subtopic": "Arriving and appearing",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌʃəʊ ˈʌp/", "us": "/ˌʃoʊ ˈʌp/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "shows up",
+          "pastSimple": "showed up",
+          "pastParticiple": "shown up",
+          "presentParticiple": "showing up",
+          "irregular": true
+        },
+        "prepositions": ["at", "for", "to", "on"],
+        "notesVi": "Nội động từ, không có tân ngữ trực tiếp: show up at the office / for the interview / to the party / on time. Quá khứ phân từ chuẩn là \"shown up\", nhưng trong văn nói (nhất là Anh-Mỹ) \"showed up\" cũng thường được dùng."
+      },
+      "meaningVi": "Đến, có mặt, xuất hiện (thường là đến muộn, đến bất ngờ, hoặc nói về việc ai đó có đến hay không).",
+      "definitionEn": "To arrive at a place or event, especially late, unexpectedly, or when people were not sure you would come.",
+      "senseNoteVi": "Rất hay dùng ở dạng phủ định (didn't show up = không đến, bỏ hẹn) hoặc để nói về số người đến (only ten people showed up). Thân mật hơn \"arrive\" và thường mang hàm ý bất ngờ hoặc không chắc chắn.",
+      "synonyms": [
+        {
+          "word": "turn up",
+          "meaningVi": "đến, xuất hiện",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Almost identical and equally informal; slightly more common in British English.",
+          "example": "Hardly anyone turned up for the residents' meeting because of the rain."
+        },
+        {
+          "word": "arrive",
+          "meaningVi": "đến nơi",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and suitable in any register. It simply states that someone reached a place, without the idea of surprise or uncertainty.",
+          "example": "Our guests arrived just as the soup was ready."
+        },
+        {
+          "word": "appear",
+          "meaningVi": "xuất hiện",
+          "partOfSpeech": "VERB",
+          "note": "More formal, and often suggests someone coming into view suddenly; also used for official appearances (appear in court).",
+          "example": "A stranger appeared at the gate and asked for directions to the village."
+        },
+        {
+          "word": "show",
+          "meaningVi": "đến, xuất hiện (thân mật)",
+          "partOfSpeech": "VERB",
+          "note": "Very informal, especially American, and used mainly in the negative (\"He didn't show\").",
+          "example": "We waited at the restaurant for an hour, but our date never showed."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "show up late",
+          "meaningVi": "đến muộn",
+          "example": "If you show up late to a wedding in my hometown, you might miss the whole ceremony.",
+          "exampleVi": "Ở quê tôi, nếu đến đám cưới muộn thì có khi bạn lỡ cả nghi lễ.",
+          "highlights": ["show up late"]
+        },
+        {
+          "phrase": "fail to show up",
+          "meaningVi": "không đến, vắng mặt",
+          "example": "Three of the volunteers failed to show up, so the beach clean-up took much longer.",
+          "exampleVi": "Ba tình nguyện viên không đến nên buổi dọn bãi biển kéo dài lâu hơn nhiều.",
+          "highlights": ["failed to show up"]
+        },
+        {
+          "phrase": "show up unannounced",
+          "meaningVi": "đến mà không báo trước",
+          "example": "My aunt loves to show up unannounced with a bag of mangoes from her garden.",
+          "exampleVi": "Dì tôi rất hay ghé nhà không báo trước, mang theo túi xoài từ vườn nhà.",
+          "highlights": ["show up unannounced"]
+        },
+        {
+          "phrase": "show up for (work/class/an appointment)",
+          "meaningVi": "có mặt để làm/học/dự hẹn",
+          "example": "He showed up for his dentist appointment a whole day early.",
+          "exampleVi": "Anh ấy đến cuộc hẹn nha sĩ sớm trọn một ngày.",
+          "highlights": ["showed up for"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Recruitment",
+          "en": "The candidate didn't show up for the second interview and hasn't replied to any of our emails.",
+          "vi": "Ứng viên đã không đến buổi phỏng vấn thứ hai và cũng không trả lời email nào của chúng tôi.",
+          "highlights": ["show up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Client meeting",
+          "en": "The client showed up twenty minutes early, so we had to set up the demo in a rush.",
+          "vi": "Khách hàng đến sớm hai mươi phút nên chúng tôi phải chuẩn bị bản demo một cách vội vàng.",
+          "highlights": ["showed up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Internal tech talk",
+          "en": "We expected about fifteen people at the lunch-and-learn, but almost the whole engineering department showed up.",
+          "vi": "Chúng tôi dự kiến khoảng mười lăm người tham dự buổi chia sẻ giờ trưa, nhưng gần như cả phòng kỹ thuật đều đến.",
+          "highlights": ["showed up"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a party you enjoyed",
+          "en": "We planned it for about twenty people, but nearly forty showed up, so we had to order more food halfway through the evening.",
+          "vi": "Chúng tôi chuẩn bị cho khoảng hai mươi người, nhưng gần bốn mươi người đến, nên giữa buổi phải gọi thêm đồ ăn.",
+          "highlights": ["showed up"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Birthday surprise",
+          "en": "Lan showed up at my door with a homemade cake on my birthday, which was such a lovely surprise.",
+          "vi": "Đúng sinh nhật tôi, Lan bất ngờ xuất hiện trước cửa với một chiếc bánh tự làm — thật là một bất ngờ dễ thương.",
+          "highlights": ["showed up"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "stay away",
+          "meaningVi": "không đến, tránh xa",
+          "note": "To deliberately not go to a place or event."
+        },
+        {
+          "word": "stand somebody up",
+          "meaningVi": "cho ai leo cây",
+          "note": "Informal; to not arrive for a date or meeting that you arranged with someone."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "shows up",
+          "pastSimple": "showed up",
+          "pastParticiple": "shown up",
+          "presentParticiple": "showing up",
+          "irregular": true
+        },
+        "prepositions": ["in", "on", "as"],
+        "notesVi": "Chủ ngữ thường là vật, dấu hiệu, lỗi, dữ liệu: The bug shows up in the logs; The tumour showed up on the scan; Your name shows up as \"guest\"."
+      },
+      "meaningVi": "Hiện ra, lộ ra, có thể nhìn thấy rõ (trong ảnh, dữ liệu, kết quả xét nghiệm...).",
+      "definitionEn": "To become visible or easy to notice, or to appear in a picture, test, list or set of results.",
+      "senseNoteVi": "Dùng cho thứ trở nên nhìn thấy được hoặc phát hiện được: lỗi xuất hiện trong log, vết bẩn lộ ra trên áo, bệnh hiện trên phim chụp, tên hiện trong danh sách. Rất hữu ích khi mô tả lỗi phần mềm và số liệu.",
+      "synonyms": [
+        {
+          "word": "appear",
+          "meaningVi": "xuất hiện, hiện ra",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and more formal; it works in almost every context where show up does in this sense, including writing.",
+          "example": "A warning message appears whenever the battery drops below ten percent."
+        },
+        {
+          "word": "be visible",
+          "meaningVi": "có thể nhìn thấy",
+          "partOfSpeech": "PHRASE",
+          "note": "Describes a state rather than the moment something becomes noticeable; neutral to formal.",
+          "example": "On a clear day the islands are visible from the top of the mountain."
+        },
+        {
+          "word": "surface",
+          "meaningVi": "nổi lên, lộ ra",
+          "partOfSpeech": "VERB",
+          "note": "Used for problems, facts or feelings that were hidden and later become known; not for things appearing in photos.",
+          "example": "Doubts about the plan only surfaced after the budget had been approved."
+        },
+        {
+          "word": "come up",
+          "meaningVi": "hiện lên, xuất hiện (trong kết quả tìm kiếm, cuộc trò chuyện)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Common for search results and topics in conversation, but not for marks, stains or medical scans.",
+          "example": "When I search for my name, a famous footballer comes up first."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "show up in the logs",
+          "meaningVi": "xuất hiện trong log",
+          "example": "None of these timeout errors show up in the logs, so we're probably missing some instrumentation.",
+          "exampleVi": "Không lỗi timeout nào xuất hiện trong log cả, nên có lẽ chúng ta đang thiếu instrumentation ở đâu đó.",
+          "highlights": ["show up in the logs"]
+        },
+        {
+          "phrase": "show up clearly",
+          "meaningVi": "hiện rõ",
+          "example": "The difference between the two neighbourhoods shows up clearly in the satellite images.",
+          "exampleVi": "Sự khác biệt giữa hai khu dân cư hiện rõ trên ảnh vệ tinh.",
+          "highlights": ["shows up clearly"]
+        },
+        {
+          "phrase": "show up on a scan/X-ray",
+          "meaningVi": "hiện trên phim chụp/X-quang",
+          "example": "A tiny crack in his wrist bone showed up on the X-ray.",
+          "exampleVi": "Một vết nứt nhỏ ở xương cổ tay anh ấy hiện lên trên phim X-quang.",
+          "highlights": ["showed up on the X-ray"]
+        },
+        {
+          "phrase": "show up as",
+          "meaningVi": "hiển thị là, hiện ra dưới dạng",
+          "example": "For some reason, my phone number shows up as \"unknown\" when I call my bank.",
+          "exampleVi": "Không hiểu sao khi tôi gọi ngân hàng thì số điện thoại của tôi lại hiện là \"không xác định\".",
+          "highlights": ["shows up as"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging a memory leak",
+          "en": "The memory leak only shows up after the service has been running for a few days, which is why our tests never caught it.",
+          "vi": "Lỗi rò rỉ bộ nhớ chỉ lộ ra sau khi service chạy được vài ngày, vì vậy các bài test của chúng ta chưa bao giờ bắt được nó.",
+          "highlights": ["shows up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Weekly product metrics review",
+          "en": "The drop in sign-ups shows up most clearly in the mobile funnel, so let's start our investigation there.",
+          "vi": "Lượng đăng ký sụt giảm thể hiện rõ nhất ở phễu trên mobile, nên mình bắt đầu điều tra từ đó.",
+          "highlights": ["shows up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Calendar and tooling issue",
+          "en": "The new meeting room doesn't show up in the booking system yet, so please reserve it through the office manager.",
+          "vi": "Phòng họp mới chưa hiển thị trên hệ thống đặt phòng, nên mọi người vui lòng đặt qua quản lý văn phòng nhé.",
+          "highlights": ["show up"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health – preventive medicine",
+          "en": "Many chronic diseases do not show up until middle age, which is why regular health check-ups should begin much earlier in life.",
+          "vi": "Nhiều bệnh mãn tính không biểu hiện cho đến tuổi trung niên, vì thế việc khám sức khỏe định kỳ nên bắt đầu sớm hơn nhiều.",
+          "highlights": ["show up"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Photography",
+          "en": "The stars barely showed up in my photos because there was too much light pollution from the city.",
+          "vi": "Các ngôi sao hầu như không hiện lên trong ảnh của tôi vì ánh sáng từ thành phố gây ô nhiễm quá nhiều.",
+          "highlights": ["showed up"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "disappear",
+          "meaningVi": "biến mất",
+          "note": "To stop being visible."
+        },
+        {
+          "word": "go unnoticed",
+          "meaningVi": "không bị phát hiện, không ai để ý",
+          "note": "To exist without anyone seeing or noticing it."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "show", "partOfSpeech": "VERB", "meaningVi": "cho thấy, trình chiếu" },
+    { "word": "no-show", "partOfSpeech": "NOUN", "meaningVi": "người (hoặc trường hợp) đặt chỗ/hẹn mà không đến" },
+    { "word": "showing", "partOfSpeech": "NOUN", "meaningVi": "buổi chiếu; sự thể hiện (a strong showing)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "show up + at/to + place/event",
+      "example": "Only a handful of fans showed up at the airport to welcome the team.",
+      "exampleVi": "Chỉ một nhóm nhỏ người hâm mộ ra sân bay đón đội tuyển."
+    },
+    {
+      "pattern": "not show up / fail to show up (for + event)",
+      "example": "The plumber didn't show up for the second time this week.",
+      "exampleVi": "Đây là lần thứ hai trong tuần anh thợ sửa ống nước không đến."
+    },
+    {
+      "pattern": "something + shows up + in/on + data/image/test",
+      "example": "Any change in your blood pressure will show up on the monitor.",
+      "exampleVi": "Mọi thay đổi về huyết áp của bạn sẽ hiện lên trên màn hình theo dõi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "He showed up the party at nine.",
+      "correct": "He showed up at the party at nine.",
+      "explanationVi": "\"Show up\" là nội động từ, cần giới từ trước địa điểm/sự kiện: show up at/to the party."
+    },
+    {
+      "incorrect": "She showed up her new phone to everyone.",
+      "correct": "She showed off her new phone to everyone.",
+      "explanationVi": "\"Khoe\" là \"show off\". \"Show up\" nghĩa là đến/xuất hiện, còn \"show somebody up\" là làm ai bẽ mặt."
+    },
+    {
+      "incorrect": "Please show up your ID card at the gate.",
+      "correct": "Please show your ID card at the gate.",
+      "explanationVi": "\"Xuất trình\" giấy tờ chỉ dùng \"show\", không thêm \"up\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "show off",
+      "explanationVi": "\"Show off\" = khoe khoang, phô trương. \"Show up\" = đến, xuất hiện.",
+      "example": "He loves to show off his new car to the neighbours."
+    },
+    {
+      "word": "show somebody up",
+      "explanationVi": "Khi có tân ngữ chen giữa (show somebody up), nghĩa là làm ai xấu hổ, bẽ mặt hoặc làm lộ ra điểm yếu của họ (thường trong tiếng Anh Anh).",
+      "example": "My little brother showed me up by telling everyone about my failed driving test."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Informal to neutral; very frequent in speech and team chat. In formal writing use \"attend\" or \"arrive\" for sense 1 and \"appear\" or \"become evident\" for sense 2, although \"show up\" in sense 2 is acceptable in neutral essays.",
+  "ukUsNote": "Both senses are used in British and American English. British speakers also say \"turn up\" a lot for sense 1; \"show\" alone (\"He didn't show\") is mainly American.",
+  "mnemonic": "\"Show\" = cho thấy, \"up\" = lên/ra → \"hiện lên\" trước mắt mọi người: người thì đến nơi, lỗi thì hiện ra trong log.",
+  "usageNotes": [
+    "Danh từ \"no-show\" rất phổ biến trong khách sạn, nhà hàng, tuyển dụng: \"We had three no-shows today.\"",
+    "Nghĩa 2 rất hữu ích cho kỹ sư khi mô tả lỗi: \"The issue only shows up under heavy load.\""
+  ],
+  "relatedWords": ["turn up", "arrive", "no-show", "appear", "attend"],
+  "tags": ["arrival", "visibility", "phrasal verb"]
+}

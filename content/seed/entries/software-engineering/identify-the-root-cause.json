@@ -1,0 +1,222 @@
+{
+  "headword": "identify the root cause",
+  "lemma": "identify the root cause",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging & incidents",
+  "subtopic": "Root cause analysis",
+  "priority": 5,
+  "pronunciation": { "uk": "/aɪˌden.tɪ.faɪ ðə ˈruːt kɔːz/", "us": "/aɪˌden.t̬ə.faɪ ðə ˈruːt kɑːz/" },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "identifies",
+          "pastSimple": "identified",
+          "pastParticiple": "identified",
+          "presentParticiple": "identifying",
+          "irregular": false
+        },
+        "prepositions": ["of"],
+        "notesVi": "Chia động từ identify: identifies / identified / identifying. Thường có \"of + vấn đề\" phía sau: identify the root cause of the outage. Có thể dùng số nhiều: identify the root causes (khi có nhiều nguyên nhân gốc rễ)."
+      },
+      "meaningVi": "Xác định nguyên nhân gốc rễ (của một sự cố, lỗi hoặc vấn đề), chứ không chỉ xử lý biểu hiện bên ngoài.",
+      "definitionEn": "To find the deepest, most basic reason why a problem happened, rather than only the visible symptoms.",
+      "senseNoteVi": "Cụm cốt lõi trong postmortem và RCA (root cause analysis). Phân biệt: triệu chứng (symptom) là cái ta thấy, ví dụ API chậm; nguyên nhân gốc rễ là lý do sâu nhất, ví dụ thiếu index trong database. Cũng rất hay dùng trong IELTS khi bàn về các vấn đề xã hội (tội phạm, béo phì, nghèo đói).",
+      "synonyms": [
+        {
+          "word": "get to the bottom of",
+          "meaningVi": "tìm ra tận gốc, làm rõ ngọn ngành",
+          "partOfSpeech": "IDIOM",
+          "note": "Informal idiom; stresses the effort of finding the full truth about a mystery. Common in speech, less suitable for a formal report.",
+          "example": "Don't worry, we'll get to the bottom of these random logouts."
+        },
+        {
+          "word": "pinpoint the cause",
+          "meaningVi": "xác định chính xác nguyên nhân",
+          "partOfSpeech": "PHRASE",
+          "note": "Emphasises precision (finding exactly where or what). It does not necessarily mean the deepest underlying reason, only the exact immediate cause.",
+          "example": "The new tracing tool helped us pinpoint the cause of the slowdown in minutes."
+        },
+        {
+          "word": "trace back to",
+          "meaningVi": "lần ngược lại tới, truy nguyên về",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used in the pattern \"trace the problem back to X\" and names the origin directly. The structure is different: the problem is the object, not the cause.",
+          "example": "We traced the memory leak back to a listener that was never removed."
+        },
+        {
+          "word": "find the source of",
+          "meaningVi": "tìm ra nguồn gốc của",
+          "partOfSpeech": "PHRASE",
+          "note": "Simpler and neutral; often used with physical things (a leak, a noise, a smell) as well as problems.",
+          "example": "It took the electrician an hour to find the source of the buzzing noise."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "identify the root cause of + problem",
+          "meaningVi": "xác định nguyên nhân gốc rễ của (vấn đề)",
+          "example": "The goal of this meeting is to identify the root cause of last Friday's outage, not to blame anyone.",
+          "exampleVi": "Mục tiêu của buổi họp này là xác định nguyên nhân gốc rễ của sự cố hôm thứ Sáu tuần trước, không phải để đổ lỗi cho ai.",
+          "highlights": ["identify the root cause of"]
+        },
+        {
+          "phrase": "quickly identify the root cause",
+          "meaningVi": "nhanh chóng xác định nguyên nhân gốc rễ",
+          "example": "Structured logs let the on-call engineer quickly identify the root cause instead of guessing.",
+          "exampleVi": "Log có cấu trúc giúp kỹ sư trực nhanh chóng xác định nguyên nhân gốc rễ thay vì phải đoán.",
+          "highlights": ["quickly identify the root cause"]
+        },
+        {
+          "phrase": "help identify the root cause",
+          "meaningVi": "giúp xác định nguyên nhân gốc rễ",
+          "example": "Could you share the exact steps you took? That would help us identify the root cause.",
+          "exampleVi": "Bạn có thể chia sẻ chính xác các bước bạn đã làm không? Điều đó sẽ giúp chúng tôi xác định nguyên nhân gốc rễ.",
+          "highlights": ["help us identify the root cause"]
+        },
+        {
+          "phrase": "fail to identify the root cause",
+          "meaningVi": "không xác định được nguyên nhân gốc rễ",
+          "example": "If we fail to identify the root cause, this bug will just come back in another form.",
+          "exampleVi": "Nếu không xác định được nguyên nhân gốc rễ, lỗi này sẽ chỉ quay lại dưới một hình thức khác.",
+          "highlights": ["fail to identify the root cause"]
+        },
+        {
+          "phrase": "root cause analysis (RCA)",
+          "meaningVi": "phân tích nguyên nhân gốc rễ",
+          "example": "Please attach the root cause analysis to the incident ticket before we close it.",
+          "exampleVi": "Vui lòng đính kèm bản phân tích nguyên nhân gốc rễ vào ticket sự cố trước khi chúng ta đóng nó.",
+          "highlights": ["root cause analysis"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "The service is stable again, but we still haven't identified the root cause, so let's keep the incident open.",
+          "vi": "Service đã ổn định lại, nhưng chúng ta vẫn chưa xác định được nguyên nhân gốc rễ, nên hãy để incident ở trạng thái mở.",
+          "highlights": ["identified the root cause"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging session",
+          "en": "Restarting the pod only hides the problem; we need to identify the root cause before it happens again at peak traffic.",
+          "vi": "Khởi động lại pod chỉ che giấu vấn đề; chúng ta cần xác định nguyên nhân gốc rễ trước khi nó tái diễn vào giờ cao điểm.",
+          "highlights": ["identify the root cause"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Update to a manager",
+          "en": "It took us two days to identify the root cause: a config change that silently disabled connection pooling.",
+          "vi": "Chúng tôi mất hai ngày để xác định nguyên nhân gốc rễ: một thay đổi cấu hình đã âm thầm tắt connection pooling.",
+          "highlights": ["identify the root cause"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Health",
+          "en": "A good doctor tries to identify the root cause of your headaches instead of just handing you painkillers.",
+          "vi": "Một bác sĩ giỏi sẽ cố tìm ra nguyên nhân gốc rễ của chứng đau đầu thay vì chỉ đưa cho bạn thuốc giảm đau.",
+          "highlights": ["identify the root cause"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Crime – youth offending",
+          "en": "Rather than simply imposing harsher sentences, policymakers should identify the root causes of youth crime, such as poverty and a lack of education.",
+          "vi": "Thay vì chỉ áp dụng các mức án nặng hơn, các nhà hoạch định chính sách nên xác định những nguyên nhân gốc rễ của tội phạm vị thành niên, chẳng hạn như nghèo đói và thiếu giáo dục.",
+          "highlights": ["identify the root causes"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home repair",
+          "en": "The plumber finally identified the root cause of the damp patch: a cracked pipe behind the bathroom wall.",
+          "vi": "Cuối cùng thợ sửa ống nước cũng tìm ra nguyên nhân gốc rễ của vết ẩm trên tường: một đoạn ống bị nứt phía sau tường nhà tắm.",
+          "highlights": ["identified the root cause"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "treat the symptoms",
+          "meaningVi": "chỉ chữa triệu chứng",
+          "note": "To deal only with the visible effects of a problem while the underlying cause remains."
+        },
+        {
+          "word": "paper over the cracks",
+          "meaningVi": "che đậy vấn đề một cách hời hợt",
+          "note": "Idiom (mainly British): to hide a problem quickly instead of solving it properly."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "identify", "partOfSpeech": "VERB", "meaningVi": "xác định, nhận diện" },
+    { "word": "identification", "partOfSpeech": "NOUN", "meaningVi": "sự xác định, sự nhận diện" },
+    { "word": "root cause", "partOfSpeech": "NOUN", "meaningVi": "nguyên nhân gốc rễ" },
+    { "word": "root-cause", "partOfSpeech": "VERB", "meaningVi": "(khẩu ngữ trong tech) tìm ra nguyên nhân gốc rễ" },
+    { "word": "root cause analysis", "partOfSpeech": "NOUN", "meaningVi": "phân tích nguyên nhân gốc rễ (RCA)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "identify the root cause of + noun",
+      "example": "We identified the root cause of the duplicate charges within an hour.",
+      "exampleVi": "Chúng tôi đã xác định được nguyên nhân gốc rễ của các khoản bị trừ tiền hai lần trong vòng một giờ."
+    },
+    {
+      "pattern": "the root cause + was + noun / that-clause",
+      "example": "The root cause was that two services were writing to the same cache key.",
+      "exampleVi": "Nguyên nhân gốc rễ là hai service cùng ghi vào một cache key."
+    },
+    {
+      "pattern": "the root cause has been + identified (passive)",
+      "example": "The root cause has been identified, and a fix is being tested on staging.",
+      "exampleVi": "Nguyên nhân gốc rễ đã được xác định và bản sửa lỗi đang được kiểm thử trên staging."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We identified the root cause for the bug.",
+      "correct": "We identified the root cause of the bug.",
+      "explanationVi": "\"Cause of + vấn đề\" là cách nói chuẩn. \"Cause for\" dùng trong cụm khác, ví dụ \"cause for concern\" (lý do để lo lắng)."
+    },
+    {
+      "incorrect": "We need to find the root reason of the problem.",
+      "correct": "We need to find the root cause of the problem.",
+      "explanationVi": "Cụm cố định là \"root cause\", không nói \"root reason\" dù tiếng Việt là \"lý do gốc\"."
+    },
+    {
+      "incorrect": "The root cause is the API was slow.",
+      "correct": "The symptom was a slow API; the root cause was a missing database index.",
+      "explanationVi": "Đừng nhầm triệu chứng (thứ ta quan sát được) với nguyên nhân gốc rễ (lý do sâu nhất). Ngoài ra nên dùng \"that\" cho rõ: \"The root cause was that...\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "trigger",
+      "explanationVi": "Trigger = sự kiện kích hoạt, làm vấn đề lộ ra (ví dụ một đợt traffic tăng). Root cause = lỗi tiềm ẩn bên dưới (ví dụ thiếu giới hạn kết nối). Postmortem tốt thường ghi cả hai.",
+      "example": "The trigger was a marketing email blast; the root cause was an unbounded queue."
+    },
+    {
+      "word": "symptom",
+      "explanationVi": "Symptom = biểu hiện của vấn đề mà ta nhìn thấy (lỗi 500, độ trễ cao). Sửa triệu chứng không có nghĩa là đã xử lý nguyên nhân gốc rễ.",
+      "example": "High CPU was just a symptom; the real problem was a retry storm."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to slightly formal; standard in incident reports, postmortems, quality management and academic writing. In casual chat engineers may say \"figure out what caused it\" or the jargon verb \"root-cause it\".",
+  "ukUsNote": "Same in British and American English. Pronunciation of \"cause\": UK /kɔːz/, US often /kɑːz/ or /kɔːz/.",
+  "mnemonic": "Hình ảnh cái cây bị héo: lá vàng là triệu chứng (symptom), còn rễ (root) bị thối mới là nguyên nhân gốc rễ. Tưới lên lá không cứu được cây — phải tìm tới rễ.",
+  "usageNotes": [
+    "Kỹ thuật \"5 Whys\" (hỏi \"tại sao\" năm lần) là cách phổ biến để identify the root cause.",
+    "Trong postmortem văn hóa \"blameless\", root cause thường là một lỗ hổng quy trình hoặc hệ thống, không phải một cá nhân.",
+    "Có thể nói \"the underlying cause\" như một cách diễn đạt gần nghĩa, trang trọng hơn một chút."
+  ],
+  "relatedWords": ["root cause analysis", "postmortem", "symptom", "underlying cause", "investigate", "troubleshoot"],
+  "tags": ["debugging", "incident", "postmortem", "problem-solving"]
+}

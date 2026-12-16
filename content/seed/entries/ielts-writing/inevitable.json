@@ -1,0 +1,268 @@
+{
+  "headword": "inevitable",
+  "lemma": "inevitable",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Academic vocabulary",
+  "subtopic": "Certainty and probability",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ɪˈnev.ɪ.tə.bəl/",
+    "us": "/ɪˈnev.ə.t̬ə.bəl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Tính từ không so sánh hơn theo cách thông thường, nhưng có thể đi với trạng từ chỉ mức độ: almost, virtually, seemingly, largely inevitable. Cấu trúc phổ biến: It is inevitable that + mệnh đề. Có thể dùng như danh từ với \"the\": accept the inevitable (chấp nhận điều không thể tránh)."
+      },
+      "meaningVi": "Không thể tránh khỏi, chắc chắn sẽ xảy ra.",
+      "definitionEn": "Certain to happen and impossible to prevent or avoid, whatever people do.",
+      "senseNoteVi": "Dùng cho sự việc, kết quả, thay đổi chắc chắn sẽ xảy ra (thường là điều không mong muốn, nhưng không phải luôn luôn). Trong IELTS Writing, hữu ích khi nói về xu hướng toàn cầu (toàn cầu hóa, già hóa dân số, tự động hóa) — nhưng nên cẩn thận vì từ này mang tính khẳng định mạnh.",
+      "synonyms": [
+        {
+          "word": "unavoidable",
+          "meaningVi": "không thể tránh được",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Very close; often used for delays, costs or problems in practical situations, while inevitable sounds more like a general or historical certainty.",
+          "example": "Some delays are unavoidable when the weather is this bad."
+        },
+        {
+          "word": "inescapable",
+          "meaningVi": "không thể thoát khỏi, không thể phủ nhận",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "More formal and often used with conclusions, facts or feelings (an inescapable conclusion) rather than with events.",
+          "example": "The inescapable fact is that we are spending more than we earn."
+        },
+        {
+          "word": "bound to happen",
+          "meaningVi": "chắc chắn sẽ xảy ra",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal and very natural in speech; it is used after a subject (Mistakes are bound to happen), not before a noun.",
+          "example": "With so many people sharing one kitchen, arguments were bound to happen."
+        },
+        {
+          "word": "certain",
+          "meaningVi": "chắc chắn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "More general; it shows that something will definitely happen but does not suggest that nobody could stop it.",
+          "example": "It now seems certain that the festival will be postponed."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "almost inevitable",
+          "meaningVi": "gần như không thể tránh khỏi",
+          "example": "With prices rising so fast, a slowdown in tourism seems almost inevitable.",
+          "exampleVi": "Với tốc độ tăng giá nhanh như vậy, việc du lịch chững lại có vẻ gần như không thể tránh khỏi.",
+          "highlights": [
+            "almost inevitable"
+          ]
+        },
+        {
+          "phrase": "an inevitable consequence",
+          "meaningVi": "một hệ quả tất yếu",
+          "example": "Some loss of privacy is an inevitable consequence of living in a digital society.",
+          "exampleVi": "Mất đi một phần quyền riêng tư là hệ quả tất yếu của việc sống trong một xã hội số.",
+          "highlights": [
+            "an inevitable consequence"
+          ]
+        },
+        {
+          "phrase": "it is inevitable that",
+          "meaningVi": "điều không thể tránh khỏi là",
+          "example": "It is inevitable that some jobs will disappear as automation spreads.",
+          "exampleVi": "Điều không thể tránh khỏi là một số công việc sẽ biến mất khi tự động hóa lan rộng.",
+          "highlights": [
+            "It is inevitable that"
+          ]
+        },
+        {
+          "phrase": "accept the inevitable",
+          "meaningVi": "chấp nhận điều không thể tránh khỏi",
+          "example": "After the third injury, he accepted the inevitable and retired from professional football.",
+          "exampleVi": "Sau chấn thương thứ ba, anh ấy chấp nhận điều không thể tránh khỏi và giải nghệ bóng đá chuyên nghiệp.",
+          "highlights": [
+            "accepted the inevitable"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Some duplication is inevitable at this stage, but let's extract a shared helper once the API settles down.",
+          "vi": "Ở giai đoạn này thì trùng lặp code một chút là không tránh khỏi, nhưng khi API ổn định rồi mình hãy tách ra một hàm dùng chung.",
+          "highlights": [
+            "inevitable"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager about deadlines",
+          "en": "If the legal review takes another two weeks, a delay to the launch is pretty much inevitable.",
+          "vi": "Nếu khâu xem xét pháp lý mất thêm hai tuần nữa thì việc lùi ngày ra mắt gần như là không thể tránh khỏi.",
+          "highlights": [
+            "inevitable"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "Failures in a distributed system are inevitable, so the real question is how quickly we can detect and recover from them.",
+          "vi": "Lỗi trong một hệ thống phân tán là điều không thể tránh khỏi, nên câu hỏi thực sự là chúng ta phát hiện và khôi phục nhanh đến mức nào.",
+          "highlights": [
+            "inevitable"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Change and tradition",
+          "en": "I guess some traditions fading away is inevitable, but I hope families keep celebrating Tet together.",
+          "vi": "Tôi nghĩ việc một số truyền thống dần mai một là không thể tránh khỏi, nhưng tôi mong các gia đình vẫn cùng nhau đón Tết.",
+          "highlights": [
+            "inevitable"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Globalisation",
+          "en": "Although a degree of cultural blending is inevitable in a globalised world, it need not lead to the loss of national identity.",
+          "vi": "Mặc dù sự pha trộn văn hóa ở một mức độ nào đó là điều tất yếu trong một thế giới toàn cầu hóa, nó không nhất thiết dẫn đến việc đánh mất bản sắc dân tộc.",
+          "highlights": [
+            "inevitable"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work and technology",
+          "en": "Some commentators regard the replacement of routine office jobs by artificial intelligence as inevitable, yet history suggests that new roles tend to emerge.",
+          "vi": "Một số nhà bình luận coi việc trí tuệ nhân tạo thay thế các công việc văn phòng lặp lại là điều tất yếu, nhưng lịch sử cho thấy những vai trò mới thường sẽ xuất hiện.",
+          "highlights": [
+            "inevitable"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weekend plans",
+          "en": "With three kids and a dog in the car, a bit of chaos on the trip is inevitable.",
+          "vi": "Với ba đứa trẻ và một con chó trên xe, chuyến đi có chút hỗn loạn là chuyện khó tránh.",
+          "highlights": [
+            "inevitable"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "avoidable",
+          "meaningVi": "có thể tránh được",
+          "note": "Possible to prevent or not have to experience."
+        },
+        {
+          "word": "preventable",
+          "meaningVi": "có thể ngăn ngừa",
+          "note": "Often used with diseases, accidents and deaths."
+        },
+        {
+          "word": "uncertain",
+          "meaningVi": "không chắc chắn",
+          "note": "Not known or not definite."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "inevitable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không thể tránh khỏi"
+    },
+    {
+      "word": "inevitably",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "chắc chắn, tất yếu"
+    },
+    {
+      "word": "inevitability",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính tất yếu"
+    },
+    {
+      "word": "the inevitable",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điều không thể tránh khỏi"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "It is inevitable that + clause",
+      "example": "It is inevitable that prices will rise when fuel costs go up.",
+      "exampleVi": "Giá cả chắc chắn sẽ tăng khi chi phí nhiên liệu tăng."
+    },
+    {
+      "pattern": "noun + be + (almost/largely) inevitable",
+      "example": "Conflict between the two departments was almost inevitable.",
+      "exampleVi": "Xung đột giữa hai phòng ban gần như là điều không thể tránh khỏi."
+    },
+    {
+      "pattern": "Inevitably, + clause (adverb form)",
+      "example": "Inevitably, the first version of the app had a few bugs.",
+      "exampleVi": "Tất nhiên là phiên bản đầu tiên của ứng dụng có vài lỗi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Climate change is inevitable to happen.",
+      "correct": "Climate change is inevitable. / Climate change is bound to happen.",
+      "explanationVi": "Bản thân inevitable đã có nghĩa \"chắc chắn xảy ra\", không thêm \"to happen\". Cấu trúc \"be + to happen\" chỉ dùng với \"bound\" hoặc \"certain\"."
+    },
+    {
+      "incorrect": "It is inevitable for the city to face traffic jams.",
+      "correct": "It is inevitable that the city will face traffic jams.",
+      "explanationVi": "Cấu trúc tự nhiên và phổ biến nhất là \"It is inevitable that + mệnh đề\". Dạng \"inevitable for somebody to do\" vẫn gặp nhưng kém tự nhiên hơn trong văn viết học thuật."
+    },
+    {
+      "incorrect": "The project inevitable failed.",
+      "correct": "The project inevitably failed.",
+      "explanationVi": "Bổ nghĩa cho động từ cần trạng từ \"inevitably\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "invaluable",
+      "explanationVi": "Invaluable = vô cùng quý giá (không phải \"không có giá trị\"). Inevitable = không thể tránh. Hai từ đều bắt đầu bằng \"in-\" và có độ dài tương tự nên dễ nhầm khi viết.",
+      "example": "Her advice was invaluable during my first year at the company."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to formal; common in both speech and writing. In casual speech people often say \"it's bound to happen\" or \"there's no way around it\".",
+  "ukUsNote": "Same spelling and meaning. In American English the second t is often flapped: /ɪˈnev.ə.t̬ə.bəl/.",
+  "mnemonic": "\"In-\" (không) + \"evit-\" (từ gốc Latin evitare = tránh) + \"-able\" (có thể): không thể tránh được.",
+  "usageNotes": [
+    "Trong IELTS Writing nên dùng có điều kiện (hedging) để tránh khẳng định quá mạnh: \"largely inevitable\", \"seemingly inevitable\", \"some degree of... is inevitable\".",
+    "Trạng từ \"inevitably\" thường đứng đầu câu, theo sau là dấu phẩy: \"Inevitably, ...\"."
+  ],
+  "relatedWords": [
+    "inevitably",
+    "unavoidable",
+    "bound to",
+    "inescapable",
+    "certainty"
+  ],
+  "tags": [
+    "academic",
+    "certainty",
+    "trends"
+  ]
+}

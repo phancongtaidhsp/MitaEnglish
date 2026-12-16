@@ -1,0 +1,207 @@
+{
+  "headword": "no big deal",
+  "lemma": "no big deal",
+  "type": "EXPRESSION",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Reassurance & reactions",
+  "subtopic": "Downplaying problems, replying to thanks and apologies",
+  "priority": 4,
+  "pronunciation": { "uk": "/ˌnəʊ ˌbɪɡ ˈdiːl/", "us": "/ˌnoʊ ˌbɪɡ ˈdiːl/" },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Dùng sau \"be\" (It's / That's / It was no big deal) hoặc đứng một mình như câu trả lời (\"No big deal!\"). Biến thể tương đương: \"not a big deal\" — nhớ có mạo từ \"a\" khi dùng \"not\"."
+      },
+      "meaningVi": "Không có gì to tát; chuyện nhỏ thôi, không sao đâu.",
+      "definitionEn": "Used to say that something is not important, serious or difficult, often to stop someone from worrying or to reply politely to thanks or an apology.",
+      "senseNoteVi": "Dùng để trấn an (chuyện nhỏ, đừng lo), đáp lại lời cảm ơn hoặc xin lỗi, hoặc mô tả một việc dễ dàng, không nghiêm trọng. Cẩn thận khi người khác đang buồn về chuyện của họ: nói \"no big deal\" có thể nghe như bạn coi nhẹ cảm xúc của họ.",
+      "synonyms": [
+        {
+          "word": "no problem",
+          "meaningVi": "không vấn đề gì",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Mostly a reply to thanks or a request (\"Can you help?\" \"No problem.\"). It is less natural for describing how serious a situation is.",
+          "example": "\"Thanks for covering my shift.\" \"No problem, you'd do the same for me.\""
+        },
+        {
+          "word": "no worries",
+          "meaningVi": "đừng lo, không sao",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Very informal; especially common in Australian and British English. Used as a reply to thanks or an apology, not to describe a situation.",
+          "example": "\"Sorry, I'm running five minutes late.\" \"No worries, I've just ordered a coffee.\""
+        },
+        {
+          "word": "don't worry about it",
+          "meaningVi": "đừng bận tâm chuyện đó",
+          "partOfSpeech": "EXPRESSION",
+          "note": "A warm reply to an apology; it focuses on the other person's feelings rather than on how small the problem is.",
+          "example": "\"I think I spilled some tea on your book.\" \"Don't worry about it—it's an old copy.\""
+        },
+        {
+          "word": "nothing serious",
+          "meaningVi": "không có gì nghiêm trọng",
+          "partOfSpeech": "PHRASE",
+          "note": "Neutral; used to describe problems, injuries or illnesses. It is not used as a reply to thanks.",
+          "example": "The doctor said it was nothing serious, just a mild sprain."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "it's really no big deal",
+          "meaningVi": "thật sự chẳng có gì to tát",
+          "example": "You don't have to pay me back for the taxi—it's really no big deal.",
+          "exampleVi": "Bạn không cần trả lại tiền taxi đâu — thật sự chẳng có gì to tát.",
+          "highlights": ["it's really no big deal"]
+        },
+        {
+          "phrase": "no big deal either way",
+          "meaningVi": "thế nào cũng được, không quan trọng",
+          "example": "We can watch the match at home or at the café; it's no big deal either way.",
+          "exampleVi": "Xem trận đấu ở nhà hay ở quán cà phê đều được; thế nào cũng không quan trọng.",
+          "highlights": ["no big deal either way"]
+        },
+        {
+          "phrase": "seem like no big deal",
+          "meaningVi": "có vẻ như chẳng có gì to tát",
+          "example": "Skipping breakfast may seem like no big deal, but it can affect your concentration.",
+          "exampleVi": "Bỏ bữa sáng có vẻ chẳng có gì to tát, nhưng nó có thể ảnh hưởng đến khả năng tập trung của bạn.",
+          "highlights": ["seem like no big deal"]
+        },
+        {
+          "phrase": "turn out to be no big deal",
+          "meaningVi": "hóa ra chẳng có gì to tát",
+          "example": "The strange noise in the car turned out to be no big deal—just a loose cover.",
+          "exampleVi": "Tiếng kêu lạ trong xe hóa ra chẳng có gì to tát — chỉ là một tấm ốp bị lỏng.",
+          "highlights": ["turned out to be no big deal"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "I broke the staging build this morning, but it's no big deal—I've already reverted the commit.",
+          "vi": "Sáng nay em làm hỏng build trên staging, nhưng không sao đâu — em đã revert commit đó rồi.",
+          "highlights": ["no big deal"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Replying to a colleague's apology on Slack",
+          "en": "\"Sorry I missed your message yesterday!\" \"No big deal, the deadline isn't until next week anyway.\"",
+          "vi": "\"Xin lỗi hôm qua mình bỏ lỡ tin nhắn của bạn!\" \"Không sao đâu, dù gì tuần sau mới tới hạn mà.\"",
+          "highlights": ["No big deal"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Mentoring a new team member",
+          "en": "Asking lots of questions in your first month is no big deal; everyone on the team did exactly the same.",
+          "vi": "Hỏi nhiều trong tháng đầu tiên là chuyện bình thường thôi; ai trong team cũng từng như vậy.",
+          "highlights": ["no big deal"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you made a mistake",
+          "en": "At the time I felt really embarrassed, but looking back, it was no big deal and I doubt anyone even remembers it now.",
+          "vi": "Lúc đó tôi thấy xấu hổ lắm, nhưng nhìn lại thì chuyện đó chẳng có gì to tát và chắc giờ cũng chẳng ai còn nhớ.",
+          "highlights": ["no big deal"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and online privacy",
+          "en": "Many young people regard sharing personal data online as \"no big deal\", yet the long-term consequences of such carelessness can be serious.",
+          "vi": "Nhiều người trẻ coi việc chia sẻ dữ liệu cá nhân trên mạng là \"chuyện nhỏ\", nhưng hậu quả lâu dài của sự bất cẩn này có thể rất nghiêm trọng.",
+          "highlights": ["no big deal"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family",
+          "en": "Mum, it's no big deal—I just scraped my knee a little when I fell off the bike.",
+          "vi": "Mẹ ơi, không sao đâu — con chỉ bị trầy đầu gối một chút lúc ngã xe thôi.",
+          "highlights": ["no big deal"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "Our flight was delayed by an hour, which was no big deal because we weren't in a hurry.",
+          "vi": "Chuyến bay của chúng tôi bị hoãn một tiếng, nhưng cũng chẳng sao vì chúng tôi không vội.",
+          "highlights": ["no big deal"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "a big deal",
+          "meaningVi": "chuyện quan trọng, chuyện lớn",
+          "note": "Something important or serious: \"Getting this job is a big deal for me.\""
+        },
+        {
+          "word": "a serious matter",
+          "meaningVi": "vấn đề nghiêm trọng",
+          "note": "Neutral to formal; used for problems that need real attention."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "deal", "partOfSpeech": "NOUN", "meaningVi": "(a big deal) chuyện quan trọng; (a deal) thỏa thuận" },
+    { "word": "big deal", "partOfSpeech": "INTERJECTION", "meaningVi": "(mỉa mai) có gì ghê gớm đâu" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "It's / That's / It was + no big deal",
+      "example": "I forgot my umbrella, but that's no big deal—it's only drizzling.",
+      "exampleVi": "Tôi quên mang ô, nhưng không sao — trời chỉ mưa phùn thôi."
+    },
+    {
+      "pattern": "V-ing / something + is no big deal (for somebody)",
+      "example": "Cycling twenty kilometres is no big deal for my dad.",
+      "exampleVi": "Đạp xe hai mươi cây số chẳng là gì với bố tôi."
+    },
+    {
+      "pattern": "make a big deal (out) of something (thái độ ngược lại: làm to chuyện)",
+      "example": "Please don't make a big deal out of my birthday this year.",
+      "exampleVi": "Năm nay đừng làm rình rang sinh nhật của mình nhé."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "It's not big deal.",
+      "correct": "It's no big deal. / It's not a big deal.",
+      "explanationVi": "Khi dùng \"not\" phải có mạo từ \"a\": not a big deal. Khi dùng \"no\" thì không cần mạo từ: no big deal."
+    },
+    {
+      "incorrect": "It's a no big deal.",
+      "correct": "It's no big deal.",
+      "explanationVi": "\"No\" đã đóng vai trò từ hạn định, không thêm \"a\" phía trước."
+    },
+    {
+      "incorrect": "\"My grandmother is in hospital.\" \"No big deal.\"",
+      "correct": "\"My grandmother is in hospital.\" \"Oh no, I'm sorry to hear that. I hope she gets better soon.\"",
+      "explanationVi": "Dùng \"no big deal\" cho chuyện của chính mình hoặc khi đáp lời xin lỗi/cảm ơn. Nói câu này trước nỗi lo của người khác nghe rất vô tâm."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "Big deal!",
+      "explanationVi": "\"Big deal!\" đứng một mình thường là câu mỉa mai: \"Thì sao? Có gì ghê gớm đâu!\" — nghe thiếu tôn trọng. \"No big deal\" thì thân thiện, mang tính trấn an.",
+      "example": "\"I got a new phone.\" \"Big deal—everyone has that model.\""
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Informal, very common in conversation and chat. Fine in friendly workplace messages, but in formal emails or IELTS Writing use \"not a serious problem\" or \"of little importance\" instead, or put the phrase in quotation marks when reporting people's attitudes.",
+  "ukUsNote": "Originally American but now widely used in British English too. British and Australian speakers also often say \"no worries\" in the same situations.",
+  "mnemonic": "\"Deal\" = một vụ, một chuyện. \"No big deal\" = không phải \"vụ lớn\" → chuyện nhỏ như con thỏ.",
+  "usageNotes": [
+    "Ba tình huống hay gặp: trấn an (\"It's no big deal\"), đáp lời xin lỗi/cảm ơn (\"No big deal!\"), mô tả việc dễ dàng (\"Driving at night is no big deal for him\").",
+    "Đừng nhầm với \"Big deal!\" mang tính mỉa mai."
+  ],
+  "relatedWords": ["no worries", "never mind", "not the end of the world", "make a big deal of"],
+  "tags": ["reassurance", "reply", "informal"]
+}

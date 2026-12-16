@@ -1,0 +1,222 @@
+{
+  "headword": "prioritize",
+  "lemma": "prioritize",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Planning & time management",
+  "subtopic": "Deciding what matters most",
+  "priority": 5,
+  "pronunciation": { "uk": "/praɪˈɒr.ɪ.taɪz/", "us": "/praɪˈɔːr.ə.taɪz/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "prioritizes",
+          "pastSimple": "prioritized",
+          "pastParticiple": "prioritized",
+          "presentParticiple": "prioritizing",
+          "irregular": false
+        },
+        "prepositions": ["over"],
+        "notesVi": "Ngoại động từ: prioritize + danh từ/V-ing (prioritize security, prioritize fixing bugs). So sánh hai thứ: \"prioritize A over B\" (ưu tiên A hơn B). Cũng dùng như nội động từ: \"You need to learn to prioritize\" (biết sắp xếp thứ tự ưu tiên)."
+      },
+      "meaningVi": "Ưu tiên; sắp xếp các việc theo mức độ quan trọng và làm việc quan trọng nhất trước.",
+      "definitionEn": "To decide which things are most important so you can deal with them first, or to treat one thing as more important than others.",
+      "senseNoteVi": "Dùng cả khi sắp xếp một danh sách việc (prioritize the backlog, prioritize tasks) và khi chọn một thứ quan trọng hơn thứ khác (prioritize health over money). Rất thường gặp trong sprint planning, quản lý thời gian, và các bài IELTS về chính phủ/ngân sách.",
+      "synonyms": [
+        {
+          "word": "put first",
+          "meaningVi": "đặt lên hàng đầu",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal and personal; often used about people or values (\"put your family first\"). It is not used for ordering a list of tasks.",
+          "example": "She always puts her patients first, even when she is exhausted."
+        },
+        {
+          "word": "give priority to",
+          "meaningVi": "dành ưu tiên cho",
+          "partOfSpeech": "PHRASE",
+          "note": "Slightly more formal and common in rules and policies (\"Priority is given to families with children\").",
+          "example": "The new policy gives priority to local students when places are limited."
+        },
+        {
+          "word": "rank",
+          "meaningVi": "xếp hạng",
+          "partOfSpeech": "VERB",
+          "note": "Means putting items in an order, often by a score; it does not by itself mean you will act on the top item first.",
+          "example": "We ranked the feature requests by how many customers asked for them."
+        },
+        {
+          "word": "focus on",
+          "meaningVi": "tập trung vào",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Means giving most of your attention to one thing; it does not compare it with other things as clearly as prioritize does.",
+          "example": "This quarter we're focusing on reducing customer churn."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "prioritize tasks",
+          "meaningVi": "sắp xếp thứ tự ưu tiên công việc",
+          "example": "Every Monday morning I spend ten minutes prioritizing my tasks for the week.",
+          "exampleVi": "Mỗi sáng thứ Hai tôi dành mười phút để sắp xếp thứ tự ưu tiên công việc trong tuần.",
+          "highlights": ["prioritizing my tasks"]
+        },
+        {
+          "phrase": "prioritize the backlog",
+          "meaningVi": "sắp xếp ưu tiên backlog",
+          "example": "The product owner prioritizes the backlog before each sprint planning session.",
+          "exampleVi": "Product owner sắp xếp ưu tiên backlog trước mỗi buổi sprint planning.",
+          "highlights": ["prioritizes the backlog"]
+        },
+        {
+          "phrase": "prioritize A over B",
+          "meaningVi": "ưu tiên A hơn B",
+          "example": "Many young people prioritize flexibility over a higher salary when choosing a job.",
+          "exampleVi": "Nhiều người trẻ ưu tiên sự linh hoạt hơn mức lương cao khi chọn việc.",
+          "highlights": ["prioritize", "over"]
+        },
+        {
+          "phrase": "clearly prioritize",
+          "meaningVi": "ưu tiên rõ ràng",
+          "example": "The roadmap should clearly prioritize what the team will deliver first.",
+          "exampleVi": "Lộ trình cần ưu tiên rõ ràng những gì nhóm sẽ bàn giao trước.",
+          "highlights": ["clearly prioritize"]
+        },
+        {
+          "phrase": "learn to prioritize",
+          "meaningVi": "học cách sắp xếp ưu tiên",
+          "example": "When I started university, I had to learn to prioritize because I couldn't join every club.",
+          "exampleVi": "Khi vào đại học, tôi phải học cách sắp xếp ưu tiên vì không thể tham gia mọi câu lạc bộ.",
+          "highlights": ["learn to prioritize"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "We can't fit all twelve stories into this sprint, so let's prioritize the ones that unblock the mobile team.",
+          "vi": "Chúng ta không thể nhét cả mười hai story vào sprint này, nên hãy ưu tiên những story giúp gỡ vướng cho team mobile.",
+          "highlights": ["prioritize"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager about workload",
+          "en": "I've got three urgent requests from different teams. Could you help me prioritize them?",
+          "vi": "Em đang có ba yêu cầu gấp từ các team khác nhau. Anh có thể giúp em xác định cái nào ưu tiên trước không?",
+          "highlights": ["prioritize"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident response",
+          "en": "During an outage, we prioritize restoring service over finding the root cause.",
+          "vi": "Khi có sự cố ngừng dịch vụ, chúng tôi ưu tiên khôi phục dịch vụ trước rồi mới tìm nguyên nhân gốc.",
+          "highlights": ["prioritize"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Time management",
+          "en": "To be honest, I'm not great at prioritizing; I often answer messages first and leave the important stuff till late at night.",
+          "vi": "Thật ra tôi không giỏi sắp xếp ưu tiên lắm; tôi hay trả lời tin nhắn trước rồi để việc quan trọng đến tận khuya.",
+          "highlights": ["prioritizing"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government spending on public transport",
+          "en": "Many argue that city authorities should prioritize public transport over new roads in order to reduce congestion.",
+          "vi": "Nhiều người cho rằng chính quyền thành phố nên ưu tiên giao thông công cộng hơn đường sá mới để giảm ùn tắc.",
+          "highlights": ["prioritize"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Health and lifestyle",
+          "en": "After my check-up, I decided to prioritize sleep and stop staying up to watch football.",
+          "vi": "Sau đợt khám sức khỏe, tôi quyết định ưu tiên giấc ngủ và thôi thức khuya xem bóng đá.",
+          "highlights": ["prioritize"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "deprioritize",
+          "meaningVi": "hạ mức ưu tiên",
+          "note": "Common in workplace English: to decide that something is less important and move it down the list."
+        },
+        {
+          "word": "neglect",
+          "meaningVi": "bỏ bê, xao nhãng",
+          "note": "To fail to give something the attention it needs."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "prioritize", "partOfSpeech": "VERB", "meaningVi": "ưu tiên" },
+    { "word": "priority", "partOfSpeech": "NOUN", "meaningVi": "sự ưu tiên; việc được ưu tiên" },
+    { "word": "prioritization", "partOfSpeech": "NOUN", "meaningVi": "việc sắp xếp thứ tự ưu tiên" },
+    { "word": "deprioritize", "partOfSpeech": "VERB", "meaningVi": "hạ mức ưu tiên" },
+    { "word": "prior", "partOfSpeech": "ADJECTIVE", "meaningVi": "trước, có trước" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "prioritize + noun / V-ing",
+      "example": "This year the school is prioritizing teaching students to code.",
+      "exampleVi": "Năm nay nhà trường ưu tiên dạy học sinh lập trình."
+    },
+    {
+      "pattern": "prioritize + A + over + B",
+      "example": "Don't prioritize speed over accuracy when you handle payroll data.",
+      "exampleVi": "Đừng ưu tiên tốc độ hơn độ chính xác khi xử lý dữ liệu bảng lương."
+    },
+    {
+      "pattern": "be (high / low) on the priority list; be a (top) priority",
+      "example": "Accessibility is a top priority for the redesign.",
+      "exampleVi": "Khả năng tiếp cận cho người khuyết tật là ưu tiên hàng đầu trong đợt thiết kế lại."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We should prioritize for security.",
+      "correct": "We should prioritize security. / We should give priority to security.",
+      "explanationVi": "Prioritize đi trực tiếp với tân ngữ, không cần \"for\". Có lẽ do dịch \"ưu tiên cho\" từ tiếng Việt."
+    },
+    {
+      "incorrect": "I prioritize health than money.",
+      "correct": "I prioritize health over money.",
+      "explanationVi": "Khi so sánh hai thứ, dùng \"over\" (hoặc \"before\"), không dùng \"than\"."
+    },
+    {
+      "incorrect": "This bug is very priority.",
+      "correct": "This bug is a high priority. / This bug needs to be prioritized.",
+      "explanationVi": "Priority là danh từ, không phải tính từ. Nói \"a high/top priority\" hoặc dùng động từ prioritize ở bị động."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "priority",
+      "explanationVi": "Priority là danh từ (việc ưu tiên), prioritize là động từ (ưu tiên, sắp xếp ưu tiên). Người học hay dùng priority như động từ: \"We priority this task\" là sai.",
+      "example": "Security is our priority, so we prioritized the patch."
+    },
+    {
+      "word": "prefer",
+      "explanationVi": "Prefer = thích cái này hơn (sở thích cá nhân). Prioritize = quyết định cái nào quan trọng hơn để làm trước, dựa trên mức độ quan trọng chứ không phải sở thích.",
+      "example": "I prefer tea, but today I'm prioritizing the report over my break."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and very common in workplace English, project management and planning. Also natural in IELTS Speaking and Writing. In casual speech, people may say \"put first\" or \"do the important stuff first\".",
+  "ukUsNote": "American English spells it \"prioritize\" (also prioritized, prioritization). British English often uses \"prioritise\" (prioritised, prioritisation), although \"-ize\" is also accepted in British publishing. Pick one spelling and use it consistently in an essay; IELTS accepts both. Pronunciation: British /praɪˈɒr.ɪ.taɪz/, American /praɪˈɔːr.ə.taɪz/.",
+  "mnemonic": "prior (trước) + -ize (làm cho): \"làm cho cái gì đứng TRƯỚC\" — đưa việc quan trọng lên đầu hàng.",
+  "usageNotes": [
+    "Trong sprint planning hay dùng \"prioritize the backlog\", \"What should we prioritize?\", và trái nghĩa là \"deprioritize\" (hạ ưu tiên).",
+    "Khi trao đổi với quản lý về khối lượng việc, câu \"Could you help me prioritize?\" vừa lịch sự vừa chuyên nghiệp, giúp tránh ôm quá nhiều việc.",
+    "Danh từ priority hay đi với: top priority, high/low priority, set priorities, competing priorities."
+  ],
+  "relatedWords": ["priority", "backlog", "triage", "urgent", "deprioritize", "trade-off"],
+  "tags": ["time management", "planning", "sprint"]
+}

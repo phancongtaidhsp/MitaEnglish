@@ -1,0 +1,191 @@
+{
+  "headword": "touch base",
+  "lemma": "touch base",
+  "type": "IDIOM",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Communication & coordination",
+  "subtopic": "Short check-ins",
+  "priority": 4,
+  "pronunciation": { "uk": "/ˌtʌtʃ ˈbeɪs/", "us": "/ˌtʌtʃ ˈbeɪs/" },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "touches base",
+          "pastSimple": "touched base",
+          "pastParticiple": "touched base",
+          "presentParticiple": "touching base",
+          "irregular": false
+        },
+        "prepositions": ["with", "about", "on"],
+        "notesVi": "Không có tân ngữ trực tiếp: touch base with + người (touch base with the designer), about/on + chủ đề. Không nói \"touch base someone\". \"Base\" không có mạo từ và không chia số nhiều."
+      },
+      "meaningVi": "Liên lạc ngắn với ai đó để cập nhật tình hình, hỏi han hoặc kiểm tra tiến độ.",
+      "definitionEn": "To contact someone briefly, by talking, calling or messaging, to exchange news or check how something is going.",
+      "senseNoteVi": "Thường là cuộc trao đổi ngắn, không chính thức (vài phút, một tin nhắn hoặc cuộc gọi nhanh), không phải buổi họp dài. Hay dùng khi hẹn: \"Let's touch base next week\". Một số người coi đây là \"ngôn ngữ công sở\" hơi sáo rỗng nếu dùng quá nhiều.",
+      "synonyms": [
+        {
+          "word": "check in (with)",
+          "meaningVi": "hỏi han, kiểm tra tình hình với ai",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very close in meaning and equally common at work. Check in often suggests asking whether someone is OK or needs help; touch base is more about exchanging updates.",
+          "example": "I'll check in with the new intern after lunch to see how she's settling in."
+        },
+        {
+          "word": "catch up (with)",
+          "meaningVi": "gặp gỡ, trò chuyện để cập nhật tin tức",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Suggests a longer conversation to share news after some time apart, both socially and at work (a catch-up meeting). Touch base is shorter and more task-focused.",
+          "example": "Let's catch up over coffee when you're back from Singapore."
+        },
+        {
+          "word": "sync (up)",
+          "meaningVi": "trao đổi để thống nhất, đồng bộ thông tin",
+          "partOfSpeech": "VERB",
+          "note": "Informal tech and startup jargon (Let's sync tomorrow). It stresses making sure both sides have the same information; it may sound too technical outside the office.",
+          "example": "The two squads sync up every Thursday so their releases don't clash."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "touch base with someone",
+          "meaningVi": "liên lạc nhanh với ai đó",
+          "example": "I'll touch base with the landlord about the broken lift before I sign the new lease.",
+          "exampleVi": "Tôi sẽ liên lạc với chủ nhà về chiếc thang máy hỏng trước khi ký hợp đồng thuê mới.",
+          "highlights": ["touch base with"]
+        },
+        {
+          "phrase": "touch base next week",
+          "meaningVi": "liên lạc lại vào tuần sau",
+          "example": "There's no rush on the proposal; let's touch base next week once you've read it.",
+          "exampleVi": "Bản đề xuất không gấp đâu; tuần sau mình trao đổi lại khi anh đã đọc xong nhé.",
+          "highlights": ["touch base next week"]
+        },
+        {
+          "phrase": "quickly touch base",
+          "meaningVi": "trao đổi nhanh",
+          "example": "Can we quickly touch base before the client call so we agree on the numbers?",
+          "exampleVi": "Mình trao đổi nhanh trước cuộc gọi với khách hàng để thống nhất các con số được không?",
+          "highlights": ["quickly touch base"]
+        },
+        {
+          "phrase": "touch base again",
+          "meaningVi": "liên lạc lại lần nữa",
+          "example": "Try the new medication for a month, and then we'll touch base again to see how you feel.",
+          "exampleVi": "Anh dùng thuốc mới trong một tháng, rồi chúng ta sẽ trao đổi lại để xem anh thấy thế nào.",
+          "highlights": ["touch base again"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to a teammate",
+          "en": "Hey, do you have ten minutes this afternoon to touch base on the Kafka consumer refactor?",
+          "vi": "Chào anh, chiều nay anh có mười phút để trao đổi nhanh về việc refactor Kafka consumer không?",
+          "highlights": ["touch base"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Remote team management",
+          "en": "Since half the team works from home, our manager touches base with each of us individually every Monday.",
+          "vi": "Vì một nửa nhóm làm việc ở nhà, quản lý của chúng tôi liên lạc riêng với từng người vào mỗi thứ Hai.",
+          "highlights": ["touches base"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a partner company",
+          "en": "I just wanted to touch base about the event sponsorship before your team finalises the budget.",
+          "vi": "Tôi chỉ muốn trao đổi nhanh về việc tài trợ sự kiện trước khi nhóm bên anh chốt ngân sách.",
+          "highlights": ["touch base"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Keeping in touch with friends",
+          "en": "Most of my school friends moved to Ho Chi Minh City, but we still touch base every few weeks through video calls.",
+          "vi": "Phần lớn bạn cùng trường của tôi đã chuyển vào TP. Hồ Chí Minh, nhưng chúng tôi vẫn liên lạc với nhau vài tuần một lần qua gọi video.",
+          "highlights": ["touch base"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Remote work",
+          "en": "Remote employees who rarely touch base with colleagues may gradually feel isolated from the rest of the organisation.",
+          "vi": "Những nhân viên làm việc từ xa hiếm khi liên lạc với đồng nghiệp có thể dần cảm thấy bị tách biệt khỏi phần còn lại của tổ chức.",
+          "highlights": ["touch base"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family",
+          "en": "When my brother started university abroad, Mum made him promise to touch base at least once a week.",
+          "vi": "Khi anh trai tôi bắt đầu học đại học ở nước ngoài, mẹ bắt anh hứa ít nhất mỗi tuần phải liên lạc về nhà một lần.",
+          "highlights": ["touch base"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "lose touch",
+          "meaningVi": "mất liên lạc",
+          "note": "Not an exact opposite: it describes gradually stopping all contact with someone over time."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "touch base + with + somebody (+ about / on + something)",
+      "example": "Please touch base with Legal on the new privacy wording.",
+      "exampleVi": "Vui lòng trao đổi nhanh với bộ phận Pháp chế về cách diễn đạt mới trong chính sách quyền riêng tư."
+    },
+    {
+      "pattern": "touch base + time expression (later / tomorrow / next week)",
+      "example": "I'm driving right now — can we touch base later?",
+      "exampleVi": "Tôi đang lái xe — mình nói chuyện sau được không?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will touch base you tomorrow.",
+      "correct": "I will touch base with you tomorrow.",
+      "explanationVi": "Touch base không có tân ngữ trực tiếp; phải có \"with\" trước người."
+    },
+    {
+      "incorrect": "Let's touch the base next week.",
+      "correct": "Let's touch base next week.",
+      "explanationVi": "Thành ngữ cố định, không có mạo từ \"the\" trước base."
+    },
+    {
+      "incorrect": "Let's touch base for three hours to design the new system.",
+      "correct": "Let's have a workshop to design the new system.",
+      "explanationVi": "Touch base chỉ dùng cho trao đổi ngắn để cập nhật; buổi làm việc dài nên gọi là meeting, workshop hoặc session."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "keep in touch",
+      "explanationVi": "Keep in touch = giữ liên lạc lâu dài (bạn bè, người quen). Touch base = một lần liên lạc ngắn để cập nhật hoặc kiểm tra một việc.",
+      "example": "We promised to keep in touch after graduation."
+    },
+    {
+      "word": "base (database / codebase)",
+      "explanationVi": "Trong thành ngữ này, base là \"chốt\" trong môn bóng chày (chạm vào chốt), không liên quan đến database hay codebase.",
+      "example": "The runner touched second base just before the ball arrived."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Typical of everyday business English in emails, Slack and meetings. Avoid it in formal academic writing; \"contact\", \"communicate with\" or \"keep in contact with\" are safer in IELTS Task 2. Some people find it overused corporate jargon.",
+  "ukUsNote": "Comes from American baseball but is now common in British and international business English too.",
+  "mnemonic": "Trong bóng chày, người chạy phải chạm (touch) vào chốt (base) rồi chạy tiếp: \"touch base\" là chạm nhanh vào ai đó để cập nhật, rồi ai lại tiếp tục việc nấy.",
+  "usageNotes": [
+    "\"I just wanted to touch base...\" là câu mở đầu email nhẹ nhàng, thường dùng khi liên lạc lại sau một thời gian.",
+    "Tránh lạm dụng trong cùng một email/cuộc họp vì dễ nghe sáo rỗng."
+  ],
+  "relatedWords": ["check in", "catch up", "sync", "one-on-one", "keep in touch"],
+  "tags": ["communication", "idiom", "remote work"]
+}

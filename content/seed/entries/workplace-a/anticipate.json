@@ -1,0 +1,226 @@
+{
+  "headword": "anticipate",
+  "lemma": "anticipate",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Planning & time management",
+  "subtopic": "Predicting and preparing",
+  "priority": 4,
+  "pronunciation": { "uk": "/ænˈtɪs.ɪ.peɪt/", "us": "/ænˈtɪs.ə.peɪt/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "anticipates",
+          "pastSimple": "anticipated",
+          "pastParticiple": "anticipated",
+          "presentParticiple": "anticipating",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Ngoại động từ: anticipate + danh từ (anticipate problems), anticipate + V-ing (we don't anticipate needing more staff), hoặc anticipate + that-clause. KHÔNG dùng \"anticipate to do\" — đó là cấu trúc của expect. Dạng tính từ \"(much-/eagerly) anticipated\" = được mong chờ."
+      },
+      "meaningVi": "Lường trước, dự đoán (một điều sẽ xảy ra) và thường chuẩn bị sẵn cho nó; cũng có thể mang nghĩa háo hức mong chờ.",
+      "definitionEn": "To expect that something will happen, and often to prepare for it before it happens.",
+      "senseNoteVi": "Hay đi với vấn đề, rủi ro, nhu cầu, câu hỏi, sự chậm trễ: \"anticipate problems/demand/questions/delays\". Điểm khác với expect: anticipate thường ngụ ý bạn đã nghĩ trước và hành động chuẩn bị. Ở dạng \"much-anticipated\", \"eagerly anticipated\" từ này mang nghĩa tích cực: được mong đợi háo hức (bộ phim, sản phẩm, sự kiện).",
+      "synonyms": [
+        {
+          "word": "expect",
+          "meaningVi": "mong đợi, cho rằng sẽ xảy ra",
+          "partOfSpeech": "VERB",
+          "note": "More common and neutral; it does not suggest preparing in advance. Expect takes a to-infinitive (\"We expect to finish\"), while anticipate takes -ing or a noun.",
+          "example": "We expect to hear from the bank by Friday."
+        },
+        {
+          "word": "foresee",
+          "meaningVi": "thấy trước, lường trước",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on knowing in advance that something will happen, especially problems; it is often used in the negative (\"nobody foresaw\") and does not include preparing for it.",
+          "example": "Nobody foresaw that the rainy season would start so early."
+        },
+        {
+          "word": "predict",
+          "meaningVi": "dự đoán",
+          "partOfSpeech": "VERB",
+          "note": "Means saying what will happen, often based on data or experience. It is about the statement, not about getting ready.",
+          "example": "The model predicts a 20 percent rise in traffic over the holidays."
+        },
+        {
+          "word": "look forward to",
+          "meaningVi": "mong chờ (một cách háo hức)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Only matches the positive, excited use of anticipate (\"eagerly anticipated\"). It is much more common in everyday speech and emails.",
+          "example": "I'm really looking forward to the company trip to Phu Quoc."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "anticipate problems",
+          "meaningVi": "lường trước các vấn đề",
+          "example": "A good project manager anticipates problems before they reach the client.",
+          "exampleVi": "Một quản lý dự án giỏi lường trước các vấn đề trước khi chúng đến tay khách hàng.",
+          "highlights": ["anticipates problems"]
+        },
+        {
+          "phrase": "anticipate demand",
+          "meaningVi": "dự đoán nhu cầu",
+          "example": "The bakery tries to anticipate demand so that it doesn't throw away bread every evening.",
+          "exampleVi": "Tiệm bánh cố gắng dự đoán nhu cầu để không phải bỏ bánh mì mỗi tối.",
+          "highlights": ["anticipate demand"]
+        },
+        {
+          "phrase": "anticipate someone's needs",
+          "meaningVi": "đoán trước nhu cầu của ai đó",
+          "example": "Great hotel staff anticipate their guests' needs before they even ask.",
+          "exampleVi": "Nhân viên khách sạn giỏi đoán trước nhu cầu của khách ngay cả trước khi khách yêu cầu.",
+          "highlights": ["anticipate", "needs"]
+        },
+        {
+          "phrase": "much-anticipated",
+          "meaningVi": "được mong chờ nhiều",
+          "example": "The much-anticipated update finally added offline mode to the app.",
+          "exampleVi": "Bản cập nhật được mong chờ bấy lâu cuối cùng đã thêm chế độ offline cho ứng dụng.",
+          "highlights": ["much-anticipated"]
+        },
+        {
+          "phrase": "than anticipated",
+          "meaningVi": "hơn dự kiến",
+          "example": "The renovation took far longer than anticipated because of the heavy rain.",
+          "exampleVi": "Việc cải tạo mất nhiều thời gian hơn dự kiến rất nhiều vì mưa lớn.",
+          "highlights": ["than anticipated"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Capacity planning",
+          "en": "We anticipate a big spike in traffic during the Black Friday sale, so we'll scale up the cluster the night before.",
+          "vi": "Chúng tôi dự đoán lưu lượng truy cập sẽ tăng vọt trong đợt giảm giá Black Friday, nên sẽ scale up cluster từ tối hôm trước.",
+          "highlights": ["anticipate"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Preparing for a client meeting",
+          "en": "Try to anticipate the questions their CFO might ask about pricing and prepare a one-page summary.",
+          "vi": "Hãy cố gắng lường trước những câu hỏi mà giám đốc tài chính bên họ có thể hỏi về giá và chuẩn bị một bản tóm tắt một trang.",
+          "highlights": ["anticipate"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project status update",
+          "en": "We don't anticipate any delays at this stage, but the vendor's API is still a risk.",
+          "vi": "Ở giai đoạn này chúng tôi không dự kiến sẽ có chậm trễ nào, nhưng API của nhà cung cấp vẫn là một rủi ro.",
+          "highlights": ["anticipate"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a trip that did not go as planned",
+          "en": "I hadn't anticipated how crowded Hoi An would be during the lantern festival, so we spent most of the evening stuck in the crowds.",
+          "vi": "Tôi đã không lường trước Hội An lại đông đến vậy vào dịp lễ hội đèn lồng, nên chúng tôi kẹt giữa đám đông gần hết buổi tối.",
+          "highlights": ["anticipated"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Aging population",
+          "en": "Governments that fail to anticipate the needs of an aging population may soon face a shortage of care workers.",
+          "vi": "Những chính phủ không lường trước được nhu cầu của dân số già hóa có thể sớm đối mặt với tình trạng thiếu nhân lực chăm sóc.",
+          "highlights": ["anticipate"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Cooking for guests",
+          "en": "My mum always anticipates that someone will bring a friend, so she cooks for at least two extra people.",
+          "vi": "Mẹ tôi luôn tính trước là sẽ có người dẫn thêm bạn đến, nên bà luôn nấu dư cho ít nhất hai người.",
+          "highlights": ["anticipates"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "be caught off guard",
+          "meaningVi": "bị bất ngờ, không kịp trở tay",
+          "note": "To be surprised by something because you did not expect or prepare for it."
+        },
+        {
+          "word": "overlook",
+          "meaningVi": "bỏ sót, không tính đến",
+          "note": "To fail to notice or consider something that could happen."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "anticipate", "partOfSpeech": "VERB", "meaningVi": "lường trước, dự đoán" },
+    { "word": "anticipation", "partOfSpeech": "NOUN", "meaningVi": "sự lường trước; sự háo hức mong chờ" },
+    { "word": "anticipated", "partOfSpeech": "ADJECTIVE", "meaningVi": "được dự kiến; được mong chờ" },
+    { "word": "unanticipated", "partOfSpeech": "ADJECTIVE", "meaningVi": "không lường trước được" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "anticipate + noun (problems / demand / questions)",
+      "example": "The checklist helps new managers anticipate common hiring mistakes.",
+      "exampleVi": "Danh sách kiểm tra giúp các quản lý mới lường trước những lỗi tuyển dụng thường gặp."
+    },
+    {
+      "pattern": "anticipate + V-ing",
+      "example": "We don't anticipate hiring anyone else this year.",
+      "exampleVi": "Chúng tôi không dự kiến tuyển thêm ai trong năm nay."
+    },
+    {
+      "pattern": "anticipate + that-clause",
+      "example": "Analysts anticipate that fuel prices will rise again in spring.",
+      "exampleVi": "Các nhà phân tích dự đoán giá nhiên liệu sẽ tăng trở lại vào mùa xuân."
+    },
+    {
+      "pattern": "in anticipation of + noun",
+      "example": "Shops stocked up on umbrellas in anticipation of the storm.",
+      "exampleVi": "Các cửa hàng nhập thêm ô để đón đầu cơn bão."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We anticipate to finish the migration next week.",
+      "correct": "We anticipate finishing the migration next week. / We expect to finish the migration next week.",
+      "explanationVi": "Anticipate không đi với to-infinitive. Dùng anticipate + V-ing hoặc chuyển sang expect + to V."
+    },
+    {
+      "incorrect": "We need to anticipate for the busy season.",
+      "correct": "We need to anticipate the busy season. / We need to prepare for the busy season.",
+      "explanationVi": "Anticipate là ngoại động từ, không cần \"for\". Có lẽ do nhầm với \"prepare for\"."
+    },
+    {
+      "incorrect": "The anticipate result is good.",
+      "correct": "The anticipated result is good. / The expected result is good.",
+      "explanationVi": "Khi dùng như tính từ trước danh từ, phải dùng dạng quá khứ phân từ \"anticipated\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "participate",
+      "explanationVi": "Participate (in) = tham gia. Hai từ có đuôi giống nhau (-ticipate) nên người học dễ nhầm khi nói nhanh.",
+      "example": "All team members are invited to participate in the workshop."
+    },
+    {
+      "word": "expect",
+      "explanationVi": "Expect = cho rằng sẽ xảy ra (trung tính, phổ biến). Anticipate thường thêm ý \"đã nghĩ trước và chuẩn bị\", trang trọng hơn, và khác về ngữ pháp (anticipate + V-ing, expect + to V).",
+      "example": "I expect the train to be late. / We anticipated the delay and booked a later meeting."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Slightly formal; very common in business updates, reports and planning documents. In casual conversation people usually say \"expect\" or \"see it coming\".",
+  "ukUsNote": "Same spelling, meaning and stress (on the second syllable) in British and American English; only the unstressed vowels differ slightly.",
+  "mnemonic": "\"anti-\" ở đây gợi \"trước\" (như ante-: trước) + \"cipate\" (nắm lấy): nắm lấy sự việc TRƯỚC khi nó xảy ra = lường trước.",
+  "usageNotes": [
+    "Trong báo cáo tiến độ, \"We don't anticipate any issues\" là cách nói chuyên nghiệp cho \"Chắc không có vấn đề gì\".",
+    "\"Than anticipated\" (hơn dự kiến) thường đi với so sánh: longer/higher/more expensive than anticipated.",
+    "Dạng tính từ \"much-anticipated\" và \"eagerly anticipated\" mang nghĩa tích cực: được mong chờ."
+  ],
+  "relatedWords": ["forecast", "contingency plan", "proactive", "foresight", "risk"],
+  "tags": ["planning", "risk", "project management"]
+}

@@ -1,0 +1,329 @@
+{
+  "headword": "adapt",
+  "lemma": "adapt",
+  "type": "WORD",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_SPEAKING",
+  "topic": "Change & new situations",
+  "subtopic": "Adjusting to change",
+  "priority": 5,
+  "pronunciation": { "uk": "/əˈdæpt/", "us": "/əˈdæpt/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "adapts",
+          "pastSimple": "adapted",
+          "pastParticiple": "adapted",
+          "presentParticiple": "adapting",
+          "irregular": false
+        },
+        "prepositions": ["to"],
+        "notesVi": "Nghĩa này thường là nội động từ: adapt to + danh từ/V-ing (adapt to living alone). Cũng có thể dùng dạng phản thân: adapt (yourself) to something. Sau \"to\" là danh từ hoặc V-ing, không dùng động từ nguyên mẫu."
+      },
+      "meaningVi": "Thích nghi, thay đổi cách sống hoặc cách làm việc của bản thân cho phù hợp với hoàn cảnh mới.",
+      "definitionEn": "To change your behaviour or way of thinking so that you can deal successfully with a new situation or place.",
+      "senseNoteVi": "Dùng khi nói về con người (hoặc động vật, tổ chức) tự điều chỉnh trước môi trường, công việc, văn hoá, công nghệ mới. Rất hay gặp trong IELTS Speaking khi nói về chuyển nhà, đi làm, du học, công nghệ.",
+      "synonyms": [
+        {
+          "word": "adjust",
+          "meaningVi": "điều chỉnh, làm quen",
+          "partOfSpeech": "VERB",
+          "note": "Very close in meaning (adjust to something). Adjust often suggests smaller changes, while adapt can suggest a deeper change in behaviour.",
+          "example": "It took my eyes a few seconds to adjust to the dark room."
+        },
+        {
+          "word": "get used to",
+          "meaningVi": "quen với",
+          "partOfSpeech": "PHRASE",
+          "note": "More informal and focuses on becoming familiar with something over time, not on actively changing. Followed by a noun or -ing form.",
+          "example": "I still haven't got used to waking up at six for my new commute."
+        },
+        {
+          "word": "acclimatize",
+          "meaningVi": "thích nghi với khí hậu, môi trường mới",
+          "partOfSpeech": "VERB",
+          "note": "Mainly used for a new climate, altitude or physical environment; less natural for adapting to rules or technology. American English often uses acclimate.",
+          "example": "Climbers usually spend two days in the village to acclimatize before going higher."
+        },
+        {
+          "word": "settle in",
+          "meaningVi": "ổn định, quen dần (nơi ở, công việc mới)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Only for getting comfortable in a new home, job or school; not used for adapting to general change such as new laws or technology.",
+          "example": "How's your sister settling in at university?"
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "adapt quickly",
+          "meaningVi": "thích nghi nhanh",
+          "example": "Young children tend to adapt quickly when they move to a new country.",
+          "exampleVi": "Trẻ nhỏ thường thích nghi nhanh khi chuyển đến một đất nước mới.",
+          "highlights": ["adapt quickly"]
+        },
+        {
+          "phrase": "adapt to change",
+          "meaningVi": "thích nghi với sự thay đổi",
+          "example": "The ability to adapt to change is more valuable than any single technical skill.",
+          "exampleVi": "Khả năng thích nghi với sự thay đổi có giá trị hơn bất kỳ kỹ năng chuyên môn đơn lẻ nào.",
+          "highlights": ["adapt to change"]
+        },
+        {
+          "phrase": "adapt to a new environment",
+          "meaningVi": "thích nghi với môi trường mới",
+          "example": "Some international students struggle to adapt to a new environment in their first semester.",
+          "exampleVi": "Một số du học sinh gặp khó khăn khi thích nghi với môi trường mới trong học kỳ đầu tiên.",
+          "highlights": ["adapt to a new environment"]
+        },
+        {
+          "phrase": "learn to adapt",
+          "meaningVi": "học cách thích nghi",
+          "example": "After the factory closed, many workers had to learn to adapt and retrain for other jobs.",
+          "exampleVi": "Sau khi nhà máy đóng cửa, nhiều công nhân phải học cách thích nghi và đào tạo lại cho công việc khác.",
+          "highlights": ["learn to adapt"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "One-to-one with a manager",
+          "en": "It took me about a month to adapt to the new team's way of doing code reviews.",
+          "vi": "Tôi mất khoảng một tháng để thích nghi với cách review code của team mới.",
+          "highlights": ["adapt"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint retrospective",
+          "en": "Priorities shifted twice this quarter, and I think we adapted pretty well without missing the release.",
+          "vi": "Quý này độ ưu tiên đã thay đổi hai lần, và tôi nghĩ chúng ta đã thích nghi khá tốt mà không bị trễ bản phát hành.",
+          "highlights": ["adapted"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Hometown",
+          "en": "When I first moved to Da Nang, it took me a while to adapt to the humidity, but now I actually love the weather here.",
+          "vi": "Khi mới chuyển đến Đà Nẵng, tôi mất một thời gian để thích nghi với độ ẩm, nhưng giờ thì tôi thật sự thích thời tiết ở đây.",
+          "highlights": ["adapt"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Older people and technology",
+          "en": "I don't think older people can't adapt to new technology, they just need someone patient to show them. My mum's on video calls with our relatives every week now.",
+          "vi": "Tôi không nghĩ người lớn tuổi không thể thích nghi với công nghệ mới, họ chỉ cần ai đó kiên nhẫn hướng dẫn thôi. Giờ mẹ tôi tuần nào cũng gọi video với họ hàng.",
+          "highlights": ["adapt"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a trip that didn't go as planned",
+          "en": "So our flight got cancelled, which was a nightmare, but we adapted, rented a motorbike and ended up exploring the coast instead.",
+          "vi": "Chuyến bay của chúng tôi bị huỷ, đúng là ác mộng, nhưng chúng tôi đã xoay xở thích nghi, thuê một chiếc xe máy và cuối cùng lại đi khám phá vùng ven biển.",
+          "highlights": ["adapted"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and employment",
+          "en": "Workers who fail to adapt to automation may find their skills increasingly undervalued in the labour market.",
+          "vi": "Những người lao động không thích nghi được với tự động hoá có thể thấy kỹ năng của mình ngày càng bị đánh giá thấp trên thị trường lao động.",
+          "highlights": ["adapt"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family",
+          "en": "Kids usually adapt to a new school much faster than their parents expect.",
+          "vi": "Trẻ con thường thích nghi với trường mới nhanh hơn nhiều so với bố mẹ nghĩ.",
+          "highlights": ["adapt"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "resist",
+          "meaningVi": "chống lại, không chịu thay đổi",
+          "note": "Used in phrases such as \"resist change\": refusing to accept or adjust to something new."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "adapts",
+          "pastSimple": "adapted",
+          "pastParticiple": "adapted",
+          "presentParticiple": "adapting",
+          "irregular": false
+        },
+        "prepositions": ["for", "to", "from"],
+        "notesVi": "Ngoại động từ: adapt something for/to something (điều chỉnh cái gì cho mục đích/đối tượng nào). Bị động rất phổ biến: be adapted from (chuyển thể từ), be adapted for (được điều chỉnh để dùng cho)."
+      },
+      "meaningVi": "Điều chỉnh, sửa đổi một thứ cho phù hợp với mục đích hoặc đối tượng mới; chuyển thể (sách thành phim, kịch).",
+      "definitionEn": "To change something, such as a plan, a text or a design, so that it suits a different purpose, audience or situation; also, to turn a book or play into a film or series.",
+      "senseNoteVi": "Chủ ngữ là người thay đổi một vật/kế hoạch/tài liệu. Dạng \"a film adapted from a novel\" rất hữu ích cho Part 2 khi nói về phim hoặc sách.",
+      "synonyms": [
+        {
+          "word": "modify",
+          "meaningVi": "sửa đổi, điều chỉnh",
+          "partOfSpeech": "VERB",
+          "note": "More technical and neutral; it simply means changing part of something. Adapt stresses that the change is made to fit a new purpose or audience.",
+          "example": "We modified the form so users can upload two files at once."
+        },
+        {
+          "word": "tailor",
+          "meaningVi": "điều chỉnh riêng cho phù hợp",
+          "partOfSpeech": "VERB",
+          "note": "Emphasises making something fit the exact needs of a particular person or group (tailor something to/for someone).",
+          "example": "The trainer tailored the workshop to people who had never coded before."
+        },
+        {
+          "word": "convert",
+          "meaningVi": "chuyển đổi",
+          "partOfSpeech": "VERB",
+          "note": "Suggests changing the form or function of something completely (convert a garage into an office). Not used for turning books into films.",
+          "example": "They converted the old warehouse into a co-working space."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "adapt something for",
+          "meaningVi": "điều chỉnh cái gì cho (mục đích/đối tượng)",
+          "example": "The museum adapted its audio guide for young children.",
+          "exampleVi": "Bảo tàng đã điều chỉnh phần thuyết minh âm thanh cho phù hợp với trẻ nhỏ.",
+          "highlights": ["adapted", "for"]
+        },
+        {
+          "phrase": "adapted from a novel",
+          "meaningVi": "chuyển thể từ tiểu thuyết",
+          "example": "Her latest film is adapted from a novel about a fishing village in the 1970s.",
+          "exampleVi": "Bộ phim mới nhất của cô ấy được chuyển thể từ một cuốn tiểu thuyết về một làng chài những năm 1970.",
+          "highlights": ["adapted from a novel"]
+        },
+        {
+          "phrase": "adapt a recipe",
+          "meaningVi": "biến tấu công thức nấu ăn",
+          "example": "I adapt a recipe whenever I can't find the right ingredients at the local market.",
+          "exampleVi": "Tôi biến tấu công thức nấu ăn mỗi khi không tìm được đúng nguyên liệu ở chợ gần nhà.",
+          "highlights": ["adapt a recipe"]
+        },
+        {
+          "phrase": "adapt your approach",
+          "meaningVi": "điều chỉnh cách tiếp cận",
+          "example": "Good teachers adapt their approach depending on how the class responds.",
+          "exampleVi": "Giáo viên giỏi điều chỉnh cách tiếp cận tuỳ theo phản ứng của lớp học.",
+          "highlights": ["adapt their approach"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Client presentation",
+          "en": "I adapted the slides from our internal demo so they'd make sense to a non-technical audience.",
+          "vi": "Tôi đã chỉnh lại bộ slide từ buổi demo nội bộ để khán giả không chuyên về kỹ thuật cũng hiểu được.",
+          "highlights": ["adapted"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "Rather than building a new service, we could adapt the existing payment module for the Japanese market.",
+          "vi": "Thay vì xây một service mới, chúng ta có thể điều chỉnh module thanh toán hiện có cho thị trường Nhật.",
+          "highlights": ["adapt"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a film you enjoyed",
+          "en": "It was adapted from a novel I'd read in high school, and to be fair, they did a pretty good job with the ending.",
+          "vi": "Phim được chuyển thể từ một cuốn tiểu thuyết tôi đã đọc hồi cấp ba, và công bằng mà nói, họ làm phần kết khá tốt.",
+          "highlights": ["adapted"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education",
+          "en": "Teaching materials should be adapted to suit learners with different levels of ability.",
+          "vi": "Tài liệu giảng dạy nên được điều chỉnh để phù hợp với người học ở các trình độ khác nhau.",
+          "highlights": ["adapted"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Food",
+          "en": "I adapted my grandmother's soup recipe and used less fish sauce, and honestly, nobody noticed.",
+          "vi": "Tôi biến tấu công thức nấu canh của bà và cho ít nước mắm hơn, mà thật ra chẳng ai nhận ra.",
+          "highlights": ["adapted"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "adapt", "partOfSpeech": "VERB", "meaningVi": "thích nghi; điều chỉnh, chuyển thể" },
+    { "word": "adaptation", "partOfSpeech": "NOUN", "meaningVi": "sự thích nghi; bản chuyển thể" },
+    { "word": "adaptable", "partOfSpeech": "ADJECTIVE", "meaningVi": "dễ thích nghi" },
+    { "word": "adaptability", "partOfSpeech": "NOUN", "meaningVi": "khả năng thích nghi" },
+    { "word": "adaptive", "partOfSpeech": "ADJECTIVE", "meaningVi": "có tính thích ứng (adaptive learning, adaptive design)" },
+    { "word": "adapter", "partOfSpeech": "NOUN", "meaningVi": "bộ chuyển đổi, đầu chuyển (cũng viết adaptor)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "adapt (yourself) to + noun / V-ing",
+      "example": "She adapted to working night shifts surprisingly quickly.",
+      "exampleVi": "Cô ấy thích nghi với việc làm ca đêm nhanh đến bất ngờ."
+    },
+    {
+      "pattern": "adapt something for/to + purpose or audience",
+      "example": "The app was adapted for people with poor eyesight.",
+      "exampleVi": "Ứng dụng đã được điều chỉnh cho người có thị lực kém."
+    },
+    {
+      "pattern": "be adapted from + source",
+      "example": "The series is adapted from a popular web comic.",
+      "exampleVi": "Bộ phim dài tập này được chuyển thể từ một truyện tranh mạng nổi tiếng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I adapted with the new culture quickly.",
+      "correct": "I adapted to the new culture quickly.",
+      "explanationVi": "Giới từ đi với adapt (nghĩa thích nghi) là \"to\", không phải \"with\" — người Việt hay dịch \"thích nghi với\" thành \"with\"."
+    },
+    {
+      "incorrect": "It was hard to adapt to live alone.",
+      "correct": "It was hard to adapt to living alone.",
+      "explanationVi": "\"To\" ở đây là giới từ, nên sau nó phải là V-ing hoặc danh từ, không phải động từ nguyên mẫu."
+    },
+    {
+      "incorrect": "Our family adapted a stray cat last year.",
+      "correct": "Our family adopted a stray cat last year.",
+      "explanationVi": "Nhận nuôi (thú cưng, con nuôi) hoặc chấp nhận áp dụng (một chính sách, phương pháp) là \"adopt\", không phải \"adapt\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "adopt",
+      "explanationVi": "Adopt = nhận nuôi; hoặc chọn áp dụng một phương pháp, chính sách có sẵn. Adapt = thay đổi bản thân hoặc thay đổi thứ gì đó cho phù hợp. Ta có thể \"adopt a new framework\" rồi \"adapt it to our needs\".",
+      "example": "We adopted Kubernetes last year and adapted our deployment scripts to it."
+    },
+    {
+      "word": "adept",
+      "explanationVi": "Adept là tính từ, nghĩa là giỏi, thành thạo (adept at something). Phát âm /ˈæd.ept/, khác hẳn adapt.",
+      "example": "She's adept at explaining complex ideas in simple words."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and very common in both speech and writing. In casual speech people also say \"get used to\" for the first meaning.",
+  "ukUsNote": "Same meaning and spelling. Related noun: adaptor is more common in British English, adapter in American English. For climate, British English prefers acclimatize/acclimatise, American English often uses acclimate.",
+  "mnemonic": "adApt có chữ A như \"Alter\" (thay đổi) — bạn thay đổi để vừa với hoàn cảnh. adOpt có chữ O như \"Own\" — nhận về làm của mình (nhận nuôi, áp dụng).",
+  "usageNotes": [
+    "Trong IELTS Speaking, các cụm \"adapt to a new environment\", \"adapt to change\", \"learn to adapt\" giúp câu trả lời tự nhiên hơn \"get familiar with\".",
+    "Dùng tính từ \"adaptable\" để tự mô tả tính cách: \"I'd say I'm quite adaptable.\""
+  ],
+  "relatedWords": ["adaptable", "adjust", "flexible", "transition", "comfort zone"],
+  "tags": ["change", "personality", "ielts-part-1", "ielts-part-3"]
+}

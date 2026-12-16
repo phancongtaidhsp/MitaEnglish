@@ -1,0 +1,28 @@
+/**
+ * Idempotent database seed: reference data + validated seed vocabulary.
+ * Run with `pnpm db:seed` (safe to run any number of times).
+ */
+import "dotenv/config";
+import { createPrismaClient } from "../src/server/db-factory";
+import { seedReferenceData, seedVocabulary } from "../src/server/seed/run-seed";
+
+async function main() {
+  const db = createPrismaClient();
+  try {
+    await seedReferenceData(db);
+    const summary = await seedVocabulary(db);
+    console.log(
+      `Seed complete: ${summary.created} created, ${summary.updated} updated, ${summary.unchanged} unchanged, ` +
+        `${summary.skippedEdited} kept (edited by you), ${summary.invalid.length} invalid.`,
+    );
+    for (const i of summary.invalid) console.warn(`  skipped ${i.file}: ${i.reason}`);
+    if (summary.invalid.length > 0) process.exitCode = 1;
+  } finally {
+    await db.$disconnect();
+  }
+}
+
+main().catch((error) => {
+  console.error(error);
+  process.exit(1);
+});

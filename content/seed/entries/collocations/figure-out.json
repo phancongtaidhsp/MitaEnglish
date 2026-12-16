@@ -1,0 +1,324 @@
+{
+  "headword": "figure out",
+  "lemma": "figure out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Investigation & problem solving",
+  "subtopic": "Understanding and solving",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌfɪɡər ˈaʊt/", "us": "/ˌfɪɡjɚ ˈaʊt/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "figures out",
+          "pastSimple": "figured out",
+          "pastParticiple": "figured out",
+          "presentParticiple": "figuring out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Cụm động từ tách được: figure out the answer / figure the answer out. Đại từ phải đứng giữa: figure it out. Rất hay đi với từ để hỏi: figure out how/why/what/where/whether + mệnh đề. Lưu ý mệnh đề sau từ để hỏi theo trật tự câu khẳng định: figure out how I can fix it (không phải how can I fix it)."
+      },
+      "meaningVi": "Tìm ra, nghĩ ra, hiểu ra (câu trả lời, nguyên nhân, cách làm) sau khi suy nghĩ hoặc tìm hiểu.",
+      "definitionEn": "To understand something or find the answer to a problem by thinking about it carefully or trying different things.",
+      "senseNoteVi": "Dùng khi phải động não hoặc thử nghiệm mới hiểu được: tìm nguyên nhân lỗi, cách dùng một công cụ, đường đi, cách giải bài toán. Nhấn mạnh quá trình tự mình tìm ra, không phải được người khác nói cho biết.",
+      "synonyms": [
+        {
+          "word": "work out",
+          "meaningVi": "tìm ra, tính ra, hiểu ra",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very close and often interchangeable; more common in British English. Work out is also used for calculations (work out the total), where figure out is less typical in British English.",
+          "example": "Can you work out how much each of us owes for dinner?"
+        },
+        {
+          "word": "solve",
+          "meaningVi": "giải quyết, giải (bài toán)",
+          "partOfSpeech": "VERB",
+          "note": "Takes a direct object such as a problem, puzzle or case; it cannot be followed by how/why clauses (you figure out why, you do not solve why).",
+          "example": "It took the detective three months to solve the case."
+        },
+        {
+          "word": "determine",
+          "meaningVi": "xác định",
+          "partOfSpeech": "VERB",
+          "note": "Formal; used in reports and research to mean finding out facts exactly. Sounds stiff in casual conversation.",
+          "example": "Investigators are trying to determine the cause of the fire."
+        },
+        {
+          "word": "make sense of",
+          "meaningVi": "hiểu được (điều rối rắm)",
+          "partOfSpeech": "PHRASE",
+          "note": "Used for understanding something confusing, such as data, instructions or a situation. Not used for finding a solution or a method.",
+          "example": "I couldn't make sense of the instructions that came with the new printer."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "figure out how to",
+          "meaningVi": "tìm ra cách (làm gì)",
+          "example": "My dad finally figured out how to send voice messages on his phone.",
+          "exampleVi": "Bố tôi cuối cùng cũng tìm ra cách gửi tin nhắn thoại trên điện thoại.",
+          "highlights": ["figured out how to"]
+        },
+        {
+          "phrase": "figure out why",
+          "meaningVi": "tìm ra lý do tại sao",
+          "example": "Doctors are still trying to figure out why some people never catch the flu.",
+          "exampleVi": "Các bác sĩ vẫn đang cố tìm hiểu tại sao có người không bao giờ bị cúm.",
+          "highlights": ["figure out why"]
+        },
+        {
+          "phrase": "figure out what to do",
+          "meaningVi": "nghĩ ra nên làm gì",
+          "example": "After the train was cancelled, we sat in the station café to figure out what to do next.",
+          "exampleVi": "Sau khi chuyến tàu bị huỷ, chúng tôi ngồi trong quán cà phê ở ga để tính xem nên làm gì tiếp.",
+          "highlights": ["figure out what to do"]
+        },
+        {
+          "phrase": "figure out a way to",
+          "meaningVi": "tìm ra cách để",
+          "example": "The school figured out a way to feed students during the summer break.",
+          "exampleVi": "Nhà trường đã tìm ra cách cung cấp bữa ăn cho học sinh trong kỳ nghỉ hè.",
+          "highlights": ["figured out a way to"]
+        },
+        {
+          "phrase": "figure it out",
+          "meaningVi": "tự tìm ra, tự hiểu ra",
+          "example": "Don't give her the answer — let her try to figure it out on her own.",
+          "exampleVi": "Đừng nói đáp án cho con bé — để nó tự tìm ra.",
+          "highlights": ["figure it out"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging",
+          "en": "It took us two days to figure out why the cron job was running twice every night.",
+          "vi": "Chúng tôi mất hai ngày mới tìm ra tại sao cron job lại chạy hai lần mỗi đêm.",
+          "highlights": ["figure out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement clarification",
+          "en": "Before we start coding, we need to figure out what the client actually means by \"real-time\".",
+          "vi": "Trước khi bắt đầu code, chúng ta cần làm rõ khách hàng thực sự muốn nói gì khi dùng từ \"real-time\".",
+          "highlights": ["figure out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack reply to a teammate",
+          "en": "The config loader is pretty confusing, but give me an hour and I'll figure it out.",
+          "vi": "Phần config loader khá rối, nhưng cho mình một tiếng, mình sẽ tìm hiểu ra.",
+          "highlights": ["figure", "out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a skill you learned by yourself",
+          "en": "I taught myself photography — I watched a few videos and then figured out the rest by trial and error.",
+          "vi": "Tôi tự học nhiếp ảnh — tôi xem vài video rồi tự mày mò phần còn lại qua thử và sai.",
+          "highlights": ["figured out"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – Teaching methods",
+          "en": "Rather than memorising formulas, students should be encouraged to figure out solutions to problems by themselves.",
+          "vi": "Thay vì học thuộc công thức, học sinh nên được khuyến khích tự tìm ra lời giải cho các vấn đề.",
+          "highlights": ["figure out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "We got lost in the old quarter and couldn't figure out which way our hotel was.",
+          "vi": "Chúng tôi bị lạc trong phố cổ và không biết khách sạn nằm ở hướng nào.",
+          "highlights": ["figure out"]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "figures out",
+          "pastSimple": "figured out",
+          "pastParticiple": "figured out",
+          "presentParticiple": "figuring out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Tân ngữ là người. Khi là đại từ (him, her, them) thì đứng giữa: figure him out. Thường dùng ở thể phủ định hoặc với \"hard to\": I can't figure her out / He's hard to figure out."
+      },
+      "meaningVi": "Hiểu được (một người): tính cách, suy nghĩ hoặc lý do họ cư xử như vậy.",
+      "definitionEn": "To understand what a person is really like or why they behave the way they do.",
+      "senseNoteVi": "Khác với nghĩa 1 (tìm ra lời giải cho một vấn đề), nghĩa này nói về việc \"đọc vị\" con người. Hay dùng khi ai đó khó đoán, khó hiểu: I can't figure him out (Tôi không hiểu nổi anh ta).",
+      "synonyms": [
+        {
+          "word": "understand",
+          "meaningVi": "hiểu",
+          "partOfSpeech": "VERB",
+          "note": "General word; does not suggest effort. Figure someone out implies the person is puzzling and you have to think hard.",
+          "example": "My parents never really understood why I quit my bank job."
+        },
+        {
+          "word": "read",
+          "meaningVi": "đọc vị, đoán được (cảm xúc, ý định của ai)",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on guessing someone's feelings or intentions from their face or behaviour, often in the moment (hard to read).",
+          "example": "Our new director is hard to read; she rarely shows what she thinks."
+        },
+        {
+          "word": "work out",
+          "meaningVi": "hiểu được (ai)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Same meaning when used with a person (I can't work him out); more common in British English.",
+          "example": "I've never been able to work my neighbour out — he's friendly one day and rude the next."
+        },
+        {
+          "word": "suss out",
+          "meaningVi": "đánh giá, hiểu thấu (thân mật, Anh)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal British English; often means quickly judging what someone is like or what they intend. Not common in American English.",
+          "example": "The kids sussed out the new teacher within a week."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "can't figure someone out",
+          "meaningVi": "không hiểu nổi ai",
+          "example": "I've known Tuan since primary school and I still can't figure him out.",
+          "exampleVi": "Tôi quen Tuấn từ hồi tiểu học mà đến giờ vẫn không hiểu nổi cậu ấy.",
+          "highlights": ["can't figure him out"]
+        },
+        {
+          "phrase": "hard to figure out",
+          "meaningVi": "khó hiểu, khó đoán (về một người)",
+          "example": "People who post everything online but never answer messages are hard to figure out.",
+          "exampleVi": "Những người đăng mọi thứ lên mạng nhưng chẳng bao giờ trả lời tin nhắn thật khó hiểu.",
+          "highlights": ["hard to figure out"]
+        },
+        {
+          "phrase": "figure each other out",
+          "meaningVi": "hiểu nhau dần",
+          "example": "The new flatmates spent the first month trying to figure each other out.",
+          "exampleVi": "Mấy người bạn cùng nhà mới dành tháng đầu tiên để cố hiểu tính nhau.",
+          "highlights": ["figure each other out"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to teammates about a client",
+          "en": "The new client is difficult to figure out — he approves a mock-up one day and rejects it the next.",
+          "vi": "Khách hàng mới thật khó đoán — hôm nay anh ấy duyệt bản mock-up, hôm sau lại từ chối.",
+          "highlights": ["figure out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Adjusting to a new manager",
+          "en": "I'm still figuring out my new manager; she says little in meetings but sends long, detailed feedback afterwards.",
+          "vi": "Mình vẫn đang tìm hiểu tính sếp mới; chị ấy ít nói trong cuộc họp nhưng sau đó lại gửi góp ý rất dài và chi tiết.",
+          "highlights": ["figuring out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Coffee chat with a colleague",
+          "en": "It took me a while, but I've finally figured our CTO out: he just wants bad news as early as possible.",
+          "vi": "Mất một thời gian, nhưng cuối cùng mình cũng hiểu được anh CTO: anh ấy chỉ muốn biết tin xấu càng sớm càng tốt.",
+          "highlights": ["figured", "out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe an older person you admire",
+          "en": "My grandfather was a man of few words, so as a kid I could never quite figure him out.",
+          "vi": "Ông tôi là người kiệm lời, nên hồi nhỏ tôi chưa bao giờ thực sự hiểu được ông.",
+          "highlights": ["figure", "out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Pets",
+          "en": "I can't figure my cat out — she begs for food and then refuses to touch it.",
+          "vi": "Tôi chịu không hiểu nổi con mèo nhà mình — nó đòi ăn xong lại chẳng thèm đụng vào.",
+          "highlights": ["figure", "out"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "figure", "partOfSpeech": "NOUN", "meaningVi": "con số; nhân vật; dáng người" },
+    { "word": "figure", "partOfSpeech": "VERB", "meaningVi": "(Mỹ, thân mật) nghĩ rằng, đoán rằng; xuất hiện, đóng vai trò" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "figure out + how / why / what / where / whether + clause",
+      "example": "Let's figure out where the extra cost is coming from.",
+      "exampleVi": "Hãy tìm xem chi phí phát sinh đến từ đâu."
+    },
+    {
+      "pattern": "figure out + how / what + to-infinitive",
+      "example": "I couldn't figure out how to turn off the alarm.",
+      "exampleVi": "Tôi không biết cách tắt chuông báo."
+    },
+    {
+      "pattern": "figure it / them out (pronoun in the middle)",
+      "example": "These new tax rules are confusing, but an accountant can figure them out.",
+      "exampleVi": "Mấy quy định thuế mới khá rối, nhưng một kế toán viên sẽ hiểu được."
+    },
+    {
+      "pattern": "somebody + is hard/difficult to figure out",
+      "example": "Teenagers can be hard to figure out, even for their own parents.",
+      "exampleVi": "Tuổi teen có thể rất khó hiểu, ngay cả với bố mẹ của chúng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The bug was tricky, but I figured out it.",
+      "correct": "The bug was tricky, but I figured it out.",
+      "explanationVi": "Đại từ tân ngữ phải nằm giữa figure và out."
+    },
+    {
+      "incorrect": "I can't figure out how can I fix this test.",
+      "correct": "I can't figure out how I can fix this test. / I can't figure out how to fix this test.",
+      "explanationVi": "Sau figure out là câu hỏi gián tiếp, nên dùng trật tự câu khẳng định (how I can), không đảo trợ động từ."
+    },
+    {
+      "incorrect": "We need to figure out about the cause of the outage.",
+      "correct": "We need to figure out the cause of the outage.",
+      "explanationVi": "Figure out là ngoại động từ, theo sau trực tiếp là tân ngữ, không cần \"about\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "find out",
+      "explanationVi": "Find out = biết được thông tin (thường do hỏi, đọc, phát hiện). Figure out = tự suy nghĩ, phân tích để hiểu ra hoặc tìm ra cách giải.",
+      "example": "I found out from HR that the office will be closed on Friday."
+    },
+    {
+      "word": "figure (that)",
+      "explanationVi": "Trong tiếng Anh Mỹ thân mật, figure (không có out) + that = nghĩ rằng, đoán rằng.",
+      "example": "I figured you'd be hungry, so I ordered pizza."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral but leaning informal: extremely common in speech, chat and everyday workplace English. In formal reports or academic writing, \"work out\", \"determine\" or \"understand\" can sound more formal.",
+  "ukUsNote": "Especially frequent in American English. British speakers use it too, but often prefer \"work out\" (work out the answer, I can't work him out).",
+  "mnemonic": "figure = con số, hình dạng: \"figure out\" là ghép các con số, mảnh hình lại cho đến khi bức tranh hiện ra (out) → hiểu ra, tìm ra.",
+  "usageNotes": [
+    "\"I'll figure it out\" = Tôi sẽ tự tìm cách xử lý — câu nói thể hiện sự chủ động trong công việc.",
+    "Nghĩa 2 (hiểu một người) gần như luôn dùng với tân ngữ là người và hay ở dạng phủ định: can't figure him out."
+  ],
+  "relatedWords": ["work out", "find out", "solve", "make sense of", "suss out", "puzzle out"],
+  "tags": ["phrasal-verb", "separable", "multi-sense", "problem-solving"]
+}

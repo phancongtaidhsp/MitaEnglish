@@ -1,0 +1,226 @@
+{
+  "headword": "take into account",
+  "lemma": "take into account",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Decision making",
+  "subtopic": "Considering factors",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌteɪk ɪntʊ əˈkaʊnt/", "us": "/ˌteɪk ɪntʊ əˈkaʊnt/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "takes into account",
+          "pastSimple": "took into account",
+          "pastParticiple": "taken into account",
+          "presentParticiple": "taking into account",
+          "irregular": true
+        },
+        "prepositions": ["into"],
+        "notesVi": "Hai vị trí tân ngữ: take something into account (tân ngữ ngắn, đặc biệt là đại từ: take it into account) hoặc take into account something (tân ngữ dài). Đi với mệnh đề: take into account (the fact) that… Bị động rất phổ biến: be taken into account. \"Taking into account…\" có thể mở đầu câu trong văn viết. Take là động từ bất quy tắc: take – took – taken."
+      },
+      "meaningVi": "Tính đến, cân nhắc đến, xét đến (một yếu tố, hoàn cảnh) khi đưa ra quyết định hoặc đánh giá.",
+      "definitionEn": "To consider a particular fact or situation when you are making a decision, a plan or a judgement.",
+      "senseNoteVi": "Dùng khi một yếu tố có thể ảnh hưởng đến kết quả nên cần được tính vào: chi phí, thời gian, nhu cầu của người dùng, hoàn cảnh cá nhân… Trung tính đến hơi trang trọng; cực kỳ hữu ích trong IELTS Writing và email công việc.",
+      "synonyms": [
+        {
+          "word": "take into consideration",
+          "meaningVi": "xem xét, cân nhắc",
+          "partOfSpeech": "PHRASE",
+          "note": "Same meaning and same grammar, but slightly more formal. Often used in official letters and essays.",
+          "example": "All feedback from the pilot group will be taken into consideration before launch."
+        },
+        {
+          "word": "consider",
+          "meaningVi": "cân nhắc, xem xét",
+          "partOfSpeech": "VERB",
+          "note": "A single, more direct verb. It can also mean thinking about doing something (consider moving abroad), which take into account cannot.",
+          "example": "The committee will consider every application received before 30 June."
+        },
+        {
+          "word": "factor in",
+          "meaningVi": "tính thêm vào (chi phí, thời gian…)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Common in business and everyday speech, especially for numbers such as costs, time and risk. Less natural for people's feelings or needs.",
+          "example": "Don't forget to factor in the bank fees when you compare the two offers."
+        },
+        {
+          "word": "allow for",
+          "meaningVi": "tính trước, chừa ra (cho điều có thể xảy ra)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Focuses on planning extra time, money or space for something that might happen, such as delays. Not used for general facts or opinions.",
+          "example": "We allowed for an extra day of testing in case the vendor's API arrives late."
+        },
+        {
+          "word": "bear in mind",
+          "meaningVi": "ghi nhớ, lưu ý",
+          "partOfSpeech": "IDIOM",
+          "note": "More conversational; usually tells someone to remember a fact (bear in mind that…). Less common in formal decision-making language.",
+          "example": "Bear in mind that the museum is closed on Mondays."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "take into account the fact that",
+          "meaningVi": "tính đến thực tế rằng",
+          "example": "When you set the deadline, please take into account the fact that half the team is on leave in April.",
+          "exampleVi": "Khi đặt deadline, xin hãy tính đến việc một nửa team nghỉ phép vào tháng Tư.",
+          "highlights": ["take into account the fact that"]
+        },
+        {
+          "phrase": "take factors into account",
+          "meaningVi": "xét đến các yếu tố",
+          "example": "Insurance companies take many factors into account, such as your age and driving history.",
+          "exampleVi": "Các công ty bảo hiểm xét đến nhiều yếu tố, chẳng hạn như tuổi và lịch sử lái xe của bạn.",
+          "highlights": ["take many factors into account"]
+        },
+        {
+          "phrase": "take into account the needs of",
+          "meaningVi": "tính đến nhu cầu của",
+          "example": "Good city planning takes into account the needs of elderly people and wheelchair users.",
+          "exampleVi": "Quy hoạch đô thị tốt cần tính đến nhu cầu của người cao tuổi và người dùng xe lăn.",
+          "highlights": ["takes into account the needs of"]
+        },
+        {
+          "phrase": "fail to take into account",
+          "meaningVi": "không tính đến, bỏ sót",
+          "example": "The household budget failed to take into account the rising cost of electricity.",
+          "exampleVi": "Ngân sách gia đình đã không tính đến việc giá điện tăng.",
+          "highlights": ["failed to take into account"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "When we estimate this story, we need to take into account the time needed for the security review.",
+          "vi": "Khi ước lượng story này, chúng ta cần tính cả thời gian cho bước review bảo mật.",
+          "highlights": ["take into account"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "The current design doesn't take peak traffic during Tet into account, so we may need more replicas.",
+          "vi": "Thiết kế hiện tại chưa tính đến lưu lượng truy cập cao điểm dịp Tết, nên có thể chúng ta cần thêm replica.",
+          "highlights": ["take", "into account"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager about a performance review",
+          "en": "I hope the mentoring I did for the new hires will be taken into account in my review this year.",
+          "vi": "Em mong việc em kèm cặp các bạn mới vào sẽ được ghi nhận trong đợt đánh giá năm nay.",
+          "highlights": ["taken into account"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe an important decision you made",
+          "en": "When I chose my university, I had to take a lot of things into account, like the tuition fees and how far it was from home.",
+          "vi": "Khi chọn trường đại học, tôi phải cân nhắc rất nhiều thứ, như học phí và khoảng cách từ nhà đến trường.",
+          "highlights": ["take", "into account"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Transport and environment",
+          "en": "Policymakers must take into account the long-term environmental costs of new airports, not merely their economic benefits.",
+          "vi": "Các nhà hoạch định chính sách phải tính đến những chi phí môi trường lâu dài của các sân bay mới, chứ không chỉ lợi ích kinh tế của chúng.",
+          "highlights": ["take into account"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weekend trip",
+          "en": "If you're driving to Hoi An on Saturday, leave early and take the holiday traffic into account.",
+          "vi": "Nếu bạn lái xe đi Hội An vào thứ Bảy thì nên đi sớm và tính đến chuyện kẹt xe dịp lễ.",
+          "highlights": ["take", "into account"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "disregard",
+          "meaningVi": "bỏ qua, coi nhẹ",
+          "note": "Formal; to deliberately not consider something."
+        },
+        {
+          "word": "overlook",
+          "meaningVi": "bỏ sót, không để ý tới",
+          "note": "To fail to consider something, usually by accident."
+        },
+        {
+          "word": "ignore",
+          "meaningVi": "phớt lờ",
+          "note": "To pay no attention to something, often on purpose."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "take something into account",
+      "example": "The tool takes time zones into account when it schedules meetings.",
+      "exampleVi": "Công cụ này có tính đến múi giờ khi xếp lịch họp."
+    },
+    {
+      "pattern": "take into account + long noun phrase",
+      "example": "The price takes into account installation, training and one year of support.",
+      "exampleVi": "Mức giá đã bao gồm cả việc lắp đặt, đào tạo và một năm hỗ trợ."
+    },
+    {
+      "pattern": "take into account (the fact) that + clause",
+      "example": "You should take into account that prices in Da Lat rise sharply at weekends.",
+      "exampleVi": "Bạn nên tính đến việc giá cả ở Đà Lạt tăng mạnh vào cuối tuần."
+    },
+    {
+      "pattern": "Taking into account + noun, … (sentence opener)",
+      "example": "Taking into account the limited budget, the team chose an open-source solution.",
+      "exampleVi": "Xét đến ngân sách hạn hẹp, nhóm đã chọn một giải pháp mã nguồn mở."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We should take into account of the delivery cost.",
+      "correct": "We should take the delivery cost into account. / We should take account of the delivery cost.",
+      "explanationVi": "Đây là lỗi trộn hai cấu trúc: take something into account và take account of something (phổ biến ở Anh). Không dùng \"of\" sau take into account."
+    },
+    {
+      "incorrect": "The deadline is tight, so please take into account it.",
+      "correct": "The deadline is tight, so please take it into account.",
+      "explanationVi": "Khi tân ngữ là đại từ, nó phải đứng giữa: take it into account."
+    },
+    {
+      "incorrect": "Your opinion will be take into account.",
+      "correct": "Your opinion will be taken into account.",
+      "explanationVi": "Câu bị động cần quá khứ phân từ: be taken (take – took – taken)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "account for",
+      "explanationVi": "Account for = giải thích lý do của điều gì, hoặc chiếm (một tỉ lệ). Hoàn toàn khác với take into account (tính đến).",
+      "example": "Mobile users account for about 70% of our traffic."
+    },
+    {
+      "word": "on account of",
+      "explanationVi": "On account of = vì, do (trang trọng), tương tự because of.",
+      "example": "The flight was delayed on account of the storm."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to slightly formal. Natural in meetings and emails, and one of the most useful linking phrases for IELTS Writing Task 2. In casual speech people often say \"think about\" or \"remember\".",
+  "ukUsNote": "Used in both varieties. British English also often uses \"take account of something\" with the same meaning; this form is less common in American English.",
+  "mnemonic": "account = bản kê, bảng tính: \"đưa (take) một yếu tố vào (into) bảng tính (account)\" → tính nó vào khi quyết định.",
+  "usageNotes": [
+    "Với tân ngữ ngắn hoặc đại từ: take X into account. Với tân ngữ dài: take into account X.",
+    "Trong IELTS Writing, \"when/if … is taken into account\" và \"Taking into account …,\" là cách mở câu học thuật tự nhiên.",
+    "Cụm danh từ tương đương: be a factor / be a consideration (The cost is an important consideration)."
+  ],
+  "relatedWords": ["take into consideration", "take account of", "factor in", "allow for", "bear in mind", "consideration"],
+  "tags": ["phrase", "decision-making", "ielts-writing", "linking"]
+}

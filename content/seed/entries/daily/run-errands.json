@@ -1,0 +1,194 @@
+{
+  "headword": "run errands",
+  "lemma": "run errands",
+  "type": "COLLOCATION",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Daily routines",
+  "subtopic": "Errands and small tasks",
+  "priority": 4,
+  "pronunciation": { "uk": "/ˌrʌn ˈer.əndz/", "us": "/ˌrʌn ˈer.əndz/" },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "runs",
+          "pastSimple": "ran",
+          "pastParticiple": "run",
+          "presentParticiple": "running",
+          "irregular": true
+        },
+        "prepositions": ["for"],
+        "notesVi": "\"Errand\" là danh từ đếm được: run an errand (một việc) / run (some, a few) errands (nhiều việc). Thêm \"for someone\" khi làm giúp người khác. Động từ run bất quy tắc: run – ran – run."
+      },
+      "meaningVi": "Đi làm việc vặt bên ngoài (đi chợ, ra ngân hàng, bưu điện, lấy đồ…); chạy việc lặt vặt cho ai đó.",
+      "definitionEn": "To go out and do small practical jobs, such as buying things, posting a parcel, or picking something up, for yourself or for another person.",
+      "senseNoteVi": "Errands là những việc nhỏ phải ra ngoài để làm, khác với \"chores\" là việc nhà làm trong nhà (rửa bát, lau nhà). Ở công sở hay dùng để báo vắng mặt ngắn: \"I need to run an errand, back in 30 minutes.\"",
+      "synonyms": [
+        {
+          "word": "do errands",
+          "meaningVi": "làm việc vặt",
+          "partOfSpeech": "COLLOCATION",
+          "note": "A less common variant with the same meaning; run errands is the more natural, idiomatic choice in most contexts.",
+          "example": "My dad does errands for the elderly neighbours on his days off."
+        },
+        {
+          "word": "do the shopping",
+          "meaningVi": "đi chợ, đi mua đồ dùng",
+          "partOfSpeech": "PHRASE",
+          "note": "Narrower: only buying food or household items. Not interchangeable when the tasks include banking, picking up parcels or paying bills.",
+          "example": "I usually do the shopping on Sunday mornings when the market is less crowded."
+        },
+        {
+          "word": "pop out",
+          "meaningVi": "ra ngoài một lát",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal, mainly British; means leaving for a short time, often to do a small task, but it does not say what the task is.",
+          "example": "I'm just popping out to get some milk — back in ten minutes."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "run a few errands",
+          "meaningVi": "làm vài việc vặt",
+          "example": "I need to run a few errands in town before the shops close.",
+          "exampleVi": "Tôi cần ra phố làm vài việc vặt trước khi cửa hàng đóng cửa.",
+          "highlights": ["run a few errands"]
+        },
+        {
+          "phrase": "run an errand for (someone)",
+          "meaningVi": "chạy việc vặt giúp (ai)",
+          "example": "My little brother ran an errand for our grandmother and came back with a bag of mangoes.",
+          "exampleVi": "Em trai tôi đi làm giúp bà một việc vặt và mang về một túi xoài.",
+          "highlights": ["ran an errand for"]
+        },
+        {
+          "phrase": "spend the morning running errands",
+          "meaningVi": "mất cả buổi sáng chạy việc vặt",
+          "example": "I spent the whole morning running errands, so I haven't even started cleaning the flat.",
+          "exampleVi": "Tôi mất cả buổi sáng chạy việc vặt nên còn chưa bắt đầu dọn căn hộ.",
+          "highlights": ["spent the whole morning running errands"]
+        },
+        {
+          "phrase": "have errands to run",
+          "meaningVi": "có việc vặt cần làm",
+          "example": "I have a couple of errands to run, so I'll meet you at the cinema.",
+          "exampleVi": "Tôi có vài việc vặt cần làm, nên tôi sẽ gặp bạn ở rạp chiếu phim.",
+          "highlights": ["errands to run"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack – status update",
+          "en": "Heads-up: I'll be away from 2 to 3 p.m. to run some errands, but I'll be back before the client sync.",
+          "vi": "Báo trước: tôi sẽ vắng mặt từ 2 đến 3 giờ chiều để đi làm ít việc vặt, nhưng sẽ quay lại trước buổi sync với khách hàng.",
+          "highlights": ["run some errands"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Office administration",
+          "en": "Lan is out running errands for the year-end party — she's picking up the decorations and the cake.",
+          "vi": "Lan đang ra ngoài lo việc cho tiệc tất niên — cô ấy đi lấy đồ trang trí và bánh kem.",
+          "highlights": ["running errands"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Discussing flexible working",
+          "en": "One thing I like about flexible hours is that I can run errands at lunchtime instead of queuing at the bank on Saturdays.",
+          "vi": "Một điều tôi thích ở giờ làm linh hoạt là có thể tranh thủ làm việc vặt vào giờ trưa thay vì phải xếp hàng ở ngân hàng vào thứ Bảy.",
+          "highlights": ["run errands"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Weekends",
+          "en": "On Saturday mornings I usually run errands, like dropping off my laundry and picking up groceries for the week.",
+          "vi": "Sáng thứ Bảy tôi thường đi làm việc vặt, như mang quần áo đi giặt và mua đồ ăn cho cả tuần.",
+          "highlights": ["run errands"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and daily life",
+          "en": "Online services mean that working parents no longer have to spend their lunch breaks running errands such as paying bills in person.",
+          "vi": "Các dịch vụ trực tuyến giúp những phụ huynh đi làm không còn phải dùng giờ nghỉ trưa để chạy việc vặt như đi nộp hoá đơn trực tiếp.",
+          "highlights": ["running errands"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Asking a family member for help",
+          "en": "Could you run an errand for me and post this parcel on your way to work?",
+          "vi": "Con làm giúp mẹ một việc nhé: trên đường đi làm, con gửi giùm mẹ gói hàng này ở bưu điện được không?",
+          "highlights": ["run an errand"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "errand", "partOfSpeech": "NOUN", "meaningVi": "việc vặt (phải ra ngoài làm)" },
+    { "word": "errand runner", "partOfSpeech": "NOUN", "meaningVi": "người chạy việc vặt" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "run an errand / run (some, a few) errands",
+      "example": "I ran a few errands after the gym.",
+      "exampleVi": "Sau buổi tập gym tôi đi làm vài việc vặt."
+    },
+    {
+      "pattern": "run errands for + someone",
+      "example": "As a teenager, I ran errands for the shop owner next door to earn pocket money.",
+      "exampleVi": "Hồi thiếu niên, tôi chạy việc vặt cho chủ tiệm bên cạnh để kiếm tiền tiêu vặt."
+    },
+    {
+      "pattern": "have + errands + to run",
+      "example": "She has some errands to run before the guests arrive.",
+      "exampleVi": "Cô ấy có vài việc vặt phải làm trước khi khách đến."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I'm going to make some errands this afternoon.",
+      "correct": "I'm going to run some errands this afternoon.",
+      "explanationVi": "Người Việt hay dịch \"làm việc vặt\" thành \"make errands\". Động từ đi với errands là \"run\" (ít phổ biến hơn: \"do\"), không bao giờ là \"make\"."
+    },
+    {
+      "incorrect": "I need to run an errands.",
+      "correct": "I need to run an errand. / I need to run some errands.",
+      "explanationVi": "Errand là danh từ đếm được: \"an\" đi với số ít, số nhiều thì dùng some/a few."
+    },
+    {
+      "incorrect": "After dinner I run errands like washing the dishes and mopping the floor.",
+      "correct": "After dinner I do chores like washing the dishes and mopping the floor.",
+      "explanationVi": "Việc nhà làm bên trong nhà là \"chores\"; \"errands\" là việc phải ra ngoài làm (đi chợ, ngân hàng, bưu điện)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "chores",
+      "explanationVi": "\"Chores\" (do the chores / household chores) = việc nhà như nấu ăn, giặt giũ, lau dọn. \"Errands\" = việc lặt vặt phải đi ra ngoài.",
+      "example": "I finished the chores at home, then went out to run errands."
+    },
+    {
+      "word": "tasks",
+      "explanationVi": "\"Task\" là nhiệm vụ nói chung, có thể lớn hay nhỏ, trong công việc hay đời sống. \"Errand\" chỉ việc nhỏ cần đi ra ngoài để làm.",
+      "example": "I have three tasks to finish before the release."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; natural in conversation, chat messages and IELTS Speaking, and acceptable in essays when describing daily life.",
+  "ukUsNote": "Used in both varieties but especially frequent in American English. British speakers also often say they are \"popping out\" or \"going into town to do a few things\".",
+  "mnemonic": "Nhớ \"run\" = chạy: errands là những việc khiến bạn phải \"chạy\" khắp phố — ngân hàng, bưu điện, chợ — chứ không ngồi yên ở nhà.",
+  "usageNotes": [
+    "Câu xin phép vắng mặt ngắn rất tự nhiên ở công sở: \"I need to step out to run an errand.\"",
+    "Errands thường gồm: going to the bank/post office, picking up dry cleaning, buying groceries, paying bills.",
+    "Chỉ dùng run/do với errands; không dùng make."
+  ],
+  "relatedWords": ["errand", "chores", "pop out", "pick up", "drop off"],
+  "tags": ["routines", "weekend", "life admin"]
+}

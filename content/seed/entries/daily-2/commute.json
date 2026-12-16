@@ -1,0 +1,308 @@
+{
+  "headword": "commute",
+  "lemma": "commute",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Transport & commuting",
+  "subtopic": "Travelling to work or school",
+  "priority": 5,
+  "pronunciation": { "uk": "/kəˈmjuːt/", "us": "/kəˈmjuːt/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "commutes",
+          "pastSimple": "commuted",
+          "pastParticiple": "commuted",
+          "presentParticiple": "commuting",
+          "irregular": false
+        },
+        "prepositions": ["to", "from", "between", "by"],
+        "notesVi": "Nội động từ: commute to work, commute from A to B, commute between A and B, commute by train/bus/motorbike. Không dùng phương tiện làm tân ngữ (KHÔNG nói \"commute my motorbike\"). Có thể thêm cụm chỉ quãng đường/thời gian: commute an hour each way."
+      },
+      "meaningVi": "Đi lại thường xuyên (thường là hằng ngày) giữa nhà và nơi làm việc hoặc trường học.",
+      "definitionEn": "To travel regularly, usually every day, between your home and the place where you work or study.",
+      "senseNoteVi": "Chỉ dùng cho việc đi lại lặp đi lặp lại theo lịch (đi làm, đi học), không dùng cho một chuyến đi chơi. Tiếng Việt không có một động từ tương đương gọn như vậy, nên thường dịch là \"đi làm\", \"đi lại\" hoặc \"di chuyển hằng ngày\".",
+      "synonyms": [
+        {
+          "word": "travel to work",
+          "meaningVi": "đi làm",
+          "partOfSpeech": "PHRASE",
+          "note": "More general and neutral; it can describe a single journey, while commute implies a regular pattern.",
+          "example": "About half of the city's workers travel to work by bus."
+        },
+        {
+          "word": "shuttle",
+          "meaningVi": "đi đi về về, con thoi",
+          "partOfSpeech": "VERB",
+          "note": "Means going back and forth often between two places, but not necessarily between home and work.",
+          "example": "During the renovation, she shuttled between her parents' house and the building site."
+        },
+        {
+          "word": "travel back and forth",
+          "meaningVi": "đi lại qua lại",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal and general; it describes repeated trips without saying they are daily or work-related.",
+          "example": "For a year he travelled back and forth between Hue and Saigon to visit his grandparents."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "commute to work",
+          "meaningVi": "đi làm (hằng ngày)",
+          "example": "More and more people in the city commute to work by electric scooter.",
+          "exampleVi": "Ngày càng nhiều người trong thành phố đi làm bằng xe máy điện.",
+          "highlights": ["commute to work"]
+        },
+        {
+          "phrase": "commute daily",
+          "meaningVi": "đi lại hằng ngày",
+          "example": "My uncle commutes daily between the two cities, which means he spends four hours on the road.",
+          "exampleVi": "Chú tôi đi lại hằng ngày giữa hai thành phố, tức là mất bốn tiếng trên đường.",
+          "highlights": ["commutes daily"]
+        },
+        {
+          "phrase": "commute by train/bus/motorbike",
+          "meaningVi": "đi làm bằng tàu/xe buýt/xe máy",
+          "example": "When I lived in Seoul, I commuted by subway and read a novel every month on the way.",
+          "exampleVi": "Hồi sống ở Seoul, tôi đi làm bằng tàu điện ngầm và mỗi tháng đọc xong một cuốn tiểu thuyết trên đường đi.",
+          "highlights": ["commuted by subway"]
+        },
+        {
+          "phrase": "commute long distances",
+          "meaningVi": "đi lại quãng đường xa",
+          "example": "Rural teachers often have to commute long distances to reach their schools.",
+          "exampleVi": "Giáo viên vùng nông thôn thường phải đi lại quãng đường xa mới đến được trường.",
+          "highlights": ["commute long distances"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Hybrid working discussion",
+          "en": "Since I started commuting to the office only three days a week, I've had more energy for deep work on the other two.",
+          "vi": "Từ khi chỉ lên văn phòng ba ngày một tuần, tôi có nhiều năng lượng hơn để tập trung làm việc sâu vào hai ngày còn lại.",
+          "highlights": ["commuting"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Office facilities request",
+          "en": "Most people on our Da Nang team commute by motorbike, so we've asked the building to add more covered parking.",
+          "vi": "Phần lớn thành viên team Đà Nẵng đi làm bằng xe máy, nên chúng tôi đã đề nghị tòa nhà bổ sung thêm chỗ đỗ xe có mái che.",
+          "highlights": ["commute"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Negotiating a job offer",
+          "en": "If I accept the role, I'd have to commute over an hour each way, so I'd like to discuss working from home on Fridays.",
+          "vi": "Nếu nhận vị trí này, tôi sẽ phải đi hơn một tiếng mỗi chiều, nên tôi muốn trao đổi về việc làm từ xa vào các ngày thứ Sáu.",
+          "highlights": ["commute"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Transport",
+          "en": "I commute to work by motorbike, and it only takes about fifteen minutes, so I'm pretty lucky compared with people in bigger cities.",
+          "vi": "Tôi đi làm bằng xe máy và chỉ mất khoảng mười lăm phút, nên so với người ở các thành phố lớn hơn thì tôi khá may mắn.",
+          "highlights": ["commute"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Studying at university",
+          "en": "My cousin commutes from Hoi An to Da Nang every day for her university classes.",
+          "vi": "Em họ tôi ngày nào cũng đi từ Hội An ra Đà Nẵng để học đại học.",
+          "highlights": ["commutes"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "work from home",
+          "meaningVi": "làm việc tại nhà",
+          "note": "Not a strict antonym, but the usual contrast: working without travelling to an office."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "commutes",
+        "prepositions": ["to", "from"],
+        "notesVi": "Danh từ đếm được, thường ở số ít với mạo từ hoặc tính từ sở hữu: a long commute, my daily commute, the morning commute. Đo bằng thời gian hoặc quãng đường: a 30-minute commute."
+      },
+      "meaningVi": "Quãng đường hoặc chuyến đi làm/đi học hằng ngày (và thời gian dành cho nó).",
+      "definitionEn": "The regular journey between home and work or study, or the time this journey takes.",
+      "senseNoteVi": "Rất hay dùng khi nói về chất lượng cuộc sống, nhà ở, làm việc từ xa: \"a long commute\" (đường đi làm xa), \"cut my commute\" (rút ngắn thời gian đi làm). Một từ rất hữu ích cho IELTS chủ đề Transport và Cities.",
+      "synonyms": [
+        {
+          "word": "journey to work",
+          "meaningVi": "chuyến đi làm",
+          "partOfSpeech": "PHRASE",
+          "note": "Neutral and mainly British; often used in reports and statistics. It is longer and less compact than commute.",
+          "example": "The average journey to work in the capital now takes forty minutes."
+        },
+        {
+          "word": "trip to work",
+          "meaningVi": "chuyến đi làm",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal and more American; it can describe one particular day, while commute usually means the regular routine.",
+          "example": "My trip to work took twice as long today because of the parade."
+        },
+        {
+          "word": "ride to work",
+          "meaningVi": "chuyến đi xe đến chỗ làm",
+          "partOfSpeech": "PHRASE",
+          "note": "Only used when you travel by bike, motorbike, car, bus or train, not on foot; often emphasises the experience of the ride.",
+          "example": "The ride to work along the river is the most relaxing part of my day."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a long commute",
+          "meaningVi": "đường đi làm xa, mất nhiều thời gian",
+          "example": "A long commute can leave you exhausted before the working day has even started.",
+          "exampleVi": "Đường đi làm xa có thể khiến bạn kiệt sức ngay cả trước khi ngày làm việc bắt đầu.",
+          "highlights": ["A long commute"]
+        },
+        {
+          "phrase": "the daily commute",
+          "meaningVi": "việc đi lại hằng ngày",
+          "example": "For many parents, the daily commute also includes dropping the kids off at school.",
+          "exampleVi": "Với nhiều phụ huynh, việc đi lại hằng ngày còn bao gồm cả đưa con đến trường.",
+          "highlights": ["the daily commute"]
+        },
+        {
+          "phrase": "the morning commute",
+          "meaningVi": "giờ đi làm buổi sáng",
+          "example": "Heavy rain caused chaos during the morning commute, with several roads flooded.",
+          "exampleVi": "Mưa lớn gây hỗn loạn vào giờ đi làm buổi sáng, nhiều tuyến đường bị ngập.",
+          "highlights": ["the morning commute"]
+        },
+        {
+          "phrase": "cut one's commute",
+          "meaningVi": "rút ngắn thời gian đi làm",
+          "example": "Moving closer to the university cut her commute from an hour to ten minutes.",
+          "exampleVi": "Chuyển đến gần trường đại học đã rút ngắn thời gian đi lại của cô ấy từ một tiếng xuống còn mười phút.",
+          "highlights": ["cut her commute"]
+        },
+        {
+          "phrase": "a 30-minute commute",
+          "meaningVi": "quãng đường đi làm mất 30 phút",
+          "example": "The apartment is a bit small, but it's only a 30-minute commute from the office.",
+          "exampleVi": "Căn hộ hơi nhỏ, nhưng từ đó đến văn phòng chỉ mất 30 phút.",
+          "highlights": ["30-minute commute"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Office relocation planning",
+          "en": "Moving the office closer to the city centre would cut most people's commute roughly in half.",
+          "vi": "Chuyển văn phòng gần trung tâm thành phố hơn sẽ rút ngắn thời gian đi làm của hầu hết mọi người xuống khoảng một nửa.",
+          "highlights": ["commute"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Small talk before a meeting",
+          "en": "How was your commute this morning? I heard the main bridge was closed for repairs.",
+          "vi": "Sáng nay đi làm có ổn không? Mình nghe nói cây cầu chính bị đóng để sửa chữa.",
+          "highlights": ["commute"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Personal productivity",
+          "en": "I use my bus commute to listen to tech podcasts and plan the priorities for my day.",
+          "vi": "Tôi tận dụng thời gian đi xe buýt đến công ty để nghe podcast công nghệ và lên danh sách việc ưu tiên trong ngày.",
+          "highlights": ["commute"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Cities – traffic and quality of life",
+          "en": "For many urban workers, a lengthy daily commute reduces the time available for exercise, family and rest, which can seriously affect their well-being.",
+          "vi": "Với nhiều người lao động ở đô thị, quãng đường đi làm dài mỗi ngày làm giảm thời gian dành cho tập luyện, gia đình và nghỉ ngơi, điều này có thể ảnh hưởng nghiêm trọng đến sức khỏe tinh thần và thể chất của họ.",
+          "highlights": ["commute"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Choosing a place to live",
+          "en": "We chose a smaller flat because it meant a ten-minute commute instead of an hour stuck in traffic.",
+          "vi": "Chúng tôi chọn một căn hộ nhỏ hơn vì như vậy chỉ mất mười phút đi làm thay vì một tiếng kẹt xe.",
+          "highlights": ["commute"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "commuter", "partOfSpeech": "NOUN", "meaningVi": "người đi làm xa hằng ngày (bằng phương tiện)" },
+    { "word": "commuting", "partOfSpeech": "NOUN", "meaningVi": "việc đi lại hằng ngày" },
+    { "word": "commutable", "partOfSpeech": "ADJECTIVE", "meaningVi": "(Anh-Anh) trong khoảng cách có thể đi về hằng ngày" },
+    { "word": "telecommute", "partOfSpeech": "VERB", "meaningVi": "làm việc từ xa" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "commute + from A + to B / between A and B",
+      "example": "She commutes between Bien Hoa and District 1 four days a week.",
+      "exampleVi": "Cô ấy đi lại giữa Biên Hòa và Quận 1 bốn ngày mỗi tuần."
+    },
+    {
+      "pattern": "commute + by + means of transport",
+      "example": "Do you commute by bus or do you drive?",
+      "exampleVi": "Bạn đi làm bằng xe buýt hay tự lái xe?"
+    },
+    {
+      "pattern": "a + (time/length) + commute",
+      "example": "He has a 45-minute commute, so he leaves home at seven.",
+      "exampleVi": "Anh ấy mất 45 phút đi làm, nên bảy giờ đã rời nhà."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I commute my motorbike to work.",
+      "correct": "I commute to work by motorbike. / I ride my motorbike to work.",
+      "explanationVi": "\"Commute\" là nội động từ, phương tiện đi sau \"by\" (không có mạo từ hay tính từ sở hữu), không làm tân ngữ."
+    },
+    {
+      "incorrect": "My commute is very far.",
+      "correct": "My commute is very long.",
+      "explanationVi": "\"Commute\" là chuyến đi/quãng thời gian, nên dùng \"long/short\", không dùng \"far\". Có thể nói \"My office is very far from home\"."
+    },
+    {
+      "incorrect": "I commute to work by my car.",
+      "correct": "I commute to work by car. / I commute to work in my car.",
+      "explanationVi": "Sau \"by\" dùng danh từ trần (by car, by bus). Nếu có \"my\" thì đổi thành \"in my car\" / \"on my motorbike\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "compute",
+      "explanationVi": "\"Compute\" /kəmˈpjuːt/ = tính toán (quen thuộc với dân IT). Chỉ khác một chữ cái và âm /p/ so với \"commute\" /kəˈmjuːt/ = đi lại hằng ngày.",
+      "example": "The app computes how long your commute will take based on live traffic."
+    },
+    {
+      "word": "commute (a sentence)",
+      "explanationVi": "Trong ngữ cảnh pháp luật, \"commute\" là ngoại động từ nghĩa là giảm án (commute a death sentence to life imprisonment). Nghĩa này trang trọng và hiếm gặp trong giao tiếp hằng ngày.",
+      "example": "The governor commuted his sentence to twenty years in prison."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; used in everyday conversation, news reports and IELTS essays alike. \"Commuter\" and \"commuting time\" are especially useful in IELTS Writing about cities and transport.",
+  "ukUsNote": "Same spelling and meaning in British and American English. British English also uses \"journey to work\" and \"commuter belt\" (towns around a city where commuters live); American English often says \"trip to work\".",
+  "mnemonic": "\"Com-MUTE\": ngày nào cũng ngồi \"mute\" (im lặng, tắt tiếng) trên xe buýt, tàu điện trên đường đi làm → commute.",
+  "usageNotes": [
+    "Động từ và danh từ có cùng dạng và cùng cách phát âm: I commute (động từ) / My commute (danh từ).",
+    "Nghĩa pháp lý \"giảm án\" (commute a sentence) là nghĩa khác, hiếm gặp, không bao gồm trong mục này."
+  ],
+  "relatedWords": ["commuter", "rush hour", "traffic jam", "public transport", "remote work", "telecommute"],
+  "tags": ["transport", "work", "cities", "IELTS"]
+}

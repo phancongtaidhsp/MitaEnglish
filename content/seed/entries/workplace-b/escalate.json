@@ -1,0 +1,311 @@
+{
+  "headword": "escalate",
+  "lemma": "escalate",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Problem solving & decision making",
+  "subtopic": "Raising and handling issues",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈes.kə.leɪt/", "us": "/ˈes.kə.leɪt/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "escalates",
+          "pastSimple": "escalated",
+          "pastParticiple": "escalated",
+          "presentParticiple": "escalating",
+          "irregular": false
+        },
+        "prepositions": ["into", "to"],
+        "notesVi": "Nội động từ: the conflict escalated (xung đột leo thang). Ngoại động từ: escalate the conflict (làm xung đột leo thang). Hay đi với into/to để chỉ kết quả: escalate into a crisis / escalate into violence."
+      },
+      "meaningVi": "Leo thang, trở nên nghiêm trọng hoặc dữ dội hơn; làm cho (xung đột, chi phí, căng thẳng) tăng lên.",
+      "definitionEn": "To become, or to make something become, more serious, intense or larger, often step by step.",
+      "senseNoteVi": "Dùng với xung đột, tranh cãi, căng thẳng, bạo lực, khủng hoảng, chi phí, giá cả. Thường mang nghĩa tiêu cực: tình hình đang xấu đi và khó kiểm soát.",
+      "synonyms": [
+        {
+          "word": "intensify",
+          "meaningVi": "tăng cường, trở nên mạnh hơn",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on strength or force (intensify efforts, the storm intensified) and can be positive or negative. Escalate usually describes a negative situation getting worse step by step.",
+          "example": "The rain intensified overnight, and several roads near the river were closed."
+        },
+        {
+          "word": "worsen",
+          "meaningVi": "trở nên tệ hơn",
+          "partOfSpeech": "VERB",
+          "note": "A general word for any bad situation becoming worse, including health or weather. Escalate suggests growth in size or seriousness, especially of conflict or costs.",
+          "example": "His cough worsened, so he finally went to see a doctor."
+        },
+        {
+          "word": "spiral",
+          "meaningVi": "tăng vọt, vượt khỏi tầm kiểm soát",
+          "partOfSpeech": "VERB",
+          "note": "Suggests a fast, uncontrolled increase, usually in the pattern \"spiral out of control\" or about prices and debt. It is more dramatic than escalate.",
+          "example": "Without a budget, her credit card debt began to spiral out of control."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "escalate into a crisis",
+          "meaningVi": "leo thang thành khủng hoảng",
+          "example": "A small disagreement about parking spaces escalated into a crisis between the two tenants.",
+          "exampleVi": "Một bất đồng nhỏ về chỗ đậu xe đã leo thang thành khủng hoảng giữa hai người thuê nhà.",
+          "highlights": ["escalated into a crisis"]
+        },
+        {
+          "phrase": "escalating costs",
+          "meaningVi": "chi phí ngày càng tăng",
+          "example": "Escalating costs forced the museum to postpone its renovation by a year.",
+          "exampleVi": "Chi phí ngày càng tăng đã buộc bảo tàng phải hoãn việc cải tạo thêm một năm.",
+          "highlights": ["Escalating costs"]
+        },
+        {
+          "phrase": "tensions escalate",
+          "meaningVi": "căng thẳng leo thang",
+          "example": "Tensions escalated when the landlord announced a 30% rent increase.",
+          "exampleVi": "Căng thẳng leo thang khi chủ nhà thông báo tăng tiền thuê 30%.",
+          "highlights": ["Tensions escalated"]
+        },
+        {
+          "phrase": "escalate the conflict",
+          "meaningVi": "làm xung đột leo thang",
+          "example": "Replying angrily in the group chat will only escalate the conflict.",
+          "exampleVi": "Trả lời giận dữ trong nhóm chat sẽ chỉ khiến xung đột leo thang thêm.",
+          "highlights": ["escalate the conflict"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team conflict",
+          "en": "What started as a polite debate about naming conventions escalated into a heated argument in the pull request comments.",
+          "vi": "Chuyện bắt đầu chỉ là một cuộc tranh luận lịch sự về quy tắc đặt tên đã leo thang thành cuộc cãi vã gay gắt trong phần bình luận của pull request.",
+          "highlights": ["escalated"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Budget review",
+          "en": "Our cloud bill escalated sharply after the marketing campaign, so we need to review the autoscaling limits.",
+          "vi": "Hóa đơn cloud của chúng ta tăng vọt sau chiến dịch marketing, nên chúng ta cần xem lại giới hạn autoscaling.",
+          "highlights": ["escalated"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer call",
+          "en": "The account manager stayed calm and apologised quickly, which stopped the situation from escalating.",
+          "vi": "Người quản lý khách hàng giữ bình tĩnh và xin lỗi nhanh chóng, nhờ vậy tình hình không leo thang.",
+          "highlights": ["escalating"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "International relations",
+          "en": "When diplomatic talks break down, minor border disputes can quickly escalate into armed conflict.",
+          "vi": "Khi đàm phán ngoại giao đổ vỡ, những tranh chấp biên giới nhỏ có thể nhanh chóng leo thang thành xung đột vũ trang.",
+          "highlights": ["escalate"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Neighbours",
+          "en": "The noise complaints escalated until the building manager had to call a meeting of all the residents.",
+          "vi": "Những lời phàn nàn về tiếng ồn ngày càng gay gắt đến mức ban quản lý tòa nhà phải triệu tập cuộc họp toàn thể cư dân.",
+          "highlights": ["escalated"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "de-escalate",
+          "meaningVi": "giảm leo thang, hạ nhiệt",
+          "note": "To make a conflict or tense situation calmer and less serious."
+        },
+        {
+          "word": "defuse",
+          "meaningVi": "xoa dịu, tháo ngòi",
+          "note": "To calm a tense situation before it becomes worse (defuse the tension)."
+        },
+        {
+          "word": "subside",
+          "meaningVi": "lắng xuống, dịu đi",
+          "note": "Intransitive: a feeling, storm or conflict gradually becomes less strong."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "escalates",
+          "pastSimple": "escalated",
+          "pastParticiple": "escalated",
+          "presentParticiple": "escalating",
+          "irregular": false
+        },
+        "prepositions": ["to"],
+        "notesVi": "Ngoại động từ: escalate + vấn đề + to + người/cấp có thẩm quyền (escalate the issue to my manager). Cũng dùng như nội động từ: If nothing changes by Friday, I'll escalate. Danh từ: escalation (an escalation path, an escalation policy)."
+      },
+      "meaningVi": "Chuyển (một vấn đề, yêu cầu, sự cố) lên cấp cao hơn hoặc người có thẩm quyền hơn để xử lý.",
+      "definitionEn": "To pass a problem, complaint or request to a more senior person or team because it cannot be solved at the current level.",
+      "senseNoteVi": "Rất phổ biến ở công sở và trong quy trình hỗ trợ khách hàng, vận hành hệ thống (on-call): khi vấn đề vượt quá quyền hạn hoặc khả năng của mình, hoặc quá hạn mà chưa được giải quyết, ta \"escalate\" lên trưởng nhóm, quản lý hoặc đội chuyên trách. Không mang nghĩa tiêu cực — đó là một bước chính thức trong quy trình.",
+      "synonyms": [
+        {
+          "word": "refer",
+          "meaningVi": "chuyển (vấn đề, hồ sơ) cho người/bộ phận khác xử lý",
+          "partOfSpeech": "VERB",
+          "note": "Pattern: refer something to someone. It means sending a matter to another person or office, not necessarily a more senior one; escalate always means moving it to a higher level.",
+          "example": "The receptionist referred my billing question to the accounts department."
+        },
+        {
+          "word": "raise",
+          "meaningVi": "nêu ra, đưa ra (với ai)",
+          "partOfSpeech": "VERB",
+          "note": "Raise an issue with someone means bringing it to their attention; it does not by itself mean going over someone's head. Escalate implies the normal level has failed or lacks authority.",
+          "example": "I raised the scheduling problem with my team lead during our one-on-one."
+        },
+        {
+          "word": "take up with",
+          "meaningVi": "đem (vấn đề) trình bày với ai để giải quyết",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Pattern: take something up with someone, often someone with more authority. It is less formal than escalate and is not used as a process term (you cannot say \"an escalation path\" with it).",
+          "example": "If the landlord refuses to fix the heater, you should take it up with the housing office."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "escalate an issue",
+          "meaningVi": "đưa vấn đề lên cấp trên",
+          "example": "Before you escalate an issue, write down what you have already tried.",
+          "exampleVi": "Trước khi đưa vấn đề lên cấp trên, hãy ghi lại những gì bạn đã thử.",
+          "highlights": ["escalate an issue"]
+        },
+        {
+          "phrase": "escalate to management",
+          "meaningVi": "báo lên ban quản lý",
+          "example": "The delay affects three teams, so I think we should escalate to management today.",
+          "exampleVi": "Sự chậm trễ này ảnh hưởng đến ba nhóm, nên tôi nghĩ hôm nay chúng ta nên báo lên ban quản lý.",
+          "highlights": ["escalate to management"]
+        },
+        {
+          "phrase": "escalate a ticket",
+          "meaningVi": "chuyển ticket lên tuyến hỗ trợ cao hơn",
+          "example": "First-line support escalated the ticket because the customer's data looked corrupted.",
+          "exampleVi": "Bộ phận hỗ trợ tuyến đầu đã chuyển ticket lên cấp cao hơn vì dữ liệu của khách hàng có vẻ bị hỏng.",
+          "highlights": ["escalated the ticket"]
+        },
+        {
+          "phrase": "escalate a complaint",
+          "meaningVi": "đưa khiếu nại lên cấp cao hơn",
+          "example": "After two weeks without a reply, she escalated her complaint to the bank's head office.",
+          "exampleVi": "Sau hai tuần không nhận được phản hồi, cô ấy đã đưa khiếu nại lên trụ sở chính của ngân hàng.",
+          "highlights": ["escalated her complaint"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "On-call incident",
+          "en": "If the payment errors are still above one percent after fifteen minutes, escalate to the platform team's on-call engineer.",
+          "vi": "Nếu sau mười lăm phút tỉ lệ lỗi thanh toán vẫn trên một phần trăm, hãy chuyển lên kỹ sư trực của nhóm platform.",
+          "highlights": ["escalate"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement clarification",
+          "en": "The product owner and the client disagree on the scope, so I've escalated the question to our head of delivery.",
+          "vi": "Product owner và khách hàng bất đồng về phạm vi, nên tôi đã chuyển câu hỏi này lên trưởng bộ phận triển khai của chúng ta.",
+          "highlights": ["escalated"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "I didn't want to escalate this too early, but the vendor has missed the deadline three times now.",
+          "vi": "Tôi không muốn báo lên cấp trên quá sớm, nhưng nhà cung cấp đã trễ hạn ba lần rồi.",
+          "highlights": ["escalate"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Customer service",
+          "en": "Honestly, I think good customer service means solving the problem straight away, not escalating it through five different departments.",
+          "vi": "Thật lòng mà nói, tôi nghĩ dịch vụ khách hàng tốt là giải quyết vấn đề ngay lập tức, chứ không phải chuyển nó qua năm phòng ban khác nhau.",
+          "highlights": ["escalating"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone call with an internet provider",
+          "en": "The agent couldn't reset my router remotely, so she escalated my case to a technician.",
+          "vi": "Nhân viên tổng đài không thể khởi động lại router của tôi từ xa, nên cô ấy đã chuyển trường hợp của tôi cho kỹ thuật viên.",
+          "highlights": ["escalated"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "escalate", "partOfSpeech": "VERB", "meaningVi": "leo thang; chuyển lên cấp trên" },
+    { "word": "escalation", "partOfSpeech": "NOUN", "meaningVi": "sự leo thang; việc chuyển lên cấp trên" },
+    { "word": "de-escalate", "partOfSpeech": "VERB", "meaningVi": "giảm leo thang, hạ nhiệt" },
+    { "word": "escalating", "partOfSpeech": "ADJECTIVE", "meaningVi": "ngày càng tăng (escalating costs)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "something + escalates + into + something worse",
+      "example": "The protest escalated into a riot within hours.",
+      "exampleVi": "Cuộc biểu tình leo thang thành bạo loạn chỉ trong vài giờ."
+    },
+    {
+      "pattern": "escalate + something + to + somebody / a team",
+      "example": "Please escalate any security concerns to the security team immediately.",
+      "exampleVi": "Vui lòng báo ngay mọi lo ngại về bảo mật cho nhóm bảo mật."
+    },
+    {
+      "pattern": "an escalation path / an escalation policy",
+      "example": "Every service must have a clear escalation path for out-of-hours incidents.",
+      "exampleVi": "Mỗi dịch vụ phải có quy trình chuyển cấp rõ ràng cho sự cố ngoài giờ làm việc."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I escalated with my manager about the problem.",
+      "correct": "I escalated the problem to my manager.",
+      "explanationVi": "Ở nghĩa \"chuyển lên cấp trên\", vấn đề là tân ngữ và người nhận đi với \"to\"; không dùng with/about."
+    },
+    {
+      "incorrect": "The project's quality escalated a lot this year.",
+      "correct": "The project's quality improved a lot this year.",
+      "explanationVi": "Escalate (leo thang) gần như luôn dùng cho điều tiêu cực như xung đột, chi phí, căng thẳng. Với điều tích cực, dùng improve hoặc increase."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "escalator",
+      "explanationVi": "Escalator là danh từ: thang cuốn. Escalate là động từ: leo thang / chuyển lên cấp trên. Có thể dùng hình ảnh thang cuốn để nhớ nghĩa \"đi lên từng bậc\".",
+      "example": "Take the escalator to the second floor."
+    },
+    {
+      "word": "accelerate",
+      "explanationVi": "Accelerate = tăng tốc, làm nhanh hơn. Escalate = làm nghiêm trọng/lớn hơn hoặc chuyển lên cấp trên. Một vấn đề có thể escalate mà không hề nhanh hơn.",
+      "example": "We need to accelerate the hiring process."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Sense 1 is common in news, academic writing and everyday speech. Sense 2 is standard workplace and customer-service vocabulary; in a meeting, \"I'll escalate this\" sounds professional, not aggressive.",
+  "ukUsNote": "Same spelling, meaning and pronunciation in British and American English; the opposite, de-escalate, is written with a hyphen in both.",
+  "mnemonic": "Escalate ≈ escalator (thang cuốn): đi lên từng bậc — tình hình leo thang dần, hoặc vấn đề được đưa lên tầng cao hơn (cấp trên).",
+  "usageNotes": [
+    "Trong quy trình hỗ trợ: Tier 1 → Tier 2 → Tier 3; mỗi lần chuyển lên gọi là một lần escalation.",
+    "Khi escalate, nên nói rõ vấn đề, ảnh hưởng, những gì đã thử và bạn cần gì từ người nhận."
+  ],
+  "relatedWords": ["escalation path", "on-call", "incident", "de-escalate", "chain of command"],
+  "tags": ["incident", "conflict", "management"]
+}

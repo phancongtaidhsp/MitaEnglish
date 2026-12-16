@@ -1,0 +1,438 @@
+{
+  "headword": "encounter",
+  "lemma": "encounter",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Experiences & problems",
+  "subtopic": "Meeting people and facing difficulties",
+  "priority": 4,
+  "pronunciation": { "uk": "/ɪnˈkaʊn.tə/", "us": "/ɪnˈkaʊn.t̬ɚ/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "encounters",
+          "pastSimple": "encountered",
+          "pastParticiple": "encountered",
+          "presentParticiple": "encountering",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Ngoại động từ: đi trực tiếp với tân ngữ (encounter a problem), KHÔNG dùng \"encounter with\" khi là động từ. Hay dùng ở bị động trong báo cáo: \"the error was encountered during the upgrade\"."
+      },
+      "meaningVi": "Gặp phải, vấp phải (khó khăn, vấn đề, lỗi, sự phản đối…), thường là ngoài dự kiến.",
+      "definitionEn": "To experience a problem, difficulty, or unpleasant situation, often one you did not expect.",
+      "senseNoteVi": "Nghĩa phổ biến nhất trong công việc. Tân ngữ thường là danh từ mang nghĩa tiêu cực: problem, difficulty, error, issue, delay, resistance. Trang trọng hơn \"run into\" hay \"hit\"; rất hay gặp trong email, tài liệu hướng dẫn: \"If you encounter any issues, …\".",
+      "synonyms": [
+        {
+          "word": "run into",
+          "meaningVi": "gặp phải (vấn đề)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Less formal and very common in speech and chat messages; same meaning with problems. It can also mean meeting a person by chance, which encounter rarely means in casual talk.",
+          "example": "We ran into a permissions issue when we tried to open the shared folder."
+        },
+        {
+          "word": "come up against",
+          "meaningVi": "vấp phải, đụng phải",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Suggests a strong obstacle or opposition that blocks your progress; more informal and more forceful than encounter.",
+          "example": "The proposal came up against strong opposition from the finance department."
+        },
+        {
+          "word": "face",
+          "meaningVi": "đối mặt với",
+          "partOfSpeech": "VERB",
+          "note": "Emphasises having to deal with a difficulty that exists now or is coming; it does not suggest that the problem was unexpected.",
+          "example": "Many small cafés face rising rent every year."
+        },
+        {
+          "word": "experience",
+          "meaningVi": "trải qua, gặp phải",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and broader: used for problems but also for feelings and events. Common in reports, e.g. \"users experienced delays\".",
+          "example": "Some customers experienced slow page loads during the holiday sale."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "encounter problems",
+          "meaningVi": "gặp vấn đề",
+          "example": "Call the front desk if you encounter problems with the Wi-Fi in your room.",
+          "exampleVi": "Hãy gọi lễ tân nếu bạn gặp vấn đề với Wi-Fi trong phòng.",
+          "highlights": ["encounter problems"]
+        },
+        {
+          "phrase": "encounter difficulties",
+          "meaningVi": "gặp khó khăn",
+          "example": "International students often encounter difficulties with the local accent at first.",
+          "exampleVi": "Sinh viên quốc tế thường gặp khó khăn với giọng địa phương lúc đầu.",
+          "highlights": ["encounter difficulties"]
+        },
+        {
+          "phrase": "encounter an error",
+          "meaningVi": "gặp lỗi",
+          "example": "If you encounter an error at checkout, try clearing your browser cache.",
+          "exampleVi": "Nếu bạn gặp lỗi ở bước thanh toán, hãy thử xoá bộ nhớ đệm của trình duyệt.",
+          "highlights": ["encounter an error"]
+        },
+        {
+          "phrase": "encounter resistance",
+          "meaningVi": "vấp phải sự phản đối",
+          "example": "The new parking rules encountered resistance from long-time residents.",
+          "exampleVi": "Quy định đỗ xe mới vấp phải sự phản đối từ những cư dân lâu năm.",
+          "highlights": ["encountered resistance"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack – IT support",
+          "en": "If you encounter any issues with the new VPN setup, drop a message in the #it-help channel.",
+          "vi": "Nếu bạn gặp bất kỳ vấn đề nào với cấu hình VPN mới, hãy nhắn vào kênh #it-help.",
+          "highlights": ["encounter"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident postmortem",
+          "en": "The payment service encountered a spike in timeouts shortly after the 9 a.m. deployment.",
+          "vi": "Dịch vụ thanh toán gặp phải tình trạng timeout tăng vọt ngay sau lần deploy lúc 9 giờ sáng.",
+          "highlights": ["encountered"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project status update to a manager",
+          "en": "We encountered several unexpected delays because the vendor changed their API without notice.",
+          "vi": "Chúng tôi gặp phải một số chậm trễ ngoài dự kiến vì nhà cung cấp thay đổi API mà không báo trước.",
+          "highlights": ["encountered"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a difficult situation you dealt with",
+          "en": "When I first moved to a new city for work, I encountered quite a few problems, like finding a flat that was close to the office but not too noisy.",
+          "vi": "Khi mới chuyển đến một thành phố mới để làm việc, tôi gặp khá nhiều vấn đề, chẳng hạn như tìm một căn hộ gần công ty mà không quá ồn.",
+          "highlights": ["encountered"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – studying abroad",
+          "en": "Students who study abroad inevitably encounter cultural and linguistic barriers, but overcoming them can foster independence and resilience.",
+          "vi": "Sinh viên du học chắc chắn sẽ gặp phải những rào cản về văn hoá và ngôn ngữ, nhưng việc vượt qua chúng có thể rèn luyện tính tự lập và khả năng chịu đựng.",
+          "highlights": ["encounter"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "We encountered heavy traffic on the way to the airport and nearly missed our flight.",
+          "vi": "Chúng tôi gặp phải tắc đường nghiêm trọng trên đường ra sân bay và suýt nữa thì lỡ chuyến bay.",
+          "highlights": ["encountered"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "avoid",
+          "meaningVi": "tránh",
+          "note": "To stay away from a problem or keep it from happening."
+        },
+        {
+          "word": "steer clear of",
+          "meaningVi": "tránh xa",
+          "note": "Informal; to deliberately keep away from something risky or unpleasant."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "encounters",
+          "pastSimple": "encountered",
+          "pastParticiple": "encountered",
+          "presentParticiple": "encountering",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Hay đi với trạng từ chỉ tần suất hoặc thời điểm: first encountered, rarely/often encounter. Vẫn không dùng \"with\" sau động từ."
+      },
+      "meaningVi": "Gặp, bắt gặp (ai hoặc cái gì), thường là tình cờ hoặc lần đầu tiên.",
+      "definitionEn": "To meet someone or come across something, especially by chance or for the first time.",
+      "senseNoteVi": "Mang tính văn viết hơn \"meet\" hay \"come across\". Rất tự nhiên khi kể lần đầu tiếp xúc với một ý tưởng, công nghệ, từ vựng hay nền văn hoá (I first encountered…). Với người quen gặp tình cờ trong đời thường, người bản xứ hay nói \"run into\" hoặc \"bump into\" hơn.",
+      "synonyms": [
+        {
+          "word": "come across",
+          "meaningVi": "tình cờ gặp, tình cờ thấy",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very common for finding something by chance (an article, a photo, a word); less formal than encounter.",
+          "example": "I came across an old photo of my grandparents while cleaning the cupboard."
+        },
+        {
+          "word": "bump into",
+          "meaningVi": "tình cờ gặp (ai)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; only for meeting people you know by chance, not for ideas or things.",
+          "example": "I bumped into my old English teacher at the supermarket yesterday."
+        },
+        {
+          "word": "run into",
+          "meaningVi": "tình cờ gặp (ai)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and common for people met by chance. With a problem as the object it means the first sense (to experience a problem).",
+          "example": "Guess who I ran into at the bus station — my roommate from university!"
+        },
+        {
+          "word": "come upon",
+          "meaningVi": "bắt gặp",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Formal or literary; finding something or someone unexpectedly. Rare in everyday conversation.",
+          "example": "The hikers came upon a small waterfall hidden behind the trees."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "first encounter (something)",
+          "meaningVi": "lần đầu tiếp xúc với, lần đầu biết đến",
+          "example": "I first encountered the idea of minimalism in a documentary about Japanese homes.",
+          "exampleVi": "Tôi lần đầu biết đến lối sống tối giản qua một bộ phim tài liệu về nhà ở Nhật Bản.",
+          "highlights": ["first encountered"]
+        },
+        {
+          "phrase": "rarely encounter",
+          "meaningVi": "hiếm khi gặp",
+          "example": "Tourists rarely encounter such a quiet beach in the middle of summer.",
+          "exampleVi": "Khách du lịch hiếm khi gặp được một bãi biển yên tĩnh như vậy giữa mùa hè.",
+          "highlights": ["rarely encounter"]
+        },
+        {
+          "phrase": "encounter wildlife",
+          "meaningVi": "bắt gặp động vật hoang dã",
+          "example": "If you go trekking at dawn, you are more likely to encounter wildlife along the trail.",
+          "exampleVi": "Nếu bạn đi bộ đường dài lúc bình minh, bạn có nhiều khả năng bắt gặp động vật hoang dã dọc đường mòn.",
+          "highlights": ["encounter wildlife"]
+        },
+        {
+          "phrase": "encounter a (new) word",
+          "meaningVi": "gặp một từ (mới)",
+          "example": "Whenever I encounter a new word in a novel, I write it down with the sentence it came from.",
+          "exampleVi": "Mỗi khi gặp một từ mới trong tiểu thuyết, tôi ghi nó lại cùng với câu chứa nó.",
+          "highlights": ["encounter a new word"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "1:1 with a manager – career growth",
+          "en": "I first encountered event sourcing on a payments project, and it completely changed how I think about data.",
+          "vi": "Lần đầu tôi tiếp xúc với event sourcing là trong một dự án thanh toán, và nó đã thay đổi hoàn toàn cách tôi nghĩ về dữ liệu.",
+          "highlights": ["encountered"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This is the first time I've encountered this retry pattern in our codebase — is it documented anywhere?",
+          "vi": "Đây là lần đầu tôi thấy pattern retry này trong codebase của mình — nó có được ghi lại trong tài liệu nào không?",
+          "highlights": ["encountered"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding a new teammate",
+          "en": "Most of the terms you'll encounter in the onboarding docs are explained in the team glossary.",
+          "vi": "Hầu hết các thuật ngữ bạn sẽ gặp trong tài liệu onboarding đều được giải thích trong bảng thuật ngữ của nhóm.",
+          "highlights": ["encounter"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Children and advertising",
+          "en": "Children today encounter advertising at a much younger age than previous generations, largely through social media and video platforms.",
+          "vi": "Trẻ em ngày nay tiếp xúc với quảng cáo ở độ tuổi nhỏ hơn nhiều so với các thế hệ trước, chủ yếu qua mạng xã hội và các nền tảng video.",
+          "highlights": ["encounter"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "Travelling through the Mekong Delta, we encountered some of the most welcoming people I've ever met.",
+          "vi": "Trong chuyến đi qua đồng bằng sông Cửu Long, chúng tôi đã gặp những người hiếu khách nhất mà tôi từng biết.",
+          "highlights": ["encountered"]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "encounters",
+        "prepositions": ["with", "between"],
+        "notesVi": "Danh từ đếm được: an encounter with someone/something; an encounter between A and B. Hay đi với tính từ: chance, brief, first, close, tense, unpleasant. Khác với động từ, danh từ CÓ dùng \"with\"."
+      },
+      "meaningVi": "Cuộc gặp gỡ (thường bất ngờ, ngắn ngủi hoặc căng thẳng); lần tiếp xúc, trải nghiệm với ai/cái gì.",
+      "definitionEn": "An occasion when you meet someone or deal with something, often unexpectedly, briefly, or in a difficult way.",
+      "senseNoteVi": "Có thể trung tính hoặc tích cực (a chance encounter – cuộc gặp tình cờ) hoặc mang sắc thái căng thẳng (a tense encounter). \"My first encounter with X\" = lần đầu tôi tiếp xúc với X, rất hay dùng khi kể chuyện. \"A close encounter\" = lần chạm trán ở cự ly gần, thường với thứ nguy hiểm.",
+      "synonyms": [
+        {
+          "word": "meeting",
+          "meaningVi": "cuộc gặp",
+          "partOfSpeech": "NOUN",
+          "note": "Neutral and usually planned; encounter suggests something unplanned, brief, or difficult.",
+          "example": "We had a short meeting with the landlord to discuss the repairs."
+        },
+        {
+          "word": "run-in",
+          "meaningVi": "cuộc va chạm, cãi cọ",
+          "partOfSpeech": "NOUN",
+          "note": "Informal and always negative: an argument or unpleasant meeting, often with someone in authority (a run-in with the police).",
+          "example": "He had a run-in with the security guard over his parking spot."
+        },
+        {
+          "word": "brush",
+          "meaningVi": "lần suýt dính vào, lần chạm trán ngắn",
+          "partOfSpeech": "NOUN",
+          "note": "Used in the pattern \"a brush with\" + danger, death, the law or fame. Much narrower than encounter.",
+          "example": "After a brush with burnout last year, she now protects her weekends carefully."
+        },
+        {
+          "word": "experience",
+          "meaningVi": "trải nghiệm",
+          "partOfSpeech": "NOUN",
+          "note": "Broader: focuses on what happened to you and how it felt, not on the act of meeting someone or something.",
+          "example": "Living with a host family was the best experience of my exchange year."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a chance encounter",
+          "meaningVi": "cuộc gặp tình cờ",
+          "example": "A chance encounter at a photography exhibition led to a lifelong friendship.",
+          "exampleVi": "Một cuộc gặp tình cờ ở triển lãm nhiếp ảnh đã dẫn đến một tình bạn suốt đời.",
+          "highlights": ["chance encounter"]
+        },
+        {
+          "phrase": "a brief encounter",
+          "meaningVi": "cuộc gặp ngắn ngủi",
+          "example": "It was only a brief encounter, but the street vendor's kindness stayed with me all week.",
+          "exampleVi": "Đó chỉ là một cuộc gặp ngắn ngủi, nhưng lòng tốt của cô bán hàng rong khiến tôi nhớ mãi cả tuần.",
+          "highlights": ["brief encounter"]
+        },
+        {
+          "phrase": "first encounter with",
+          "meaningVi": "lần đầu tiếp xúc với",
+          "example": "My first encounter with spicy Hue beef noodle soup left me reaching for a glass of water.",
+          "exampleVi": "Lần đầu ăn bún bò Huế cay, tôi phải vội với lấy ly nước.",
+          "highlights": ["first encounter with"]
+        },
+        {
+          "phrase": "a close encounter",
+          "meaningVi": "lần chạm trán ở cự ly gần",
+          "example": "We had a close encounter with a jellyfish while snorkelling near the island.",
+          "exampleVi": "Chúng tôi đã chạm trán một con sứa ở khoảng cách rất gần khi lặn ống thở gần hòn đảo.",
+          "highlights": ["close encounter"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Client meeting debrief",
+          "en": "After a tense encounter with the client's procurement team, we agreed to send a revised quote by Friday.",
+          "vi": "Sau một buổi làm việc căng thẳng với bộ phận mua hàng của khách hàng, chúng tôi đồng ý gửi báo giá điều chỉnh trước thứ Sáu.",
+          "highlights": ["encounter"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Mentoring a junior engineer",
+          "en": "My first encounter with a real production outage taught me more about our system than a month of reading documentation.",
+          "vi": "Lần đầu tôi đối mặt với một sự cố production thật đã dạy tôi về hệ thống nhiều hơn cả một tháng đọc tài liệu.",
+          "highlights": ["encounter"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Networking at a tech meetup",
+          "en": "That brief encounter at a local tech meetup eventually turned into a job offer.",
+          "vi": "Cuộc gặp ngắn ngủi ở một buổi meetup công nghệ địa phương cuối cùng lại dẫn đến một lời mời làm việc.",
+          "highlights": ["encounter"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe an interesting person you met",
+          "en": "It was a completely random encounter — we were both waiting for a delayed train and just started chatting about photography.",
+          "vi": "Đó là một cuộc gặp hoàn toàn ngẫu nhiên — cả hai chúng tôi đều đang chờ một chuyến tàu bị trễ và bắt đầu trò chuyện về nhiếp ảnh.",
+          "highlights": ["encounter"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "encounter", "partOfSpeech": "VERB", "meaningVi": "gặp phải, bắt gặp" },
+    { "word": "encounter", "partOfSpeech": "NOUN", "meaningVi": "cuộc gặp gỡ, lần chạm trán" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "encounter + a problem/difficulty/error (+ when/during …)",
+      "example": "We encountered an error when we tried to export the report.",
+      "exampleVi": "Chúng tôi gặp lỗi khi cố xuất báo cáo."
+    },
+    {
+      "pattern": "something + is/was encountered (passive, formal)",
+      "example": "Similar issues were encountered in the previous release.",
+      "exampleVi": "Những vấn đề tương tự cũng đã gặp phải ở bản phát hành trước."
+    },
+    {
+      "pattern": "an encounter with + someone/something",
+      "example": "She told us about her encounter with a famous chef at the airport.",
+      "exampleVi": "Cô ấy kể cho chúng tôi nghe về lần gặp một đầu bếp nổi tiếng ở sân bay."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We encountered with a problem during the upgrade.",
+      "correct": "We encountered a problem during the upgrade.",
+      "explanationVi": "Động từ encounter là ngoại động từ, đi thẳng với tân ngữ. Chỉ danh từ mới dùng \"with\": an encounter with a problem."
+    },
+    {
+      "incorrect": "Users may encounter to slow loading times.",
+      "correct": "Users may encounter slow loading times.",
+      "explanationVi": "Không thêm \"to\" sau encounter. Người Việt hay dịch \"gặp phải\" rồi thêm giới từ, nhưng tiếng Anh không cần."
+    },
+    {
+      "incorrect": "I encountered my friend at the cinema last night, so we had dinner together.",
+      "correct": "I ran into / bumped into my friend at the cinema last night, so we had dinner together.",
+      "explanationVi": "Dùng động từ encounter cho việc tình cờ gặp bạn bè nghe quá trang trọng, giống văn viết. Trong giao tiếp hằng ngày nên dùng \"run into\" hoặc \"bump into\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "meet",
+      "explanationVi": "\"Meet\" là gặp ai đó (thường có hẹn) hoặc đáp ứng (yêu cầu, deadline). \"Encounter\" nhấn mạnh sự tình cờ hoặc việc gặp phải khó khăn; không dùng encounter cho một cuộc hẹn bình thường.",
+      "example": "I'm meeting Linh for lunch at noon."
+    },
+    {
+      "word": "face",
+      "explanationVi": "\"Face\" nhấn mạnh việc phải đối mặt và xử lý một khó khăn đang tồn tại; \"encounter\" nhấn mạnh việc gặp phải nó, thường bất ngờ.",
+      "example": "The city faces a serious housing shortage."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Slightly formal. Natural in written instructions, reports, emails and essays. In casual speech people usually say \"run into\" or \"hit\" (a problem) and \"bump into\" or \"run into\" (a person).",
+  "ukUsNote": "Same spelling and meaning in British and American English. US speakers often flap or drop the t: /ɪnˈkaʊn.t̬ɚ/ or /ɪnˈkaʊ.nɚ/.",
+  "mnemonic": "en-COUNTER: tưởng tượng bạn vừa bước đến quầy (counter) thủ tục thì bất ngờ gặp ngay một rắc rối — \"gặp phải\" điều không ngờ tới.",
+  "usageNotes": [
+    "Câu mẫu rất hay dùng trong email/Slack: \"If you encounter any issues, please let me know.\"",
+    "Động từ không có \"with\" (encounter a problem); danh từ thì có (an encounter with a bear).",
+    "Trong log và thông báo lỗi kỹ thuật hay gặp cụm \"encountered an unexpected error\"."
+  ],
+  "relatedWords": ["run into", "come across", "bump into", "obstacle", "setback"],
+  "tags": ["problems", "experiences", "meeting people"]
+}

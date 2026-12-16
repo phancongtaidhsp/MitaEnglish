@@ -1,0 +1,203 @@
+{
+  "headword": "scalable",
+  "lemma": "scalable",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "System design",
+  "subtopic": "Growth & capacity",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈskeɪ.lə.bəl/", "us": "/ˈskeɪ.lə.bəl/" },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": "more scalable",
+        "superlative": "most scalable",
+        "prepositions": [],
+        "notesVi": "Tính từ có thể so sánh: more scalable, highly scalable, not very scalable. Dùng trước danh từ (a scalable system) hoặc sau động từ to be (The design is scalable). Động từ tương ứng là scale (scale up/out); đừng dùng \"scalable\" như động từ."
+      },
+      "meaningVi": "Có khả năng mở rộng: xử lý được khối lượng công việc, người dùng hoặc dữ liệu lớn hơn nhiều mà không giảm hiệu năng hay phải xây lại từ đầu.",
+      "definitionEn": "Able to handle much more work, users or data, or to grow in size, without losing performance or needing to be rebuilt.",
+      "senseNoteVi": "Dùng cho hệ thống, kiến trúc, giải pháp phần mềm; và trong kinh doanh cho mô hình hay quy trình có thể tăng quy mô mà chi phí không tăng tương ứng. \"Not scalable\" thường là lời phê bình: cách làm hiện tại chạy được nhưng sẽ vỡ khi quy mô lớn lên.",
+      "synonyms": [
+        {
+          "word": "expandable",
+          "meaningVi": "có thể mở rộng (thêm dung lượng)",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Usually about physical capacity that can be increased (expandable storage, an expandable table). It does not suggest keeping good performance under heavy load.",
+          "example": "The laptop has expandable memory, so I can add more RAM later."
+        },
+        {
+          "word": "elastic",
+          "meaningVi": "co giãn (tài nguyên tự tăng/giảm)",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Cloud term for systems that automatically grow and shrink with demand. Scalable means able to grow; elastic adds automatic scaling in both directions.",
+          "example": "An elastic setup lets us pay for fewer servers at night when traffic is low."
+        }
+      ],
+      "synonymException": "Few words share this exact meaning. \"Extensible\" is often used as if it were a synonym, but it means easy to add new features to, not able to handle more load, so it is deliberately not listed.",
+      "collocations": [
+        {
+          "phrase": "highly scalable",
+          "meaningVi": "có khả năng mở rộng rất cao",
+          "example": "Kafka is highly scalable, but it adds real operational complexity for a small team.",
+          "exampleVi": "Kafka có khả năng mở rộng rất cao, nhưng nó tăng đáng kể độ phức tạp vận hành cho một nhóm nhỏ.",
+          "highlights": ["highly scalable"]
+        },
+        {
+          "phrase": "scalable architecture",
+          "meaningVi": "kiến trúc có khả năng mở rộng",
+          "example": "Don't design a scalable architecture for millions of users before you have your first hundred.",
+          "exampleVi": "Đừng thiết kế một kiến trúc mở rộng cho hàng triệu người dùng trước khi bạn có một trăm người dùng đầu tiên.",
+          "highlights": ["scalable architecture"]
+        },
+        {
+          "phrase": "horizontally scalable",
+          "meaningVi": "mở rộng theo chiều ngang (thêm máy)",
+          "example": "Because the service is stateless, it's horizontally scalable: we just add more pods.",
+          "exampleVi": "Vì service không lưu trạng thái nên nó mở rộng được theo chiều ngang: chỉ cần thêm pod.",
+          "highlights": ["horizontally scalable"]
+        },
+        {
+          "phrase": "scalable business model",
+          "meaningVi": "mô hình kinh doanh có thể nhân rộng",
+          "example": "Investors liked the idea, but they weren't convinced it was a scalable business model.",
+          "exampleVi": "Các nhà đầu tư thích ý tưởng, nhưng họ chưa tin đó là một mô hình kinh doanh có thể nhân rộng.",
+          "highlights": ["scalable business model"]
+        },
+        {
+          "phrase": "not (very) scalable",
+          "meaningVi": "không có khả năng mở rộng (tốt)",
+          "example": "Answering every support ticket by hand is not very scalable.",
+          "exampleVi": "Trả lời từng ticket hỗ trợ bằng tay thì không thể mở rộng được.",
+          "highlights": ["not very scalable"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "A single Postgres instance is fine for now, but it isn't a scalable setup for the enterprise clients we're about to onboard.",
+          "vi": "Một instance Postgres duy nhất thì hiện tại vẫn ổn, nhưng đó không phải là cấu hình có khả năng mở rộng cho các khách hàng doanh nghiệp mà chúng ta sắp onboard.",
+          "highlights": ["scalable"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design document",
+          "en": "We chose a queue-based design because it is easily scalable: when traffic grows, we simply add more workers.",
+          "vi": "Chúng tôi chọn thiết kế dựa trên hàng đợi vì nó dễ mở rộng: khi lưu lượng tăng, chỉ cần thêm worker.",
+          "highlights": ["scalable"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to stakeholders",
+          "en": "Onboarding customers manually works for ten accounts, but it isn't scalable if sales closes a hundred deals next quarter.",
+          "vi": "Onboard khách hàng thủ công thì ổn với mười tài khoản, nhưng sẽ không kham nổi nếu đội sales chốt được một trăm hợp đồng trong quý tới.",
+          "highlights": ["scalable"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Small businesses",
+          "en": "My cousin's bakery is doing really well, but it isn't very scalable, because everything depends on her baking the cakes herself.",
+          "vi": "Tiệm bánh của chị họ tôi đang làm ăn rất tốt, nhưng khó mở rộng, vì mọi thứ đều phụ thuộc vào việc chị ấy tự tay làm bánh.",
+          "highlights": ["scalable"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – online learning",
+          "en": "Online courses offer a scalable way to bring high-quality teaching to students in remote areas, although they cannot fully replace classroom interaction.",
+          "vi": "Các khóa học trực tuyến mang lại một cách có thể nhân rộng để đưa việc giảng dạy chất lượng cao đến học sinh vùng sâu vùng xa, dù chúng không thể thay thế hoàn toàn sự tương tác trên lớp.",
+          "highlights": ["scalable"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Cooking for guests",
+          "en": "My grandmother's recipe is great for four people, but it's not exactly scalable when twenty relatives turn up for Tet.",
+          "vi": "Công thức của bà tôi rất hợp khi nấu cho bốn người, nhưng chẳng dễ nhân lên chút nào khi hai mươi người họ hàng kéo đến dịp Tết.",
+          "highlights": ["scalable"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "unscalable",
+          "meaningVi": "không thể mở rộng",
+          "note": "Used in tech and business for things that only work at a small size. (It can also mean impossible to climb, as in an unscalable wall.)"
+        },
+        {
+          "word": "non-scalable",
+          "meaningVi": "không có khả năng mở rộng",
+          "note": "Technical variant, common in documentation and system design discussions."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "scale", "partOfSpeech": "VERB", "meaningVi": "mở rộng/thu nhỏ quy mô (scale up, scale out, scale down)" },
+    { "word": "scale", "partOfSpeech": "NOUN", "meaningVi": "quy mô (at scale = ở quy mô lớn)" },
+    { "word": "scalability", "partOfSpeech": "NOUN", "meaningVi": "khả năng mở rộng" },
+    { "word": "scalable", "partOfSpeech": "ADJECTIVE", "meaningVi": "có khả năng mở rộng" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be (highly / easily / not very) scalable",
+      "example": "The new search cluster is easily scalable to ten times today's traffic.",
+      "exampleVi": "Cụm tìm kiếm mới dễ dàng mở rộng tới gấp mười lưu lượng hiện tại."
+    },
+    {
+      "pattern": "a scalable + noun (system / solution / approach / model)",
+      "example": "We need a scalable approach to translations, not a spreadsheet passed around by email.",
+      "exampleVi": "Chúng ta cần một cách làm bản dịch có thể mở rộng, chứ không phải một bảng tính chuyền tay qua email."
+    },
+    {
+      "pattern": "scale up / scale out (verb)",
+      "example": "During the sale, the cluster scaled out to forty nodes.",
+      "exampleVi": "Trong đợt khuyến mãi, cụm máy đã mở rộng ra bốn mươi node."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Our system can scalable to a million users.",
+      "correct": "Our system can scale to a million users. / Our system is scalable to a million users.",
+      "explanationVi": "Scalable là tính từ, không đứng sau \"can\". Sau can dùng động từ scale; hoặc dùng \"is scalable\"."
+    },
+    {
+      "incorrect": "This design has good scalable.",
+      "correct": "This design has good scalability. / This design is very scalable.",
+      "explanationVi": "Sau \"has good\" cần danh từ scalability. Người học hay dùng tính từ ở chỗ cần danh từ."
+    },
+    {
+      "incorrect": "The plugin system makes the app very scalable, so it's easy to add new features.",
+      "correct": "The plugin system makes the app very extensible, so it's easy to add new features.",
+      "explanationVi": "Dễ thêm tính năng mới là extensible; scalable là chịu được tải/quy mô lớn hơn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "extensible",
+      "explanationVi": "Extensible = dễ mở rộng về chức năng (thêm plugin, tính năng). Scalable = mở rộng về quy mô/tải (nhiều người dùng, nhiều dữ liệu hơn). Tiếng Việt đều dịch là \"mở rộng\" nên rất dễ nhầm.",
+      "example": "The editor is extensible through plugins, and the backend is scalable to millions of documents."
+    },
+    {
+      "word": "flexible",
+      "explanationVi": "Flexible = linh hoạt, dễ thay đổi để phù hợp tình huống khác. Một hệ thống có thể linh hoạt nhưng không mở rộng được về quy mô, và ngược lại.",
+      "example": "The schema is flexible, but the single-node database isn't scalable."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard technical and business vocabulary; appropriate in design docs, pitches and academic writing about technology or business. In casual speech people often say \"it won't scale\" instead of \"it isn't scalable\".",
+  "ukUsNote": "Same in British and American English. The spelling \"scaleable\" exists but is much less common; prefer \"scalable\".",
+  "mnemonic": "Scale + able = \"có thể tăng quy mô\". Hãy nghĩ tới chiếc cân (scale) có thể đặt thêm hàng nặng mà kim vẫn chạy chính xác: thêm tải mà vẫn hoạt động tốt.",
+  "usageNotes": [
+    "Scale up (vertical) = dùng máy mạnh hơn; scale out (horizontal) = thêm nhiều máy.",
+    "\"Do things that don't scale\" là lời khuyên quen thuộc cho startup: giai đoạn đầu cứ làm thủ công để hiểu khách hàng.",
+    "\"At scale\" = ở quy mô lớn: \"This bug only shows up at scale.\""
+  ],
+  "relatedWords": ["scalability", "scale out", "load balancing", "throughput", "bottleneck", "elasticity"],
+  "tags": ["system-design", "architecture", "business"]
+}

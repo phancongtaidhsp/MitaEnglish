@@ -1,0 +1,317 @@
+{
+  "headword": "deploy",
+  "lemma": "deploy",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Deployment & release",
+  "subtopic": "Shipping code & using resources",
+  "priority": 5,
+  "pronunciation": { "uk": "/dɪˈplɔɪ/", "us": "/dɪˈplɔɪ/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "deploys",
+          "pastSimple": "deployed",
+          "pastParticiple": "deployed",
+          "presentParticiple": "deploying",
+          "irregular": false
+        },
+        "prepositions": ["to", "on"],
+        "notesVi": "Có tân ngữ: deploy the service / deploy a fix. Không tân ngữ: \"I'm deploying now.\" Dùng \"to\" cho môi trường đích (deploy to staging/production) và \"on\" cho nền tảng (deploy on Kubernetes/AWS)."
+      },
+      "meaningVi": "Deploy, triển khai: đưa phiên bản phần mềm, service hoặc thay đổi code lên một môi trường (staging, production) để chạy thực tế.",
+      "definitionEn": "In software, to put a new version of an application or service onto a server or environment so that it runs and can be used.",
+      "senseNoteVi": "Kỹ sư Việt Nam thường giữ nguyên từ \"deploy\". Deploy khác release: deploy là đưa code lên môi trường, còn release là mở tính năng cho người dùng (có thể deploy trước rồi bật feature flag sau).",
+      "synonyms": [
+        {
+          "word": "release",
+          "meaningVi": "phát hành",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on making a version or feature available to users. Code can be deployed but not yet released, for example when it is hidden behind a feature flag.",
+          "example": "We plan to release the new search to all users next Tuesday."
+        },
+        {
+          "word": "ship",
+          "meaningVi": "đưa ra, giao (sản phẩm/tính năng) cho người dùng",
+          "partOfSpeech": "VERB",
+          "note": "Informal and product-focused; means getting finished work into users' hands. Engineers say \"ship it\" about features, not about servers or environments.",
+          "example": "The team shipped dark mode two weeks ahead of schedule."
+        },
+        {
+          "word": "roll out",
+          "meaningVi": "triển khai dần",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Suggests a gradual or wide release, often in stages (by region or percentage of users). Deploy is the technical act; roll out describes how users receive it.",
+          "example": "We're rolling the update out to 10% of users first."
+        },
+        {
+          "word": "push",
+          "meaningVi": "đẩy (code) lên",
+          "partOfSpeech": "VERB",
+          "note": "Informal jargon, as in \"push to prod\". Be careful: push also means sending commits to a Git remote, which is not the same as deploying.",
+          "example": "Don't push anything to prod until the load test finishes."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "deploy to production",
+          "meaningVi": "deploy lên production",
+          "example": "We only deploy to production after the change has run on staging for a full day.",
+          "exampleVi": "Chúng tôi chỉ deploy lên production sau khi thay đổi đã chạy trên staging trọn một ngày.",
+          "highlights": ["deploy to production"]
+        },
+        {
+          "phrase": "deploy a hotfix",
+          "meaningVi": "deploy một bản sửa lỗi khẩn",
+          "example": "We deployed a hotfix within an hour of the first customer report.",
+          "exampleVi": "Chúng tôi đã deploy bản sửa lỗi khẩn trong vòng một giờ sau báo cáo đầu tiên của khách hàng.",
+          "highlights": ["deployed a hotfix"]
+        },
+        {
+          "phrase": "deploy on a Friday",
+          "meaningVi": "deploy vào thứ Sáu (thường bị tránh vì rủi ro cuối tuần)",
+          "example": "Our unwritten rule is never to deploy on a Friday afternoon.",
+          "exampleVi": "Quy tắc ngầm của chúng tôi là không bao giờ deploy vào chiều thứ Sáu.",
+          "highlights": ["deploy on a Friday"]
+        },
+        {
+          "phrase": "automatically deployed",
+          "meaningVi": "được deploy tự động",
+          "example": "Every commit to the main branch is automatically deployed to the test environment.",
+          "exampleVi": "Mỗi commit vào nhánh main đều được tự động deploy lên môi trường test.",
+          "highlights": ["automatically deployed"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "The fix is merged; I'll deploy it to staging this morning and to production once QA signs off.",
+          "vi": "Bản sửa đã được merge; sáng nay tôi sẽ deploy lên staging và lên production khi QA duyệt xong.",
+          "highlights": ["deploy"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release channel on Slack",
+          "en": "Heads-up: I'm deploying the notification service now, so you might see a few failed health checks.",
+          "vi": "Báo trước: tôi đang deploy service thông báo, nên mọi người có thể thấy vài lần health check thất bại.",
+          "highlights": ["deploying"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem",
+          "en": "The faulty config was deployed to every region at the same time, which is why the impact was global.",
+          "vi": "Cấu hình lỗi đã được deploy đồng thời lên tất cả các region, đó là lý do ảnh hưởng mang tính toàn cầu.",
+          "highlights": ["deployed"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "roll back",
+          "meaningVi": "rollback, quay lại phiên bản trước",
+          "note": "To undo a deployment by returning to the previous working version."
+        },
+        {
+          "word": "decommission",
+          "meaningVi": "ngừng vận hành, gỡ bỏ",
+          "note": "To permanently remove a service or server from use."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "deploys",
+          "pastSimple": "deployed",
+          "pastParticiple": "deployed",
+          "presentParticiple": "deploying",
+          "irregular": false
+        },
+        "prepositions": ["to", "in", "against"],
+        "notesVi": "Thường là ngoại động từ: deploy troops/resources/staff to a place. Nội động từ khi nói về túi khí hoặc dù bung ra: \"The airbags deployed.\" Bị động rất phổ biến: be deployed to/in."
+      },
+      "meaningVi": "Điều động, bố trí (quân đội, nhân lực, nguồn lực) hoặc đưa (công cụ, công nghệ) vào sử dụng cho một mục đích cụ thể.",
+      "definitionEn": "To move people, especially soldiers, or resources into a place or position so they can be used for a particular purpose.",
+      "senseNoteVi": "Nghĩa gốc là quân sự (điều quân), mở rộng sang kinh doanh và xã hội: phân bổ nhân sự, ngân sách, công nghệ. Trang trọng hơn \"use\" hay \"send\", thường gặp trong tin tức và bài viết học thuật.",
+      "synonyms": [
+        {
+          "word": "station",
+          "meaningVi": "đóng quân, bố trí (ở một nơi)",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on placing people somewhere to stay for a period, often in the passive (be stationed). Deploy stresses sending them for a specific task.",
+          "example": "Security guards were stationed at every entrance to the stadium."
+        },
+        {
+          "word": "mobilize",
+          "meaningVi": "huy động",
+          "partOfSpeech": "VERB",
+          "note": "Means gathering and preparing people or resources for action, especially quickly; it often happens before they are deployed.",
+          "example": "Volunteers were mobilized within hours to clean up the beach."
+        },
+        {
+          "word": "utilize",
+          "meaningVi": "tận dụng, sử dụng",
+          "partOfSpeech": "VERB",
+          "note": "Formal word for using something effectively. It does not include the idea of moving people or equipment into position.",
+          "example": "The school utilizes its sports hall for community events at weekends."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "deploy troops",
+          "meaningVi": "điều quân",
+          "example": "The government deployed troops to help evacuate villages after the flood.",
+          "exampleVi": "Chính phủ đã điều quân đội đến giúp sơ tán các ngôi làng sau trận lũ.",
+          "highlights": ["deployed troops"]
+        },
+        {
+          "phrase": "deploy resources",
+          "meaningVi": "phân bổ, sử dụng nguồn lực",
+          "example": "A good manager deploys resources where they create the most value.",
+          "exampleVi": "Một người quản lý giỏi phân bổ nguồn lực vào nơi tạo ra nhiều giá trị nhất.",
+          "highlights": ["deploys resources"]
+        },
+        {
+          "phrase": "deploy staff",
+          "meaningVi": "điều động nhân viên",
+          "example": "The hotel deploys extra staff at reception during the summer peak.",
+          "exampleVi": "Khách sạn bố trí thêm nhân viên ở quầy lễ tân vào cao điểm mùa hè.",
+          "highlights": ["deploys extra staff"]
+        },
+        {
+          "phrase": "deploy technology",
+          "meaningVi": "đưa công nghệ vào sử dụng",
+          "example": "Several hospitals have deployed AI tools to speed up the reading of X-rays.",
+          "exampleVi": "Một số bệnh viện đã đưa các công cụ AI vào sử dụng để đọc phim X-quang nhanh hơn.",
+          "highlights": ["deployed AI tools"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Project management",
+          "en": "Management decided to deploy two more engineers to the migration project so that we can still hit the June deadline.",
+          "vi": "Ban quản lý quyết định điều thêm hai kỹ sư sang dự án chuyển đổi để chúng ta vẫn kịp hạn chót tháng Sáu.",
+          "highlights": ["deploy"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Budget planning meeting",
+          "en": "With such a small budget, we should deploy it where it has the biggest effect on customer retention.",
+          "vi": "Với ngân sách nhỏ như vậy, chúng ta nên dùng nó vào chỗ có tác động lớn nhất tới việc giữ chân khách hàng.",
+          "highlights": ["deploy"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology in cities",
+          "en": "In my city they've deployed traffic cameras at almost every big junction, and people definitely drive more carefully now.",
+          "vi": "Ở thành phố tôi, họ đã lắp camera giao thông ở hầu hết các nút giao lớn, và giờ mọi người chắc chắn lái xe cẩn thận hơn.",
+          "highlights": ["deployed"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government and natural disasters",
+          "en": "During natural disasters, governments must be able to deploy emergency services rapidly to the worst-affected areas.",
+          "vi": "Khi xảy ra thiên tai, chính phủ phải có khả năng điều động lực lượng cứu hộ nhanh chóng đến những khu vực bị ảnh hưởng nặng nhất.",
+          "highlights": ["deploy"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Road safety",
+          "en": "Luckily, the airbags deployed and nobody in the car was seriously hurt.",
+          "vi": "May mắn là túi khí đã bung ra và không ai trong xe bị thương nặng.",
+          "highlights": ["deployed"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "withdraw",
+          "meaningVi": "rút (quân, nhân lực) về",
+          "note": "To take soldiers or staff away from a place where they were sent."
+        },
+        {
+          "word": "demobilize",
+          "meaningVi": "giải ngũ, giải tán lực lượng",
+          "note": "To release soldiers or workers from active duty after an operation."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "deploy", "partOfSpeech": "VERB", "meaningVi": "deploy, triển khai; điều động" },
+    { "word": "deployment", "partOfSpeech": "NOUN", "meaningVi": "sự triển khai, lần deploy; sự điều động" },
+    { "word": "deploy", "partOfSpeech": "NOUN", "meaningVi": "(khẩu ngữ trong tech) một lần deploy: \"the deploy failed\"" },
+    { "word": "redeploy", "partOfSpeech": "VERB", "meaningVi": "deploy lại; điều chuyển sang vị trí khác" },
+    { "word": "deployable", "partOfSpeech": "ADJECTIVE", "meaningVi": "có thể deploy/triển khai được" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "deploy + something + to + environment",
+      "example": "Can you deploy this branch to the QA environment?",
+      "exampleVi": "Bạn deploy nhánh này lên môi trường QA được không?"
+    },
+    {
+      "pattern": "deploy + something + on + platform",
+      "example": "We deploy all our services on Kubernetes using Helm charts.",
+      "exampleVi": "Chúng tôi deploy mọi service trên Kubernetes bằng Helm chart."
+    },
+    {
+      "pattern": "be deployed + to/in + place (people, resources)",
+      "example": "Extra police officers were deployed in the city centre for the festival.",
+      "exampleVi": "Thêm cảnh sát đã được bố trí ở trung tâm thành phố cho lễ hội."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "/ˈdiː.plɔɪ/ (stress on the first syllable)",
+      "correct": "/dɪˈplɔɪ/ (stress on the second syllable: de-PLOY)",
+      "explanationVi": "Trọng âm rơi vào âm tiết thứ hai. Âm đầu là /dɪ/ nhẹ, không đọc thành \"đi\" kéo dài."
+    },
+    {
+      "incorrect": "We had three deployment today.",
+      "correct": "We had three deployments today.",
+      "explanationVi": "Deployment (một lần deploy) là danh từ đếm được, cần thêm -s ở số nhiều."
+    },
+    {
+      "incorrect": "I deployed the feature, so all users can see it now.",
+      "correct": "I deployed the feature, and we'll release it to users when we turn on the flag.",
+      "explanationVi": "Deploy không tự động có nghĩa là người dùng đã thấy tính năng. Khi muốn nói người dùng được dùng, nên nói release hoặc roll out."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "release",
+      "explanationVi": "Deploy = đưa code lên môi trường chạy. Release = mở cho người dùng sử dụng. Với feature flag, hai việc có thể cách nhau nhiều ngày.",
+      "example": "We deployed the code on Monday but only released the feature on Thursday."
+    },
+    {
+      "word": "employ",
+      "explanationVi": "Employ = thuê người làm việc, hoặc sử dụng (phương pháp, kỹ thuật). Deploy = điều người/nguồn lực đến chỗ cần dùng. Hai từ có cùng đuôi -ploy nên dễ lẫn.",
+      "example": "The company employs 200 engineers and deploys them across five product teams."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Sense 1 is everyday technical vocabulary in any engineering team. Sense 2 is more formal: common in news, military, business and academic writing. Engineers also use \"deploy\" as an informal noun (a deploy) in chat; prefer \"deployment\" in documents.",
+  "ukUsNote": "Same spelling and meaning in both varieties. Related words differ in spelling: British \"mobilise/utilise\", American \"mobilize/utilize\"; British \"centre\", American \"center\".",
+  "mnemonic": "Gốc Pháp \"déployer\" = trải ra, mở ra (như mở lá cờ hay túi khí bung ra). Deploy = \"mở\" code ra trên server, hoặc \"trải\" quân và nguồn lực ra nơi cần dùng.",
+  "usageNotes": [
+    "Các chiến lược deploy phổ biến: blue-green deployment, canary deployment, rolling deployment.",
+    "\"CI/CD\" = Continuous Integration / Continuous Deployment (hoặc Delivery): tự động build, test và deploy.",
+    "Trong tin tức, \"deploy\" thường đi với troops, police, forces, rescue teams."
+  ],
+  "relatedWords": ["deployment pipeline", "release", "roll back", "hotfix", "canary", "production"],
+  "tags": ["deployment", "devops", "release"]
+}

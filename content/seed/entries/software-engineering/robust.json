@@ -1,0 +1,214 @@
+{
+  "headword": "robust",
+  "lemma": "robust",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "System design & quality",
+  "subtopic": "Reliability & strength",
+  "priority": 5,
+  "pronunciation": { "uk": "/rəʊˈbʌst/", "us": "/roʊˈbʌst/" },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": "more robust",
+        "superlative": "most robust",
+        "prepositions": ["to", "against"],
+        "notesVi": "Tính từ có so sánh: more robust / most robust. \"Robust to/against + điều bất lợi\" = chịu được, không bị ảnh hưởng bởi (robust to network failures). Hay đi với make: make the code more robust."
+      },
+      "meaningVi": "Vững chắc, chắc chắn, ổn định; vẫn hoạt động tốt (hoặc vẫn thuyết phục) ngay cả khi gặp lỗi, dữ liệu bất thường hay điều kiện khó khăn.",
+      "definitionEn": "Strong and reliable; able to keep working well, or to stay convincing, even in difficult or unexpected conditions.",
+      "senseNoteVi": "Trong phần mềm, code/hệ thống robust là thứ xử lý tốt đầu vào sai, mạng chập chờn, lỗi bất ngờ mà không sập. Ngoài tech, dùng cho bằng chứng/lập luận chắc chắn (robust evidence), nền kinh tế vững mạnh, đồ vật bền chắc. Khi nói về người, robust nghĩa là khỏe mạnh về thể chất, không phải \"mạnh mẽ về tinh thần\".",
+      "synonyms": [
+        {
+          "word": "resilient",
+          "meaningVi": "có khả năng phục hồi, kiên cường",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stresses recovering quickly after something goes wrong. A robust system resists failure; a resilient system bounces back from it. The two are often used together.",
+          "example": "The platform proved resilient: it recovered on its own within a minute of the zone outage."
+        },
+        {
+          "word": "reliable",
+          "meaningVi": "đáng tin cậy",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Focuses on working correctly every time under normal conditions. Robust adds the idea of handling unusual or harsh conditions.",
+          "example": "Our old CI server was slow but reliable."
+        },
+        {
+          "word": "sturdy",
+          "meaningVi": "chắc chắn, bền (vật lý)",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Used mainly for physical objects (furniture, shoes, bags) that are strongly made. It is not used for software, evidence or economies.",
+          "example": "Buy a sturdy laptop stand; the cheap ones wobble when you type."
+        },
+        {
+          "word": "solid",
+          "meaningVi": "vững chắc, đáng tin",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "More informal; common with evidence, plan, work or code (solid work). It sounds less technical than robust.",
+          "example": "That's a solid plan; let's go with it."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "robust error handling",
+          "meaningVi": "xử lý lỗi chặt chẽ, vững vàng",
+          "example": "Any code that talks to a third-party API needs robust error handling.",
+          "exampleVi": "Mọi đoạn code giao tiếp với API bên thứ ba đều cần xử lý lỗi chặt chẽ.",
+          "highlights": ["robust error handling"]
+        },
+        {
+          "phrase": "robust evidence",
+          "meaningVi": "bằng chứng vững chắc",
+          "example": "Before we change the pricing page, I'd like more robust evidence than a single A/B test.",
+          "exampleVi": "Trước khi thay đổi trang bảng giá, tôi muốn có bằng chứng vững chắc hơn là chỉ một bài A/B test.",
+          "highlights": ["robust evidence"]
+        },
+        {
+          "phrase": "a robust economy",
+          "meaningVi": "nền kinh tế vững mạnh",
+          "example": "A robust economy usually means more job openings for graduates.",
+          "exampleVi": "Một nền kinh tế vững mạnh thường đồng nghĩa với nhiều cơ hội việc làm hơn cho sinh viên mới tốt nghiệp.",
+          "highlights": ["A robust economy"]
+        },
+        {
+          "phrase": "make something more robust",
+          "meaningVi": "làm cho cái gì vững vàng hơn",
+          "example": "Adding idempotency keys made the payment flow far more robust.",
+          "exampleVi": "Việc thêm idempotency key đã giúp luồng thanh toán vững vàng hơn rất nhiều.",
+          "highlights": ["made", "more robust"]
+        },
+        {
+          "phrase": "robust to/against",
+          "meaningVi": "chịu được, không bị ảnh hưởng bởi",
+          "example": "The model needs to be robust to noisy, incomplete data.",
+          "exampleVi": "Mô hình cần chịu được dữ liệu nhiễu và không đầy đủ.",
+          "highlights": ["robust to"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "The parser works on the happy path, but it needs to be more robust. What happens if the CSV has an empty line?",
+          "vi": "Bộ parser chạy được với trường hợp bình thường, nhưng nó cần chắc chắn hơn. Chuyện gì xảy ra nếu file CSV có một dòng trống?",
+          "highlights": ["robust"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "We need a robust retry strategy with exponential backoff, not just a loop that hammers the API.",
+          "vi": "Chúng ta cần một chiến lược retry vững vàng với exponential backoff, chứ không chỉ là một vòng lặp gọi API liên tục.",
+          "highlights": ["robust"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Quarterly planning",
+          "en": "The forecast isn't robust enough to justify hiring five people; it's based on only two months of data.",
+          "vi": "Dự báo này chưa đủ chắc chắn để biện minh cho việc tuyển năm người; nó chỉ dựa trên dữ liệu của hai tháng.",
+          "highlights": ["robust"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a useful object you own",
+          "en": "I've had this backpack for about eight years, and it's surprisingly robust. I've dragged it through airports in five countries and it still looks fine.",
+          "vi": "Tôi có chiếc ba lô này khoảng tám năm rồi và nó bền đến bất ngờ. Tôi đã lôi nó qua sân bay ở năm nước mà trông nó vẫn ổn.",
+          "highlights": ["robust"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health – public sports facilities",
+          "en": "There is robust evidence that regular physical activity reduces the risk of chronic disease, which is why governments should invest in public sports facilities.",
+          "vi": "Có bằng chứng vững chắc rằng hoạt động thể chất thường xuyên làm giảm nguy cơ mắc bệnh mãn tính, đó là lý do chính phủ nên đầu tư vào các cơ sở thể thao công cộng.",
+          "highlights": ["robust"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fragile",
+          "meaningVi": "mong manh, dễ vỡ",
+          "note": "Easily broken or damaged; for code, it means breaking when anything small changes."
+        },
+        {
+          "word": "brittle",
+          "meaningVi": "giòn, dễ gãy",
+          "note": "Technical favourite for code or tests that fail as soon as conditions change slightly."
+        },
+        {
+          "word": "flimsy",
+          "meaningVi": "mỏng manh, yếu ớt",
+          "note": "For objects that are badly made, or for weak arguments and excuses."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "robust", "partOfSpeech": "ADJECTIVE", "meaningVi": "vững chắc, chắc chắn" },
+    { "word": "robustness", "partOfSpeech": "NOUN", "meaningVi": "độ vững chắc, tính ổn định" },
+    { "word": "robustly", "partOfSpeech": "ADVERB", "meaningVi": "một cách vững vàng, chắc chắn" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be robust to/against + noun",
+      "example": "The sync service is robust against temporary network loss.",
+      "exampleVi": "Service đồng bộ chịu được việc mất mạng tạm thời."
+    },
+    {
+      "pattern": "make + something + more robust",
+      "example": "Validating input at the boundary will make the whole system more robust.",
+      "exampleVi": "Kiểm tra dữ liệu đầu vào ngay ở biên sẽ giúp cả hệ thống vững vàng hơn."
+    },
+    {
+      "pattern": "robust + noun (evidence / system / design / economy)",
+      "example": "The study offers robust support for the four-day working week.",
+      "exampleVi": "Nghiên cứu cung cấp sự ủng hộ vững chắc cho tuần làm việc bốn ngày."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "She is a very robust person; she never gives up.",
+      "correct": "She is a very resilient/determined person; she never gives up.",
+      "explanationVi": "Robust khi nói về người chỉ có nghĩa là khỏe mạnh, tráng kiện về thể chất. Để nói \"mạnh mẽ, kiên cường về tinh thần\" dùng resilient, determined hoặc mentally strong."
+    },
+    {
+      "incorrect": "The system is robust with network errors.",
+      "correct": "The system is robust to/against network errors.",
+      "explanationVi": "Giới từ đi với robust là to hoặc against, không dùng with."
+    },
+    {
+      "incorrect": "We need a more robustly solution.",
+      "correct": "We need a more robust solution.",
+      "explanationVi": "Trước danh từ dùng tính từ robust; robustly là trạng từ, bổ nghĩa cho động từ (handle errors robustly)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "rigid",
+      "explanationVi": "Rigid = cứng nhắc, không linh hoạt. Robust = vững vàng nhưng vẫn thích nghi tốt với điều kiện thay đổi. Hệ thống quá rigid thường lại kém robust.",
+      "example": "The old process was rigid, so it broke whenever requirements changed; the new one is more robust."
+    },
+    {
+      "word": "resilient",
+      "explanationVi": "Robust = khó bị hỏng ngay từ đầu. Resilient = bị ảnh hưởng nhưng phục hồi nhanh. Trong thiết kế hệ thống, người ta thường muốn cả hai.",
+      "example": "Retries make the client robust; automatic failover makes the cluster resilient."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to formal. Very common in technical writing, research (robust results, robust evidence) and economics news. In casual speech people may say \"solid\" or \"won't break easily\".",
+  "ukUsNote": "Same spelling and meaning. The first vowel is /əʊ/ in British and /oʊ/ in American English; some speakers in both varieties stress the first syllable (/ˈrəʊ.bʌst/, /ˈroʊ.bʌst/).",
+  "mnemonic": "Gốc Latin \"robur\" = gỗ sồi, biểu tượng của sự cứng cáp. Robust = chắc như gỗ sồi: gió to (lỗi, dữ liệu xấu) cũng không làm gãy.",
+  "usageNotes": [
+    "Robust cũng dùng cho hương vị đậm đà (a robust red wine, robust coffee) và cho người khỏe mạnh, tráng kiện — đây là các nghĩa ít gặp hơn trong công việc.",
+    "\"Robustness principle\" (nguyên tắc Postel): nghiêm ngặt với dữ liệu mình gửi đi, rộng lượng với dữ liệu nhận vào.",
+    "Trong IELTS Writing, \"robust evidence\" và \"a robust argument\" là cách nói học thuật tự nhiên thay cho \"strong evidence/argument\"."
+  ],
+  "relatedWords": ["resilient", "fault-tolerant", "reliability", "error handling", "edge case", "brittle"],
+  "tags": ["system-design", "quality", "academic-writing"]
+}

@@ -1,0 +1,204 @@
+{
+  "headword": "latency",
+  "lemma": "latency",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Speed & response time",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈleɪ.tən.si/", "us": "/ˈleɪ.tən.si/" },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "BOTH",
+        "verbForms": null,
+        "plural": "latencies",
+        "prepositions": ["of", "on", "between"],
+        "notesVi": "Thường không đếm được (high latency, reduce latency). Đếm được khi nói về một con số cụ thể hoặc nhiều phép đo: a latency of 200 ms, p99 latencies. Latency đi với high/low, KHÔNG đi với fast/slow."
+      },
+      "meaningVi": "Độ trễ: khoảng thời gian chờ từ lúc gửi yêu cầu hoặc tín hiệu đến lúc bắt đầu nhận được phản hồi hay kết quả.",
+      "definitionEn": "The delay between the moment a request or signal is sent and the moment a response or result begins to arrive.",
+      "senseNoteVi": "Từ cốt lõi khi bàn về hiệu năng: latency đo bằng mili giây, càng thấp càng tốt. Kỹ sư thường nói p50/p95/p99 latency (độ trễ ở phân vị 50/95/99). Trong đời sống, người ta cảm nhận latency khi gọi video bị chậm tiếng, chơi game online bị lag.",
+      "synonyms": [
+        {
+          "word": "delay",
+          "meaningVi": "sự chậm trễ",
+          "partOfSpeech": "NOUN",
+          "note": "General everyday word for any waiting time (flights, projects, trains). Latency is the precise technical term for delay in systems and networks.",
+          "example": "There was a short delay before the payment confirmation appeared."
+        },
+        {
+          "word": "lag",
+          "meaningVi": "độ trễ, giật lag",
+          "partOfSpeech": "NOUN",
+          "note": "Informal; the noticeable effect of latency for users, especially in games and video calls. Engineers measure latency; users complain about lag.",
+          "example": "The lag was so bad that the video and the sound didn't match."
+        },
+        {
+          "word": "response time",
+          "meaningVi": "thời gian phản hồi",
+          "partOfSpeech": "NOUN",
+          "note": "Usually the full time until the complete response arrives, including processing. Latency can refer only to the waiting or travel time; many teams use the terms loosely.",
+          "example": "The average response time of the search page is under 300 milliseconds."
+        },
+        {
+          "word": "ping",
+          "meaningVi": "ping (thời gian khứ hồi của gói tin)",
+          "partOfSpeech": "NOUN",
+          "note": "Gaming and networking slang for the round-trip time to a server. Much more informal and narrower than latency.",
+          "example": "My ping to the Singapore server is only 30, so the game feels smooth."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "high/low latency",
+          "meaningVi": "độ trễ cao/thấp",
+          "example": "Trading systems need extremely low latency, so every microsecond matters.",
+          "exampleVi": "Hệ thống giao dịch tài chính cần độ trễ cực thấp, nên từng micro giây đều quan trọng.",
+          "highlights": ["low latency"]
+        },
+        {
+          "phrase": "reduce latency",
+          "meaningVi": "giảm độ trễ",
+          "example": "Serving images from a CDN reduced latency for users in Europe by about half.",
+          "exampleVi": "Phân phối ảnh qua CDN đã giảm khoảng một nửa độ trễ cho người dùng ở châu Âu.",
+          "highlights": ["reduced latency"]
+        },
+        {
+          "phrase": "p99 latency",
+          "meaningVi": "độ trễ ở phân vị 99",
+          "example": "The average looks fine, but the p99 latency shows that one in a hundred requests is painfully slow.",
+          "exampleVi": "Trung bình thì trông ổn, nhưng độ trễ p99 cho thấy cứ một trăm request thì có một cái chậm khủng khiếp.",
+          "highlights": ["p99 latency"]
+        },
+        {
+          "phrase": "network latency",
+          "meaningVi": "độ trễ mạng",
+          "example": "Some of the delay is network latency between our two data centres.",
+          "exampleVi": "Một phần sự chậm trễ là do độ trễ mạng giữa hai trung tâm dữ liệu của chúng ta.",
+          "highlights": ["network latency"]
+        },
+        {
+          "phrase": "a latency spike",
+          "meaningVi": "độ trễ tăng vọt đột ngột",
+          "example": "We saw a latency spike every night at midnight, exactly when the backup job started.",
+          "exampleVi": "Chúng tôi thấy độ trễ tăng vọt mỗi đêm lúc nửa đêm, đúng lúc job sao lưu bắt đầu chạy.",
+          "highlights": ["a latency spike"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel on Slack",
+          "en": "P99 latency on the checkout API jumped from 200 ms to over two seconds right after the last deploy.",
+          "vi": "Độ trễ p99 của API checkout tăng vọt từ 200 ms lên hơn hai giây ngay sau lần deploy gần nhất.",
+          "highlights": ["latency"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "If we call the pricing service synchronously on every request, we'll add at least fifty milliseconds of latency.",
+          "vi": "Nếu gọi service tính giá một cách đồng bộ ở mọi request, chúng ta sẽ cộng thêm ít nhất năm mươi mili giây độ trễ.",
+          "highlights": ["latency"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Call with a client",
+          "en": "Moving your workloads to the Singapore region should noticeably cut latency for your users in Vietnam.",
+          "vi": "Chuyển hệ thống của quý khách sang region Singapore sẽ giảm đáng kể độ trễ cho người dùng ở Việt Nam.",
+          "highlights": ["latency"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Computer games",
+          "en": "When I play online with friends in Europe, the latency is so high that my character reacts about half a second late.",
+          "vi": "Khi tôi chơi online với bạn bè ở châu Âu, độ trễ cao đến mức nhân vật của tôi phản ứng chậm khoảng nửa giây.",
+          "highlights": ["latency"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and healthcare",
+          "en": "Remote surgery will only become widespread once network latency is low enough for a surgeon's movements to be reproduced almost instantly.",
+          "vi": "Phẫu thuật từ xa chỉ có thể trở nên phổ biến khi độ trễ mạng đủ thấp để các thao tác của bác sĩ phẫu thuật được tái hiện gần như ngay lập tức.",
+          "highlights": ["latency"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Video calls with family",
+          "en": "There's a bit of latency on our video calls, so my mum and I keep talking over each other.",
+          "vi": "Cuộc gọi video bị trễ một chút, nên mẹ tôi và tôi cứ nói chồng lên lời nhau.",
+          "highlights": ["latency"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "latency", "partOfSpeech": "NOUN", "meaningVi": "độ trễ" },
+    { "word": "latent", "partOfSpeech": "ADJECTIVE", "meaningVi": "tiềm ẩn, ẩn (chưa bộc lộ): a latent bug" },
+    { "word": "low-latency", "partOfSpeech": "ADJECTIVE", "meaningVi": "có độ trễ thấp (a low-latency connection)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a latency of + number (ms/seconds)",
+      "example": "Users in Australia see a latency of around 250 milliseconds.",
+      "exampleVi": "Người dùng ở Úc gặp độ trễ khoảng 250 mili giây."
+    },
+    {
+      "pattern": "latency on/of + service/endpoint",
+      "example": "Latency on the login endpoint has doubled since Monday.",
+      "exampleVi": "Độ trễ của endpoint đăng nhập đã tăng gấp đôi kể từ thứ Hai."
+    },
+    {
+      "pattern": "add / increase / reduce / cut + latency",
+      "example": "Every extra network hop adds latency, so keep the call chain short.",
+      "exampleVi": "Mỗi bước nhảy mạng thêm vào đều làm tăng độ trễ, nên hãy giữ chuỗi gọi thật ngắn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The latency of this API is very slow.",
+      "correct": "The latency of this API is very high. / This API is very slow.",
+      "explanationVi": "Latency là một khoảng thời gian nên đi với high/low, không đi với slow/fast. Slow/fast dùng cho bản thân hệ thống hay API."
+    },
+    {
+      "incorrect": "We need to improve latency to make it higher.",
+      "correct": "We need to improve latency by making it lower.",
+      "explanationVi": "Latency càng thấp càng tốt. \"Improve latency\" = giảm latency. Đừng nhầm với throughput (càng cao càng tốt)."
+    },
+    {
+      "incorrect": "There are many latency in the system.",
+      "correct": "There is a lot of latency in the system. / The system has high latency.",
+      "explanationVi": "Theo nghĩa chung, latency là danh từ không đếm được, dùng \"a lot of\" hoặc \"high\", không dùng \"many\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "throughput",
+      "explanationVi": "Throughput = lượng công việc xử lý được trong một đơn vị thời gian (requests/giây), càng cao càng tốt. Latency = thời gian chờ cho một yêu cầu, càng thấp càng tốt. Hệ thống có thể throughput cao nhưng latency vẫn cao.",
+      "example": "Batching increased throughput, but it also added latency to each request."
+    },
+    {
+      "word": "bandwidth",
+      "explanationVi": "Bandwidth = băng thông, lượng dữ liệu tối đa truyền được mỗi giây (độ rộng của \"ống\"). Latency = thời gian dữ liệu đi từ đầu này sang đầu kia (độ dài của \"ống\").",
+      "example": "Our office has plenty of bandwidth, but latency to the US servers is still high."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Technical but widely understood by educated non-engineers today, especially gamers and people who make video calls. In everyday speech, \"lag\" or \"delay\" is more common.",
+  "ukUsNote": "Same spelling and meaning in both varieties. Related spelling difference in examples: British \"centre\", American \"center\".",
+  "mnemonic": "Latency gần với \"late\" (muộn): thời gian phản hồi đến muộn bao lâu. Latency cao = phản hồi đến \"late\" nhiều. (Đây chỉ là mẹo nhớ; về gốc từ, latency đi từ Latin \"latere\" = ẩn giấu, cùng gốc với latent.)",
+  "usageNotes": [
+    "Đơn vị phổ biến: ms (mili giây), µs (micro giây). Nói: \"two hundred milliseconds\" hoặc \"two hundred ms\".",
+    "\"Tail latency\" = độ trễ ở các phân vị cao (p99, p99.9), thường quan trọng hơn giá trị trung bình.",
+    "Trong y học, \"latency period\" là thời kỳ ủ bệnh/tiềm ẩn — nghĩa khác, ít gặp trong công việc kỹ thuật."
+  ],
+  "relatedWords": ["throughput", "bandwidth", "response time", "bottleneck", "round-trip time", "lag"],
+  "tags": ["performance", "networking", "monitoring"]
+}

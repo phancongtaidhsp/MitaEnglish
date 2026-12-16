@@ -1,0 +1,231 @@
+{
+  "headword": "address an issue",
+  "lemma": "address an issue",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Problem solving",
+  "subtopic": "Dealing with problems and concerns",
+  "priority": 5,
+  "pronunciation": { "uk": "/əˌdres ən ˈɪʃ.uː/", "us": "/əˌdres ən ˈɪʃ.uː/" },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "addresses",
+          "pastSimple": "addressed",
+          "pastParticiple": "addressed",
+          "presentParticiple": "addressing",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Address là ngoại động từ: address + the/this/an issue, KHÔNG có giới từ (không nói \"address to/about the issue\"). Danh từ issue có thể thay bằng problem, concern, question, need, gap... Dạng bị động rất phổ biến: \"The issue has been addressed\". Lưu ý động từ address nhấn âm thứ hai /əˈdres/."
+      },
+      "meaningVi": "Giải quyết / xử lý một vấn đề; bắt tay vào đối phó với một vấn đề (không nhất thiết đã xử lý xong).",
+      "definitionEn": "To start dealing with a problem seriously and take action on it, rather than ignoring it.",
+      "senseNoteVi": "Rất phổ biến trong email, họp, code review và báo cáo: \"I've addressed your comments\", \"We need to address this issue before the release\". Nhấn mạnh việc nhìn thẳng vào vấn đề và hành động. Khác với resolve: address = xử lý/đối phó (có thể chưa xong), resolve = giải quyết dứt điểm.",
+      "synonyms": [
+        {
+          "word": "deal with",
+          "meaningVi": "xử lý, đối phó với",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Neutral and very common in speech; address the issue sounds more formal and is better in reports and official emails.",
+          "example": "Who's going to deal with the complaint from the landlord?"
+        },
+        {
+          "word": "tackle",
+          "meaningVi": "giải quyết, xử lý (một cách quyết liệt)",
+          "partOfSpeech": "VERB",
+          "note": "Suggests making a determined effort on a difficult problem; common in news and essays (\"tackle poverty\").",
+          "example": "The city launched a new plan to tackle air pollution."
+        },
+        {
+          "word": "handle",
+          "meaningVi": "xử lý, lo liệu",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on managing a situation or task successfully; it is often about who takes care of it (\"I'll handle it\").",
+          "example": "She handled the angry customer calmly and professionally."
+        },
+        {
+          "word": "look into",
+          "meaningVi": "xem xét, tìm hiểu",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Only means investigating, not yet fixing. Use it when you promise to check something; use address when you take action.",
+          "example": "Thanks for reporting the bug; I'll look into it this afternoon."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "address the root issue",
+          "meaningVi": "xử lý vấn đề gốc rễ",
+          "example": "Restarting the server every night doesn't address the root issue; there's a memory leak somewhere.",
+          "exampleVi": "Khởi động lại server mỗi tối không giải quyết được vấn đề gốc rễ; có chỗ nào đó đang rò rỉ bộ nhớ.",
+          "highlights": ["address the root issue"]
+        },
+        {
+          "phrase": "address the issue directly",
+          "meaningVi": "đối mặt và xử lý vấn đề trực tiếp",
+          "example": "Instead of complaining in the group chat, she addressed the issue directly with her roommate.",
+          "exampleVi": "Thay vì than phiền trong nhóm chat, cô ấy nói chuyện thẳng với bạn cùng phòng để giải quyết vấn đề.",
+          "highlights": ["addressed the issue directly"]
+        },
+        {
+          "phrase": "fail to address the issue",
+          "meaningVi": "không giải quyết được vấn đề",
+          "example": "Critics say the new law fails to address the issue of rising rents.",
+          "exampleVi": "Những người phản đối cho rằng luật mới không giải quyết được vấn đề giá thuê nhà tăng.",
+          "highlights": ["fails to address the issue"]
+        },
+        {
+          "phrase": "address issues promptly",
+          "meaningVi": "xử lý vấn đề kịp thời",
+          "example": "A good landlord addresses maintenance issues promptly, before they become expensive.",
+          "exampleVi": "Một chủ nhà tốt sẽ xử lý các vấn đề bảo trì kịp thời, trước khi chúng trở nên tốn kém.",
+          "highlights": ["addresses maintenance issues promptly"]
+        },
+        {
+          "phrase": "address the issue head-on",
+          "meaningVi": "đối mặt thẳng với vấn đề",
+          "example": "The CEO addressed the issue head-on in her opening speech instead of avoiding the topic.",
+          "exampleVi": "CEO đã đối mặt thẳng với vấn đề ngay trong bài phát biểu mở đầu thay vì né tránh chủ đề.",
+          "highlights": ["addressed the issue head-on"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request review",
+          "en": "Thanks for the feedback. I've addressed the naming issues you pointed out and pushed a new commit.",
+          "vi": "Cảm ơn góp ý của anh. Em đã sửa các vấn đề về đặt tên mà anh chỉ ra và push một commit mới.",
+          "highlights": ["addressed", "issues"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "We need to address the security issue before the release, even if it means delaying by a week.",
+          "vi": "Chúng ta cần xử lý vấn đề bảo mật trước khi phát hành, dù có phải lùi lại một tuần.",
+          "highlights": ["address", "issue"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "One-on-one with a manager",
+          "en": "If something is bothering you about the team, raise it early so we can address the issue together.",
+          "vi": "Nếu có điều gì khiến em không thoải mái trong nhóm, hãy nói sớm để chúng ta cùng giải quyết.",
+          "highlights": ["address the issue"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Homelessness in large cities",
+          "en": "Simply removing homeless people from city centers does not address the underlying issue of affordable housing.",
+          "vi": "Việc chỉ đơn giản đưa người vô gia cư ra khỏi trung tâm thành phố không giải quyết được vấn đề cốt lõi là nhà ở giá phải chăng.",
+          "highlights": ["address the underlying issue"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Environment and young people",
+          "en": "I feel young people are more willing to address environmental issues, like cutting down on plastic, than my parents' generation.",
+          "vi": "Tôi cảm thấy người trẻ sẵn sàng giải quyết các vấn đề môi trường hơn thế hệ bố mẹ tôi, chẳng hạn như giảm dùng đồ nhựa.",
+          "highlights": ["address environmental issues"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Neighborhood problems",
+          "en": "We finally wrote to the building manager to address the issue of noisy parties on the rooftop.",
+          "vi": "Cuối cùng chúng tôi đã viết thư cho ban quản lý tòa nhà để giải quyết chuyện tiệc tùng ồn ào trên sân thượng.",
+          "highlights": ["address the issue"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "ignore the issue",
+          "meaningVi": "phớt lờ vấn đề",
+          "note": "To pay no attention to a problem and take no action."
+        },
+        {
+          "word": "sweep under the rug",
+          "meaningVi": "che giấu, ỉm vấn đề đi",
+          "note": "Informal idiom (British English also says \"under the carpet\"): to hide a problem instead of dealing with it."
+        },
+        {
+          "word": "avoid",
+          "meaningVi": "né tránh",
+          "note": "To deliberately not deal with or talk about a problem."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "address", "partOfSpeech": "VERB", "meaningVi": "xử lý (vấn đề); nói chuyện/phát biểu với; ghi địa chỉ" },
+    { "word": "address", "partOfSpeech": "NOUN", "meaningVi": "địa chỉ; bài phát biểu" },
+    { "word": "issue", "partOfSpeech": "NOUN", "meaningVi": "vấn đề; số báo; sự phát hành" },
+    { "word": "unaddressed", "partOfSpeech": "ADJECTIVE", "meaningVi": "chưa được xử lý" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "address + the / this / an + (adjective) + issue",
+      "example": "The update addresses a performance issue on older phones.",
+      "exampleVi": "Bản cập nhật xử lý một vấn đề hiệu năng trên các điện thoại đời cũ."
+    },
+    {
+      "pattern": "address + the issue + of + noun / V-ing",
+      "example": "The school is trying to address the issue of students using phones in class.",
+      "exampleVi": "Nhà trường đang cố gắng giải quyết vấn đề học sinh dùng điện thoại trong giờ học."
+    },
+    {
+      "pattern": "issue + has been / needs to be + addressed (passive)",
+      "example": "All the issues raised in the audit have now been addressed.",
+      "exampleVi": "Tất cả các vấn đề được nêu ra trong đợt kiểm toán nay đã được xử lý."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to address to this issue as soon as possible.",
+      "correct": "We need to address this issue as soon as possible.",
+      "explanationVi": "Address là ngoại động từ, đi thẳng với tân ngữ. Không thêm \"to\" hoặc \"about\"."
+    },
+    {
+      "incorrect": "I addressed the issue, so it is completely fixed now.",
+      "correct": "I resolved the issue, so it is completely fixed now. / I've addressed the issue; the fix will be deployed tomorrow.",
+      "explanationVi": "Address nhấn mạnh việc đã bắt tay xử lý, chưa chắc đã xong hẳn. Khi muốn nói vấn đề đã hết hoàn toàn, resolve hoặc fix rõ nghĩa hơn."
+    },
+    {
+      "incorrect": "We will address an issue that you reported.",
+      "correct": "We will address the issue that you reported.",
+      "explanationVi": "Khi vấn đề đã được nhắc đến hoặc xác định rõ, dùng \"the issue\" hoặc \"this issue\". \"Address an issue\" chỉ là dạng từ điển của cụm từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "resolve an issue",
+      "explanationVi": "Address = bắt đầu xử lý, có hành động với vấn đề. Resolve = giải quyết xong, vấn đề kết thúc. Một vấn đề có thể đã được address nhưng chưa resolved.",
+      "example": "We've addressed the complaint by offering a refund, but the customer's account issue isn't resolved yet."
+    },
+    {
+      "word": "address (someone)",
+      "explanationVi": "Address someone = nói chuyện, phát biểu trước ai đó hoặc gọi ai đó bằng một danh xưng. Nghĩa này khác hẳn \"address an issue\".",
+      "example": "The president addressed the staff at the year-end party."
+    },
+    {
+      "word": "address (noun)",
+      "explanationVi": "Danh từ address = địa chỉ, nhấn âm đầu trong tiếng Anh Mỹ (/ˈæd.res/). Động từ address nhấn âm hai (/əˈdres/).",
+      "example": "Please write your email address here."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Neutral to formal; very common in professional emails, code review replies, reports, policy documents and IELTS Writing. In casual speech, people often say \"deal with\" or \"sort out\".",
+  "ukUsNote": "Same meaning in British and American English. The verb is stressed on the second syllable in both (/əˈdres/). The noun address (place where you live) is often stressed on the first syllable in American English (/ˈæd.res/) but on the second in British English. \"Issue\" can also be pronounced /ˈɪs.juː/ in British English.",
+  "mnemonic": "Address = địa chỉ → hãy \"gửi thư thẳng đến địa chỉ của vấn đề\": đi thẳng tới vấn đề và xử lý nó, không đi vòng.",
+  "usageNotes": [
+    "Trong code review, câu \"I've addressed your comments\" / \"Addressed in the latest commit\" rất phổ biến để báo đã sửa theo góp ý.",
+    "Issue có thể thay bằng: concern, problem, question, need, gap, feedback (address concerns, address feedback).",
+    "Trong IELTS Writing Task 2, \"address the issue of + noun\" giúp câu văn trang trọng hơn \"solve the problem of\"."
+  ],
+  "relatedWords": ["deal with", "tackle", "resolve", "concern", "root cause", "follow up"],
+  "tags": ["problem solving", "code review", "email", "academic"]
+}

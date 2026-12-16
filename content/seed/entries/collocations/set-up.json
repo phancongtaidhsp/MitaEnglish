@@ -1,0 +1,351 @@
+{
+  "headword": "set up",
+  "lemma": "set up",
+  "type": "PHRASAL_VERB",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Getting things done",
+  "subtopic": "Establishing, configuring and arranging",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌset ˈʌp/", "us": "/ˌset̬ ˈʌp/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "sets up",
+          "pastSimple": "set up",
+          "pastParticiple": "set up",
+          "presentParticiple": "setting up",
+          "irregular": true
+        },
+        "prepositions": [],
+        "notesVi": "Cụm động từ tách được: set up the server / set the server up. Đại từ phải ở giữa: set it up. Set là động từ bất quy tắc với ba dạng giống nhau: set – set – set (không có \"setted\"). Động từ viết RỜI \"set up\"; danh từ viết liền \"setup\" (hoặc \"set-up\" kiểu Anh)."
+      },
+      "meaningVi": "Thành lập, lập ra (công ty, tổ chức, quỹ, hệ thống); lắp đặt, cài đặt, thiết lập (thiết bị, phần mềm, môi trường) để sẵn sàng sử dụng.",
+      "definitionEn": "To start or create something such as a business, system or process, or to get equipment or software ready so that it can be used.",
+      "senseNoteVi": "Hai sắc thái gần nhau: (1) lập ra một thứ mới (set up a company, a fund, a committee); (2) chuẩn bị, cài đặt cho sẵn sàng hoạt động (set up a laptop, a test environment, a tent). Cả hai đều là \"dựng lên một thứ để nó bắt đầu hoạt động\". Trong IT, set up là từ dùng hằng ngày cho việc cài đặt và cấu hình.",
+      "synonyms": [
+        {
+          "word": "establish",
+          "meaningVi": "thành lập, thiết lập",
+          "partOfSpeech": "VERB",
+          "note": "More formal; used for organisations, rules, systems and relationships that are meant to last. Not used for equipment or tents.",
+          "example": "The hospital was established in 1925 by a group of local doctors."
+        },
+        {
+          "word": "found",
+          "meaningVi": "sáng lập",
+          "partOfSpeech": "VERB",
+          "note": "Formal; only for starting an organisation, company, school or city, usually emphasising the original founder. Do not mix it up with \"found\", the past tense of \"find\".",
+          "example": "She founded the startup with two friends from university."
+        },
+        {
+          "word": "configure",
+          "meaningVi": "cấu hình",
+          "partOfSpeech": "VERB",
+          "note": "Technical; means choosing settings so a system works in a particular way. Set up is broader and more everyday.",
+          "example": "You need to configure the firewall to allow traffic on port 443."
+        },
+        {
+          "word": "install",
+          "meaningVi": "cài đặt, lắp đặt",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on putting software or equipment in place. Set up often includes installing plus configuring and testing.",
+          "example": "The technician installed a new air conditioner in the meeting room."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "set up a business",
+          "meaningVi": "mở/thành lập doanh nghiệp",
+          "example": "After ten years in banking, my aunt quit to set up her own business selling ceramics.",
+          "exampleVi": "Sau mười năm làm ngân hàng, dì tôi nghỉ việc để mở công ty riêng bán đồ gốm.",
+          "highlights": ["set up her own business"]
+        },
+        {
+          "phrase": "set up an account",
+          "meaningVi": "tạo/mở tài khoản",
+          "example": "It only takes two minutes to set up an account, but deleting it is surprisingly hard.",
+          "exampleVi": "Tạo tài khoản chỉ mất hai phút, nhưng xoá nó đi thì khó đến bất ngờ.",
+          "highlights": ["set up an account"]
+        },
+        {
+          "phrase": "set up a fund",
+          "meaningVi": "lập quỹ",
+          "example": "The province has set up a fund to help farmers whose crops were destroyed by the floods.",
+          "exampleVi": "Tỉnh đã lập một quỹ hỗ trợ những nông dân bị lũ cuốn trôi mùa màng.",
+          "highlights": ["set up a fund"]
+        },
+        {
+          "phrase": "set up a system",
+          "meaningVi": "thiết lập một hệ thống",
+          "example": "The library set up a system that lets students book study rooms online.",
+          "exampleVi": "Thư viện đã thiết lập một hệ thống cho phép sinh viên đặt phòng tự học trực tuyến.",
+          "highlights": ["set up a system"]
+        },
+        {
+          "phrase": "set up a tent",
+          "meaningVi": "dựng lều",
+          "example": "We set up the tent just before it got dark and the rain started.",
+          "exampleVi": "Chúng tôi dựng lều ngay trước khi trời tối và mưa bắt đầu rơi.",
+          "highlights": ["set up the tent"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding",
+          "en": "On your first day, someone from IT will help you set up your laptop and VPN access.",
+          "vi": "Vào ngày đầu tiên, sẽ có người bên IT giúp bạn cài đặt laptop và quyền truy cập VPN.",
+          "highlights": ["set up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Infrastructure planning",
+          "en": "We set up a separate staging cluster so that QA can test without affecting real users.",
+          "vi": "Chúng tôi dựng một cụm staging riêng để QA có thể kiểm thử mà không ảnh hưởng đến người dùng thật.",
+          "highlights": ["set up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Monitoring task in Slack",
+          "en": "The alerting rules are written in the doc — could you set them up in Grafana before Friday?",
+          "vi": "Các rule cảnh báo đã được viết trong tài liệu — bạn thiết lập chúng trên Grafana trước thứ Sáu được không?",
+          "highlights": ["set", "up"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a business you would like to start",
+          "en": "If I had enough savings, I'd love to set up a small café with a photo gallery on the second floor.",
+          "vi": "Nếu có đủ tiền tiết kiệm, tôi rất muốn mở một quán cà phê nhỏ với phòng trưng bày ảnh ở tầng hai.",
+          "highlights": ["set up"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – Waste",
+          "en": "Local authorities should set up recycling schemes in every neighbourhood to reduce the amount of waste sent to landfill.",
+          "vi": "Chính quyền địa phương nên triển khai các chương trình tái chế ở mọi khu dân cư để giảm lượng rác đưa đến bãi chôn lấp.",
+          "highlights": ["set up"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Helping parents with technology",
+          "en": "My brother spent all of Sunday setting up the new smart TV for our parents.",
+          "vi": "Anh tôi mất nguyên ngày Chủ nhật để cài đặt chiếc smart TV mới cho bố mẹ.",
+          "highlights": ["setting up"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "close down",
+          "meaningVi": "đóng cửa (doanh nghiệp, tổ chức)",
+          "note": "Used when a business or organisation stops operating permanently."
+        },
+        {
+          "word": "dismantle",
+          "meaningVi": "tháo dỡ, giải thể",
+          "note": "To take equipment apart, or to end a system or organisation gradually."
+        },
+        {
+          "word": "shut down",
+          "meaningVi": "tắt; đóng cửa",
+          "note": "Used for systems, machines and businesses that stop working."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "sets up",
+          "pastSimple": "set up",
+          "pastParticiple": "set up",
+          "presentParticiple": "setting up",
+          "irregular": true
+        },
+        "prepositions": ["with", "for"],
+        "notesVi": "Tách được: set up a meeting / set a meeting up / set it up. Hay đi với \"with somebody\" (set up a meeting with the client) và \"for + thời gian\" (set it up for Monday). Không dùng \"make a meeting\" — dùng set up / arrange / schedule a meeting."
+      },
+      "meaningVi": "Sắp xếp, lên lịch, tổ chức (một cuộc họp, cuộc gọi, buổi phỏng vấn, cuộc hẹn).",
+      "definitionEn": "To arrange for an event such as a meeting, call or interview to happen at a particular time.",
+      "senseNoteVi": "Rất phổ biến trong công sở: set up a meeting/call/sync/interview. Thường bao gồm việc chọn thời gian, mời người tham gia và gửi lời mời trên lịch. Sắc thái thân mật, linh hoạt hơn \"arrange\" hay \"schedule\".",
+      "synonyms": [
+        {
+          "word": "arrange",
+          "meaningVi": "sắp xếp",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and slightly more formal; also used with \"for someone to do something\" (arrange for a taxi to pick you up), which set up does not use.",
+          "example": "The hotel arranged a car to take us to the airport."
+        },
+        {
+          "word": "schedule",
+          "meaningVi": "lên lịch",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on fixing the date and time; common in business. Set up can also include inviting people and preparing the event.",
+          "example": "The interview is scheduled for 10 a.m. on Thursday."
+        },
+        {
+          "word": "organise",
+          "meaningVi": "tổ chức",
+          "partOfSpeech": "VERB",
+          "note": "Used for bigger events that need planning (a party, a conference, a trip). Less natural for a short call. American spelling: organize.",
+          "example": "Our class organised a reunion ten years after graduation."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "set up a meeting",
+          "meaningVi": "sắp xếp một cuộc họp",
+          "example": "The parents asked to set up a meeting with the head teacher about the bullying.",
+          "exampleVi": "Các phụ huynh đề nghị sắp xếp một buổi gặp với hiệu trưởng về chuyện bắt nạt.",
+          "highlights": ["set up a meeting"]
+        },
+        {
+          "phrase": "set up a call",
+          "meaningVi": "sắp xếp một cuộc gọi",
+          "example": "My sister set up a video call so the whole family could see the new baby.",
+          "exampleVi": "Chị tôi tổ chức một cuộc gọi video để cả nhà được ngắm em bé mới sinh.",
+          "highlights": ["set up a video call"]
+        },
+        {
+          "phrase": "set up an interview",
+          "meaningVi": "sắp xếp buổi phỏng vấn",
+          "example": "The recruitment agency set up three interviews for me in a single week.",
+          "exampleVi": "Công ty tuyển dụng đã sắp xếp cho tôi ba buổi phỏng vấn chỉ trong một tuần.",
+          "highlights": ["set up three interviews"]
+        },
+        {
+          "phrase": "set up a time",
+          "meaningVi": "hẹn một thời điểm",
+          "example": "Let's set up a time to go through your thesis draft together.",
+          "exampleVi": "Mình hẹn một buổi để cùng xem lại bản nháp luận văn của bạn nhé.",
+          "highlights": ["set up a time"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Email about requirements",
+          "en": "I'll set up a session with the data team next week to clarify the reporting requirements.",
+          "vi": "Tuần sau tôi sẽ sắp xếp một buổi làm việc với team data để làm rõ các yêu cầu về báo cáo.",
+          "highlights": ["set up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack chat with a teammate",
+          "en": "Sure, a quick sync works for me — can you set it up for right after lunch?",
+          "vi": "Được, sync nhanh thì mình ok — bạn đặt lịch ngay sau giờ ăn trưa nhé?",
+          "highlights": ["set", "up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Recruitment",
+          "en": "HR is setting up the final interviews for the two backend candidates.",
+          "vi": "Bộ phận nhân sự đang sắp xếp vòng phỏng vấn cuối cho hai ứng viên backend.",
+          "highlights": ["setting up"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Friendship and technology",
+          "en": "These days, setting up a get-together with old classmates is easy because everyone is in the same group chat.",
+          "vi": "Ngày nay, hẹn gặp mặt bạn học cũ rất dễ vì ai cũng ở chung một nhóm chat.",
+          "highlights": ["setting up"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family errands",
+          "en": "Could you set up a dentist appointment for Grandma sometime next week?",
+          "vi": "Con đặt lịch khám răng cho bà vào khoảng tuần sau được không?",
+          "highlights": ["set up"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "cancel",
+          "meaningVi": "huỷ",
+          "note": "To decide that a planned meeting or event will not happen."
+        },
+        {
+          "word": "call off",
+          "meaningVi": "huỷ bỏ",
+          "note": "Informal phrasal verb with the same meaning as cancel."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "setup", "partOfSpeech": "NOUN", "meaningVi": "cách bố trí, cấu hình; sự sắp đặt (British English cũng viết set-up)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "set up + noun / set + noun + up / set it up",
+      "example": "The printer is new — can you set it up for me?",
+      "exampleVi": "Máy in mới mua — bạn cài đặt giúp mình được không?"
+    },
+    {
+      "pattern": "set up a meeting / call with somebody",
+      "example": "I've set up a call with the vendor for Thursday morning.",
+      "exampleVi": "Tôi đã đặt lịch gọi với nhà cung cấp vào sáng thứ Năm."
+    },
+    {
+      "pattern": "set (yourself) up as + job",
+      "example": "After the course, he set himself up as a freelance photographer.",
+      "exampleVi": "Sau khoá học, anh ấy tự lập nghiệp làm nhiếp ảnh gia tự do."
+    },
+    {
+      "pattern": "something + be set up (by somebody / in + year)",
+      "example": "The charity was set up in 2010 to support children with disabilities.",
+      "exampleVi": "Tổ chức từ thiện này được thành lập năm 2010 để hỗ trợ trẻ em khuyết tật."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I need to setup my new laptop.",
+      "correct": "I need to set up my new laptop.",
+      "explanationVi": "Động từ viết rời \"set up\"; \"setup\" viết liền là danh từ (the setup is complete)."
+    },
+    {
+      "incorrect": "Yesterday I setted up the meeting with the client.",
+      "correct": "Yesterday I set up the meeting with the client.",
+      "explanationVi": "Set là động từ bất quy tắc: set – set – set. Không có dạng \"setted\"."
+    },
+    {
+      "incorrect": "The environment is ready, so I'll set up it today.",
+      "correct": "The environment is ready, so I'll set it up today.",
+      "explanationVi": "Đại từ tân ngữ phải đứng giữa set và up."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "setup",
+      "explanationVi": "Setup (danh từ) = cấu hình, cách bố trí. Set up (cụm động từ) = cài đặt, thành lập, sắp xếp.",
+      "example": "Our local setup is different from production, which is why the bug only appears there."
+    },
+    {
+      "word": "set out",
+      "explanationVi": "Set out = khởi hành; trình bày rõ ràng; bắt đầu làm gì với một mục tiêu. Không mang nghĩa cài đặt hay thành lập.",
+      "example": "The report sets out three options for reducing costs."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and suitable almost everywhere, from chat to essays. In very formal writing, \"establish\" (sense 1) or \"arrange\" (sense 2) may sound more elevated.",
+  "ukUsNote": "The verb is \"set up\" in both varieties. The noun is usually \"setup\" in American English and technical writing, and often \"set-up\" in British English.",
+  "mnemonic": "set (đặt) + up (lên): đặt mọi thứ lên đúng chỗ để nó \"đứng lên\" hoạt động → dựng, thành lập, cài đặt; đặt cuộc hẹn \"lên\" lịch → sắp xếp.",
+  "usageNotes": [
+    "Trong công việc IT, \"set up\" là động từ dùng hằng ngày: set up CI, set up monitoring, set up a new repo.",
+    "Set up còn có nghĩa khác như \"gài bẫy, đổ tội\" (I was set up!) hoặc \"mai mối\" (set someone up with someone); các nghĩa này không thuộc mục từ này.",
+    "Danh từ \"setup\" rất hay dùng: development setup, home office setup."
+  ],
+  "relatedWords": ["establish", "configure", "install", "arrange", "schedule", "setup"],
+  "tags": ["phrasal-verb", "separable", "multi-sense", "irregular-verb"]
+}

@@ -1,0 +1,474 @@
+"use client";
+
+import { Check, CheckCircle2, Hourglass, Loader2, Pause, Play, X } from "lucide-react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { toast } from "sonner";
+import { cn } from "cn";
+import {
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+} from "@/components/ui/alert-dialog";
+import { Button } from "@/components/ui/button";
+import { Kbd } from "@/components/learn/kbd";
+import { VocabularyLearningView } from "@/components/vocab/vocabulary-view";
+import { useShortcuts } from "@/hooks/use-shortcuts";
+import { api, errorMessage, requestId } from "@/lib/client/api";
+import type { ExerciseFeedback, ExercisePublic } from "@/lib/practice/types";
+import type { VocabularyView } from "@/server/vocabulary/queries";
+import { ExerciseCard, type AiEvaluation } from "./exercise";
+import { Flashcard, type FlashcardData } from "./flashcard";
+import { SessionSummaryView, type SessionSummary } from "./session-summary";
+
+interface StepInfo {
+  step: string;
+  title: string;
+  description: string;
+  total: number;
+  done: number;
+}
+
+interface CurrentItem {
+  id: string;
+  step: string;
+  kind: string;
+  optional: boolean;
+  status: string;
+  introduce?: { vocabulary: VocabularyView; group: number; revisit: boolean };
+  flashcard?: FlashcardData;
+  reviewBlock?: {
+    done: boolean;
+    remaining?: number;
+    reviewed?: number;
+    total: number;
+    waiting?: number;
+    nextWaitingDue?: string | null;
+    card?: FlashcardData;
+  };
+  exercise?: ExercisePublic;
+  missingCard?: boolean;
+}
+
+export interface SessionState {
+  session: {
+    id: string;
+    type: string;
+    title: string;
+    status: string;
+    startedAt: string;
+    activeMs: number;
+    totalItems: number;
+    doneItems: number;
+  };
+  steps: StepInfo[];
+  current: CurrentItem | null;
+  finished: boolean;
+  summary: SessionSummary | null;
+}
+
+const HEARTBEAT_MS = 15_000;
+
+function useActiveTime(sessionId: string, paused: boolean) {
+  const last = useRef(0);
+  const [elapsed, setElapsed] = useState(0);
+  const flush = useCallback(
+    async (action: "heartbeat" | "pause" | "finish" | "resume" = "heartbeat") => {
+      const now = Date.now();
+      const delta = last.current && !paused && document.visibilityState === "visible" ? now - last.current : 0;
+      last.current = now;
+      try {
+        await api(`/api/sessions/${sessionId}`, { method: "PATCH", body: { action, activeMs: Math.min(delta, 60_000) } });
+      } catch {
+        /* heartbeat failures are non-fatal */
+      }
+    },
+    [sessionId, paused],
+  );
+  useEffect(() => {
+    last.current = Date.now();
+    const tick = setInterval(() => {
+      if (!paused && document.visibilityState === "visible") setElapsed((e) => e + 1000);
+    }, 1000);
+    const beat = setInterval(() => void flush(), HEARTBEAT_MS);
+    const onVis = () => {
+      if (document.visibilityState === "hidden") void flush();
+      else last.current = Date.now();
+    };
+    document.addEventListener("visibilitychange", onVis);
+    return () => {
+      clearInterval(tick);
+      clearInterval(beat);
+      document.removeEventListener("visibilitychange", onVis);
+    };
+  }, [flush, paused]);
+  return { elapsed, flush };
+}
+
+function fmtClock(ms: number) {
+  const s = Math.floor(ms / 1000);
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+}
+
+function StepProgress({ steps, current }: { steps: StepInfo[]; current: string | null }) {
+  return (
+    <div className="flex w-full gap-1" aria-label="Session progress">
+      {steps.map((s) => (
+        <div key={s.step} className="min-w-0 flex-1" title={`${s.title}: ${s.done}/${s.total}`}>
+          <div className="bg-muted h-1.5 overflow-hidden rounded-full">
+            <div
+              className={cn("h-full rounded-full transition-all duration-500", s.done === s.total ? "bg-primary/60" : "bg-primary")}
+              style={{ width: `${(s.done / Math.max(1, s.total)) * 100}%` }}
+            />
+          </div>
+          <div
+            className={cn(
+              "mt-1 hidden truncate text-[11px] sm:block",
+              s.step === current ? "text-foreground font-medium" : "text-muted-foreground",
+            )}
+          >
+            {s.title}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+export function SessionRunner({ initial }: { initial: SessionState }) {
+  const router = useRouter();
+  const [state, setState] = useState<SessionState>(initial);
+  const [busy, setBusy] = useState(false);
+  const [paused, setPaused] = useState(initial.session.status === "PAUSED");
+  const [confirmExit, setConfirmExit] = useState(false);
+  const [canUndo, setCanUndo] = useState(false);
+  const [finishing, setFinishing] = useState(false);
+  const id = state.session.id;
+  const { elapsed, flush } = useActiveTime(id, paused || state.finished);
+
+  const reload = useCallback(async () => {
+    const next = await api<SessionState>(`/api/sessions/${id}`);
+    setState(next);
+    return next;
+  }, [id]);
+
+  // Finish automatically once every item is done.
+  useEffect(() => {
+    if (state.finished && state.session.status !== "COMPLETED" && !finishing) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- guard against double finish
+      setFinishing(true);
+      void (async () => {
+        await flush("finish");
+        await reload();
+        setFinishing(false);
+      })();
+    }
+  }, [state.finished, state.session.status, finishing, flush, reload]);
+
+  const act = async (itemId: string, body: Record<string, unknown>, opts: { reload?: boolean } = {}) => {
+    setBusy(true);
+    try {
+      const res = await api<{ feedback?: ExerciseFeedback; done: boolean; review?: { newAchievements?: string[]; isLeech?: boolean } }>(
+        `/api/sessions/${id}/items/${itemId}`,
+        { method: "POST", body },
+      );
+      if (res.review?.isLeech)
+        toast.warning("This word keeps slipping away (leech)", {
+          description: "It has been flagged as weak. Try the memory tip, personal notes or the AI tutor.",
+        });
+      if (opts.reload !== false) await reload();
+      return res;
+    } catch (e) {
+      toast.error(errorMessage(e));
+      await reload().catch(() => undefined);
+      return null;
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const undo = async () => {
+    setBusy(true);
+    try {
+      await api("/api/review/undo", { method: "POST", body: { sessionId: id } });
+      // Re-open the undone flashcard item so it can be answered again.
+      toast.success("Last review undone");
+      setCanUndo(false);
+      await reload();
+    } catch (e) {
+      toast.error(errorMessage(e));
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const togglePause = async () => {
+    const next = !paused;
+    setPaused(next);
+    await flush(next ? "pause" : "resume");
+  };
+
+  useShortcuts({ escape: () => setConfirmExit(true) });
+
+  const current = state.current;
+  const progress = state.session.totalItems ? state.session.doneItems / state.session.totalItems : 0;
+
+  if (state.session.status === "COMPLETED" && state.summary) {
+    return <SessionSummaryView summary={state.summary} title={state.session.title} type={state.session.type} />;
+  }
+
+  return (
+    <div className="flex min-h-dvh flex-col">
+      <header className="bg-background/90 sticky top-0 z-20 border-b backdrop-blur">
+        <div className="mx-auto flex max-w-3xl items-center gap-3 px-4 py-3">
+          <Button variant="ghost" size="icon-sm" aria-label="Leave session" onClick={() => setConfirmExit(true)}>
+            <X />
+          </Button>
+          <div className="min-w-0 flex-1">
+            <div className="mb-1.5 flex items-center justify-between gap-2 text-[12.5px]">
+              <span className="truncate font-medium">{state.session.title}</span>
+              <span className="tabular text-muted-foreground shrink-0">
+                {state.session.doneItems}/{state.session.totalItems} · {fmtClock(state.session.activeMs + elapsed)}
+              </span>
+            </div>
+            {state.steps.length > 1 ? (
+              <StepProgress steps={state.steps} current={current?.step ?? null} />
+            ) : (
+              <div className="bg-muted h-1.5 overflow-hidden rounded-full">
+                <div className="bg-primary h-full rounded-full transition-all" style={{ width: `${progress * 100}%` }} />
+              </div>
+            )}
+          </div>
+          <Button variant="ghost" size="icon-sm" aria-label={paused ? "Resume" : "Pause"} onClick={togglePause}>
+            {paused ? <Play /> : <Pause />}
+          </Button>
+        </div>
+      </header>
+
+      <main className="mx-auto w-full max-w-3xl flex-1 px-4 pt-6 pb-4 sm:pt-10">
+        {paused ? (
+          <div className="mx-auto mt-16 max-w-sm text-center">
+            <Pause className="text-muted-foreground mx-auto size-10" />
+            <h2 className="mt-4 text-xl font-semibold">Session paused</h2>
+            <p className="text-muted-foreground mt-1 text-sm">Your progress is saved. You can close the browser and continue later.</p>
+            <Button className="mt-6" size="lg" onClick={togglePause}>
+              <Play /> Resume
+            </Button>
+          </div>
+        ) : !current ? (
+          <div className="text-muted-foreground mt-20 flex flex-col items-center gap-3">
+            <Loader2 className="size-6 animate-spin" />
+            Wrapping up your session…
+          </div>
+        ) : (
+          <div key={current.id}>
+            {current.step && (
+              <p className="text-muted-foreground mb-4 text-center text-[12.5px] font-medium tracking-wide uppercase">
+                {state.steps.find((s) => s.step === current.step)?.title}
+                {current.introduce && !current.introduce.revisit && ` · group ${current.introduce.group}`}
+              </p>
+            )}
+
+            {current.introduce && (
+              <IntroduceItem
+                view={current.introduce.vocabulary}
+                revisit={current.introduce.revisit}
+                busy={busy}
+                onContinue={() => act(current.id, { action: "complete" })}
+                onKnown={() => act(current.id, { action: "known" })}
+              />
+            )}
+
+            {current.flashcard && (
+              <Flashcard
+                key={current.flashcard.cardId + current.id}
+                card={current.flashcard}
+                busy={busy}
+                canUndo={canUndo}
+                onUndo={undo}
+                onRate={async (rating, meta) => {
+                  const r = await act(current.id, {
+                    action: "review",
+                    rating,
+                    clientRequestId: requestId(),
+                    durationMs: meta.durationMs,
+                    expectedVersion: current.flashcard!.version,
+                    variant: meta.variant,
+                  });
+                  if (r) setCanUndo(true);
+                }}
+              />
+            )}
+
+            {current.missingCard && (
+              <div className="text-center">
+                <p className="text-muted-foreground">This card is not available (the word may have been marked as known).</p>
+                <Button className="mt-4" onClick={() => act(current.id, { action: "skip" })}>
+                  Continue
+                </Button>
+              </div>
+            )}
+
+            {current.reviewBlock &&
+              (current.reviewBlock.card ? (
+                <>
+                  <p className="text-muted-foreground tabular mb-3 text-center text-[13px]">
+                    {current.reviewBlock.remaining} card{current.reviewBlock.remaining === 1 ? "" : "s"} left in this review block
+                  </p>
+                  <Flashcard
+                    key={current.reviewBlock.card.cardId + current.reviewBlock.card.version}
+                    card={current.reviewBlock.card}
+                    busy={busy}
+                    canUndo={canUndo}
+                    onUndo={undo}
+                    onRate={async (rating, meta) => {
+                      const card = current.reviewBlock!.card!;
+                      const r = await act(current.id, {
+                        action: "review",
+                        rating,
+                        cardId: card.cardId,
+                        clientRequestId: requestId(),
+                        durationMs: meta.durationMs,
+                        expectedVersion: card.version,
+                        variant: meta.variant,
+                      });
+                      if (r) setCanUndo(true);
+                    }}
+                  />
+                </>
+              ) : (
+                <div className="bg-card mx-auto max-w-md rounded-3xl border p-8 text-center">
+                  <Hourglass className="text-primary mx-auto size-8" />
+                  <h2 className="mt-3 text-lg font-semibold">Reviews done for now</h2>
+                  <p className="text-muted-foreground mt-1 text-sm">
+                    {current.reviewBlock.waiting
+                      ? `${current.reviewBlock.waiting} card(s) are in short learning steps and will come back in a few minutes on the Review page.`
+                      : "All due cards in this block are reviewed."}
+                  </p>
+                  <Button className="mt-5" onClick={() => act(current.id, { action: "finish-block" })} disabled={busy}>
+                    Continue to the next step
+                  </Button>
+                </div>
+              ))}
+
+            {current.exercise && (
+              <ExerciseCard
+                key={current.id}
+                exercise={current.exercise}
+                optional={current.optional}
+                onSubmit={async (answer, meta) => {
+                  const r = await act(
+                    current.id,
+                    { action: "answer", answer, clientRequestId: requestId(), hintUsed: meta.hintUsed, responseMs: meta.responseMs },
+                    { reload: false },
+                  );
+                  return r?.feedback;
+                }}
+                onSelfAssess={async (correct, answer, meta) => {
+                  await act(
+                    current.id,
+                    { action: "self", correct, answer, clientRequestId: requestId(), hintUsed: meta.hintUsed, responseMs: meta.responseMs },
+                    { reload: false },
+                  );
+                }}
+                onAiEvaluate={async (answer) => {
+                  try {
+                    const r = await api<{ evaluation: AiEvaluation }>(`/api/sessions/${id}/evaluate`, {
+                      method: "POST",
+                      body: { itemId: current.id, answer, clientRequestId: requestId() },
+                    });
+                    return r.evaluation;
+                  } catch (e) {
+                    toast.error(errorMessage(e), { description: "You can still compare with the model answer and assess yourself." });
+                    return null;
+                  }
+                }}
+                onSkip={() => act(current.id, { action: "skip" })}
+                onContinue={() => void reload()}
+              />
+            )}
+          </div>
+        )}
+      </main>
+
+      <AlertDialog open={confirmExit} onOpenChange={setConfirmExit}>
+        <AlertDialogContent>
+          <AlertDialogHeader>
+            <AlertDialogTitle>Leave this session?</AlertDialogTitle>
+            <AlertDialogDescription>
+              Your progress is saved automatically. You can resume exactly where you left off from Today&apos;s Learning or the dashboard.
+            </AlertDialogDescription>
+          </AlertDialogHeader>
+          <AlertDialogFooter>
+            <AlertDialogCancel>Keep learning</AlertDialogCancel>
+            <AlertDialogAction
+              onClick={async () => {
+                await flush("pause");
+                router.push("/");
+              }}
+            >
+              Pause & leave
+            </AlertDialogAction>
+          </AlertDialogFooter>
+        </AlertDialogContent>
+      </AlertDialog>
+    </div>
+  );
+}
+
+function IntroduceItem({
+  view,
+  revisit,
+  busy,
+  onContinue,
+  onKnown,
+}: {
+  view: VocabularyView;
+  revisit: boolean;
+  busy: boolean;
+  onContinue: () => void;
+  onKnown: () => void;
+}) {
+  useShortcuts({ enter: () => !busy && onContinue() });
+  return (
+    <div className="mx-auto max-w-2xl">
+      <div className="bg-card rounded-3xl border p-6 shadow-[0_1px_3px_rgb(0_0_0/0.04),0_8px_24px_-12px_rgb(0_0_0/0.08)] sm:p-8">
+        {revisit && (
+          <p className="bg-status-weak/8 text-status-weak mb-4 rounded-xl px-3 py-2 text-[13px]">
+            You&apos;ve found this word difficult. Read it again slowly — notice the examples, collocations and common mistakes.
+          </p>
+        )}
+        <VocabularyLearningView view={view} mode="learn" />
+      </div>
+      <div className="from-background via-background to-background/0 sticky bottom-0 mt-4 flex items-center gap-2 bg-gradient-to-t pt-3 pb-[max(env(safe-area-inset-bottom),12px)]">
+        {!revisit && (
+          <Button
+            variant="outline"
+            size="lg"
+            className="h-12"
+            onClick={onKnown}
+            disabled={busy}
+            title="Skip introduction: recognition is scheduled as known; production is checked later"
+          >
+            <Check /> I already know this
+          </Button>
+        )}
+        <Button size="lg" className="h-12 flex-1 text-[15px]" onClick={onContinue} disabled={busy}>
+          {busy ? <Loader2 className="animate-spin" /> : <CheckCircle2 />} {revisit ? "Continue" : "Got it — practise this word"}{" "}
+          <Kbd className="ml-1 hidden sm:inline-flex">Enter</Kbd>
+        </Button>
+      </div>
+      <p className="text-muted-foreground mt-1 text-center text-[12px]">
+        <Link href={`/library/${view.id}`} target="_blank" className="hover:underline">
+          Open the full entry in a new tab
+        </Link>
+      </p>
+    </div>
+  );
+}

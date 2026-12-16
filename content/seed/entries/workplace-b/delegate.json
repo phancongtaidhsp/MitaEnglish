@@ -1,0 +1,293 @@
+{
+  "headword": "delegate",
+  "lemma": "delegate",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Management & teamwork",
+  "subtopic": "Sharing responsibility",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈdel.ɪ.ɡeɪt/", "us": "/ˈdel.ə.ɡeɪt/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "delegates",
+          "pastSimple": "delegated",
+          "pastParticiple": "delegated",
+          "presentParticiple": "delegating",
+          "irregular": false
+        },
+        "prepositions": ["to"],
+        "notesVi": "Ngoại động từ: delegate + việc/trách nhiệm + to + người (delegate the report to Hoa). Nội động từ khi nói về kỹ năng chung: Good leaders know how to delegate. Cấu trúc delegate somebody to do something nghĩa là cử ai đại diện làm việc gì (ít gặp hơn)."
+      },
+      "meaningVi": "Giao, ủy thác (công việc, trách nhiệm, quyền hạn) cho người khác, thường là cấp dưới hoặc đồng nghiệp.",
+      "definitionEn": "To give part of your work, responsibility or authority to another person, usually someone more junior, so that they do it for you.",
+      "senseNoteVi": "Thường nói về kỹ năng quản lý: người lãnh đạo không tự làm hết mà biết chia việc cho người phù hợp. Khác với \"assign\" (phân công nói chung), delegate nhấn mạnh việc vốn là của mình nhưng được trao cho người khác, kèm theo sự tin tưởng.",
+      "synonyms": [
+        {
+          "word": "assign",
+          "meaningVi": "phân công, giao việc",
+          "partOfSpeech": "VERB",
+          "note": "Neutral word for giving someone a task or role (assign a ticket to someone). It does not suggest that the work was originally yours, which delegate does.",
+          "example": "The teacher assigned each group a different country to research."
+        },
+        {
+          "word": "hand over",
+          "meaningVi": "bàn giao",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Suggests giving full control or responsibility to someone else, often permanently (hand over a project before leaving). Delegate usually means you stay responsible overall.",
+          "example": "Before her maternity leave, Thu handed over the payroll process to her deputy."
+        },
+        {
+          "word": "entrust",
+          "meaningVi": "giao phó, ủy thác (vì tin tưởng)",
+          "partOfSpeech": "VERB",
+          "note": "Formal; emphasises trust and often refers to something important or valuable (entrust someone with something / entrust something to someone).",
+          "example": "My grandparents entrusted me with the keys to their house while they were abroad."
+        },
+        {
+          "word": "offload",
+          "meaningVi": "đẩy (việc) cho người khác",
+          "partOfSpeech": "VERB",
+          "note": "Informal and often negative: getting rid of unwanted work by giving it to someone else. Delegate sounds planned and professional.",
+          "example": "He tends to offload the boring admin tasks onto the newest member of the team."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "delegate tasks",
+          "meaningVi": "giao việc, phân chia nhiệm vụ",
+          "example": "New managers often struggle to delegate tasks because they believe they can do them faster themselves.",
+          "exampleVi": "Các quản lý mới thường gặp khó khăn trong việc giao việc vì họ nghĩ tự mình làm sẽ nhanh hơn.",
+          "highlights": ["delegate tasks"]
+        },
+        {
+          "phrase": "delegate responsibility",
+          "meaningVi": "ủy thác trách nhiệm",
+          "example": "The director delegated responsibility for the office renovation to the operations manager.",
+          "exampleVi": "Giám đốc đã ủy thác trách nhiệm cải tạo văn phòng cho trưởng phòng vận hành.",
+          "highlights": ["delegated responsibility"]
+        },
+        {
+          "phrase": "delegate authority",
+          "meaningVi": "ủy quyền",
+          "example": "The board delegates authority to approve small purchases to department heads.",
+          "exampleVi": "Hội đồng quản trị ủy quyền phê duyệt các khoản mua sắm nhỏ cho trưởng các phòng ban.",
+          "highlights": ["delegates authority"]
+        },
+        {
+          "phrase": "learn to delegate",
+          "meaningVi": "học cách giao việc",
+          "example": "Once the café opened a second branch, the owner had to learn to delegate.",
+          "exampleVi": "Khi quán cà phê mở chi nhánh thứ hai, chủ quán buộc phải học cách giao việc cho người khác.",
+          "highlights": ["learn to delegate"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "I'm overloaded this sprint, so I'd like to delegate the API documentation to Khoa, who wrote most of those endpoints.",
+          "vi": "Sprint này tôi bị quá tải, nên tôi muốn giao phần tài liệu API cho Khoa, người đã viết phần lớn các endpoint đó.",
+          "highlights": ["delegate"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Feedback from a manager",
+          "en": "You don't have to review every pull request yourself; delegating some reviews will help the juniors grow too.",
+          "vi": "Em không cần tự review mọi pull request; giao bớt một số lượt review cũng giúp các bạn junior phát triển.",
+          "highlights": ["delegating"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Event organisation",
+          "en": "For the company retreat, HR delegated the hotel booking to an external travel agency.",
+          "vi": "Cho chuyến nghỉ dưỡng của công ty, bộ phận nhân sự đã giao việc đặt khách sạn cho một công ty du lịch bên ngoài.",
+          "highlights": ["delegated"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Leadership",
+          "en": "I'd say a good leader isn't someone who does everything alone, but someone who knows when to delegate and trusts people to do the job.",
+          "vi": "Tôi cho rằng một người lãnh đạo giỏi không phải là người tự làm mọi thứ, mà là người biết khi nào nên giao việc và tin tưởng người khác sẽ làm tốt.",
+          "highlights": ["delegate"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government and local communities",
+          "en": "Central governments increasingly delegate decisions on public transport to city councils, which understand local needs better.",
+          "vi": "Chính phủ trung ương ngày càng giao quyền quyết định về giao thông công cộng cho chính quyền thành phố, nơi hiểu rõ nhu cầu địa phương hơn.",
+          "highlights": ["delegate"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Household chores",
+          "en": "With three kids, my mum delegated the chores: my brother did the dishes and I took out the rubbish.",
+          "vi": "Với ba đứa con, mẹ tôi chia việc nhà: anh tôi rửa bát còn tôi đổ rác.",
+          "highlights": ["delegated"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "micromanage",
+          "meaningVi": "quản lý vi mô, can thiệp vào từng chi tiết",
+          "note": "Not a strict opposite, but describes a manager who controls every detail instead of trusting others with the work."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "delegates",
+        "prepositions": ["to", "from", "at"],
+        "notesVi": "Danh từ đếm được: a delegate to/at a conference, delegates from 40 countries. Lưu ý phát âm danh từ khác động từ: danh từ /ˈdel.ɪ.ɡət/ (âm cuối nhẹ /ɡət/), động từ /ˈdel.ɪ.ɡeɪt/."
+      },
+      "meaningVi": "Đại biểu, người được cử đi đại diện cho một nhóm hoặc tổ chức (ví dụ tại hội nghị, cuộc họp).",
+      "definitionEn": "A person who is chosen to represent a group, organisation or country, especially at a conference or official meeting.",
+      "senseNoteVi": "Dùng cho người tham dự hội nghị, hội thảo, cuộc họp chính thức với tư cách đại diện. Trong tiếng Anh–Anh, \"conference delegates\" còn dùng rộng để chỉ những người tham dự hội nghị nói chung.",
+      "synonyms": [
+        {
+          "word": "representative",
+          "meaningVi": "người đại diện",
+          "partOfSpeech": "NOUN",
+          "note": "More general: anyone who speaks or acts for others, in any situation (a sales representative, a student representative). Delegate is mainly used for conferences and official meetings.",
+          "example": "Each class elects a representative to sit on the student council."
+        },
+        {
+          "word": "attendee",
+          "meaningVi": "người tham dự",
+          "partOfSpeech": "NOUN",
+          "note": "Simply someone who attends an event, with no idea of representing anyone. It is common in American English where British English might say conference delegates.",
+          "example": "All attendees will receive a badge and a lunch voucher at the entrance."
+        },
+        {
+          "word": "envoy",
+          "meaningVi": "đặc phái viên",
+          "partOfSpeech": "NOUN",
+          "note": "Formal and diplomatic: a person sent by a government to deliver messages or negotiate. Not used for ordinary conference participants.",
+          "example": "The UN sent a special envoy to help restart the peace talks."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "conference delegates",
+          "meaningVi": "đại biểu dự hội nghị",
+          "example": "Conference delegates can collect their badges at the registration desk from 8 a.m.",
+          "exampleVi": "Đại biểu dự hội nghị có thể nhận thẻ tại quầy đăng ký từ 8 giờ sáng.",
+          "highlights": ["Conference delegates"]
+        },
+        {
+          "phrase": "send a delegate",
+          "meaningVi": "cử đại biểu",
+          "example": "Each regional office will send one delegate to the annual strategy meeting in Singapore.",
+          "exampleVi": "Mỗi văn phòng khu vực sẽ cử một đại biểu đến dự cuộc họp chiến lược thường niên ở Singapore.",
+          "highlights": ["send one delegate"]
+        },
+        {
+          "phrase": "delegates from (countries)",
+          "meaningVi": "đại biểu đến từ (các nước)",
+          "example": "Delegates from more than fifty countries attended the climate summit.",
+          "exampleVi": "Đại biểu đến từ hơn năm mươi quốc gia đã tham dự hội nghị thượng đỉnh về khí hậu.",
+          "highlights": ["Delegates from"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Tech conference",
+          "en": "Our booth at the cloud conference was busy all day; we talked to about two hundred delegates.",
+          "vi": "Gian hàng của chúng tôi ở hội nghị cloud đông khách cả ngày; chúng tôi đã nói chuyện với khoảng hai trăm đại biểu.",
+          "highlights": ["delegates"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email about an industry event",
+          "en": "The company can only fund two delegates for the summit in Tokyo, so please send me your applications by Friday.",
+          "vi": "Công ty chỉ có thể tài trợ cho hai người đi dự hội nghị thượng đỉnh ở Tokyo, nên vui lòng gửi đơn đăng ký cho tôi trước thứ Sáu.",
+          "highlights": ["delegates"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe an important event you attended",
+          "en": "I was one of the student delegates at a youth forum in Hanoi, and I had to present our university's ideas on reducing plastic waste.",
+          "vi": "Tôi là một trong những đại biểu sinh viên tại một diễn đàn thanh niên ở Hà Nội, và tôi phải trình bày ý tưởng của trường về việc giảm rác thải nhựa.",
+          "highlights": ["delegates"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "delegate", "partOfSpeech": "VERB", "meaningVi": "giao việc, ủy thác" },
+    { "word": "delegate", "partOfSpeech": "NOUN", "meaningVi": "đại biểu" },
+    { "word": "delegation", "partOfSpeech": "NOUN", "meaningVi": "sự ủy thác, giao việc; phái đoàn" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "delegate + something + to + somebody",
+      "example": "She delegated the customer interviews to the two new researchers.",
+      "exampleVi": "Cô ấy giao các buổi phỏng vấn khách hàng cho hai nhà nghiên cứu mới."
+    },
+    {
+      "pattern": "know how / learn to + delegate (intransitive)",
+      "example": "If you never delegate, you will burn out sooner or later.",
+      "exampleVi": "Nếu không bao giờ giao việc cho người khác, sớm muộn gì bạn cũng sẽ kiệt sức."
+    },
+    {
+      "pattern": "a delegate + to / at + conference or meeting",
+      "example": "She was our delegate at the regional trade fair.",
+      "exampleVi": "Cô ấy là đại biểu của chúng tôi tại hội chợ thương mại khu vực."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "My manager delegated me the report.",
+      "correct": "My manager delegated the report to me.",
+      "explanationVi": "Delegate không dùng cấu trúc hai tân ngữ như give. Phải nói delegate + việc + to + người."
+    },
+    {
+      "incorrect": "She is a delegation of our company at the conference.",
+      "correct": "She is a delegate of our company at the conference.",
+      "explanationVi": "Delegate là một người (đại biểu); delegation là cả đoàn đại biểu hoặc hành động giao việc."
+    },
+    {
+      "incorrect": "Conference delegates /ˈdel.ɪ.ɡeɪts/",
+      "correct": "Conference delegates /ˈdel.ɪ.ɡəts/",
+      "explanationVi": "Danh từ đọc âm cuối là /ɡət/, động từ mới đọc /ɡeɪt/ — giống cặp estimate, separate."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "delegation",
+      "explanationVi": "Delegation có hai nghĩa: (1) việc giao/ủy thác công việc, (2) một phái đoàn gồm nhiều đại biểu. Delegate (danh từ) chỉ một người.",
+      "example": "A trade delegation from Japan visited the factory."
+    },
+    {
+      "word": "assign",
+      "explanationVi": "Assign = phân công nói chung (giao ticket, giao bài tập). Delegate = trao một phần việc/quyền vốn thuộc về mình cho người khác.",
+      "example": "The ticket was automatically assigned to the on-call engineer."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "The verb is neutral and very common in management and HR language (delegation skills). The noun is more formal and appears in conference, political and diplomatic contexts.",
+  "ukUsNote": "Same spelling in both varieties. British English often calls all conference participants delegates; American English more often says attendees or participants.",
+  "mnemonic": "Động từ kết thúc bằng âm giống \"gate\" (cánh cổng): giao việc qua cánh cổng sang người khác. Danh từ đọc nhẹ /ɡət/: người được cử đi dự họp thay cả nhóm.",
+  "usageNotes": [
+    "Động từ /ˈdel.ɪ.ɡeɪt/, danh từ /ˈdel.ɪ.ɡət/ (Mỹ: /ˈdel.ə.ɡət/) — chú ý khi nói.",
+    "Delegation skills (kỹ năng giao việc) là tiêu chí phổ biến trong đánh giá năng lực trưởng nhóm, tech lead."
+  ],
+  "relatedWords": ["delegation", "assign", "empower", "micromanage", "ownership"],
+  "tags": ["management", "leadership", "conference"]
+}

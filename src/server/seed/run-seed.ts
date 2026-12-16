@@ -1,0 +1,114 @@
+import type { Prisma, PrismaClient } from "@/generated/prisma/client";
+import { ACHIEVEMENTS } from "@/lib/gamification";
+import { DEFAULT_PROFILE } from "@/lib/settings-schema";
+import { CONTENT_SECTIONS, ROADMAP_CATEGORIES, ROADMAP_CATEGORY_DEFAULTS } from "@/lib/vocabulary/constants";
+import { normalizedKey } from "@/lib/vocabulary/schema";
+import type { ProvenanceMap } from "@/lib/vocabulary/sections";
+import { saveVocabularyTx } from "@/server/vocabulary/repository";
+import { loadLinguisticReview, loadSeedEntries, type SeedEntryResult } from "./load-seed";
+
+export interface SeedSummary {
+  created: number;
+  updated: number;
+  unchanged: number;
+  skippedEdited: number;
+  invalid: { file: string; reason: string }[];
+}
+
+function seedProvenance(): ProvenanceMap {
+  const updatedAt = new Date().toISOString();
+  return Object.fromEntries(CONTENT_SECTIONS.map((s) => [s, { source: "SEED", manual: false, updatedAt }])) as ProvenanceMap;
+}
+
+/** Reference data: roadmap categories, achievements, default profile. Safe to run repeatedly. */
+export async function seedReferenceData(db: PrismaClient) {
+  for (const key of ROADMAP_CATEGORIES) {
+    const def = ROADMAP_CATEGORY_DEFAULTS[key];
+    await db.roadmapCategory.upsert({
+      where: { key },
+      create: { key, name: def.name, description: def.description, target: def.target, sortOrder: def.order, priority: 3 },
+      update: { name: def.name, description: def.description },
+    });
+  }
+  for (const a of ACHIEVEMENTS) {
+    await db.achievement.upsert({
+      where: { key: a.key },
+      create: a,
+      update: { name: a.name, description: a.description, icon: a.icon, sortOrder: a.sortOrder },
+    });
+  }
+  await db.userProfile.upsert({ where: { id: 1 }, create: { id: 1, ...DEFAULT_PROFILE }, update: {} });
+}
+
+/**
+ * Idempotent vocabulary seed.
+ * - New entries are created as SEED content.
+ * - Existing seed entries are refreshed only if the learner has not edited them.
+ * - Entries edited by the learner (manual provenance) or not from the seed are never touched.
+ */
+export async function seedVocabulary(db: PrismaClient, entries: SeedEntryResult[] = loadSeedEntries()): Promise<SeedSummary> {
+  const review = loadLinguisticReview();
+  const summary: SeedSummary = { created: 0, updated: 0, unchanged: 0, skippedEdited: 0, invalid: [] };
+
+  for (const entry of entries) {
+    if (!entry.doc || !entry.completeness?.ready) {
+      summary.invalid.push({
+        file: entry.file,
+        reason: entry.structuralErrors[0] ?? entry.completeness?.errors[0]?.message ?? "invalid",
+      });
+      continue;
+    }
+    const doc = entry.doc;
+    const key = normalizedKey(doc.headword);
+    const verification = review[key]?.status ?? "UNREVIEWED";
+    const existing = await db.vocabulary.findUnique({
+      where: { normalizedKey: key },
+      select: { id: true, contentSource: true, fieldProvenance: true, updatedAt: true },
+    });
+
+    if (existing) {
+      const prov = (existing.fieldProvenance ?? {}) as ProvenanceMap;
+      const edited = Object.values(prov).some((p) => p?.manual);
+      if (existing.contentSource !== "SEED" || edited) {
+        summary.skippedEdited++;
+        continue;
+      }
+    }
+
+    await db.$transaction(
+      async (tx) => {
+        if (existing) {
+          const { rowToDocument, documentInclude } = await import("@/server/vocabulary/mapper");
+          const row = await tx.vocabulary.findUnique({ where: { id: existing.id }, include: documentInclude });
+          const current = row ? rowToDocument(row) : null;
+          const strip = (d: unknown) => JSON.stringify(d, (k, v) => (k === "id" ? undefined : v));
+          if (current && strip(current) === strip(doc)) {
+            summary.unchanged++;
+            await tx.vocabulary.update({ where: { id: existing.id }, data: { verification } });
+            return;
+          }
+          // Keep sense ids (and therefore flashcards) aligned by position.
+          const withIds = { ...doc, senses: doc.senses.map((s, i) => ({ ...s, id: current?.senses[i]?.id })) };
+          await saveVocabularyTx(tx as Prisma.TransactionClient, {
+            id: existing.id,
+            doc: withIds,
+            source: "SEED",
+            provenance: seedProvenance(),
+            verification,
+          });
+          summary.updated++;
+        } else {
+          await saveVocabularyTx(tx as Prisma.TransactionClient, {
+            doc,
+            source: "SEED",
+            provenance: seedProvenance(),
+            verification,
+          });
+          summary.created++;
+        }
+      },
+      { timeout: 60_000 },
+    );
+  }
+  return summary;
+}

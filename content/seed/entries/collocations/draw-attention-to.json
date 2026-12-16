@@ -1,0 +1,212 @@
+{
+  "headword": "draw attention to",
+  "lemma": "draw attention to",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication & meetings",
+  "subtopic": "Highlighting issues",
+  "priority": 4,
+  "pronunciation": { "uk": "/ˌdrɔː əˈtenʃn̩ tə/", "us": "/ˌdrɑː əˈtenʃən tə/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "draws attention to",
+          "pastSimple": "drew attention to",
+          "pastParticiple": "drawn attention to",
+          "presentParticiple": "drawing attention to",
+          "irregular": true
+        },
+        "prepositions": ["to"],
+        "notesVi": "Cấu trúc: draw (somebody's / public / the team's) attention to + danh từ. Có thể chèn tính từ sở hữu hoặc từ chỉ lượng: draw your attention to, draw more attention to. Phản thân: draw attention to yourself (gây chú ý về bản thân). Bị động đổi chủ ngữ thành attention: Attention was drawn to the problem. Draw bất quy tắc: draw – drew – drawn."
+      },
+      "meaningVi": "Thu hút sự chú ý vào, làm cho mọi người để ý đến (một vấn đề, sự việc).",
+      "definitionEn": "To make people notice something or think about it, often a problem or an important fact.",
+      "senseNoteVi": "Thường mang tính chủ động: ai đó muốn người khác chú ý đến một vấn đề (an issue, a risk, a cause). Chủ ngữ cũng có thể là sự kiện hoặc tài liệu (The report draws attention to…). \"I'd like to draw your attention to…\" là câu mở đầu trang trọng trong email, thuyết trình.",
+      "synonyms": [
+        {
+          "word": "highlight",
+          "meaningVi": "làm nổi bật, nêu bật",
+          "partOfSpeech": "VERB",
+          "note": "Very close; common in reports and presentations. It takes a direct object (highlight a problem) and stresses importance.",
+          "example": "The survey highlights a shortage of nurses in rural areas."
+        },
+        {
+          "word": "point out",
+          "meaningVi": "chỉ ra",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "More conversational; usually one person telling others a specific fact (point out that…). Draw attention to can also describe events or campaigns making the public notice something.",
+          "example": "My colleague pointed out that the meeting room was double-booked."
+        },
+        {
+          "word": "flag",
+          "meaningVi": "báo, đánh dấu (vấn đề cần chú ý)",
+          "partOfSpeech": "VERB",
+          "note": "Informal workplace English, especially for a possible problem that needs checking (flag a risk, flag an issue). Not used for public campaigns.",
+          "example": "QA flagged two issues with the login page this morning."
+        },
+        {
+          "word": "underline",
+          "meaningVi": "nhấn mạnh",
+          "partOfSpeech": "VERB",
+          "note": "Formal; means showing clearly that something is important or true, often used with evidence or events (also \"underscore\" in American English).",
+          "example": "The floods underline the need for better drainage in the city."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "draw public attention to",
+          "meaningVi": "thu hút sự chú ý của công chúng vào",
+          "example": "The documentary drew public attention to plastic pollution in Ha Long Bay.",
+          "exampleVi": "Bộ phim tài liệu đã thu hút sự chú ý của công chúng vào tình trạng ô nhiễm nhựa ở vịnh Hạ Long.",
+          "highlights": ["drew public attention to"]
+        },
+        {
+          "phrase": "draw attention to yourself",
+          "meaningVi": "gây chú ý về bản thân",
+          "example": "Shy students often try not to draw attention to themselves in class.",
+          "exampleVi": "Học sinh nhút nhát thường cố gắng không gây chú ý trong lớp.",
+          "highlights": ["draw attention to themselves"]
+        },
+        {
+          "phrase": "draw somebody's attention to",
+          "meaningVi": "lưu ý ai về điều gì",
+          "example": "Thank you for drawing my attention to the mistake on the bill.",
+          "exampleVi": "Cảm ơn anh đã lưu ý tôi về lỗi trên hoá đơn.",
+          "highlights": ["drawing my attention to"]
+        },
+        {
+          "phrase": "draw attention away from",
+          "meaningVi": "lái sự chú ý khỏi",
+          "example": "The minister's jokes seemed designed to draw attention away from the scandal.",
+          "exampleVi": "Những câu đùa của vị bộ trưởng dường như nhằm lái sự chú ý khỏi vụ bê bối.",
+          "highlights": ["draw attention away from"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to stakeholders",
+          "en": "I'd like to draw your attention to the second risk in the report: our payment provider's contract ends in June.",
+          "vi": "Tôi xin lưu ý anh chị về rủi ro thứ hai trong báo cáo: hợp đồng với nhà cung cấp dịch vụ thanh toán sẽ hết hạn vào tháng Sáu.",
+          "highlights": ["draw your attention to"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I left a comment to draw attention to the edge case where a user has no time zone set.",
+          "vi": "Mình để lại một comment để mọi người chú ý đến trường hợp biên khi người dùng chưa cài đặt múi giờ.",
+          "highlights": ["draw attention to"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem",
+          "en": "The outage drew attention to how little monitoring we had on the nightly batch jobs.",
+          "vi": "Sự cố lần này khiến mọi người nhận ra hệ thống giám sát cho các batch job chạy đêm còn quá sơ sài.",
+          "highlights": ["drew attention to"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a person who helps the environment",
+          "en": "A local photographer drew attention to the rubbish on our beaches by posting before-and-after photos online.",
+          "vi": "Một nhiếp ảnh gia địa phương đã khiến mọi người chú ý đến rác thải trên các bãi biển bằng cách đăng ảnh trước và sau khi dọn lên mạng.",
+          "highlights": ["drew attention to"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Celebrities and social responsibility",
+          "en": "Celebrities can use their fame to draw attention to important causes such as climate change and child poverty.",
+          "vi": "Người nổi tiếng có thể tận dụng danh tiếng để thu hút sự chú ý vào những vấn đề quan trọng như biến đổi khí hậu và tình trạng trẻ em nghèo.",
+          "highlights": ["draw attention to"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Cycling safety",
+          "en": "The flashing light on my helmet is meant to draw drivers' attention to me at night.",
+          "vi": "Đèn nhấp nháy trên mũ bảo hiểm giúp tài xế chú ý đến tôi vào ban đêm.",
+          "highlights": ["draw drivers' attention to"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "divert attention from",
+          "meaningVi": "đánh lạc hướng sự chú ý khỏi",
+          "note": "To make people stop noticing something, often on purpose."
+        },
+        {
+          "word": "play down",
+          "meaningVi": "giảm nhẹ, xem nhẹ",
+          "note": "To make something seem less important than it really is."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "attention", "partOfSpeech": "NOUN", "meaningVi": "sự chú ý" },
+    { "word": "attentive", "partOfSpeech": "ADJECTIVE", "meaningVi": "chú ý, chu đáo" },
+    { "word": "attentively", "partOfSpeech": "ADVERB", "meaningVi": "một cách chăm chú" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "draw attention to + noun",
+      "example": "The campaign draws attention to the dangers of drink-driving.",
+      "exampleVi": "Chiến dịch này thu hút sự chú ý vào sự nguy hiểm của việc lái xe khi say rượu."
+    },
+    {
+      "pattern": "draw somebody's attention to + noun (formal)",
+      "example": "May I draw your attention to section 4 of the contract?",
+      "exampleVi": "Xin cho phép tôi lưu ý quý vị về mục 4 của hợp đồng."
+    },
+    {
+      "pattern": "Attention + was/has been drawn to + noun (passive)",
+      "example": "Attention has been drawn to the lack of green space in new housing estates.",
+      "exampleVi": "Dư luận đã chú ý đến việc thiếu không gian xanh ở các khu nhà ở mới."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I want to pay your attention to this issue.",
+      "correct": "I want to draw your attention to this issue.",
+      "explanationVi": "Pay attention to = (bản thân) chú ý đến. Muốn làm NGƯỜI KHÁC chú ý thì dùng draw somebody's attention to."
+    },
+    {
+      "incorrect": "The report draws attention on the budget gap.",
+      "correct": "The report draws attention to the budget gap.",
+      "explanationVi": "Giới từ đi kèm là \"to\", không phải on hay at."
+    },
+    {
+      "incorrect": "The problem was drawn attention to by the media.",
+      "correct": "Attention was drawn to the problem by the media. / The media drew attention to the problem.",
+      "explanationVi": "Khi chuyển bị động, chủ ngữ là \"attention\", không phải danh từ đứng sau \"to\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "pay attention to",
+      "explanationVi": "Pay attention to = chính mình chú ý, tập trung vào. Draw attention to = khiến người khác chú ý.",
+      "example": "Please pay attention to the safety instructions."
+    },
+    {
+      "word": "attract attention",
+      "explanationVi": "Attract attention = gây chú ý, được để ý (thường không cần \"to\", có thể vô tình). Draw attention to = chủ động hướng sự chú ý vào một điều cụ thể.",
+      "example": "His bright orange car attracts attention wherever he parks it."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to slightly formal. \"I'd like to draw your attention to…\" is formal and suits emails, presentations and reports; in casual speech people say \"point out\" or \"mention\".",
+  "ukUsNote": "Used in the same way in British and American English.",
+  "mnemonic": "draw = kéo: \"kéo\" (draw) sự chú ý (attention) của mọi người về phía (to) một vấn đề.",
+  "usageNotes": [
+    "Cụm này rất hợp với IELTS Writing khi nói về truyền thông, người nổi tiếng, các chiến dịch xã hội.",
+    "Draw attention to yourself thường mang nghĩa tiêu cực nhẹ: cố tình gây chú ý."
+  ],
+  "relatedWords": ["highlight", "point out", "flag", "raise awareness", "spotlight", "pay attention to"],
+  "tags": ["phrase", "communication", "formal-email", "ielts-writing"]
+}

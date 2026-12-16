@@ -1,0 +1,461 @@
+{
+  "headword": "maintain",
+  "lemma": "maintain",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code quality & operations",
+  "subtopic": "Maintenance & keeping standards",
+  "priority": 5,
+  "pronunciation": { "uk": "/meɪnˈteɪn/", "us": "/meɪnˈteɪn/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "maintains",
+          "pastSimple": "maintained",
+          "pastParticiple": "maintained",
+          "presentParticiple": "maintaining",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Ngoại động từ, đi trực tiếp với tân ngữ (maintain a codebase). Hay dùng bị động và tính từ ghép: well-maintained (được bảo trì tốt), poorly maintained, unmaintained. Mẫu \"hard/easy to maintain\" rất phổ biến khi review code."
+      },
+      "meaningVi": "Bảo trì, chăm lo để (hệ thống, codebase, máy móc, nhà cửa) luôn hoạt động tốt; chịu trách nhiệm sửa lỗi và cập nhật.",
+      "definitionEn": "To keep a system, machine, building or piece of software in good working condition by checking, fixing and updating it regularly.",
+      "senseNoteVi": "Trong phần mềm, \"maintain\" không chỉ là sửa lỗi mà còn là cập nhật dependency, cải thiện code, trả lời issue. \"Who maintains this service?\" = ai chịu trách nhiệm service này. Một thư viện \"unmaintained\" là thư viện không còn ai chăm lo — rủi ro khi dùng.",
+      "synonyms": [
+        {
+          "word": "look after",
+          "meaningVi": "chăm sóc, trông nom",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and general (people, pets, houses, equipment). Less technical; you would rarely say \"look after a codebase\" in a formal document.",
+          "example": "My uncle looks after the building's water pumps and generators."
+        },
+        {
+          "word": "service",
+          "meaningVi": "bảo dưỡng (định kỳ)",
+          "partOfSpeech": "VERB",
+          "note": "Used for vehicles and machines that receive a regular check by a mechanic. Not used for software or buildings.",
+          "example": "I get my motorbike serviced every three months."
+        },
+        {
+          "word": "take care of",
+          "meaningVi": "lo liệu, chăm sóc",
+          "partOfSpeech": "PHRASE",
+          "note": "Very general and conversational; can also mean \"deal with a task once\" (I'll take care of it), which maintain does not mean.",
+          "example": "The landlord takes care of any repairs inside the flat."
+        },
+        {
+          "word": "keep up",
+          "meaningVi": "giữ gìn (nhà cửa, vườn) trong tình trạng tốt",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "In this meaning it is used mainly for houses, gardens and property and sounds informal. More often keep up means \"continue at the same level\" (see the second sense).",
+          "example": "The house is lovely, but it costs a fortune to keep up."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "maintain a codebase",
+          "meaningVi": "bảo trì một codebase",
+          "example": "Our team of four maintains a codebase that is almost ten years old.",
+          "exampleVi": "Nhóm bốn người chúng tôi bảo trì một codebase đã gần mười năm tuổi.",
+          "highlights": ["maintains a codebase"]
+        },
+        {
+          "phrase": "hard/easy to maintain",
+          "meaningVi": "khó/dễ bảo trì",
+          "example": "Deeply nested callbacks make the code hard to maintain.",
+          "exampleVi": "Các callback lồng nhau nhiều tầng khiến code khó bảo trì.",
+          "highlights": ["hard to maintain"]
+        },
+        {
+          "phrase": "well-maintained",
+          "meaningVi": "được bảo trì/chăm sóc tốt",
+          "example": "Pick a well-maintained library with recent releases and active contributors.",
+          "exampleVi": "Hãy chọn một thư viện được bảo trì tốt, có bản phát hành gần đây và người đóng góp tích cực.",
+          "highlights": ["well-maintained"]
+        },
+        {
+          "phrase": "maintain legacy code",
+          "meaningVi": "bảo trì code cũ (legacy)",
+          "example": "Nobody enjoys maintaining legacy code without tests, but someone has to do it.",
+          "exampleVi": "Chẳng ai thích bảo trì code legacy không có test, nhưng vẫn phải có người làm.",
+          "highlights": ["maintaining legacy code"]
+        },
+        {
+          "phrase": "maintain roads/buildings",
+          "meaningVi": "bảo trì đường sá/công trình",
+          "example": "The city spends millions every year to maintain roads damaged by flooding.",
+          "exampleVi": "Thành phố chi hàng triệu mỗi năm để bảo trì những con đường bị hư hại do ngập lụt.",
+          "highlights": ["maintain roads"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This is clever, but who will maintain it after you move to another team? Could we make it a bit simpler?",
+          "vi": "Cách này hay đấy, nhưng ai sẽ bảo trì nó khi bạn chuyển sang nhóm khác? Mình làm đơn giản hơn một chút được không?",
+          "highlights": ["maintain"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "We have three microservices that do almost the same thing, and maintaining all of them is eating up our sprint capacity.",
+          "vi": "Chúng ta có ba microservice làm gần như cùng một việc, và việc bảo trì cả ba đang ngốn hết năng lực của sprint.",
+          "highlights": ["maintaining"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Choosing a dependency",
+          "en": "That package hasn't been maintained since 2022, so I'd rather not add it as a dependency.",
+          "vi": "Package đó không còn được bảo trì từ năm 2022, nên tôi không muốn thêm nó làm dependency.",
+          "highlights": ["maintained"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Vehicles",
+          "en": "Keeping an old motorbike properly maintained in a coastal city like Da Nang costs more than you'd expect.",
+          "vi": "Giữ một chiếc xe máy cũ được bảo dưỡng tử tế ở thành phố ven biển như Đà Nẵng tốn kém hơn bạn nghĩ.",
+          "highlights": ["maintained"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "neglect",
+          "meaningVi": "bỏ bê, sao nhãng",
+          "note": "To fail to give something the care or attention it needs."
+        },
+        {
+          "word": "abandon",
+          "meaningVi": "bỏ rơi, ngừng chăm lo",
+          "note": "For software projects: to stop working on or supporting them completely."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "maintains",
+          "pastSimple": "maintained",
+          "pastParticiple": "maintained",
+          "presentParticiple": "maintaining",
+          "irregular": false
+        },
+        "prepositions": ["between", "with"],
+        "notesVi": "Hay gặp: maintain a balance between A and B; maintain contact/relationships with someone. Chủ ngữ là người/tổ chức chủ động giữ mức độ; nếu muốn nói \"cái gì vẫn ổn định\" (không có tân ngữ) thì dùng remain, không dùng maintain."
+      },
+      "meaningVi": "Duy trì, giữ (một mức độ, tiêu chuẩn, mối quan hệ hoặc trạng thái) không để suy giảm hay gián đoạn.",
+      "definitionEn": "To make something continue at the same level, standard or state, without letting it drop or stop.",
+      "senseNoteVi": "Dùng với tiêu chuẩn, chất lượng, tốc độ, sự cân bằng, liên lạc, mối quan hệ, cân nặng, trật tự. Hàm ý cần nỗ lực liên tục để giữ được mức hiện có.",
+      "synonyms": [
+        {
+          "word": "keep up",
+          "meaningVi": "giữ vững, duy trì",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and common in speech (keep up the good work, keep up the pace). Maintain sounds more formal and fits reports and essays better.",
+          "example": "Keep up the good work; the release notes were really clear."
+        },
+        {
+          "word": "preserve",
+          "meaningVi": "bảo tồn, giữ gìn",
+          "partOfSpeech": "VERB",
+          "note": "Emphasises protecting something valuable from damage or change (traditions, nature, data). Maintain focuses on keeping a level, not on protecting from loss.",
+          "example": "The old town has preserved its traditional wooden houses."
+        },
+        {
+          "word": "sustain",
+          "meaningVi": "duy trì (lâu dài)",
+          "partOfSpeech": "VERB",
+          "note": "Stresses keeping something going over a long time, often with difficulty (sustain growth, sustain an effort). Slightly more formal than maintain.",
+          "example": "No team can sustain sixty-hour weeks for long."
+        },
+        {
+          "word": "retain",
+          "meaningVi": "giữ lại",
+          "partOfSpeech": "VERB",
+          "note": "Means continuing to have or keep something instead of losing it (retain staff, retain customers). It is about possession rather than level.",
+          "example": "The company is struggling to retain senior engineers."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "maintain a balance between",
+          "meaningVi": "duy trì sự cân bằng giữa",
+          "example": "As a lead, you have to maintain a balance between shipping features and paying down tech debt.",
+          "exampleVi": "Là trưởng nhóm, bạn phải giữ cân bằng giữa việc ra mắt tính năng và trả nợ kỹ thuật.",
+          "highlights": ["maintain a balance between"]
+        },
+        {
+          "phrase": "maintain high standards",
+          "meaningVi": "duy trì tiêu chuẩn cao",
+          "example": "The restaurant has maintained high standards even after opening three new branches.",
+          "exampleVi": "Nhà hàng vẫn giữ được tiêu chuẩn cao ngay cả sau khi mở thêm ba chi nhánh.",
+          "highlights": ["maintained high standards"]
+        },
+        {
+          "phrase": "maintain contact with",
+          "meaningVi": "giữ liên lạc với",
+          "example": "I still maintain contact with a few classmates from university.",
+          "exampleVi": "Tôi vẫn giữ liên lạc với vài người bạn học đại học.",
+          "highlights": ["maintain contact with"]
+        },
+        {
+          "phrase": "maintain a healthy weight",
+          "meaningVi": "duy trì cân nặng hợp lý",
+          "example": "Walking after dinner helps me maintain a healthy weight.",
+          "exampleVi": "Đi bộ sau bữa tối giúp tôi duy trì cân nặng hợp lý.",
+          "highlights": ["maintain a healthy weight"]
+        },
+        {
+          "phrase": "maintain momentum",
+          "meaningVi": "duy trì đà (tiến triển)",
+          "example": "Short weekly demos help us maintain momentum on long projects.",
+          "exampleVi": "Những buổi demo ngắn hằng tuần giúp chúng tôi giữ được đà tiến triển trong các dự án dài.",
+          "highlights": ["maintain momentum"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "One-on-one with a manager",
+          "en": "I'd like to maintain the pace we had last quarter without burning anyone out.",
+          "vi": "Tôi muốn duy trì tốc độ như quý trước mà không làm ai bị kiệt sức.",
+          "highlights": ["maintain"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "CI pipeline policy",
+          "en": "We have to maintain at least 80% test coverage, otherwise the pipeline blocks the merge.",
+          "vi": "Chúng ta phải duy trì độ bao phủ test tối thiểu 80%, nếu không pipeline sẽ chặn việc merge.",
+          "highlights": ["maintain"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a client",
+          "en": "We remain committed to maintaining a high level of service throughout the migration.",
+          "vi": "Chúng tôi cam kết duy trì chất lượng dịch vụ cao trong suốt quá trình chuyển đổi hệ thống.",
+          "highlights": ["maintaining"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Free time",
+          "en": "I go swimming twice a week, mostly to maintain some kind of balance between work and the rest of my life.",
+          "vi": "Tôi đi bơi hai lần một tuần, chủ yếu để giữ một chút cân bằng giữa công việc và phần còn lại của cuộc sống.",
+          "highlights": ["maintain"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Globalisation and culture",
+          "en": "Countries that open up to global trade must find ways to maintain their cultural identity.",
+          "vi": "Những quốc gia mở cửa với thương mại toàn cầu phải tìm cách giữ gìn bản sắc văn hóa của mình.",
+          "highlights": ["maintain"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "lose",
+          "meaningVi": "đánh mất",
+          "note": "To stop having something such as a level, balance, contact or momentum."
+        },
+        {
+          "word": "let slip",
+          "meaningVi": "để tuột, để giảm sút",
+          "note": "Informal: to allow standards or quality to become lower through lack of care."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "maintains",
+          "pastSimple": "maintained",
+          "pastParticiple": "maintained",
+          "presentParticiple": "maintaining",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Cấu trúc chính: maintain + that-clause (Some people maintain that...). Cũng gặp \"maintain one's innocence\" (một mực khẳng định mình vô tội). Thường dùng thì hiện tại đơn hoặc hiện tại hoàn thành (have always maintained)."
+      },
+      "meaningVi": "Khẳng định, một mực cho rằng (điều gì là đúng), đặc biệt khi người khác nghi ngờ hoặc không đồng ý.",
+      "definitionEn": "To keep saying firmly that something is true, especially when other people disagree or doubt it.",
+      "senseNoteVi": "Nghĩa trang trọng, rất hữu ích cho IELTS Writing khi giới thiệu quan điểm: \"Some people maintain that...\". Hàm ý người nói giữ vững ý kiến của mình bất chấp phản bác.",
+      "synonyms": [
+        {
+          "word": "insist",
+          "meaningVi": "khăng khăng, nhất quyết",
+          "partOfSpeech": "VERB",
+          "note": "Stronger and more emotional; suggests refusing to accept disagreement. Insist can also mean demanding that something happens (insist on a review), which maintain does not.",
+          "example": "He insisted that he had pushed the fix before the deadline."
+        },
+        {
+          "word": "claim",
+          "meaningVi": "tuyên bố, cho rằng",
+          "partOfSpeech": "VERB",
+          "note": "Neutral, but often suggests the speaker may not be right. Maintain adds the idea of holding the view firmly over time.",
+          "example": "The ad claims the app can double your productivity."
+        },
+        {
+          "word": "argue",
+          "meaningVi": "lập luận, cho rằng",
+          "partOfSpeech": "VERB",
+          "note": "Suggests giving reasons to support an opinion; very common in essays. Maintain focuses on persistence rather than on reasoning.",
+          "example": "Some economists argue that a four-day week would raise productivity."
+        },
+        {
+          "word": "contend",
+          "meaningVi": "cho rằng, quả quyết",
+          "partOfSpeech": "VERB",
+          "note": "Formal and academic; usually introduces a position in a debate. Rare in everyday speech.",
+          "example": "Critics contend that the new law will hurt small businesses."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "maintain that + clause",
+          "meaningVi": "khẳng định rằng",
+          "example": "The landlord maintains that the leak was already there when we moved in.",
+          "exampleVi": "Chủ nhà một mực cho rằng chỗ dột đã có sẵn từ khi chúng tôi chuyển đến.",
+          "highlights": ["maintains that"]
+        },
+        {
+          "phrase": "maintain one's innocence",
+          "meaningVi": "một mực khẳng định mình vô tội",
+          "example": "Throughout the trial, the driver maintained his innocence.",
+          "exampleVi": "Suốt phiên tòa, người tài xế một mực khẳng định mình vô tội.",
+          "highlights": ["maintained his innocence"]
+        },
+        {
+          "phrase": "have always maintained",
+          "meaningVi": "luôn luôn khẳng định (từ trước đến nay)",
+          "example": "My grandmother has always maintained that green tea is the secret to a long life.",
+          "exampleVi": "Bà tôi lúc nào cũng khẳng định rằng trà xanh là bí quyết sống lâu.",
+          "highlights": ["has always maintained"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Dispute with a vendor",
+          "en": "The vendor maintains that the outage was caused by our misconfiguration, but their own logs suggest otherwise.",
+          "vi": "Nhà cung cấp một mực cho rằng sự cố là do chúng ta cấu hình sai, nhưng chính log của họ lại cho thấy điều ngược lại.",
+          "highlights": ["maintains"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture retrospective",
+          "en": "Minh has always maintained that we split the monolith too early, and looking back, he may be right.",
+          "vi": "Minh lúc nào cũng khẳng định rằng chúng ta tách monolith quá sớm, và nhìn lại thì có lẽ anh ấy đúng.",
+          "highlights": ["maintained"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – university fees",
+          "en": "Some people maintain that university education should be free for everyone, while others believe students ought to contribute to the cost.",
+          "vi": "Một số người cho rằng giáo dục đại học nên miễn phí cho tất cả mọi người, trong khi những người khác tin rằng sinh viên nên đóng góp một phần chi phí.",
+          "highlights": ["maintain"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "deny",
+          "meaningVi": "phủ nhận",
+          "note": "To say that something is not true."
+        },
+        {
+          "word": "concede",
+          "meaningVi": "thừa nhận (sau khi phản đối)",
+          "note": "To admit, often unwillingly, that something you argued against is true."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "maintain", "partOfSpeech": "VERB", "meaningVi": "bảo trì; duy trì; khẳng định" },
+    { "word": "maintenance", "partOfSpeech": "NOUN", "meaningVi": "sự bảo trì, bảo dưỡng" },
+    { "word": "maintainer", "partOfSpeech": "NOUN", "meaningVi": "người bảo trì (dự án, thư viện mã nguồn mở)" },
+    { "word": "maintainable", "partOfSpeech": "ADJECTIVE", "meaningVi": "dễ bảo trì" },
+    { "word": "maintainability", "partOfSpeech": "NOUN", "meaningVi": "khả năng bảo trì" },
+    { "word": "well-maintained", "partOfSpeech": "ADJECTIVE", "meaningVi": "được bảo trì tốt" },
+    { "word": "unmaintained", "partOfSpeech": "ADJECTIVE", "meaningVi": "không còn được bảo trì" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "maintain + noun (a system / a standard / a relationship)",
+      "example": "Two engineers maintain the whole billing platform.",
+      "exampleVi": "Hai kỹ sư bảo trì toàn bộ nền tảng thanh toán."
+    },
+    {
+      "pattern": "be + hard/easy/expensive + to maintain",
+      "example": "Custom scripts are cheap to write but expensive to maintain.",
+      "exampleVi": "Script tự viết thì rẻ lúc viết nhưng tốn kém khi bảo trì."
+    },
+    {
+      "pattern": "maintain a balance between A and B",
+      "example": "It's hard to maintain a balance between speed and quality near a deadline.",
+      "exampleVi": "Gần hạn chót thì rất khó giữ cân bằng giữa tốc độ và chất lượng."
+    },
+    {
+      "pattern": "maintain that + clause",
+      "example": "She maintains that pair programming saves time in the long run.",
+      "exampleVi": "Cô ấy khẳng định rằng lập trình theo cặp tiết kiệm thời gian về lâu dài."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Prices have maintained stable this year.",
+      "correct": "Prices have remained stable this year.",
+      "explanationVi": "Muốn nói \"vẫn ổn định\" (không có tân ngữ) thì dùng remain. Maintain cần tân ngữ: \"The company has maintained stable prices.\" Người Việt hay dịch \"duy trì ổn định\" thành maintain stable."
+    },
+    {
+      "incorrect": "The server needs maintainance tonight.",
+      "correct": "The server needs maintenance tonight.",
+      "explanationVi": "Danh từ viết là maintenance (-ten-), không phải \"maintainance\". Đây là lỗi chính tả rất phổ biến, kể cả với người bản xứ."
+    },
+    {
+      "incorrect": "I maintain to exercise every morning.",
+      "correct": "I keep exercising every morning. / I maintain a habit of exercising every morning.",
+      "explanationVi": "Maintain không đi với to-infinitive hay V-ing để chỉ việc tiếp tục làm gì. Dùng keep + V-ing hoặc maintain + danh từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "remain",
+      "explanationVi": "Remain = vẫn ở trạng thái nào đó (nội động từ, không có tân ngữ). Maintain = chủ động giữ cái gì đó ở trạng thái đó (ngoại động từ).",
+      "example": "Latency remained low because we maintained a warm cache."
+    },
+    {
+      "word": "retain",
+      "explanationVi": "Retain = giữ lại, không để mất (nhân viên, khách hàng, dữ liệu). Maintain = giữ ở mức độ/tình trạng tốt.",
+      "example": "We retain logs for 30 days and maintain the dashboards that read them."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Senses 1 and 2 are neutral and used everywhere from Slack to formal reports. Sense 3 (maintain that...) is formal and typical of essays, news and legal language; in conversation people say \"keep saying\" or \"insist\".",
+  "ukUsNote": "Same spelling and meanings in British and American English. Both varieties spell the noun \"maintenance\".",
+  "mnemonic": "Tiếng Pháp \"main\" = bàn tay, \"-tain\" = giữ (như contain, retain). Maintain = giữ chặt trong tay: giữ cho hệ thống chạy tốt, giữ mức độ không tụt, và giữ chặt quan điểm của mình.",
+  "usageNotes": [
+    "\"Maintenance window\" = khung giờ bảo trì định trước, khi hệ thống có thể tạm ngừng hoạt động.",
+    "Trong mã nguồn mở, \"maintainer\" là người có quyền review và merge PR, chịu trách nhiệm cho dự án.",
+    "\"Maintainability\" là một tiêu chí chất lượng phần mềm: code dễ đọc, dễ sửa, dễ mở rộng."
+  ],
+  "relatedWords": ["maintenance window", "tech debt", "legacy code", "sustain", "keep up", "upkeep"],
+  "tags": ["code-quality", "operations", "academic-writing"]
+}

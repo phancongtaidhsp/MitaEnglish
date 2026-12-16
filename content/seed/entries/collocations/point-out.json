@@ -1,0 +1,309 @@
+{
+  "headword": "point out",
+  "lemma": "point out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication & meetings",
+  "subtopic": "Drawing attention to facts",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌpɔɪnt ˈaʊt/", "us": "/ˌpɔɪnt ˈaʊt/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "points out",
+          "pastSimple": "pointed out",
+          "pastParticiple": "pointed out",
+          "presentParticiple": "pointing out",
+          "irregular": false
+        },
+        "prepositions": ["to"],
+        "notesVi": "Tách được với danh từ ngắn hoặc đại từ: point it out / point the mistake out. Với mệnh đề \"that\" thì KHÔNG tách: point out that… Người nghe đi với \"to\": point something out to somebody / point out to somebody that… (không nói point out me). Cụm \"As X pointed out, …\" rất hay dùng để dẫn lời người khác."
+      },
+      "meaningVi": "Chỉ ra, nêu ra (một sự thật, lỗi sai, vấn đề) để người khác chú ý.",
+      "definitionEn": "To tell someone a fact or mention a problem, often because they have not noticed it or have forgotten it.",
+      "senseNoteVi": "Dùng khi muốn làm người khác để ý đến một điều quan trọng: lỗi trong code, rủi ro, mâu thuẫn trong số liệu. Trong họp, \"I'd just like to point out that…\" là cách lịch sự để nêu một điểm quan trọng (đôi khi là bất đồng). Trong IELTS Writing, dùng để dẫn ý kiến: Critics point out that…",
+      "synonyms": [
+        {
+          "word": "mention",
+          "meaningVi": "nhắc đến, đề cập",
+          "partOfSpeech": "VERB",
+          "note": "More neutral; it does not suggest that the listener had missed something important. Point out implies you are drawing attention to it.",
+          "example": "She mentioned that she grew up near the sea."
+        },
+        {
+          "word": "highlight",
+          "meaningVi": "làm nổi bật, nhấn mạnh",
+          "partOfSpeech": "VERB",
+          "note": "Stresses that something is important; common in reports and presentations. Usually takes a noun object rather than a that-clause.",
+          "example": "The report highlights the need for more affordable housing."
+        },
+        {
+          "word": "note",
+          "meaningVi": "lưu ý, ghi nhận",
+          "partOfSpeech": "VERB",
+          "note": "Formal and common in writing (as noted above, it should be noted that…). Less direct than point out in conversation.",
+          "example": "The author notes that the survey only included city residents."
+        },
+        {
+          "word": "observe",
+          "meaningVi": "nhận xét",
+          "partOfSpeech": "VERB",
+          "note": "Formal; means making a remark based on what you have noticed. Much less common than point out in everyday speech.",
+          "example": "One reviewer observed that the film's ending felt rushed."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "point out a mistake",
+          "meaningVi": "chỉ ra một lỗi sai",
+          "example": "My editor pointed out a mistake in the very first line of my article.",
+          "exampleVi": "Biên tập viên chỉ ra một lỗi sai ngay ở dòng đầu tiên trong bài viết của tôi.",
+          "highlights": ["pointed out a mistake"]
+        },
+        {
+          "phrase": "be quick to point out that",
+          "meaningVi": "nhanh chóng chỉ ra rằng",
+          "example": "Critics were quick to point out that the new stadium would cost twice the original budget.",
+          "exampleVi": "Giới phê bình nhanh chóng chỉ ra rằng sân vận động mới sẽ tốn gấp đôi ngân sách ban đầu.",
+          "highlights": ["quick to point out that"]
+        },
+        {
+          "phrase": "as somebody pointed out",
+          "meaningVi": "như ai đó đã chỉ ra",
+          "example": "As my teacher once pointed out, nobody learns a language without making mistakes.",
+          "exampleVi": "Như thầy giáo tôi từng nói, chẳng ai học ngoại ngữ mà không mắc lỗi.",
+          "highlights": ["As my teacher once pointed out"]
+        },
+        {
+          "phrase": "point out the risks",
+          "meaningVi": "chỉ ra các rủi ro",
+          "example": "The surgeon pointed out the risks of the operation before I signed the consent form.",
+          "exampleVi": "Bác sĩ phẫu thuật đã chỉ ra các rủi ro của ca mổ trước khi tôi ký giấy đồng ý.",
+          "highlights": ["pointed out the risks"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "In her review, Trang pointed out that the new query doesn't use the index at all.",
+          "vi": "Trong lúc review, Trang đã chỉ ra rằng câu query mới hoàn toàn không dùng index.",
+          "highlights": ["pointed out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "If you spot a security risk in the design, please point it out now rather than after we've built it.",
+          "vi": "Nếu bạn thấy rủi ro bảo mật nào trong thiết kế, hãy nêu ra ngay bây giờ thay vì đợi đến khi đã xây xong.",
+          "highlights": ["point", "out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Meeting with a project manager",
+          "en": "I'd just like to point out that we've already missed two deadlines because the requirements kept changing.",
+          "vi": "Tôi chỉ muốn lưu ý rằng chúng ta đã trễ hai deadline vì yêu cầu liên tục thay đổi.",
+          "highlights": ["point out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Friendship",
+          "en": "I think a true friend is someone who points out your faults kindly instead of just telling you what you want to hear.",
+          "vi": "Tôi nghĩ bạn thật sự là người chỉ ra khuyết điểm của bạn một cách tế nhị, chứ không chỉ nói những điều bạn muốn nghe.",
+          "highlights": ["points out"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Tourism and the environment",
+          "en": "Opponents of mass tourism point out that large numbers of visitors can seriously damage fragile ecosystems.",
+          "vi": "Những người phản đối du lịch đại trà chỉ ra rằng lượng du khách lớn có thể gây tổn hại nghiêm trọng cho các hệ sinh thái mong manh.",
+          "highlights": ["point out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Getting ready to go out",
+          "en": "Luckily, my friend pointed out that I was wearing my T-shirt inside out before we left.",
+          "vi": "May mà bạn tôi nhắc là tôi đang mặc trái áo phông trước khi chúng tôi ra khỏi nhà.",
+          "highlights": ["pointed out"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "overlook",
+          "meaningVi": "bỏ sót, không để ý",
+          "note": "To fail to notice or mention something."
+        },
+        {
+          "word": "gloss over",
+          "meaningVi": "lướt qua, cố tình né tránh",
+          "note": "To deal with a problem quickly so that people do not notice it."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "points out",
+          "pastSimple": "pointed out",
+          "pastParticiple": "pointed out",
+          "presentParticiple": "pointing out",
+          "irregular": false
+        },
+        "prepositions": ["to", "on"],
+        "notesVi": "Tách được: point out the building / point the building out / point her out. Người được chỉ cho đi với \"to\": point somebody/something out to somebody. Với bản đồ: point something out on a map."
+      },
+      "meaningVi": "Chỉ cho (ai) thấy (người, vật, địa điểm) ở đâu, thường bằng cách chỉ tay.",
+      "definitionEn": "To show someone where a person or thing is, for example by pointing at it with your finger.",
+      "senseNoteVi": "Nghĩa vật lý, cụ thể hơn nghĩa 1: giúp người khác nhìn thấy hoặc nhận ra một người/vật/địa điểm. Hay gặp khi đi tham quan, dẫn người mới đi một vòng văn phòng, hoặc demo giao diện.",
+      "synonyms": [
+        {
+          "word": "show",
+          "meaningVi": "chỉ cho xem",
+          "partOfSpeech": "VERB",
+          "note": "More general; can mean leading someone there or letting them see it (show someone around). Point out is specifically about indicating where something is.",
+          "example": "Can you show me where the printer is?"
+        },
+        {
+          "word": "indicate",
+          "meaningVi": "chỉ (về phía), ra hiệu",
+          "partOfSpeech": "VERB",
+          "note": "Formal; can be done with a hand movement, a nod or a sign. Rare in casual conversation.",
+          "example": "The receptionist indicated a row of chairs by the window."
+        },
+        {
+          "word": "identify",
+          "meaningVi": "nhận diện, xác định (ai/cái gì)",
+          "partOfSpeech": "VERB",
+          "note": "Means recognising and naming who or what someone or something is, for example a suspect; it does not necessarily involve pointing.",
+          "example": "The witness identified the driver from a photograph."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "point out landmarks",
+          "meaningVi": "chỉ cho xem các địa danh",
+          "example": "From the top of the tower, our guide pointed out the main landmarks of the city.",
+          "exampleVi": "Từ trên đỉnh tháp, hướng dẫn viên chỉ cho chúng tôi những địa danh chính của thành phố.",
+          "highlights": ["pointed out the main landmarks"]
+        },
+        {
+          "phrase": "point something out on a map",
+          "meaningVi": "chỉ (cái gì) trên bản đồ",
+          "example": "Can you point out your hometown on this map? I've never heard of it.",
+          "exampleVi": "Bạn chỉ quê bạn trên bản đồ này được không? Mình chưa nghe tên bao giờ.",
+          "highlights": ["point out your hometown on this map"]
+        },
+        {
+          "phrase": "point somebody out to somebody",
+          "meaningVi": "chỉ cho ai biết ai là ai",
+          "example": "At the wedding, my cousin pointed her old teacher out to me.",
+          "exampleVi": "Ở đám cưới, chị họ chỉ cho tôi biết cô giáo cũ của chị là ai.",
+          "highlights": ["pointed her old teacher out to me"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Office tour on the first day",
+          "en": "On my first morning, the office manager pointed out the fire exits and the quiet rooms.",
+          "vi": "Vào buổi sáng đầu tiên, quản lý văn phòng chỉ cho tôi các lối thoát hiểm và phòng làm việc yên tĩnh.",
+          "highlights": ["pointed out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Product demo",
+          "en": "During the demo, could you point out where the new export button is? Some customers can't find it.",
+          "vi": "Trong buổi demo, bạn có thể chỉ rõ nút export mới nằm ở đâu không? Một số khách hàng không tìm thấy nó.",
+          "highlights": ["point out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a historical place you visited",
+          "en": "Our guide in Hue pointed out the spots where some of the old palaces used to stand before the war.",
+          "vi": "Hướng dẫn viên ở Huế chỉ cho chúng tôi những vị trí trước chiến tranh từng là nơi toạ lạc của một số cung điện xưa.",
+          "highlights": ["pointed out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Taxi ride",
+          "en": "The taxi driver kept pointing out famous seafood restaurants as we drove along the beach.",
+          "vi": "Bác tài taxi liên tục chỉ cho chúng tôi những nhà hàng hải sản nổi tiếng khi xe chạy dọc bờ biển.",
+          "highlights": ["pointing out"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "point", "partOfSpeech": "VERB", "meaningVi": "chỉ, chĩa (về phía)" },
+    { "word": "point", "partOfSpeech": "NOUN", "meaningVi": "ý, luận điểm; điểm; mũi nhọn" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "point out that + clause",
+      "example": "He pointed out that the shop closes early on Sundays.",
+      "exampleVi": "Anh ấy lưu ý rằng cửa hàng đóng cửa sớm vào Chủ nhật."
+    },
+    {
+      "pattern": "point something out to somebody",
+      "example": "Thanks for pointing the typo out to me before I sent the email.",
+      "exampleVi": "Cảm ơn bạn đã chỉ cho mình lỗi đánh máy trước khi mình gửi email."
+    },
+    {
+      "pattern": "point out to somebody that + clause",
+      "example": "I pointed out to the landlord that the contract had no end date.",
+      "exampleVi": "Tôi đã lưu ý với chủ nhà rằng hợp đồng không ghi ngày kết thúc."
+    },
+    {
+      "pattern": "As somebody pointed out, …",
+      "example": "As Linh pointed out yesterday, the old library is no longer maintained.",
+      "exampleVi": "Như Linh đã nói hôm qua, thư viện cũ không còn được bảo trì nữa."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "He pointed out me the mistake.",
+      "correct": "He pointed out the mistake to me. / He pointed the mistake out to me.",
+      "explanationVi": "Point out không nhận tân ngữ người trực tiếp như \"show me\". Người nghe phải đi với \"to\"."
+    },
+    {
+      "incorrect": "She pointed that the API was too slow.",
+      "correct": "She pointed out that the API was too slow.",
+      "explanationVi": "Để nói \"chỉ ra rằng\", phải có \"out\": point out that… \"Point\" một mình không đi với mệnh đề that."
+    },
+    {
+      "incorrect": "If you find a problem, please point out it.",
+      "correct": "If you find a problem, please point it out.",
+      "explanationVi": "Đại từ tân ngữ phải đứng giữa point và out."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "point at / point to",
+      "explanationVi": "Point at/to = chỉ tay về phía ai/cái gì (hành động). Point to còn có nghĩa là \"cho thấy, là dấu hiệu của\". Point out = nói cho người khác biết hoặc chỉ cho họ thấy.",
+      "example": "All the evidence points to a memory leak in the worker process."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; natural in meetings, emails and essays. \"I'd like to point out that…\" is a polite but firm way to raise a concern; in very formal writing, \"note\" or \"observe\" may be used instead.",
+  "ukUsNote": "Used in the same way in British and American English.",
+  "mnemonic": "point (chỉ tay) + out (ra): chỉ tay \"ra\" cho người khác thấy — có thể là một vật (nghĩa 2) hoặc một sự thật, lỗi sai (nghĩa 1).",
+  "usageNotes": [
+    "\"Thanks for pointing that out\" là câu cảm ơn lịch sự khi ai đó chỉ ra lỗi của bạn trong review hay cuộc họp.",
+    "Trong IELTS Writing, \"Some people point out that…\" là cách giới thiệu quan điểm đối lập rất tự nhiên."
+  ],
+  "relatedWords": ["mention", "highlight", "note", "draw attention to", "indicate", "flag"],
+  "tags": ["phrasal-verb", "separable", "multi-sense", "communication"]
+}

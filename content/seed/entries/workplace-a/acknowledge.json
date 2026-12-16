@@ -1,0 +1,427 @@
+{
+  "headword": "acknowledge",
+  "lemma": "acknowledge",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Communication & clarity",
+  "subtopic": "Admitting, confirming and recognising",
+  "priority": 5,
+  "pronunciation": { "uk": "/əkˈnɒl.ɪdʒ/", "us": "/əkˈnɑː.lɪdʒ/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "acknowledges",
+          "pastSimple": "acknowledged",
+          "pastParticiple": "acknowledged",
+          "presentParticiple": "acknowledging",
+          "irregular": false
+        },
+        "prepositions": ["as"],
+        "notesVi": "Ngoại động từ: acknowledge + danh từ (acknowledge the problem), acknowledge + that-clause (acknowledge that we were wrong), hoặc acknowledge + V-ing (acknowledge making a mistake). Bị động rất phổ biến: \"It is widely acknowledged that...\", \"be acknowledged as + danh từ\"."
+      },
+      "meaningVi": "Thừa nhận, công nhận (rằng điều gì đó là đúng hoặc có tồn tại), thường là điều không dễ nói ra.",
+      "definitionEn": "To accept or admit that something is true or exists, often something you would prefer not to admit.",
+      "senseNoteVi": "Dùng khi thừa nhận vấn đề, sai sót, rủi ro, hoặc quan điểm của người khác. Sắc thái trang trọng và khách quan hơn \"admit\"; thường dùng khi đưa phản hồi lịch sự: \"I acknowledge your point, but...\". Trong bài viết học thuật hay gặp \"It is widely acknowledged that...\".",
+      "synonyms": [
+        {
+          "word": "admit",
+          "meaningVi": "thừa nhận (thường là lỗi)",
+          "partOfSpeech": "VERB",
+          "note": "Stronger and more personal; often used when someone confesses a mistake or something embarrassing. Acknowledge sounds more neutral and formal.",
+          "example": "He admitted that he had forgotten to send the invoice."
+        },
+        {
+          "word": "accept",
+          "meaningVi": "chấp nhận (là đúng)",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on agreeing that something is true or reasonable; acknowledge focuses more on openly saying so.",
+          "example": "Most scientists accept that the climate is warming."
+        },
+        {
+          "word": "recognize",
+          "meaningVi": "nhận thức, công nhận",
+          "partOfSpeech": "VERB",
+          "note": "Close in meaning; recognize often stresses becoming aware of something, while acknowledge stresses stating it publicly.",
+          "example": "We recognize that the current process is too slow."
+        },
+        {
+          "word": "concede",
+          "meaningVi": "thừa nhận (một cách miễn cưỡng)",
+          "partOfSpeech": "VERB",
+          "note": "Formal; used when you admit something during an argument or negotiation, usually reluctantly.",
+          "example": "The mayor conceded that the new bus lanes had caused traffic problems."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "acknowledge the problem",
+          "meaningVi": "thừa nhận vấn đề",
+          "example": "The first step is to acknowledge the problem instead of blaming the tools.",
+          "exampleVi": "Bước đầu tiên là thừa nhận vấn đề thay vì đổ lỗi cho công cụ.",
+          "highlights": ["acknowledge the problem"]
+        },
+        {
+          "phrase": "openly acknowledge",
+          "meaningVi": "thẳng thắn thừa nhận",
+          "example": "Our director openly acknowledged that the reorganization had been badly communicated.",
+          "exampleVi": "Giám đốc của chúng tôi thẳng thắn thừa nhận rằng việc tái cơ cấu đã được truyền đạt không tốt.",
+          "highlights": ["openly acknowledged"]
+        },
+        {
+          "phrase": "widely acknowledged",
+          "meaningVi": "được công nhận rộng rãi",
+          "example": "It is widely acknowledged that sleep plays a key role in memory.",
+          "exampleVi": "Mọi người đều công nhận rằng giấc ngủ đóng vai trò then chốt đối với trí nhớ.",
+          "highlights": ["widely acknowledged"]
+        },
+        {
+          "phrase": "acknowledge the risk",
+          "meaningVi": "thừa nhận rủi ro",
+          "example": "The proposal acknowledges the risk of vendor lock-in but argues the benefits are greater.",
+          "exampleVi": "Bản đề xuất thừa nhận rủi ro bị phụ thuộc vào nhà cung cấp nhưng cho rằng lợi ích lớn hơn.",
+          "highlights": ["acknowledges the risk"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident postmortem",
+          "en": "In the postmortem, we acknowledged that we had ignored several warning signs in the logs.",
+          "vi": "Trong buổi postmortem, chúng tôi thừa nhận rằng đã bỏ qua một vài dấu hiệu cảnh báo trong log.",
+          "highlights": ["acknowledged"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Giving feedback in a meeting",
+          "en": "I acknowledge your concern about the cost, but I still think the training is worth it.",
+          "vi": "Tôi ghi nhận lo ngại của anh về chi phí, nhưng tôi vẫn nghĩ khóa đào tạo này đáng đầu tư.",
+          "highlights": ["acknowledge"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "My manager acknowledged that my workload had been unfair this quarter and moved two projects to other people.",
+          "vi": "Quản lý của tôi thừa nhận khối lượng công việc của tôi quý này là không công bằng và đã chuyển hai dự án cho người khác.",
+          "highlights": ["acknowledged"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Tourism and local communities",
+          "en": "While it must be acknowledged that tourism creates jobs, it can also push up housing costs for local residents.",
+          "vi": "Mặc dù phải thừa nhận rằng du lịch tạo ra việc làm, nó cũng có thể đẩy giá nhà ở lên cao đối với cư dân địa phương.",
+          "highlights": ["acknowledged"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you made a mistake",
+          "en": "Honestly, it took me a few days to acknowledge that I'd booked the wrong train, because I kept blaming the website.",
+          "vi": "Thật lòng mà nói, tôi mất vài ngày mới chịu thừa nhận là mình đã đặt nhầm tàu, vì cứ đổ lỗi cho trang web.",
+          "highlights": ["acknowledge"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "deny",
+          "meaningVi": "phủ nhận",
+          "note": "To say that something is not true or did not happen."
+        },
+        {
+          "word": "ignore",
+          "meaningVi": "phớt lờ",
+          "note": "To deliberately pay no attention to something that exists."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "acknowledges",
+          "pastSimple": "acknowledged",
+          "pastParticiple": "acknowledged",
+          "presentParticiple": "acknowledging",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Ngoại động từ: acknowledge + email/message/alert/request. Cụm trang trọng cố định: \"acknowledge receipt of + danh từ\" (xác nhận đã nhận). Trong giới IT, dạng viết tắt \"ack\" rất phổ biến (\"Please ack\", \"acked the alert\")."
+      },
+      "meaningVi": "Xác nhận đã nhận được (tin nhắn, email, thư, yêu cầu, cảnh báo).",
+      "definitionEn": "To let someone know that you have received a message, letter, request or alert, even if you cannot answer it fully yet.",
+      "senseNoteVi": "Rất phổ biến trong công việc: trả lời ngắn để người gửi biết bạn đã đọc (\"Thanks, acknowledged — I'll look into it tomorrow\"). Khi trực on-call, \"acknowledge an alert/page\" nghĩa là bấm xác nhận đã nhận cảnh báo và đang xử lý. Không có nghĩa là đồng ý hay đã giải quyết xong.",
+      "synonyms": [
+        {
+          "word": "confirm",
+          "meaningVi": "xác nhận",
+          "partOfSpeech": "VERB",
+          "note": "Very close when used as \"confirm receipt\". Confirm is broader: it can also mean saying that something is definitely true or arranged, which acknowledge does not mean here.",
+          "example": "Please confirm that you received the signed contract."
+        },
+        {
+          "word": "respond (to)",
+          "meaningVi": "phản hồi",
+          "partOfSpeech": "VERB",
+          "note": "Suggests giving a real answer. Acknowledging a message can be just a short note saying you have seen it, without answering the question yet.",
+          "example": "The supplier still hasn't responded to our request for a discount."
+        },
+        {
+          "word": "ack",
+          "meaningVi": "xác nhận (viết tắt, thân mật)",
+          "partOfSpeech": "VERB",
+          "note": "Informal jargon from IT and operations teams, used in chat and on-call tools. Do not use it in formal emails or with clients outside tech.",
+          "example": "Can someone ack the disk-space alert? I'm on a call."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "acknowledge receipt of",
+          "meaningVi": "xác nhận đã nhận được",
+          "example": "We acknowledge receipt of your application and will contact you within ten working days.",
+          "exampleVi": "Chúng tôi xác nhận đã nhận được hồ sơ của bạn và sẽ liên hệ trong vòng mười ngày làm việc.",
+          "highlights": ["acknowledge receipt of"]
+        },
+        {
+          "phrase": "acknowledge an alert",
+          "meaningVi": "xác nhận đã nhận cảnh báo (on-call)",
+          "example": "The on-call engineer has five minutes to acknowledge an alert before it escalates to the team lead.",
+          "exampleVi": "Kỹ sư trực on-call có năm phút để xác nhận cảnh báo trước khi nó được chuyển lên trưởng nhóm.",
+          "highlights": ["acknowledge an alert"]
+        },
+        {
+          "phrase": "acknowledge a request",
+          "meaningVi": "xác nhận đã nhận yêu cầu",
+          "example": "The support team usually acknowledges a request within an hour, even if the fix takes longer.",
+          "exampleVi": "Đội hỗ trợ thường xác nhận đã nhận yêu cầu trong vòng một giờ, kể cả khi việc sửa lỗi mất nhiều thời gian hơn.",
+          "highlights": ["acknowledges a request"]
+        },
+        {
+          "phrase": "promptly acknowledge",
+          "meaningVi": "nhanh chóng xác nhận",
+          "example": "Customers feel more patient when their complaints are promptly acknowledged.",
+          "exampleVi": "Khách hàng kiên nhẫn hơn khi khiếu nại của họ được xác nhận nhanh chóng.",
+          "highlights": ["promptly acknowledged"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Email etiquette",
+          "en": "Could you just acknowledge this email so I know it reached the right person?",
+          "vi": "Anh chỉ cần phản hồi xác nhận email này để tôi biết nó đã đến đúng người nhé?",
+          "highlights": ["acknowledge"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "On-call incident",
+          "en": "I acknowledged the page at 2 a.m. and started checking the payment service dashboards.",
+          "vi": "Tôi xác nhận cảnh báo lúc 2 giờ sáng và bắt đầu kiểm tra các dashboard của payment service.",
+          "highlights": ["acknowledged"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack reply to a manager",
+          "en": "Acknowledged, thanks! I'm finishing a review now and will reply properly after lunch.",
+          "vi": "Đã nhận, cảm ơn chị! Em đang hoàn thành một bản review, sau bữa trưa em sẽ trả lời đầy đủ.",
+          "highlights": ["Acknowledged"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Booking a hotel",
+          "en": "The hotel acknowledged my booking straight away, but the confirmation with the room number came a day later.",
+          "vi": "Khách sạn xác nhận đã nhận đặt phòng của tôi ngay lập tức, nhưng email xác nhận kèm số phòng thì một ngày sau mới đến.",
+          "highlights": ["acknowledged"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "ignore",
+          "meaningVi": "phớt lờ, không phản hồi",
+          "note": "To receive a message but give no reply or sign that you have seen it."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "acknowledges",
+          "pastSimple": "acknowledged",
+          "pastParticiple": "acknowledged",
+          "presentParticiple": "acknowledging",
+          "irregular": false
+        },
+        "prepositions": ["for", "as"],
+        "notesVi": "Ngoại động từ: acknowledge + người/đóng góp (acknowledge the team, acknowledge someone's help). Thường đi với \"for\" khi nói lý do: \"acknowledge someone for their work\". Cũng dùng \"be acknowledged as\" = được công nhận là."
+      },
+      "meaningVi": "Ghi nhận, bày tỏ sự cảm kích hoặc công nhận công sức/đóng góp của ai đó (thường là công khai).",
+      "definitionEn": "To publicly show that you notice and value someone's work, help or achievement.",
+      "senseNoteVi": "Dùng trong họp toàn công ty, email cảm ơn, bài thuyết trình, phần \"Acknowledgements\" của luận văn. Mang sắc thái lịch sự, chính thức hơn \"thank\". Ví dụ: \"I'd like to acknowledge the QA team for their hard work.\"",
+      "synonyms": [
+        {
+          "word": "recognize",
+          "meaningVi": "ghi nhận, khen thưởng",
+          "partOfSpeech": "VERB",
+          "note": "Very close; recognize is often used with awards or official praise (\"She was recognized as employee of the month\").",
+          "example": "The company recognized her contribution with a promotion."
+        },
+        {
+          "word": "thank",
+          "meaningVi": "cảm ơn",
+          "partOfSpeech": "VERB",
+          "note": "Simpler and warmer; acknowledge is more formal and focuses on giving public credit rather than personal gratitude.",
+          "example": "I want to thank everyone who stayed late on Friday."
+        },
+        {
+          "word": "give credit to",
+          "meaningVi": "ghi công cho",
+          "partOfSpeech": "PHRASE",
+          "note": "Emphasizes saying who really did the work, often to make sure the right person is noticed.",
+          "example": "In the demo, I gave credit to Linh for designing the new dashboard."
+        },
+        {
+          "word": "pay tribute to",
+          "meaningVi": "bày tỏ lòng tôn vinh",
+          "partOfSpeech": "PHRASE",
+          "note": "Much stronger and more formal; used for major achievements, long service or people who have died. Too heavy for everyday thanks at work.",
+          "example": "The CEO paid tribute to the founders at the company's twentieth anniversary."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "acknowledge someone's contribution",
+          "meaningVi": "ghi nhận đóng góp của ai",
+          "example": "The report acknowledges the contribution of more than forty volunteers.",
+          "exampleVi": "Bản báo cáo ghi nhận đóng góp của hơn bốn mươi tình nguyện viên.",
+          "highlights": ["acknowledges the contribution"]
+        },
+        {
+          "phrase": "acknowledge the hard work",
+          "meaningVi": "ghi nhận sự chăm chỉ, công sức",
+          "example": "Before we close, I'd like to acknowledge the hard work of the data team on this migration.",
+          "exampleVi": "Trước khi kết thúc, tôi muốn ghi nhận công sức của nhóm data trong đợt chuyển đổi này.",
+          "highlights": ["acknowledge the hard work"]
+        },
+        {
+          "phrase": "gratefully acknowledge",
+          "meaningVi": "xin chân thành ghi nhận, cảm ơn (trang trọng)",
+          "example": "The authors gratefully acknowledge the support of the local hospital.",
+          "exampleVi": "Các tác giả xin chân thành cảm ơn sự hỗ trợ của bệnh viện địa phương.",
+          "highlights": ["gratefully acknowledge"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "All-hands meeting",
+          "en": "I want to acknowledge Minh, who spent his weekend helping the support team clear the ticket backlog.",
+          "vi": "Tôi muốn ghi nhận Minh, người đã dành cả cuối tuần để giúp đội hỗ trợ xử lý hết số ticket tồn đọng.",
+          "highlights": ["acknowledge"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint retrospective",
+          "en": "We rarely acknowledge the people who write good documentation, even though it saves everyone hours.",
+          "vi": "Chúng ta hiếm khi ghi nhận những người viết tài liệu tốt, dù việc đó giúp mọi người tiết kiệm hàng giờ.",
+          "highlights": ["acknowledge"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Work and motivation",
+          "en": "I think employees stay longer when managers acknowledge their effort, not just their results.",
+          "vi": "Tôi nghĩ nhân viên sẽ gắn bó lâu hơn khi quản lý ghi nhận nỗ lực của họ, chứ không chỉ kết quả.",
+          "highlights": ["acknowledge"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "overlook",
+          "meaningVi": "bỏ sót, không để ý đến",
+          "note": "To fail to notice or give credit for someone's work."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "acknowledge", "partOfSpeech": "VERB", "meaningVi": "thừa nhận; xác nhận; ghi nhận" },
+    { "word": "acknowledgement", "partOfSpeech": "NOUN", "meaningVi": "sự thừa nhận; thư xác nhận; lời cảm ơn (spelling Anh)" },
+    { "word": "acknowledgment", "partOfSpeech": "NOUN", "meaningVi": "như trên (spelling Mỹ phổ biến hơn)" },
+    { "word": "acknowledged", "partOfSpeech": "ADJECTIVE", "meaningVi": "được công nhận (an acknowledged expert)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "acknowledge + that-clause",
+      "example": "We acknowledge that the release date was too ambitious.",
+      "exampleVi": "Chúng tôi thừa nhận rằng ngày phát hành đã đặt quá tham vọng."
+    },
+    {
+      "pattern": "It is (widely / generally) acknowledged that + clause",
+      "example": "It is generally acknowledged that early feedback reduces rework.",
+      "exampleVi": "Người ta thường thừa nhận rằng phản hồi sớm giúp giảm việc phải làm lại."
+    },
+    {
+      "pattern": "be acknowledged as + noun phrase",
+      "example": "She is acknowledged as one of the best security engineers in the region.",
+      "exampleVi": "Cô ấy được công nhận là một trong những kỹ sư bảo mật giỏi nhất khu vực."
+    },
+    {
+      "pattern": "acknowledge receipt of + noun",
+      "example": "Please acknowledge receipt of the attached documents.",
+      "exampleVi": "Vui lòng xác nhận đã nhận được các tài liệu đính kèm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I don't acknowledge this framework very well.",
+      "correct": "I'm not very familiar with this framework. / I don't know this framework very well.",
+      "explanationVi": "Vì có chữ \"knowledge\" bên trong, nhiều người học nghĩ acknowledge = biết, hiểu. Sai: acknowledge là thừa nhận / xác nhận / ghi nhận, không phải \"có kiến thức về\"."
+    },
+    {
+      "incorrect": "He acknowledged about his mistake.",
+      "correct": "He acknowledged his mistake. / He acknowledged that he had made a mistake.",
+      "explanationVi": "Acknowledge là ngoại động từ, đi thẳng với tân ngữ hoặc that-clause, không có \"about\"."
+    },
+    {
+      "incorrect": "I acknowledge you that the meeting is cancelled.",
+      "correct": "I'd like to inform you that the meeting is cancelled. / I'm letting you know that the meeting is cancelled.",
+      "explanationVi": "Acknowledge không có nghĩa là \"thông báo cho ai\". Dùng inform/let someone know khi báo tin; dùng acknowledge khi xác nhận đã nhận tin của người khác."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "know",
+      "explanationVi": "Know = biết. Acknowledge = thừa nhận điều mình biết là đúng, hoặc xác nhận đã nhận. Bạn có thể know một vấn đề nhưng không acknowledge nó trước mọi người.",
+      "example": "Everyone knew about the bug, but nobody acknowledged it in the meeting."
+    },
+    {
+      "word": "appreciate",
+      "explanationVi": "Appreciate = trân trọng, cảm kích (cảm xúc cá nhân). Acknowledge (nghĩa ghi nhận) = công khai nói ra đóng góp của ai đó. \"I appreciate your help\" mang tính cá nhân hơn \"I acknowledge your help\".",
+      "example": "I really appreciate you covering my shift."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Fairly formal; common in emails, reports, postmortems, speeches and academic writing. In casual chat, people often say \"admit\" (sense 1), \"got it\" / \"noted\" (sense 2) or \"thank\" / \"shout-out to\" (sense 3). Tech teams use the short form \"ack\" informally.",
+  "ukUsNote": "Same verb in both varieties. The noun is usually spelled \"acknowledgement\" in British English and \"acknowledgment\" in American English, although both spellings are accepted in each.",
+  "mnemonic": "ac + KNOWLEDGE: \"đưa điều mình biết (knowledge) ra công khai\" — thừa nhận điều đúng, xác nhận đã biết tin, hoặc công khai ghi nhận công sức của ai đó.",
+  "usageNotes": [
+    "Ba nghĩa thường gặp ở công sở: (1) thừa nhận một sự thật/vấn đề, (2) xác nhận đã nhận tin nhắn/cảnh báo, (3) công khai ghi nhận đóng góp.",
+    "\"Acknowledged\" đứng một mình là câu trả lời ngắn, lịch sự trong chat/email, nghĩa là \"Đã nhận, đã nắm\" — gần giống \"Noted\".",
+    "\"I acknowledge your point, but...\" là cách lịch sự để phản biện: cho thấy bạn đã lắng nghe trước khi nêu ý kiến khác."
+  ],
+  "relatedWords": ["acknowledgement", "noted", "admit", "recognition", "on-call", "receipt"],
+  "tags": ["communication", "email", "feedback", "incident"]
+}

@@ -1,0 +1,227 @@
+{
+  "headword": "enhance",
+  "lemma": "enhance",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_SPEAKING",
+  "topic": "Technology & quality of life",
+  "subtopic": "Improving things",
+  "priority": 4,
+  "pronunciation": { "uk": "/ɪnˈhɑːns/", "us": "/ɪnˈhæns/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "enhances",
+          "pastSimple": "enhanced",
+          "pastParticiple": "enhanced",
+          "presentParticiple": "enhancing",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Ngoại động từ, theo sau trực tiếp là tân ngữ chỉ vật hoặc khái niệm (quality, experience, flavour, reputation, security). Thường không dùng tân ngữ là người (không nói \"enhance me\"). Bị động phổ biến: be enhanced by something. Tính từ \"enhanced\" hay đứng trước danh từ: enhanced security."
+      },
+      "meaningVi": "Nâng cao, làm tăng thêm (chất lượng, giá trị, vẻ đẹp, hiệu quả) của một thứ vốn đã tương đối tốt.",
+      "definitionEn": "To improve the quality, value, appearance or power of something, usually something that is already fairly good.",
+      "senseNoteVi": "Mang sắc thái trang trọng hơn \"improve\". Thường dùng khi thêm một yếu tố làm cho thứ gì đó tốt hơn, hấp dẫn hơn — không dùng để \"sửa\" một thứ đang hỏng hay tệ, và không dùng cho số lượng (dùng increase).",
+      "synonyms": [
+        {
+          "word": "improve",
+          "meaningVi": "cải thiện",
+          "partOfSpeech": "VERB",
+          "note": "The most general word; it can also mean making something bad acceptable (improve a bad situation). Enhance is more formal and suggests adding extra quality to something already good.",
+          "example": "My English improved a lot after I started watching films without subtitles."
+        },
+        {
+          "word": "boost",
+          "meaningVi": "đẩy mạnh, làm tăng lên",
+          "partOfSpeech": "VERB",
+          "note": "Less formal and more energetic; often used with confidence, sales, the economy or morale, and it usually suggests a quick increase.",
+          "example": "Winning that small tournament really boosted my confidence."
+        },
+        {
+          "word": "enrich",
+          "meaningVi": "làm phong phú thêm",
+          "partOfSpeech": "VERB",
+          "note": "Used for life, experience, culture or knowledge, meaning to make it deeper or more meaningful; not used for technical performance or security.",
+          "example": "Living with a host family enriched my experience of the culture."
+        },
+        {
+          "word": "strengthen",
+          "meaningVi": "củng cố, làm vững mạnh hơn",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on making something stronger or more solid, such as relationships, muscles, arguments or a position.",
+          "example": "Team-building trips can strengthen relationships between departments."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "enhance the quality of",
+          "meaningVi": "nâng cao chất lượng của",
+          "example": "Small class sizes can enhance the quality of teaching.",
+          "exampleVi": "Sĩ số lớp nhỏ có thể nâng cao chất lượng giảng dạy.",
+          "highlights": ["enhance the quality of"]
+        },
+        {
+          "phrase": "enhance the experience",
+          "meaningVi": "làm trải nghiệm thêm trọn vẹn",
+          "example": "A good audio guide can really enhance the experience of visiting a museum.",
+          "exampleVi": "Một bộ thuyết minh âm thanh tốt có thể làm chuyến tham quan bảo tàng thêm trọn vẹn.",
+          "highlights": ["enhance the experience"]
+        },
+        {
+          "phrase": "enhance the flavour",
+          "meaningVi": "làm dậy vị, tăng hương vị",
+          "example": "A squeeze of lime really enhances the flavour of a bowl of pho.",
+          "exampleVi": "Vắt một chút chanh vào thì bát phở dậy vị hẳn lên.",
+          "highlights": ["enhances the flavour"]
+        },
+        {
+          "phrase": "enhance someone's reputation",
+          "meaningVi": "nâng cao danh tiếng của ai",
+          "example": "Hosting the regional games greatly enhanced the city's reputation.",
+          "exampleVi": "Việc đăng cai đại hội thể thao khu vực đã nâng cao đáng kể danh tiếng của thành phố.",
+          "highlights": ["enhanced the city's reputation"]
+        },
+        {
+          "phrase": "significantly enhance",
+          "meaningVi": "nâng cao đáng kể",
+          "example": "Regular sleep can significantly enhance your ability to concentrate.",
+          "exampleVi": "Ngủ đều đặn có thể nâng cao đáng kể khả năng tập trung của bạn.",
+          "highlights": ["significantly enhance"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Product planning meeting",
+          "en": "The redesign should enhance the checkout experience without touching the underlying payment API.",
+          "vi": "Bản thiết kế lại sẽ cải thiện trải nghiệm thanh toán mà không phải động đến API thanh toán bên dưới.",
+          "highlights": ["enhance"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security review",
+          "en": "Turning on two-factor authentication for the admin panel would significantly enhance our security.",
+          "vi": "Bật xác thực hai lớp cho trang quản trị sẽ tăng cường đáng kể mức độ bảo mật của chúng ta.",
+          "highlights": ["enhance"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "Running the internal workshop series has really enhanced her reputation across the department.",
+          "vi": "Việc tổ chức chuỗi workshop nội bộ đã thực sự nâng cao uy tín của cô ấy trong toàn phòng ban.",
+          "highlights": ["enhanced"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a photo you took",
+          "en": "I edited it a tiny bit on my phone, just to enhance the colours of the sunset, but I didn't use any filters.",
+          "vi": "Tôi có chỉnh sửa một chút trên điện thoại, chỉ để làm màu hoàng hôn nổi bật hơn thôi, chứ không dùng bộ lọc nào cả.",
+          "highlights": ["enhance"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology in education",
+          "en": "I think technology can definitely enhance learning, but it can't replace a good teacher, you know?",
+          "vi": "Tôi nghĩ công nghệ chắc chắn có thể nâng cao việc học, nhưng nó không thể thay thế một giáo viên giỏi, bạn hiểu ý tôi chứ?",
+          "highlights": ["enhance"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Hosting international events",
+          "en": "Hosting international sporting events may enhance a country's global image, but the costs are often enormous.",
+          "vi": "Đăng cai các sự kiện thể thao quốc tế có thể nâng cao hình ảnh của một quốc gia trên thế giới, nhưng chi phí thường rất lớn.",
+          "highlights": ["enhance"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home and decoration",
+          "en": "Warm lighting can enhance a small room and make it feel much more welcoming.",
+          "vi": "Ánh sáng vàng ấm có thể làm một căn phòng nhỏ đẹp hơn và tạo cảm giác ấm cúng hơn nhiều.",
+          "highlights": ["enhance"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "diminish",
+          "meaningVi": "làm giảm bớt",
+          "note": "Formal; to make the value, importance or quality of something smaller."
+        },
+        {
+          "word": "detract from",
+          "meaningVi": "làm giảm giá trị, làm kém đi",
+          "note": "To make something seem less good or attractive (The noise detracted from the view)."
+        },
+        {
+          "word": "undermine",
+          "meaningVi": "làm suy yếu, phá hoại dần",
+          "note": "To gradually weaken something such as confidence, trust or authority."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "enhance", "partOfSpeech": "VERB", "meaningVi": "nâng cao, tăng cường" },
+    { "word": "enhancement", "partOfSpeech": "NOUN", "meaningVi": "sự nâng cao, cải tiến (feature enhancement)" },
+    { "word": "enhanced", "partOfSpeech": "ADJECTIVE", "meaningVi": "được nâng cấp, được tăng cường" },
+    { "word": "enhancer", "partOfSpeech": "NOUN", "meaningVi": "chất/thứ làm tăng (flavour enhancer: chất điều vị)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "enhance + the quality/value/experience/reputation (of something)",
+      "example": "Planting trees along the river would enhance the value of the whole area.",
+      "exampleVi": "Trồng cây dọc bờ sông sẽ làm tăng giá trị của cả khu vực."
+    },
+    {
+      "pattern": "something + is enhanced by + something",
+      "example": "The view from the hotel is enhanced by the old stone bridge below.",
+      "exampleVi": "Khung cảnh nhìn từ khách sạn càng đẹp hơn nhờ cây cầu đá cổ bên dưới."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We want to enhance the number of users this year.",
+      "correct": "We want to increase the number of users this year.",
+      "explanationVi": "Enhance nói về CHẤT LƯỢNG/giá trị, không dùng cho SỐ LƯỢNG. Với number, amount, price... hãy dùng increase hoặc grow."
+    },
+    {
+      "incorrect": "This course enhanced me a lot.",
+      "correct": "This course helped me a lot. / This course enhanced my skills a lot.",
+      "explanationVi": "Enhance thường không nhận tân ngữ là người. Hãy nói enhance + kỹ năng/khả năng/trải nghiệm của người đó."
+    },
+    {
+      "incorrect": "The heavy rain enhanced the traffic jam.",
+      "correct": "The heavy rain made the traffic jam worse.",
+      "explanationVi": "Enhance mang nghĩa tích cực (làm tốt hơn). Với điều tiêu cực trở nên tệ hơn, dùng make worse, worsen hoặc aggravate."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "increase",
+      "explanationVi": "Increase = tăng về số lượng, mức độ, kích thước (increase prices, increase the number). Enhance = nâng cao về chất lượng, giá trị, vẻ đẹp. \"Enhance sales\" nghe lạ; nói \"increase/boost sales\".",
+      "example": "The new menu increased our sales and enhanced the restaurant's image."
+    },
+    {
+      "word": "improve",
+      "explanationVi": "Improve dùng được cho mọi trường hợp làm tốt hơn, kể cả sửa một thứ đang tệ (improve a bad habit). Enhance trang trọng hơn và thường dùng cho thứ đã tốt, giờ thêm điểm cộng. Khi nói chuyện thân mật, improve tự nhiên hơn.",
+      "example": "I need to improve my handwriting, not enhance it — it's terrible right now!"
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Somewhat formal: very common in writing, product descriptions and professional English. In everyday speech \"make (something) better\" or \"improve\" often sounds more natural, but enhance is fine in IELTS Speaking Part 3 when discussing ideas.",
+  "ukUsNote": "Same spelling; pronunciation differs: British /ɪnˈhɑːns/, American /ɪnˈhæns/. Note the related spelling difference in collocations: British flavour/colour, American flavor/color.",
+  "mnemonic": "Nhớ nút \"Auto-enhance\" trong các app chỉnh ảnh: bức ảnh vốn đã ổn, bấm một cái là màu đẹp hơn, nét hơn — enhance là làm thứ đã tốt trở nên tốt hơn.",
+  "usageNotes": [
+    "Trong công việc phần mềm, \"enhancement\" thường chỉ một yêu cầu cải tiến tính năng (khác với bug fix).",
+    "Không dùng enhance cho điều tiêu cực hay cho số lượng; dùng increase/boost cho số lượng."
+  ],
+  "relatedWords": ["improve", "upgrade", "enhancement", "boost", "refine"],
+  "tags": ["improvement", "technology", "ielts-part-3", "formal"]
+}

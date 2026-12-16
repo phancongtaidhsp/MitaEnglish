@@ -1,0 +1,207 @@
+{
+  "headword": "hang out",
+  "lemma": "hang out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Socialising & free time",
+  "subtopic": "Spending time with friends",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌhæŋ ˈaʊt/", "us": "/ˌhæŋ ˈaʊt/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "hangs out",
+          "pastSimple": "hung out",
+          "pastParticiple": "hung out",
+          "presentParticiple": "hanging out",
+          "irregular": true
+        },
+        "prepositions": ["with", "at", "in", "together"],
+        "notesVi": "Nội động từ, không có tân ngữ trực tiếp: hang out WITH someone, hang out AT/IN a place. Quá khứ là \"hung out\" (không phải \"hanged\"). Có thể theo sau bằng V-ing: hang out playing games."
+      },
+      "meaningVi": "Đi chơi, tụ tập, la cà (với bạn bè) một cách thoải mái; hay lui tới một nơi nào đó.",
+      "definitionEn": "To spend free time in a relaxed way with friends or in a particular place, usually without a fixed plan.",
+      "senseNoteVi": "Rất thân mật, dùng nhiều trong hội thoại của giới trẻ và đồng nghiệp thân. Nhấn mạnh việc ở cạnh nhau cho vui, không có mục đích cụ thể. Cũng dùng cho không gian trực tuyến (hang out in a Discord server). Lưu ý: \"hang out the washing\" (phơi quần áo) là một nghĩa khác, không thuộc mục này.",
+      "synonyms": [
+        {
+          "word": "spend time with",
+          "meaningVi": "dành thời gian với",
+          "partOfSpeech": "PHRASE",
+          "note": "Neutral and suitable for any register, including writing and talking about family. Hang out is informal and suggests relaxing with friends.",
+          "example": "I try to spend more time with my grandparents at weekends."
+        },
+        {
+          "word": "chill (out)",
+          "meaningVi": "thư giãn, xả hơi",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very informal; focuses on relaxing, often at home, and does not need other people. You can chill alone, but you usually hang out with someone.",
+          "example": "We just chilled at home and watched a movie last night."
+        },
+        {
+          "word": "socialize",
+          "meaningVi": "giao lưu, gặp gỡ mọi người",
+          "partOfSpeech": "VERB",
+          "note": "More formal and general; meeting and talking with people, often new people or at organised events. British spelling: socialise.",
+          "example": "The welcome dinner gives new students a chance to socialize."
+        },
+        {
+          "word": "get together",
+          "meaningVi": "tụ họp, gặp mặt",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Suggests a planned meeting or gathering; hang out stresses relaxed, often unplanned time together.",
+          "example": "Let's get together for dinner before you leave for Japan."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "hang out with friends",
+          "meaningVi": "đi chơi với bạn bè",
+          "example": "On Friday nights I usually hang out with friends in the old quarter.",
+          "exampleVi": "Tối thứ Sáu tôi thường đi chơi với bạn bè ở khu phố cổ.",
+          "highlights": ["hang out with friends"]
+        },
+        {
+          "phrase": "hang out at (a place)",
+          "meaningVi": "hay lui tới, tụ tập ở (một nơi)",
+          "example": "The teenagers in my neighbourhood like to hang out at the skate park after school.",
+          "exampleVi": "Bọn thiếu niên trong khu tôi thích tụ tập ở công viên trượt ván sau giờ học.",
+          "highlights": ["hang out at"]
+        },
+        {
+          "phrase": "hang out together",
+          "meaningVi": "đi chơi cùng nhau",
+          "example": "My cousins and I used to hang out together every summer when we were kids.",
+          "exampleVi": "Hồi nhỏ, tôi và mấy đứa em họ mùa hè nào cũng chơi cùng nhau.",
+          "highlights": ["hang out together"]
+        },
+        {
+          "phrase": "a place to hang out",
+          "meaningVi": "chỗ để tụ tập, la cà",
+          "example": "The new city library has become a popular place to hang out for university students.",
+          "exampleVi": "Thư viện thành phố mới đã trở thành chỗ tụ tập được sinh viên ưa thích.",
+          "highlights": ["place to hang out"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team bonding after a retrospective",
+          "en": "A few of us usually hang out at the coffee shop downstairs after the sprint retro — come and join us!",
+          "vi": "Mấy người bọn mình thường ngồi chơi ở quán cà phê dưới tầng sau buổi retro cuối sprint — qua chung vui nhé!",
+          "highlights": ["hang out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack – welcoming a new remote teammate",
+          "en": "Feel free to hang out in the #random channel; that's where we share weekend photos and terrible jokes.",
+          "vi": "Cứ thoải mái vào chơi ở kênh #random nhé; đó là nơi mọi người chia sẻ ảnh cuối tuần và mấy câu đùa nhạt.",
+          "highlights": ["hang out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager about team culture",
+          "en": "It's nice to see the new joiners hanging out with the rest of the team at lunch instead of eating at their desks.",
+          "vi": "Thật vui khi thấy các bạn mới vào ngồi chơi cùng cả nhóm vào giờ trưa thay vì ăn tại bàn làm việc.",
+          "highlights": ["hanging out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Friends",
+          "en": "To be honest, I don't hang out with my friends as often as I used to, because most of us are tied up with work now.",
+          "vi": "Thật lòng mà nói, tôi không đi chơi với bạn bè thường xuyên như trước, vì giờ hầu hết chúng tôi đều bận công việc.",
+          "highlights": ["hang out"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Young people and technology",
+          "en": "Teenagers today increasingly hang out online rather than in parks or shopping centres, which raises concerns about how physically active they are.",
+          "vi": "Thanh thiếu niên ngày nay ngày càng tụ tập trên mạng thay vì ở công viên hay trung tâm mua sắm, điều này làm dấy lên lo ngại về mức độ vận động thể chất của các em.",
+          "highlights": ["hang out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Making weekend plans",
+          "en": "Do you want to hang out on Sunday? We could try that new bánh mì place near the river.",
+          "vi": "Chủ nhật đi chơi không? Mình có thể thử quán bánh mì mới gần bờ sông.",
+          "highlights": ["hang out"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "keep to yourself",
+          "meaningVi": "sống khép kín, ít giao du",
+          "note": "To prefer being alone and avoid spending time with other people."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "hang out", "partOfSpeech": "PHRASAL_VERB", "meaningVi": "đi chơi, tụ tập" },
+    { "word": "hangout", "partOfSpeech": "NOUN", "meaningVi": "chỗ hay lui tới, chỗ tụ tập; buổi tụ tập" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "hang out with + someone",
+      "example": "Who do you usually hang out with at the weekend?",
+      "exampleVi": "Cuối tuần bạn thường đi chơi với ai?"
+    },
+    {
+      "pattern": "hang out at/in + place",
+      "example": "We used to hang out in the school canteen between classes.",
+      "exampleVi": "Hồi trước bọn mình hay ngồi la cà ở căng tin trường giữa các tiết học."
+    },
+    {
+      "pattern": "hang out + V-ing",
+      "example": "We hung out playing board games until midnight.",
+      "exampleVi": "Bọn mình ngồi chơi board game đến tận nửa đêm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Let's hang out to the beach this afternoon.",
+      "correct": "Let's go to the beach this afternoon. / Let's hang out at the beach this afternoon.",
+      "explanationVi": "Người Việt hay dịch \"đi chơi biển\" thành \"hang out to\". Hang out không chỉ sự di chuyển nên không đi với \"to\"; dùng \"go to\" hoặc \"hang out at\"."
+    },
+    {
+      "incorrect": "Last night I hanged out with my colleagues.",
+      "correct": "Last night I hung out with my colleagues.",
+      "explanationVi": "\"Hanged\" chỉ dùng cho nghĩa treo cổ. Với hang out, quá khứ luôn là \"hung out\"."
+    },
+    {
+      "incorrect": "I hang out my friends every weekend.",
+      "correct": "I hang out with my friends every weekend.",
+      "explanationVi": "Hang out là nội động từ nên cần \"with\" trước người đi cùng."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "go out",
+      "explanationVi": "\"Go out\" là ra khỏi nhà để đi chơi (ăn tối, xem phim, đi bar), và \"go out with someone\" còn có nghĩa là hẹn hò. \"Hang out\" nhấn mạnh việc ở bên nhau thoải mái, có thể ngay tại nhà.",
+      "example": "We didn't go out last night — we just hung out at my place."
+    },
+    {
+      "word": "hang on",
+      "explanationVi": "\"Hang on\" = đợi một chút (Hang on a second!) hoặc bám chặt. Hoàn toàn khác nghĩa với hang out.",
+      "example": "Hang on, let me grab my keys."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Informal; perfect for conversation, chat messages and IELTS Speaking. In formal writing prefer \"spend time with\" or \"socialise\"; it appears in essays mainly when describing young people's habits.",
+  "ukUsNote": "Used in both British and American English. Very informal American speech sometimes shortens it to \"hang\" (Do you want to hang later?). The noun \"hangout\" is common in both.",
+  "mnemonic": "Hình dung bạn \"treo\" (hang) mình ở \"ngoài\" (out) quán cà phê cả buổi chiều với bạn bè, chẳng vội đi đâu — đó là hang out.",
+  "usageNotes": [
+    "Câu rủ rê tự nhiên: \"Do you want to hang out later?\" / \"We should hang out sometime!\"",
+    "Nghĩa đen khác: \"hang out the washing/laundry\" = phơi quần áo (ngoại động từ, có thể tách: hang the washing out).",
+    "\"Hangout\" (danh từ, viết liền) = chỗ hay lui tới: \"This café is our favourite hangout.\""
+  ],
+  "relatedWords": ["hangout", "get together", "meet up", "chill out", "socialise"],
+  "tags": ["friends", "free time", "informal"]
+}

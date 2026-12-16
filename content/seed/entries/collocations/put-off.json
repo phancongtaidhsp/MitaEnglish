@@ -1,0 +1,344 @@
+{
+  "headword": "put off",
+  "lemma": "put off",
+  "type": "PHRASAL_VERB",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Planning & scheduling",
+  "subtopic": "Postponing; losing interest",
+  "priority": 4,
+  "pronunciation": { "uk": "/ˌpʊt ˈɒf/", "us": "/ˌpʊt̬ ˈɑːf/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "puts off",
+          "pastSimple": "put off",
+          "pastParticiple": "put off",
+          "presentParticiple": "putting off",
+          "irregular": true
+        },
+        "prepositions": ["until", "till"],
+        "notesVi": "Cụm động từ tách được: put off the meeting / put the meeting off. Đại từ phải đứng giữa: put it off. Theo sau là V-ing, không phải to V: put off doing something. Hay đi với until/till + thời điểm mới. Put là động từ bất quy tắc với ba dạng giống nhau: put – put – put."
+      },
+      "meaningVi": "Hoãn lại, trì hoãn (một việc, cuộc hẹn, quyết định) sang thời điểm sau.",
+      "definitionEn": "To decide to do something at a later time instead of now, often because you do not want to do it or cannot do it yet.",
+      "senseNoteVi": "Dùng cho cả việc hoãn có kế hoạch (put off a meeting) lẫn thói quen chần chừ (keep putting off going to the dentist). So với postpone, put off thân mật hơn và thường gợi ý người nói không muốn làm việc đó.",
+      "synonyms": [
+        {
+          "word": "postpone",
+          "meaningVi": "hoãn lại",
+          "partOfSpeech": "VERB",
+          "note": "More formal and neutral; usually for events or meetings, often with a new date. It does not suggest that you are avoiding the task.",
+          "example": "The conference has been postponed to October because of the storm."
+        },
+        {
+          "word": "delay",
+          "meaningVi": "trì hoãn, làm chậm trễ",
+          "partOfSpeech": "VERB",
+          "note": "Can describe something that happens without anyone choosing it (the flight was delayed); put off is always a decision.",
+          "example": "Heavy fog delayed our flight by three hours."
+        },
+        {
+          "word": "push back",
+          "meaningVi": "lùi (lịch) lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal business English for moving a meeting or deadline to a later time. Also means \"object to an idea\", so context matters.",
+          "example": "Can we push the call back by thirty minutes? My train is late."
+        },
+        {
+          "word": "defer",
+          "meaningVi": "hoãn (trang trọng)",
+          "partOfSpeech": "VERB",
+          "note": "Formal; common in official, legal and financial contexts (defer payment, defer a decision). Rare in casual speech.",
+          "example": "The university allowed her to defer her place for one year."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "put off a decision",
+          "meaningVi": "trì hoãn việc ra quyết định",
+          "example": "The board keeps putting off a decision on the new office, and everyone is getting frustrated.",
+          "exampleVi": "Ban giám đốc cứ trì hoãn quyết định về văn phòng mới, khiến ai cũng bực bội.",
+          "highlights": ["putting off a decision"]
+        },
+        {
+          "phrase": "put off a trip",
+          "meaningVi": "hoãn chuyến đi",
+          "example": "We had to put off our trip to Phu Quoc when my father went into hospital.",
+          "exampleVi": "Chúng tôi phải hoãn chuyến đi Phú Quốc khi bố tôi phải nhập viện.",
+          "highlights": ["put off our trip"]
+        },
+        {
+          "phrase": "put off doing something",
+          "meaningVi": "chần chừ, trì hoãn làm việc gì",
+          "example": "I always put off doing my tax return until the very last week.",
+          "exampleVi": "Năm nào tôi cũng chần chừ khai thuế đến tận tuần cuối cùng.",
+          "highlights": ["put off doing"]
+        },
+        {
+          "phrase": "put something off until/till",
+          "meaningVi": "hoãn việc gì đến (thời điểm)",
+          "example": "The landlord agreed to put the inspection off until the end of the month.",
+          "exampleVi": "Chủ nhà đồng ý hoãn việc kiểm tra nhà đến cuối tháng.",
+          "highlights": ["put the inspection off until"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Let's put off the refactoring until after the release; we simply don't have the capacity right now.",
+          "vi": "Mình hoãn việc refactor đến sau đợt release nhé; hiện tại team không đủ người làm.",
+          "highlights": ["put off"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a client",
+          "en": "Unfortunately we need to put the demo off until next Tuesday because our staging environment is down.",
+          "vi": "Rất tiếc chúng tôi cần lùi buổi demo đến thứ Ba tuần sau vì môi trường staging đang gặp sự cố.",
+          "highlights": ["put", "off"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "One-on-one with a manager",
+          "en": "I've been putting off writing the design doc for weeks, so I'm blocking out tomorrow morning for it.",
+          "vi": "Em đã chần chừ viết design doc mấy tuần nay rồi, nên sáng mai em sẽ dành riêng thời gian cho nó.",
+          "highlights": ["putting off"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Housework",
+          "en": "To be honest, I'm the kind of person who puts off cleaning my room until it becomes a complete mess.",
+          "vi": "Thú thật, tôi là kiểu người cứ lần lữa dọn phòng cho đến khi nó bừa bộn hết mức.",
+          "highlights": ["puts off"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health care",
+          "en": "Many people put off seeing a doctor because of the cost, which can allow minor illnesses to become serious.",
+          "vi": "Nhiều người trì hoãn việc đi khám bác sĩ vì chi phí, điều này có thể khiến những bệnh nhẹ trở nên nghiêm trọng.",
+          "highlights": ["put off"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Sport",
+          "en": "The final was put off for a day because the stadium was flooded.",
+          "vi": "Trận chung kết bị hoãn một ngày vì sân vận động bị ngập.",
+          "highlights": ["put off"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "bring forward",
+          "meaningVi": "dời lên sớm hơn",
+          "note": "Mainly British; to move an event to an earlier time. American English often says \"move up\"."
+        },
+        {
+          "word": "get on with",
+          "meaningVi": "bắt tay vào làm, làm tiếp",
+          "note": "Informal; to start or continue doing a task instead of delaying it."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "puts off",
+          "pastSimple": "put off",
+          "pastParticiple": "put off",
+          "presentParticiple": "putting off",
+          "irregular": true
+        },
+        "prepositions": ["by"],
+        "notesVi": "Tân ngữ là người và gần như luôn đứng giữa: put somebody off (something / doing something). Ví dụ: The noise put me off. / It put her off cooking. Bị động rất phổ biến: be put off by something (bị làm cho mất hứng bởi). Tính từ liên quan: off-putting (gây mất cảm tình)."
+      },
+      "meaningVi": "Làm (ai) mất hứng, mất thiện cảm, không còn muốn làm gì; khiến ai chùn bước.",
+      "definitionEn": "To make someone dislike something or someone, or make them not want to do something.",
+      "senseNoteVi": "Dùng khi một đặc điểm (giá cả, mùi, thái độ, độ khó…) khiến người ta mất hứng thú hoặc không muốn thử. Rất hay gặp trong văn nói và khi nói về trải nghiệm khách hàng/người dùng.",
+      "synonyms": [
+        {
+          "word": "discourage",
+          "meaningVi": "làm nản lòng, can ngăn",
+          "partOfSpeech": "VERB",
+          "note": "More formal; often used as \"discourage someone from doing something\" and can be a deliberate action. Put off is more about a feeling of dislike.",
+          "example": "The new parking fees are meant to discourage people from driving into the city centre."
+        },
+        {
+          "word": "deter",
+          "meaningVi": "ngăn cản, làm nhụt chí",
+          "partOfSpeech": "VERB",
+          "note": "Formal; used when fear, difficulty or punishment stops people from acting (deter crime). Not used for simple dislike of food or smells.",
+          "example": "Cameras at the entrance help deter thieves."
+        },
+        {
+          "word": "turn off",
+          "meaningVi": "làm mất hứng (thân mật)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; makes someone lose interest. It can also have a sexual meaning, so \"put off\" is safer at work.",
+          "example": "All that technical jargon on the homepage turns casual visitors off."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "put someone off doing something",
+          "meaningVi": "khiến ai không muốn làm gì",
+          "example": "Don't let one bad experience put you off travelling alone.",
+          "exampleVi": "Đừng để một trải nghiệm tệ làm bạn chùn bước chuyện đi du lịch một mình.",
+          "highlights": ["put you off travelling"]
+        },
+        {
+          "phrase": "put someone off completely",
+          "meaningVi": "khiến ai mất hứng hoàn toàn",
+          "example": "The smell of durian put me off completely, even though everyone said it tasted amazing.",
+          "exampleVi": "Mùi sầu riêng làm tôi hết muốn ăn hẳn, dù ai cũng bảo vị của nó tuyệt lắm.",
+          "highlights": ["put me off completely"]
+        },
+        {
+          "phrase": "put customers/tourists off",
+          "meaningVi": "làm khách hàng/du khách e ngại",
+          "example": "Rising hotel prices are putting tourists off the island this summer.",
+          "exampleVi": "Giá khách sạn tăng cao đang khiến du khách e ngại đến hòn đảo này mùa hè năm nay.",
+          "highlights": ["putting tourists off"]
+        },
+        {
+          "phrase": "be put off by",
+          "meaningVi": "bị làm cho mất hứng bởi",
+          "example": "Don't be put off by the long queue — the noodles there are absolutely worth the wait.",
+          "exampleVi": "Đừng ngại hàng dài nhé — mì ở đó hoàn toàn đáng để chờ.",
+          "highlights": ["be put off by"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Hiring discussion",
+          "en": "A twelve-hour take-home assignment might put strong candidates off applying to us.",
+          "vi": "Một bài tập về nhà mất mười hai tiếng có thể khiến những ứng viên giỏi không muốn ứng tuyển vào công ty mình.",
+          "highlights": ["put", "off"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "UX review",
+          "en": "Asking for a phone number on the very first screen really puts new users off.",
+          "vi": "Đòi số điện thoại ngay ở màn hình đầu tiên thật sự làm người dùng mới mất hứng.",
+          "highlights": ["puts", "off"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe something you wanted to learn as a child",
+          "en": "I wanted to learn the guitar as a kid, but my first teacher was so strict that it put me off music for years.",
+          "vi": "Hồi nhỏ tôi muốn học guitar, nhưng thầy giáo đầu tiên nghiêm khắc đến mức tôi chán âm nhạc suốt nhiều năm.",
+          "highlights": ["put", "off"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – Homework",
+          "en": "An excessive amount of homework may put young children off learning altogether.",
+          "vi": "Lượng bài tập về nhà quá nhiều có thể khiến trẻ nhỏ chán học hoàn toàn.",
+          "highlights": ["put", "off"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shopping",
+          "en": "I was going to buy that jacket, but the rude staff put me off.",
+          "vi": "Tôi định mua cái áo khoác đó, nhưng nhân viên thô lỗ quá nên tôi mất hứng.",
+          "highlights": ["put", "off"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "attract",
+          "meaningVi": "thu hút",
+          "note": "To make people interested in something or want to go somewhere."
+        },
+        {
+          "word": "appeal to",
+          "meaningVi": "hấp dẫn (ai)",
+          "note": "To be interesting or attractive to someone."
+        },
+        {
+          "word": "encourage",
+          "meaningVi": "khuyến khích",
+          "note": "To make someone more likely or more willing to do something."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "off-putting", "partOfSpeech": "ADJECTIVE", "meaningVi": "gây mất cảm tình, làm mất hứng" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "put off + V-ing (postpone)",
+      "example": "He keeps putting off replying to that email.",
+      "exampleVi": "Anh ấy cứ lần lữa mãi chưa trả lời email đó."
+    },
+    {
+      "pattern": "put something off until/till + time",
+      "example": "We put the launch off until after the holidays.",
+      "exampleVi": "Chúng tôi hoãn ngày ra mắt đến sau kỳ nghỉ lễ."
+    },
+    {
+      "pattern": "put somebody off (something / doing something)",
+      "example": "The long commute put her off the job offer.",
+      "exampleVi": "Quãng đường đi làm xa khiến cô ấy không còn hứng thú với lời mời làm việc đó."
+    },
+    {
+      "pattern": "be put off by something",
+      "example": "Some readers are put off by the length of the novel.",
+      "exampleVi": "Một số độc giả ngại cuốn tiểu thuyết vì nó quá dài."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The meeting clashes with the demo, so let's put off it.",
+      "correct": "The meeting clashes with the demo, so let's put it off.",
+      "explanationVi": "Put off là cụm tách được; đại từ (it, them) bắt buộc đứng giữa put và off."
+    },
+    {
+      "incorrect": "I put off to call the bank until Friday.",
+      "correct": "I put off calling the bank until Friday.",
+      "explanationVi": "Sau put off dùng V-ing, không dùng to V."
+    },
+    {
+      "incorrect": "The bad reviews put me off to buy the phone.",
+      "correct": "The bad reviews put me off buying the phone.",
+      "explanationVi": "Ở nghĩa \"làm mất hứng\", cấu trúc là put somebody off + V-ing / danh từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "call off",
+      "explanationVi": "Call off = huỷ hẳn (sự kiện sẽ không diễn ra). Put off = hoãn (vẫn sẽ diễn ra sau).",
+      "example": "The concert was called off, and everyone got a full refund."
+    },
+    {
+      "word": "put on",
+      "explanationVi": "Put on = mặc vào, bật lên, tổ chức (một buổi diễn). Chỉ khác tiểu từ nhưng nghĩa khác hẳn.",
+      "example": "Put on a jacket — it's cold outside."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral, leaning informal. For the \"postpone\" sense, \"postpone\" or \"reschedule\" sounds more professional in formal emails. The \"make someone dislike\" sense is mostly spoken or used in informal writing.",
+  "ukUsNote": "Both senses are used in British and American English. The opposite of the \"postpone\" sense differs: \"bring forward\" is mainly British, \"move up\" mainly American.",
+  "mnemonic": "put (đặt) + off (ra xa): đặt công việc ra xa khỏi hôm nay → hoãn; đẩy ai đó ra xa khỏi một thứ → làm họ mất hứng.",
+  "usageNotes": [
+    "\"Don't put off until tomorrow what you can do today\" là câu tục ngữ quen thuộc về sự trì hoãn.",
+    "Ở nghĩa 2, \"off-putting\" là tính từ rất hữu ích: an off-putting smell / attitude.",
+    "Trong tiếng Anh Anh, put somebody off còn có thể nghĩa là làm ai mất tập trung (Stop talking — you're putting me off!)."
+  ],
+  "relatedWords": ["postpone", "procrastinate", "reschedule", "push back", "discourage", "off-putting"],
+  "tags": ["phrasal-verb", "separable", "multi-sense", "scheduling"]
+}

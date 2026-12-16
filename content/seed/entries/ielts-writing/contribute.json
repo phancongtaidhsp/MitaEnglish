@@ -1,0 +1,347 @@
+{
+  "headword": "contribute",
+  "lemma": "contribute",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Academic vocabulary",
+  "subtopic": "Cause, effect and participation",
+  "priority": 5,
+  "pronunciation": { "uk": "/kənˈtrɪb.juːt/", "us": "/kənˈtrɪb.juːt/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "contributes",
+          "pastSimple": "contributed",
+          "pastParticiple": "contributed",
+          "presentParticiple": "contributing",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": ["to", "towards"],
+        "notesVi": "Có thể dùng có tân ngữ (contribute money/ideas/time to something) hoặc không có tân ngữ (contribute to a project). \"To\" ở đây là giới từ, nên sau nó là danh từ hoặc V-ing: contribute to improving (KHÔNG phải contribute to improve)."
+      },
+      "meaningVi": "Đóng góp (tiền, thời gian, công sức, ý tưởng) để cùng tạo nên hoặc hỗ trợ điều gì.",
+      "definitionEn": "To give money, time, effort, ideas or work, together with other people, to help achieve or create something.",
+      "senseNoteVi": "Nghĩa tích cực: góp sức, góp tiền, góp ý kiến cho một dự án, cuộc thảo luận, quỹ, cộng đồng. Trong ngành phần mềm hay gặp \"contribute to an open-source project\" (đóng góp code cho dự án mã nguồn mở).",
+      "synonyms": [
+        {
+          "word": "donate",
+          "meaningVi": "quyên góp, tặng",
+          "partOfSpeech": "VERB",
+          "note": "Used only for giving money, goods or blood to a charity or organisation; contribute can also be about effort and ideas.",
+          "example": "She donated her old laptop to a local primary school."
+        },
+        {
+          "word": "chip in",
+          "meaningVi": "góp (tiền, công sức), góp lời",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; used when several people each give a small amount, or when someone adds a comment to a conversation.",
+          "example": "We all chipped in to buy a farewell gift for our manager."
+        },
+        {
+          "word": "participate",
+          "meaningVi": "tham gia",
+          "partOfSpeech": "VERB",
+          "note": "Means taking part in an activity; it does not necessarily mean giving something useful to it, as contribute does.",
+          "example": "Around two hundred students participated in the coding competition."
+        },
+        {
+          "word": "provide",
+          "meaningVi": "cung cấp",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on supplying what is needed, often by one source; contribute implies being one of several givers.",
+          "example": "The company provides free lunch for all employees on Fridays."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "contribute to a project",
+          "meaningVi": "đóng góp cho một dự án",
+          "example": "He started contributing to an open-source project in his second year at university.",
+          "exampleVi": "Anh ấy bắt đầu đóng góp cho một dự án mã nguồn mở từ năm thứ hai đại học.",
+          "highlights": ["contributing to an open-source project"]
+        },
+        {
+          "phrase": "contribute ideas",
+          "meaningVi": "đóng góp ý tưởng",
+          "example": "Everyone in the workshop was encouraged to contribute ideas, however small.",
+          "exampleVi": "Mọi người trong buổi workshop đều được khuyến khích đóng góp ý tưởng, dù là nhỏ nhất.",
+          "highlights": ["contribute ideas"]
+        },
+        {
+          "phrase": "contribute financially",
+          "meaningVi": "đóng góp về tài chính",
+          "example": "Adult children are often expected to contribute financially to their parents' household.",
+          "exampleVi": "Con cái trưởng thành thường được kỳ vọng đóng góp tài chính cho gia đình bố mẹ.",
+          "highlights": ["contribute financially"]
+        },
+        {
+          "phrase": "contribute to society",
+          "meaningVi": "đóng góp cho xã hội",
+          "example": "Retired people still have a great deal to contribute to society.",
+          "exampleVi": "Người đã nghỉ hưu vẫn còn có thể đóng góp rất nhiều cho xã hội.",
+          "highlights": ["contribute to society"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Even if you're new to the payments domain, feel free to contribute to the discussion — fresh eyes help.",
+          "vi": "Dù bạn mới làm mảng thanh toán, cứ thoải mái đóng góp ý kiến vào cuộc thảo luận — góc nhìn mới luôn có ích.",
+          "highlights": ["contribute"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "Over the past year, Hoa has contributed significantly to the redesign of our notification service.",
+          "vi": "Trong năm qua, Hoa đã đóng góp đáng kể vào việc thiết kế lại notification service của chúng ta.",
+          "highlights": ["contributed"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to the team",
+          "en": "If anyone wants to contribute a section to the onboarding guide, just add it to the shared doc by Friday.",
+          "vi": "Nếu ai muốn đóng góp một phần cho tài liệu hướng dẫn onboarding thì cứ thêm vào file chung trước thứ Sáu nhé.",
+          "highlights": ["contribute"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Neighbours and community",
+          "en": "Every Tet, people in my neighbourhood contribute a little money so we can decorate the street together.",
+          "vi": "Mỗi dịp Tết, mọi người trong khu phố tôi góp một ít tiền để cùng nhau trang trí con đường.",
+          "highlights": ["contribute"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Globalisation",
+          "en": "Skilled migrants contribute not only labour but also new ideas and perspectives to the economies of their host countries.",
+          "vi": "Người lao động nhập cư có tay nghề không chỉ đóng góp sức lao động mà còn mang lại ý tưởng và góc nhìn mới cho nền kinh tế nước sở tại.",
+          "highlights": ["contribute"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work",
+          "en": "Employees who feel that their opinions are valued are more willing to contribute towards the long-term goals of the organisation.",
+          "vi": "Những nhân viên cảm thấy ý kiến của mình được coi trọng sẽ sẵn lòng đóng góp hơn cho các mục tiêu dài hạn của tổ chức.",
+          "highlights": ["contribute"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "withhold",
+          "meaningVi": "giữ lại, không đưa ra",
+          "note": "To deliberately not give something such as money, help or information."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "contributes",
+          "pastSimple": "contributed",
+          "pastParticiple": "contributed",
+          "presentParticiple": "contributing",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": ["to"],
+        "notesVi": "Luôn đi với \"to\": A contributes to B (A là một trong những nguyên nhân dẫn đến B). Thường kết hợp với trạng từ chỉ mức độ: contribute significantly/greatly/directly to. Sau \"to\" dùng danh từ hoặc V-ing."
+      },
+      "meaningVi": "Góp phần gây ra, là một trong những nguyên nhân dẫn đến (một kết quả, thường là vấn đề).",
+      "definitionEn": "To be one of the causes of something happening, especially a problem or a change, without being the only cause.",
+      "senseNoteVi": "Rất hay dùng trong IELTS Writing để nói về nguyên nhân: \"Fast food contributes to obesity\". Hàm ý đây chỉ là MỘT trong nhiều nguyên nhân, nên an toàn và học thuật hơn \"cause\". Có thể dùng cho kết quả tốt (contribute to success) lẫn xấu.",
+      "synonyms": [
+        {
+          "word": "lead to",
+          "meaningVi": "dẫn đến",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Describes a result that follows from something, often more directly; contribute to stresses that it is only one of several causes.",
+          "example": "Poor communication between departments often leads to delays."
+        },
+        {
+          "word": "play a part in",
+          "meaningVi": "đóng một phần vai trò trong",
+          "partOfSpeech": "PHRASE",
+          "note": "Very close in meaning and slightly less formal; good for varying vocabulary in essays.",
+          "example": "Social media played a part in the rapid spread of the rumour."
+        },
+        {
+          "word": "add to",
+          "meaningVi": "làm tăng thêm",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used when something increases an existing feeling, problem or quality (add to the stress, add to the confusion).",
+          "example": "The heavy rain only added to the chaos on the roads."
+        },
+        {
+          "word": "cause",
+          "meaningVi": "gây ra",
+          "partOfSpeech": "VERB",
+          "note": "Stronger and more direct; it suggests the main or only reason. Use contribute to when there are several factors.",
+          "example": "A faulty cable caused the fire in the warehouse."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "contribute significantly to",
+          "meaningVi": "góp phần đáng kể vào",
+          "example": "Road transport contributes significantly to air pollution in large cities.",
+          "exampleVi": "Giao thông đường bộ góp phần đáng kể vào tình trạng ô nhiễm không khí ở các thành phố lớn.",
+          "highlights": ["contributes significantly to"]
+        },
+        {
+          "phrase": "a contributing factor",
+          "meaningVi": "một yếu tố góp phần",
+          "example": "Lack of sleep is often a contributing factor in road accidents.",
+          "exampleVi": "Thiếu ngủ thường là một yếu tố góp phần gây ra tai nạn giao thông.",
+          "highlights": ["a contributing factor"]
+        },
+        {
+          "phrase": "contribute directly to",
+          "meaningVi": "góp phần trực tiếp vào",
+          "example": "Better street lighting has contributed directly to a fall in night-time crime.",
+          "exampleVi": "Đèn đường tốt hơn đã góp phần trực tiếp vào việc giảm tội phạm về đêm.",
+          "highlights": ["contributed directly to"]
+        },
+        {
+          "phrase": "contribute to the success of",
+          "meaningVi": "góp phần vào thành công của",
+          "example": "Strong local support contributed to the success of the festival.",
+          "exampleVi": "Sự ủng hộ mạnh mẽ của người dân địa phương đã góp phần vào thành công của lễ hội.",
+          "highlights": ["contributed to the success of"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident postmortem",
+          "en": "A missing index contributed to the outage, but the root cause was a retry storm from the mobile clients.",
+          "vi": "Việc thiếu index đã góp phần gây ra sự cố, nhưng nguyên nhân gốc là một đợt retry dồn dập từ các ứng dụng mobile.",
+          "highlights": ["contributed"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "I think unclear acceptance criteria contributed to the rework we had to do at the end of the sprint.",
+          "vi": "Tôi nghĩ tiêu chí nghiệm thu không rõ ràng đã góp phần khiến chúng ta phải làm lại vào cuối sprint.",
+          "highlights": ["contributed"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "One-on-one with a manager",
+          "en": "Constant context switching between three projects is contributing to my lower output these weeks.",
+          "vi": "Việc liên tục chuyển qua lại giữa ba dự án đang góp phần khiến hiệu suất của em giảm mấy tuần nay.",
+          "highlights": ["contributing"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health",
+          "en": "Sedentary lifestyles and the easy availability of processed food have both contributed to rising rates of diabetes.",
+          "vi": "Lối sống ít vận động và việc dễ dàng tiếp cận thực phẩm chế biến sẵn đều đã góp phần làm tăng tỷ lệ mắc bệnh tiểu đường.",
+          "highlights": ["contributed"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Crime",
+          "en": "Youth unemployment is widely believed to contribute to petty crime in deprived urban areas.",
+          "vi": "Tình trạng thất nghiệp ở thanh niên được nhiều người cho là góp phần gây ra các tội phạm vặt ở những khu đô thị nghèo.",
+          "highlights": ["contribute"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Health and sleep",
+          "en": "Drinking coffee late in the afternoon probably contributes to my trouble falling asleep.",
+          "vi": "Uống cà phê vào cuối buổi chiều có lẽ là một phần lý do khiến mình khó ngủ.",
+          "highlights": ["contributes"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "prevent",
+          "meaningVi": "ngăn chặn",
+          "note": "To stop something from happening rather than helping to cause it."
+        },
+        {
+          "word": "counteract",
+          "meaningVi": "chống lại, làm mất tác dụng",
+          "note": "To reduce or cancel the effect of something."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "contribute", "partOfSpeech": "VERB", "meaningVi": "đóng góp; góp phần" },
+    { "word": "contribution", "partOfSpeech": "NOUN", "meaningVi": "sự đóng góp, khoản đóng góp" },
+    { "word": "contributor", "partOfSpeech": "NOUN", "meaningVi": "người đóng góp; yếu tố góp phần" },
+    { "word": "contributory", "partOfSpeech": "ADJECTIVE", "meaningVi": "góp phần (gây ra)" },
+    { "word": "contributing", "partOfSpeech": "ADJECTIVE", "meaningVi": "góp phần (a contributing factor)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "contribute + something (money/time/ideas) + to/towards + something",
+      "example": "Each family contributed food to the community dinner.",
+      "exampleVi": "Mỗi gia đình đóng góp đồ ăn cho bữa tối cộng đồng."
+    },
+    {
+      "pattern": "contribute to + noun / V-ing",
+      "example": "Regular feedback contributes to improving team morale.",
+      "exampleVi": "Phản hồi thường xuyên góp phần cải thiện tinh thần của đội."
+    },
+    {
+      "pattern": "make a (significant/valuable) contribution to + something",
+      "example": "She made a valuable contribution to the research.",
+      "exampleVi": "Cô ấy đã có đóng góp quý giá cho công trình nghiên cứu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Technology contributes to improve our lives.",
+      "correct": "Technology contributes to improving our lives. / Technology helps (to) improve our lives.",
+      "explanationVi": "\"To\" trong contribute to là giới từ, nên sau nó phải là danh từ hoặc V-ing, không phải động từ nguyên mẫu."
+    },
+    {
+      "incorrect": "I want to contribute for my company.",
+      "correct": "I want to contribute to my company.",
+      "explanationVi": "Tiếng Việt nói \"đóng góp cho\" nên người học hay dùng \"for\". Giới từ đúng là \"to\" (hoặc \"towards\")."
+    },
+    {
+      "incorrect": "He gave a big contribute to the project.",
+      "correct": "He made a big contribution to the project.",
+      "explanationVi": "Contribute là động từ; danh từ là \"contribution\" và thường đi với động từ \"make\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "attribute",
+      "explanationVi": "Attribute A to B = cho rằng A là do B gây ra (nhận định nguyên nhân). Contribute to = góp phần gây ra. Hai từ có đuôi giống nhau nên dễ nhầm.",
+      "example": "Experts attribute the rise in obesity to changes in diet."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; suitable for both conversation and academic writing. In essays, \"contribute to\" is a cautious, academic way to describe causes.",
+  "ukUsNote": "Spelling is the same. British speakers sometimes stress the first syllable (/ˈkɒn.trɪ.bjuːt/), but /kənˈtrɪb.juːt/ is the standard form in both British and American English.",
+  "mnemonic": "\"Con\" (cùng) + \"tribute\" (cống nạp): cùng nhau góp phần vào — mỗi người góp một ít để tạo nên điều lớn, hoặc mỗi yếu tố góp một phần gây ra vấn đề.",
+  "usageNotes": [
+    "Khi viết về nguyên nhân trong IELTS Task 2, \"contribute to\" thể hiện sự thận trọng (hedging): không khẳng định đây là nguyên nhân duy nhất.",
+    "Trong môi trường mã nguồn mở, \"contributor\" là người đóng góp code, tài liệu hoặc báo lỗi; file CONTRIBUTING.md hướng dẫn cách đóng góp."
+  ],
+  "relatedWords": ["contribution", "contributor", "factor", "make a contribution", "open source"],
+  "tags": ["academic", "cause-effect", "teamwork"]
+}

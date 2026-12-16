@@ -1,0 +1,220 @@
+{
+  "headword": "rule out",
+  "lemma": "rule out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Investigation & problem solving",
+  "subtopic": "Excluding possibilities",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌruːl ˈaʊt/", "us": "/ˌruːl ˈaʊt/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "rules out",
+          "pastSimple": "ruled out",
+          "pastParticiple": "ruled out",
+          "presentParticiple": "ruling out",
+          "irregular": false
+        },
+        "prepositions": ["as", "of"],
+        "notesVi": "Tách được: rule out the network / rule the network out / rule it out. Theo sau có thể là danh từ, V-ing (rule out moving abroad) hoặc mệnh đề that (can't rule out that…). Rất hay dùng ở bị động và với \"can't/cannot\": X can't be ruled out (chưa thể loại trừ X). Trong thể thao (Anh): be ruled out of a match = không thể thi đấu."
+      },
+      "meaningVi": "Loại trừ (một khả năng, nguyên nhân, phương án) vì chắc chắn là không đúng, không thể hoặc không phù hợp; (hoàn cảnh) khiến điều gì trở nên không thể.",
+      "definitionEn": "To decide or prove that something is not possible, not true or not suitable, so that it no longer needs to be considered.",
+      "senseNoteVi": "Rất phổ biến khi chẩn đoán vấn đề: bác sĩ, cảnh sát, kỹ sư debug lần lượt \"rule out\" từng nguyên nhân. Cũng dùng khi một hoàn cảnh khiến lựa chọn nào đó không còn khả thi (The rain ruled out a picnic). \"I wouldn't rule it out\" = vẫn có thể xảy ra, chưa loại trừ.",
+      "synonyms": [
+        {
+          "word": "exclude",
+          "meaningVi": "loại trừ, loại ra",
+          "partOfSpeech": "VERB",
+          "note": "More formal and general; also means not letting someone join something, which rule out does not mean.",
+          "example": "The survey excluded anyone under eighteen."
+        },
+        {
+          "word": "eliminate",
+          "meaningVi": "loại bỏ (khỏi danh sách khả năng)",
+          "partOfSpeech": "VERB",
+          "note": "Used when you remove possibilities one by one, for example suspects or causes. It can also mean completely getting rid of something (eliminate waste).",
+          "example": "By checking each cable, the technician eliminated the router as the cause."
+        },
+        {
+          "word": "dismiss",
+          "meaningVi": "gạt bỏ, bác bỏ",
+          "partOfSpeech": "VERB",
+          "note": "Means rejecting an idea as not worth thinking about, often quickly or unfairly. Rule out suggests a careful decision or proof.",
+          "example": "At first, the manager dismissed the idea as too expensive."
+        },
+        {
+          "word": "preclude",
+          "meaningVi": "ngăn chặn, làm cho không thể",
+          "partOfSpeech": "VERB",
+          "note": "Very formal; used when a situation makes something impossible. Not used for diagnosing causes.",
+          "example": "His visa status precludes him from working full-time."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "rule out the possibility",
+          "meaningVi": "loại trừ khả năng",
+          "example": "After looking at the X-ray, the doctor ruled out the possibility of a broken bone.",
+          "exampleVi": "Sau khi xem phim X-quang, bác sĩ đã loại trừ khả năng gãy xương.",
+          "highlights": ["ruled out the possibility"]
+        },
+        {
+          "phrase": "cannot rule out",
+          "meaningVi": "không thể loại trừ",
+          "example": "Scientists cannot rule out another strong earthquake in the region this year.",
+          "exampleVi": "Các nhà khoa học không thể loại trừ khả năng có thêm một trận động đất mạnh trong khu vực năm nay.",
+          "highlights": ["cannot rule out"]
+        },
+        {
+          "phrase": "rule out doing something",
+          "meaningVi": "gạt bỏ ý định làm gì",
+          "example": "My wife and I have completely ruled out moving to Hanoi — the winters are too cold for us.",
+          "exampleVi": "Vợ chồng tôi đã hoàn toàn gạt bỏ ý định chuyển ra Hà Nội — mùa đông ở đó quá lạnh với chúng tôi.",
+          "highlights": ["ruled out moving"]
+        },
+        {
+          "phrase": "rule out an option",
+          "meaningVi": "loại một phương án",
+          "example": "The council ruled out the cheapest option because it would pollute the river.",
+          "exampleVi": "Hội đồng đã loại phương án rẻ nhất vì nó sẽ gây ô nhiễm dòng sông.",
+          "highlights": ["ruled out the cheapest option"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance debugging",
+          "en": "We've ruled out the network, so the extra latency must be coming from the database layer.",
+          "vi": "Chúng ta đã loại trừ nguyên nhân do mạng, nên độ trễ tăng thêm chắc chắn đến từ tầng cơ sở dữ liệu.",
+          "highlights": ["ruled out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pairing session",
+          "en": "Could the cache be serving stale data? I can't rule it out yet, so let's check the TTL settings.",
+          "vi": "Có khi nào cache đang trả về dữ liệu cũ không? Mình chưa loại trừ được, nên mình kiểm tra cấu hình TTL đi.",
+          "highlights": ["rule", "out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project budget meeting",
+          "en": "The client has ruled out any extra budget this quarter, so we'll need to cut scope.",
+          "vi": "Khách hàng đã khẳng định không có thêm ngân sách trong quý này, nên chúng ta sẽ phải cắt bớt phạm vi.",
+          "highlights": ["ruled out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident update",
+          "en": "A hardware fault hasn't been ruled out, but so far the logs point to a bad config change.",
+          "vi": "Chưa loại trừ khả năng lỗi phần cứng, nhưng đến giờ log cho thấy nguyên nhân là một thay đổi cấu hình sai.",
+          "highlights": ["ruled out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Living abroad",
+          "en": "I wouldn't rule out working abroad one day, but for now I'm really happy in Da Nang.",
+          "vi": "Tôi không loại trừ khả năng một ngày nào đó sẽ ra nước ngoài làm việc, nhưng hiện tại tôi rất hài lòng khi sống ở Đà Nẵng.",
+          "highlights": ["rule out"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Energy and climate change",
+          "en": "Given the urgency of climate change, governments should not rule out nuclear power as part of their energy strategy.",
+          "vi": "Trước tính cấp bách của biến đổi khí hậu, các chính phủ không nên loại bỏ điện hạt nhân khỏi chiến lược năng lượng của mình.",
+          "highlights": ["rule out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weekend plans",
+          "en": "The heavy rain ruled out any chance of a picnic, so we went to the cinema instead.",
+          "vi": "Trận mưa lớn khiến buổi picnic hoàn toàn không thể diễn ra, nên chúng tôi đi xem phim thay vào đó.",
+          "highlights": ["ruled out"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "consider",
+          "meaningVi": "cân nhắc, xem xét",
+          "note": "To keep something as a possible option."
+        },
+        {
+          "word": "rule in",
+          "meaningVi": "xác nhận là có khả năng",
+          "note": "Less common; usually seen in \"rule in or rule out\", especially in medicine."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "rule out + noun / rule something out / rule it out",
+      "example": "The test results ruled out an infection.",
+      "exampleVi": "Kết quả xét nghiệm đã loại trừ khả năng nhiễm trùng."
+    },
+    {
+      "pattern": "something + cannot be / has not been ruled out",
+      "example": "Further delays cannot be ruled out.",
+      "exampleVi": "Không thể loại trừ khả năng tiếp tục bị chậm trễ."
+    },
+    {
+      "pattern": "rule out + V-ing",
+      "example": "The startup has ruled out raising more money this year.",
+      "exampleVi": "Công ty khởi nghiệp đã gạt bỏ khả năng gọi thêm vốn trong năm nay."
+    },
+    {
+      "pattern": "rule something out as + noun (a cause / an option)",
+      "example": "We ruled the new library out as the cause of the crash.",
+      "exampleVi": "Chúng tôi đã loại trừ thư viện mới khỏi danh sách nguyên nhân gây ra lỗi crash."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We checked the firewall and ruled out it.",
+      "correct": "We checked the firewall and ruled it out.",
+      "explanationVi": "Đại từ tân ngữ phải đứng giữa rule và out."
+    },
+    {
+      "incorrect": "A security breach cannot be rule out.",
+      "correct": "A security breach cannot be ruled out.",
+      "explanationVi": "Bị động cần quá khứ phân từ: be ruled out."
+    },
+    {
+      "incorrect": "I don't rule out to change my job next year.",
+      "correct": "I don't rule out changing my job next year.",
+      "explanationVi": "Sau rule out dùng V-ing, không dùng to V."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "rule (that)",
+      "explanationVi": "Rule (that) = phán quyết chính thức (toà án, trọng tài). Rule out = loại trừ một khả năng.",
+      "example": "The court ruled that the contract was invalid."
+    },
+    {
+      "word": "cross out",
+      "explanationVi": "Cross out = gạch bỏ chữ trên giấy (nghĩa đen). Rule out = loại trừ khả năng (nghĩa trừu tượng).",
+      "example": "Cross out any answers you think are wrong."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; common in medicine, journalism, police reports and technical troubleshooting. \"I wouldn't rule it out\" and \"X can't be ruled out\" are useful hedging phrases in both speech and writing.",
+  "ukUsNote": "Used in the same way in British and American English. In British sports reporting, a player is often \"ruled out of\" a match or the season because of injury.",
+  "mnemonic": "rule = cây thước kẻ: dùng thước kẻ một đường gạch \"ra ngoài\" (out) danh sách → loại trừ khả năng đó.",
+  "usageNotes": [
+    "Khi debug, mô tả quá trình loại trừ: First we ruled out the network, then the cache…",
+    "\"I wouldn't rule it out\" là cách trả lời khéo cho câu hỏi về kế hoạch tương lai trong IELTS Speaking."
+  ],
+  "relatedWords": ["exclude", "eliminate", "dismiss", "narrow down", "root cause", "diagnosis"],
+  "tags": ["phrasal-verb", "separable", "debugging", "hedging"]
+}

@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "vocabflow",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["start"],
+      "port": 3000
+    },
+    {
+      "name": "vocabflow-dev",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["dev"],
+      "port": 3000
+    },
+    {
+      "name": "vocabflow-qa",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["dev:qa"],
+      "port": 3001
+    }
+  ]
+}

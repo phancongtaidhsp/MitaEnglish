@@ -1,0 +1,326 @@
+{
+  "headword": "implement",
+  "lemma": "implement",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Development workflow",
+  "subtopic": "Building features & putting plans into action",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈɪm.plɪ.ment/", "us": "/ˈɪm.plə.ment/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "implements",
+          "pastSimple": "implemented",
+          "pastParticiple": "implemented",
+          "presentParticiple": "implementing",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Ngoại động từ, luôn cần tân ngữ đi liền sau (implement a policy). Rất hay dùng ở dạng bị động: \"The changes were implemented last month.\" Không dùng giới từ sau implement."
+      },
+      "meaningVi": "Thực hiện, triển khai, đưa (kế hoạch, quyết định, chính sách, quy trình) vào áp dụng trong thực tế.",
+      "definitionEn": "To start using a plan, decision, system or set of rules so that it actually happens in practice.",
+      "senseNoteVi": "Dùng khi một ý tưởng đã được quyết định và giờ được đưa vào thực tế: chính sách, quy định, quy trình, khuyến nghị, biện pháp. Phổ biến trong văn bản công việc, báo cáo và bài viết học thuật. Nhấn mạnh giai đoạn \"làm cho nó xảy ra\", không phải giai đoạn lên ý tưởng.",
+      "synonyms": [
+        {
+          "word": "carry out",
+          "meaningVi": "tiến hành, thực hiện",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Less formal and very common with tasks, plans, tests, orders and surveys. Implement sounds more official and is preferred for policies and systems.",
+          "example": "The QA team carried out a full regression test before the release."
+        },
+        {
+          "word": "put into practice",
+          "meaningVi": "áp dụng vào thực tế",
+          "partOfSpeech": "PHRASE",
+          "note": "Emphasises moving from theory or ideas to real action; often used with ideas, skills or lessons learned. Slightly more conversational than implement.",
+          "example": "I finally put into practice what I learned in the time-management course."
+        },
+        {
+          "word": "execute",
+          "meaningVi": "thực thi, tiến hành",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on doing a plan or strategy skilfully and completely; common in business talk (execute a strategy). It is much less common than implement with policies, laws or regulations.",
+          "example": "We had a good strategy, but we didn't execute it well in the second quarter."
+        },
+        {
+          "word": "roll out",
+          "meaningVi": "triển khai dần, đưa ra áp dụng rộng rãi",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Suggests introducing something to many people or places, often step by step. Use roll out for products, features and programmes reaching users; implement is broader.",
+          "example": "HR is rolling out the new leave policy to all offices in January."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "implement a policy",
+          "meaningVi": "thực thi một chính sách",
+          "example": "The company will implement a new remote-work policy from next quarter.",
+          "exampleVi": "Công ty sẽ áp dụng chính sách làm việc từ xa mới từ quý tới.",
+          "highlights": ["implement a new remote-work policy"]
+        },
+        {
+          "phrase": "implement changes",
+          "meaningVi": "triển khai các thay đổi",
+          "example": "It took the team about two sprints to implement the changes suggested in the audit.",
+          "exampleVi": "Nhóm mất khoảng hai sprint để triển khai các thay đổi được đề xuất trong đợt kiểm tra.",
+          "highlights": ["implement the changes"]
+        },
+        {
+          "phrase": "fully implement",
+          "meaningVi": "thực hiện đầy đủ, triệt để",
+          "example": "The new security checklist has not been fully implemented across all teams yet.",
+          "exampleVi": "Danh sách kiểm tra bảo mật mới vẫn chưa được áp dụng đầy đủ ở tất cả các nhóm.",
+          "highlights": ["fully implemented"]
+        },
+        {
+          "phrase": "implement recommendations",
+          "meaningVi": "thực hiện các khuyến nghị",
+          "example": "Management promised to implement the recommendations from the employee survey.",
+          "exampleVi": "Ban lãnh đạo hứa sẽ thực hiện các khuyến nghị từ cuộc khảo sát nhân viên.",
+          "highlights": ["implement the recommendations"]
+        },
+        {
+          "phrase": "implement a strategy",
+          "meaningVi": "triển khai một chiến lược",
+          "example": "The city council struggled to implement its strategy for reducing traffic congestion.",
+          "exampleVi": "Hội đồng thành phố gặp khó khăn trong việc triển khai chiến lược giảm ùn tắc giao thông.",
+          "highlights": ["implement its strategy"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint retrospective",
+          "en": "We agreed in the retro to implement a no-meeting Wednesday, so let's try it for a month and see how it goes.",
+          "vi": "Trong buổi retro chúng ta đã thống nhất áp dụng \"thứ Tư không họp\", vậy hãy thử trong một tháng xem sao.",
+          "highlights": ["implement"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem follow-up",
+          "en": "Two of the five action items from last quarter's postmortem still haven't been implemented.",
+          "vi": "Hai trong năm đầu việc cần làm từ buổi postmortem quý trước vẫn chưa được thực hiện.",
+          "highlights": ["implemented"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "Before we implement the new on-call rotation, I'd like to get feedback from the people who will actually be paged.",
+          "vi": "Trước khi áp dụng lịch trực on-call mới, tôi muốn lấy ý kiến của những người thực sự sẽ bị gọi trực.",
+          "highlights": ["implement"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Education",
+          "en": "I think schools should implement shorter lessons, because, honestly, most kids can't concentrate for ninety minutes straight.",
+          "vi": "Tôi nghĩ các trường nên áp dụng những tiết học ngắn hơn, vì thật lòng mà nói, phần lớn trẻ em không thể tập trung liền chín mươi phút.",
+          "highlights": ["implement"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – industrial pollution",
+          "en": "Unless strict penalties are implemented, many factories will continue to discharge untreated waste into rivers.",
+          "vi": "Nếu không áp dụng các hình phạt nghiêm khắc, nhiều nhà máy sẽ tiếp tục xả chất thải chưa qua xử lý ra sông.",
+          "highlights": ["implemented"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family life",
+          "en": "My parents implemented a no-phones-at-dinner rule, and our conversations actually got a lot better.",
+          "vi": "Bố mẹ tôi đặt ra quy tắc không dùng điện thoại trong bữa tối, và các cuộc trò chuyện của gia đình thực sự tốt hơn hẳn.",
+          "highlights": ["implemented"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "abandon",
+          "meaningVi": "từ bỏ",
+          "note": "To stop a plan or idea before or during carrying it out."
+        },
+        {
+          "word": "shelve",
+          "meaningVi": "gác lại, tạm hoãn",
+          "note": "To decide not to continue with a plan for now, possibly returning to it later."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "implements",
+          "pastSimple": "implemented",
+          "pastParticiple": "implemented",
+          "presentParticiple": "implementing",
+          "irregular": false
+        },
+        "prepositions": ["in"],
+        "notesVi": "Hay đi với \"in + ngôn ngữ/công nghệ\": implement it in Rust. Trong lập trình hướng đối tượng, \"class A implements interface B\" nghĩa là lớp A hiện thực interface B."
+      },
+      "meaningVi": "Hiện thực, viết code để xây dựng (một tính năng, hàm, thuật toán); cài đặt/hiện thực (một interface).",
+      "definitionEn": "In software, to write the code that makes a feature, function, algorithm or interface actually work.",
+      "senseNoteVi": "Nghĩa chuyên ngành phần mềm, dùng hằng ngày trong standup, ticket, code review. \"Implement a feature\" = code xong tính năng (chưa chắc đã deploy). Trong OOP, \"implement an interface\" = cung cấp code cụ thể cho các phương thức mà interface khai báo.",
+      "synonyms": [
+        {
+          "word": "build",
+          "meaningVi": "xây dựng, làm ra",
+          "partOfSpeech": "VERB",
+          "note": "More general and informal; covers design, coding and testing together. You cannot \"build an interface\" in the OOP sense; there you must say implement.",
+          "example": "We built the first version of the dashboard in just two weeks."
+        },
+        {
+          "word": "develop",
+          "meaningVi": "phát triển",
+          "partOfSpeech": "VERB",
+          "note": "Covers the whole process of creating software over time, not just writing the code for one specific piece. Sounds broader and more formal.",
+          "example": "Our team develops internal tools for the finance department."
+        },
+        {
+          "word": "code",
+          "meaningVi": "viết code, lập trình",
+          "partOfSpeech": "VERB",
+          "note": "Informal and focuses only on the act of typing the code. Implement suggests turning a design or specification into working software.",
+          "example": "She coded the whole prototype over one weekend."
+        },
+        {
+          "word": "write",
+          "meaningVi": "viết (code, hàm)",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and very common with function, test, script or query. It does not carry the idea of fulfilling a specification or contract.",
+          "example": "Can you write a quick script to clean up the old log files?"
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "implement a feature",
+          "meaningVi": "hiện thực một tính năng",
+          "example": "I've implemented the export feature, but it still needs a design review.",
+          "exampleVi": "Tôi đã code xong tính năng export, nhưng nó vẫn cần được review thiết kế.",
+          "highlights": ["implemented the export feature"]
+        },
+        {
+          "phrase": "implement an interface",
+          "meaningVi": "hiện thực một interface",
+          "example": "Every storage adapter has to implement the same interface, so we can swap them easily.",
+          "exampleVi": "Mọi adapter lưu trữ đều phải hiện thực cùng một interface, nhờ đó ta có thể thay thế chúng dễ dàng.",
+          "highlights": ["implement the same interface"]
+        },
+        {
+          "phrase": "implement an algorithm",
+          "meaningVi": "cài đặt một thuật toán",
+          "example": "For the interview, they asked me to implement a simple rate-limiting algorithm on a whiteboard.",
+          "exampleVi": "Trong buổi phỏng vấn, họ yêu cầu tôi cài đặt một thuật toán giới hạn tần suất đơn giản trên bảng trắng.",
+          "highlights": ["implement a simple rate-limiting algorithm"]
+        },
+        {
+          "phrase": "implement the logic",
+          "meaningVi": "viết phần logic",
+          "example": "The UI is done; we just need to implement the validation logic on the backend.",
+          "exampleVi": "Phần giao diện đã xong; chúng ta chỉ cần viết logic kiểm tra dữ liệu ở phía backend.",
+          "highlights": ["implement the validation logic"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "Yesterday I implemented the retry logic for the payment webhook, and today I'm writing tests for it.",
+          "vi": "Hôm qua tôi đã viết xong logic retry cho webhook thanh toán, hôm nay tôi viết test cho nó.",
+          "highlights": ["implemented"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This class implements the Cache interface, but the evict method just throws an error, so it isn't really usable yet.",
+          "vi": "Lớp này hiện thực interface Cache, nhưng phương thức evict chỉ ném lỗi, nên thực ra chưa dùng được.",
+          "highlights": ["implements"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "How long do you think it'll take to implement pagination on the orders endpoint?",
+          "vi": "Bạn nghĩ sẽ mất bao lâu để làm phân trang cho endpoint orders?",
+          "highlights": ["implement"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "implement", "partOfSpeech": "VERB", "meaningVi": "thực hiện, triển khai; hiện thực (code)" },
+    { "word": "implementation", "partOfSpeech": "NOUN", "meaningVi": "sự thực hiện; bản hiện thực (của code, interface)" },
+    { "word": "implementer", "partOfSpeech": "NOUN", "meaningVi": "người/đơn vị thực hiện" },
+    { "word": "implement", "partOfSpeech": "NOUN", "meaningVi": "dụng cụ, nông cụ (phát âm khác: /ˈɪm.plɪ.mənt/)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "implement + plan/policy/changes/feature",
+      "example": "We'll implement the feedback from the design review before the demo.",
+      "exampleVi": "Chúng ta sẽ áp dụng các góp ý từ buổi review thiết kế trước buổi demo."
+    },
+    {
+      "pattern": "something + be implemented (+ by/in + something)",
+      "example": "The parser is implemented in Rust for performance reasons.",
+      "exampleVi": "Bộ parser được viết bằng Rust vì lý do hiệu năng."
+    },
+    {
+      "pattern": "the implementation of + noun",
+      "example": "The implementation of the new billing system was delayed by a month.",
+      "exampleVi": "Việc triển khai hệ thống thanh toán mới bị chậm một tháng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to implement on this plan quickly.",
+      "correct": "We need to implement this plan quickly.",
+      "explanationVi": "Implement là ngoại động từ, đi thẳng với tân ngữ; không thêm \"on\" theo kiểu \"thực hiện trên\"."
+    },
+    {
+      "incorrect": "I implemented the feature to production yesterday.",
+      "correct": "I deployed the feature to production yesterday. / I implemented the feature yesterday.",
+      "explanationVi": "Implement là viết code/làm ra tính năng; đưa code lên môi trường production là \"deploy\". Người Việt hay dùng \"triển khai\" cho cả hai nên dễ nhầm."
+    },
+    {
+      "incorrect": "The implement of the new process took three months.",
+      "correct": "The implementation of the new process took three months.",
+      "explanationVi": "Danh từ chỉ \"việc thực hiện\" là implementation. \"An implement\" (danh từ) nghĩa là dụng cụ, nông cụ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "deploy",
+      "explanationVi": "Implement = viết code/xây dựng tính năng hoặc đưa kế hoạch vào áp dụng. Deploy = đưa phiên bản phần mềm đã có lên môi trường chạy (staging, production). Một tính năng có thể đã implement xong nhưng chưa deploy.",
+      "example": "The feature is implemented and merged, but we won't deploy it until Monday."
+    },
+    {
+      "word": "complement",
+      "explanationVi": "Complement = bổ sung, làm hoàn chỉnh cho nhau. Chỉ giống implement ở phần đuôi -plement, nghĩa hoàn toàn khác.",
+      "example": "The written guide complements the video tutorial."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and extremely common in tech teams (tickets, standups, PRs). Outside tech, \"implement a policy/strategy\" sounds rather formal and is typical of reports, news and academic writing; in casual speech people often say \"put in place\" or \"start using\".",
+  "ukUsNote": "Same spelling and meaning in British and American English. The verb ends in /-ment/ with a full vowel, while the noun \"an implement\" (a tool) usually ends in a weak /-mənt/.",
+  "mnemonic": "Gốc Latin \"implere\" = lấp đầy. Hãy tưởng tượng một kế hoạch hay một interface còn \"rỗng\": implement là lấp đầy nó bằng hành động thật hoặc bằng code thật.",
+  "usageNotes": [
+    "Trong tech: implement (viết code) → merge (gộp vào nhánh chính) → deploy (đưa lên môi trường) → release (phát hành cho người dùng).",
+    "Danh từ \"implementation\" trong code còn có nghĩa là \"bản hiện thực cụ thể\": \"There are two implementations of this interface.\"",
+    "Trong văn viết học thuật, \"implement\" thường đi với measures, policies, regulations, reforms, strategies."
+  ],
+  "relatedWords": ["implementation detail", "deploy", "carry out", "put in place", "interface", "specification"],
+  "tags": ["development", "planning", "policy"]
+}

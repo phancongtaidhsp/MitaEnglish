@@ -1,0 +1,220 @@
+{
+  "headword": "investigate",
+  "lemma": "investigate",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging & incidents",
+  "subtopic": "Looking into problems",
+  "priority": 5,
+  "pronunciation": { "uk": "/ɪnˈves.tɪ.ɡeɪt/", "us": "/ɪnˈves.tə.ɡeɪt/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "investigates",
+          "pastSimple": "investigated",
+          "pastParticiple": "investigated",
+          "presentParticiple": "investigating",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Có thể dùng có tân ngữ (investigate the issue) hoặc không (We're investigating.). Thường theo sau bởi mệnh đề wh-: investigate why/how/whether... Không dùng \"investigate about\" hay \"investigate into\"; danh từ thì nói \"an investigation into\"."
+      },
+      "meaningVi": "Điều tra, tìm hiểu kỹ, xem xét cẩn thận để tìm ra sự thật hoặc nguyên nhân của một vấn đề.",
+      "definitionEn": "To examine a problem, event or situation carefully in order to discover the facts or the reason behind it.",
+      "senseNoteVi": "Trong công việc kỹ thuật, \"investigate\" là bước đầu khi có bug hoặc sự cố: tìm hiểu xem chuyện gì đang xảy ra và vì sao. Câu \"We're investigating\" là câu chuẩn trong kênh sự cố và trang trạng thái (status page). Ngoài đời, dùng cho cảnh sát, nhà báo, nhà khoa học, cơ quan chức năng.",
+      "synonyms": [
+        {
+          "word": "look into",
+          "meaningVi": "xem xét, tìm hiểu",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Less formal and very common in speech and Slack. It can suggest a lighter, first check; investigate sounds more serious and thorough.",
+          "example": "I'll look into the failing test after lunch."
+        },
+        {
+          "word": "examine",
+          "meaningVi": "xem xét kỹ, kiểm tra",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on looking closely at a specific thing (logs, data, a document). Investigate is about finding out what happened overall.",
+          "example": "We examined the heap dump and found thousands of unclosed connections."
+        },
+        {
+          "word": "dig into",
+          "meaningVi": "đào sâu, tìm hiểu kỹ",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; suggests spending real effort going deep into details. Common in engineering chat, not used in formal writing.",
+          "example": "Let me dig into the metrics and see when the memory started climbing."
+        },
+        {
+          "word": "probe",
+          "meaningVi": "thăm dò, điều tra sâu",
+          "partOfSpeech": "VERB",
+          "note": "Formal or journalistic; often used for official inquiries (probe into corruption). Sounds dramatic for everyday bugs.",
+          "example": "Regulators are probing the bank's lending practices."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "investigate the issue",
+          "meaningVi": "điều tra vấn đề",
+          "example": "Thanks for reporting this; our team is investigating the issue and will update you by end of day.",
+          "exampleVi": "Cảm ơn bạn đã báo lỗi; nhóm chúng tôi đang điều tra vấn đề và sẽ cập nhật cho bạn trước cuối ngày.",
+          "highlights": ["investigating the issue"]
+        },
+        {
+          "phrase": "investigate further",
+          "meaningVi": "điều tra thêm, tìm hiểu sâu hơn",
+          "example": "The logs don't show anything unusual, so we'll need to investigate further with tracing enabled.",
+          "exampleVi": "Log không cho thấy điều gì bất thường, nên chúng ta cần tìm hiểu sâu hơn với tracing được bật.",
+          "highlights": ["investigate further"]
+        },
+        {
+          "phrase": "thoroughly investigate",
+          "meaningVi": "điều tra kỹ lưỡng",
+          "example": "Every data-loss incident must be thoroughly investigated, even if no customer noticed it.",
+          "exampleVi": "Mọi sự cố mất dữ liệu đều phải được điều tra kỹ lưỡng, ngay cả khi không khách hàng nào nhận ra.",
+          "highlights": ["thoroughly investigated"]
+        },
+        {
+          "phrase": "investigate a complaint",
+          "meaningVi": "xem xét, điều tra một khiếu nại",
+          "example": "The hotel manager promised to investigate our complaint about the noisy air conditioner.",
+          "exampleVi": "Quản lý khách sạn hứa sẽ xem xét khiếu nại của chúng tôi về chiếc máy lạnh ồn ào.",
+          "highlights": ["investigate our complaint"]
+        },
+        {
+          "phrase": "investigate the cause",
+          "meaningVi": "điều tra nguyên nhân",
+          "example": "Engineers from the airline are investigating the cause of the delay.",
+          "exampleVi": "Các kỹ sư của hãng hàng không đang điều tra nguyên nhân gây ra sự chậm trễ.",
+          "highlights": ["investigating the cause"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel on Slack",
+          "en": "We're seeing elevated 5xx errors on checkout. I'm investigating and will post an update in fifteen minutes.",
+          "vi": "Chúng ta đang thấy lỗi 5xx tăng cao ở luồng checkout. Tôi đang điều tra và sẽ cập nhật sau mười lăm phút.",
+          "highlights": ["investigating"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Bug triage",
+          "en": "Could someone investigate why the nightly job sometimes runs twice? It isn't urgent, but it's wasting compute.",
+          "vi": "Có ai tìm hiểu giúp vì sao job chạy đêm thỉnh thoảng chạy hai lần không? Không gấp, nhưng nó đang lãng phí tài nguyên tính toán.",
+          "highlights": ["investigate"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "I investigated the drop in sign-ups, and it turns out the verification email was landing in spam for Outlook users.",
+          "vi": "Tôi đã tìm hiểu vụ lượng đăng ký giảm, hóa ra email xác thực bị rơi vào thư rác với người dùng Outlook.",
+          "highlights": ["investigated"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Media and news",
+          "en": "I really admire journalists who spend months investigating stories that powerful people would rather keep hidden.",
+          "vi": "Tôi rất ngưỡng mộ những nhà báo dành hàng tháng trời điều tra những câu chuyện mà người có quyền lực muốn che giấu.",
+          "highlights": ["investigating"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Crime and justice",
+          "en": "When police fail to investigate minor offences properly, public confidence in the justice system gradually declines.",
+          "vi": "Khi cảnh sát không điều tra đúng mức các vi phạm nhỏ, niềm tin của công chúng vào hệ thống tư pháp sẽ dần suy giảm.",
+          "highlights": ["investigate"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At home",
+          "en": "There's a strange smell coming from the kitchen, so I'm going to go and investigate.",
+          "vi": "Có mùi lạ từ trong bếp bốc ra, để tôi đi xem thử là gì.",
+          "highlights": ["investigate"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "ignore",
+          "meaningVi": "phớt lờ, bỏ qua",
+          "note": "To pay no attention to a problem instead of looking into it."
+        },
+        {
+          "word": "overlook",
+          "meaningVi": "bỏ sót, không để ý",
+          "note": "To fail to notice or consider something, usually by accident."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "investigate", "partOfSpeech": "VERB", "meaningVi": "điều tra, tìm hiểu" },
+    { "word": "investigation", "partOfSpeech": "NOUN", "meaningVi": "cuộc điều tra, sự điều tra" },
+    { "word": "investigator", "partOfSpeech": "NOUN", "meaningVi": "điều tra viên, người điều tra" },
+    { "word": "investigative", "partOfSpeech": "ADJECTIVE", "meaningVi": "mang tính điều tra (investigative journalism)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "investigate + noun (the issue/the cause/the incident)",
+      "example": "The SRE team is investigating the incident that took down the search API.",
+      "exampleVi": "Nhóm SRE đang điều tra sự cố đã làm sập API tìm kiếm."
+    },
+    {
+      "pattern": "investigate + why/how/whether + clause",
+      "example": "We need to investigate whether the bug also affects the mobile app.",
+      "exampleVi": "Chúng ta cần tìm hiểu xem lỗi này có ảnh hưởng tới app di động không."
+    },
+    {
+      "pattern": "an investigation into + noun",
+      "example": "An investigation into the data leak is still ongoing.",
+      "exampleVi": "Cuộc điều tra về vụ rò rỉ dữ liệu vẫn đang diễn ra."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I'm investigating about the login bug.",
+      "correct": "I'm investigating the login bug. / I'm looking into the login bug.",
+      "explanationVi": "Investigate là ngoại động từ, không cần \"about\". Người Việt hay dịch \"điều tra về\" nên thêm about."
+    },
+    {
+      "incorrect": "We will investigate into the cause of the outage.",
+      "correct": "We will investigate the cause of the outage. / We will carry out an investigation into the cause of the outage.",
+      "explanationVi": "\"Into\" chỉ đi với danh từ investigation, không đi với động từ investigate."
+    },
+    {
+      "incorrect": "I need to investigate English grammar for my exam.",
+      "correct": "I need to study/review English grammar for my exam.",
+      "explanationVi": "Investigate dùng khi tìm ra sự thật hoặc nguyên nhân của một vấn đề cụ thể, không dùng cho việc học hay ôn bài."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "research",
+      "explanationVi": "Research = nghiên cứu một chủ đề một cách hệ thống để có kiến thức mới (thường lâu dài, học thuật). Investigate = tìm ra sự thật/nguyên nhân của một sự việc hoặc vấn đề cụ thể.",
+      "example": "She researches distributed databases; last week she investigated a replication bug in ours."
+    },
+    {
+      "word": "invest",
+      "explanationVi": "Invest = đầu tư (tiền, thời gian). Chỉ giống phần đầu chữ, nghĩa hoàn toàn khác investigate.",
+      "example": "The company invested heavily in observability tools."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; suitable for Slack, emails, status pages and formal reports alike. In casual team chat \"look into\" or \"dig into\" is often more natural for small issues.",
+  "ukUsNote": "Same spelling and meaning in British and American English. Note the related spellings in the examples: British \"offences\", American \"offenses\".",
+  "mnemonic": "Gốc Latin \"vestigium\" = dấu chân (cùng gốc với \"vestige\" = dấu vết). In-vestig-ate = lần theo dấu chân để tìm ra sự thật, giống thám tử lần theo log để tìm ra lỗi.",
+  "usageNotes": [
+    "Trên status page, các trạng thái sự cố thường theo thứ tự: Investigating → Identified → Monitoring → Resolved.",
+    "\"Under investigation\" = đang được điều tra: \"The cause is still under investigation.\""
+  ],
+  "relatedWords": ["look into", "troubleshoot", "debug", "root cause", "incident", "investigation"],
+  "tags": ["debugging", "incident", "problem-solving"]
+}

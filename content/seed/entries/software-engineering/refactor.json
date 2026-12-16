@@ -1,0 +1,217 @@
+{
+  "headword": "refactor",
+  "lemma": "refactor",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code quality",
+  "subtopic": "Improving code structure",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌriːˈfæk.tə/", "us": "/ˌriːˈfæk.tɚ/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "refactors",
+          "pastSimple": "refactored",
+          "pastParticiple": "refactored",
+          "presentParticiple": "refactoring",
+          "irregular": false
+        },
+        "prepositions": ["into", "out of"],
+        "notesVi": "Thường có tân ngữ: refactor the module. Cũng dùng không tân ngữ: \"Let's refactor before adding more features.\" Mẫu hay gặp: refactor A into B (tách/chuyển A thành B), refactor X out of Y (tách X ra khỏi Y). Danh từ: refactoring (không đếm được) hoặc \"a refactor\" (khẩu ngữ, đếm được)."
+      },
+      "meaningVi": "Refactor, tái cấu trúc code: sắp xếp lại, viết lại phần bên trong cho gọn gàng, dễ hiểu, dễ sửa hơn mà không thay đổi hành vi bên ngoài.",
+      "definitionEn": "To improve the internal structure of existing code so it is cleaner and easier to change, without changing what the program does.",
+      "senseNoteVi": "Điểm mấu chốt: hành vi (behavior) giữ nguyên. Nếu bạn thêm tính năng hoặc sửa bug thì đó không còn là refactor thuần túy. Kỹ sư Việt thường giữ nguyên từ \"refactor\" trong giao tiếp. Nên có test tốt trước khi refactor để chắc chắn không làm hỏng gì.",
+      "synonyms": [
+        {
+          "word": "restructure",
+          "meaningVi": "tái cấu trúc",
+          "partOfSpeech": "VERB",
+          "note": "More general and also used for companies, debts and documents. It does not carry the strict software rule that behaviour must stay the same.",
+          "example": "We restructured the documentation so each service has its own page."
+        },
+        {
+          "word": "clean up",
+          "meaningVi": "dọn dẹp (code)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and usually smaller in scope: removing dead code, renaming variables, fixing formatting. Refactor can mean a much bigger structural change.",
+          "example": "I cleaned up the unused imports before opening the PR."
+        },
+        {
+          "word": "rework",
+          "meaningVi": "làm lại, chỉnh sửa lại",
+          "partOfSpeech": "VERB",
+          "note": "Neutral; means changing something to improve it, and the result may behave differently. Refactor specifically keeps behaviour the same.",
+          "example": "Design asked us to rework the onboarding flow after the user tests."
+        },
+        {
+          "word": "rewrite",
+          "meaningVi": "viết lại (từ đầu)",
+          "partOfSpeech": "VERB",
+          "note": "Not interchangeable in careful use: a rewrite usually replaces code from scratch, often with new technology. Refactoring changes existing code step by step.",
+          "example": "They rewrote the whole backend in Go over six months."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "refactor the code",
+          "meaningVi": "refactor code",
+          "example": "Let's refactor the code a little before anyone else has to work on it.",
+          "exampleVi": "Hãy refactor code một chút trước khi có người khác phải làm việc với nó.",
+          "highlights": ["refactor the code"]
+        },
+        {
+          "phrase": "refactor A into B",
+          "meaningVi": "refactor/tách A thành B",
+          "example": "I refactored the 600-line controller into four small, testable services.",
+          "exampleVi": "Tôi đã refactor controller 600 dòng thành bốn service nhỏ, dễ kiểm thử.",
+          "highlights": ["refactored", "into"]
+        },
+        {
+          "phrase": "a major refactor",
+          "meaningVi": "một đợt refactor lớn",
+          "example": "The data layer needs a major refactor before we can support multiple databases.",
+          "exampleVi": "Tầng dữ liệu cần một đợt refactor lớn trước khi chúng ta có thể hỗ trợ nhiều cơ sở dữ liệu.",
+          "highlights": ["a major refactor"]
+        },
+        {
+          "phrase": "safely refactor",
+          "meaningVi": "refactor một cách an toàn",
+          "example": "Without integration tests, we can't safely refactor the checkout flow.",
+          "exampleVi": "Không có integration test, chúng ta không thể refactor luồng checkout một cách an toàn.",
+          "highlights": ["safely refactor"]
+        },
+        {
+          "phrase": "refactor out",
+          "meaningVi": "tách (một phần code) ra",
+          "example": "Could you refactor the date parsing out of this component into a shared helper?",
+          "exampleVi": "Bạn có thể tách phần xử lý ngày tháng ra khỏi component này thành một helper dùng chung không?",
+          "highlights": ["refactor", "out of"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Before we add a third payment provider, could we refactor this switch statement into a strategy pattern?",
+          "vi": "Trước khi thêm nhà cung cấp thanh toán thứ ba, chúng ta có thể refactor câu lệnh switch này thành strategy pattern không?",
+          "highlights": ["refactor"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "I'd like to set aside two days to refactor the auth module, because every small change there seems to break something.",
+          "vi": "Tôi muốn dành ra hai ngày để refactor module xác thực, vì mỗi thay đổi nhỏ ở đó dường như đều làm hỏng thứ gì đó.",
+          "highlights": ["refactor"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request description",
+          "en": "No functional changes: this PR only refactors the date utilities and adds the missing unit tests.",
+          "vi": "Không thay đổi chức năng: PR này chỉ refactor các hàm tiện ích xử lý ngày tháng và bổ sung các unit test còn thiếu.",
+          "highlights": ["refactors"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a product manager",
+          "en": "Refactoring won't give users anything new this sprint, but it'll make the next three features much quicker to build.",
+          "vi": "Refactor sẽ không mang lại gì mới cho người dùng trong sprint này, nhưng nó sẽ giúp ba tính năng tiếp theo làm nhanh hơn nhiều.",
+          "highlights": ["Refactoring"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "A big part of my job is refactoring old code, which is a bit like tidying a messy room so that the next person can actually find things.",
+          "vi": "Một phần lớn công việc của tôi là refactor code cũ, nó hơi giống như dọn dẹp một căn phòng bừa bộn để người đến sau thật sự tìm được đồ.",
+          "highlights": ["refactoring"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and business",
+          "en": "Firms that never give engineers time to refactor their software often find that each new feature becomes slower and more costly to deliver.",
+          "vi": "Những doanh nghiệp không bao giờ cho kỹ sư thời gian để tái cấu trúc phần mềm thường nhận ra rằng mỗi tính năng mới lại càng chậm và tốn kém hơn để hoàn thành.",
+          "highlights": ["refactor"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Chatting with friends",
+          "en": "My flatmate jokes that he \"refactored\" the kitchen by moving everything he actually uses into one drawer.",
+          "vi": "Bạn cùng phòng tôi đùa rằng cậu ấy đã \"refactor\" căn bếp bằng cách dồn hết những thứ thực sự dùng vào một ngăn kéo.",
+          "highlights": ["refactored"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "refactor", "partOfSpeech": "VERB", "meaningVi": "refactor, tái cấu trúc code" },
+    { "word": "refactoring", "partOfSpeech": "NOUN", "meaningVi": "việc refactor (không đếm được); một phép refactor cụ thể (đếm được)" },
+    { "word": "refactor", "partOfSpeech": "NOUN", "meaningVi": "(khẩu ngữ) một đợt refactor: \"a big refactor\"" },
+    { "word": "factor", "partOfSpeech": "VERB", "meaningVi": "(toán) phân tích thành thừa số — gốc của từ refactor" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "refactor + noun (code/module/function)",
+      "example": "I'll refactor the notification module after the release.",
+      "exampleVi": "Tôi sẽ refactor module thông báo sau đợt phát hành."
+    },
+    {
+      "pattern": "refactor + A + into + B",
+      "example": "We refactored the giant config file into one file per environment.",
+      "exampleVi": "Chúng tôi đã tách file cấu hình khổng lồ thành mỗi môi trường một file."
+    },
+    {
+      "pattern": "do / need + some refactoring",
+      "example": "This class needs some refactoring before it's ready for new requirements.",
+      "exampleVi": "Lớp này cần refactor một chút trước khi sẵn sàng cho các yêu cầu mới."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I refactored the function to fix the timeout bug.",
+      "correct": "I fixed the timeout bug and then refactored the function.",
+      "explanationVi": "Refactor nghĩa là thay đổi cấu trúc mà không thay đổi hành vi. Sửa bug làm thay đổi hành vi, nên nên nói tách bạch hai việc (và tốt nhất là tách thành hai commit)."
+    },
+    {
+      "incorrect": "We refactored the whole system from scratch in Rust.",
+      "correct": "We rewrote the whole system from scratch in Rust.",
+      "explanationVi": "Làm lại từ đầu, nhất là bằng ngôn ngữ khác, là rewrite chứ không phải refactor."
+    },
+    {
+      "incorrect": "This code needs a refactoring urgently.",
+      "correct": "This code urgently needs refactoring. / This code needs a refactor.",
+      "explanationVi": "Refactoring thường dùng như danh từ không đếm được (needs refactoring). Nếu muốn đếm được thì nói \"a refactor\" (khẩu ngữ)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "optimize",
+      "explanationVi": "Optimize = làm cho chạy nhanh hơn/tốn ít tài nguyên hơn (có thể khiến code khó đọc hơn). Refactor = làm cho code sạch và dễ bảo trì hơn, không nhắm tới tốc độ.",
+      "example": "First refactor the query builder so it's readable, then optimize the slow queries."
+    },
+    {
+      "word": "refractor",
+      "explanationVi": "Refractor (có chữ r) là kính thiên văn khúc xạ, và \"refractory\" là tính từ chịu nhiệt/khó điều trị. Không liên quan tới code; đừng viết nhầm.",
+      "example": "He bought a small refractor telescope to photograph the moon."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "A technical term used naturally at every level of formality inside engineering teams. With non-technical people, explain it as \"cleaning up and reorganising the code without changing what it does\".",
+  "ukUsNote": "Same spelling in both varieties. The final syllable is /tə/ in British English and /tɚ/ in American English.",
+  "mnemonic": "\"Re-\" (lại) + \"factor\" (phân tích thừa số): giống như phân tích lại 12 = 3 × 4 thành 2 × 6 — kết quả vẫn là 12, chỉ cách sắp xếp bên trong thay đổi. Refactor: code vẫn làm đúng việc cũ, chỉ cấu trúc bên trong gọn hơn.",
+  "usageNotes": [
+    "\"Boy Scout rule\": luôn để code sạch hơn một chút so với lúc bạn tìm thấy — tức refactor nhỏ, thường xuyên.",
+    "Trong PR, ghi rõ \"refactor only\" hoặc \"no functional changes\" giúp reviewer biết không cần tìm thay đổi hành vi.",
+    "Một số commit convention dùng tiền tố \"refactor:\" cho các commit chỉ tái cấu trúc."
+  ],
+  "relatedWords": ["tech debt", "code smell", "clean code", "rewrite", "maintainability", "unit test"],
+  "tags": ["code-quality", "code-review", "development"]
+}

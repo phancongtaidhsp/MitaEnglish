@@ -1,0 +1,12 @@
+node_modules
+.next
+src/generated
+data
+e2e/.data
+tests/.data
+test-results
+playwright-report
+pnpm-lock.yaml
+prisma/migrations
+content/seed/entries
+docs/screenshots

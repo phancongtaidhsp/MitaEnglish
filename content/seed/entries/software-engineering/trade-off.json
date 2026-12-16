@@ -1,0 +1,203 @@
+{
+  "headword": "trade-off",
+  "lemma": "trade-off",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "System design & decision-making",
+  "subtopic": "Weighing options",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈtreɪd.ɒf/", "us": "/ˈtreɪd.ɑːf/" },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "trade-offs",
+        "prepositions": ["between", "for"],
+        "notesVi": "Danh từ đếm được: a trade-off, trade-offs. Mẫu chính: a trade-off between A and B. Hay dùng: \"The trade-off is that...\" để nói cái giá phải trả. Động từ tương ứng là cụm \"trade off\" (không gạch nối): trade off A against/for B."
+      },
+      "meaningVi": "Sự đánh đổi: chấp nhận mất đi hoặc giảm một thứ để có được nhiều hơn một thứ khác mà mình cần hơn.",
+      "definitionEn": "A situation where you accept less of one good thing in order to get more of another good thing that matters more to you.",
+      "senseNoteVi": "Từ cực kỳ quan trọng trong thiết kế hệ thống: không có giải pháp hoàn hảo, chỉ có đánh đổi (tốc độ vs. độ chính xác, chi phí vs. hiệu năng, nhất quán vs. sẵn sàng). Ngoài công việc, dùng cho mọi lựa chọn trong cuộc sống: lương cao vs. thời gian cho gia đình. Nói \"What are the trade-offs?\" cho thấy bạn suy nghĩ chín chắn.",
+      "synonyms": [
+        {
+          "word": "compromise",
+          "meaningVi": "sự thỏa hiệp",
+          "partOfSpeech": "NOUN",
+          "note": "Usually an agreement between people where each side gives up something. A trade-off is often a choice between qualities, with no other person involved.",
+          "example": "After a long discussion, we reached a compromise on the release date."
+        },
+        {
+          "word": "balancing act",
+          "meaningVi": "việc cân bằng (giữa nhiều yêu cầu)",
+          "partOfSpeech": "PHRASE",
+          "note": "Describes the ongoing effort of managing several competing demands at once. It focuses on the difficulty, not on what you give up.",
+          "example": "Being a tech lead is a constant balancing act between coding and meetings."
+        },
+        {
+          "word": "price",
+          "meaningVi": "cái giá (phải trả)",
+          "partOfSpeech": "NOUN",
+          "note": "Used in phrases like \"the price of\" or \"the price you pay for\" to name only the disadvantage. A trade-off includes both what you gain and what you lose.",
+          "example": "Losing some privacy is the price we pay for free online services."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a trade-off between A and B",
+          "meaningVi": "sự đánh đổi giữa A và B",
+          "example": "There's always a trade-off between consistency and availability in distributed systems.",
+          "exampleVi": "Trong hệ phân tán luôn có sự đánh đổi giữa tính nhất quán và tính sẵn sàng.",
+          "highlights": ["a trade-off between"]
+        },
+        {
+          "phrase": "make a trade-off",
+          "meaningVi": "chấp nhận đánh đổi",
+          "example": "We made a conscious trade-off: simpler code now, even if it means some duplication.",
+          "exampleVi": "Chúng tôi đã chủ động đánh đổi: code đơn giản hơn lúc này, dù phải chấp nhận một chút trùng lặp.",
+          "highlights": ["made a conscious trade-off"]
+        },
+        {
+          "phrase": "an acceptable trade-off",
+          "meaningVi": "một sự đánh đổi chấp nhận được",
+          "example": "A few seconds of stale data is an acceptable trade-off for a much cheaper infrastructure bill.",
+          "exampleVi": "Dữ liệu cũ vài giây là một sự đánh đổi chấp nhận được để có hóa đơn hạ tầng rẻ hơn nhiều.",
+          "highlights": ["an acceptable trade-off"]
+        },
+        {
+          "phrase": "weigh the trade-offs",
+          "meaningVi": "cân nhắc các mặt đánh đổi",
+          "example": "Let's weigh the trade-offs of each database before we commit to one.",
+          "exampleVi": "Hãy cân nhắc các mặt được mất của từng loại database trước khi chọn hẳn một cái.",
+          "highlights": ["weigh the trade-offs"]
+        },
+        {
+          "phrase": "worth the trade-off",
+          "meaningVi": "đáng để đánh đổi",
+          "example": "The commute is long, but the cheaper rent is worth the trade-off.",
+          "exampleVi": "Đường đi làm thì xa, nhưng tiền thuê nhà rẻ hơn thì đáng để đánh đổi.",
+          "highlights": ["worth the trade-off"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "Caching the user profile makes responses much faster; the trade-off is that updates can take up to five minutes to appear.",
+          "vi": "Cache hồ sơ người dùng giúp phản hồi nhanh hơn nhiều; cái giá phải đánh đổi là các cập nhật có thể mất tới năm phút mới hiển thị.",
+          "highlights": ["trade-off"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Every option here involves trade-offs, so let's list them in the design doc instead of arguing in circles.",
+          "vi": "Phương án nào ở đây cũng có sự đánh đổi, nên hãy liệt kê chúng trong tài liệu thiết kế thay vì tranh luận vòng vo.",
+          "highlights": ["trade-offs"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a product manager",
+          "en": "We can ship by Friday if we leave out the admin screen. Is that a trade-off you're comfortable with?",
+          "vi": "Chúng ta có thể ra mắt trước thứ Sáu nếu bỏ màn hình admin lại. Anh/chị có chấp nhận sự đánh đổi đó không?",
+          "highlights": ["trade-off"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Work and family life",
+          "en": "Moving to Ho Chi Minh City would mean a higher salary, but the trade-off would be less time with my family and a lot more stress.",
+          "vi": "Chuyển vào Thành phố Hồ Chí Minh sẽ có lương cao hơn, nhưng cái giá phải đánh đổi là ít thời gian bên gia đình hơn và căng thẳng hơn nhiều.",
+          "highlights": ["trade-off"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Economic growth vs environment",
+          "en": "Developing countries often face a difficult trade-off between rapid industrial growth and the protection of their natural environment.",
+          "vi": "Các nước đang phát triển thường phải đối mặt với sự đánh đổi khó khăn giữa tăng trưởng công nghiệp nhanh và bảo vệ môi trường tự nhiên.",
+          "highlights": ["trade-off"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "Budget airlines are cheap, but the trade-off is almost no legroom and a fee for every bag.",
+          "vi": "Hãng bay giá rẻ thì rẻ thật, nhưng đổi lại là chỗ để chân gần như không có và hành lý nào cũng mất phí.",
+          "highlights": ["trade-off"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "win-win",
+          "meaningVi": "đôi bên cùng có lợi (không phải hy sinh gì)",
+          "note": "Informal; a situation where you gain on both sides instead of giving something up. Strictly a contrasting idea rather than a direct antonym."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "trade-off", "partOfSpeech": "NOUN", "meaningVi": "sự đánh đổi" },
+    { "word": "trade off", "partOfSpeech": "PHRASAL_VERB", "meaningVi": "đánh đổi (trade off A against/for B)" },
+    { "word": "trade", "partOfSpeech": "VERB", "meaningVi": "trao đổi, buôn bán" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a trade-off between A and B",
+      "example": "Choosing an instance type is a trade-off between cost and performance.",
+      "exampleVi": "Chọn loại instance là sự đánh đổi giữa chi phí và hiệu năng."
+    },
+    {
+      "pattern": "the trade-off is that + clause",
+      "example": "Serverless scales automatically; the trade-off is that cold starts add latency.",
+      "exampleVi": "Serverless tự động mở rộng; đổi lại là cold start làm tăng độ trễ."
+    },
+    {
+      "pattern": "trade off A against/for B (phrasal verb)",
+      "example": "We traded off some flexibility for a much simpler deployment.",
+      "exampleVi": "Chúng tôi đánh đổi một chút linh hoạt để có quy trình deploy đơn giản hơn nhiều."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "It's a trade-off of speed and accuracy.",
+      "correct": "It's a trade-off between speed and accuracy.",
+      "explanationVi": "Khi nêu hai thứ được cân nhắc, dùng \"between A and B\"."
+    },
+    {
+      "incorrect": "We need to trade-off quality for speed.",
+      "correct": "We need to trade off quality for speed.",
+      "explanationVi": "Danh từ có gạch nối (a trade-off), còn cụm động từ thì không (to trade off)."
+    },
+    {
+      "incorrect": "This solution has no any trade-off.",
+      "correct": "This solution has no trade-offs. / There are no trade-offs with this solution.",
+      "explanationVi": "Không dùng \"no any\". Trade-off đếm được nên thường dùng số nhiều sau \"no\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "compromise",
+      "explanationVi": "Compromise = thỏa hiệp giữa các bên (mỗi người nhượng bộ một chút). Trade-off = đánh đổi giữa các giá trị/thuộc tính, có thể chỉ một người tự quyết định.",
+      "example": "The team reached a compromise, and the design still has a clear trade-off between speed and cost."
+    },
+    {
+      "word": "payoff",
+      "explanationVi": "Payoff = lợi ích, thành quả nhận được (thường sau nỗ lực). Trade-off = cả cái được lẫn cái mất trong một lựa chọn.",
+      "example": "The payoff of the migration was a 40% cost reduction; the trade-off was three months of slower feature work."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; equally at home in design discussions, business meetings, news and academic essays. Using it is a sign of balanced, mature reasoning in both engineering and IELTS contexts.",
+  "ukUsNote": "British English usually writes \"trade-off\"; American English uses both \"trade-off\" and the closed form \"tradeoff\", which is common in tech writing.",
+  "mnemonic": "\"Trade\" = trao đổi, \"off\" = bỏ đi: trao đi một thứ (bỏ bớt nó) để đổi lấy thứ khác. Giống như đổi vài giờ ngủ lấy thêm thời gian chơi game — được cái này thì mất cái kia.",
+  "usageNotes": [
+    "Định lý CAP và PACELC là các ví dụ kinh điển về trade-off trong hệ phân tán.",
+    "Trong tài liệu thiết kế (design doc), phần \"Alternatives considered\" thường trình bày trade-offs của từng phương án.",
+    "Câu hỏi phỏng vấn system design gần như luôn chờ bạn tự nêu ra trade-offs."
+  ],
+  "relatedWords": ["compromise", "pros and cons", "cost-benefit", "design decision", "latency", "consistency"],
+  "tags": ["system-design", "decision-making", "academic-writing"]
+}

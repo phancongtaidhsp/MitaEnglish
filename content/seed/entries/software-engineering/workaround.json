@@ -1,0 +1,206 @@
+{
+  "headword": "workaround",
+  "lemma": "workaround",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging & incidents",
+  "subtopic": "Temporary solutions",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈwɜː.kə.raʊnd/", "us": "/ˈwɝː.kə.raʊnd/" },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "workarounds",
+        "prepositions": ["for"],
+        "notesVi": "Danh từ đếm được, viết liền: a workaround, workarounds. \"A workaround for + vấn đề\". Động từ tương ứng viết rời: work around something (We worked around the bug)."
+      },
+      "meaningVi": "Cách xử lý tạm thời, cách lách: giải pháp tạm để vượt qua hoặc né một vấn đề khi chưa thể sửa nguyên nhân thật sự.",
+      "definitionEn": "A temporary or unofficial way of getting past a problem, used when the real fix is not yet available or possible.",
+      "senseNoteVi": "Workaround không sửa lỗi, chỉ giúp người dùng/hệ thống tiếp tục hoạt động. Thường đi kèm kế hoạch sửa triệt để (permanent fix) sau. Trong ticket hỗ trợ khách hàng, mục \"Workaround\" rất phổ biến. Kỹ sư Việt thường giữ nguyên từ này.",
+      "synonyms": [
+        {
+          "word": "temporary fix",
+          "meaningVi": "bản sửa tạm thời",
+          "partOfSpeech": "PHRASE",
+          "note": "Changes the system to reduce the problem for now. A workaround may change nothing in the system and only change how people use it.",
+          "example": "Restarting the worker every hour is a temporary fix until we find the memory leak."
+        },
+        {
+          "word": "stopgap",
+          "meaningVi": "giải pháp tạm bợ, chữa cháy",
+          "partOfSpeech": "NOUN",
+          "note": "Emphasises that something fills a gap only until a proper solution arrives; often used before a noun (a stopgap measure). Slightly more formal.",
+          "example": "The spreadsheet was only meant as a stopgap until the new CRM was ready."
+        },
+        {
+          "word": "hack",
+          "meaningVi": "cách xử lý \"chữa cháy\", mẹo lách (khẩu ngữ)",
+          "partOfSpeech": "NOUN",
+          "note": "Informal engineering slang; suggests an ugly or clever but not clean solution. Can sound negative in code review. Avoid it in customer-facing writing.",
+          "example": "It's a bit of a hack, but it gets the demo working."
+        },
+        {
+          "word": "quick fix",
+          "meaningVi": "cách sửa nhanh",
+          "partOfSpeech": "PHRASE",
+          "note": "Stresses speed and often hints that the solution is shallow. Common outside tech too, for social or personal problems.",
+          "example": "There's no quick fix for burnout; the team needs a lighter workload."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "find a workaround",
+          "meaningVi": "tìm cách xử lý tạm",
+          "example": "Support found a workaround that lets the customer export their data while we fix the bug.",
+          "exampleVi": "Bộ phận hỗ trợ đã tìm ra cách tạm thời giúp khách hàng xuất dữ liệu trong lúc chúng tôi sửa lỗi.",
+          "highlights": ["found a workaround"]
+        },
+        {
+          "phrase": "a temporary workaround",
+          "meaningVi": "một cách xử lý tạm thời",
+          "example": "Pinning the library to the previous version is a temporary workaround, not a real solution.",
+          "exampleVi": "Ghim thư viện ở phiên bản trước là một cách xử lý tạm thời, không phải giải pháp thực sự.",
+          "highlights": ["a temporary workaround"]
+        },
+        {
+          "phrase": "a workaround for",
+          "meaningVi": "cách xử lý tạm cho (vấn đề)",
+          "example": "Is there a workaround for the iOS keyboard bug, or do we have to wait for Apple?",
+          "exampleVi": "Có cách nào xử lý tạm lỗi bàn phím trên iOS không, hay chúng ta phải chờ Apple?",
+          "highlights": ["a workaround for"]
+        },
+        {
+          "phrase": "no known workaround",
+          "meaningVi": "chưa có cách xử lý tạm nào được biết",
+          "example": "The vendor's status page says there is no known workaround at this time.",
+          "exampleVi": "Trang trạng thái của nhà cung cấp cho biết hiện chưa có cách xử lý tạm nào.",
+          "highlights": ["no known workaround"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Reply to a customer ticket",
+          "en": "Until the fix is released, a workaround is to clear your browser cache and sign in again.",
+          "vi": "Trong khi chờ bản sửa được phát hành, bạn có thể tạm xử lý bằng cách xóa cache trình duyệt và đăng nhập lại.",
+          "highlights": ["workaround"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "I was blocked by the SDK bug, but I found a workaround: we can call the REST API directly for now.",
+          "vi": "Tôi bị kẹt vì lỗi của SDK, nhưng đã tìm ra cách lách: tạm thời chúng ta có thể gọi thẳng REST API.",
+          "highlights": ["workaround"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Please add a TODO with the ticket number next to this workaround, so we remember to remove it once the library is patched.",
+          "vi": "Hãy thêm một TODO kèm số ticket cạnh đoạn xử lý tạm này, để chúng ta nhớ xóa nó khi thư viện được vá.",
+          "highlights": ["workaround"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem you solved",
+          "en": "The ticket machine at the station was broken, so the workaround was to buy tickets from the driver, which was slower but it worked.",
+          "vi": "Máy bán vé ở nhà ga bị hỏng, nên cách xoay xở tạm thời là mua vé từ tài xế, chậm hơn nhưng vẫn được việc.",
+          "highlights": ["workaround"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government and bureaucracy",
+          "en": "When regulations are excessively complex, citizens and businesses tend to rely on informal workarounds, which can gradually undermine respect for the law.",
+          "vi": "Khi các quy định quá phức tạp, người dân và doanh nghiệp có xu hướng dựa vào những cách lách không chính thức, điều này có thể dần làm suy giảm sự tôn trọng đối với pháp luật.",
+          "highlights": ["workarounds"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At home",
+          "en": "Our washing machine door won't stay shut, so our workaround is to lean a chair against it.",
+          "vi": "Cửa máy giặt nhà tôi không đóng chặt được, nên cách xoay xở của chúng tôi là dựa một cái ghế vào nó.",
+          "highlights": ["workaround"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "permanent fix",
+          "meaningVi": "bản sửa triệt để",
+          "note": "A change that removes the cause of the problem, so no workaround is needed."
+        },
+        {
+          "word": "long-term solution",
+          "meaningVi": "giải pháp lâu dài",
+          "note": "A properly planned answer to the problem, rather than a temporary way around it."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "workaround", "partOfSpeech": "NOUN", "meaningVi": "cách xử lý tạm, cách lách" },
+    { "word": "work around", "partOfSpeech": "PHRASAL_VERB", "meaningVi": "lách qua, xoay xở để tránh (một vấn đề)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a workaround for + noun",
+      "example": "We documented a workaround for the timezone bug in the wiki.",
+      "exampleVi": "Chúng tôi đã ghi lại cách xử lý tạm cho lỗi múi giờ trên wiki."
+    },
+    {
+      "pattern": "the workaround is to + verb",
+      "example": "The workaround is to upload smaller files until the limit is raised.",
+      "exampleVi": "Cách xử lý tạm là tải lên các file nhỏ hơn cho đến khi giới hạn được nâng."
+    },
+    {
+      "pattern": "work around + noun (phrasal verb)",
+      "example": "We worked around the rate limit by batching our requests.",
+      "exampleVi": "Chúng tôi lách giới hạn tần suất bằng cách gộp các request lại."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need a work around for this issue.",
+      "correct": "We need a workaround for this issue.",
+      "explanationVi": "Danh từ viết liền (workaround). Viết rời \"work around\" là cụm động từ: \"We can work around this issue.\""
+    },
+    {
+      "incorrect": "We workarounded the problem.",
+      "correct": "We worked around the problem.",
+      "explanationVi": "Workaround không phải động từ; dùng cụm động từ work around và chia ở \"work\"."
+    },
+    {
+      "incorrect": "The workaround fixed the root cause, so we closed the ticket.",
+      "correct": "The workaround unblocked users, but we kept the ticket open until the root cause was fixed.",
+      "explanationVi": "Workaround chỉ né vấn đề, không sửa nguyên nhân gốc. Đóng ticket chỉ dựa vào workaround dễ khiến lỗi bị lãng quên."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "fix",
+      "explanationVi": "Fix = sửa lỗi thật sự, vấn đề biến mất. Workaround = cách đi vòng để vẫn làm được việc, lỗi vẫn còn đó.",
+      "example": "We shared a workaround on Monday and shipped the real fix on Thursday."
+    },
+    {
+      "word": "work around (verb)",
+      "explanationVi": "Work around (viết rời) là cụm động từ = lách, xoay xở quanh vấn đề. Workaround (viết liền) là danh từ = cách lách đó.",
+      "example": "We worked around the outage; the workaround cost us an extra day of manual work."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and widely used in tech support, documentation and team chat; also increasingly common in general English for practical problems. In formal writing, \"interim solution\" or \"temporary measure\" may sound more appropriate.",
+  "ukUsNote": "Same spelling and meaning in both varieties; occasionally hyphenated (work-around) in older texts, but the closed form is standard today.",
+  "mnemonic": "Work + around = làm vòng quanh. Gặp ổ gà giữa đường mà chưa ai lấp, bạn lái xe vòng qua nó: tới được nơi cần đến, nhưng ổ gà vẫn còn đó.",
+  "usageNotes": [
+    "Trong báo cáo lỗi chuẩn thường có các mục: Steps to reproduce, Expected, Actual, Workaround.",
+    "Workaround tồn tại lâu ngày dễ trở thành nợ kỹ thuật (tech debt); nên ghi TODO kèm ticket để theo dõi."
+  ],
+  "relatedWords": ["temporary fix", "stopgap", "hotfix", "tech debt", "root cause", "mitigate"],
+  "tags": ["debugging", "incident", "support"]
+}

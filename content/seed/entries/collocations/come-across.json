@@ -1,0 +1,321 @@
+{
+  "headword": "come across",
+  "lemma": "come across",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication & impressions",
+  "subtopic": "Finding by chance; giving an impression",
+  "priority": 4,
+  "pronunciation": { "uk": "/ˌkʌm əˈkrɒs/", "us": "/ˌkʌm əˈkrɑːs/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "comes across",
+          "pastSimple": "came across",
+          "pastParticiple": "come across",
+          "presentParticiple": "coming across",
+          "irregular": true
+        },
+        "prepositions": [],
+        "notesVi": "Ở nghĩa này, come across KHÔNG tách được: tân ngữ luôn đứng sau \"across\" (come across it, không nói come it across). Không thêm \"with\". Come là động từ bất quy tắc: come – came – come; hiện tại hoàn thành: have come across (rất hay dùng với never/ever)."
+      },
+      "meaningVi": "Tình cờ tìm thấy, tình cờ gặp, bắt gặp (thứ gì hoặc ai đó) mà không chủ ý tìm.",
+      "definitionEn": "To find something or meet someone by chance, without planning or looking for them.",
+      "senseNoteVi": "Hay dùng với thông tin, bài viết, từ mới, đồ vật cũ, lỗi trong code, hoặc người lạ. Nhấn mạnh yếu tố tình cờ. Với người quen, \"run into / bump into\" tự nhiên hơn.",
+      "synonyms": [
+        {
+          "word": "stumble upon",
+          "meaningVi": "tình cờ phát hiện ra",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Stronger sense of pure accident or surprise, often about discovering something valuable; also \"stumble across\". Slightly more informal.",
+          "example": "We stumbled upon a tiny bookshop hidden behind the market."
+        },
+        {
+          "word": "encounter",
+          "meaningVi": "gặp phải (khó khăn, vấn đề)",
+          "partOfSpeech": "VERB",
+          "note": "Formal; usually for problems, difficulties or opposition, and does not always mean \"by chance\". Common in written reports.",
+          "example": "The engineers encountered several problems during the upgrade."
+        },
+        {
+          "word": "run into",
+          "meaningVi": "tình cờ gặp (người quen); gặp phải (rắc rối)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Most natural for meeting people you know (also \"bump into\") and for running into trouble. Less natural for finding articles or objects.",
+          "example": "I ran into my old roommate at the airport last week."
+        },
+        {
+          "word": "find",
+          "meaningVi": "tìm thấy",
+          "partOfSpeech": "VERB",
+          "note": "General word that does not show whether you were searching or not. Come across always means you were not looking for it.",
+          "example": "I finally found my passport in the pocket of my winter coat."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "come across an article",
+          "meaningVi": "tình cờ đọc được một bài báo",
+          "example": "I came across an interesting article about sleep while I was waiting for the bus.",
+          "exampleVi": "Tôi tình cờ đọc được một bài báo thú vị về giấc ngủ trong lúc chờ xe buýt.",
+          "highlights": ["came across an interesting article"]
+        },
+        {
+          "phrase": "come across a new word",
+          "meaningVi": "bắt gặp một từ mới",
+          "example": "Whenever I come across a new word, I write it down together with an example sentence.",
+          "exampleVi": "Mỗi khi bắt gặp một từ mới, tôi ghi lại cùng với một câu ví dụ.",
+          "highlights": ["come across a new word"]
+        },
+        {
+          "phrase": "come across old photos",
+          "meaningVi": "tình cờ tìm thấy ảnh cũ",
+          "example": "While clearing out the attic, my mum came across old photos from her wedding day.",
+          "exampleVi": "Trong lúc dọn gác mái, mẹ tôi tình cờ tìm thấy những bức ảnh cũ từ ngày cưới của bà.",
+          "highlights": ["came across old photos"]
+        },
+        {
+          "phrase": "have never come across",
+          "meaningVi": "chưa từng bắt gặp",
+          "example": "I've never come across a hotel with such friendly staff.",
+          "exampleVi": "Tôi chưa từng gặp khách sạn nào có nhân viên thân thiện đến vậy.",
+          "highlights": ["never come across"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Legacy code migration",
+          "en": "While migrating the old billing service, I came across a function that nobody seems to call any more.",
+          "vi": "Trong lúc migrate service billing cũ, mình tình cờ thấy một hàm hình như không còn ai gọi tới nữa.",
+          "highlights": ["came across"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Knowledge sharing in Slack",
+          "en": "If you come across any good articles on event sourcing, please drop them in this channel.",
+          "vi": "Nếu bạn đọc được bài viết hay nào về event sourcing, hãy chia sẻ vào kênh này nhé.",
+          "highlights": ["come across"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Honestly, this is the cleanest retry logic I've come across in our codebase.",
+          "vi": "Thật lòng mà nói, đây là đoạn logic retry gọn gàng nhất mà mình từng thấy trong codebase của chúng ta.",
+          "highlights": ["come across"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a podcast or programme you enjoy",
+          "en": "I came across this podcast by accident on a long bus ride, and now I listen to it every single morning.",
+          "vi": "Tôi tình cờ biết đến podcast này trên một chuyến xe buýt dài, và giờ sáng nào tôi cũng nghe.",
+          "highlights": ["came across"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "The internet and misinformation",
+          "en": "Young people frequently come across false information online, so schools should teach them how to check sources.",
+          "vi": "Giới trẻ thường xuyên bắt gặp thông tin sai lệch trên mạng, vì vậy nhà trường nên dạy các em cách kiểm chứng nguồn tin.",
+          "highlights": ["come across"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Lost item",
+          "en": "If you come across my blue umbrella, let me know — I think I left it at your place.",
+          "vi": "Nếu bạn thấy cây dù màu xanh của mình thì báo nhé — mình nghĩ mình để quên ở nhà bạn.",
+          "highlights": ["come across"]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "comes across",
+          "pastSimple": "came across",
+          "pastParticiple": "come across",
+          "presentParticiple": "coming across",
+          "irregular": true
+        },
+        "prepositions": ["as"],
+        "notesVi": "Nội động từ, không có tân ngữ. Các mẫu chính: come across as + tính từ/danh từ (come across as rude / as a nice guy); come across + trạng từ (come across well/badly); một thông điệp \"comes across\" = được truyền đạt, được hiểu rõ. Chủ ngữ có thể là người hoặc lời nói, bài viết, cảm xúc."
+      },
+      "meaningVi": "Tạo ấn tượng, có vẻ là (với người khác); (thông điệp, cảm xúc) được truyền tải, được người khác cảm nhận rõ.",
+      "definitionEn": "To give other people a particular impression, or (of an idea or feeling) to be clearly understood by them.",
+      "senseNoteVi": "Dùng để nói về cách người khác nhìn nhận mình hoặc lời nói của mình, không phải bản chất thật: He comes across as arrogant, but he's actually shy. Rất hữu ích khi bàn về giao tiếp, phỏng vấn, viết email.",
+      "synonyms": [
+        {
+          "word": "seem",
+          "meaningVi": "có vẻ",
+          "partOfSpeech": "VERB",
+          "note": "General and very common; it does not focus on the impression a person creates when communicating, as come across does.",
+          "example": "The new neighbours seem friendly."
+        },
+        {
+          "word": "appear",
+          "meaningVi": "có vẻ, trông như",
+          "partOfSpeech": "VERB",
+          "note": "More formal than seem; often used in writing and with \"to be\" (appear to be confident).",
+          "example": "The minister appeared nervous during the press conference."
+        },
+        {
+          "word": "come over",
+          "meaningVi": "tạo ấn tượng (Anh)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Mainly British English with the same pattern (come over as rude). Much less common than come across, and it also means \"visit\".",
+          "example": "She came over as very professional in the interview."
+        },
+        {
+          "word": "sound",
+          "meaningVi": "nghe có vẻ",
+          "partOfSpeech": "VERB",
+          "note": "Only about the impression from someone's voice or words, not from their behaviour or appearance.",
+          "example": "You sound tired — did you sleep at all last night?"
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "come across as arrogant",
+          "meaningVi": "tạo cảm giác kiêu ngạo",
+          "example": "He doesn't mean to be rude, but he sometimes comes across as arrogant.",
+          "exampleVi": "Anh ấy không cố ý thô lỗ, nhưng đôi khi lại tạo cảm giác kiêu ngạo.",
+          "highlights": ["comes across as arrogant"]
+        },
+        {
+          "phrase": "come across well",
+          "meaningVi": "tạo ấn tượng tốt",
+          "example": "My sister came across really well in her TV interview, even though she was terrified.",
+          "exampleVi": "Chị tôi tạo ấn tượng rất tốt trong buổi phỏng vấn trên truyền hình, dù lúc đó chị sợ chết khiếp.",
+          "highlights": ["came across really well"]
+        },
+        {
+          "phrase": "come across clearly",
+          "meaningVi": "được truyền tải rõ ràng",
+          "example": "The photographer's love for the city comes across clearly in every picture.",
+          "exampleVi": "Tình yêu của nhiếp ảnh gia dành cho thành phố được thể hiện rõ trong từng bức ảnh.",
+          "highlights": ["comes across clearly"]
+        },
+        {
+          "phrase": "come across as desperate",
+          "meaningVi": "tỏ ra quá sốt sắng, cầu cạnh",
+          "example": "Sending five messages in a row might make you come across as desperate.",
+          "exampleVi": "Gửi liền năm tin nhắn có thể khiến bạn trông như đang quá sốt sắng.",
+          "highlights": ["come across as desperate"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack etiquette",
+          "en": "One-word replies like \"ok.\" can come across as cold, so I usually add a quick thanks.",
+          "vi": "Những câu trả lời một chữ như \"ok.\" có thể bị hiểu là lạnh lùng, nên mình thường thêm một lời cảm ơn ngắn.",
+          "highlights": ["come across"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Interview debrief",
+          "en": "The candidate came across as confident and well prepared, but her system design answer was a bit shallow.",
+          "vi": "Ứng viên tạo ấn tượng tự tin và chuẩn bị kỹ, nhưng câu trả lời phần system design hơi hời hợt.",
+          "highlights": ["came across"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Feedback after a presentation",
+          "en": "Your main point didn't really come across in the presentation — maybe start with the conclusion next time.",
+          "vi": "Ý chính của bạn chưa thực sự được truyền tải trong bài thuyết trình — lần sau thử nói kết luận trước xem.",
+          "highlights": ["come across"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a person who made a strong first impression",
+          "en": "When I first met my manager, she came across as quite strict, but she's actually one of the funniest people I know.",
+          "vi": "Lần đầu gặp, quản lý của tôi trông khá nghiêm khắc, nhưng thật ra chị ấy là một trong những người hài hước nhất tôi biết.",
+          "highlights": ["came across"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "After a party",
+          "en": "Did I come across as rude when I left the party without saying goodbye?",
+          "vi": "Mình về sớm mà không chào ai, như vậy có bị coi là bất lịch sự không?",
+          "highlights": ["come across"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "come across + noun (find by chance)",
+      "example": "I came across a great Thai restaurant near the station.",
+      "exampleVi": "Tôi tình cờ phát hiện một nhà hàng Thái rất ngon gần nhà ga."
+    },
+    {
+      "pattern": "come across as + adjective / noun (impression)",
+      "example": "She comes across as a very calm person.",
+      "exampleVi": "Cô ấy tạo cảm giác là một người rất điềm tĩnh."
+    },
+    {
+      "pattern": "come across + well / badly / clearly",
+      "example": "The joke didn't come across well in the email.",
+      "exampleVi": "Câu đùa đó viết trong email không được đón nhận tốt."
+    },
+    {
+      "pattern": "have (never/ever) come across + noun",
+      "example": "Have you ever come across this error before?",
+      "exampleVi": "Bạn đã bao giờ gặp lỗi này chưa?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I came across with an interesting video yesterday.",
+      "correct": "I came across an interesting video yesterday.",
+      "explanationVi": "Come across (tình cờ thấy) đi thẳng với tân ngữ, không có \"with\"."
+    },
+    {
+      "incorrect": "That old letter? I came it across in a drawer.",
+      "correct": "That old letter? I came across it in a drawer.",
+      "explanationVi": "Ở nghĩa \"tình cờ thấy\", come across không tách được, nên đại từ đứng sau across."
+    },
+    {
+      "incorrect": "In the meeting he came across like very aggressive.",
+      "correct": "In the meeting he came across as very aggressive.",
+      "explanationVi": "Trước tính từ dùng \"as\": come across as + adjective. Không dùng \"like\" trước tính từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "get across",
+      "explanationVi": "Get something across = truyền đạt được ý (ngoại động từ, chủ ngữ là người nói). Come across = ý đó được truyền đạt (nội động từ, chủ ngữ là ý/thông điệp).",
+      "example": "I tried to get my point across, but nobody seemed convinced."
+    },
+    {
+      "word": "run into / bump into",
+      "explanationVi": "Run into / bump into = tình cờ gặp người quen. Come across thường dùng cho đồ vật, thông tin; dùng cho người thì thường là người lạ.",
+      "example": "I bumped into my old teacher at the supermarket."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; common in conversation, workplace feedback and essays. In formal writing, \"encounter\" (sense 1) or \"appear\" (sense 2) can replace it.",
+  "ukUsNote": "Both senses are used in British and American English. British English also uses \"come over (as)\" for the impression sense.",
+  "mnemonic": "come (đến) + across (băng ngang): đang đi thì \"băng ngang qua\" một thứ → tình cờ gặp; lời nói của bạn \"đi qua\" đến người nghe như thế nào → tạo ấn tượng.",
+  "usageNotes": [
+    "Nghĩa 2 rất hữu ích khi nhận và đưa feedback một cách tế nhị: \"It might come across as…\" (nó có thể bị hiểu là…).",
+    "\"I've never come across this before\" là câu tự nhiên khi gặp một lỗi hoặc tình huống lạ."
+  ],
+  "relatedWords": ["stumble upon", "run into", "encounter", "come over", "get across", "first impression"],
+  "tags": ["phrasal-verb", "inseparable", "multi-sense", "communication"]
+}

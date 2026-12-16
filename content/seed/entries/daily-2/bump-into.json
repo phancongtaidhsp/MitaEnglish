@@ -1,0 +1,316 @@
+{
+  "headword": "bump into",
+  "lemma": "bump into",
+  "type": "PHRASAL_VERB",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Meeting people",
+  "subtopic": "Chance meetings and accidental contact",
+  "priority": 4,
+  "pronunciation": { "uk": "/ˈbʌmp ˌɪntuː/", "us": "/ˈbʌmp ˌɪntuː/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "bumps into",
+          "pastSimple": "bumped into",
+          "pastParticiple": "bumped into",
+          "presentParticiple": "bumping into",
+          "irregular": false
+        },
+        "prepositions": ["into"],
+        "notesVi": "Cụm động từ không tách được: tân ngữ luôn đứng sau \"into\" (bump into her, KHÔNG nói \"bump her into\"). Động từ có quy tắc: bumped /bʌmpt/."
+      },
+      "meaningVi": "Tình cờ gặp ai đó (không hẹn trước).",
+      "definitionEn": "To meet someone you know by chance, without planning to.",
+      "senseNoteVi": "Dùng khi gặp người quen ở một nơi bất ngờ: siêu thị, sân bay, hội nghị, thang máy. Thân mật, rất phổ biến trong giao tiếp. Không dùng cho cuộc gặp đã hẹn trước.",
+      "synonyms": [
+        {
+          "word": "run into",
+          "meaningVi": "tình cờ gặp",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Almost identical for people and equally informal. Unlike bump into, it is also very common with problems (run into difficulties).",
+          "example": "I ran into my former landlord at the post office this morning."
+        },
+        {
+          "word": "meet by chance",
+          "meaningVi": "gặp tình cờ",
+          "partOfSpeech": "PHRASE",
+          "note": "Neutral and more suitable for writing; it describes the same situation without the casual tone.",
+          "example": "The two scientists met by chance on a train and later became co-authors."
+        },
+        {
+          "word": "come across",
+          "meaningVi": "tình cờ gặp, tình cờ tìm thấy",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Mostly used for finding things or information; with people it is possible but sounds less natural than bump into in everyday speech.",
+          "example": "I came across some old family photos while cleaning the attic."
+        },
+        {
+          "word": "chance upon",
+          "meaningVi": "tình cờ bắt gặp",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Formal or literary; more often used for places or objects than for friends.",
+          "example": "While exploring the old quarter, we chanced upon a tiny bookshop run by a retired teacher."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "bump into an old friend",
+          "meaningVi": "tình cờ gặp lại bạn cũ",
+          "example": "It's funny how often you bump into an old friend when you're wearing your worst clothes.",
+          "exampleVi": "Buồn cười là cứ lúc mặc bộ đồ xuề xòa nhất thì lại hay tình cờ gặp bạn cũ.",
+          "highlights": ["bump into an old friend"]
+        },
+        {
+          "phrase": "happen to bump into",
+          "meaningVi": "tình cờ (lại) gặp",
+          "example": "If you happen to bump into Hoa at the gym, tell her I still have her charger.",
+          "exampleVi": "Nếu bạn có tình cờ gặp Hoa ở phòng gym thì nhắn cô ấy là sạc của cô ấy vẫn ở chỗ mình nhé.",
+          "highlights": ["happen to bump into"]
+        },
+        {
+          "phrase": "bump into each other",
+          "meaningVi": "tình cờ gặp nhau",
+          "example": "We live in the same building, but we rarely bump into each other.",
+          "exampleVi": "Chúng tôi sống cùng một tòa nhà nhưng hiếm khi gặp nhau.",
+          "highlights": ["bump into each other"]
+        },
+        {
+          "phrase": "keep bumping into somebody",
+          "meaningVi": "cứ liên tục tình cờ gặp ai",
+          "example": "I keep bumping into the same tourist couple at every temple we visit.",
+          "exampleVi": "Đi chùa nào tôi cũng cứ gặp lại đúng cặp du khách đó.",
+          "highlights": ["keep bumping into"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Tech conference networking",
+          "en": "I bumped into our former CTO at the cloud conference in Singapore, and she asked how the migration was going.",
+          "vi": "Tôi tình cờ gặp cựu CTO của công ty ở hội nghị cloud tại Singapore, và chị ấy hỏi việc migration đang tiến triển ra sao.",
+          "highlights": ["bumped into"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Office small talk",
+          "en": "I bumped into Linh from the data team in the elevator, and she mentioned they're hiring another backend engineer.",
+          "vi": "Mình gặp chị Linh bên team data trong thang máy, chị ấy có nhắc là team họ đang tuyển thêm một backend engineer.",
+          "highlights": ["bumped into"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Asking a teammate for a favour",
+          "en": "If you bump into anyone from the design team today, could you ask them to look at the new onboarding screens?",
+          "vi": "Hôm nay nếu bạn gặp ai bên team design thì nhờ họ xem giúp mấy màn hình onboarding mới nhé.",
+          "highlights": ["bump into"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you met an old friend unexpectedly",
+          "en": "I was queuing for coffee in Hoi An when I bumped into a classmate I hadn't seen since high school, and we ended up chatting for two hours.",
+          "vi": "Tôi đang xếp hàng mua cà phê ở Hội An thì tình cờ gặp một bạn học từ thời cấp ba, và rốt cuộc chúng tôi ngồi nói chuyện suốt hai tiếng.",
+          "highlights": ["bumped into"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Urban planning and community life",
+          "en": "In walkable neighbourhoods, residents are more likely to bump into one another in shops and parks, which gradually strengthens a sense of community.",
+          "vi": "Ở những khu dân cư thuận tiện cho việc đi bộ, cư dân dễ tình cờ gặp nhau ở cửa hàng và công viên hơn, nhờ đó tinh thần cộng đồng dần được củng cố.",
+          "highlights": ["bump into"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shopping",
+          "en": "Guess who I bumped into at the supermarket? Your old piano teacher!",
+          "vi": "Đoán xem mình gặp ai ở siêu thị? Cô giáo dạy piano cũ của cậu đấy!",
+          "highlights": ["bumped into"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "arrange to meet",
+          "meaningVi": "hẹn gặp",
+          "note": "To plan a meeting in advance, the opposite of meeting by chance."
+        },
+        {
+          "word": "avoid",
+          "meaningVi": "tránh mặt",
+          "note": "To try not to meet or see someone on purpose."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "bumps into",
+          "pastSimple": "bumped into",
+          "pastParticiple": "bumped into",
+          "presentParticiple": "bumping into",
+          "irregular": false
+        },
+        "prepositions": ["into", "against"],
+        "notesVi": "Tân ngữ là người hoặc vật bị va phải: bump into a chair, bump into someone. Cũng có thể nói \"bump against\" (va vào, cọ vào) hoặc \"bump + bộ phận cơ thể + on\" (I bumped my head on the shelf)."
+      },
+      "meaningVi": "Va phải, đụng phải ai/cái gì (vô tình, thường nhẹ).",
+      "definitionEn": "To hit against someone or something by accident, usually not very hard, while you are moving.",
+      "senseNoteVi": "Dùng cho va chạm nhẹ, vô ý khi đi lại, nhất là khi không chú ý hoặc trong bóng tối, đám đông. Va chạm mạnh (xe cộ) thường dùng \"crash into\" hoặc \"hit\".",
+      "synonyms": [
+        {
+          "word": "knock into",
+          "meaningVi": "va vào, đụng vào",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very similar; it can suggest a slightly harder hit that moves or pushes the other thing.",
+          "example": "A waiter knocked into our table and spilled the soup."
+        },
+        {
+          "word": "bang into",
+          "meaningVi": "đâm sầm vào",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; suggests a harder, noisier impact than bump into.",
+          "example": "I banged into the door frame and ended up with a bruise on my forehead."
+        },
+        {
+          "word": "walk into",
+          "meaningVi": "đi đâm vào",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Only used when you are walking and fail to see something in front of you.",
+          "example": "He was reading his phone and walked straight into a lamppost."
+        },
+        {
+          "word": "crash into",
+          "meaningVi": "đâm mạnh vào",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Much stronger, often with vehicles and damage; not used for a light, harmless touch.",
+          "example": "A delivery van crashed into the wall of the school during the storm."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "accidentally bump into",
+          "meaningVi": "vô tình va phải",
+          "example": "I accidentally bumped into a man on the bus and knocked his glasses off.",
+          "exampleVi": "Tôi vô tình va phải một người đàn ông trên xe buýt và làm rơi kính của ông ấy.",
+          "highlights": ["accidentally bumped into"]
+        },
+        {
+          "phrase": "bump into furniture",
+          "meaningVi": "va vào đồ đạc",
+          "example": "Our puppy keeps bumping into furniture because he's still learning to judge distances.",
+          "exampleVi": "Chú cún nhà tôi cứ va vào đồ đạc vì nó vẫn đang tập ước lượng khoảng cách.",
+          "highlights": ["bumping into furniture"]
+        },
+        {
+          "phrase": "bump into someone in the crowd",
+          "meaningVi": "va phải ai trong đám đông",
+          "example": "At the night market it's impossible not to bump into someone in the crowd.",
+          "exampleVi": "Ở chợ đêm thì không thể nào không va phải ai đó trong đám đông.",
+          "highlights": ["bump into someone in the crowd"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Investigating a network outage",
+          "en": "It turns out someone bumped into the rack in the server room and knocked a network cable loose.",
+          "vi": "Hóa ra có người va vào tủ rack trong phòng server và làm lỏng một sợi cáp mạng.",
+          "highlights": ["bumped into"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Office safety email",
+          "en": "Please don't leave delivery boxes in the corridor; two people have already bumped into them this week.",
+          "vi": "Mọi người vui lòng không để thùng hàng ở hành lang; tuần này đã có hai người va phải rồi.",
+          "highlights": ["bumped into"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Apologising in public",
+          "en": "Sorry, I didn't see you there—I hope I didn't hurt you when I bumped into you.",
+          "vi": "Xin lỗi, tôi không thấy bạn — mong là lúc va vào tôi không làm bạn đau.",
+          "highlights": ["bumped into"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "avoid",
+          "meaningVi": "tránh, né",
+          "note": "To move so that you do not hit someone or something."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "bump", "partOfSpeech": "VERB", "meaningVi": "va, đụng" },
+    { "word": "bump", "partOfSpeech": "NOUN", "meaningVi": "cú va nhẹ; chỗ u, chỗ gồ (speed bump = gờ giảm tốc)" },
+    { "word": "bumpy", "partOfSpeech": "ADJECTIVE", "meaningVi": "gập ghềnh, xóc" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "bump into + somebody + at/in + place",
+      "example": "I bumped into my old manager at the airport last week.",
+      "exampleVi": "Tuần trước tôi tình cờ gặp quản lý cũ ở sân bay."
+    },
+    {
+      "pattern": "happen to / might + bump into + somebody",
+      "example": "You might bump into a few celebrities at that café.",
+      "exampleVi": "Ở quán cà phê đó có khi bạn còn gặp vài người nổi tiếng."
+    },
+    {
+      "pattern": "bump into + something (physical contact)",
+      "example": "Be careful not to bump into the glass display.",
+      "exampleVi": "Cẩn thận đừng va vào tủ kính trưng bày."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I bumped with my friend at the mall.",
+      "correct": "I bumped into my friend at the mall.",
+      "explanationVi": "Giới từ đi kèm là \"into\", không phải \"with\" (do ảnh hưởng của \"gặp với\" trong tiếng Việt)."
+    },
+    {
+      "incorrect": "I bumped my friend at the mall yesterday. (ý: tình cờ gặp)",
+      "correct": "I bumped into my friend at the mall yesterday.",
+      "explanationVi": "\"Bump somebody\" (không có \"into\") nghĩa là va/huých vào người đó, không phải tình cờ gặp."
+    },
+    {
+      "incorrect": "I bumped into my manager at 3 p.m. for our scheduled meeting.",
+      "correct": "I met my manager at 3 p.m. for our scheduled meeting.",
+      "explanationVi": "\"Bump into\" chỉ dùng cho cuộc gặp tình cờ. Cuộc gặp đã hẹn thì dùng \"meet\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "bump up",
+      "explanationVi": "\"Bump up\" = tăng lên, nâng lên (bump up the price, bump up the priority of a ticket). Hoàn toàn khác \"bump into\".",
+      "example": "Can we bump up the priority of this bug? Customers keep reporting it."
+    },
+    {
+      "word": "run into",
+      "explanationVi": "\"Run into\" vừa có nghĩa tình cờ gặp người (giống bump into), vừa rất hay dùng với khó khăn: run into problems. \"Bump into problems\" ít tự nhiên hơn.",
+      "example": "We ran into a few problems during the database upgrade."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Informal to neutral; extremely common in conversation and friendly emails. In formal writing \"meet by chance\" or \"encounter\" is more appropriate, although bump into is acceptable in neutral essays.",
+  "ukUsNote": "Used the same way in British and American English. Americans also often say \"run into\" for chance meetings.",
+  "mnemonic": "\"Bump\" là tiếng \"bụp\" khi va vào nhau. Đang đi thì \"bụp\" — va phải người quen → vừa là va chạm, vừa là tình cờ gặp.",
+  "usageNotes": [
+    "Nghĩa phổ biến nhất trong hội thoại là \"tình cờ gặp\"; nghĩa \"va phải\" là nghĩa gốc.",
+    "Không tách được: luôn nói \"bump into somebody\"."
+  ],
+  "relatedWords": ["run into", "come across", "coincidence", "by chance", "small world"],
+  "tags": ["social", "chance", "phrasal verb"]
+}

@@ -1,0 +1,216 @@
+{
+  "headword": "carry out",
+  "lemma": "carry out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Getting things done",
+  "subtopic": "Performing tasks and plans",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌkæri ˈaʊt/", "us": "/ˌkeri ˈaʊt/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "carries out",
+          "pastSimple": "carried out",
+          "pastParticiple": "carried out",
+          "presentParticiple": "carrying out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Cụm động từ có thể tách (separable): carry out the test / carry the test out. Khi tân ngữ là đại từ (it, them) thì BẮT BUỘC đặt ở giữa: carry it out (không nói carry out it). Khi tân ngữ dài, người ta thường đặt sau: carry out a detailed review of the system. Rất hay dùng ở thể bị động: was carried out by…"
+      },
+      "meaningVi": "Thực hiện, tiến hành (một công việc, kế hoạch, cuộc khảo sát, thí nghiệm, mệnh lệnh…).",
+      "definitionEn": "To do a piece of work, a plan, a test or an instruction that has been planned or that you have been asked to do.",
+      "senseNoteVi": "Dùng cho những hoạt động có tính kế hoạch hoặc có quy trình: research, survey, test, investigation, plan, instructions, orders. Mang sắc thái hơi trang trọng hơn \"do\"; rất phổ biến trong email công việc, báo cáo, tài liệu và văn viết học thuật. Với lời hứa, lời đe doạ cũng dùng được: carry out a promise/threat (thực hiện lời hứa/lời đe doạ).",
+      "synonyms": [
+        {
+          "word": "conduct",
+          "meaningVi": "tiến hành",
+          "partOfSpeech": "VERB",
+          "note": "More formal. Typical with research, surveys, interviews, experiments and investigations. Not used with orders, instructions or promises (you carry out instructions, not conduct them).",
+          "example": "The HR team conducted exit interviews with everyone who left last quarter."
+        },
+        {
+          "word": "perform",
+          "meaningVi": "thực hiện (một tác vụ, thao tác)",
+          "partOfSpeech": "VERB",
+          "note": "Common with tasks, operations, checks and functions, and for surgery. Sounds more technical; less natural with plans or research.",
+          "example": "The script performs a health check on each service every thirty seconds."
+        },
+        {
+          "word": "execute",
+          "meaningVi": "thực thi, triển khai thực hiện",
+          "partOfSpeech": "VERB",
+          "note": "Formal; used for plans, strategies and orders. In computing it also means running a command or a program, where carry out is not used.",
+          "example": "The operations team executed the cut-over plan exactly as rehearsed."
+        },
+        {
+          "word": "implement",
+          "meaningVi": "áp dụng, triển khai (chính sách, quyết định, tính năng)",
+          "partOfSpeech": "VERB",
+          "note": "Means putting a decision, policy or system into effect. Not used for single actions such as tests or surveys. In software it also means writing the code for a feature.",
+          "example": "The company implemented a four-day work week as a six-month trial."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "carry out research",
+          "meaningVi": "tiến hành nghiên cứu",
+          "example": "Our UX designer carried out research with twenty small-shop owners before we drew a single screen.",
+          "exampleVi": "Designer UX của chúng tôi đã tiến hành nghiên cứu với hai mươi chủ cửa hàng nhỏ trước khi vẽ bất kỳ màn hình nào.",
+          "highlights": ["carried out research"]
+        },
+        {
+          "phrase": "carry out a survey",
+          "meaningVi": "tiến hành khảo sát",
+          "example": "The city council plans to carry out a survey on how residents use public parks.",
+          "exampleVi": "Hội đồng thành phố dự định tiến hành khảo sát về cách người dân sử dụng công viên công cộng.",
+          "highlights": ["carry out a survey"]
+        },
+        {
+          "phrase": "carry out tests",
+          "meaningVi": "tiến hành kiểm tra, xét nghiệm, thử nghiệm",
+          "example": "The lab will carry out tests on the water samples taken from the river.",
+          "exampleVi": "Phòng thí nghiệm sẽ tiến hành xét nghiệm các mẫu nước lấy từ con sông.",
+          "highlights": ["carry out tests"]
+        },
+        {
+          "phrase": "carry out a plan",
+          "meaningVi": "thực hiện kế hoạch",
+          "example": "It took the family two years to save enough money to carry out their plan of travelling around Japan.",
+          "exampleVi": "Gia đình đó mất hai năm để tiết kiệm đủ tiền thực hiện kế hoạch du lịch vòng quanh Nhật Bản.",
+          "highlights": ["carry out their plan"]
+        },
+        {
+          "phrase": "carry out instructions",
+          "meaningVi": "làm theo chỉ dẫn, thực hiện mệnh lệnh",
+          "example": "The new intern carried out every instruction in the runbook without skipping a step.",
+          "exampleVi": "Bạn thực tập sinh mới đã làm theo từng chỉ dẫn trong runbook mà không bỏ qua bước nào.",
+          "highlights": ["carried out every instruction"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident postmortem",
+          "en": "Before we close the ticket, the SRE team will carry out a root cause analysis and share it on Friday.",
+          "vi": "Trước khi đóng ticket, team SRE sẽ tiến hành phân tích nguyên nhân gốc rễ và chia sẻ vào thứ Sáu.",
+          "highlights": ["carry out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Deployment",
+          "en": "The database migration was carried out during the maintenance window, so no customers noticed any downtime.",
+          "vi": "Việc migrate cơ sở dữ liệu được thực hiện trong khung giờ bảo trì, nên không khách hàng nào nhận thấy hệ thống bị gián đoạn.",
+          "highlights": ["carried out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project planning with a manager",
+          "en": "The roadmap looks great on paper, but honestly we need two more engineers to carry it out.",
+          "vi": "Lộ trình trông rất ổn trên giấy, nhưng thật lòng mà nói chúng ta cần thêm hai kỹ sư nữa mới thực hiện được.",
+          "highlights": ["carry", "out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a project you worked on with others",
+          "en": "In my second year at university, a few friends and I carried out a small survey about how students spend their free time, and the results were quite surprising.",
+          "vi": "Năm hai đại học, tôi và vài người bạn đã thực hiện một cuộc khảo sát nhỏ về cách sinh viên sử dụng thời gian rảnh, và kết quả khá bất ngờ.",
+          "highlights": ["carried out"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Science – Animal testing",
+          "en": "Many people argue that experiments on animals should only be carried out when no reliable alternative exists.",
+          "vi": "Nhiều người cho rằng chỉ nên tiến hành thí nghiệm trên động vật khi không có phương pháp thay thế đáng tin cậy nào.",
+          "highlights": ["carried out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Health check-up",
+          "en": "The doctor said she would carry out a few blood tests just to be on the safe side.",
+          "vi": "Bác sĩ nói sẽ làm thêm vài xét nghiệm máu cho chắc ăn.",
+          "highlights": ["carry out"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "abandon",
+          "meaningVi": "từ bỏ, bỏ dở",
+          "note": "Used for plans or projects that are stopped before they are done."
+        },
+        {
+          "word": "neglect",
+          "meaningVi": "sao nhãng, không làm (nhiệm vụ)",
+          "note": "Used for duties or responsibilities that someone fails to do."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "carry out + research / a survey / tests / an investigation / a plan",
+      "example": "We carry out load tests before every major release.",
+      "exampleVi": "Chúng tôi tiến hành kiểm thử tải trước mỗi đợt phát hành lớn."
+    },
+    {
+      "pattern": "carry it / them out (pronoun between verb and particle)",
+      "example": "If the steps are written clearly, anyone on call can carry them out.",
+      "exampleVi": "Nếu các bước được viết rõ ràng, bất kỳ ai trực on-call cũng có thể thực hiện chúng."
+    },
+    {
+      "pattern": "something + be carried out (by somebody)",
+      "example": "The security audit was carried out by an external firm.",
+      "exampleVi": "Đợt kiểm toán bảo mật được thực hiện bởi một công ty bên ngoài."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The test plan is ready, so we can carry out it tomorrow.",
+      "correct": "The test plan is ready, so we can carry it out tomorrow.",
+      "explanationVi": "Với cụm động từ tách được, đại từ tân ngữ (it, them) phải nằm giữa động từ và tiểu từ: carry it out."
+    },
+    {
+      "incorrect": "We made a research about our users.",
+      "correct": "We carried out research on our users.",
+      "explanationVi": "Research là danh từ không đếm được và không đi với \"make\". Dùng carry out / conduct / do research (on/into something)."
+    },
+    {
+      "incorrect": "Please carry out working while I'm in the meeting.",
+      "correct": "Please carry on working while I'm in the meeting.",
+      "explanationVi": "Carry on (doing) = tiếp tục; carry out = thực hiện một việc cụ thể. Hai cụm này dễ nhầm vì chỉ khác tiểu từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "carry on",
+      "explanationVi": "Carry on = tiếp tục (làm gì). Carry out = thực hiện, tiến hành một việc đã lên kế hoạch.",
+      "example": "Sorry for interrupting — please carry on with your demo."
+    },
+    {
+      "word": "carry-out (noun, AmE/Scottish)",
+      "explanationVi": "Danh từ carry-out/carryout trong tiếng Anh Mỹ và Scotland nghĩa là đồ ăn mang đi (takeaway), không liên quan đến nghĩa \"thực hiện\".",
+      "example": "Let's just grab some Thai carry-out tonight."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to slightly formal. Very common in reports, emails, instructions and academic writing. In casual speech people often say \"do\" or, for tests, \"run\" (run a test).",
+  "ukUsNote": "Used in the same way in British and American English. \"Carry\" is /ˈkæri/ in British English and usually /ˈkeri/ in American English. In American English the noun \"carryout\" also means takeaway food.",
+  "mnemonic": "carry (mang) + out (ra ngoài): mang kế hoạch từ trên giấy \"ra ngoài\" đời thực → thực hiện, tiến hành.",
+  "usageNotes": [
+    "Carry out thường đi với danh từ chỉ hoạt động có kế hoạch: research, survey, test, investigation, analysis, plan, instructions, task.",
+    "Trong văn nói của dân kỹ thuật, \"run a test\" tự nhiên hơn; \"carry out testing\" trang trọng hơn và hay xuất hiện trong tài liệu, báo cáo.",
+    "Trong IELTS Writing, dạng bị động \"be carried out\" giúp câu văn khách quan, học thuật hơn."
+  ],
+  "relatedWords": ["conduct", "perform", "execute", "implement", "follow through", "carry on"],
+  "tags": ["phrasal-verb", "separable", "tasks", "process"]
+}

@@ -1,0 +1,190 @@
+{
+  "headword": "backward compatible",
+  "lemma": "backward compatible",
+  "type": "PHRASE",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "API & versioning",
+  "subtopic": "Compatibility between versions",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌbæk.wəd kəmˈpæt.ə.bəl/", "us": "/ˌbæk.wɚd kəmˈpæt̬.ə.bəl/" },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": ["with"],
+        "notesVi": "Tính từ ghép, thường không so sánh hơn; có thể nhấn mạnh bằng fully/not fully. Trước danh từ thường viết có gạch nối: a backward-compatible change. Sau động từ: The change is backward compatible (with v1). Giới từ đi kèm là \"with\", không phải \"to\"."
+      },
+      "meaningVi": "Tương thích ngược: phiên bản mới vẫn hoạt động được với phiên bản cũ, dữ liệu cũ hoặc client/thiết bị cũ mà không cần thay đổi gì.",
+      "definitionEn": "Describes a new version of software, hardware or a data format that still works with older versions, data or devices, without forcing them to change.",
+      "senseNoteVi": "Khái niệm then chốt khi thiết kế API, schema database, thư viện. Thay đổi \"không tương thích ngược\" gọi là breaking change và thường cần tăng major version. Ngoài phần mềm, dùng cho máy chơi game, cổng sạc, thiết bị điện tử chạy được với đồ cũ.",
+      "synonyms": [
+        {
+          "word": "non-breaking",
+          "meaningVi": "không gây lỗi cho bên dùng cũ",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Used almost only about a change (a non-breaking change), not about a product or device. It describes the change, while backward compatible can describe the new version itself.",
+          "example": "Adding an optional field is a non-breaking change, so it can go out in a minor release."
+        },
+        {
+          "word": "downward compatible",
+          "meaningVi": "tương thích xuống (với phiên bản/thiết bị thấp hơn)",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Rare, older term, mostly about hardware and file formats. Backward compatible is far more common and is the safer choice.",
+          "example": "The new drive is downward compatible with the older interface, just slower."
+        }
+      ],
+      "synonymException": "There are very few true synonyms. \"Backwards compatible\" is a spelling variant rather than a synonym, and \"forward compatible\" means the opposite direction (old versions working with future ones), so neither is listed.",
+      "collocations": [
+        {
+          "phrase": "backward compatible with",
+          "meaningVi": "tương thích ngược với",
+          "example": "The new SDK is backward compatible with apps built on version 2.",
+          "exampleVi": "SDK mới tương thích ngược với các ứng dụng được xây dựng trên phiên bản 2.",
+          "highlights": ["backward compatible with"]
+        },
+        {
+          "phrase": "fully backward compatible",
+          "meaningVi": "tương thích ngược hoàn toàn",
+          "example": "We promised customers that every 4.x release would be fully backward compatible.",
+          "exampleVi": "Chúng tôi đã hứa với khách hàng rằng mọi bản phát hành 4.x đều tương thích ngược hoàn toàn.",
+          "highlights": ["fully backward compatible"]
+        },
+        {
+          "phrase": "a backward-compatible change",
+          "meaningVi": "một thay đổi tương thích ngược",
+          "example": "Making the parameter optional is a backward-compatible change, so existing clients won't notice.",
+          "exampleVi": "Biến tham số thành tùy chọn là một thay đổi tương thích ngược, nên các client hiện có sẽ không bị ảnh hưởng.",
+          "highlights": ["a backward-compatible change"]
+        },
+        {
+          "phrase": "maintain/break backward compatibility",
+          "meaningVi": "giữ/phá vỡ tính tương thích ngược",
+          "example": "We'll break backward compatibility only once, in the 2.0 release, and document every change.",
+          "exampleVi": "Chúng tôi sẽ chỉ phá vỡ tính tương thích ngược một lần, ở bản 2.0, và ghi lại tài liệu cho mọi thay đổi.",
+          "highlights": ["break backward compatibility"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "API design review",
+          "en": "If we rename this field, the change won't be backward compatible, so let's add the new field and keep the old one for a while.",
+          "vi": "Nếu đổi tên trường này, thay đổi sẽ không tương thích ngược, nên hãy thêm trường mới và giữ trường cũ thêm một thời gian.",
+          "highlights": ["backward compatible"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request review",
+          "en": "Is this database migration backward compatible? The old pods will still be running while the new ones roll out.",
+          "vi": "Migration database này có tương thích ngược không? Các pod cũ vẫn sẽ chạy trong lúc các pod mới được triển khai dần.",
+          "highlights": ["backward compatible"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release notes for clients",
+          "en": "Version 3.2 is backward compatible with all 3.x releases, so no changes are needed on your side.",
+          "vi": "Phiên bản 3.2 tương thích ngược với mọi bản phát hành 3.x, nên phía bạn không cần thay đổi gì.",
+          "highlights": ["backward compatible"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a piece of technology you enjoyed using",
+          "en": "What I loved about that console was that it was backward compatible, so I could still play all my old games on it.",
+          "vi": "Điều tôi thích ở chiếc máy chơi game đó là nó tương thích ngược, nên tôi vẫn chơi được tất cả các trò cũ của mình trên đó.",
+          "highlights": ["backward compatible"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – electronic waste",
+          "en": "If manufacturers designed new devices to be backward compatible with existing chargers and accessories, consumers would discard far fewer electronics.",
+          "vi": "Nếu các nhà sản xuất thiết kế thiết bị mới tương thích ngược với bộ sạc và phụ kiện hiện có, người tiêu dùng sẽ thải bỏ ít đồ điện tử hơn nhiều.",
+          "highlights": ["backward compatible"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "breaking",
+          "meaningVi": "gây lỗi, phá vỡ tương thích (breaking change)",
+          "note": "Used before \"change\": a change that forces existing users or clients to update."
+        },
+        {
+          "word": "incompatible",
+          "meaningVi": "không tương thích",
+          "note": "General word for things that cannot work together."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "backward compatibility", "partOfSpeech": "NOUN", "meaningVi": "tính tương thích ngược" },
+    { "word": "compatible", "partOfSpeech": "ADJECTIVE", "meaningVi": "tương thích" },
+    { "word": "compatibility", "partOfSpeech": "NOUN", "meaningVi": "sự tương thích" },
+    { "word": "incompatible", "partOfSpeech": "ADJECTIVE", "meaningVi": "không tương thích" },
+    { "word": "forward compatible", "partOfSpeech": "ADJECTIVE", "meaningVi": "tương thích xuôi (bản cũ chạy được với dữ liệu/bản tương lai)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be backward compatible with + noun",
+      "example": "The new file format is backward compatible with the old reader.",
+      "exampleVi": "Định dạng file mới tương thích ngược với trình đọc cũ."
+    },
+    {
+      "pattern": "a backward-compatible + noun (change / release / API)",
+      "example": "We can ship it as a backward-compatible release on Thursday.",
+      "exampleVi": "Chúng ta có thể phát hành nó như một bản tương thích ngược vào thứ Năm."
+    },
+    {
+      "pattern": "keep + something + backward compatible",
+      "example": "Please keep the event schema backward compatible; three other teams consume it.",
+      "exampleVi": "Hãy giữ schema của event tương thích ngược; ba nhóm khác đang dùng nó."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The new API is backward compatible to the old one.",
+      "correct": "The new API is backward compatible with the old one.",
+      "explanationVi": "Compatible đi với giới từ \"with\". Người Việt hay dùng \"to\" theo kiểu \"tương thích đối với\"."
+    },
+    {
+      "incorrect": "This library has backward compatible.",
+      "correct": "This library is backward compatible. / This library has backward compatibility.",
+      "explanationVi": "Backward compatible là tính từ (dùng với be); muốn dùng với have thì cần danh từ backward compatibility."
+    },
+    {
+      "incorrect": "The old app is backward compatible with the new server.",
+      "correct": "The new server is backward compatible with the old app.",
+      "explanationVi": "Chủ ngữ của \"backward compatible\" là phiên bản MỚI (nó hỗ trợ cái cũ). Nếu bản cũ chạy được với bản mới thì gọi là forward compatible."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "forward compatible",
+      "explanationVi": "Backward compatible = bản mới chạy được với cái cũ. Forward compatible = bản cũ chịu được dữ liệu/bản mới trong tương lai (ví dụ bỏ qua các trường lạ).",
+      "example": "The client ignores unknown fields, which makes it forward compatible; the server accepts old requests, which makes it backward compatible."
+    },
+    {
+      "word": "compatible",
+      "explanationVi": "Compatible nói chung = có thể hoạt động cùng nhau. Backward compatible nói rõ hướng: cái mới hỗ trợ cái cũ.",
+      "example": "The charger is compatible with most phones, and the new model is backward compatible with older cables."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard technical term in documentation, release notes and design reviews; also used in consumer tech reviews (consoles, chargers). Engineers sometimes shorten it to \"back-compat\" in informal chat.",
+  "ukUsNote": "American English mostly uses \"backward compatible\"; British English often prefers \"backwards compatible\". Both are correct and understood everywhere. Before a noun, both are usually hyphenated (backward-compatible / backwards-compatible).",
+  "mnemonic": "Backward = nhìn về phía sau. Phiên bản mới \"quay đầu nhìn lại\" và vẫn bắt tay được với những phiên bản đi trước mình.",
+  "usageNotes": [
+    "Theo Semantic Versioning: thay đổi tương thích ngược → tăng minor/patch; breaking change → tăng major (1.x → 2.0).",
+    "Cách giữ tương thích ngược phổ biến: thêm trường mới thay vì đổi tên, để tham số mới là tùy chọn, deprecate trước rồi mới xóa.",
+    "Khẩu ngữ: \"back-compat\" hoặc \"BC\" trong các cuộc thảo luận kỹ thuật."
+  ],
+  "relatedWords": ["breaking change", "semantic versioning", "deprecate", "migration", "legacy", "API contract"],
+  "tags": ["api", "versioning", "compatibility"]
+}

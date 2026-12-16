@@ -1,0 +1,317 @@
+{
+  "headword": "convenient",
+  "lemma": "convenient",
+  "type": "WORD",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Plans & arrangements",
+  "subtopic": "Suitable times, places and methods",
+  "priority": 5,
+  "pronunciation": { "uk": "/kənˈviː.ni.ənt/", "us": "/kənˈviː.njənt/" },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": "more convenient",
+        "superlative": "most convenient",
+        "prepositions": ["for", "to"],
+        "notesVi": "Chủ ngữ là thời gian/phương pháp/sự việc, KHÔNG phải người: \"Is Friday convenient for you?\" (không nói \"Are you convenient?\"). Cấu trúc: it is convenient (for sb) to do sth; sth is convenient for sb."
+      },
+      "meaningVi": "Thuận tiện, tiện lợi; phù hợp với kế hoạch hoặc nhu cầu của ai đó, không gây phiền phức.",
+      "definitionEn": "Suitable for your plans or needs, and easy to use or arrange without causing problems.",
+      "senseNoteVi": "Dùng cho thời gian hẹn (a convenient time), phương thức (a convenient way to pay), hoặc thiết bị/dịch vụ dễ dùng. Lưu ý: \"a convenient excuse\" mang nghĩa mỉa mai — một cái cớ \"tiện\" một cách đáng ngờ.",
+      "synonyms": [
+        {
+          "word": "suitable",
+          "meaningVi": "phù hợp",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Focuses on being right for a purpose or person; more neutral and does not stress ease. Both work for times: a suitable/convenient time.",
+          "example": "Is this film suitable for young children?"
+        },
+        {
+          "word": "handy",
+          "meaningVi": "tiện, tiện dụng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Informal; used for tools, tips or things that are useful and easy to use. Not normally used for meeting times.",
+          "example": "This little folding umbrella is really handy in the rainy season."
+        },
+        {
+          "word": "practical",
+          "meaningVi": "thực tế, tiện dụng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stresses that something works well in real life; a practical solution may still be inconvenient for some people.",
+          "example": "A scooter is the most practical way to get around a busy city like Hanoi."
+        },
+        {
+          "word": "easy",
+          "meaningVi": "dễ dàng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Very general; convenient adds the idea that something fits your plans or saves you effort.",
+          "example": "Paying by QR code is quick and easy."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a convenient time",
+          "meaningVi": "thời gian thuận tiện",
+          "example": "Let me know a convenient time and I'll call you back.",
+          "exampleVi": "Hãy cho tôi biết lúc nào tiện và tôi sẽ gọi lại cho bạn.",
+          "highlights": ["convenient time"]
+        },
+        {
+          "phrase": "convenient for (someone)",
+          "meaningVi": "thuận tiện cho (ai)",
+          "example": "Would Saturday morning be convenient for your parents?",
+          "exampleVi": "Sáng thứ Bảy có tiện cho bố mẹ bạn không?",
+          "highlights": ["convenient for"]
+        },
+        {
+          "phrase": "a convenient way to (do something)",
+          "meaningVi": "cách tiện lợi để (làm gì)",
+          "example": "Online banking is a convenient way to pay your electricity bill.",
+          "exampleVi": "Ngân hàng trực tuyến là cách tiện lợi để thanh toán tiền điện.",
+          "highlights": ["convenient way to"]
+        },
+        {
+          "phrase": "a convenient excuse",
+          "meaningVi": "cái cớ tiện lợi (thường hàm ý nghi ngờ)",
+          "example": "The rain was a convenient excuse for skipping the morning run.",
+          "exampleVi": "Cơn mưa là cái cớ \"vừa khéo\" để bỏ buổi chạy bộ sáng.",
+          "highlights": ["convenient excuse"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Scheduling a meeting by email",
+          "en": "Would Thursday at 10 a.m. be convenient for a quick call with the design team?",
+          "vi": "Thứ Năm lúc 10 giờ sáng có tiện cho một cuộc gọi ngắn với team thiết kế không?",
+          "highlights": ["convenient"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Process improvement discussion",
+          "en": "A shared calendar would be more convenient than chasing everyone's availability on Slack.",
+          "vi": "Một lịch dùng chung sẽ tiện hơn việc phải đi hỏi lịch rảnh của từng người trên Slack.",
+          "highlights": ["more convenient"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Developer tooling",
+          "en": "It's convenient to run the whole stack locally with one command, but it uses a lot of memory.",
+          "vi": "Chạy toàn bộ hệ thống ở máy local chỉ bằng một lệnh thì tiện thật, nhưng nó tốn khá nhiều bộ nhớ.",
+          "highlights": ["convenient"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Shopping",
+          "en": "I mostly shop online these days because it's far more convenient — I can order groceries during my lunch break and have them delivered by the evening.",
+          "vi": "Dạo này tôi chủ yếu mua sắm trực tuyến vì tiện hơn nhiều — tôi có thể đặt đồ ăn trong giờ nghỉ trưa và nhận hàng vào buổi tối.",
+          "highlights": ["more convenient"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – cashless payment",
+          "en": "Although cashless payment is undeniably convenient, it may exclude elderly people who are less familiar with digital technology.",
+          "vi": "Mặc dù thanh toán không dùng tiền mặt rõ ràng là tiện lợi, nó có thể khiến người cao tuổi, vốn ít quen với công nghệ số, bị bỏ lại phía sau.",
+          "highlights": ["convenient"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Making plans with a friend",
+          "en": "Pick whatever day is convenient for you — I'm free most evenings next week.",
+          "vi": "Bạn cứ chọn ngày nào tiện cho bạn — tuần sau tối nào tôi cũng rảnh.",
+          "highlights": ["convenient"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "inconvenient",
+          "meaningVi": "bất tiện",
+          "note": "Causing problems or difficulty, especially with timing."
+        },
+        {
+          "word": "awkward",
+          "meaningVi": "không thuận tiện, khó xử",
+          "note": "Informal, especially British: \"Tuesday is a bit awkward for me.\""
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": "more convenient",
+        "superlative": "most convenient",
+        "prepositions": ["for"],
+        "notesVi": "Cấu trúc \"convenient for + địa điểm\" (gần, dễ đi tới) phổ biến trong tiếng Anh Anh. Tiếng Anh Mỹ hay nói \"convenient to\" hoặc dùng trạng từ: conveniently located."
+      },
+      "meaningVi": "(Vị trí) gần, dễ đi đến; thuận tiện về mặt địa điểm.",
+      "definitionEn": "Near a place or easy to get to, so that it saves you time and travel.",
+      "senseNoteVi": "Dùng khi nói về chỗ ở, văn phòng, cửa hàng, nhà ga… nằm ở vị trí dễ đi lại. Rất hay gặp khi tìm nhà, đặt khách sạn hoặc mô tả nơi mình sống.",
+      "synonyms": [
+        {
+          "word": "handy",
+          "meaningVi": "gần, tiện (đi lại)",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Informal British English: \"handy for the shops\". Same pattern as convenient for, but more casual.",
+          "example": "Our new flat is really handy for the night market."
+        },
+        {
+          "word": "accessible",
+          "meaningVi": "dễ tiếp cận, dễ đi tới",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "More formal; often about transport links or access for people with disabilities, not about saving time.",
+          "example": "The museum is easily accessible by bus and metro."
+        },
+        {
+          "word": "well located",
+          "meaningVi": "có vị trí tốt",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Common in hotel and property descriptions; focuses on a good position in general, not only on being near one particular place.",
+          "example": "The hotel is well located, just a short walk from the old town."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a convenient location",
+          "meaningVi": "vị trí thuận tiện",
+          "example": "The café is in a convenient location, right opposite the train station.",
+          "exampleVi": "Quán cà phê có vị trí thuận tiện, ngay đối diện nhà ga.",
+          "highlights": ["convenient location"]
+        },
+        {
+          "phrase": "conveniently located",
+          "meaningVi": "có vị trí thuận tiện",
+          "example": "Our homestay was conveniently located between the beach and the town centre.",
+          "exampleVi": "Homestay của chúng tôi nằm ở vị trí thuận tiện, giữa bãi biển và trung tâm thị trấn.",
+          "highlights": ["conveniently located"]
+        },
+        {
+          "phrase": "convenient for public transport",
+          "meaningVi": "thuận tiện đi lại bằng phương tiện công cộng",
+          "example": "We chose the apartment because it's convenient for public transport.",
+          "exampleVi": "Chúng tôi chọn căn hộ đó vì nó thuận tiện cho việc đi lại bằng phương tiện công cộng.",
+          "highlights": ["convenient for public transport"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Choosing a venue for a team offsite",
+          "en": "Let's book the hotel near the conference centre — it's more convenient for everyone flying in from Singapore.",
+          "vi": "Mình đặt khách sạn gần trung tâm hội nghị nhé — như vậy tiện hơn cho mọi người bay từ Singapore sang.",
+          "highlights": ["more convenient"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Chatting with a new colleague",
+          "en": "The new office is much more convenient for me; I can walk there in ten minutes instead of riding across the bridge.",
+          "vi": "Văn phòng mới tiện cho tôi hơn nhiều; tôi chỉ cần đi bộ mười phút thay vì chạy xe qua cầu.",
+          "highlights": ["more convenient"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Looking for a flat",
+          "en": "The rent is a bit higher, but the location is convenient for both the hospital and my daughter's school.",
+          "vi": "Tiền thuê nhà hơi cao, nhưng vị trí thì thuận tiện cho cả việc đến bệnh viện lẫn trường của con gái tôi.",
+          "highlights": ["convenient"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Your hometown / accommodation",
+          "en": "My neighbourhood isn't very fancy, but it's convenient — there's a market, a gym and a bus stop all within a few minutes' walk.",
+          "vi": "Khu tôi ở không sang trọng lắm, nhưng rất tiện — có chợ, phòng gym và trạm xe buýt, tất cả chỉ cách vài phút đi bộ.",
+          "highlights": ["convenient"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "remote",
+          "meaningVi": "xa xôi, hẻo lánh",
+          "note": "Far from towns or services."
+        },
+        {
+          "word": "out of the way",
+          "meaningVi": "xa, khuất, khó tìm",
+          "note": "Informal; a place that is not on your usual route or is hard to reach."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "convenient", "partOfSpeech": "ADJECTIVE", "meaningVi": "thuận tiện" },
+    { "word": "conveniently", "partOfSpeech": "ADVERB", "meaningVi": "một cách thuận tiện" },
+    { "word": "convenience", "partOfSpeech": "NOUN", "meaningVi": "sự thuận tiện, tiện nghi" },
+    { "word": "inconvenient", "partOfSpeech": "ADJECTIVE", "meaningVi": "bất tiện" },
+    { "word": "inconvenience", "partOfSpeech": "NOUN", "meaningVi": "sự bất tiện, phiền phức" },
+    { "word": "inconvenience", "partOfSpeech": "VERB", "meaningVi": "làm phiền, gây bất tiện" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "Is/Would + time + be convenient (for you)?",
+      "example": "Would 3 p.m. tomorrow be convenient for you?",
+      "exampleVi": "3 giờ chiều mai có tiện cho bạn không?"
+    },
+    {
+      "pattern": "It is convenient (for someone) to do something",
+      "example": "It's convenient for me to work from home on Mondays.",
+      "exampleVi": "Làm việc ở nhà vào thứ Hai thì tiện cho tôi."
+    },
+    {
+      "pattern": "at your earliest convenience (formal, noun)",
+      "example": "Please reply at your earliest convenience.",
+      "exampleVi": "Vui lòng phản hồi sớm nhất khi anh/chị thuận tiện."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Are you convenient to meet at 3 p.m.?",
+      "correct": "Is 3 p.m. convenient for you? / Are you free at 3 p.m.?",
+      "explanationVi": "Người Việt hay dịch \"Bạn có tiện không?\" thành \"Are you convenient?\". Trong tiếng Anh, chủ ngữ của convenient là thời gian/việc, còn người đi sau \"for\". Muốn hỏi người thì dùng \"Are you free/available?\"."
+    },
+    {
+      "incorrect": "If you are convenient, please send me the file.",
+      "correct": "When it's convenient for you, please send me the file. / At your convenience, please send me the file.",
+      "explanationVi": "Tương tự: \"nếu bạn tiện\" phải nói \"if it's convenient for you\" hoặc dùng danh từ \"at your convenience\" (trang trọng)."
+    },
+    {
+      "incorrect": "This app is very convenience.",
+      "correct": "This app is very convenient.",
+      "explanationVi": "Convenience là danh từ (sự tiện lợi), convenient mới là tính từ đi sau \"be\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "comfortable",
+      "explanationVi": "\"Comfortable\" là thoải mái về cơ thể hoặc cảm xúc (ghế êm, cảm thấy dễ chịu). \"Convenient\" là tiện về thời gian, vị trí, cách làm. Một chiếc ghế có thể comfortable; một lịch hẹn thì convenient.",
+      "example": "The sofa is comfortable, and the location is convenient."
+    },
+    {
+      "word": "available",
+      "explanationVi": "\"Available\" dùng cho người (I'm available on Friday) hoặc đồ vật có sẵn. Khi hỏi lịch của một người, dùng available/free thay vì convenient.",
+      "example": "Are you available for a call this afternoon?"
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and used everywhere. The noun phrase \"at your earliest convenience\" is formal and typical of business emails; with colleagues, \"when you have a moment\" sounds friendlier.",
+  "ukUsNote": "\"Convenient for + place\" (near) is mainly British; American speakers often say \"convenient to\" (convenient to the subway) or \"close to\". A \"convenience store\" is common in both varieties.",
+  "mnemonic": "Nghĩ đến \"convenience store\" — cửa hàng tiện lợi mở 24/7. Thứ gì \"convenient\" cũng giống cửa hàng tiện lợi: gần, nhanh, đúng lúc mình cần.",
+  "usageNotes": [
+    "Hỏi lịch lịch sự: \"When would be convenient for you?\" hoặc \"What time works for you?\" (thân mật hơn).",
+    "Chủ ngữ của convenient là thời gian, địa điểm hoặc cách làm — không phải người.",
+    "\"Conveniently\" đôi khi mang ý mỉa mai: \"He conveniently forgot to pay.\" (Anh ta \"tiện thể\" quên trả tiền.)"
+  ],
+  "relatedWords": ["convenience store", "work for (someone)", "suit", "available", "accessible"],
+  "tags": ["plans", "scheduling", "location"]
+}

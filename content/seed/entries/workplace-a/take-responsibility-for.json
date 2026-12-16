@@ -1,0 +1,345 @@
+{
+  "headword": "take responsibility for",
+  "lemma": "take responsibility for",
+  "type": "PHRASE",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Accountability & ownership",
+  "subtopic": "Accepting blame and taking charge",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌteɪk rɪˌspɒn.səˈbɪl.ə.ti fɔː(r)/",
+    "us": "/ˌteɪk rɪˌspɑːn.səˈbɪl.ə.t̬i fɔːr/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "takes",
+          "pastSimple": "took",
+          "pastParticiple": "taken",
+          "presentParticiple": "taking",
+          "irregular": true
+        },
+        "prepositions": ["for"],
+        "notesVi": "Take là động từ bất quy tắc (take – took – taken). Sau \"for\" là danh từ hoặc V-ing: take responsibility for the error / for causing the delay. Responsibility ở đây không đếm được, không thêm \"a\" và thường không dùng số nhiều. Có thể chèn tính từ: take full/personal responsibility for."
+      },
+      "meaningVi": "Nhận trách nhiệm (về một lỗi lầm hoặc kết quả xấu), chịu trách nhiệm thay vì đổ lỗi.",
+      "definitionEn": "To admit that you caused something bad or are to blame for it, and accept what happens as a result.",
+      "senseNoteVi": "Dùng khi có sự cố, sai sót, thất bại: người trưởng thành và chuyên nghiệp nhận lỗi thay vì đổ cho người khác. Trong văn hóa blameless postmortem, câu \"I take responsibility for...\" thể hiện sự trung thực mà không phải tự trách quá mức.",
+      "synonyms": [
+        {
+          "word": "accept responsibility for",
+          "meaningVi": "chấp nhận trách nhiệm về",
+          "partOfSpeech": "PHRASE",
+          "note": "Almost the same meaning; slightly more formal and common in official statements and news reports.",
+          "example": "The airline has accepted responsibility for the lost luggage."
+        },
+        {
+          "word": "accept the blame for",
+          "meaningVi": "nhận lỗi về",
+          "partOfSpeech": "PHRASE",
+          "note": "More directly about fault; it only refers to bad results, and sounds stronger than take responsibility.",
+          "example": "The coach accepted the blame for the team's poor tactics."
+        },
+        {
+          "word": "own",
+          "meaningVi": "nhận (lỗi), dám chịu (thân mật)",
+          "partOfSpeech": "VERB",
+          "note": "Informal and modern, especially in workplace and American English (\"own your mistakes\", \"own it\"). Not used with \"for\".",
+          "example": "I messed up the booking, and I own that."
+        },
+        {
+          "word": "hold yourself accountable for",
+          "meaningVi": "tự chịu trách nhiệm về",
+          "partOfSpeech": "PHRASE",
+          "note": "Emphasizes judging yourself by the results and being ready to explain them; common in leadership and HR language.",
+          "example": "Good leaders hold themselves accountable for the team's results, good or bad."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "take full responsibility for",
+          "meaningVi": "nhận toàn bộ trách nhiệm về",
+          "example": "The restaurant manager took full responsibility for the food poisoning case and closed the kitchen for inspection.",
+          "exampleVi": "Quản lý nhà hàng nhận toàn bộ trách nhiệm về vụ ngộ độc thực phẩm và đóng cửa bếp để kiểm tra.",
+          "highlights": ["took full responsibility for"]
+        },
+        {
+          "phrase": "take personal responsibility for",
+          "meaningVi": "nhận trách nhiệm cá nhân về",
+          "example": "The minister said he would take personal responsibility for the delays to the metro project.",
+          "exampleVi": "Bộ trưởng nói ông sẽ nhận trách nhiệm cá nhân về sự chậm trễ của dự án tàu điện.",
+          "highlights": ["take personal responsibility for"]
+        },
+        {
+          "phrase": "refuse to take responsibility for",
+          "meaningVi": "không chịu nhận trách nhiệm về",
+          "example": "It's frustrating when a contractor refuses to take responsibility for obvious mistakes.",
+          "exampleVi": "Thật bực mình khi nhà thầu không chịu nhận trách nhiệm về những lỗi hiển nhiên.",
+          "highlights": ["refuses to take responsibility for"]
+        },
+        {
+          "phrase": "take responsibility for your actions",
+          "meaningVi": "chịu trách nhiệm về hành động của mình",
+          "example": "Teenagers need to learn to take responsibility for their actions online.",
+          "exampleVi": "Thanh thiếu niên cần học cách chịu trách nhiệm về hành động của mình trên mạng.",
+          "highlights": ["take responsibility for their actions"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident postmortem",
+          "en": "I take responsibility for the outage; I approved the config change without checking which environment it targeted.",
+          "vi": "Tôi nhận trách nhiệm về sự cố này; tôi đã duyệt thay đổi cấu hình mà không kiểm tra nó nhắm tới môi trường nào.",
+          "highlights": ["take responsibility for"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a client",
+          "en": "We take responsibility for the incorrect invoice and have already issued a corrected version.",
+          "vi": "Chúng tôi xin nhận trách nhiệm về hóa đơn sai và đã phát hành bản điều chỉnh.",
+          "highlights": ["take responsibility for"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team leadership",
+          "en": "A good tech lead takes responsibility for failures in public and gives the team credit for successes.",
+          "vi": "Một tech lead giỏi nhận trách nhiệm về thất bại trước mọi người và dành công lao thành công cho cả nhóm.",
+          "highlights": ["takes responsibility for"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Crime and young offenders",
+          "en": "Some argue that parents should take legal responsibility for crimes committed by their children under the age of sixteen.",
+          "vi": "Một số người cho rằng cha mẹ nên chịu trách nhiệm pháp lý về những tội phạm do con cái dưới mười sáu tuổi gây ra.",
+          "highlights": ["take legal responsibility for"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you made a wrong decision",
+          "en": "I'd chosen a cheap hostel without reading the reviews, so when it turned out to be awful, I had to take responsibility for ruining the trip for my friends.",
+          "vi": "Tôi đã chọn một hostel rẻ mà không đọc đánh giá, nên khi nó hóa ra rất tệ, tôi phải nhận trách nhiệm vì làm hỏng chuyến đi của các bạn.",
+          "highlights": ["take responsibility for"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "shift the blame",
+          "meaningVi": "đổ lỗi (cho người khác)",
+          "note": "To make other people seem responsible for something you did."
+        },
+        {
+          "word": "pass the buck",
+          "meaningVi": "đùn đẩy trách nhiệm",
+          "note": "Informal idiom: to avoid responsibility by giving it to someone else."
+        },
+        {
+          "word": "deny responsibility",
+          "meaningVi": "chối bỏ trách nhiệm",
+          "note": "To say that you are not to blame."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "takes",
+          "pastSimple": "took",
+          "pastParticiple": "taken",
+          "presentParticiple": "taking",
+          "irregular": true
+        },
+        "prepositions": ["for"],
+        "notesVi": "Sau \"for\" là việc/khu vực/người cần lo: take responsibility for the budget / for onboarding / for the kids. Thường đi với tương lai hoặc hiện tại hoàn thành khi nói về việc nhận nhiệm vụ mới: \"She has taken responsibility for hiring.\""
+      },
+      "meaningVi": "Đảm nhận, nhận phụ trách (một công việc, một lĩnh vực) và chịu trách nhiệm làm cho nó tốt.",
+      "definitionEn": "To agree to be in charge of a task, area or person and make sure that it is done or looked after properly.",
+      "senseNoteVi": "Nghĩa tích cực, không liên quan đến lỗi lầm: nhận một vai trò hay một mảng việc. Rất hay gặp khi phân công công việc, đánh giá hiệu suất (\"show ownership\"), hoặc nói về sự trưởng thành (\"take responsibility for your own learning\").",
+      "synonyms": [
+        {
+          "word": "take charge of",
+          "meaningVi": "nắm quyền phụ trách",
+          "partOfSpeech": "PHRASE",
+          "note": "Suggests taking control and authority, often quickly or in a difficult situation.",
+          "example": "When the tour guide got sick, my aunt took charge of the whole group."
+        },
+        {
+          "word": "take ownership of",
+          "meaningVi": "nhận quyền sở hữu/ trách nhiệm trọn vẹn với",
+          "partOfSpeech": "PHRASE",
+          "note": "Very common in modern workplace English; stresses caring about the result as if the work were your own, not just doing assigned tasks.",
+          "example": "I'd like someone to take ownership of the design system and keep it up to date."
+        },
+        {
+          "word": "take on",
+          "meaningVi": "đảm nhận (việc, vai trò)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Focuses on accepting extra work or a new role; it says less about being accountable for the outcome.",
+          "example": "She took on the role of class representative in her second year."
+        },
+        {
+          "word": "be in charge of",
+          "meaningVi": "phụ trách",
+          "partOfSpeech": "PHRASE",
+          "note": "Describes a state (who is responsible now) rather than the act of accepting the role.",
+          "example": "Who's in charge of booking the venue for the year-end party?"
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "take responsibility for your own learning",
+          "meaningVi": "tự chịu trách nhiệm về việc học của bản thân",
+          "example": "At university, nobody checks your homework, so you have to take responsibility for your own learning.",
+          "exampleVi": "Ở đại học không ai kiểm tra bài tập về nhà của bạn, nên bạn phải tự chịu trách nhiệm về việc học của mình.",
+          "highlights": ["take responsibility for your own learning"]
+        },
+        {
+          "phrase": "take sole responsibility for",
+          "meaningVi": "một mình đảm nhận toàn bộ",
+          "example": "After her father's illness, she took sole responsibility for running the family bakery.",
+          "exampleVi": "Sau khi bố bị bệnh, cô ấy một mình đảm nhận việc điều hành tiệm bánh của gia đình.",
+          "highlights": ["took sole responsibility for"]
+        },
+        {
+          "phrase": "take responsibility for the day-to-day running of",
+          "meaningVi": "phụ trách vận hành hằng ngày của",
+          "example": "The new operations manager will take responsibility for the day-to-day running of the warehouse.",
+          "exampleVi": "Quản lý vận hành mới sẽ phụ trách công việc vận hành hằng ngày của nhà kho.",
+          "highlights": ["take responsibility for the day-to-day running of"]
+        },
+        {
+          "phrase": "take joint responsibility for",
+          "meaningVi": "cùng chịu trách nhiệm, cùng phụ trách",
+          "example": "The two co-founders take joint responsibility for hiring senior staff.",
+          "exampleVi": "Hai nhà đồng sáng lập cùng phụ trách việc tuyển nhân sự cấp cao.",
+          "highlights": ["take joint responsibility for"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Can someone take responsibility for updating the API documentation this sprint? It's been out of date for months.",
+          "vi": "Có ai nhận phụ trách việc cập nhật tài liệu API trong sprint này không? Nó đã lỗi thời mấy tháng rồi.",
+          "highlights": ["take responsibility for"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Career growth conversation",
+          "en": "If you want to move into a senior role, try taking responsibility for a whole feature, from design to monitoring in production.",
+          "vi": "Nếu em muốn lên vị trí senior, hãy thử nhận phụ trách trọn vẹn một tính năng, từ thiết kế đến theo dõi trên production.",
+          "highlights": ["taking responsibility for"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Office administration",
+          "en": "Since Lan joined, she has taken responsibility for organizing all the team-building trips.",
+          "vi": "Từ khi Lan vào công ty, cô ấy đã đảm nhận việc tổ chức tất cả các chuyến team-building.",
+          "highlights": ["taken responsibility for"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family and pets",
+          "en": "We agreed to adopt the puppy only after my younger brother promised to take responsibility for walking it every day.",
+          "vi": "Chúng tôi chỉ đồng ý nhận nuôi chú cún sau khi em trai tôi hứa sẽ lo việc dắt nó đi dạo mỗi ngày.",
+          "highlights": ["take responsibility for"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Children and household chores",
+          "en": "I think kids should take responsibility for small chores, like making their bed, from quite an early age.",
+          "vi": "Tôi nghĩ trẻ em nên tự đảm nhận những việc nhà nhỏ, như dọn giường, từ khá sớm.",
+          "highlights": ["take responsibility for"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "delegate",
+          "meaningVi": "giao lại, ủy quyền",
+          "note": "Not an exact opposite: to give a task or responsibility to someone else, often for good reasons."
+        },
+        {
+          "word": "neglect",
+          "meaningVi": "bỏ bê",
+          "note": "To fail to look after something you are supposed to be responsible for."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "responsibility", "partOfSpeech": "NOUN", "meaningVi": "trách nhiệm" },
+    { "word": "responsible", "partOfSpeech": "ADJECTIVE", "meaningVi": "có trách nhiệm; chịu trách nhiệm" },
+    { "word": "responsibly", "partOfSpeech": "ADVERB", "meaningVi": "một cách có trách nhiệm" },
+    { "word": "irresponsible", "partOfSpeech": "ADJECTIVE", "meaningVi": "vô trách nhiệm" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "take (full / personal) responsibility for + noun",
+      "example": "The school took full responsibility for the accident on the field trip.",
+      "exampleVi": "Nhà trường nhận toàn bộ trách nhiệm về tai nạn trong chuyến đi thực tế."
+    },
+    {
+      "pattern": "take responsibility for + V-ing",
+      "example": "Minh will take responsibility for reviewing all database migrations.",
+      "exampleVi": "Minh sẽ phụ trách review tất cả các migration cơ sở dữ liệu."
+    },
+    {
+      "pattern": "be responsible for + noun / V-ing (state, not action)",
+      "example": "She is responsible for the marketing budget.",
+      "exampleVi": "Cô ấy chịu trách nhiệm về ngân sách marketing."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will take a responsibility for this task.",
+      "correct": "I will take responsibility for this task.",
+      "explanationVi": "Trong cụm này, responsibility không đếm được: không dùng \"a\"."
+    },
+    {
+      "incorrect": "He took responsibility of the project.",
+      "correct": "He took responsibility for the project.",
+      "explanationVi": "Giới từ đúng là \"for\". \"Responsibility of\" chỉ dùng khi nói trách nhiệm thuộc về ai: \"It's the responsibility of the manager\"."
+    },
+    {
+      "incorrect": "I am take responsibility for the testing.",
+      "correct": "I take responsibility for the testing. / I am responsible for the testing.",
+      "explanationVi": "Người học hay trộn hai cấu trúc \"take responsibility for\" (hành động nhận) và \"be responsible for\" (trạng thái). Chỉ dùng một trong hai."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "be responsible for",
+      "explanationVi": "Be responsible for = đang phụ trách / là người chịu trách nhiệm (trạng thái). Take responsibility for = chủ động nhận trách nhiệm hoặc nhận lỗi (hành động, thường có ý chủ động, dũng cảm).",
+      "example": "He's responsible for security, and he took responsibility for the data leak."
+    },
+    {
+      "word": "take care of",
+      "explanationVi": "Take care of = chăm sóc, lo liệu (thân mật, thường là việc cụ thể). Take responsibility for nhấn mạnh trách nhiệm về kết quả.",
+      "example": "Don't worry about the taxi; I'll take care of it."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; used in everyday speech, workplace conversations, apologies and formal statements. \"Accept responsibility for\" is slightly more formal; \"own it\" is informal.",
+  "ukUsNote": "Used the same way in British and American English. Pronunciation: British /rɪˌspɒn.səˈbɪl.ə.ti/, American /rɪˌspɑːn.səˈbɪl.ə.t̬i/ with a flapped t.",
+  "mnemonic": "Take = cầm lấy. Hãy tưởng tượng trách nhiệm là một chiếc hộp: người chuyên nghiệp chủ động CẦM LẤY (take) chiếc hộp, kể cả khi bên trong là lỗi lầm của mình.",
+  "usageNotes": [
+    "Hai nghĩa: (1) nhận lỗi về điều xấu đã xảy ra; (2) đảm nhận phụ trách một việc trong tương lai.",
+    "Khi xin lỗi khách hàng, \"We take full responsibility for...\" thể hiện sự chuyên nghiệp hơn \"Sorry, it's our fault\".",
+    "Trong đánh giá hiệu suất, \"taking ownership\" và \"taking responsibility\" là hai biểu hiện được đánh giá cao."
+  ],
+  "relatedWords": ["accountability", "ownership", "blame", "responsible", "step up", "own it"],
+  "tags": ["accountability", "leadership", "apology", "career"]
+}

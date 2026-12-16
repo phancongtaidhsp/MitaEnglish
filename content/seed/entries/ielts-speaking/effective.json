@@ -1,0 +1,318 @@
+{
+  "headword": "effective",
+  "lemma": "effective",
+  "type": "WORD",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_SPEAKING",
+  "topic": "Work & daily routines",
+  "subtopic": "Results and solutions",
+  "priority": 5,
+  "pronunciation": { "uk": "/ɪˈfek.tɪv/", "us": "/ɪˈfek.tɪv/" },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": "more effective",
+        "superlative": "most effective",
+        "prepositions": ["in", "at", "for", "against"],
+        "notesVi": "Đứng trước danh từ (an effective solution) hoặc sau to be (the solution is effective). Các mẫu hay gặp: effective in/at + V-ing (effective in reducing stress), effective for + noun (effective for back pain), effective against + bệnh/sâu bệnh. Dạng ghép quan trọng: cost-effective (đáng đồng tiền, hiệu quả so với chi phí)."
+      },
+      "meaningVi": "Có hiệu quả, có tác dụng: tạo ra được kết quả như mong muốn.",
+      "definitionEn": "Successful in producing the result that you want or intend.",
+      "senseNoteVi": "Trọng tâm là KẾT QUẢ: cách làm, thuốc, chính sách, lời khuyên có \"ăn thua\" hay không. Không quan tâm có tốn thời gian hay tiền bạc hay không — đó là chuyện của \"efficient\".",
+      "synonyms": [
+        {
+          "word": "successful",
+          "meaningVi": "thành công",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Broader: it can describe people, businesses and events. Effective is more natural for methods, treatments, policies and tools that work.",
+          "example": "The fundraising event was so successful that they're planning another one in June."
+        },
+        {
+          "word": "powerful",
+          "meaningVi": "mạnh mẽ, có tác động mạnh",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Suggests a strong effect, often on people's feelings or minds (a powerful speech, a powerful drug). Effective only says that something works.",
+          "example": "The documentary sends a powerful message about plastic waste."
+        },
+        {
+          "word": "potent",
+          "meaningVi": "có tác dụng mạnh (thuốc, đồ uống, lập luận)",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "More formal and stronger; mostly used for drugs, chemicals, alcohol or arguments. Not used for everyday methods or plans.",
+          "example": "This painkiller is quite potent, so don't take more than two a day."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "highly effective",
+          "meaningVi": "rất có hiệu quả",
+          "example": "Vaccines have been highly effective at reducing serious illness.",
+          "exampleVi": "Vắc-xin đã rất hiệu quả trong việc giảm các ca bệnh nặng.",
+          "highlights": ["highly effective"]
+        },
+        {
+          "phrase": "an effective way to",
+          "meaningVi": "một cách hiệu quả để",
+          "example": "Teaching someone else is an effective way to check that you really understand a topic.",
+          "exampleVi": "Dạy lại cho người khác là một cách hiệu quả để kiểm tra xem mình có thật sự hiểu một chủ đề hay không.",
+          "highlights": ["an effective way to"]
+        },
+        {
+          "phrase": "effective communication",
+          "meaningVi": "giao tiếp hiệu quả",
+          "example": "Effective communication matters even more when half of the team works remotely.",
+          "exampleVi": "Giao tiếp hiệu quả càng quan trọng hơn khi một nửa nhóm làm việc từ xa.",
+          "highlights": ["Effective communication"]
+        },
+        {
+          "phrase": "cost-effective",
+          "meaningVi": "hiệu quả so với chi phí, đáng đồng tiền",
+          "example": "Buying a monthly pass is more cost-effective if you take the bus every day.",
+          "exampleVi": "Mua vé tháng sẽ đáng tiền hơn nếu ngày nào bạn cũng đi xe buýt.",
+          "highlights": ["cost-effective"]
+        },
+        {
+          "phrase": "effective treatment",
+          "meaningVi": "phương pháp điều trị hiệu quả",
+          "example": "Physiotherapy turned out to be the most effective treatment for her knee injury.",
+          "exampleVi": "Vật lý trị liệu hoá ra là phương pháp điều trị hiệu quả nhất cho chấn thương đầu gối của cô ấy.",
+          "highlights": ["effective treatment"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "Adding rate limiting was the most effective fix; the error rate dropped to almost zero within an hour.",
+          "vi": "Thêm rate limiting là cách khắc phục hiệu quả nhất; tỉ lệ lỗi giảm gần như về 0 chỉ trong vòng một giờ.",
+          "highlights": ["effective"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team meeting about communication",
+          "en": "Honestly, short written updates in Slack have been more effective than our long weekly calls.",
+          "vi": "Thật ra những cập nhật ngắn bằng văn bản trên Slack lại hiệu quả hơn mấy cuộc gọi dài hằng tuần của chúng ta.",
+          "highlights": ["effective"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "Your manager says you're very effective at turning vague requirements into clear tasks.",
+          "vi": "Quản lý của bạn nói rằng bạn rất giỏi trong việc biến các yêu cầu mơ hồ thành những đầu việc rõ ràng.",
+          "highlights": ["effective"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Learning languages",
+          "en": "I'd say the most effective way to learn a language is just to use it every day, even if it's only chatting with friends online.",
+          "vi": "Tôi cho rằng cách học ngoại ngữ hiệu quả nhất là dùng nó mỗi ngày, kể cả khi chỉ là nhắn tin với bạn bè trên mạng.",
+          "highlights": ["effective"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a piece of advice you received",
+          "en": "My coach told me to stop smashing every single shot, and it was weirdly effective — I started winning way more rallies.",
+          "vi": "Huấn luyện viên bảo tôi đừng đập cầu ở mọi cú đánh nữa, và lạ là nó có tác dụng thật — tôi bắt đầu thắng nhiều pha cầu hơn hẳn.",
+          "highlights": ["effective"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Relaxation",
+          "en": "For me, a short walk after dinner is a really effective way to clear my head.",
+          "vi": "Với tôi, đi dạo một chút sau bữa tối là cách rất hiệu quả để đầu óc thoải mái.",
+          "highlights": ["effective"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Public health",
+          "en": "Taxing sugary drinks could be an effective measure to reduce childhood obesity, provided that the revenue is invested in health education.",
+          "vi": "Đánh thuế đồ uống có đường có thể là một biện pháp hiệu quả để giảm béo phì ở trẻ em, với điều kiện nguồn thu được đầu tư vào giáo dục sức khoẻ.",
+          "highlights": ["effective"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shopping",
+          "en": "Is this mosquito spray actually effective, or does it just smell nice?",
+          "vi": "Bình xịt muỗi này có tác dụng thật không, hay chỉ được cái thơm?",
+          "highlights": ["effective"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "ineffective",
+          "meaningVi": "không hiệu quả, không có tác dụng",
+          "note": "The direct opposite: not producing the result you want."
+        },
+        {
+          "word": "useless",
+          "meaningVi": "vô dụng",
+          "note": "Much stronger and more informal; suggests something has no value at all."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": ["from", "as of", "on"],
+        "notesVi": "Nghĩa này không có dạng so sánh. Thường đứng sau động từ (be/become effective) hoặc đầu câu như một cụm trạng ngữ: \"Effective immediately, ...\" / \"Effective 1 May, ...\". Dạng đứng trước danh từ: the effective date (ngày có hiệu lực)."
+      },
+      "meaningVi": "Có hiệu lực (luật, quy định, hợp đồng, thay đổi chính thức bắt đầu được áp dụng).",
+      "definitionEn": "(Of a law, rule, contract or official change) officially starting to apply from a particular time.",
+      "senseNoteVi": "Dùng trong văn bản chính thức: email thông báo của công ty, HR, hợp đồng, quy định. Ít dùng trong hội thoại thân mật; khi nói chuyện người ta hay dùng \"from (date)\" hoặc \"starting (date)\".",
+      "synonyms": [
+        {
+          "word": "in force",
+          "meaningVi": "đang có hiệu lực",
+          "partOfSpeech": "PHRASE",
+          "note": "Describes a rule that is already being applied; it does not mark the starting date the way \"effective from\" does. Common with laws and bans.",
+          "example": "The smoking ban has been in force since 2013."
+        },
+        {
+          "word": "in effect",
+          "meaningVi": "đang có hiệu lực",
+          "partOfSpeech": "PHRASE",
+          "note": "Similar to \"in force\" and slightly less formal; also used with temporary measures such as a curfew or a speed limit.",
+          "example": "A curfew is still in effect in parts of the city."
+        },
+        {
+          "word": "operative",
+          "meaningVi": "có hiệu lực (văn phong pháp lý)",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Very formal and mostly found in legal documents; sounds unnatural in everyday emails.",
+          "example": "The new regulations will become operative at the start of the financial year."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "effective immediately",
+          "meaningVi": "có hiệu lực ngay lập tức",
+          "example": "Effective immediately, visitors must sign in at the front desk.",
+          "exampleVi": "Có hiệu lực ngay lập tức: khách đến thăm phải đăng ký tại quầy lễ tân.",
+          "highlights": ["Effective immediately"]
+        },
+        {
+          "phrase": "effective from",
+          "meaningVi": "có hiệu lực từ",
+          "example": "The new parking fees are effective from the first of July.",
+          "exampleVi": "Mức phí gửi xe mới có hiệu lực từ ngày 1 tháng 7.",
+          "highlights": ["effective from"]
+        },
+        {
+          "phrase": "become effective",
+          "meaningVi": "bắt đầu có hiệu lực",
+          "example": "The agreement becomes effective once both parties have signed it.",
+          "exampleVi": "Thoả thuận bắt đầu có hiệu lực khi cả hai bên đã ký.",
+          "highlights": ["becomes effective"]
+        },
+        {
+          "phrase": "effective date",
+          "meaningVi": "ngày có hiệu lực",
+          "example": "Please check the effective date at the top of the contract before you sign.",
+          "exampleVi": "Vui lòng kiểm tra ngày có hiệu lực ở đầu hợp đồng trước khi ký.",
+          "highlights": ["effective date"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "HR announcement email",
+          "en": "The updated hybrid-work policy is effective from 1 March, so please choose your office days before the end of February.",
+          "vi": "Chính sách làm việc kết hợp mới có hiệu lực từ ngày 1/3, vì vậy mọi người vui lòng chọn ngày lên văn phòng trước cuối tháng 2.",
+          "highlights": ["effective"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack announcement",
+          "en": "Effective immediately, every production deployment needs approval from two reviewers.",
+          "vi": "Áp dụng ngay từ bây giờ: mọi lần deploy lên production đều cần hai người review phê duyệt.",
+          "highlights": ["Effective"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone and internet plans",
+          "en": "My new phone plan only becomes effective next month, so I'm keeping the old SIM until then.",
+          "vi": "Gói cước điện thoại mới của tôi đến tháng sau mới có hiệu lực, nên tôi vẫn giữ SIM cũ cho đến lúc đó.",
+          "highlights": ["effective"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "effective", "partOfSpeech": "ADJECTIVE", "meaningVi": "có hiệu quả; có hiệu lực" },
+    { "word": "effectively", "partOfSpeech": "ADVERB", "meaningVi": "một cách hiệu quả; trên thực tế" },
+    { "word": "effectiveness", "partOfSpeech": "NOUN", "meaningVi": "tính hiệu quả" },
+    { "word": "ineffective", "partOfSpeech": "ADJECTIVE", "meaningVi": "không hiệu quả" },
+    { "word": "effect", "partOfSpeech": "NOUN", "meaningVi": "tác động, ảnh hưởng, kết quả" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be effective in/at + V-ing",
+      "example": "Regular exercise is effective in reducing anxiety.",
+      "exampleVi": "Tập thể dục đều đặn có hiệu quả trong việc giảm lo âu."
+    },
+    {
+      "pattern": "be effective for/against + noun",
+      "example": "This cream is effective against most insect bites.",
+      "exampleVi": "Loại kem này có tác dụng với hầu hết các vết côn trùng cắn."
+    },
+    {
+      "pattern": "Effective + date/immediately, + clause (formal notice)",
+      "example": "Effective 1 January, the gym will open at 5 a.m.",
+      "exampleVi": "Kể từ ngày 1/1, phòng gym sẽ mở cửa lúc 5 giờ sáng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Our stand-ups are very effective because they only take ten minutes.",
+      "correct": "Our stand-ups are very efficient because they only take ten minutes.",
+      "explanationVi": "Lý do được nêu là TIẾT KIỆM THỜI GIAN, nên phải dùng \"efficient\". Chỉ dùng \"effective\" khi muốn nói buổi họp ĐẠT ĐƯỢC MỤC ĐÍCH (ví dụ: mọi người nắm rõ việc cần làm)."
+    },
+    {
+      "incorrect": "Yoga is effective to reduce stress.",
+      "correct": "Yoga is effective in reducing stress. / Yoga is an effective way to reduce stress.",
+      "explanationVi": "Sau tính từ \"effective\" dùng \"in/at + V-ing\". Cấu trúc \"to + V\" chỉ tự nhiên khi đi sau danh từ: an effective way/method to..."
+    },
+    {
+      "incorrect": "This method is very effect.",
+      "correct": "This method is very effective.",
+      "explanationVi": "\"Effect\" là danh từ (tác động). Sau \"very\" và \"to be\" cần tính từ \"effective\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "efficient",
+      "explanationVi": "Effective = làm ĐÚNG việc, có kết quả, có tác dụng. Efficient = làm việc NHANH GỌN, không lãng phí thời gian/tiền/công sức. Cả hai đều dịch là \"hiệu quả\" nên dễ nhầm. Mẹo: nếu câu nói về kết quả/tác dụng → effective; nếu nói về việc tiết kiệm nguồn lực → efficient. Một thứ có thể vừa effective vừa efficient (ví dụ: một quy trình giải quyết được vấn đề và lại nhanh).",
+      "example": "Hiring ten extra people would be effective, but it wouldn't be very efficient."
+    },
+    {
+      "word": "affective",
+      "explanationVi": "Affective là thuật ngữ tâm lý học, nghĩa là liên quan đến cảm xúc (affective disorder). Rất hiếm trong giao tiếp hằng ngày, đừng nhầm với effective.",
+      "example": "Seasonal affective disorder is more common in countries with long winters."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "The first meaning is neutral and very common in speech and writing. The second meaning (\"effective from/immediately\") is formal and belongs to official notices, contracts and HR emails.",
+  "ukUsNote": "Same spelling and meaning. Date formats differ in notices: British \"effective 1 March\", American \"effective March 1\".",
+  "mnemonic": "effECTive chứa chữ \"EFFECT\" (tác dụng, kết quả) → có tác dụng. Còn efFICIent → \"FIx nhanh, Chi phí Ít\" → tiết kiệm.",
+  "usageNotes": [
+    "\"Effectively\" còn có nghĩa \"trên thực tế\": \"The decision effectively ended the project.\" (Quyết định đó trên thực tế đã khai tử dự án.)",
+    "Trong IELTS Speaking, \"the most effective way to... is...\" là cấu trúc rất tự nhiên để đưa ra ý kiến ở Part 3."
+  ],
+  "relatedWords": ["effect", "efficient", "cost-effective", "impact", "work (= have the desired result)"],
+  "tags": ["confusable", "results", "ielts-part-3", "formal-notices"]
+}

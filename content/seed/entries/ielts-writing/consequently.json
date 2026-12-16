@@ -1,0 +1,207 @@
+{
+  "headword": "consequently",
+  "lemma": "consequently",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Linking words",
+  "subtopic": "Result and consequence",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈkɒn.sɪ.kwənt.li/", "us": "/ˈkɑːn.sə.kwənt.li/" },
+  "senses": [
+    {
+      "partOfSpeech": "ADVERB",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Trạng từ liên kết (linking adverb), KHÔNG phải liên từ. Vị trí: (1) đầu câu, theo sau là dấu phẩy: \"Consequently, ...\"; (2) sau dấu chấm phẩy: \"...; consequently, ...\"; (3) sau \"and\": \"..., and consequently ...\"; (4) giữa câu, sau chủ ngữ hoặc sau trợ động từ: \"Prices have consequently risen.\" Không được nối hai mệnh đề độc lập chỉ bằng dấu phẩy + consequently (lỗi comma splice)."
+      },
+      "meaningVi": "Do đó, vì vậy, kết quả là.",
+      "definitionEn": "As a result of what has just been mentioned; used to show that the next fact or event happens because of the previous one.",
+      "senseNoteVi": "Dùng để nối hai câu/mệnh đề có quan hệ nguyên nhân – kết quả, trong đó câu sau là kết quả của câu trước. Mang sắc thái trang trọng, rất phù hợp với văn viết học thuật và email/báo cáo công việc. Trong văn nói thân mật, người ta thường dùng \"so\".",
+      "synonyms": [
+        {
+          "word": "as a result",
+          "meaningVi": "kết quả là",
+          "partOfSpeech": "PHRASE",
+          "note": "Very close and slightly less formal; it can also be followed by \"of + noun\" (as a result of the storm), which consequently cannot.",
+          "example": "The bridge was closed for repairs. As a result, traffic was diverted through the town centre."
+        },
+        {
+          "word": "therefore",
+          "meaningVi": "vì vậy, do đó",
+          "partOfSpeech": "ADVERB",
+          "note": "Often used for logical conclusions drawn from reasoning, while consequently is more about real-world results of events.",
+          "example": "The sample was very small; therefore, the findings should be treated with caution."
+        },
+        {
+          "word": "thus",
+          "meaningVi": "vì thế, như vậy",
+          "partOfSpeech": "ADVERB",
+          "note": "More formal and compact; it can be followed directly by an -ing clause (thus reducing costs), a pattern that is not normally used with consequently.",
+          "example": "The new engine uses less fuel, thus reducing running costs."
+        },
+        {
+          "word": "so",
+          "meaningVi": "nên, vì vậy",
+          "partOfSpeech": "CONJUNCTION",
+          "note": "A conjunction, so it can join two clauses with just a comma; it is informal and best avoided at the start of sentences in academic essays.",
+          "example": "It was raining heavily, so we stayed in and watched a film."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "and consequently",
+          "meaningVi": "và do đó",
+          "example": "Many young doctors move to the cities, and consequently rural clinics struggle to find staff.",
+          "exampleVi": "Nhiều bác sĩ trẻ chuyển lên thành phố, và do đó các phòng khám ở nông thôn gặp khó khăn trong việc tìm nhân sự.",
+          "highlights": ["and consequently"]
+        },
+        {
+          "phrase": "; consequently,",
+          "meaningVi": "(sau dấu chấm phẩy) vì vậy",
+          "example": "The museum received less funding this year; consequently, it has reduced its opening hours.",
+          "exampleVi": "Bảo tàng nhận ít kinh phí hơn trong năm nay; vì vậy, họ đã rút ngắn giờ mở cửa.",
+          "highlights": ["consequently"]
+        },
+        {
+          "phrase": "be consequently + adjective / past participle",
+          "meaningVi": "vì thế mà bị/được...",
+          "example": "The data was collected from only one hospital and is consequently difficult to generalise.",
+          "exampleVi": "Dữ liệu chỉ được thu thập từ một bệnh viện, vì thế khó có thể khái quát hóa.",
+          "highlights": ["is consequently"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident report email",
+          "en": "The payment provider changed its API without notice. Consequently, around two hundred checkout requests failed overnight.",
+          "vi": "Nhà cung cấp thanh toán đã thay đổi API mà không báo trước. Do đó, khoảng hai trăm yêu cầu thanh toán đã thất bại trong đêm.",
+          "highlights": ["Consequently"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint review",
+          "en": "The design was approved a week late; consequently, the mobile team had less time for testing.",
+          "vi": "Bản thiết kế được duyệt trễ một tuần; vì vậy, team mobile có ít thời gian hơn để kiểm thử.",
+          "highlights": ["consequently"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Technical design document",
+          "en": "The service stores no session data and can consequently be scaled horizontally without any sticky sessions.",
+          "vi": "Service không lưu dữ liệu phiên, và nhờ vậy có thể scale ngang mà không cần sticky session.",
+          "highlights": ["consequently"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Housing",
+          "en": "Rent in the city centre has doubled, and consequently a lot of my friends have moved to the suburbs.",
+          "vi": "Giá thuê nhà ở trung tâm thành phố đã tăng gấp đôi, và vì thế rất nhiều bạn bè tôi đã chuyển ra vùng ngoại ô.",
+          "highlights": ["consequently"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Urbanisation",
+          "en": "Large numbers of young people have migrated from rural areas to find work. Consequently, many villages are now populated mainly by the elderly.",
+          "vi": "Rất nhiều người trẻ đã rời nông thôn để tìm việc làm. Kết quả là nhiều ngôi làng hiện nay chủ yếu chỉ còn người già sinh sống.",
+          "highlights": ["Consequently"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education",
+          "en": "Teachers in overcrowded classrooms cannot give individual attention to every pupil; consequently, weaker students are often left behind.",
+          "vi": "Giáo viên ở những lớp học quá đông không thể quan tâm riêng đến từng học sinh; vì vậy, những em học yếu thường bị bỏ lại phía sau.",
+          "highlights": ["consequently"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Media",
+          "en": "Social media algorithms tend to show users content that matches their existing views, and they are consequently less likely to encounter opposing arguments.",
+          "vi": "Thuật toán mạng xã hội có xu hướng hiển thị nội dung phù hợp với quan điểm sẵn có của người dùng, và vì thế họ ít có khả năng tiếp xúc với các lập luận trái chiều.",
+          "highlights": ["consequently"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Talking about a trip",
+          "en": "Our flight was cancelled because of the typhoon, and consequently we spent an extra night in Hue.",
+          "vi": "Chuyến bay của bọn mình bị hủy vì bão, và vì thế bọn mình ở lại Huế thêm một đêm.",
+          "highlights": ["consequently"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "consequence", "partOfSpeech": "NOUN", "meaningVi": "hậu quả, hệ quả" },
+    { "word": "consequent", "partOfSpeech": "ADJECTIVE", "meaningVi": "là kết quả của, do... gây ra" },
+    { "word": "consequently", "partOfSpeech": "ADVERB", "meaningVi": "do đó, vì vậy" },
+    { "word": "consequential", "partOfSpeech": "ADJECTIVE", "meaningVi": "quan trọng, có hệ quả lớn; là kết quả của" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "Sentence 1. Consequently, + sentence 2.",
+      "example": "The factory closed last year. Consequently, unemployment in the town rose sharply.",
+      "exampleVi": "Nhà máy đóng cửa năm ngoái. Do đó, tỷ lệ thất nghiệp trong thị trấn tăng mạnh."
+    },
+    {
+      "pattern": "Clause 1; consequently, + clause 2.",
+      "example": "The road was flooded; consequently, the school bus could not run.",
+      "exampleVi": "Con đường bị ngập; vì vậy, xe buýt đưa đón học sinh không thể chạy."
+    },
+    {
+      "pattern": "Clause 1, and consequently + clause 2.",
+      "example": "He missed several training sessions, and consequently he was dropped from the team.",
+      "exampleVi": "Anh ấy bỏ lỡ nhiều buổi tập, và vì thế bị loại khỏi đội."
+    },
+    {
+      "pattern": "subject + (auxiliary) + consequently + verb",
+      "example": "The museum has consequently extended its opening hours.",
+      "exampleVi": "Vì thế, bảo tàng đã kéo dài giờ mở cửa."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Many people work from home, consequently traffic has decreased.",
+      "correct": "Many people work from home; consequently, traffic has decreased. / Many people work from home. Consequently, traffic has decreased.",
+      "explanationVi": "Consequently là trạng từ, không phải liên từ như \"so\", nên không thể nối hai mệnh đề độc lập chỉ bằng dấu phẩy (lỗi comma splice). Dùng dấu chấm phẩy, dấu chấm, hoặc thêm \"and\"."
+    },
+    {
+      "incorrect": "Consequently of the storm, the flight was delayed.",
+      "correct": "As a consequence of the storm, the flight was delayed. / As a result of the storm, the flight was delayed.",
+      "explanationVi": "Consequently không đi với \"of + danh từ\". Muốn nêu nguyên nhân bằng danh từ, dùng \"as a consequence of\" hoặc \"as a result of\"."
+    },
+    {
+      "incorrect": "Because prices rose, consequently people bought less.",
+      "correct": "Because prices rose, people bought less. / Prices rose; consequently, people bought less.",
+      "explanationVi": "Đừng dùng cả \"because\" và \"consequently\" trong cùng một câu (giống lỗi \"Vì... nên...\" dịch từ tiếng Việt). Chỉ cần một từ nối."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "subsequently",
+      "explanationVi": "Subsequently = sau đó (chỉ thứ tự thời gian, không nhất thiết có quan hệ nhân quả). Consequently = do đó (nhấn mạnh quan hệ nguyên nhân – kết quả). Đây là cặp từ rất hay bị nhầm trong bài viết.",
+      "example": "He joined the company in 2019 and was subsequently promoted to team lead."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Formal; typical of academic essays, reports and professional emails. In everyday conversation \"so\" or \"that's why\" is much more natural, although \"and consequently\" can be heard in careful speech.",
+  "ukUsNote": "Same spelling and use in British and American English. Pronunciation differs only in the first vowel: /ˈkɒn-/ (UK) vs /ˈkɑːn-/ (US).",
+  "mnemonic": "\"Consequently\" chứa \"consequence\" (hậu quả): khi bạn thấy \"consequently\", câu sau chính là hậu quả của câu trước.",
+  "usageNotes": [
+    "Đừng lạm dụng: trong một bài IELTS Task 2, hãy luân phiên consequently, as a result, therefore, thus, this means that... để đa dạng từ nối.",
+    "Khi đứng đầu câu, luôn có dấu phẩy sau consequently. Khi đứng giữa câu (sau chủ ngữ/trợ động từ), thường không cần dấu phẩy.",
+    "Consequently diễn tả KẾT QUẢ; để diễn tả NGUYÊN NHÂN, dùng because, since, due to, owing to."
+  ],
+  "relatedWords": ["as a result", "therefore", "thus", "hence", "as a consequence"],
+  "tags": ["linking-words", "cohesion", "cause-effect", "punctuation"]
+}

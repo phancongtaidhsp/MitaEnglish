@@ -1,0 +1,336 @@
+{
+  "headword": "resolve",
+  "lemma": "resolve",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Problem solving",
+  "subtopic": "Solving problems and making firm decisions",
+  "priority": 5,
+  "pronunciation": { "uk": "/rɪˈzɒlv/", "us": "/rɪˈzɑːlv/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "resolves",
+          "pastSimple": "resolved",
+          "pastParticiple": "resolved",
+          "presentParticiple": "resolving",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Ngoại động từ: resolve + danh từ (resolve the issue / a dispute / a conflict). Bị động rất phổ biến trong công việc: \"The issue has been resolved\", \"Resolved in version 2.3\". Cũng có \"resolve itself\" = tự được giải quyết."
+      },
+      "meaningVi": "Giải quyết, xử lý dứt điểm (vấn đề, tranh chấp, mâu thuẫn, khiếu nại).",
+      "definitionEn": "To find a satisfactory answer or solution to a problem, disagreement or difficulty so that it ends.",
+      "senseNoteVi": "Trang trọng hơn \"solve/fix\"; dùng nhiều trong ticket, báo cáo sự cố, chăm sóc khách hàng, đàm phán. Trong postmortem: \"mitigated\" = đã hạn chế ảnh hưởng, \"resolved\" = đã xử lý triệt để. Trong Git, \"resolve conflicts\" = xử lý xung đột khi merge.",
+      "synonyms": [
+        {
+          "word": "solve",
+          "meaningVi": "giải (bài toán, vấn đề)",
+          "partOfSpeech": "VERB",
+          "note": "Common with problems, puzzles and mysteries. It is not normally used with disputes or complaints: you resolve a dispute, not solve it.",
+          "example": "It took the detective weeks to solve the case."
+        },
+        {
+          "word": "settle",
+          "meaningVi": "dàn xếp, giải quyết (tranh chấp)",
+          "partOfSpeech": "VERB",
+          "note": "Mainly used for arguments, disputes and legal cases, often by agreement between two sides. Not used for technical problems.",
+          "example": "The two companies settled the dispute out of court."
+        },
+        {
+          "word": "fix",
+          "meaningVi": "sửa",
+          "partOfSpeech": "VERB",
+          "note": "More informal and concrete; used for bugs, broken things and technical faults. Resolve sounds more official and also covers people problems.",
+          "example": "Can you fix the broken link on the pricing page?"
+        },
+        {
+          "word": "sort out",
+          "meaningVi": "giải quyết, thu xếp (thân mật)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal, especially in British English; fine in chat with colleagues but too casual for a formal report.",
+          "example": "Don't worry about the visa problem; I'll sort it out with HR."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "resolve an issue",
+          "meaningVi": "giải quyết một vấn đề",
+          "example": "Our goal is to resolve every billing issue within two working days.",
+          "exampleVi": "Mục tiêu của chúng tôi là giải quyết mọi vấn đề về hóa đơn trong vòng hai ngày làm việc.",
+          "highlights": ["resolve every billing issue"]
+        },
+        {
+          "phrase": "resolve a conflict",
+          "meaningVi": "giải quyết mâu thuẫn / xung đột",
+          "example": "Two developers edited the same file, so I had to resolve a conflict before merging.",
+          "exampleVi": "Hai developer cùng sửa một file, nên tôi phải xử lý conflict trước khi merge.",
+          "highlights": ["resolve a conflict"]
+        },
+        {
+          "phrase": "resolve a dispute",
+          "meaningVi": "giải quyết tranh chấp",
+          "example": "A neutral mediator helped the neighbors resolve a dispute about the shared fence.",
+          "exampleVi": "Một người hòa giải trung lập đã giúp hai nhà hàng xóm giải quyết tranh chấp về bức tường rào chung.",
+          "highlights": ["resolve a dispute"]
+        },
+        {
+          "phrase": "resolve a complaint",
+          "meaningVi": "giải quyết khiếu nại",
+          "example": "The airline resolved my complaint by refunding the cost of the lost bag.",
+          "exampleVi": "Hãng bay đã giải quyết khiếu nại của tôi bằng cách hoàn tiền cho chiếc túi bị thất lạc.",
+          "highlights": ["resolved my complaint"]
+        },
+        {
+          "phrase": "fully resolved",
+          "meaningVi": "được giải quyết triệt để",
+          "example": "The login problem is not fully resolved yet; some users still see the error on Android.",
+          "exampleVi": "Lỗi đăng nhập vẫn chưa được giải quyết triệt để; một số người dùng Android vẫn gặp lỗi.",
+          "highlights": ["fully resolved"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident update on Slack",
+          "en": "Update: the checkout errors have been resolved and all orders from the last hour have been processed.",
+          "vi": "Cập nhật: lỗi thanh toán đã được khắc phục và toàn bộ đơn hàng trong một giờ qua đã được xử lý.",
+          "highlights": ["resolved"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team disagreement",
+          "en": "When the designers and developers disagreed about the layout, our manager resolved it by testing both versions with real users.",
+          "vi": "Khi designer và developer bất đồng về bố cục, quản lý của chúng tôi đã giải quyết bằng cách thử nghiệm cả hai phiên bản với người dùng thật.",
+          "highlights": ["resolved"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer support",
+          "en": "If the ticket isn't resolved within 24 hours, it automatically goes to a senior agent.",
+          "vi": "Nếu ticket không được giải quyết trong vòng 24 giờ, nó sẽ tự động được chuyển cho một nhân viên cấp cao.",
+          "highlights": ["resolved"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "International cooperation",
+          "en": "Problems such as ocean pollution cannot be resolved by any single country acting alone.",
+          "vi": "Những vấn đề như ô nhiễm đại dương không thể được giải quyết bởi bất kỳ quốc gia đơn lẻ nào.",
+          "highlights": ["resolved"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Family and relationships",
+          "en": "In my family, we usually resolve arguments over dinner, because it's hard to stay angry when you're sharing food.",
+          "vi": "Trong gia đình tôi, chúng tôi thường giải quyết các cuộc cãi vã trong bữa tối, vì khó mà giận nhau khi đang ăn chung.",
+          "highlights": ["resolve"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "escalate",
+          "meaningVi": "làm leo thang; chuyển lên cấp cao hơn",
+          "note": "To make a problem bigger or more serious; at work it can also mean passing an unsolved problem to someone more senior."
+        },
+        {
+          "word": "worsen",
+          "meaningVi": "làm tệ hơn",
+          "note": "To make a problem become worse instead of ending it."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "resolves",
+          "pastSimple": "resolved",
+          "pastParticiple": "resolved",
+          "presentParticiple": "resolving",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Cấu trúc chính: resolve + to V (resolve to exercise more), resolve + that-clause (She resolved that she would never be late again), resolve + never to V. Nghĩa này mang tính trang trọng/văn viết. Danh từ liên quan: resolution (lời quyết tâm, như New Year's resolution) và resolve (sự quyết tâm, không đếm được)."
+      },
+      "meaningVi": "Quyết tâm, hạ quyết tâm (làm hoặc không làm điều gì).",
+      "definitionEn": "To make a firm decision that you will or will not do something, especially in the future.",
+      "senseNoteVi": "Dùng khi kể về một quyết định quan trọng sau một trải nghiệm (thường là sai lầm hoặc bài học): \"After that trip, I resolved to learn more Japanese.\" Trang trọng hơn \"decide\"; trong văn nói hằng ngày người ta hay dùng \"made up my mind\" hoặc \"promised myself\".",
+      "synonyms": [
+        {
+          "word": "decide",
+          "meaningVi": "quyết định",
+          "partOfSpeech": "VERB",
+          "note": "The general word; it does not show how firm or serious the decision is. Resolve suggests strong determination.",
+          "example": "We decided to take the night bus to save money."
+        },
+        {
+          "word": "make up your mind",
+          "meaningVi": "quyết định dứt khoát",
+          "partOfSpeech": "IDIOM",
+          "note": "Informal and spoken; focuses on finally deciding after thinking. Resolve is more formal and focuses on future behavior.",
+          "example": "I can't make up my mind whether to accept the offer."
+        },
+        {
+          "word": "vow",
+          "meaningVi": "thề, nguyện",
+          "partOfSpeech": "VERB",
+          "note": "Stronger and often public; it sounds like a serious promise, sometimes made to other people. Resolve can be a private decision.",
+          "example": "After the flood, the mayor vowed to rebuild every damaged school."
+        },
+        {
+          "word": "determine",
+          "meaningVi": "quyết tâm (trang trọng)",
+          "partOfSpeech": "VERB",
+          "note": "In this meaning it is formal and mostly used as \"be determined to\"; the verb on its own usually means \"find out\" or \"decide officially\".",
+          "example": "She was determined to finish the marathon despite her injury."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "firmly resolve",
+          "meaningVi": "kiên quyết hạ quyết tâm",
+          "example": "After failing the driving test twice, he firmly resolved to practice every weekend.",
+          "exampleVi": "Sau khi trượt bài thi lái xe hai lần, anh ấy kiên quyết luyện tập mỗi cuối tuần.",
+          "highlights": ["firmly resolved"]
+        },
+        {
+          "phrase": "resolve never to",
+          "meaningVi": "quyết tâm không bao giờ (làm gì nữa)",
+          "example": "After losing a whole thesis chapter, I resolved never to work without a backup again.",
+          "exampleVi": "Sau khi mất trắng một chương luận văn, tôi quyết tâm không bao giờ làm việc mà không có bản sao lưu nữa.",
+          "highlights": ["resolved never to"]
+        },
+        {
+          "phrase": "resolve to do better",
+          "meaningVi": "quyết tâm làm tốt hơn",
+          "example": "The coach told the players to forget the defeat and resolve to do better in the next match.",
+          "exampleVi": "Huấn luyện viên bảo các cầu thủ quên thất bại đi và quyết tâm thi đấu tốt hơn ở trận sau.",
+          "highlights": ["resolve to do better"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint retrospective",
+          "en": "After missing two sprint goals in a row, the team resolved to cut scope earlier instead of working overtime.",
+          "vi": "Sau khi trượt mục tiêu sprint hai lần liên tiếp, cả nhóm quyết tâm cắt bớt phạm vi sớm hơn thay vì làm thêm giờ.",
+          "highlights": ["resolved"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Career development",
+          "en": "After my performance review, I resolved to speak up more in meetings rather than waiting until someone asked me.",
+          "vi": "Sau buổi đánh giá hiệu suất, tôi quyết tâm phát biểu nhiều hơn trong các cuộc họp thay vì đợi ai đó hỏi mình.",
+          "highlights": ["resolved"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a goal you set for yourself",
+          "en": "At the start of last year, I resolved to read one book a month, and surprisingly, I've mostly kept to it.",
+          "vi": "Đầu năm ngoái, tôi quyết tâm mỗi tháng đọc một cuốn sách, và đáng ngạc nhiên là tôi gần như giữ được.",
+          "highlights": ["resolved"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Personal finance",
+          "en": "After seeing my credit card bill in January, I resolved to cook at home at least four nights a week.",
+          "vi": "Sau khi thấy hóa đơn thẻ tín dụng tháng Một, tôi quyết tâm nấu ăn ở nhà ít nhất bốn tối một tuần.",
+          "highlights": ["resolved"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "hesitate",
+          "meaningVi": "do dự",
+          "note": "To pause or be unsure before deciding, the opposite of a firm decision."
+        },
+        {
+          "word": "waver",
+          "meaningVi": "dao động, lưỡng lự",
+          "note": "To be unable to decide firmly, or to start to lose determination."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "resolve", "partOfSpeech": "VERB", "meaningVi": "giải quyết; quyết tâm" },
+    { "word": "resolve", "partOfSpeech": "NOUN", "meaningVi": "sự quyết tâm (không đếm được)" },
+    { "word": "resolution", "partOfSpeech": "NOUN", "meaningVi": "sự giải quyết; lời quyết tâm; độ phân giải (màn hình, ảnh)" },
+    { "word": "resolved", "partOfSpeech": "ADJECTIVE", "meaningVi": "đã được giải quyết; quyết tâm" },
+    { "word": "unresolved", "partOfSpeech": "ADJECTIVE", "meaningVi": "chưa được giải quyết" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "resolve + issue / problem / conflict / dispute",
+      "example": "We need a clear process to resolve disagreements about priorities.",
+      "exampleVi": "Chúng ta cần một quy trình rõ ràng để giải quyết bất đồng về thứ tự ưu tiên."
+    },
+    {
+      "pattern": "something + has been resolved (passive)",
+      "example": "The network issue in the Da Nang office has been resolved.",
+      "exampleVi": "Sự cố mạng ở văn phòng Đà Nẵng đã được khắc phục."
+    },
+    {
+      "pattern": "resolve + to V / resolve + never to V",
+      "example": "She resolved to save half of her bonus.",
+      "exampleVi": "Cô ấy quyết tâm để dành một nửa tiền thưởng."
+    },
+    {
+      "pattern": "resolve + that-clause (formal)",
+      "example": "The committee resolved that the festival would be moved to a larger park.",
+      "exampleVi": "Ủy ban đã quyết định rằng lễ hội sẽ được chuyển đến một công viên lớn hơn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We resolved about the payment problem.",
+      "correct": "We resolved the payment problem.",
+      "explanationVi": "Resolve (giải quyết) là ngoại động từ, đi thẳng với tân ngữ, không cần \"about\"."
+    },
+    {
+      "incorrect": "I resolved learning Japanese this year.",
+      "correct": "I resolved to learn Japanese this year.",
+      "explanationVi": "Với nghĩa quyết tâm, resolve đi với to-infinitive (resolve to do), không đi với V-ing."
+    },
+    {
+      "incorrect": "A mediator solved the dispute between the two business partners.",
+      "correct": "A mediator resolved the dispute between the two business partners.",
+      "explanationVi": "Với tranh chấp, khiếu nại, xung đột giữa người với người, người bản xứ dùng resolve (hoặc settle), không dùng solve. \"Solve\" hợp với bài toán, câu đố, vấn đề kỹ thuật cần tìm lời giải."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "solve",
+      "explanationVi": "Solve = tìm ra lời giải (bài toán, câu đố, vấn đề). Resolve = làm cho vấn đề/mâu thuẫn chấm dứt, thường trang trọng hơn và dùng được với tranh chấp, khiếu nại, xung đột giữa người với người.",
+      "example": "She solved the puzzle in ten minutes. / HR helped resolve the conflict between the two managers."
+    },
+    {
+      "word": "mitigate",
+      "explanationVi": "Mitigate = giảm bớt ảnh hưởng của vấn đề nhưng vấn đề có thể vẫn còn. Resolve = xử lý xong, vấn đề không còn nữa. Trong báo cáo sự cố hai trạng thái này khác nhau.",
+      "example": "We mitigated the outage at 10:05 and fully resolved it at 13:40."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Sense 1 (solve) is common in professional English: tickets, incident updates, customer service and reports; in casual talk people say \"fix\" or \"sort out\". Sense 2 (decide firmly) is formal or literary; in everyday speech \"decide\", \"make up my mind\" or \"promise myself\" are more usual.",
+  "ukUsNote": "Same spelling and meaning in British and American English. The vowel differs: British /rɪˈzɒlv/, American /rɪˈzɑːlv/.",
+  "mnemonic": "re + solve: \"solve lại cho xong\" — giải quyết dứt điểm. Còn nghĩa quyết tâm thì nhớ \"New Year's resolution\" (quyết tâm năm mới) — cùng gốc với resolve.",
+  "usageNotes": [
+    "Ticket trên Jira thường có trạng thái \"Resolved\" (đã xử lý) trước \"Closed\" (đã đóng); Zendesk thì dùng nhãn \"Solved\" — nên \"the ticket was solved\" vẫn gặp trong hỗ trợ khách hàng.",
+    "Trong Git: \"resolve merge conflicts\" là cụm cố định.",
+    "Nghĩa \"quyết tâm\" thường đứng ở thì quá khứ khi kể chuyện: \"I resolved to...\". Trong hội thoại thường ngày, \"I decided to...\" hoặc \"I promised myself...\" tự nhiên hơn."
+  ],
+  "relatedWords": ["resolution", "unresolved", "troubleshoot", "workaround", "determination", "conflict"],
+  "tags": ["problem solving", "incident", "customer support", "goals"]
+}

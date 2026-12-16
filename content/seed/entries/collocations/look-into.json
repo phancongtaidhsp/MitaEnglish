@@ -1,0 +1,226 @@
+{
+  "headword": "look into",
+  "lemma": "look into",
+  "type": "PHRASAL_VERB",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Investigation & problem solving",
+  "subtopic": "Checking issues and requests",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈlʊk ˌɪntuː/", "us": "/ˈlʊk ˌɪntuː/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "looks into",
+          "pastSimple": "looked into",
+          "pastParticiple": "looked into",
+          "presentParticiple": "looking into",
+          "irregular": false
+        },
+        "prepositions": ["into"],
+        "notesVi": "Cụm động từ KHÔNG tách được (inseparable): tân ngữ luôn đứng sau \"into\", kể cả đại từ: look into it (không nói look it into). Theo sau có thể là danh từ, mệnh đề wh- (look into why/how/whether…) hoặc V-ing (look into hiring…). Dùng được ở bị động: The complaint is being looked into."
+      },
+      "meaningVi": "Xem xét, tìm hiểu, điều tra (một vấn đề, yêu cầu, khả năng) để biết rõ sự thật hoặc tìm cách xử lý.",
+      "definitionEn": "To examine the facts about a problem, a request or a possibility in order to understand it or find out what to do.",
+      "senseNoteVi": "Câu \"I'll look into it\" là cách trả lời chuẩn mực, lịch sự trong công việc: \"để tôi kiểm tra/tìm hiểu rồi phản hồi lại\". Cũng dùng khi tìm hiểu một lựa chọn trước khi quyết định (look into moving to the cloud, look into cheaper flights). Sắc thái nhẹ hơn và ít trang trọng hơn \"investigate\".",
+      "synonyms": [
+        {
+          "word": "investigate",
+          "meaningVi": "điều tra",
+          "partOfSpeech": "VERB",
+          "note": "More formal and serious; typical for official inquiries, crimes, accidents and incidents. Look into is softer and more everyday.",
+          "example": "The police are investigating a break-in at the office building next door."
+        },
+        {
+          "word": "examine",
+          "meaningVi": "xem xét kỹ, kiểm tra kỹ",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on looking carefully at something concrete, such as documents, data or a patient. Look into is broader and can include asking people or reading about options.",
+          "example": "The auditor examined every invoice from the last financial year."
+        },
+        {
+          "word": "explore",
+          "meaningVi": "tìm hiểu, xem xét (các khả năng, phương án)",
+          "partOfSpeech": "VERB",
+          "note": "Used for options, ideas and possibilities rather than problems. Close to \"look into the possibility of\", but not used for complaints or bugs.",
+          "example": "We're exploring options for hosting our servers closer to users in Europe."
+        },
+        {
+          "word": "check out",
+          "meaningVi": "xem thử, kiểm tra (thân mật)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and usually quicker or lighter than look into; also used for visiting or trying something fun (check out a new café).",
+          "example": "Can you check out that error message Lan posted in the channel?"
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "look into the issue",
+          "meaningVi": "tìm hiểu, kiểm tra vấn đề",
+          "example": "Support has escalated the ticket, and the payments team is looking into the issue now.",
+          "exampleVi": "Bộ phận hỗ trợ đã chuyển ticket lên cấp cao hơn, và team thanh toán đang kiểm tra vấn đề ngay bây giờ.",
+          "highlights": ["looking into the issue"]
+        },
+        {
+          "phrase": "look into a complaint",
+          "meaningVi": "xem xét một khiếu nại",
+          "example": "The hotel manager apologised and promised to look into our complaint about the noise.",
+          "exampleVi": "Quản lý khách sạn xin lỗi và hứa sẽ xem xét khiếu nại của chúng tôi về tiếng ồn.",
+          "highlights": ["look into our complaint"]
+        },
+        {
+          "phrase": "look into the possibility of",
+          "meaningVi": "xem xét khả năng (làm gì)",
+          "example": "The school is looking into the possibility of offering coding classes after hours.",
+          "exampleVi": "Nhà trường đang xem xét khả năng mở lớp lập trình ngoài giờ học.",
+          "highlights": ["looking into the possibility of"]
+        },
+        {
+          "phrase": "look into the cause of",
+          "meaningVi": "tìm hiểu nguyên nhân của",
+          "example": "Engineers are still looking into the cause of the power cut that hit the whole district.",
+          "exampleVi": "Các kỹ sư vẫn đang tìm hiểu nguyên nhân của vụ mất điện ảnh hưởng đến cả quận.",
+          "highlights": ["looking into the cause of"]
+        },
+        {
+          "phrase": "look into it",
+          "meaningVi": "để (tôi) kiểm tra/tìm hiểu (câu trả lời quen thuộc)",
+          "example": "\"The invoice amount looks wrong.\" \"Thanks for telling me — I'll look into it and get back to you today.\"",
+          "exampleVi": "\"Số tiền trên hoá đơn có vẻ sai.\" \"Cảm ơn bạn đã báo — tôi sẽ kiểm tra và phản hồi bạn trong hôm nay.\"",
+          "highlights": ["look into it"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message",
+          "en": "Thanks for flagging the failed payments — I'll look into it right after standup.",
+          "vi": "Cảm ơn bạn đã báo về các giao dịch thanh toán lỗi — mình sẽ kiểm tra ngay sau buổi standup.",
+          "highlights": ["look into"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging",
+          "en": "Minh is looking into why memory usage keeps climbing after each deploy.",
+          "vi": "Minh đang tìm hiểu tại sao mức sử dụng bộ nhớ cứ tăng dần sau mỗi lần deploy.",
+          "highlights": ["looking into"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a client",
+          "en": "We have looked into your request, and unfortunately the current API cannot support bulk exports yet.",
+          "vi": "Chúng tôi đã xem xét yêu cầu của anh/chị, và rất tiếc là API hiện tại chưa hỗ trợ xuất dữ liệu hàng loạt.",
+          "highlights": ["looked into"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Travel",
+          "en": "At the moment I'm looking into cheap flights to Seoul for next spring, but I haven't booked anything yet.",
+          "vi": "Hiện tại tôi đang tìm hiểu vé máy bay giá rẻ đi Seoul cho mùa xuân năm sau, nhưng vẫn chưa đặt gì cả.",
+          "highlights": ["looking into"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Crime and punishment",
+          "en": "Rather than simply imposing harsher sentences, governments should look into the social factors that push young people towards crime.",
+          "vi": "Thay vì chỉ áp dụng các mức án nặng hơn, chính phủ nên tìm hiểu những yếu tố xã hội đẩy người trẻ đến con đường phạm tội.",
+          "highlights": ["look into"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Renting a flat",
+          "en": "My landlord promised to look into the leaking pipe, but nothing has happened for a week.",
+          "vi": "Chủ nhà hứa sẽ xem cái ống nước bị rò, nhưng đã một tuần rồi mà chẳng thấy gì.",
+          "highlights": ["look into"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "ignore",
+          "meaningVi": "phớt lờ, bỏ qua",
+          "note": "To deliberately pay no attention to a problem or request."
+        },
+        {
+          "word": "overlook",
+          "meaningVi": "bỏ sót, không để ý",
+          "note": "To fail to notice or consider something, usually not on purpose."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "look into + noun (the issue / the matter / a complaint)",
+      "example": "Legal is looking into the matter and will reply by Monday.",
+      "exampleVi": "Bộ phận pháp chế đang xem xét vấn đề và sẽ trả lời trước thứ Hai."
+    },
+    {
+      "pattern": "look into + why / how / whether + clause",
+      "example": "Could you look into whether the old endpoint is still being called?",
+      "exampleVi": "Bạn có thể kiểm tra xem endpoint cũ có còn được gọi không?"
+    },
+    {
+      "pattern": "look into + V-ing",
+      "example": "We're looking into hiring a contractor for the mobile app.",
+      "exampleVi": "Chúng tôi đang tìm hiểu việc thuê một contractor làm ứng dụng di động."
+    },
+    {
+      "pattern": "something + is being / has been looked into",
+      "example": "Your refund request is being looked into by our finance team.",
+      "exampleVi": "Yêu cầu hoàn tiền của bạn đang được bộ phận tài chính xem xét."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Don't worry, I'll look it into.",
+      "correct": "Don't worry, I'll look into it.",
+      "explanationVi": "Look into là cụm động từ không tách được, nên đại từ \"it\" phải đứng sau \"into\"."
+    },
+    {
+      "incorrect": "I will look into about this problem.",
+      "correct": "I will look into this problem.",
+      "explanationVi": "\"Into\" đã là giới từ, không thêm \"about\". Người Việt hay thêm \"about\" vì dịch từ \"tìm hiểu về\"."
+    },
+    {
+      "incorrect": "Can you look into my screen for a second?",
+      "correct": "Can you look at my screen for a second?",
+      "explanationVi": "Khi chỉ muốn ai đó nhìn/xem nhanh, dùng look at. Look into nghĩa là điều tra, tìm hiểu sâu một vấn đề."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "look at",
+      "explanationVi": "Look at = nhìn, xem qua (thường nhanh, trực tiếp). Look into = tìm hiểu, điều tra kỹ để biết nguyên nhân hoặc cách xử lý.",
+      "example": "Could you look at my pull request when you have a minute?"
+    },
+    {
+      "word": "look up",
+      "explanationVi": "Look up = tra cứu thông tin (trong từ điển, trên mạng). Look into = tìm hiểu một vấn đề/khả năng một cách kỹ lưỡng hơn.",
+      "example": "I had to look up the exact error code in the AWS docs."
+    },
+    {
+      "word": "look for",
+      "explanationVi": "Look for = tìm kiếm thứ gì đó (bị mất hoặc cần có). Look into = điều tra, xem xét.",
+      "example": "I'm looking for my charger — has anyone seen it?"
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and polite; works in speech, chat and email. \"I'll look into it\" is a standard professional promise to check and get back to someone. In formal reports, \"investigate\" or \"examine\" is often preferred.",
+  "ukUsNote": "Used in the same way in British and American English.",
+  "mnemonic": "look (nhìn) + into (vào bên trong): nhìn sâu vào bên trong một vấn đề → tìm hiểu, điều tra.",
+  "usageNotes": [
+    "\"I'll look into it\" là câu trả lời an toàn khi bạn chưa biết câu trả lời ngay: thể hiện trách nhiệm mà không hứa hẹn kết quả.",
+    "Look into the possibility of + V-ing / noun = xem xét khả năng làm gì, rất hữu ích trong email và cuộc họp.",
+    "Đừng nhầm với nghĩa đen \"nhìn vào trong\" (look into the box, look into someone's eyes) — đó không phải cụm động từ."
+  ],
+  "relatedWords": ["investigate", "examine", "explore", "dig into", "follow up", "get back to"],
+  "tags": ["phrasal-verb", "inseparable", "problem-solving", "communication"]
+}

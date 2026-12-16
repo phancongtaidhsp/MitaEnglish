@@ -1,0 +1,207 @@
+{
+  "headword": "keep someone in the loop",
+  "lemma": "keep someone in the loop",
+  "type": "IDIOM",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Communication & coordination",
+  "subtopic": "Sharing updates",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌkiːp ˌsʌm.wʌn ɪn ðə ˈluːp/", "us": "/ˌkiːp ˌsʌm.wʌn ɪn ðə ˈluːp/" },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "keeps someone in the loop",
+          "pastSimple": "kept someone in the loop",
+          "pastParticiple": "kept someone in the loop",
+          "presentParticiple": "keeping someone in the loop",
+          "irregular": true
+        },
+        "prepositions": ["in", "on", "about"],
+        "notesVi": "\"Someone\" được thay bằng tân ngữ cụ thể và đứng giữa keep và in the loop: keep me / the team / our client in the loop. Muốn nói về chủ đề, thêm on/about: keep me in the loop on the migration. Keep là động từ bất quy tắc: keep – kept – kept."
+      },
+      "meaningVi": "Thường xuyên cập nhật thông tin cho ai đó về một việc đang diễn ra để họ không bị \"lạc nhịp\".",
+      "definitionEn": "To make sure a person regularly gets the latest news about a plan, project or situation, so that they know what is happening.",
+      "senseNoteVi": "Dùng trong email, Slack và cuộc họp khi muốn ai đó được báo tin liên tục, kể cả khi họ không trực tiếp làm việc đó (ví dụ quản lý, khách hàng, nhóm liên quan). Câu \"Please keep me in the loop\" là lời đề nghị lịch sự, rất phổ biến.",
+      "synonyms": [
+        {
+          "word": "keep someone informed",
+          "meaningVi": "thông báo đầy đủ cho ai đó",
+          "partOfSpeech": "PHRASE",
+          "note": "More formal and neutral; suitable for official letters, reports and IELTS essays, where the idiom may sound too casual.",
+          "example": "The airline promised to keep passengers informed about the new departure time."
+        },
+        {
+          "word": "keep someone posted",
+          "meaningVi": "báo tin cho ai đó (khi có tin mới)",
+          "partOfSpeech": "IDIOM",
+          "note": "More informal and friendly; often used at the end of a message (Keep me posted!). It suggests sending news when something changes rather than being part of an ongoing process.",
+          "example": "Your sister's flight is delayed? Keep me posted, and I'll pick her up whenever she lands."
+        },
+        {
+          "word": "keep someone updated",
+          "meaningVi": "cập nhật cho ai đó",
+          "partOfSpeech": "PHRASE",
+          "note": "Neutral and very common in work emails; focuses on giving the newest information. It is almost fully interchangeable with the idiom in most workplace contexts.",
+          "example": "I'll keep you updated on the repair as soon as the mechanic calls back."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "keep me in the loop",
+          "meaningVi": "cập nhật cho tôi với",
+          "example": "I won't be at the planning session, so please keep me in the loop on any changes to the scope.",
+          "exampleVi": "Tôi sẽ không dự buổi lên kế hoạch, nên nhớ cập nhật cho tôi nếu phạm vi công việc có thay đổi nhé.",
+          "highlights": ["keep me in the loop"]
+        },
+        {
+          "phrase": "keep the client in the loop",
+          "meaningVi": "cập nhật thường xuyên cho khách hàng",
+          "example": "Even when there's no progress to report, we keep the client in the loop with a short weekly note.",
+          "exampleVi": "Kể cả khi không có tiến triển gì để báo, chúng tôi vẫn cập nhật cho khách hàng bằng một ghi chú ngắn mỗi tuần.",
+          "highlights": ["keep the client in the loop"]
+        },
+        {
+          "phrase": "keep everyone in the loop",
+          "meaningVi": "cập nhật cho tất cả mọi người",
+          "example": "A shared channel is the easiest way to keep everyone in the loop during the office move.",
+          "exampleVi": "Một kênh chung là cách dễ nhất để cập nhật cho mọi người trong thời gian chuyển văn phòng.",
+          "highlights": ["keep everyone in the loop"]
+        },
+        {
+          "phrase": "be out of the loop",
+          "meaningVi": "không được cập nhật, bị \"ra rìa\" thông tin",
+          "example": "I was on leave for two weeks, so I'm a bit out of the loop — what did we decide about the pricing?",
+          "exampleVi": "Tôi nghỉ phép hai tuần nên hơi bị lỡ thông tin — mình đã quyết định thế nào về giá vậy?",
+          "highlights": ["out of the loop"]
+        },
+        {
+          "phrase": "loop someone in",
+          "meaningVi": "kéo ai đó vào cuộc trao đổi",
+          "example": "I've looped in Minh from Legal, since the contract wording affects his team.",
+          "exampleVi": "Tôi đã thêm anh Minh bên Pháp chế vào cuộc trao đổi, vì cách diễn đạt trong hợp đồng ảnh hưởng đến nhóm anh ấy.",
+          "highlights": ["looped in"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to a manager",
+          "en": "The vendor still hasn't confirmed the delivery date; I'll keep you in the loop as soon as I hear anything.",
+          "vi": "Nhà cung cấp vẫn chưa xác nhận ngày giao hàng; có tin gì là tôi sẽ cập nhật cho anh ngay.",
+          "highlights": ["keep you in the loop"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident handling",
+          "en": "While we were rolling back the release, Lan kept the support team in the loop so they could answer customer tickets accurately.",
+          "vi": "Trong lúc chúng tôi rollback bản phát hành, Lan liên tục cập nhật cho đội hỗ trợ để họ trả lời ticket của khách hàng cho chính xác.",
+          "highlights": ["kept", "in the loop"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project management",
+          "en": "Make sure Finance is kept in the loop, because any delay to the launch will change their revenue forecast.",
+          "vi": "Nhớ cập nhật thường xuyên cho bộ phận Tài chính, vì bất kỳ sự chậm trễ nào của buổi ra mắt cũng sẽ làm thay đổi dự báo doanh thu của họ.",
+          "highlights": ["kept in the loop"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Family",
+          "en": "My parents live in Hue, so I send photos to our family group chat almost every day just to keep them in the loop.",
+          "vi": "Bố mẹ tôi sống ở Huế, nên gần như ngày nào tôi cũng gửi ảnh vào nhóm chat gia đình để bố mẹ biết tình hình của tôi.",
+          "highlights": ["keep them in the loop"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – parents and schools",
+          "en": "Schools that keep parents in the loop about their children's progress tend to receive far more support at home.",
+          "vi": "Những trường thường xuyên cập nhật cho phụ huynh về sự tiến bộ của con em họ thường nhận được nhiều sự hỗ trợ hơn từ gia đình.",
+          "highlights": ["keep parents in the loop"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a trip with friends",
+          "en": "I'm booking the homestay in Sa Pa tonight — I'll keep you all in the loop about the price.",
+          "vi": "Tối nay tôi sẽ đặt homestay ở Sa Pa — có giá thế nào tôi sẽ báo mọi người nhé.",
+          "highlights": ["keep you all in the loop"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "keep someone in the dark",
+          "meaningVi": "giấu thông tin, không cho ai biết",
+          "note": "Usually suggests deliberately hiding information from someone."
+        },
+        {
+          "word": "leave someone out of the loop",
+          "meaningVi": "không cập nhật cho ai, để ai bị ra rìa",
+          "note": "Often accidental; the person is not told about decisions or changes."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "loop", "partOfSpeech": "NOUN", "meaningVi": "vòng (ở đây: nhóm người được chia sẻ thông tin)" },
+    { "word": "loop in", "partOfSpeech": "PHRASAL_VERB", "meaningVi": "kéo ai đó vào cuộc trao đổi" },
+    { "word": "out of the loop", "partOfSpeech": "IDIOM", "meaningVi": "không nắm được thông tin" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "keep + somebody + in the loop (on / about + something)",
+      "example": "Can you keep me in the loop on the hiring decision?",
+      "exampleVi": "Anh có thể cập nhật cho tôi về quyết định tuyển dụng không?"
+    },
+    {
+      "pattern": "somebody + be kept in the loop (passive)",
+      "example": "Regional managers were kept in the loop throughout the restructuring.",
+      "exampleVi": "Các quản lý khu vực được cập nhật thông tin suốt quá trình tái cấu trúc."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please keep in the loop me.",
+      "correct": "Please keep me in the loop.",
+      "explanationVi": "Tân ngữ (me, the team, the client) phải đứng ngay sau keep, trước in the loop."
+    },
+    {
+      "incorrect": "Please keep me in loop.",
+      "correct": "Please keep me in the loop.",
+      "explanationVi": "Thành ngữ cố định luôn có mạo từ \"the\": in the loop, out of the loop."
+    },
+    {
+      "incorrect": "I will keep you in the loop for the result.",
+      "correct": "I will keep you in the loop on/about the result.",
+      "explanationVi": "Người Việt hay dịch \"cập nhật cho bạn về...\" thành \"for\". Giới từ tự nhiên là on hoặc about."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "loop someone in",
+      "explanationVi": "Loop someone in = thêm ai đó vào một cuộc trao đổi (thường là email/Slack) đang diễn ra, một lần. Keep someone in the loop = cập nhật cho người đó liên tục theo thời gian.",
+      "example": "Let me loop in our designer so she can see the feedback."
+    },
+    {
+      "word": "keep in touch",
+      "explanationVi": "Keep in touch = giữ liên lạc (quan hệ cá nhân, bạn bè). Keep someone in the loop = cập nhật thông tin về một việc cụ thể.",
+      "example": "We've kept in touch since university."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Common and acceptable in workplace emails, Slack and meetings, even with managers and clients. In formal writing (official letters, academic essays), \"keep someone informed\" is the safer choice.",
+  "ukUsNote": "Used in the same way in British and American English.",
+  "mnemonic": "Hình dung một vòng tròn (loop) những người được chia sẻ thông tin: \"keep someone in the loop\" là giữ người đó luôn ở trong vòng tròn ấy.",
+  "usageNotes": [
+    "Câu kết email rất tự nhiên: \"I'll keep you in the loop.\" hoặc \"Please keep me in the loop.\"",
+    "Khi CC ai đó vào email để họ nắm thông tin, có thể viết: \"Adding Nam to keep him in the loop.\""
+  ],
+  "relatedWords": ["keep someone posted", "loop in", "out of the loop", "CC", "status update"],
+  "tags": ["communication", "email", "slack"]
+}

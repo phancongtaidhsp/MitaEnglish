@@ -1,0 +1,204 @@
+{
+  "headword": "mitigate",
+  "lemma": "mitigate",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Risk & problem solving",
+  "subtopic": "Reducing negative impact",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈmɪt.ɪ.ɡeɪt/", "us": "/ˈmɪt̬.ə.ɡeɪt/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "mitigates",
+          "pastSimple": "mitigated",
+          "pastParticiple": "mitigated",
+          "presentParticiple": "mitigating",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Ngoại động từ: theo sau trực tiếp là tân ngữ (mitigate the risk), không dùng giới từ."
+      },
+      "meaningVi": "Giảm thiểu, làm giảm mức độ nghiêm trọng hoặc tác động tiêu cực của một vấn đề.",
+      "definitionEn": "To make something bad less harmful, unpleasant, or serious.",
+      "senseNoteVi": "Thường dùng với rủi ro, tác động, hậu quả, thiệt hại. Không có nghĩa là loại bỏ hoàn toàn vấn đề — chỉ làm nó bớt nghiêm trọng.",
+      "synonyms": [
+        {
+          "word": "reduce",
+          "meaningVi": "giảm bớt",
+          "partOfSpeech": "VERB",
+          "note": "A general word for making something smaller in size, amount or degree. Mitigate is more formal and is used only for bad things.",
+          "example": "We reduced the response time by caching the results."
+        },
+        {
+          "word": "alleviate",
+          "meaningVi": "làm dịu, giảm nhẹ",
+          "partOfSpeech": "VERB",
+          "note": "Usually used with pain, suffering, pressure or a shortage that people feel, rather than with risks.",
+          "example": "Hiring two more engineers helped alleviate the pressure on the team."
+        },
+        {
+          "word": "lessen",
+          "meaningVi": "làm giảm, làm bớt",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on something becoming smaller in degree or intensity; slightly less formal than mitigate.",
+          "example": "Clear documentation can lessen the confusion for new joiners."
+        },
+        {
+          "word": "minimize",
+          "meaningVi": "giảm đến mức tối thiểu",
+          "partOfSpeech": "VERB",
+          "note": "Emphasizes reducing something as much as possible; mitigate does not suggest the lowest possible level.",
+          "example": "We deploy at night to minimize the impact on users."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "mitigate risks",
+          "meaningVi": "giảm thiểu rủi ro",
+          "example": "Feature flags help us mitigate risks when we release big changes.",
+          "exampleVi": "Feature flag giúp chúng tôi giảm thiểu rủi ro khi phát hành những thay đổi lớn.",
+          "highlights": ["mitigate risks"]
+        },
+        {
+          "phrase": "mitigate the impact",
+          "meaningVi": "giảm thiểu tác động",
+          "example": "We added a cache layer to mitigate the impact of slow database queries.",
+          "exampleVi": "Chúng tôi thêm một lớp cache để giảm thiểu tác động của các truy vấn cơ sở dữ liệu chậm.",
+          "highlights": ["mitigate the impact"]
+        },
+        {
+          "phrase": "mitigate the effects",
+          "meaningVi": "giảm thiểu ảnh hưởng",
+          "example": "Regular breaks can mitigate the effects of long hours in front of a screen.",
+          "exampleVi": "Nghỉ giải lao thường xuyên có thể giảm thiểu ảnh hưởng của việc ngồi trước màn hình nhiều giờ.",
+          "highlights": ["mitigate the effects"]
+        },
+        {
+          "phrase": "mitigate potential problems",
+          "meaningVi": "hạn chế các vấn đề tiềm ẩn",
+          "example": "A short design review can mitigate potential problems before coding starts.",
+          "exampleVi": "Một buổi review thiết kế ngắn có thể hạn chế các vấn đề tiềm ẩn trước khi bắt đầu viết code.",
+          "highlights": ["mitigate potential problems"]
+        },
+        {
+          "phrase": "mitigate climate change",
+          "meaningVi": "giảm nhẹ biến đổi khí hậu",
+          "example": "Planting trees in cities is one way to mitigate climate change.",
+          "exampleVi": "Trồng cây trong thành phố là một cách để giảm nhẹ biến đổi khí hậu.",
+          "highlights": ["mitigate climate change"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Technical discussion",
+          "en": "We should implement a retry mechanism to mitigate the impact of network failures.",
+          "vi": "Chúng ta nên triển khai cơ chế thử lại để giảm thiểu tác động của sự cố mạng.",
+          "highlights": ["mitigate"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Production deployment",
+          "en": "We introduced automated testing to mitigate the risks associated with production deployments.",
+          "vi": "Chúng tôi đã áp dụng kiểm thử tự động để giảm thiểu rủi ro liên quan đến việc triển khai lên production.",
+          "highlights": ["mitigate"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident investigation",
+          "en": "As a short-term fix, we mitigated the outage by rolling back to the previous version.",
+          "vi": "Để khắc phục tạm thời, chúng tôi đã giảm thiểu sự cố bằng cách rollback về phiên bản trước.",
+          "highlights": ["mitigated"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Health & lifestyle",
+          "en": "I think playing badminton regularly helps mitigate the negative effects of sitting at a desk all day.",
+          "vi": "Tôi nghĩ việc chơi cầu lông thường xuyên giúp giảm thiểu những ảnh hưởng tiêu cực của việc ngồi làm việc cả ngày.",
+          "highlights": ["mitigate"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment",
+          "en": "Governments should invest in renewable energy to mitigate the adverse effects of climate change.",
+          "vi": "Chính phủ nên đầu tư vào năng lượng tái tạo để giảm thiểu những tác động bất lợi của biến đổi khí hậu.",
+          "highlights": ["mitigate"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "I always book a refundable ticket to mitigate the risk of last-minute changes.",
+          "vi": "Tôi luôn đặt vé có thể hoàn tiền để giảm thiểu rủi ro khi có thay đổi vào phút chót.",
+          "highlights": ["mitigate"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "aggravate",
+          "meaningVi": "làm trầm trọng thêm",
+          "note": "To make a bad situation worse."
+        },
+        {
+          "word": "exacerbate",
+          "meaningVi": "làm trầm trọng thêm",
+          "note": "Formal; often used with problems, tensions or symptoms."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "mitigate", "partOfSpeech": "VERB", "meaningVi": "giảm thiểu" },
+    { "word": "mitigation", "partOfSpeech": "NOUN", "meaningVi": "sự giảm thiểu" },
+    { "word": "mitigating", "partOfSpeech": "ADJECTIVE", "meaningVi": "giảm nhẹ (tình tiết giảm nhẹ)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "mitigate + the risk/impact/effects (of something)",
+      "example": "This change will mitigate the risk of data loss.",
+      "exampleVi": "Thay đổi này sẽ giảm thiểu rủi ro mất dữ liệu."
+    },
+    {
+      "pattern": "something + is mitigated by + something",
+      "example": "The latency issue was partly mitigated by a CDN.",
+      "exampleVi": "Vấn đề độ trễ đã được giảm thiểu một phần nhờ CDN."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to mitigate about the risks.",
+      "correct": "We need to mitigate the risks.",
+      "explanationVi": "Mitigate là ngoại động từ, đi trực tiếp với tân ngữ mà không cần giới từ \"about\"."
+    },
+    {
+      "incorrect": "The new process mitigated the bug completely.",
+      "correct": "The new process fixed the bug. / The new process mitigated the impact of the bug.",
+      "explanationVi": "Mitigate nghĩa là làm giảm mức độ nghiêm trọng, không phải sửa hoặc loại bỏ hoàn toàn. Dùng \"fix\" hoặc \"eliminate\" khi vấn đề biến mất hẳn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "militate (against)",
+      "explanationVi": "Militate against = gây cản trở, ngăn cản điều gì xảy ra. Hai từ có cách viết gần giống nhưng nghĩa hoàn toàn khác.",
+      "example": "The tight deadline militated against a thorough review."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Common in professional and academic English (reports, incident reviews, essays). In casual speech people often say \"reduce\" or \"make it less bad\".",
+  "ukUsNote": "Same spelling and meaning in British and American English; the US pronunciation often has a flapped t /t̬/.",
+  "mnemonic": "Liên tưởng: \"mitigate\" ≈ \"mitt\" (găng tay) — đeo găng tay để giảm chấn thương khi bắt bóng, tức là làm giảm tác hại chứ không loại bỏ hoàn toàn.",
+  "usageNotes": [
+    "Mitigate thường đi với danh từ chỉ điều tiêu cực: risk, impact, effect, damage, harm, consequences.",
+    "Trong báo cáo sự cố (postmortem), \"mitigated\" nghĩa là đã kiểm soát được ảnh hưởng, còn \"resolved\" nghĩa là đã xử lý triệt để."
+  ],
+  "relatedWords": ["mitigation plan", "risk assessment", "workaround", "contingency"],
+  "tags": ["incident", "risk"]
+}

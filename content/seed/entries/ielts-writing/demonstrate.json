@@ -1,0 +1,330 @@
+{
+  "headword": "demonstrate",
+  "lemma": "demonstrate",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Academic vocabulary",
+  "subtopic": "Showing and proving",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈdem.ən.streɪt/", "us": "/ˈdem.ən.streɪt/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "demonstrates",
+          "pastSimple": "demonstrated",
+          "pastParticiple": "demonstrated",
+          "presentParticiple": "demonstrating",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Ngoại động từ. Cấu trúc: demonstrate something / demonstrate that + mệnh đề / demonstrate how/why + mệnh đề. Khi nói về phẩm chất của người: demonstrate + danh từ (demonstrate leadership, demonstrate commitment). Không dùng \"demonstrate about\"."
+      },
+      "meaningVi": "Chứng minh, cho thấy rõ (một sự thật, một điều là đúng) hoặc thể hiện (một phẩm chất, khả năng).",
+      "definitionEn": "To show clearly that something is true, or to show that you have a particular quality or skill, by giving evidence or through your actions.",
+      "senseNoteVi": "Nghĩa phổ biến nhất trong văn học thuật: nghiên cứu, số liệu, sự kiện \"chứng minh/cho thấy\" điều gì. Cũng dùng khi một người thể hiện phẩm chất qua hành động (demonstrate leadership). Mạnh hơn \"show\" và trang trọng hơn.",
+      "synonyms": [
+        {
+          "word": "show",
+          "meaningVi": "cho thấy",
+          "partOfSpeech": "VERB",
+          "note": "The most general word and can be used almost everywhere; demonstrate is more formal and suggests clear evidence.",
+          "example": "The figures show a steady rise in online shopping."
+        },
+        {
+          "word": "prove",
+          "meaningVi": "chứng minh",
+          "partOfSpeech": "VERB",
+          "note": "Stronger: it means showing that something is definitely true. In essays, demonstrate is often safer because it sounds less absolute.",
+          "example": "The lawyer could not prove that the driver had been speeding."
+        },
+        {
+          "word": "illustrate",
+          "meaningVi": "minh họa, làm rõ",
+          "partOfSpeech": "VERB",
+          "note": "Used when an example or picture makes an idea easier to understand; it does not mean providing proof.",
+          "example": "This case illustrates how quickly false rumours can spread online."
+        },
+        {
+          "word": "display",
+          "meaningVi": "thể hiện, bộc lộ",
+          "partOfSpeech": "VERB",
+          "note": "Used for showing a quality or feeling, such as courage or emotion; it is not used for proving facts.",
+          "example": "The young players displayed remarkable calm under pressure."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "clearly demonstrate",
+          "meaningVi": "chứng minh rõ ràng",
+          "example": "The latest data clearly demonstrate the link between air pollution and asthma.",
+          "exampleVi": "Dữ liệu mới nhất chứng minh rõ ràng mối liên hệ giữa ô nhiễm không khí và bệnh hen suyễn.",
+          "highlights": ["clearly demonstrate"]
+        },
+        {
+          "phrase": "demonstrate the importance of",
+          "meaningVi": "cho thấy tầm quan trọng của",
+          "example": "The pandemic demonstrated the importance of a strong public health system.",
+          "exampleVi": "Đại dịch đã cho thấy tầm quan trọng của một hệ thống y tế công vững mạnh.",
+          "highlights": ["demonstrated the importance of"]
+        },
+        {
+          "phrase": "demonstrate commitment",
+          "meaningVi": "thể hiện sự cam kết, tận tâm",
+          "example": "Volunteering every weekend is a good way to demonstrate commitment to your community.",
+          "exampleVi": "Làm tình nguyện mỗi cuối tuần là một cách tốt để thể hiện sự gắn bó với cộng đồng.",
+          "highlights": ["demonstrate commitment"]
+        },
+        {
+          "phrase": "demonstrate the ability to",
+          "meaningVi": "chứng tỏ khả năng làm gì",
+          "example": "Candidates must demonstrate the ability to work under pressure.",
+          "exampleVi": "Ứng viên phải chứng tỏ được khả năng làm việc dưới áp lực.",
+          "highlights": ["demonstrate the ability to"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident postmortem",
+          "en": "The load test results demonstrate that the bottleneck is the database connection pool, not the API servers.",
+          "vi": "Kết quả load test cho thấy rõ điểm nghẽn nằm ở connection pool của cơ sở dữ liệu, không phải ở các API server.",
+          "highlights": ["demonstrate"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Promotion discussion with a manager",
+          "en": "If you want to move into a senior role, you'll need to demonstrate ownership of a whole service, not just individual tickets.",
+          "vi": "Nếu em muốn lên vị trí senior, em cần thể hiện được tinh thần làm chủ cả một service, chứ không chỉ từng ticket riêng lẻ.",
+          "highlights": ["demonstrate"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Proposal to leadership",
+          "en": "The pilot project demonstrated that automated code review could cut our review time by around thirty percent.",
+          "vi": "Dự án thử nghiệm đã chứng minh rằng review code tự động có thể giảm khoảng ba mươi phần trăm thời gian review của chúng tôi.",
+          "highlights": ["demonstrated"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment",
+          "en": "Several Scandinavian cities have demonstrated that economic growth and lower carbon emissions are not mutually exclusive.",
+          "vi": "Nhiều thành phố Bắc Âu đã chứng minh rằng tăng trưởng kinh tế và giảm phát thải carbon không loại trừ lẫn nhau.",
+          "highlights": ["demonstrated"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health",
+          "en": "Numerous studies have demonstrated a strong association between sugary drinks and childhood obesity.",
+          "vi": "Nhiều nghiên cứu đã chứng minh mối liên hệ chặt chẽ giữa đồ uống có đường và béo phì ở trẻ em.",
+          "highlights": ["demonstrated"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a person you admire",
+          "en": "My grandmother never talked much about being brave, but she demonstrated it every day while raising five kids on her own.",
+          "vi": "Bà tôi chưa bao giờ nói nhiều về lòng dũng cảm, nhưng bà đã thể hiện điều đó mỗi ngày khi một mình nuôi năm người con.",
+          "highlights": ["demonstrated"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "disprove",
+          "meaningVi": "bác bỏ, chứng minh là sai",
+          "note": "To show that something is not true."
+        },
+        {
+          "word": "conceal",
+          "meaningVi": "che giấu",
+          "note": "Opposite of showing a quality or feeling; to hide it deliberately."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "demonstrates",
+          "pastSimple": "demonstrated",
+          "pastParticiple": "demonstrated",
+          "presentParticiple": "demonstrating",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": ["to"],
+        "notesVi": "Cấu trúc: demonstrate something (to somebody) / demonstrate how to do something. Người xem đi với \"to\": demonstrate the feature to the client. Trong văn nói công việc thường dùng dạng rút gọn \"demo\" (demo a feature, give a demo)."
+      },
+      "meaningVi": "Trình diễn, minh họa cách làm hoặc cách một thứ hoạt động (demo).",
+      "definitionEn": "To show someone how to do something or how a product, tool or machine works by actually doing it or using it in front of them.",
+      "senseNoteVi": "Dùng khi trực tiếp thao tác cho người khác xem: demo tính năng mới cho khách hàng, hướng dẫn cách dùng máy, giáo viên làm mẫu một thí nghiệm. Danh từ tương ứng là \"demonstration\" hoặc dạng thân mật \"demo\".",
+      "synonyms": [
+        {
+          "word": "demo",
+          "meaningVi": "demo, trình diễn thử",
+          "partOfSpeech": "VERB",
+          "note": "Informal short form, very common in tech teams and sales; demonstrate sounds more formal in emails or documents.",
+          "example": "Can you demo the new search filters at Thursday's all-hands?"
+        },
+        {
+          "word": "show",
+          "meaningVi": "chỉ cho xem, hướng dẫn",
+          "partOfSpeech": "VERB",
+          "note": "More general and natural in everyday speech (show someone how to...); demonstrate suggests a planned, step-by-step presentation.",
+          "example": "Could you show me how to change the printer settings?"
+        },
+        {
+          "word": "walk through",
+          "meaningVi": "hướng dẫn từng bước",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used as \"walk somebody through something\"; focuses on explaining each step slowly so the other person can follow.",
+          "example": "Our accountant walked us through the new expense form."
+        },
+        {
+          "word": "present",
+          "meaningVi": "trình bày, giới thiệu",
+          "partOfSpeech": "VERB",
+          "note": "Means giving a talk or introducing something formally; it does not necessarily involve using the product live.",
+          "example": "The team will present their quarterly results to the board on Monday."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "demonstrate how to",
+          "meaningVi": "làm mẫu, hướng dẫn cách",
+          "example": "The instructor demonstrated how to perform CPR on a dummy.",
+          "exampleVi": "Người hướng dẫn đã làm mẫu cách hô hấp nhân tạo trên một mô hình người.",
+          "highlights": ["demonstrated how to"]
+        },
+        {
+          "phrase": "demonstrate a new feature",
+          "meaningVi": "demo một tính năng mới",
+          "example": "At the end of each sprint, developers demonstrate new features to the stakeholders.",
+          "exampleVi": "Cuối mỗi sprint, các developer demo các tính năng mới cho các bên liên quan.",
+          "highlights": ["demonstrate new features"]
+        },
+        {
+          "phrase": "demonstrate a product",
+          "meaningVi": "giới thiệu, trình diễn sản phẩm",
+          "example": "At the trade fair, a young engineer demonstrated the product to a crowd of curious visitors.",
+          "exampleVi": "Tại hội chợ thương mại, một kỹ sư trẻ đã trình diễn sản phẩm cho đám đông khách tham quan đầy tò mò.",
+          "highlights": ["demonstrated the product"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint review",
+          "en": "Minh will demonstrate the new checkout flow on staging, and then we'll take questions from the product team.",
+          "vi": "Minh sẽ demo luồng thanh toán mới trên môi trường staging, sau đó chúng ta sẽ nhận câu hỏi từ team product.",
+          "highlights": ["demonstrate"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Client meeting",
+          "en": "During the call, I demonstrated how the dashboard updates in real time when a new order comes in.",
+          "vi": "Trong cuộc gọi, tôi đã demo cách dashboard cập nhật theo thời gian thực khi có đơn hàng mới.",
+          "highlights": ["demonstrated"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding a new teammate",
+          "en": "Could you demonstrate the deployment process to the new joiners so they don't have to rely on the wiki alone?",
+          "vi": "Anh có thể làm mẫu quy trình deploy cho các bạn mới vào để họ không phải chỉ dựa vào wiki không?",
+          "highlights": ["demonstrate"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a skill you learned from someone",
+          "en": "My uncle demonstrated how to adjust the shutter speed, and after a few tries I could take sharp photos of moving bikes.",
+          "vi": "Chú tôi làm mẫu cách chỉnh tốc độ màn trập, và sau vài lần thử tôi đã chụp được ảnh rõ nét những chiếc xe máy đang chạy.",
+          "highlights": ["demonstrated"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education",
+          "en": "Science is learned more effectively when teachers demonstrate experiments in class rather than simply describing them.",
+          "vi": "Học sinh học môn khoa học hiệu quả hơn khi giáo viên làm thí nghiệm mẫu trên lớp thay vì chỉ mô tả bằng lời.",
+          "highlights": ["demonstrate"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Cooking class",
+          "en": "The chef demonstrated each step slowly so that everyone could follow along with their own pan.",
+          "vi": "Đầu bếp làm mẫu từng bước thật chậm để mọi người có thể làm theo với chảo của mình.",
+          "highlights": ["demonstrated"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "demonstrate", "partOfSpeech": "VERB", "meaningVi": "chứng minh; trình diễn; biểu tình" },
+    { "word": "demonstration", "partOfSpeech": "NOUN", "meaningVi": "sự chứng minh; buổi trình diễn; cuộc biểu tình" },
+    { "word": "demo", "partOfSpeech": "NOUN", "meaningVi": "bản demo, buổi trình diễn thử" },
+    { "word": "demonstrable", "partOfSpeech": "ADJECTIVE", "meaningVi": "có thể chứng minh được, rõ ràng" },
+    { "word": "demonstrably", "partOfSpeech": "ADVERB", "meaningVi": "một cách rõ ràng, có thể chứng minh" },
+    { "word": "demonstrator", "partOfSpeech": "NOUN", "meaningVi": "người biểu tình; người trình diễn" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "demonstrate that + clause",
+      "example": "The experiment demonstrated that plants grow faster under blue light.",
+      "exampleVi": "Thí nghiệm đã chứng minh rằng cây phát triển nhanh hơn dưới ánh sáng xanh."
+    },
+    {
+      "pattern": "demonstrate + quality (leadership, commitment, skill)",
+      "example": "She demonstrated real leadership during the crisis.",
+      "exampleVi": "Cô ấy đã thể hiện năng lực lãnh đạo thực sự trong thời kỳ khủng hoảng."
+    },
+    {
+      "pattern": "demonstrate (to somebody) how to + verb",
+      "example": "He demonstrated to the trainees how to set up the equipment safely.",
+      "exampleVi": "Anh ấy làm mẫu cho các học viên cách lắp đặt thiết bị an toàn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The study demonstrates about the benefits of sleep.",
+      "correct": "The study demonstrates the benefits of sleep.",
+      "explanationVi": "Demonstrate là ngoại động từ, đi trực tiếp với tân ngữ; không thêm \"about\"."
+    },
+    {
+      "incorrect": "Let me demonstrate you the new feature.",
+      "correct": "Let me demonstrate the new feature to you. / Let me show you the new feature.",
+      "explanationVi": "Demonstrate không theo cấu trúc hai tân ngữ như \"show\" (show you something). Người xem phải đi với \"to\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "demonstrate (= protest)",
+      "explanationVi": "Demonstrate còn có nghĩa \"biểu tình\" (nội động từ): demonstrate against/for something. Nghĩa này khác hẳn nghĩa chứng minh hay trình diễn; người biểu tình là \"demonstrators\".",
+      "example": "Thousands of students demonstrated against the rise in tuition fees."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "The \"prove/show clearly\" sense is formal and typical of academic and report writing. The \"show how something works\" sense is neutral; in tech workplaces people usually say \"demo\" in speech.",
+  "ukUsNote": "Same spelling, meaning and pronunciation in British and American English. The verb is stressed on the first syllable /ˈdem.ən.streɪt/, but the noun demonstration moves the stress: /ˌdem.ənˈstreɪ.ʃən/.",
+  "mnemonic": "\"Demo\" chính là viết tắt của demonstrate: demo một tính năng = trình diễn; còn demo một sự thật = chứng minh cho mọi người thấy.",
+  "usageNotes": [
+    "Trong IELTS Writing, dùng \"Research has demonstrated that...\" hoặc \"This clearly demonstrates...\" để dẫn chứng, thay cho \"show\" lặp lại nhiều lần.",
+    "Ngoài hai nghĩa trên, \"demonstrate\" (nội động từ) còn nghĩa là biểu tình: demonstrate against a new law. Danh từ: a demonstration (cuộc biểu tình)."
+  ],
+  "relatedWords": ["demonstration", "evidence", "showcase", "walkthrough", "proof of concept"],
+  "tags": ["academic", "evidence", "presentation", "demo"]
+}
