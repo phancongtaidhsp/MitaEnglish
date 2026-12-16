@@ -6,13 +6,15 @@ import { TopicStartButton } from "@/components/learn/start-session";
 import { CategoryTopics } from "@/components/roadmap/category-topics";
 import { LearningPaths } from "@/components/roadmap/learning-paths";
 import { RoadmapCategoryControls } from "@/components/roadmap/roadmap-controls";
+import { requirePageUser } from "@/server/auth/current-user";
 import { getRoadmap } from "@/server/roadmap/service";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Learning Roadmap" };
 
 export default async function RoadmapPage() {
-  const r = await getRoadmap();
+  const user = await requirePageUser();
+  const r = await getRoadmap(user.id);
   const overall = r.totalTarget ? r.totalLearned / r.totalTarget : 0;
   return (
     <PageContainer>

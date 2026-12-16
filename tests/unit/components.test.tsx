@@ -3,6 +3,7 @@ import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it } from "vitest";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { LoginForm } from "@/components/auth/login-form";
 import { CompletenessBar, ContentStatusBadge, ExampleLine, Highlighted } from "@/components/vocab/primitives";
 
 const wrap = (ui: React.ReactNode) => render(<TooltipProvider>{ui}</TooltipProvider>);
@@ -42,5 +43,26 @@ describe("vocabulary UI primitives", () => {
     );
     expect(screen.getByText("Incomplete")).toBeInTheDocument();
     expect(screen.getByLabelText("Content completeness 62%")).toBeInTheDocument();
+  });
+});
+
+describe("login form", () => {
+  it("renders the Google button only when Google sign-in is configured", () => {
+    const { unmount } = render(<LoginForm googleEnabled={false} next="/stats" error={null} />);
+    expect(screen.getByLabelText("Email")).toBeInTheDocument();
+    expect(screen.getByLabelText("Password")).toBeInTheDocument();
+    expect(screen.queryByRole("link", { name: /google/i })).not.toBeInTheDocument();
+    expect(screen.getByText("Sign in with Google or ask an administrator to reset your password.")).toBeInTheDocument();
+    unmount();
+
+    render(<LoginForm googleEnabled next="/stats" error={null} />);
+    const google = screen.getByRole("link", { name: /continue with google/i });
+    expect(google).toHaveAttribute("href", "/api/auth/google?next=%2Fstats");
+    expect(screen.getByRole("link", { name: /create an account/i })).toHaveAttribute("href", "/register?next=%2Fstats");
+  });
+
+  it("shows a failed Google sign-in", () => {
+    render(<LoginForm googleEnabled next="/" error="google" />);
+    expect(screen.getByText("Google sign-in failed. Please try again.")).toBeInTheDocument();
   });
 });

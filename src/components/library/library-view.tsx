@@ -596,7 +596,7 @@ function BulkBar({
               Delete {ids.length} entr{ids.length === 1 ? "y" : "ies"} permanently?
             </AlertDialogTitle>
             <AlertDialogDescription>
-              This removes the vocabulary, its cards, review history and practice history. A safety backup is written to data/backups first.
+              This removes the vocabulary, its cards, review history and practice history. A safety backup of your data is saved first.
               Archiving is the reversible alternative.
             </AlertDialogDescription>
           </AlertDialogHeader>

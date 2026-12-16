@@ -2,7 +2,9 @@ import { PageContainer, PageHeader } from "@/components/common/page";
 import { TutorView } from "@/components/tutor/tutor-view";
 import { TUTOR_TASKS } from "@/server/ai/prompts";
 import { listConversations } from "@/server/ai/tutor";
+import { requirePageUser } from "@/server/auth/current-user";
 import { prisma } from "@/server/db";
+import { readableVocabularyWhere } from "@/server/vocabulary/access";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "AI Tutor" };
@@ -12,11 +14,15 @@ export default async function TutorPage({
 }: {
   searchParams: Promise<{ task?: string; q?: string; v?: string; c?: string }>;
 }) {
+  const user = await requirePageUser();
   const sp = await searchParams;
   const [conversations, contextVocab] = await Promise.all([
-    listConversations(),
+    listConversations(user.id),
     sp.v
-      ? prisma.vocabulary.findMany({ where: { id: { in: sp.v.split(",") } }, select: { id: true, headword: true } })
+      ? prisma.vocabulary.findMany({
+          where: { AND: [{ id: { in: sp.v.split(",") } }, readableVocabularyWhere(user)] },
+          select: { id: true, headword: true },
+        })
       : Promise.resolve([]),
   ]);
   const tasks = Object.entries(TUTOR_TASKS).map(([key, t]) => ({ key, label: t.label }));

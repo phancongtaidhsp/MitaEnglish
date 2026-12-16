@@ -6,6 +6,7 @@ import { EmptyState, PageContainer, PageHeader, Section, StatTile } from "@/comp
 import { DashboardCharts } from "@/components/app/dashboard-charts";
 import { WeeklyGoalCard } from "@/components/stats/records";
 import { CefrBadge } from "@/components/vocab/primitives";
+import { requirePageUser } from "@/server/auth/current-user";
 import { getDashboard } from "@/server/stats/service";
 import { formatDuration } from "@/lib/time";
 
@@ -39,7 +40,8 @@ function ProgressRing({ percent }: { percent: number }) {
 }
 
 export default async function DashboardPage() {
-  const d = await getDashboard();
+  const user = await requirePageUser();
+  const d = await getDashboard(user.id);
   const t = d.todayProgress;
   const rec = d.recommendation;
   const isNewLearner = d.totals.learned === 0;

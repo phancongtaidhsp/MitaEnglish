@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { EmptyState, PageContainer, PageHeader, Section, StatTile } from "@/components/common/page";
 import { ReviewForecastChart } from "@/components/app/review-forecast";
 import { getReviewForecast, getReviewQueue } from "@/server/srs/review-service";
+import { requirePageUser } from "@/server/auth/current-user";
 import { prisma } from "@/server/db";
 import { getSettings } from "@/server/settings/service";
 import { dayKey } from "@/lib/time";
@@ -12,12 +13,13 @@ export const dynamic = "force-dynamic";
 export const metadata = { title: "Review" };
 
 export default async function ReviewPage() {
-  const settings = await getSettings();
+  const user = await requirePageUser();
+  const settings = await getSettings(user.id);
   const [queue, forecast, today, leeches] = await Promise.all([
-    getReviewQueue(),
-    getReviewForecast(30),
-    prisma.dailyProgress.findUnique({ where: { dayKey: dayKey(new Date(), settings.timezone) } }),
-    prisma.flashcard.count({ where: { isLeech: true, suspended: false } }),
+    getReviewQueue(user.id),
+    getReviewForecast(user.id, 30),
+    prisma.dailyProgress.findUnique({ where: { userId_dayKey: { userId: user.id, dayKey: dayKey(new Date(), settings.timezone) } } }),
+    prisma.flashcard.count({ where: { userId: user.id, isLeech: true, suspended: false } }),
   ]);
   const s = queue.summary;
   return (

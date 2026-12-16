@@ -120,6 +120,13 @@ export const userSettingsPatchSchema: z.ZodType<Partial<UserSettings>> = z.objec
   ),
 );
 
+/** Body of a system settings update: like `userSettingsPatchSchema`, omitted fields stay untouched. */
+export const systemSettingsPatchSchema: z.ZodType<Partial<SystemSettings>> = z.object(
+  Object.fromEntries(
+    Object.entries(systemSettingsSchema.shape).map(([k, v]) => [k, (v instanceof z.ZodDefault ? v.removeDefault() : v).optional()]),
+  ),
+);
+
 /** Aliases kept so existing imports keep working. */
 export const appSettingsSchema = userSettingsSchema;
 export type AppSettings = UserSettings;

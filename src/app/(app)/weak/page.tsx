@@ -6,6 +6,7 @@ import { WeakPracticeButton } from "@/components/practice/weak-actions";
 import { AudioButton, CefrBadge, Highlighted } from "@/components/vocab/primitives";
 import { formatDate } from "@/lib/format";
 import { isRecalled } from "@/server/srs/fsrs";
+import { requirePageUser } from "@/server/auth/current-user";
 import { prisma } from "@/server/db";
 import { refreshProgressIfStale } from "@/server/progress/refresh";
 import { getSettings } from "@/server/settings/service";
@@ -21,10 +22,10 @@ function daysAgo(days: number) {
   return new Date(Date.now() - days * 86_400_000);
 }
 
-async function loadWeakWords() {
+async function loadWeakWords(userId: string) {
   const since = daysAgo(30);
   const weak = await prisma.vocabularyProgress.findMany({
-    where: { isWeak: true, vocabulary: { contentStatus: { not: "ARCHIVED" } } },
+    where: { userId, isWeak: true, vocabulary: { contentStatus: { not: "ARCHIVED" } } },
     orderBy: { weakScore: "desc" },
     include: {
       vocabulary: {
@@ -60,30 +61,30 @@ async function loadWeakWords() {
   });
   const ids = weak.map((w) => w.vocabularyId);
   const [recovered, mistakes, confusions, reviews] = await Promise.all([
-    prisma.vocabularyProgress.count({ where: { recoveredAt: { gte: since } } }),
+    prisma.vocabularyProgress.count({ where: { userId, recoveredAt: { gte: since } } }),
     prisma.exerciseAttempt.findMany({
-      where: { isCorrect: false, vocabularyId: { in: ids } },
+      where: { userId, isCorrect: false, vocabularyId: { in: ids } },
       orderBy: { createdAt: "desc" },
       take: 200,
       select: { vocabularyId: true, exerciseType: true, userAnswer: true, expectedAnswer: true, createdAt: true },
     }),
     // Confusions recorded from the learner's own answers (a wrong choice that is another library word).
     prisma.exerciseAttempt.findMany({
-      where: { vocabularyId: { in: ids }, confusedWithId: { not: null } },
+      where: { userId, vocabularyId: { in: ids }, confusedWithId: { not: null } },
       select: {
         vocabularyId: true,
         confusedWith: { select: { id: true, headword: true, senses: { take: 1, orderBy: { order: "asc" }, select: { meaningVi: true } } } },
       },
     }),
     prisma.reviewLog.findMany({
-      where: { vocabularyId: { in: ids } },
+      where: { userId, vocabularyId: { in: ids } },
       orderBy: { reviewedAt: "desc" },
       take: 400,
       select: { vocabularyId: true, rating: true, reviewedAt: true },
     }),
   ]);
   const outcomes = await prisma.exerciseAttempt.findMany({
-    where: { vocabularyId: { in: ids }, isCorrect: { not: null } },
+    where: { userId, vocabularyId: { in: ids }, isCorrect: { not: null } },
     orderBy: { createdAt: "desc" },
     take: 400,
     select: { vocabularyId: true, isCorrect: true, createdAt: true },
@@ -108,10 +109,11 @@ function recentTrend(
 
 export default async function WeakWordsPage() {
   // Retrievability decays with time: refresh the weak flags once per learning day before showing them.
-  await refreshProgressIfStale();
-  const settings = await getSettings();
+  const user = await requirePageUser();
+  await refreshProgressIfStale(user.id);
+  const settings = await getSettings(user.id);
   const tz = settings.timezone;
-  const { weak, recovered, mistakes, confusions, reviews, outcomes } = await loadWeakWords();
+  const { weak, recovered, mistakes, confusions, reviews, outcomes } = await loadWeakWords(user.id);
   const mistakesByVocab = new Map<string, typeof mistakes>();
   for (const m of mistakes) mistakesByVocab.set(m.vocabularyId!, [...(mistakesByVocab.get(m.vocabularyId!) ?? []), m]);
 

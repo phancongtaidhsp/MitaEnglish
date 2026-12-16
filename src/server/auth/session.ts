@@ -2,9 +2,10 @@ import "server-only";
 import { createHash, randomBytes } from "node:crypto";
 import { prisma, withWriteLock } from "@/server/db";
 import { notFound } from "@/server/errors";
+import { SESSION_COOKIE } from "./constants";
 import type { AuthUser, Role } from "./types";
 
-export const SESSION_COOKIE = "vf_session";
+export { SESSION_COOKIE };
 export const SESSION_DAYS = 30;
 
 const DAY_MS = 24 * 60 * 60 * 1000;

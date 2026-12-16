@@ -1,5 +1,7 @@
-import { AppShell, type ShellStats } from "@/components/app/app-shell";
+import { AppShell, type ShellStats, type ShellUser } from "@/components/app/app-shell";
 import { PreferencesProvider } from "@/components/preferences";
+import { requirePageUser } from "@/server/auth/current-user";
+import type { AuthUser } from "@/server/auth/types";
 import { prisma } from "@/server/db";
 import { getClientPreferences } from "@/server/preferences";
 import { activeDayKeys, computeStreaks } from "@/server/progress/service";
@@ -10,13 +12,13 @@ import { dayKey } from "@/lib/time";
 
 export const dynamic = "force-dynamic";
 
-async function shellStats(): Promise<ShellStats> {
-  const settings = await getSettings();
+async function shellStats(userId: string): Promise<ShellStats> {
+  const settings = await getSettings(userId);
   const [queue, weak, days, xp] = await Promise.all([
-    getReviewQueue(),
-    prisma.vocabularyProgress.count({ where: { isWeak: true, vocabulary: { contentStatus: { not: "ARCHIVED" } } } }),
-    activeDayKeys(),
-    prisma.xpEvent.aggregate({ _sum: { amount: true } }),
+    getReviewQueue(userId),
+    prisma.vocabularyProgress.count({ where: { userId, isWeak: true, vocabulary: { contentStatus: { not: "ARCHIVED" } } } }),
+    activeDayKeys(userId),
+    prisma.xpEvent.aggregate({ where: { userId }, _sum: { amount: true } }),
   ]);
   const level = levelFromXp(xp._sum.amount ?? 0);
   return {
@@ -28,11 +30,22 @@ async function shellStats(): Promise<ShellStats> {
   };
 }
 
+function shellUser(user: AuthUser): ShellUser {
+  return { name: user.name, email: user.email, image: user.image, isAdmin: user.role === "ADMIN" };
+}
+
+/**
+ * The layout needs the user for the shell (stats, user menu). It does not protect the pages:
+ * every page calls `requirePageUser()` itself, because layouts and pages render independently.
+ */
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
-  const [prefs, stats] = await Promise.all([getClientPreferences(), shellStats()]);
+  const user = await requirePageUser();
+  const [prefs, stats] = await Promise.all([getClientPreferences(user), shellStats(user.id)]);
   return (
     <PreferencesProvider value={prefs}>
-      <AppShell stats={stats}>{children}</AppShell>
+      <AppShell stats={stats} user={shellUser(user)}>
+        {children}
+      </AppShell>
     </PreferencesProvider>
   );
 }

@@ -12,6 +12,9 @@ import { Logo, LogoMark } from "./logo";
 import { isActive, MAIN_NAV, MOBILE_PRIMARY, SECONDARY_NAV, type NavItem } from "./nav-items";
 import { ReminderWatcher } from "./reminder-watcher";
 import { ThemeToggle } from "./theme-toggle";
+import { UserMenu, type ShellUser } from "./user-menu";
+
+export type { ShellUser };
 
 export interface ShellStats {
   due: number;
@@ -145,7 +148,7 @@ function StreakChip({ stats, collapsed }: { stats: ShellStats; collapsed: boolea
   );
 }
 
-export function AppShell({ children, stats }: { children: React.ReactNode; stats: ShellStats }) {
+export function AppShell({ children, stats, user }: { children: React.ReactNode; stats: ShellStats; user: ShellUser }) {
   const [collapsed, setCollapsed] = useCollapsed();
   const [mobileOpen, setMobileOpen] = useState(false);
   const pathname = usePathname();
@@ -185,14 +188,16 @@ export function AppShell({ children, stats }: { children: React.ReactNode; stats
         </div>
         <div className={cn("border-sidebar-border border-t p-2.5", collapsed && "flex flex-col items-center gap-1")}>
           <StreakChip stats={stats} collapsed={collapsed} />
-          <div className={cn("flex items-center", collapsed ? "flex-col gap-1" : "justify-between px-1")}>
+          <div className={cn("flex items-center", collapsed ? "flex-col gap-1" : "gap-1")}>
+            <div className={cn(!collapsed && "min-w-0 flex-1")}>
+              <UserMenu user={user} collapsed={collapsed} />
+            </div>
             <ThemeToggle />
             {collapsed && (
               <Button variant="ghost" size="icon-sm" onClick={() => setCollapsed(false)} aria-label="Expand sidebar">
                 <PanelLeftOpen />
               </Button>
             )}
-            {!collapsed && <span className="text-sidebar-foreground/45 text-[11px]">Local · private</span>}
           </div>
         </div>
       </aside>
@@ -209,6 +214,7 @@ export function AppShell({ children, stats }: { children: React.ReactNode; stats
               {stats.streak}
             </span>
             <ThemeToggle />
+            <UserMenu user={user} variant="icon" />
           </div>
         </header>
         <main id="main" className="flex-1 pb-24 md:pb-0">

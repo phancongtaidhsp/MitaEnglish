@@ -14,7 +14,6 @@ import {
   Palette,
   Save,
   Target,
-  Trash2,
   Upload,
   User,
   Volume2,
@@ -46,21 +45,17 @@ import { Textarea } from "@/components/ui/textarea";
 import { useSpeech, useVoices } from "@/hooks/use-speech";
 import { api, errorMessage } from "@/lib/client/api";
 import { formatDate } from "@/lib/format";
+import { AI_NOT_ALLOWED_MESSAGE } from "@/lib/ai-access";
 import { profileSchema, type AppSettings, type LearnerProfile } from "@/lib/settings-schema";
 
+/** The signed-in user's AI status. Provider, model and budgets are system settings on /admin. */
 interface AiInfo {
   enabled: boolean;
   reason: string | null;
+  /** The account has been granted AI access (admins always have it). */
+  allowed: boolean;
   provider: string;
-  hasKey: boolean;
-  envModel: string;
-  envBaseUrl: string;
-  effectiveModel: string;
-  effectiveBaseUrl: string;
-  dailyBudgetUsd: number | null;
-  monthlyBudgetUsd: number | null;
-  spentToday: number;
-  spentMonth: number;
+  model: string;
 }
 
 const SECTIONS = [
@@ -72,7 +67,7 @@ const SECTIONS = [
   { id: "shortcuts", label: "Keyboard shortcuts", icon: Keyboard },
   { id: "gamification", label: "Gamification", icon: Award },
   { id: "reminders", label: "Reminders", icon: Bell },
-  { id: "ai", label: "AI provider & budget", icon: Bot },
+  { id: "ai", label: "AI features", icon: Bot },
   { id: "data", label: "Backup & data", icon: Lock },
 ];
 
@@ -717,76 +712,26 @@ export function SettingsView({
 
         <Card
           id="ai"
-          title="AI provider & budget"
-          description="OpenAI-compatible API. The key lives only in the server's .env (OPENAI_API_KEY) and is never sent to the browser, logged or backed up."
-          footer={saveButton}
+          title="AI features"
+          description="Optional AI help (word generation, explanations, tutor). Core learning works fully without AI."
+          footer={ai.allowed ? saveButton : undefined}
         >
           <div className={cn("rounded-xl px-3.5 py-3 text-[13px]", ai.enabled ? "bg-success/10" : "bg-warning/10")}>
-            <b>{ai.enabled ? "AI is available" : "AI is unavailable"}</b> —{" "}
-            {ai.enabled ? `${ai.provider === "mock" ? "mock provider (tests)" : ai.effectiveBaseUrl} · ${ai.effectiveModel}` : ai.reason}
-            <div className="text-muted-foreground mt-0.5">
-              API key configured: {ai.hasKey ? "yes" : "no"}. Core learning works fully without AI.
-            </div>
+            <b>{ai.enabled ? "AI is available" : "AI is unavailable"}</b>
+            {ai.enabled ? ` — ${ai.provider === "mock" ? "mock provider (tests)" : ai.model}` : ai.reason ? ` — ${ai.reason}` : ""}
           </div>
-          <Row label="Use AI features">
-            <Switch checked={s.aiEnabled} onCheckedChange={(v) => set("aiEnabled", v)} />
-          </Row>
-          <Row label="Provider">
-            <Input value="OpenAI-compatible" readOnly />
-          </Row>
-          <Row label="Model" hint={ai.envModel ? `Environment: ${ai.envModel}` : "Set OPENAI_MODEL or enter a model id"}>
-            <Input value={s.aiModel} onChange={(e) => set("aiModel", e.target.value)} placeholder={ai.envModel || "model id"} />
-          </Row>
-          <Row label="API base URL" hint="Leave empty for the default or OPENAI_BASE_URL">
-            <Input
-              value={s.aiBaseUrl}
-              onChange={(e) => set("aiBaseUrl", e.target.value)}
-              placeholder={ai.envBaseUrl || "https://api.openai.com/v1"}
+          <Row
+            label="Use AI features"
+            htmlFor="ai-enabled"
+            hint={ai.allowed ? "Turn AI help on or off for your account." : AI_NOT_ALLOWED_MESSAGE}
+          >
+            <Switch
+              id="ai-enabled"
+              checked={ai.allowed && s.aiEnabled}
+              disabled={!ai.allowed}
+              onCheckedChange={(v) => set("aiEnabled", v)}
             />
           </Row>
-          <Row label="Price per 1M input tokens (USD)" hint="From your provider's pricing page. Needed for cost estimates and budgets.">
-            <NumberInput value={s.aiInputPricePerMTok} min={0} max={1000} step={0.01} onChange={(v) => set("aiInputPricePerMTok", v)} />
-          </Row>
-          <Row label="Price per 1M output tokens (USD)">
-            <NumberInput value={s.aiOutputPricePerMTok} min={0} max={1000} step={0.01} onChange={(v) => set("aiOutputPricePerMTok", v)} />
-          </Row>
-          <Row
-            label="Daily budget (USD)"
-            hint={`Spent today: $${ai.spentToday.toFixed(4)}${ai.dailyBudgetUsd !== null ? ` of $${ai.dailyBudgetUsd}` : ""}`}
-          >
-            <NumberInput value={s.aiDailyBudgetUsd} min={0} max={1000} step={0.1} onChange={(v) => set("aiDailyBudgetUsd", v)} />
-          </Row>
-          <Row
-            label="Monthly budget (USD)"
-            hint={`Spent this month: $${ai.spentMonth.toFixed(4)}${ai.monthlyBudgetUsd !== null ? ` of $${ai.monthlyBudgetUsd}` : ""}`}
-          >
-            <NumberInput value={s.aiMonthlyBudgetUsd} min={0} max={10000} step={0.5} onChange={(v) => set("aiMonthlyBudgetUsd", v)} />
-          </Row>
-          {(s.aiInputPricePerMTok === null || s.aiOutputPricePerMTok === null) && (
-            <p className="bg-warning/10 text-warning rounded-lg px-3 py-2 text-[12.5px]">
-              Token prices are not set, so costs cannot be estimated and dollar budgets cannot be enforced.
-            </p>
-          )}
-          <Row label="Max output tokens per request">
-            <NumberInput value={s.aiMaxOutputTokens} min={256} max={32000} onChange={(v) => set("aiMaxOutputTokens", v ?? 4000)} />
-          </Row>
-          <Row label="Request timeout (seconds)">
-            <NumberInput value={s.aiTimeoutSeconds} min={5} max={300} onChange={(v) => set("aiTimeoutSeconds", v ?? 90)} />
-          </Row>
-          <Button
-            size="sm"
-            variant="outline"
-            onClick={async () => {
-              try {
-                const r = await api<{ count: number }>("/api/ai/cache", { method: "DELETE" });
-                toast.success(`Cleared ${r.count} cached AI responses`);
-              } catch (e) {
-                toast.error(errorMessage(e));
-              }
-            }}
-          >
-            <Trash2 /> Clear AI response cache
-          </Button>
         </Card>
 
         <BackupSection safetyBackups={safetyBackups} />

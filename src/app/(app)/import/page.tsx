@@ -1,13 +1,15 @@
 import { PageContainer, PageHeader } from "@/components/common/page";
 import { ImportWizard } from "@/components/import/import-wizard";
 import { getAiConfig } from "@/server/ai/config";
+import { requirePageUser } from "@/server/auth/current-user";
 import { listImportJobs } from "@/server/import/service";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Smart import" };
 
 export default async function ImportPage({ searchParams }: { searchParams: Promise<{ job?: string }> }) {
-  const [{ job }, jobs, ai] = await Promise.all([searchParams, listImportJobs(), getAiConfig()]);
+  const user = await requirePageUser();
+  const [{ job }, jobs, ai] = await Promise.all([searchParams, listImportJobs(user.id), getAiConfig(user)]);
   return (
     <PageContainer size="wide">
       <PageHeader

@@ -2,6 +2,7 @@ import { PageContainer, PageHeader } from "@/components/common/page";
 import { MonthCalendarView } from "@/components/stats/month-calendar";
 import { PersonalRecords, WeeklyGoalCard } from "@/components/stats/records";
 import { StatsView } from "@/components/stats/stats-view";
+import { requirePageUser } from "@/server/auth/current-user";
 import { getSettings } from "@/server/settings/service";
 import { getMonthCalendar, getPersonalRecords, getStatistics, getWeeklyGoal, resolveRange } from "@/server/stats/service";
 import { dayKey } from "@/lib/time";
@@ -14,15 +15,16 @@ export default async function StatsPage({
 }: {
   searchParams: Promise<{ range?: string; from?: string; to?: string; month?: string }>;
 }) {
+  const user = await requirePageUser();
   const sp = await searchParams;
-  const settings = await getSettings();
+  const settings = await getSettings(user.id);
   const now = new Date();
   const range = resolveRange(sp.range, sp.from, sp.to, dayKey(now, settings.timezone));
   const [stats, calendar, records, weeklyGoal] = await Promise.all([
-    getStatistics(range, now),
-    getMonthCalendar(sp.month, now),
-    getPersonalRecords(now),
-    getWeeklyGoal(now),
+    getStatistics(user.id, range, now),
+    getMonthCalendar(user.id, sp.month, now),
+    getPersonalRecords(user.id, now),
+    getWeeklyGoal(user.id, now),
   ]);
   return (
     <PageContainer size="wide">
