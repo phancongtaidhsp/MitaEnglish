@@ -1,6 +1,5 @@
 import type { Prisma, PrismaClient } from "@/generated/prisma/client";
 import { ACHIEVEMENTS } from "@/lib/gamification";
-import { DEFAULT_PROFILE } from "@/lib/settings-schema";
 import { CONTENT_SECTIONS, ROADMAP_CATEGORIES, ROADMAP_CATEGORY_DEFAULTS } from "@/lib/vocabulary/constants";
 import { normalizedKey } from "@/lib/vocabulary/schema";
 import type { ProvenanceMap } from "@/lib/vocabulary/sections";
@@ -22,7 +21,10 @@ function seedProvenance(): ProvenanceMap {
   return Object.fromEntries(CONTENT_SECTIONS.map((s) => [s, { source: "SEED", manual: false, updatedAt }])) as ProvenanceMap;
 }
 
-/** Reference data: roadmap categories, achievements, default profile. Safe to run repeatedly. */
+/**
+ * Reference data: roadmap categories and achievements. Safe to run repeatedly.
+ * Learner data (profiles, settings) is created per user, never by the seed.
+ */
 export async function seedReferenceData(db: PrismaClient) {
   for (const key of ROADMAP_CATEGORIES) {
     const def = ROADMAP_CATEGORY_DEFAULTS[key];
@@ -39,7 +41,6 @@ export async function seedReferenceData(db: PrismaClient) {
       update: { name: a.name, description: a.description, icon: a.icon, sortOrder: a.sortOrder },
     });
   }
-  await db.userProfile.upsert({ where: { id: 1 }, create: { id: 1, ...DEFAULT_PROFILE }, update: {} });
 }
 
 /**
@@ -66,7 +67,7 @@ export async function seedVocabulary(db: PrismaClient, entries: SeedEntryResult[
     const key = normalizedKey(doc.headword);
     const verification = review[key]?.status ?? "UNREVIEWED";
     const existing = await db.vocabulary.findUnique({
-      where: { normalizedKey: key },
+      where: { ownerScope_normalizedKey: { ownerScope: "shared", normalizedKey: key } },
       select: { id: true, contentSource: true, fieldProvenance: true, updatedAt: true, verification: true },
     });
 

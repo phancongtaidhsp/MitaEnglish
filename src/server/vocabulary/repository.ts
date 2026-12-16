@@ -137,7 +137,10 @@ export async function saveVocabularyTx(tx: Tx, input: SaveVocabularyInput): Prom
   const existing = input.id ? await tx.vocabulary.findUnique({ where: { id: input.id }, include: documentInclude }) : null;
   if (input.id && !existing) throw notFound("Vocabulary");
 
-  const clash = await tx.vocabulary.findUnique({ where: { normalizedKey: key }, select: { id: true, headword: true } });
+  const clash = await tx.vocabulary.findUnique({
+    where: { ownerScope_normalizedKey: { ownerScope: "shared", normalizedKey: key } },
+    select: { id: true, headword: true },
+  });
   if (clash && clash.id !== input.id) {
     throw conflict(`"${clash.headword}" is already in your library`, { existingId: clash.id });
   }
@@ -170,7 +173,6 @@ export async function saveVocabularyTx(tx: Tx, input: SaveVocabularyInput): Prom
     registerNote: doc.registerNote,
     ukUsNote: doc.ukUsNote,
     mnemonic: doc.mnemonic,
-    sourceContext: doc.sourceContext,
     contentStatus: status,
     keepAsDraft,
     completenessScore: report.score,
@@ -179,7 +181,6 @@ export async function saveVocabularyTx(tx: Tx, input: SaveVocabularyInput): Prom
     ...(input.aiModel !== undefined ? { aiModel: input.aiModel } : {}),
     ...(input.promptVersion !== undefined ? { promptVersion: input.promptVersion } : {}),
     ...(verification ? { verification } : {}),
-    ...(input.queue ? { queuedAt: new Date() } : {}),
   };
 
   const vocabulary = existing
@@ -205,16 +206,13 @@ export async function saveVocabularyTx(tx: Tx, input: SaveVocabularyInput): Prom
 
   await tx.vocabularyTag.deleteMany({ where: { vocabularyId: id } });
   for (const name of [...new Set(doc.tags.map((t) => t.toLowerCase()))]) {
-    const tag = await tx.tag.upsert({ where: { name }, create: { name }, update: {} });
+    const tag = await tx.tag.upsert({
+      where: { ownerScope_name: { ownerScope: "shared", name } },
+      create: { ownerScope: "shared", name },
+      update: {},
+    });
     await tx.vocabularyTag.create({ data: { vocabularyId: id, tagId: tag.id } });
   }
-
-  if (vocabulary.introducedAt) await ensureCardsForVocabulary(tx, id);
-  await tx.vocabularyProgress.upsert({
-    where: { vocabularyId: id },
-    create: { vocabularyId: id, weakReasons: [] },
-    update: {},
-  });
 
   return { id, status, report, created: !existing };
 }

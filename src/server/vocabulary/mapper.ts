@@ -88,7 +88,8 @@ export function rowToDocument(v: VocabularyWithDocument): VocabularyDocument {
     usageNotes: notes("USAGE_NOTE").map((n) => n.label),
     relatedWords: notes("RELATED_WORD").map((n) => n.label),
     tags: v.tags.map((t) => t.tag.name),
-    sourceContext: v.sourceContext,
+    // Source context is per learner (VocabularyProgress) since the multi-user migration.
+    sourceContext: null,
   });
 }
 
