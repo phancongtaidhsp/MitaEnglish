@@ -39,7 +39,7 @@ export default async function LearnPage() {
     planDailySession(user.id),
     getResumableSession(user.id),
     getSettings(user.id),
-    getRoadmap(),
+    getRoadmap(user.id),
   ]);
   const hasWork = plan.newCount > 0 || plan.reviewCount > 0;
   const resumeDaily = resumable?.type === "DAILY" ? resumable : null;

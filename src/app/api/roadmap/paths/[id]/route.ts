@@ -9,6 +9,6 @@ const schema = z.object({
   active: z.boolean().optional(),
 });
 
-export const PATCH = route<{ id: string }>(async (req, { id }) => updateLearningPath(id, await readJson(req, schema)));
+export const PATCH = route<{ id: string }>(async (req, { id }, user) => updateLearningPath(user.id, id, await readJson(req, schema)));
 
-export const DELETE = route<{ id: string }>(async (_req, { id }) => deleteLearningPath(id));
+export const DELETE = route<{ id: string }>(async (_req, { id }, user) => deleteLearningPath(user.id, id));

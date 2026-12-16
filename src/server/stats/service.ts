@@ -1,4 +1,6 @@
 import { prisma } from "@/server/db";
+import { actorById, readableVocabularyWhere, visibleVocabularyWhere } from "@/server/vocabulary/access";
+import type { Prisma } from "@/generated/prisma/client";
 import { getProfile, getSettings } from "@/server/settings/service";
 import { activeDayKeys, computeStreaks } from "@/server/progress/service";
 import { createScheduler, retrievability, State } from "@/server/srs/fsrs";
@@ -52,15 +54,29 @@ function budgetPhrase(estimated: number, dailyMinutes: number): string {
     : `about ${minutesLabel(estimated)}, more than your ${dailyMinutes}-min daily goal`;
 }
 
+/** Entries that count in a learner's numbers: not archived, and readable by them. */
+const learnerVocabulary = (actor: Awaited<ReturnType<typeof actorById>>): Prisma.VocabularyWhereInput => ({
+  AND: [{ contentStatus: { not: "ARCHIVED" } }, readableVocabularyWhere(actor)],
+});
+
 /** Deterministic "what should I do next" (no AI). */
-export async function recommendNextAction(now = new Date()): Promise<Recommendation> {
+export async function recommendNextAction(userId: string, now = new Date()): Promise<Recommendation> {
+  const actor = await actorById(userId);
   const [settings, resumable, queue, plan, weak, readyLeft] = await Promise.all([
-    getSettings(),
-    getResumableSession(),
-    getReviewQueue({ now }),
-    planDailySession({ now }),
-    prisma.vocabularyProgress.count({ where: { isWeak: true, vocabulary: { contentStatus: { not: "ARCHIVED" } } } }),
-    prisma.vocabulary.count({ where: { contentStatus: "READY", introducedAt: null, knownAt: null } }),
+    getSettings(userId),
+    getResumableSession(userId),
+    getReviewQueue(userId, { now }),
+    planDailySession(userId, { now }),
+    prisma.vocabularyProgress.count({ where: { userId, isWeak: true, vocabulary: learnerVocabulary(actor) } }),
+    prisma.vocabulary.count({
+      where: {
+        AND: [
+          visibleVocabularyWhere(actor),
+          { contentStatus: "READY" },
+          { progress: { none: { userId, OR: [{ introducedAt: { not: null } }, { knownAt: { not: null } }] } } },
+        ],
+      },
+    }),
   ]);
   const dailyMinutes = settings.dailyMinutes;
   const weakMinutes = Math.min(weak, WEAK_ROUND_WORDS) * MINUTES_PER_WEAK_WORD;
@@ -143,8 +159,8 @@ export async function recommendNextAction(now = new Date()): Promise<Recommendat
   };
 }
 
-export async function getDashboard(now = new Date()) {
-  const [settings, profile] = await Promise.all([getSettings(), getProfile()]);
+export async function getDashboard(userId: string, now = new Date()) {
+  const [settings, profile, actor] = await Promise.all([getSettings(userId), getProfile(userId), actorById(userId)]);
   const tz = settings.timezone;
   const today = dayKey(now, tz);
   const scheduler = createScheduler(settings);
@@ -168,19 +184,19 @@ export async function getDashboard(now = new Date()) {
     introducedRows,
     achievements,
   ] = await Promise.all([
-    getReviewQueue({ now }),
-    planDailySession({ now }),
-    prisma.dailyProgress.findUnique({ where: { dayKey: today } }),
-    activeDayKeys(),
-    prisma.vocabulary.count({ where: { contentStatus: { not: "ARCHIVED" } } }),
+    getReviewQueue(userId, { now }),
+    planDailySession(userId, { now }),
+    prisma.dailyProgress.findUnique({ where: { userId_dayKey: { userId, dayKey: today } } }),
+    activeDayKeys(userId),
+    prisma.vocabulary.count({ where: { AND: [{ contentStatus: { not: "ARCHIVED" } }, visibleVocabularyWhere(actor)] } }),
     prisma.vocabularyProgress.groupBy({
       by: ["learningStatus"],
       _count: true,
-      where: { vocabulary: { contentStatus: { not: "ARCHIVED" } } },
+      where: { userId, vocabulary: learnerVocabulary(actor) },
     }),
-    prisma.vocabularyProgress.count({ where: { isWeak: true, vocabulary: { contentStatus: { not: "ARCHIVED" } } } }),
+    prisma.vocabularyProgress.count({ where: { userId, isWeak: true, vocabulary: learnerVocabulary(actor) } }),
     prisma.flashcard.findMany({
-      where: { state: State.Review, suspended: false },
+      where: { userId, state: State.Review, suspended: false },
       select: {
         due: true,
         stability: true,
@@ -194,25 +210,28 @@ export async function getDashboard(now = new Date()) {
         lastReview: true,
       },
     }),
-    prisma.vocabulary.findMany({
-      where: { introducedAt: { not: null } },
+    prisma.vocabularyProgress.findMany({
+      where: { userId, introducedAt: { not: null }, vocabulary: readableVocabularyWhere(actor) },
       orderBy: { introducedAt: "desc" },
       take: 8,
       select: {
-        id: true,
-        headword: true,
-        cefr: true,
         introducedAt: true,
-        senses: { take: 1, orderBy: { order: "asc" }, select: { meaningVi: true } },
+        vocabulary: {
+          select: { id: true, headword: true, cefr: true, senses: { take: 1, orderBy: { order: "asc" }, select: { meaningVi: true } } },
+        },
       },
     }),
-    prisma.vocabulary.groupBy({ by: ["cefr"], _count: true, where: { introducedAt: { not: null }, contentStatus: { not: "ARCHIVED" } } }),
-    prisma.dailyProgress.findMany({ where: { dayKey: { gte: from90 } }, orderBy: { dayKey: "asc" } }),
-    prisma.xpEvent.aggregate({ _sum: { amount: true } }),
-    recommendNextAction(now),
-    getReviewForecast(14, now),
-    prisma.vocabulary.findMany({ where: { introducedAt: { not: null } }, select: { introducedAt: true } }),
-    prisma.userAchievement.findMany({ include: { achievement: true }, orderBy: { unlockedAt: "desc" }, take: 4 }),
+    prisma.vocabulary.groupBy({
+      by: ["cefr"],
+      _count: true,
+      where: { AND: [learnerVocabulary(actor), { progress: { some: { userId, introducedAt: { not: null } } } }] },
+    }),
+    prisma.dailyProgress.findMany({ where: { userId, dayKey: { gte: from90 } }, orderBy: { dayKey: "asc" } }),
+    prisma.xpEvent.aggregate({ where: { userId }, _sum: { amount: true } }),
+    recommendNextAction(userId, now),
+    getReviewForecast(userId, 14, now),
+    prisma.vocabularyProgress.findMany({ where: { userId, introducedAt: { not: null } }, select: { introducedAt: true } }),
+    prisma.userAchievement.findMany({ where: { userId }, include: { achievement: true }, orderBy: { unlockedAt: "desc" }, take: 4 }),
   ]);
 
   const status = Object.fromEntries(statusCounts.map((s) => [s.learningStatus, s._count])) as Record<string, number>;
@@ -291,10 +310,10 @@ export async function getDashboard(now = new Date()) {
     cefr: cefr.map((c) => ({ level: c.cefr ?? "?", count: c._count })).sort((a, b) => a.level.localeCompare(b.level)),
     forecast,
     recent: recent.map((r) => ({
-      id: r.id,
-      headword: r.headword,
-      cefr: r.cefr,
-      meaningVi: r.senses[0]?.meaningVi ?? "",
+      id: r.vocabulary.id,
+      headword: r.vocabulary.headword,
+      cefr: r.vocabulary.cefr,
+      meaningVi: r.vocabulary.senses[0]?.meaningVi ?? "",
       introducedAt: r.introducedAt!.toISOString(),
     })),
     recommendation,
@@ -321,11 +340,11 @@ export interface StatsRange {
 export const ALL_TIME_FROM = "2000-01-01";
 
 /** Earliest learning day with any persisted activity (daily progress, reviews or exercise attempts). */
-export async function firstActivityDay(): Promise<string | null> {
+export async function firstActivityDay(userId: string): Promise<string | null> {
   const [daily, log, attempt] = await Promise.all([
-    prisma.dailyProgress.findFirst({ orderBy: { dayKey: "asc" }, select: { dayKey: true } }),
-    prisma.reviewLog.findFirst({ orderBy: { dayKey: "asc" }, select: { dayKey: true } }),
-    prisma.exerciseAttempt.findFirst({ orderBy: { dayKey: "asc" }, select: { dayKey: true } }),
+    prisma.dailyProgress.findFirst({ where: { userId }, orderBy: { dayKey: "asc" }, select: { dayKey: true } }),
+    prisma.reviewLog.findFirst({ where: { userId }, orderBy: { dayKey: "asc" }, select: { dayKey: true } }),
+    prisma.exerciseAttempt.findFirst({ where: { userId }, orderBy: { dayKey: "asc" }, select: { dayKey: true } }),
   ]);
   const keys = [daily?.dayKey, log?.dayKey, attempt?.dayKey].filter((k): k is string => !!k).sort();
   return keys[0] ?? null;
@@ -359,13 +378,13 @@ const bucket = (value: number, edges: number[], labels: string[]) => {
   return labels[i === -1 ? labels.length - 1 : i]!;
 };
 
-export async function getStatistics(requested: StatsRange, now = new Date()) {
-  const settings = await getSettings();
+export async function getStatistics(userId: string, requested: StatsRange, now = new Date()) {
+  const [settings, actor] = await Promise.all([getSettings(userId), actorById(userId)]);
   const tz = settings.timezone;
   // "All time" covers the true range from the first recorded activity (no silent cap).
   let range: StatsRange = requested;
   if (requested.preset === "all" || requested.from === ALL_TIME_FROM) {
-    const first = await firstActivityDay();
+    const first = await firstActivityDay(userId);
     const from = first && first < requested.to ? first : requested.to;
     range = { ...requested, from };
   }
@@ -373,13 +392,13 @@ export async function getStatistics(requested: StatsRange, now = new Date()) {
   const start = startOfDayKey(range.from, tz);
   const end = startOfDayKey(addDaysToKey(range.to, 1), tz);
   const [daily, logs, attempts, cards, progress, introduced, usage, forecast, statusCounts, days] = await Promise.all([
-    prisma.dailyProgress.findMany({ where: { dayKey: { gte: range.from, lte: range.to } }, orderBy: { dayKey: "asc" } }),
+    prisma.dailyProgress.findMany({ where: { userId, dayKey: { gte: range.from, lte: range.to } }, orderBy: { dayKey: "asc" } }),
     prisma.reviewLog.findMany({
-      where: { reviewedAt: { gte: start, lt: end } },
+      where: { userId, reviewedAt: { gte: start, lt: end } },
       select: { kind: true, rating: true, dayKey: true, vocabularyId: true, durationMs: true },
     }),
     prisma.exerciseAttempt.findMany({
-      where: { createdAt: { gte: start, lt: end }, isCorrect: { not: null } },
+      where: { userId, createdAt: { gte: start, lt: end }, isCorrect: { not: null } },
       select: {
         exerciseType: true,
         isCorrect: true,
@@ -391,22 +410,22 @@ export async function getStatistics(requested: StatsRange, now = new Date()) {
         expectedAnswer: true,
       },
     }),
-    prisma.flashcard.findMany({ where: { suspended: false, state: { not: State.New } } }),
+    prisma.flashcard.findMany({ where: { userId, suspended: false, state: { not: State.New } } }),
     prisma.vocabularyProgress.findMany({
-      where: { vocabulary: { contentStatus: { not: "ARCHIVED" } }, OR: [{ lapses: { gt: 0 } }, { isWeak: true }] },
+      where: { userId, vocabulary: learnerVocabulary(actor), OR: [{ lapses: { gt: 0 } }, { isWeak: true }] },
       orderBy: [{ weakScore: "desc" }, { lapses: "desc" }],
       take: 10,
       include: { vocabulary: { select: { id: true, headword: true } } },
     }),
-    prisma.vocabulary.findMany({ where: { introducedAt: { not: null } }, select: { introducedAt: true } }),
-    prisma.aIUsageLog.findMany({ where: { createdAt: { gte: start, lt: end } } }),
-    getReviewForecast(30, now),
+    prisma.vocabularyProgress.findMany({ where: { userId, introducedAt: { not: null } }, select: { introducedAt: true } }),
+    prisma.aIUsageLog.findMany({ where: { userId, createdAt: { gte: start, lt: end } } }),
+    getReviewForecast(userId, 30, now),
     prisma.vocabularyProgress.groupBy({
       by: ["learningStatus"],
       _count: true,
-      where: { vocabulary: { contentStatus: { not: "ARCHIVED" } } },
+      where: { userId, vocabulary: learnerVocabulary(actor) },
     }),
-    activeDayKeys(),
+    activeDayKeys(userId),
   ]);
 
   const vocabIds = [
@@ -414,7 +433,7 @@ export async function getStatistics(requested: StatsRange, now = new Date()) {
   ];
   const vocabMeta = vocabIds.length
     ? await prisma.vocabulary.findMany({
-        where: { id: { in: vocabIds } },
+        where: { AND: [{ id: { in: vocabIds } }, readableVocabularyWhere(actor)] },
         select: { id: true, headword: true, categoryKey: true, cefr: true, topic: { select: { name: true } } },
       })
     : [];
@@ -465,7 +484,10 @@ export async function getStatistics(requested: StatsRange, now = new Date()) {
   }
   const confusionIds = [...new Set([...confusions.keys()].flatMap((k) => k.split("|")))];
   const confusionNames = confusionIds.length
-    ? await prisma.vocabulary.findMany({ where: { id: { in: confusionIds } }, select: { id: true, headword: true } })
+    ? await prisma.vocabulary.findMany({
+        where: { AND: [{ id: { in: confusionIds } }, readableVocabularyWhere(actor)] },
+        select: { id: true, headword: true },
+      })
     : [];
   const nameOf = new Map(confusionNames.map((n) => [n.id, n.headword]));
 
@@ -639,29 +661,29 @@ const dailyRowSelect = {
 } as const;
 
 /** Month grid of learning activity (learning timezone). Defaults to the current month. */
-export async function getMonthCalendar(month?: string | null, now = new Date()): Promise<MonthCalendar> {
-  const settings = await getSettings();
+export async function getMonthCalendar(userId: string, month?: string | null, now = new Date()): Promise<MonthCalendar> {
+  const settings = await getSettings(userId);
   const today = dayKey(now, settings.timezone);
-  const first = await firstActivityDay();
+  const first = await firstActivityDay(userId);
   const firstMonth = first ? first.slice(0, 7) : null;
   const todayMonth = today.slice(0, 7);
   let target = isMonthKey(month) ? month : todayMonth;
   if (target > todayMonth) target = todayMonth;
   if (firstMonth && target < firstMonth) target = firstMonth;
   const rows = await prisma.dailyProgress.findMany({
-    where: { dayKey: { gte: `${target}-01`, lte: `${target}-31` } },
+    where: { userId, dayKey: { gte: `${target}-01`, lte: `${target}-31` } },
     select: dailyRowSelect,
   });
   return buildMonthCalendar(target, rows, today, firstMonth);
 }
 
 /** All-time personal records from persisted daily progress, streaks and XP. */
-export async function getPersonalRecords(now = new Date()) {
-  const settings = await getSettings();
+export async function getPersonalRecords(userId: string, now = new Date()) {
+  const settings = await getSettings(userId);
   const [rows, days, xp] = await Promise.all([
-    prisma.dailyProgress.findMany({ select: dailyRowSelect }),
-    activeDayKeys(),
-    prisma.xpEvent.aggregate({ _sum: { amount: true } }),
+    prisma.dailyProgress.findMany({ where: { userId }, select: dailyRowSelect }),
+    activeDayKeys(userId),
+    prisma.xpEvent.aggregate({ where: { userId }, _sum: { amount: true } }),
   ]);
   const streak = computeStreaks(days, dayKey(now, settings.timezone));
   return {
@@ -675,8 +697,8 @@ export async function getPersonalRecords(now = new Date()) {
 export type PersonalRecordsData = Awaited<ReturnType<typeof getPersonalRecords>>;
 
 /** Weekly goal for the current learning week, or null when gamification is off. */
-export async function getWeeklyGoal(now = new Date()) {
-  const settings = await getSettings();
+export async function getWeeklyGoal(userId: string, now = new Date()) {
+  const settings = await getSettings(userId);
   if (!settings.gamification) return null;
-  return weeklyGoalProgress(await activeDayKeys(), dayKey(now, settings.timezone), settings.weeklyGoalDays);
+  return weeklyGoalProgress(await activeDayKeys(userId), dayKey(now, settings.timezone), settings.weeklyGoalDays);
 }

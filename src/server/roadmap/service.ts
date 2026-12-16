@@ -1,5 +1,8 @@
 import { prisma, withWriteLock } from "@/server/db";
-import { AppError } from "@/server/errors";
+import type { Prisma } from "@/generated/prisma/client";
+import type { Actor } from "@/server/auth/types";
+import { AppError, notFound } from "@/server/errors";
+import { actorById, visibleVocabularyWhere } from "@/server/vocabulary/access";
 import { loadDistractorPool, loadTargets } from "@/server/practice/content";
 import { markAsKnown } from "@/server/srs/review-service";
 import { generateExercise } from "@/lib/practice/generators";
@@ -18,30 +21,60 @@ const emptyCounts = (): Counts => ({ total: 0, learned: 0, ready: 0 });
 /** Placeholder name for entries without a subtopic; sorted last. */
 export const NO_SUBTOPIC = "Other";
 
+/** Roadmap categories with the user's own enabled/priority/target overrides applied over the global defaults. */
+export async function loadUserCategories(userId: string) {
+  const [categories, prefs] = await Promise.all([
+    prisma.roadmapCategory.findMany({ orderBy: { sortOrder: "asc" } }),
+    prisma.userCategoryPref.findMany({ where: { userId } }),
+  ]);
+  const pref = new Map(prefs.map((p) => [p.categoryKey, p]));
+  return categories.map((c) => {
+    const p = pref.get(c.key);
+    return {
+      key: c.key,
+      name: c.name,
+      description: c.description,
+      enabled: p?.enabled ?? c.enabled,
+      priority: p?.priority ?? c.priority,
+      target: p?.target ?? c.target,
+    };
+  });
+}
+
+/** Non-archived entries visible to `actor`: the population every roadmap and path count is taken over. */
+export const roadmapVocabularyWhere = (actor: Actor): Prisma.VocabularyWhereInput => ({
+  AND: [{ contentStatus: { not: "ARCHIVED" } }, visibleVocabularyWhere(actor)],
+});
+
 /**
  * Roadmap progress per category → topic → subtopic. "Learned" = introduced or
  * marked known; "ready" = READY and not yet learned. The recommended next topic
  * prefers the learner's active custom path when it still has words to learn.
  */
-export async function getRoadmap() {
-  const [categories, vocab, settings] = await Promise.all([
-    prisma.roadmapCategory.findMany({ orderBy: { sortOrder: "asc" } }),
+export async function getRoadmap(userId: string) {
+  const actor = await actorById(userId);
+  const [categories, rows, settings] = await Promise.all([
+    loadUserCategories(userId),
     prisma.vocabulary.findMany({
-      where: { contentStatus: { not: "ARCHIVED" } },
+      where: roadmapVocabularyWhere(actor),
       select: {
         id: true,
         categoryKey: true,
         cefr: true,
         subtopic: true,
         contentStatus: true,
-        introducedAt: true,
-        knownAt: true,
         topic: { select: { name: true } },
-        progress: { select: { learningStatus: true } },
+        progress: { where: { userId }, select: { learningStatus: true, introducedAt: true, knownAt: true } },
       },
     }),
-    getSettings(),
+    getSettings(userId),
   ]);
+  const vocab = rows.map(({ progress, ...v }) => ({
+    ...v,
+    introducedAt: progress[0]?.introducedAt ?? null,
+    knownAt: progress[0]?.knownAt ?? null,
+    progress: progress[0] ?? null,
+  }));
   const result = categories.map((c) => {
     const items = vocab.filter((v) => v.categoryKey === c.key);
     const learned = items.filter((v) => v.introducedAt || v.knownAt);
@@ -155,10 +188,20 @@ export async function getRoadmap() {
 
 export type RoadmapData = Awaited<ReturnType<typeof getRoadmap>>;
 
-export async function updateRoadmapCategory(key: string, data: { priority?: number; enabled?: boolean; target?: number }) {
+/** Sets the user's own override for a category; the global catalog row is never touched. */
+export async function updateRoadmapCategory(userId: string, key: string, data: { priority?: number; enabled?: boolean; target?: number }) {
   if (data.priority !== undefined && (data.priority < 1 || data.priority > 5)) throw new AppError("BAD_REQUEST", "Priority must be 1–5");
   if (data.target !== undefined && (data.target < 1 || data.target > 10000)) throw new AppError("BAD_REQUEST", "Target must be 1–10000");
-  return withWriteLock(() => prisma.roadmapCategory.update({ where: { key }, data }));
+  return withWriteLock(async () => {
+    if (!(await prisma.roadmapCategory.findUnique({ where: { key }, select: { key: true } }))) throw notFound("Category");
+    await prisma.userCategoryPref.upsert({
+      where: { userId_categoryKey: { userId, categoryKey: key } },
+      create: { userId, categoryKey: key, ...data },
+      update: data,
+    });
+    const [category] = (await loadUserCategories(userId)).filter((c) => c.key === key);
+    return category!;
+  });
 }
 
 // ───────────────────────── Placement assessment ─────────────────────────
@@ -168,9 +211,15 @@ export async function updateRoadmapCategory(key: string, data: { priority?: numb
  * For each, the learner says whether they know it; "know" answers are verified
  * with a multiple-choice meaning question before the word is marked as known.
  */
-export async function getPlacementSample(size = 24) {
+export async function getPlacementSample(actor: Actor, size = 24) {
   const candidates = await prisma.vocabulary.findMany({
-    where: { contentStatus: "READY", introducedAt: null, knownAt: null },
+    where: {
+      AND: [
+        visibleVocabularyWhere(actor),
+        { contentStatus: "READY" },
+        { progress: { none: { userId: actor.id, OR: [{ introducedAt: { not: null } }, { knownAt: { not: null } }] } } },
+      ],
+    },
     select: { id: true, cefr: true },
   });
   const byLevel = new Map<string, string[]>();
@@ -185,7 +234,7 @@ export async function getPlacementSample(size = 24) {
     }
     round++;
   }
-  const [targets, pool] = await Promise.all([loadTargets(picked), loadDistractorPool()]);
+  const [targets, pool] = await Promise.all([loadTargets(actor, picked), loadDistractorPool(actor)]);
   return targets
     .map((t) => {
       const ex = generateExercise("MCQ_MEANING", t, { pool, seed: `placement:${t.id}` });
@@ -203,14 +252,17 @@ export async function getPlacementSample(size = 24) {
     .filter((x): x is NonNullable<typeof x> => x !== null);
 }
 
-export async function applyPlacementResults(results: { vocabularyId: string; known: boolean; verified: boolean }[]) {
+export async function applyPlacementResults(actor: Actor, results: { vocabularyId: string; known: boolean; verified: boolean }[]) {
   const confirmed = results.filter((r) => r.known && r.verified);
-  for (const r of confirmed) await markAsKnown(r.vocabularyId);
   const byLevel = new Map<string, { known: number; total: number }>();
+  // Entries the actor cannot see are rejected up front, before anything is marked as known.
   const vocab = await prisma.vocabulary.findMany({
-    where: { id: { in: results.map((r) => r.vocabularyId) } },
+    where: { AND: [{ id: { in: results.map((r) => r.vocabularyId) } }, visibleVocabularyWhere(actor)] },
     select: { id: true, cefr: true },
   });
+  const visibleIds = new Set(vocab.map((v) => v.id));
+  if (results.some((r) => !visibleIds.has(r.vocabularyId))) throw notFound("Vocabulary");
+  for (const r of confirmed) await markAsKnown(actor.id, r.vocabularyId);
   for (const r of results) {
     const lvl = vocab.find((v) => v.id === r.vocabularyId)?.cefr ?? "?";
     const e = byLevel.get(lvl) ?? { known: 0, total: 0 };
