@@ -70,12 +70,12 @@ Vì giai đoạn 1 chưa có giới hạn đăng nhập sai và chưa có HTTPS,
 | Hướng                                   | Ưu                                                                                      | Nhược                                                                                                                  | Kết quả                    |
 | --------------------------------------- | --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | -------------------------- |
 | A. Better Auth 1.7                      | Có sẵn mật khẩu, Google, gộp tài khoản, phiên DB, admin, rate limit; hợp Next 16/Prisma 7 | Thêm thư viện còn mới, bảng riêng phải ghép vào schema                                                                  | Người thiết kế đề xuất     |
-| **B. Tự viết (Arctic + `node:crypto`)** | Toàn quyền kiểm soát, ít phụ thuộc, hiểu rõ từng dòng                                   | Tự chịu mọi chi tiết bảo mật: CSRF, xoay vòng phiên, quy tắc gộp tài khoản, chống dò                                    | **Chủ sản phẩm chọn**      |
+| **B. Tự viết (`fetch` + `node:crypto`)** | Toàn quyền kiểm soát, ít phụ thuộc, hiểu rõ từng dòng                                   | Tự chịu mọi chi tiết bảo mật: CSRF, xoay vòng phiên, quy tắc gộp tài khoản, chống dò                                    | **Chủ sản phẩm chọn**      |
 | C. Auth.js v5                           | Phổ biến                                                                                 | Vẫn beta; không khuyến khích mật khẩu và buộc phiên JWT khi dùng mật khẩu; mặc định chặn gộp email trùng               | Loại                       |
 
 Hệ quả của hướng B: phần bảo mật phải nằm gọn trong một module nhỏ (`src/server/auth/**`), có test đơn vị cho từng
-quy tắc ở mục 7, và chỉ dùng thư viện cho hai việc khó tự làm đúng: giao thức OAuth với Google (**Arctic**, bản 3.x
-ổn định) và băm mật khẩu (**`node:crypto` scrypt**, không thêm phụ thuộc).
+quy tắc ở mục 7, và không thêm thư viện: giao thức OAuth với Google viết tay bằng `fetch` (ban đầu định dùng Arctic, nhưng
+npm đánh dấu gói này "không còn được hỗ trợ" nên bỏ, 2026-12-16), băm mật khẩu bằng **`node:crypto` scrypt**.
 
 ## 7. Thiết kế
 
@@ -219,7 +219,7 @@ Mọi quan hệ tới `User` dùng `onDelete: Cascade`.
   (hoặc trùng host của yêu cầu khi `APP_URL` trống trong môi trường dev). Kiểm trong `route()` để không route nào
   lọt. Cộng thêm `SameSite=Lax`.
 
-**Google (OAuth 2.0 + OpenID Connect, dùng Arctic)**
+**Google (OAuth 2.0 + OpenID Connect, viết tay bằng `fetch`)**
 
 - `GET /api/auth/google` tạo `state` và PKCE `codeVerifier`, lưu vào cookie ngắn hạn (10 phút, HttpOnly), cùng
   `next`, rồi chuyển hướng sang Google với scope `openid email profile`.

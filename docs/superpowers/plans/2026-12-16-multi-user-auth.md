@@ -6,7 +6,7 @@
 
 **Architecture:** A small self-contained auth module (`src/server/auth/**`) issues database-backed sessions in an httpOnly cookie. `route()` resolves the user for every API call and enforces same-origin writes. Every service that touches learner data takes the user explicitly as its first argument and filters by it. Vocabulary is either shared (admin-curated, `ownerScope = "shared"`) or private (`ownerScope = <userId>`). Per-learner fields move to `VocabularyProgress`. Existing data is migrated to a pre-created "legacy owner" admin account, which the operator claims with a one-time setup code printed on the server console.
 
-**Tech Stack:** Next.js 16.5 (App Router, `src/proxy.ts`, `src/instrumentation.ts`), Prisma 7.10 + SQLite (better-sqlite3 adapter), Zod, `node:crypto` (scrypt, randomBytes, SHA-256), Arctic 3.7.0 (Google OAuth/OIDC, the only new dependency), Vitest, Playwright.
+**Tech Stack:** Next.js 16.5 (App Router, `src/proxy.ts`, `src/instrumentation.ts`), Prisma 7.10 + SQLite (better-sqlite3 adapter), Zod, `node:crypto` (scrypt, randomBytes, SHA-256), hand-written Google OAuth 2.0 + OIDC over `fetch` (no new dependency; Arctic was dropped because npm marks it unsupported), Vitest, Playwright.
 
 **Spec:** `docs/superpowers/specs/2026-12-16-multi-user-auth-design.md` (Vietnamese). Read it before starting any task; section numbers below refer to it.
 
@@ -67,7 +67,7 @@ src/server/auth/
   redirect.ts        safeNextPath
   accounts.ts        normalizeEmail, registerWithPassword, loginWithPassword, signInWithGoogle, changePassword
   setup-code.ts      LEGACY_OWNER_ID/EMAIL, ensureSetupCode, verifySetupCode, isLegacyOwnerUnclaimed
-  google.ts          googleConfigured, createGoogleAuthorization, exchangeGoogleCode (Arctic)
+  google.ts          googleConfigured, createGoogleAuthorization, exchangeGoogleCode (fetch, PKCE S256)
   admin.ts           listUsers, updateUser, adminResetPassword
   defaults.ts        ensureUserDefaults (profile + settings rows for a new user)
 src/server/vocabulary/access.ts   visibleVocabularyWhere, canEditContent, assertContentEditable, assertSharedRemovable
@@ -112,7 +112,7 @@ Callers (route handlers, pages, other services) pass the user along. No global, 
 
 **Files:**
 - Create: `src/server/auth/types.ts`, `password.ts`, `origin.ts`, `redirect.ts`
-- Modify: `package.json` (add `"arctic": "3.7.0"`), `.env.example`
+- Modify: `.env.example`
 - Test: `tests/unit/auth-primitives.test.ts`
 
 **Interfaces:**
@@ -156,7 +156,7 @@ it.each([["/learn", "/learn"], ["/library?q=a", "/library?q=a"], ["//evil.com", 
 
 - [ ] **Step 2: Run them and confirm they fail.** Run `pnpm vitest run --project unit tests/unit/auth-primitives.test.ts`. Expected: FAIL (module not found).
 - [ ] **Step 3: Implement the four modules.** `verifyPassword` uses `crypto.timingSafeEqual`. `isSameOriginWrite` returns true for GET, HEAD and OPTIONS. Otherwise it requires an exact `Origin` match: the origin of `appUrl` if set, else `requestUrl.origin`. `safeNextPath` accepts only values that start with a single `/`, are not followed by `/` or `\`, and are not `/login` or `/register`.
-- [ ] **Step 4: Add the dependency and env vars.** Run `pnpm add arctic@3.7.0`. Add the four env vars to `.env.example` with comments.
+- [ ] **Step 4: Add the env vars.** Add the four env vars to `.env.example` with comments.
 - [ ] **Step 5: Run the tests again.** Expected: PASS.
 - [ ] **Step 6: Commit.**
 
@@ -313,7 +313,8 @@ it("changing password invalidates other sessions but not the current one", async
   - `verifySetupCode(code: string, email: string): Promise<boolean>`, which enforces `ADMIN_EMAIL` when it is set;
   - `googleConfigured(): boolean`;
   - `createGoogleAuthorization(): { url: URL; state: string; codeVerifier: string }`;
-  - `exchangeGoogleCode(code: string, codeVerifier: string): Promise<GoogleIdentity>`, implemented with Arctic `Google`, `validateAuthorizationCode` and `decodeIdToken`.
+  - `exchangeGoogleCode(code: string, codeVerifier: string): Promise<GoogleIdentity>`, hand-written: POST `https://oauth2.googleapis.com/token` (form body: `code`, `client_id`, `client_secret`, `redirect_uri`, `grant_type=authorization_code`, `code_verifier`), then decode the returned `id_token` payload (base64url JSON) and require `iss` ∈ {`https://accounts.google.com`, `accounts.google.com`}, `aud === GOOGLE_CLIENT_ID`, `exp` in the future. No signature check is needed because the token comes straight from Google's token endpoint over TLS (Google's documented guidance);
+  - `createGoogleAuthorization()` builds `https://accounts.google.com/o/oauth2/v2/auth` with `response_type=code`, `client_id`, `redirect_uri`, `scope=openid email profile`, `state`, `code_challenge` (S256 of the verifier) and `code_challenge_method=S256`; state and verifier are 32 random bytes base64url.
 - `src/instrumentation.ts` `register()` calls `ensureSetupCode()` when `NEXT_RUNTIME === "nodejs"`. When it returns a code, it prints a framed console message: "VocabFlow setup code (admin claim): XXXX-XXXX". The message goes through `console.log`, not the logger.
 - A successful claim deletes `auth.setupCodeHash`. Running `pnpm admin:promote <email>` sets `role = ADMIN`, `claimedAt = now`, `disabledAt = null`, and prints the result.
 
