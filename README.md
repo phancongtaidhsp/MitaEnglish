@@ -124,6 +124,23 @@ removed and its sessions are signed out, so whoever registered someone else's em
 `APP_URL` is also the origin that writes must come from (CSRF check), and when it starts with `https://` the
 session cookie is marked `Secure`. Leave it empty locally without Google: the request's own origin is used.
 
+## Accounts: sign-in limits, deletion and privacy
+
+- **Sign-in limits.** 5 failed sign-ins for one email from one network address within 15 minutes block that
+  email from that address ("Too many attempts. Try again in N minutes.") until the window passes; the owner can
+  still sign in from their own address. Looser backstops: 50 failures per email from any addresses, and 20
+  failures per address across emails. Sign-ups are limited to 10 per address per hour and wrong setup codes to 5
+  per 15 minutes. Blocks lift on their own; someone flooding an email from many addresses can keep password
+  sign-in for it blocked while the flood lasts (Google sign-in is not affected).
+- **Client address.** Behind a reverse proxy or load balancer, set `TRUST_PROXY_HOPS` (e.g. `1`) so the address the
+  proxy saw is used. Without a trusted proxy the address comes from a header the client can set, so the per-address
+  limits can be dodged or aimed at another address; the per-email backstop still applies.
+- **Deleting an account** (Account → Delete account) is immediate and permanent. It needs the password, or the
+  email for a Google-only account. Administrators can also delete other users in Admin. The last active
+  administrator cannot delete themselves.
+- **Privacy page** at `/privacy`. Before letting other people use the app, fill in the operator name and contact
+  email at the top of `src/app/privacy/page.tsx` (they are marked "to be filled in").
+
 ## Docker
 
 ```bash

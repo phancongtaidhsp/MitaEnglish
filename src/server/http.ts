@@ -77,7 +77,9 @@ function wrap<P extends Params, U extends AuthUser | null>(access: Access, fn: (
           ...errorFields(error),
         });
       }
-      return NextResponse.json(body, { status });
+      const retryAfter = (body.error.details as { retryAfterSeconds?: unknown } | undefined)?.retryAfterSeconds;
+      const headers = status === 429 && typeof retryAfter === "number" ? { "retry-after": String(retryAfter) } : undefined;
+      return NextResponse.json(body, { status, headers });
     }
   };
 }

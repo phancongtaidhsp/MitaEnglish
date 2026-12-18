@@ -13,7 +13,18 @@ export const FORGOT_PASSWORD_HINT = "Sign in with Google or ask an administrator
 const GOOGLE_FAILED = "Google sign-in failed. Please try again.";
 
 /** Email + password sign-in, plus Google when it is configured on the server. */
-export function LoginForm({ googleEnabled, next, error }: { googleEnabled: boolean; next: string; error: "google" | null }) {
+export function LoginForm({
+  googleEnabled,
+  next,
+  error,
+  accountDeleted = false,
+}: {
+  googleEnabled: boolean;
+  next: string;
+  error: "google" | null;
+  /** Shown after `/login?deleted=1`: the account was just deleted. */
+  accountDeleted?: boolean;
+}) {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
@@ -39,6 +50,11 @@ export function LoginForm({ googleEnabled, next, error }: { googleEnabled: boole
         <h1 className="text-xl font-semibold tracking-tight">Sign in</h1>
         <p className="text-muted-foreground mt-1 text-[14px]">Welcome back. Continue where you left off.</p>
       </div>
+      {accountDeleted && !message && (
+        <p role="status" className="bg-success/10 rounded-lg px-3 py-2 text-[13px]">
+          Your account and all its data were deleted.
+        </p>
+      )}
       {message && (
         <p role="alert" className="bg-destructive/10 text-destructive rounded-lg px-3 py-2 text-[13px]">
           {message}

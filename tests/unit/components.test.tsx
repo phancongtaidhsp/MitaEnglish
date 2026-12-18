@@ -61,6 +61,11 @@ describe("login form", () => {
     expect(screen.getByRole("link", { name: /create an account/i })).toHaveAttribute("href", "/register?next=%2Fstats");
   });
 
+  it("confirms a deleted account after /login?deleted=1", () => {
+    render(<LoginForm googleEnabled={false} next="/" error={null} accountDeleted />);
+    expect(screen.getByRole("status")).toHaveTextContent("Your account and all its data were deleted.");
+  });
+
   it("shows a failed Google sign-in", () => {
     render(<LoginForm googleEnabled next="/" error="google" />);
     expect(screen.getByText("Google sign-in failed. Please try again.")).toBeInTheDocument();

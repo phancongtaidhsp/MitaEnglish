@@ -1,15 +1,57 @@
 # VocabFlow — Progress
 
-_Last updated: 2026-12-16 (multi-user phase 1)_
+_Last updated: 2026-12-18 (phase 2a built on branch `phase-2a`)_
 
 ## Current phase
 
-**Multi-user accounts, phase 1 of 3: done** on branch `multi-user-auth` (design:
-`docs/superpowers/specs/2026-12-16-multi-user-auth-design.md`, plan: `docs/superpowers/plans/2026-12-16-multi-user-auth.md`).
-Phase 2 (ready for strangers) and phase 3 (AWS) are next; see "Next actions".
+**Multi-user accounts, phase 1 of 3: done and rolled out.** Merged into `main` and pushed (`fafac54`); the real
+`data/vocabflow.db` was upgraded on 2026-12-18 (backup `data/backups/pre-migrate-20261218-080750.db`) and the
+admin account has been claimed. Design: `docs/superpowers/specs/2026-12-16-multi-user-auth-design.md`, plan:
+`docs/superpowers/plans/2026-12-16-multi-user-auth.md`.
+
+**Phase 2a: built** on branch `phase-2a` (not merged yet): sign-in throttling, immediate account deletion, privacy
+page — see "Phase 2a" below. **Next:** phase 2b (email verification, password reset by email; needs an email
+provider), then phase 3 (AWS).
+
+**State on 2026-12-18:** typecheck, lint, 172 unit and 577 integration tests green on `main`; seed valid
+(106 READY entries, all `AI_REVIEWED`, none `HUMAN_VERIFIED`). No `OPENAI_API_KEY`, Google OAuth client or
+`APP_URL` configured yet, so live AI and real Google sign-in remain unverified.
 
 The single-user app before it was complete and **re-audited against the original specification** (every bullet
 of §4–§27, checked in code). Those results are in `docs/VERIFICATION_REPORT.md` and the re-audit section below.
+
+## Phase 2a (2026-12-18)
+
+**Built** (design decisions #35–#37 in `docs/DECISIONS.md`)
+
+- Sign-in throttling (`src/server/auth/throttle.ts`, table `AuthAttempt`): 5 failures per (email, IP) pair in
+  15 minutes, with backstops of 50 per email and 20 per IP → 429 `TOO_MANY_ATTEMPTS` with `Retry-After` until the
+  window passes; 10 sign-ups per IP per hour; 5 wrong setup codes per IP per 15 minutes (also via Google); a wrong
+  current password on password change or account deletion counts as a failed sign-in. Check and count happen in
+  one write-locked step (no parallel burst). Only SHA-256 hashes are stored, for 24 hours. Client IP: the entry
+  `TRUST_PROXY_HOPS` from the right of `X-Forwarded-For` (default: the last one).
+- Immediate account deletion: `DELETE /api/account` (password, or email for Google-only accounts) and
+  `DELETE /api/admin/users/:id`; Account page "Delete account" (offers "Download my data first"), Admin users
+  table "Delete" (type the email). The last active admin cannot delete themselves; admins delete themselves only
+  from the Account page. Deleting cascades to all the user's data and private entries; `AIUsageLog.userId` is now
+  `SetNull` (migration `20261218094146_phase2a_auth_attempts`) so system-wide spend is kept; private tags and the
+  user's safety backups are removed. `/login?deleted=1` confirms the deletion.
+- Account deletions are logged with ids only (`account.deleted`: user id, acting user id).
+- Public `/privacy` page (linked from sign-in pages and the user menu) describing what the app stores, cookies,
+  AI data flow, who can see data, export and deletion. **Operator name and contact are marked blanks** in
+  `src/app/privacy/page.tsx`.
+
+**Review fixes (same day):** client address behind a proxy (was off by one), atomic check-and-count, (email, IP)
+pair limit instead of a 5-per-email lock that a stranger could abuse, privacy wording (hash type, retention,
+session extension, tutor history, upgrade copies of the database are not touched by deletion).
+
+**Open (deferred):** a "replace" restore can remove or add the user's own `AIUsageLog` rows (pre-existing, lets a
+user with AI access skew system spend); `AuthAttempt` has no row cap within its 24 hours when addresses are
+spoofed; full-database upgrade backups in `data/backups/` are never pruned and keep deleted users' data.
+
+**Verified:** typecheck, lint, 184 unit and 596 integration tests (incl. new `auth-throttle`,
+`account-deletion`, isolation manifest entries for the new routes). Not yet: `pnpm build`/e2e in this checkout
+(the running server uses this folder's build) and the migration on the real database.
 
 ## Multi-user phase 1 (2026-12-16)
 
@@ -47,8 +89,10 @@ of §4–§27, checked in code). Those results are in `docs/VERIFICATION_REPORT.
   sessions, XP and daily progress owned by `legacy-owner`, a wrong setup code rejected (422), the printed code
   claimed the account, and the dashboard showed 106 words, the 1-day streak and today's study time; a second user
   started from zero. The copy was deleted afterwards.
-- **Not yet done:** upgrading the real `data/vocabflow.db` (waits for the owner's go-ahead; `pnpm db:setup`
-  makes a backup first, see "Next actions"). Google sign-in was tested with a mocked code exchange (unit + integration), never against Google itself.
+- Real database upgraded on 2026-12-18 with `pnpm db:setup` (backup first; 106 shared words, the owner's sessions,
+  XP, daily progress and profile on `legacy-owner`, 7 triggers, `foreign_key_check` and `integrity_check` clean),
+  then claimed as admin with the printed setup code.
+- Google sign-in was tested with a mocked code exchange (unit + integration), never against Google itself.
 
 **Final branch review fixes (2026-12-16)**
 
@@ -62,8 +106,6 @@ of §4–§27, checked in code). Those results are in `docs/VERIFICATION_REPORT.
 
 **Open follow-ups (deferred from phase 1 reviews)**
 
-- `AIUsageLog` rows are deleted with their user (cascade): deleting a user lowers the recorded system-wide spend.
-  Keep the logs (set null or anonymise) before user deletion exists (phase 2).
 - The "last admin" guard runs inside the process-wide write lock but outside a `$transaction`; make it
   transactional (or a DB constraint) before running more than one app instance (phase 3).
 - An admin's delete of shared entries writes a safety backup of the admin's own data only, which does not include
@@ -158,7 +200,8 @@ The earlier "all done" claim was partly wrong. The test suite was green, but the
 
 ## Blockers
 
-None. The real-database upgrade waits for the owner's explicit go-ahead.
+None in code. Phase 2b needs an email provider choice (Amazon SES or SMTP); real Google sign-in needs an OAuth
+client; live AI needs a key and the owner's go-ahead for a paid call; phase 3 needs an AWS account and a domain.
 
 ## Known issues / limitations
 
@@ -177,19 +220,17 @@ Things that are SQLite- or single-instance-specific and must change when moving 
   a `$transaction` with a conditional update (or a DB constraint) before running more than one instance.
 - `APP_URL` is required behind a TLS-terminating proxy (load balancer): without it the same-origin check sees the
   internal origin and every write is refused with 403.
-- `AIUsageLog` cascades with its user: switch to `onDelete: SetNull` (or anonymise) before account deletion lands.
+- Behind a load balancer set `TRUST_PROXY_HOPS` (e.g. 1) so the per-IP sign-in limits see the real client.
 - `ImportJobItem.status` is a string on SQLite; if it becomes an enum on PostgreSQL, include `EXISTS_SHARED`.
 - The write lock (`src/server/write-lock.ts`) is per process; PostgreSQL transactions/row locks must take over.
 
 ## Next actions
 
-1. With the owner's go-ahead, upgrade `data/vocabflow.db`: stop the server; run `pnpm db:setup` (regenerates the
-   Prisma client, backs the database up to `data/backups/pre-migrate-<time>.db`, migrates, seeds); start the
-   server; claim the admin on `/register` with the printed setup code **using the email you intend to keep**
-   (the code only works for an email without an account); then open Admin → AI provider & budget once to confirm
-   the carried-over settings.
-2. **Phase 2 — ready for strangers:** email verification, password reset by email, sign-in rate limiting and
-   lockout, self-service account deletion (with the `AIUsageLog` follow-up above), privacy page.
+1. Owner: open Admin → AI provider & budget once to confirm the settings carried over from the single-user app
+   (the database upgrade and admin claim are done).
+2. **Phase 2 — ready for strangers.** 2a is built on branch `phase-2a` (merge, then `pnpm db:setup` with the
+   server stopped, `pnpm build`, restart; fill in the privacy page blanks). 2b: email verification and password
+   reset by email (needs an email provider).
 3. **Phase 3 — AWS:** PostgreSQL (migrate SQLite data with a dedicated script), Amazon SES, HTTPS and a domain
    (`APP_URL=https://…`, Secure cookies, Google redirect URI), multi-instance safety (last-admin guard, write lock).
    Only after phases 2–3 may the app be exposed to the Internet.

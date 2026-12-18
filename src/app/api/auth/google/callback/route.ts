@@ -12,6 +12,7 @@ import {
 import { exchangeGoogleCode, googleConfigured } from "@/server/auth/google";
 import { appOrigin } from "@/server/auth/origin";
 import { safeNextPath } from "@/server/auth/redirect";
+import { clientIp, recordAttempts } from "@/server/auth/throttle";
 import { AppError, notFound } from "@/server/errors";
 import { publicRoute } from "@/server/http";
 import { logger } from "@/server/logger";
@@ -51,6 +52,9 @@ export const GET = publicRoute(async (req) => {
     await startUserSession(res, req, userId);
     return res;
   } catch (error) {
+    if (error instanceof AppError && error.code === "INVALID_SETUP_CODE") {
+      await recordAttempts([{ kind: "SETUP_CODE_IP", value: clientIp(req.headers) }]);
+    }
     // Name and code only: messages could carry provider details.
     logger.warn("auth.google.failed", {
       errorName: error instanceof Error ? error.name : typeof error,

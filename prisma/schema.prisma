@@ -831,9 +831,10 @@ model AIResponseCache {
 
 model AIUsageLog {
   id           String   @id @default(cuid())
-  /// Who caused the cost. Budgets are still computed over the whole system.
-  userId       String
-  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// Who caused the cost; null once that user deleted their account (the row is kept so
+  /// system-wide budgets still count it).
+  userId       String?
+  user         User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
   task         String
   provider     String
   model        String
@@ -888,4 +889,17 @@ model ImportJobItem {
 
   @@unique([jobId, order])
   @@index([jobId, status])
+}
+
+/// Failed or rate-limited authentication attempts (sign-in, sign-up, setup code), used for throttling.
+/// `key` is a SHA-256 of the normalized email, the client IP, or both: no raw emails or addresses are kept.
+model AuthAttempt {
+  id        String   @id @default(cuid())
+  /// LOGIN_PAIR | LOGIN_EMAIL | LOGIN_IP | REGISTER_IP | SETUP_CODE_IP
+  kind      String
+  key       String
+  createdAt DateTime @default(now())
+
+  @@index([kind, key, createdAt])
+  @@index([createdAt])
 }

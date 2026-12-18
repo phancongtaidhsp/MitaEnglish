@@ -1,3 +1,4 @@
+import { assertNotThrottled, clientIp } from "@/server/auth/throttle";
 import { NextResponse, type NextRequest } from "next/server";
 import { z } from "zod";
 import { setOAuthCookies } from "@/server/auth/cookies";
@@ -29,7 +30,9 @@ const postSchema = z.object({ next: z.string().max(2048).optional(), setupCode: 
  */
 export const POST = publicRoute(async (req) => {
   const body = await readJson(req, postSchema);
-  const { url, cookies } = startAuthorization(req, body.next, body.setupCode?.trim() || undefined);
+  const setupCode = body.setupCode?.trim() || undefined;
+  if (setupCode) await assertNotThrottled([{ kind: "SETUP_CODE_IP", value: clientIp(req.headers) }]);
+  const { url, cookies } = startAuthorization(req, body.next, setupCode);
   const res = NextResponse.json({ url: url.toString() });
   setOAuthCookies(res, cookies);
   return res;

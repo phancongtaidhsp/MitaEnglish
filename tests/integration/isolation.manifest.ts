@@ -211,6 +211,7 @@ export const MANIFEST: IsolationCase[] = [
     params: () => ({ id: "legacy-owner" }),
     body: () => ({ aiAccess: true }),
   },
+  { route: "/api/admin/users/[id]", method: "DELETE", kind: "admin", params: () => ({ id: "legacy-owner" }) },
   { route: "/api/admin/users/[id]/password", method: "POST", kind: "admin", params: () => ({ id: "legacy-owner" }), body: () => ({}) },
   { route: "/api/ai/cache", method: "DELETE", kind: "admin" },
 
@@ -223,6 +224,8 @@ export const MANIFEST: IsolationCase[] = [
     body: () => ({ current: "wrong-password-x", next: "another-password-1" }),
   },
   { route: "/api/auth/sessions", method: "GET", kind: "own-list" },
+  // A wrong password: B's own account is never deleted by the suite, and A's data must not change.
+  { route: "/api/account", method: "DELETE", kind: "own-list", body: () => ({ password: "wrong-password-x" }) },
   { route: "/api/auth/sessions/[id]", method: "DELETE", kind: "by-id", params: (fx) => ({ id: fx.authSessionHandle }) },
 
   // ── AI ──

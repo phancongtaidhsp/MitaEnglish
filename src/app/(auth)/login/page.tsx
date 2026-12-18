@@ -7,10 +7,17 @@ import { safeNextPath } from "@/server/auth/redirect";
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Sign in" };
 
-export default async function LoginPage({ searchParams }: { searchParams: Promise<{ next?: string; error?: string }> }) {
+export default async function LoginPage({ searchParams }: { searchParams: Promise<{ next?: string; error?: string; deleted?: string }> }) {
   const sp = await searchParams;
   const next = safeNextPath(typeof sp.next === "string" ? sp.next : null);
   // A validated session, never mere cookie presence: a stale cookie must show the form, not loop.
   if (await getCurrentUser()) redirect(next);
-  return <LoginForm googleEnabled={googleConfigured()} next={next} error={sp.error === "google" ? "google" : null} />;
+  return (
+    <LoginForm
+      googleEnabled={googleConfigured()}
+      next={next}
+      error={sp.error === "google" ? "google" : null}
+      accountDeleted={sp.deleted === "1"}
+    />
+  );
 }

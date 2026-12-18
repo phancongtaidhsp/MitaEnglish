@@ -28,7 +28,7 @@ export function proxy(req: NextRequest) {
 }
 
 export const config = {
-  // Not for API routes (they answer 401 themselves), static assets, or the sign-in pages, which
-  // decide "already signed in" from a validated session so a stale cookie can never loop.
-  matcher: ["/((?!api(?:/|$)|_next/static|_next/image|favicon\\.ico$|login(?:/|$)|register(?:/|$)).*)"],
+  // Not for API routes (they answer 401 themselves), static assets, the public privacy page, or the
+  // sign-in pages, which decide "already signed in" from a validated session so a stale cookie can never loop.
+  matcher: ["/((?!api(?:/|$)|_next/static|_next/image|favicon\\.ico$|login(?:/|$)|register(?:/|$)|privacy(?:/|$)).*)"],
 };

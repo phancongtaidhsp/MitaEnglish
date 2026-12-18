@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, ChevronLeft, ChevronRight, Copy, KeyRound, Loader2, Search, Users } from "lucide-react";
+import { Check, ChevronLeft, ChevronRight, Copy, KeyRound, Loader2, Search, Trash2, Users } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
 import { EmptyState } from "@/components/common/page";
@@ -19,6 +19,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Switch } from "@/components/ui/switch";
@@ -128,6 +129,8 @@ export function UsersTable({ initial, currentUserId }: { initial: AdminUserPage;
   const [pending, setPending] = useState<string | null>(null);
   const [confirmReset, setConfirmReset] = useState<AdminUser | null>(null);
   const [tempPassword, setTempPassword] = useState<{ email: string; password: string } | null>(null);
+  const [confirmDelete, setConfirmDelete] = useState<AdminUser | null>(null);
+  const [deleteTyped, setDeleteTyped] = useState("");
   const firstLoad = useRef(true);
   const [reloadKey, setReloadKey] = useState(0);
 
@@ -186,6 +189,19 @@ export function UsersTable({ initial, currentUserId }: { initial: AdminUserPage;
       });
       setTempPassword({ email: user.email, password: temporaryPassword });
       setData((d) => ({ ...d, users: d.users.map((u) => (u.id === user.id ? { ...u, hasPassword: true } : u)) }));
+    } catch (e) {
+      setRowErrors((errs) => ({ ...errs, [user.id]: errorMessage(e) }));
+    } finally {
+      setPending(null);
+    }
+  };
+
+  const deleteUser = async (user: AdminUser) => {
+    setPending(user.id);
+    setRowErrors(({ [user.id]: _removed, ...rest }) => rest);
+    try {
+      await api(`/api/admin/users/${encodeURIComponent(user.id)}`, { method: "DELETE" });
+      setData((d) => ({ ...d, total: Math.max(0, d.total - 1), users: d.users.filter((u) => u.id !== user.id) }));
     } catch (e) {
       setRowErrors((errs) => ({ ...errs, [user.id]: errorMessage(e) }));
     } finally {
@@ -304,9 +320,26 @@ export function UsersTable({ initial, currentUserId }: { initial: AdminUserPage;
                   <TableCell className="tabular text-[13px]">{formatDate(u.createdAt, timezone)}</TableCell>
                   <TableCell className="tabular text-[13px]">{u.lastLoginAt ? formatDateTime(u.lastLoginAt, timezone) : "Never"}</TableCell>
                   <TableCell className="text-right">
-                    <Button size="sm" variant="outline" disabled={busy} onClick={() => setConfirmReset(u)}>
-                      {busy ? <Loader2 className="animate-spin" /> : <KeyRound />} Reset password
-                    </Button>
+                    <div className="flex justify-end gap-2">
+                      <Button size="sm" variant="outline" disabled={busy} onClick={() => setConfirmReset(u)}>
+                        {busy ? <Loader2 className="animate-spin" /> : <KeyRound />} Reset password
+                      </Button>
+                      {u.id !== currentUserId && (
+                        <Button
+                          size="sm"
+                          variant="outline"
+                          className="text-destructive"
+                          disabled={busy}
+                          onClick={() => {
+                            setDeleteTyped("");
+                            setConfirmDelete(u);
+                          }}
+                          aria-label={`Delete ${label}`}
+                        >
+                          <Trash2 /> Delete
+                        </Button>
+                      )}
+                    </div>
                   </TableCell>
                 </TableRow>
               );
@@ -351,6 +384,40 @@ export function UsersTable({ initial, currentUserId }: { initial: AdminUserPage;
           </AlertDialogFooter>
         </AlertDialogContent>
       </AlertDialog>
+
+      <Dialog open={confirmDelete !== null} onOpenChange={(open) => !open && setConfirmDelete(null)}>
+        <DialogContent>
+          <form
+            onSubmit={(e) => {
+              e.preventDefault();
+              const user = confirmDelete;
+              if (!user || deleteTyped.trim().toLowerCase() !== user.email) return;
+              setConfirmDelete(null);
+              void deleteUser(user);
+            }}
+          >
+            <DialogHeader>
+              <DialogTitle>Delete {confirmDelete?.email}?</DialogTitle>
+              <DialogDescription>
+                The account and everything in it (words, reviews, progress, settings, conversations, backups) are deleted right away and
+                permanently. Type the email address to confirm.
+              </DialogDescription>
+            </DialogHeader>
+            <div className="my-4 space-y-1.5">
+              <Label htmlFor="admin-delete-confirm">Email address</Label>
+              <Input id="admin-delete-confirm" autoComplete="off" value={deleteTyped} onChange={(e) => setDeleteTyped(e.target.value)} />
+            </div>
+            <DialogFooter>
+              <Button type="button" variant="outline" onClick={() => setConfirmDelete(null)}>
+                Cancel
+              </Button>
+              <Button type="submit" variant="destructive" disabled={deleteTyped.trim().toLowerCase() !== confirmDelete?.email}>
+                <Trash2 /> Delete permanently
+              </Button>
+            </DialogFooter>
+          </form>
+        </DialogContent>
+      </Dialog>
 
       <TemporaryPasswordDialog
         value={tempPassword}

@@ -146,6 +146,11 @@ export function listSafetyBackups(userId: string): { file: string; size: number 
     .map((f) => ({ file: f, size: fs.statSync(path.join(dir, f)).size }));
 }
 
+/** Delete all of a user's safety backups (used when the account is deleted). */
+export function removeSafetyBackups(userId: string): void {
+  fs.rmSync(userBackupDir(userId), { recursive: true, force: true });
+}
+
 // ───────────────────────────── Restore ─────────────────────────────
 
 /** Restore a backup into `actor`'s account inside one transaction, after a safety backup of their own data. */

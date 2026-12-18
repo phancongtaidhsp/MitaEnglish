@@ -1,6 +1,6 @@
 "use client";
 
-import { Bot, KeyRound, Laptop, Loader2, LogOut, Save, UserRound } from "lucide-react";
+import { Bot, Download, KeyRound, Laptop, Loader2, LogOut, Save, Trash2, UserRound } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
@@ -10,6 +10,7 @@ import { UserAvatar } from "@/components/app/user-menu";
 import { usePreferences } from "@/components/preferences";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { AI_NOT_ALLOWED_MESSAGE } from "@/lib/ai-access";
@@ -250,6 +251,105 @@ function SessionsList({ sessions, timezone }: { sessions: AccountSession[]; time
   );
 }
 
+/**
+ * Immediate, permanent deletion of the signed-in account. Confirmed with the password, or by typing
+ * the email for a Google-only account. A data download is offered first.
+ */
+function DeleteAccount({ email, hasPassword, isAdmin }: { email: string; hasPassword: boolean; isAdmin: boolean }) {
+  const [open, setOpen] = useState(false);
+  const [value, setValue] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  const close = (next: boolean) => {
+    // Keep the dialog open while the request runs, so the outcome is always shown.
+    if (busy) return;
+    setOpen(next);
+    if (!next) {
+      setValue("");
+      setError(null);
+    }
+  };
+
+  const submit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError(null);
+    setBusy(true);
+    try {
+      await api("/api/account", { method: "DELETE", body: hasPassword ? { password: value } : { email: value } });
+      // Full navigation: the session is gone, so the app shell must not render again.
+      // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+      window.location.assign("/login?deleted=1");
+    } catch (err) {
+      setError(errorMessage(err));
+      setBusy(false);
+    }
+  };
+
+  return (
+    <>
+      <div className="space-y-2 text-[13.5px]">
+        <p>
+          Deleting your account removes your words, reviews, progress, settings, collections, tutor conversations, imports and backups{" "}
+          <b>immediately and permanently</b>. It cannot be undone.
+        </p>
+        {isAdmin && (
+          <p className="text-muted-foreground">
+            The shared library stays. If you are the last administrator, make someone else an administrator first.
+          </p>
+        )}
+      </div>
+      <div className="flex flex-wrap justify-end gap-2">
+        <Button asChild variant="outline">
+          <a href="/api/backup">
+            <Download /> Download my data first
+          </a>
+        </Button>
+        <Button variant="destructive" onClick={() => setOpen(true)}>
+          <Trash2 /> Delete account
+        </Button>
+      </div>
+
+      <Dialog open={open} onOpenChange={close}>
+        <DialogContent>
+          <form onSubmit={submit} noValidate>
+            <DialogHeader>
+              <DialogTitle>Delete your account permanently?</DialogTitle>
+              <DialogDescription>
+                Everything in this account is deleted right away. This cannot be undone.{" "}
+                {hasPassword ? "Enter your password to confirm." : `Type ${email} to confirm.`}
+              </DialogDescription>
+            </DialogHeader>
+            <div className="my-4 space-y-1.5">
+              <Label htmlFor="delete-confirm">{hasPassword ? "Password" : "Email address"}</Label>
+              <Input
+                id="delete-confirm"
+                type={hasPassword ? "password" : "email"}
+                autoComplete={hasPassword ? "current-password" : "off"}
+                value={value}
+                onChange={(e) => setValue(e.target.value)}
+              />
+              {error && (
+                <p role="alert" className="text-destructive text-[13px]">
+                  {error}
+                </p>
+              )}
+            </div>
+            <DialogFooter>
+              <Button type="button" variant="outline" onClick={() => close(false)} disabled={busy}>
+                Cancel
+              </Button>
+              <Button type="submit" variant="destructive" disabled={busy || !value.trim()}>
+                {busy ? <Loader2 className="animate-spin" /> : <Trash2 />} Delete permanently
+              </Button>
+            </DialogFooter>
+          </form>
+        </DialogContent>
+      </Dialog>
+    </>
+  );
+}
+
 export function AccountView({ account, sessions }: { account: AccountInfo; sessions: AccountSession[] }) {
   const { timezone } = usePreferences();
   return (
@@ -315,6 +415,10 @@ export function AccountView({ account, sessions }: { account: AccountInfo; sessi
             .
           </p>
         )}
+      </Card>
+
+      <Card title="Delete account" icon={Trash2} description="Permanently remove this account and everything in it.">
+        <DeleteAccount email={account.email} hasPassword={account.hasPassword} isAdmin={account.role === "ADMIN"} />
       </Card>
     </div>
   );

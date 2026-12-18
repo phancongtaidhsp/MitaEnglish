@@ -4,8 +4,8 @@ services:
     image: vocabflow:local
     container_name: vocabflow
     restart: unless-stopped
-    # Bound to localhost only. Phase 1 of multi-user sign-in has no rate limiting, email
-    # verification or HTTPS: do not expose it to the Internet (see README).
+    # Bound to localhost only. Sign-in is rate-limited (phase 2a) but there is no email
+    # verification or HTTPS yet: do not expose it to the Internet (see README).
     ports:
       - "127.0.0.1:3000:3000"
     environment:
@@ -21,6 +21,7 @@ services:
       # Accounts (see .env.example). The admin setup code is printed in `docker compose logs`.
       APP_URL: ${APP_URL:-}
       ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      TRUST_PROXY_HOPS: ${TRUST_PROXY_HOPS:-0}
       GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
       GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}
     volumes:

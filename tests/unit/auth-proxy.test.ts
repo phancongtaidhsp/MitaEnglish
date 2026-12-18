@@ -7,7 +7,7 @@ const nextConfig = {};
 const matches = (url: string) => unstable_doesMiddlewareMatch({ config, nextConfig, url });
 
 describe("proxy matcher", () => {
-  it("runs on pages and skips API routes, assets and the sign-in pages", () => {
+  it("runs on pages and skips API routes, assets, the sign-in pages and the privacy page", () => {
     for (const url of [
       "/",
       "/stats",
@@ -18,6 +18,7 @@ describe("proxy matcher", () => {
       "/review/session",
       "/loginx",
       "/registers",
+      "/privacyx",
     ]) {
       expect(matches(url), url).toBe(true);
     }
@@ -30,6 +31,7 @@ describe("proxy matcher", () => {
       "/login",
       "/login?next=%2F",
       "/register",
+      "/privacy",
     ]) {
       expect(matches(url), url).toBe(false);
     }

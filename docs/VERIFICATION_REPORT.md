@@ -1,5 +1,9 @@
 # Verification report
 
+> **Scope:** this report covers the single-user app as re-verified on 2026-12-16, before multi-user accounts.
+> Multi-user phase 1 verification (auth, data isolation, upgrade of the real database) is recorded in
+> `docs/PROGRESS.md` → "Multi-user phase 1".
+
 _Date: 2026-12-16 (re-verified after the spec re-audit) · macOS 14.7 (arm64) · Node 22.23 · pnpm 10.32_
 
 ## Command results
