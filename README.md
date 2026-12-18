@@ -124,7 +124,7 @@ removed and its sessions are signed out, so whoever registered someone else's em
 `APP_URL` is also the origin that writes must come from (CSRF check), and when it starts with `https://` the
 session cookie is marked `Secure`. Leave it empty locally without Google: the request's own origin is used.
 
-## Accounts: sign-in limits, deletion and privacy
+## Accounts: sign-in limits, email, deletion and privacy
 
 - **Sign-in limits.** 5 failed sign-ins for one email from one network address within 15 minutes block that
   email from that address ("Too many attempts. Try again in N minutes.") until the window passes; the owner can
@@ -138,6 +138,12 @@ session cookie is marked `Secure`. Leave it empty locally without Google: the re
 - **Deleting an account** (Account → Delete account) is immediate and permanent. It needs the password, or the
   email for a Google-only account. Administrators can also delete other users in Admin. The last active
   administrator cannot delete themselves.
+- **Email** (confirmation links, password reset). Set `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`,
+  `EMAIL_FROM` and `APP_URL` to send through any SMTP service (Amazon SES, Gmail, Mailgun, ...). Without
+  `SMTP_HOST`, `pnpm dev` writes each email as a text file to `data/outbox/` (QA: `data/qa-outbox/`) and
+  `pnpm start` turns email off: "Forgot your password?" then says to use Google or ask an administrator. An
+  unconfirmed address blocks nothing; a banner reminds the user. Reset links work for 1 hour, confirmation links
+  for 24 hours (and only while signed in to that account), each once.
 - **Privacy page** at `/privacy`. Before letting other people use the app, fill in the operator name and contact
   email at the top of `src/app/privacy/page.tsx` (they are marked "to be filled in").
 

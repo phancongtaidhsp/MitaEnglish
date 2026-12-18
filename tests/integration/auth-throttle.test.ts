@@ -51,7 +51,10 @@ describe("sign-in throttling", () => {
     expect(blocked.status).toBe(429);
     expect(blocked.body?.error?.code).toBe("TOO_MANY_ATTEMPTS");
     expect(blocked.body?.error?.message).toMatch(/Try again in 15 minutes\./);
-    expect(blocked.res.headers.get("retry-after")).toBe("900");
+    // Counted from the first failure, so a slow machine (5 scrypt checks) can shave off a few seconds.
+    const retryAfter = Number(blocked.res.headers.get("retry-after"));
+    expect(retryAfter).toBeGreaterThan(870);
+    expect(retryAfter).toBeLessThanOrEqual(900);
     expect(blocked.res.headers.getSetCookie().some((c) => c.startsWith("vf_session="))).toBe(false);
   });
 

@@ -98,6 +98,7 @@ export async function validateSession(token: string, now: Date = new Date(), opt
       role: u.role as Role,
       aiAccess: u.aiAccess,
       hasPassword: u.passwordHash !== null,
+      emailVerified: u.emailVerified !== null,
       sessionId: id,
     },
     expiresAt,

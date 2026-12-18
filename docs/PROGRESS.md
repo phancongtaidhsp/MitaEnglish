@@ -1,6 +1,6 @@
 # VocabFlow — Progress
 
-_Last updated: 2026-12-18 (phase 2a built on branch `phase-2a`)_
+_Last updated: 2026-12-18 (phase 2b built on `main`, not committed yet)_
 
 ## Current phase
 
@@ -9,9 +9,12 @@ _Last updated: 2026-12-18 (phase 2a built on branch `phase-2a`)_
 admin account has been claimed. Design: `docs/superpowers/specs/2026-12-16-multi-user-auth-design.md`, plan:
 `docs/superpowers/plans/2026-12-16-multi-user-auth.md`.
 
-**Phase 2a: built** on branch `phase-2a` (not merged yet): sign-in throttling, immediate account deletion, privacy
-page — see "Phase 2a" below. **Next:** phase 2b (email verification, password reset by email; needs an email
-provider), then phase 3 (AWS).
+**Phase 2a: done and rolled out** (`4b75620`, merged, pushed; real database upgraded 2026-12-18, backup
+`data/backups/pre-migrate-20261218-143137.db`): sign-in throttling, immediate account deletion, privacy page.
+
+**Phase 2b: built** (uncommitted on `main`): email confirmation and password reset by email over SMTP — see
+"Phase 2b" below. The real database does not have its migration yet. **Next:** phase 3 (AWS: PostgreSQL, Amazon
+SES as the SMTP server, HTTPS, domain).
 
 **State on 2026-12-18:** typecheck, lint, 172 unit and 577 integration tests green on `main`; seed valid
 (106 READY entries, all `AI_REVIEWED`, none `HUMAN_VERIFIED`). No `OPENAI_API_KEY`, Google OAuth client or
@@ -19,6 +22,54 @@ provider), then phase 3 (AWS).
 
 The single-user app before it was complete and **re-audited against the original specification** (every bullet
 of §4–§27, checked in code). Those results are in `docs/VERIFICATION_REPORT.md` and the re-audit section below.
+
+## Phase 2b (2026-12-18)
+
+**Built** (design decisions #38–#40 in `docs/DECISIONS.md`; the owner chose SMTP and "unconfirmed blocks nothing")
+
+- Email sending (`src/server/email/**`, nodemailer 10): `smtp` when `SMTP_HOST` is set (needs `EMAIL_FROM` and
+  `APP_URL`; port 465 = TLS, other ports require STARTTLS), otherwise a local outbox folder in development
+  (`data/outbox`, `pnpm dev:qa` uses `data/qa-outbox`) and **off** in production. `EMAIL_TRANSPORT` forces a mode;
+  tests use `memory`. Emails are sent in the background; failures are logged with the kind and a scrubbed error.
+  The server prints at start-up when email goes to the outbox or is off because of incomplete settings.
+- One-time links (`src/server/auth/email-links.ts`, table `EmailToken`, migration
+  `20261218144949_phase2b_email_tokens`): 32-byte token in the URL fragment, only its SHA-256 stored, single use,
+  tied to the address it was sent to, replaced by a newer link of the same purpose; confirmation 24 hours, reset
+  1 hour. Links are built from `APP_URL`, never from the Host header (outbox/memory may fall back to the request).
+- Confirmation: sent after an email + password sign-up; `POST /api/auth/verify-email` (**signed in**: a link only
+  works for the account it was sent for; signed out, `/verify-email` asks to sign in and keeps the link for the
+  tab) and `POST /api/auth/verify-email/resend`. At most 5 confirmation emails per address per hour, sign-ups
+  included (a sign-up → delete → sign-up loop cannot flood an inbox). A banner on every app page, the Account page
+  ("Email address: Not confirmed · Send confirmation link") and an "Email not confirmed" badge in Admin show the
+  state; nothing is blocked. `emailVerified` is now on the session user and `/api/auth/me` (`emailEnabled` too).
+- Password reset: `/forgot-password` → `POST /api/auth/forgot-password` (same answer for unknown addresses; 5 per
+  email and 10 per IP per hour) → email → `/reset-password#token=…` (checks the link first) →
+  `POST /api/auth/reset-password`: sets the password, confirms the address, signs out every session, deletes the
+  user's reset links → `/login?reset=1`. Google-only accounts can use it to set a first password. Disabled and
+  unclaimed accounts get nothing. Without email the sign-in page keeps the old hint (Google or ask an admin).
+- Emails carry no text chosen at sign-up (no name), only fixed wording and the link.
+- Privacy page: new "Emails" section, email-link records, confirmation state visible to admins.
+
+**Review fixes (same day):** a confirmation link opened by the address's real owner (or a mail scanner) could
+confirm an account someone else had registered with that address, and Google linking would then keep that
+person's password — confirmation now needs the account's own session (test: "never confirms a squatted
+address"); welcome emails are counted per address and carry no name; reset/confirm pages keep the link across a
+reload; an admin's temporary password cancels emailed reset links; `EMAIL_TRANSPORT=memory` is refused in
+production; `SMTP_SECURE` documented. The confirmation page now sends one request per link (module-level), after
+a ref-based "run once" guard failed to send in development.
+
+**Open (deferred):** emails are queued in memory (lost if the server stops mid-send; two quick re-sends can arrive
+out of order, and only the newer link works); outbox files hold working links and are never cleaned (development
+only); `pnpm audit` reports a high-severity ReDoS in `effect` ≤3.22.0, pulled in by Prisma's CLI config loader
+(dev tooling, not the app's request path), waiting for a Prisma release.
+
+**Verified:** typecheck, lint, format, 193 unit and 626 integration tests (new `email-links` suite, unit tests for
+settings and messages, isolation manifest entries for the four new routes; the squatting test fails when the
+account check is removed). Manual QA on `data/qa.db` (`pnpm dev:qa`): sign-up → banner → outbox email → confirm
+link → banner gone, Account "Confirmed"; confirm link opened signed out → "Sign in to confirm" → sign in → one
+request, confirmed; forgot password → outbox → reset page (survives a reload) → new password → `/login?reset=1`,
+old session signed out, used link refused, sign in with the new password. Server log carried no address or token. Not verified: a real SMTP server (no account
+configured), `pnpm build`/e2e in this checkout.
 
 ## Phase 2a (2026-12-18)
 

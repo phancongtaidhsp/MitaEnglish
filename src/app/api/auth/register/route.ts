@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { registerWithPassword } from "@/server/auth/accounts";
 import { startUserSession } from "@/server/auth/cookies";
+import { sendWelcomeVerification } from "@/server/auth/email-links";
 import { clientIp, releaseAttempts, reserveAttempts, type ThrottleKey } from "@/server/auth/throttle";
 import { AppError } from "@/server/errors";
 import { publicRoute, readJson } from "@/server/http";
@@ -34,5 +35,6 @@ export const POST = publicRoute(async (req) => {
   const { userId, claimedLegacy } = result;
   const res = NextResponse.json({ ok: true, claimedLegacy }, { status: 201 });
   await startUserSession(res, req, userId);
+  await sendWelcomeVerification(userId, req.headers, req.nextUrl);
   return res;
 });

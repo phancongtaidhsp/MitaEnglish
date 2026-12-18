@@ -8,6 +8,8 @@ export interface AuthUser {
   role: Role;
   aiAccess: boolean;
   hasPassword: boolean;
+  /** The address was confirmed (by Google, a confirmation link or a reset link). */
+  emailVerified: boolean;
   sessionId: string;
 }
 
@@ -27,4 +29,6 @@ export interface MeResponse {
   googleEnabled: boolean;
   /** The legacy owner is still unclaimed: /register shows the setup code field. */
   setupPending: boolean;
+  /** This server can send email (forgot password, confirmation links). */
+  emailEnabled: boolean;
 }

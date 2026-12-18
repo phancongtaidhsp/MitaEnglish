@@ -126,7 +126,7 @@ enum ImportItemStatus {
 model User {
   id            String    @id @default(cuid())
   email         String    @unique
-  /// Set when Google confirms the email address.
+  /// Set when Google confirms the email address or the user opens a confirmation or reset link.
   emailVerified DateTime?
   name          String?
   /// Avatar URL from Google.
@@ -146,6 +146,7 @@ model User {
 
   oauthAccounts      OAuthAccount[]
   sessions           AuthSession[]
+  emailTokens        EmailToken[]
   profile            UserProfile?
   settings           Setting[]
   categoryPrefs      UserCategoryPref[]
@@ -891,11 +892,29 @@ model ImportJobItem {
   @@index([jobId, status])
 }
 
-/// Failed or rate-limited authentication attempts (sign-in, sign-up, setup code), used for throttling.
+/// One-time links sent by email (phase 2b). Only a SHA-256 of the token is stored; the raw token is in
+/// the link. A row is deleted when it is used, when a newer link of the same purpose is sent, or with the user.
+model EmailToken {
+  /// SHA-256 (hex) of the raw token.
+  id        String   @id
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// VERIFY_EMAIL | RESET_PASSWORD
+  purpose   String
+  /// The address the link was sent to: the link stops working if the account's email changes.
+  email     String
+  createdAt DateTime @default(now())
+  expiresAt DateTime
+
+  @@index([userId, purpose])
+  @@index([expiresAt])
+}
+
+/// Failed or rate-limited authentication attempts (sign-in, sign-up, setup code, emails), used for throttling.
 /// `key` is a SHA-256 of the normalized email, the client IP, or both: no raw emails or addresses are kept.
 model AuthAttempt {
   id        String   @id @default(cuid())
-  /// LOGIN_PAIR | LOGIN_EMAIL | LOGIN_IP | REGISTER_IP | SETUP_CODE_IP
+  /// LOGIN_PAIR | LOGIN_EMAIL | LOGIN_IP | REGISTER_IP | SETUP_CODE_IP | RESET_EMAIL | RESET_IP | VERIFY_SEND_EMAIL
   kind      String
   key       String
   createdAt DateTime @default(now())

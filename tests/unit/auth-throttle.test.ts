@@ -73,6 +73,9 @@ describe("retryAfterSeconds", () => {
       LOGIN_IP: { max: 20, windowMs: 15 * 60_000 },
       REGISTER_IP: { max: 10, windowMs: 60 * 60_000 },
       SETUP_CODE_IP: { max: 5, windowMs: 15 * 60_000 },
+      RESET_EMAIL: { max: 5, windowMs: 60 * 60_000 },
+      RESET_IP: { max: 10, windowMs: 60 * 60_000 },
+      VERIFY_SEND_EMAIL: { max: 5, windowMs: 60 * 60_000 },
     });
   });
 });

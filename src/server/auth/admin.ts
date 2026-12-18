@@ -23,6 +23,7 @@ export interface AdminUserRow {
   disabled: boolean;
   hasPassword: boolean;
   hasGoogle: boolean;
+  emailVerified: boolean;
 }
 
 const rowSelect = {
@@ -36,6 +37,7 @@ const rowSelect = {
   disabledAt: true,
   claimedAt: true,
   passwordHash: true,
+  emailVerified: true,
   oauthAccounts: { where: { provider: "google" }, select: { id: true } },
 } satisfies Prisma.UserSelect;
 
@@ -53,6 +55,7 @@ function toRow(u: SelectedUser): AdminUserRow {
     disabled: u.disabledAt !== null,
     hasPassword: u.passwordHash !== null,
     hasGoogle: u.oauthAccounts.length > 0,
+    emailVerified: u.emailVerified !== null,
   };
 }
 
@@ -133,8 +136,8 @@ function temporaryPassword(): string {
 }
 
 /**
- * Replace the user's password with a random 16-character temporary one and sign them out
- * everywhere. The plaintext is returned once and never stored or logged.
+ * Replace the user's password with a random 16-character temporary one, sign them out everywhere
+ * and cancel their emailed reset links. The plaintext is returned once and never stored or logged.
  */
 export async function adminResetPassword(_adminId: string, userId: string): Promise<{ temporaryPassword: string }> {
   const exists = await prisma.user.findFirst({ where: { id: userId, ...claimed }, select: { id: true } });
@@ -148,6 +151,7 @@ export async function adminResetPassword(_adminId: string, userId: string): Prom
       if (count === 0) throw notFound("User");
       // Same effect as `invalidateUserSessions`, atomically with the new hash.
       await tx.authSession.deleteMany({ where: { userId } });
+      await tx.emailToken.deleteMany({ where: { userId, purpose: "RESET_PASSWORD" } });
     }),
   );
   return { temporaryPassword: password };

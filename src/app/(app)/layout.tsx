@@ -1,8 +1,10 @@
 import { AppShell, type ShellStats, type ShellUser } from "@/components/app/app-shell";
+import { ConfirmEmailBanner } from "@/components/auth/confirm-email-banner";
 import { PreferencesProvider } from "@/components/preferences";
 import { requirePageUser } from "@/server/auth/current-user";
 import type { AuthUser } from "@/server/auth/types";
 import { prisma } from "@/server/db";
+import { emailEnabled } from "@/server/email/config";
 import { getClientPreferences } from "@/server/preferences";
 import { activeDayKeys, computeStreaks } from "@/server/progress/service";
 import { getSettings } from "@/server/settings/service";
@@ -44,6 +46,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   return (
     <PreferencesProvider value={prefs}>
       <AppShell stats={stats} user={shellUser(user)}>
+        {!user.emailVerified && emailEnabled() && <ConfirmEmailBanner email={user.email} />}
         {children}
       </AppShell>
     </PreferencesProvider>

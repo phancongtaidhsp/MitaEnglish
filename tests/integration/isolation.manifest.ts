@@ -199,6 +199,9 @@ export const MANIFEST: IsolationCase[] = [
   { route: "/api/auth/google/callback", method: "GET", kind: "public" },
   // Public so a stale cookie can always be cleared; B signing out never touches A (checked below).
   { route: "/api/auth/logout", method: "POST", kind: "public", body: () => ({}) },
+  // Email links (phase 2b): a link token, not a session, decides whose account is affected.
+  { route: "/api/auth/forgot-password", method: "POST", kind: "public", body: () => ({ email: "nobody@example.com" }) },
+  { route: "/api/auth/reset-password", method: "POST", kind: "public", body: () => ({ token: "not-a-real-token" }) },
 
   // ── admin ──
   { route: "/api/admin/settings", method: "GET", kind: "admin" },
@@ -224,6 +227,9 @@ export const MANIFEST: IsolationCase[] = [
     body: () => ({ current: "wrong-password-x", next: "another-password-1" }),
   },
   { route: "/api/auth/sessions", method: "GET", kind: "own-list" },
+  { route: "/api/auth/verify-email/resend", method: "POST", kind: "own-list" },
+  // Bound to the signed-in account: a link sent for another account is refused.
+  { route: "/api/auth/verify-email", method: "POST", kind: "own-list", body: () => ({ token: "not-a-real-token" }) },
   // A wrong password: B's own account is never deleted by the suite, and A's data must not change.
   { route: "/api/account", method: "DELETE", kind: "own-list", body: () => ({ password: "wrong-password-x" }) },
   { route: "/api/auth/sessions/[id]", method: "DELETE", kind: "by-id", params: (fx) => ({ id: fx.authSessionHandle }) },

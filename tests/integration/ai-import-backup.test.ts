@@ -252,7 +252,7 @@ describe("per-user backup and restore", () => {
     for (const secret of [b.id, "bravo", a.id, a.email, b.email, a.sessionId, "passwordHash", "admin@example.com", "OPENAI_API_KEY"]) {
       expect(json, secret).not.toContain(secret);
     }
-    for (const table of ["user", "oAuthAccount", "authSession", "systemSetting", "aIResponseCache"]) {
+    for (const table of ["user", "oAuthAccount", "authSession", "authAttempt", "emailToken", "systemSetting", "aIResponseCache"]) {
       expect(backup.tables).not.toHaveProperty(table);
     }
     expect(backup.tables.vocabulary!.map((v) => v.headword)).toEqual(["alphaword"]);

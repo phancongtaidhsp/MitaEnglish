@@ -38,6 +38,7 @@ export interface AdminUser {
   disabled: boolean;
   hasPassword: boolean;
   hasGoogle: boolean;
+  emailVerified: boolean;
 }
 
 export interface AdminUserPage {
@@ -279,6 +280,7 @@ export function UsersTable({ initial, currentUserId }: { initial: AdminUserPage;
                     <div className="mt-1 flex gap-1">
                       {u.hasPassword && <Badge variant="outline">Password</Badge>}
                       {u.hasGoogle && <Badge variant="outline">Google</Badge>}
+                      {!u.emailVerified && <Badge variant="secondary">Email not confirmed</Badge>}
                       {u.disabled && <Badge variant="destructive">Disabled</Badge>}
                     </div>
                     {rowErrors[u.id] && (

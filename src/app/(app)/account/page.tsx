@@ -5,6 +5,7 @@ import { canUseAi, requirePageUser } from "@/server/auth/current-user";
 import { googleConfigured } from "@/server/auth/google";
 import { listUserSessions } from "@/server/auth/session";
 import { prisma } from "@/server/db";
+import { emailEnabled } from "@/server/email/config";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Account" };
@@ -29,6 +30,8 @@ export default async function AccountPage() {
           image: user.image,
           role: user.role,
           hasPassword: user.hasPassword,
+          emailVerified: user.emailVerified,
+          emailEnabled: emailEnabled(),
           googleLinked: row.oauthAccounts.length > 0,
           googleEnabled: googleConfigured(),
           createdAt: row.createdAt.toISOString(),

@@ -4,3 +4,4 @@ import path from "node:path";
 process.env.DATABASE_URL = `file:${path.resolve(__dirname, "../.data", process.env.INTEGRATION_DB_NAME ?? "integration.db")}`;
 process.env.AI_PROVIDER = "mock";
 process.env.OPENAI_API_KEY = "";
+process.env.EMAIL_TRANSPORT = "memory";

@@ -73,7 +73,19 @@ describe("listUsers", () => {
     expect(JSON.stringify(users)).not.toContain("scrypt$");
     for (const u of users)
       expect(Object.keys(u).sort()).toEqual(
-        ["aiAccess", "createdAt", "disabled", "email", "hasGoogle", "hasPassword", "id", "lastLoginAt", "name", "role"].sort(),
+        [
+          "aiAccess",
+          "createdAt",
+          "disabled",
+          "email",
+          "emailVerified",
+          "hasGoogle",
+          "hasPassword",
+          "id",
+          "lastLoginAt",
+          "name",
+          "role",
+        ].sort(),
       );
   });
 

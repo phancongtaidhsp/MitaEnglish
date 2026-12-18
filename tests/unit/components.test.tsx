@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { render, screen } from "@testing-library/react";
+import { cleanup, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it } from "vitest";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -59,6 +59,16 @@ describe("login form", () => {
     const google = screen.getByRole("link", { name: /continue with google/i });
     expect(google).toHaveAttribute("href", "/api/auth/google?next=%2Fstats");
     expect(screen.getByRole("link", { name: /create an account/i })).toHaveAttribute("href", "/register?next=%2Fstats");
+  });
+
+  it("links to the reset page only when the server can send email, and confirms a reset", () => {
+    const withEmail = within(render(<LoginForm googleEnabled={false} next="/" error={null} emailEnabled passwordReset />).container);
+    expect(withEmail.getByRole("link", { name: "Forgot your password?" })).toHaveAttribute("href", "/forgot-password");
+    expect(withEmail.getByRole("status")).toHaveTextContent("Your password was changed. Sign in with the new password.");
+    const without = within(render(<LoginForm googleEnabled={false} next="/" error={null} />).container);
+    expect(without.queryByRole("link", { name: "Forgot your password?" })).toBeNull();
+    expect(without.getByText(/ask an administrator to reset your password/)).toBeInTheDocument();
+    cleanup();
   });
 
   it("confirms a deleted account after /login?deleted=1", () => {

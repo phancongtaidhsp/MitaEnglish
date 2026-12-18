@@ -7,6 +7,7 @@ import { useState } from "react";
 import { toast } from "sonner";
 import { cn } from "cn";
 import { UserAvatar } from "@/components/app/user-menu";
+import { useResendConfirmation } from "@/components/auth/confirm-email-banner";
 import { usePreferences } from "@/components/preferences";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -31,6 +32,10 @@ export interface AccountInfo {
   image: string | null;
   role: "USER" | "ADMIN";
   hasPassword: boolean;
+  /** The email address is confirmed (Google, a confirmation link or a reset link). */
+  emailVerified: boolean;
+  /** The server can send email, so a confirmation link can be requested. */
+  emailEnabled: boolean;
   googleLinked: boolean;
   /** Google sign-in is configured on this server. */
   googleEnabled: boolean;
@@ -350,6 +355,26 @@ function DeleteAccount({ email, hasPassword, isAdmin }: { email: string; hasPass
   );
 }
 
+function EmailStatus({ verified, canSend }: { verified: boolean; canSend: boolean }) {
+  const { busy, result, resend } = useResendConfirmation();
+  if (verified) return <>Confirmed</>;
+  return (
+    <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+      <span>Not confirmed</span>
+      {canSend &&
+        (result ? (
+          <span role="status" className={cn("text-[13px]", result.ok ? "text-muted-foreground" : "text-destructive")}>
+            {result.text}
+          </span>
+        ) : (
+          <Button size="sm" variant="outline" onClick={resend} disabled={busy}>
+            {busy && <Loader2 className="animate-spin" />} Send confirmation link
+          </Button>
+        ))}
+    </span>
+  );
+}
+
 export function AccountView({ account, sessions }: { account: AccountInfo; sessions: AccountSession[] }) {
   const { timezone } = usePreferences();
   return (
@@ -369,6 +394,10 @@ export function AccountView({ account, sessions }: { account: AccountInfo; sessi
 
       <Card title="Sign-in methods" icon={KeyRound} description="How you can sign in to this account.">
         <dl className="grid gap-2 text-[14px] sm:grid-cols-[160px_1fr]">
+          <dt className="text-muted-foreground">Email address</dt>
+          <dd>
+            <EmailStatus verified={account.emailVerified} canSend={account.emailEnabled} />
+          </dd>
           <dt className="text-muted-foreground">Email and password</dt>
           <dd>{account.hasPassword ? "Password set" : "No password yet"}</dd>
           <dt className="text-muted-foreground">Google</dt>

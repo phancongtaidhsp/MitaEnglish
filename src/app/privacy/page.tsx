@@ -25,8 +25,8 @@ const sections: { title: string; body: React.ReactNode }[] = [
     body: (
       <ul>
         <li>
-          <b>Your account:</b> email address, name, role, whether an administrator gave you AI access, and when you signed up and last
-          signed in. Your password is stored only as a salted scrypt hash, never in readable form.
+          <b>Your account:</b> email address and whether you confirmed it, name, role, whether an administrator gave you AI access, and when
+          you signed up and last signed in. Your password is stored only as a salted scrypt hash, never in readable form.
         </li>
         <li>
           <b>Google sign-in (if you use it):</b> your Google account identifier, email address, whether Google verified it, your name and
@@ -41,13 +41,29 @@ const sections: { title: string; body: React.ReactNode }[] = [
           session was created and last used.
         </li>
         <li>
-          <b>Sign-in protection:</b> failed sign-ins, every sign-up and wrong setup codes, recorded as SHA-256 hashes of the email address
-          and of the network address (not in readable form). Records older than 24 hours are removed the next time someone tries to sign in.
+          <b>Sign-in protection:</b> failed sign-ins, every sign-up, wrong setup codes and every request for a password reset or
+          confirmation email, recorded as SHA-256 hashes of the email address, the network address or the account identifier (not in
+          readable form). Records older than 24 hours are removed the next time one is recorded.
+        </li>
+        <li>
+          <b>Email links:</b> for each confirmation or password reset link we send, a SHA-256 hash of its code, the address it was sent to
+          and when it expires (24 hours for confirmation, 1 hour for a reset). A link is deleted when it is used or replaced by a newer one;
+          expired links are cleared the next time any link is sent.
         </li>
         <li>
           <b>Backups:</b> copies of your own data made before a restore or a bulk delete, kept on the server (at most 10).
         </li>
       </ul>
+    ),
+  },
+  {
+    title: "Emails",
+    body: (
+      <p>
+        We send email only to confirm your address and, when a password reset is requested for your address, a reset link: no newsletters,
+        marketing or tracking images. Emails are delivered through the email service the operator configured, which receives your address
+        and the content of the email. The links in them work once and expire.
+      </p>
     ),
   },
   {
@@ -80,8 +96,8 @@ const sections: { title: string; body: React.ReactNode }[] = [
       <ul>
         <li>Other learners cannot see your data. The shared word library is the same for everyone and is edited by administrators.</li>
         <li>
-          Administrators see the list of accounts (email, name, role, AI access, sign-up and last sign-in dates) and can disable, reset the
-          password of, or delete an account.
+          Administrators see the list of accounts (email and whether it is confirmed, name, role, AI access, sign-up and last sign-in dates)
+          and can disable, reset the password of, or delete an account.
         </li>
         <li>Whoever operates the server can access its database and files.</li>
         <li>Server logs do not contain your learning content, email address, password or session cookie.</li>
@@ -95,7 +111,9 @@ const sections: { title: string; body: React.ReactNode }[] = [
         <li>
           Download your data at any time from <b>Account → Download my data first</b> or <b>Settings → Backup &amp; data</b>.
         </li>
-        <li>Change your password and sign out other devices on the Account page.</li>
+        <li>
+          Change your password and sign out other devices on the Account page. If you forget it, ask for a reset link on the sign-in page.
+        </li>
         <li>
           <b>Delete your account</b> on the Account page. Deletion is immediate and permanent: your account and all your data, including
           your own backups on the server, are removed. The cost records of AI requests you made are kept without any link to you, so the

@@ -18,12 +18,18 @@ export function LoginForm({
   next,
   error,
   accountDeleted = false,
+  passwordReset = false,
+  emailEnabled = false,
 }: {
   googleEnabled: boolean;
   next: string;
   error: "google" | null;
   /** Shown after `/login?deleted=1`: the account was just deleted. */
   accountDeleted?: boolean;
+  /** Shown after `/login?reset=1`: the password was just changed with a reset link. */
+  passwordReset?: boolean;
+  /** The server can send email: "Forgot your password?" links to the reset page. */
+  emailEnabled?: boolean;
 }) {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -50,6 +56,11 @@ export function LoginForm({
         <h1 className="text-xl font-semibold tracking-tight">Sign in</h1>
         <p className="text-muted-foreground mt-1 text-[14px]">Welcome back. Continue where you left off.</p>
       </div>
+      {passwordReset && !message && (
+        <p role="status" className="bg-success/10 rounded-lg px-3 py-2 text-[13px]">
+          Your password was changed. Sign in with the new password.
+        </p>
+      )}
       {accountDeleted && !message && (
         <p role="status" className="bg-success/10 rounded-lg px-3 py-2 text-[13px]">
           Your account and all its data were deleted.
@@ -81,9 +92,17 @@ export function LoginForm({
             value={password}
             onChange={(e) => setPassword(e.target.value)}
           />
-          <p className="text-muted-foreground text-[12.5px]">
-            Forgot your password? <span>{FORGOT_PASSWORD_HINT}</span>
-          </p>
+          {emailEnabled ? (
+            <p className="text-[12.5px]">
+              <Link href="/forgot-password" className="text-primary font-medium hover:underline">
+                Forgot your password?
+              </Link>
+            </p>
+          ) : (
+            <p className="text-muted-foreground text-[12.5px]">
+              Forgot your password? <span>{FORGOT_PASSWORD_HINT}</span>
+            </p>
+          )}
         </div>
         <Button type="submit" className="h-10 w-full" disabled={busy || !email || !password}>
           {busy && <Loader2 className="animate-spin" />} Sign in

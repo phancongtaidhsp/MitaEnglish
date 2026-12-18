@@ -226,7 +226,7 @@ describe("setup code and legacy owner", () => {
     expect(u.role).toBe("USER");
     expect(await isLegacyOwnerUnclaimed()).toBe(true);
     const me = await call(meGET, publicRequest("GET", "/api/auth/me"));
-    expect(me.body).toEqual({ user: null, googleEnabled: false, setupPending: true });
+    expect(me.body).toEqual({ user: null, googleEnabled: false, setupPending: true, emailEnabled: true });
   });
 
   it("sign-up with the right setup code claims legacy-owner (ADMIN, keeps data), code is single-use", async () => {

@@ -4,7 +4,7 @@ import { prisma, withWriteLock } from "@/server/db";
 import { AppError } from "@/server/errors";
 
 /**
- * Throttling for sign-in, sign-up and the admin setup code (phase 2a).
+ * Throttling for sign-in, sign-up and the admin setup code (phase 2a), and for emails (phase 2b).
  *
  * Attempts are `AuthAttempt` rows keyed by a SHA-256 of the normalized email, the client IP, or the
  * (email, IP) pair; no raw emails or addresses are stored. A key is blocked while it has `max` or
@@ -21,6 +21,11 @@ export const THROTTLE_LIMITS = {
   LOGIN_IP: { max: 20, windowMs: 15 * 60_000 },
   REGISTER_IP: { max: 10, windowMs: 60 * 60_000 },
   SETUP_CODE_IP: { max: 5, windowMs: 15 * 60_000 },
+  // Emails (phase 2b): every request counts, sent or not, so nobody can flood an inbox.
+  RESET_EMAIL: { max: 5, windowMs: 60 * 60_000 },
+  RESET_IP: { max: 10, windowMs: 60 * 60_000 },
+  // Confirmation emails per address: also covers sign-up → delete → sign-up loops aimed at one inbox.
+  VERIFY_SEND_EMAIL: { max: 5, windowMs: 60 * 60_000 },
 } as const;
 
 export type AttemptKind = keyof typeof THROTTLE_LIMITS;

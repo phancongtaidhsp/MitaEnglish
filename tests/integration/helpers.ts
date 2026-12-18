@@ -38,6 +38,7 @@ export async function resetDatabase(opts: { claimLegacy?: boolean } = {}) {
   await prisma.aIResponseCache.deleteMany();
   await prisma.authSession.deleteMany();
   await prisma.authAttempt.deleteMany();
+  await prisma.emailToken.deleteMany();
   await prisma.oAuthAccount.deleteMany();
   await prisma.systemSetting.deleteMany();
   // Cascades to every remaining per-user row (e.g. UserCategoryPref).
