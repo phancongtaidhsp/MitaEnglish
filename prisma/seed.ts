@@ -4,6 +4,7 @@
  */
 import "dotenv/config";
 import { createPrismaClient } from "../src/server/db-factory";
+import { closeWriteLockConnection } from "../src/server/write-lock";
 import { seedReferenceData, seedVocabulary } from "../src/server/seed/run-seed";
 
 async function main() {
@@ -22,6 +23,7 @@ async function main() {
     if (summary.invalid.length > 0) process.exitCode = 1;
   } finally {
     await db.$disconnect();
+    await closeWriteLockConnection();
   }
 }
 

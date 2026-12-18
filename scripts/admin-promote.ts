@@ -9,6 +9,7 @@
  */
 import "dotenv/config";
 import { createPrismaClient } from "../src/server/db-factory";
+import { closeWriteLockConnection } from "../src/server/write-lock";
 import { promoteAdmin } from "../src/server/auth/promote";
 
 async function main() {
@@ -38,6 +39,7 @@ async function main() {
     console.log(`${user.email} is now ${user.role} (id ${user.id}, enabled, claimed ${user.claimedAt?.toISOString()}).`);
   } finally {
     await db.$disconnect();
+    await closeWriteLockConnection();
   }
 }
 

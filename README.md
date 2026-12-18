@@ -2,14 +2,14 @@
 
 An English vocabulary learning app for Vietnamese-speaking software engineers aiming for C1 and
 IELTS 6.5–7.5. It combines FSRS spaced repetition, active recall, contextual practice and an optional AI
-tutor, running on SQLite. Each person has their own account (email + password or Google) and their own
+tutor, running on SQLite (or PostgreSQL for a hosted install). Each person has their own account (email + password or Google) and their own
 progress; the seeded library is shared, and only administrators can edit it or grant AI access.
 
-> **Do not expose VocabFlow to the Internet yet.** This is phase 1 of multi-user support: there is no
-> rate limiting of sign-in attempts, no email verification and no HTTPS, and data lives in SQLite. Keep it
-> bound to `127.0.0.1` (the default for `pnpm dev`, `pnpm start` and Docker) until phase 2 (email
-> verification, password reset by email, sign-in rate limiting, account deletion) and phase 3 (HTTPS, a
-> domain, PostgreSQL, Amazon SES) are done.
+> **Running it for other people:** the app side of all three phases is done (accounts, sign-in limits,
+> email confirmation and reset, account deletion, PostgreSQL, HTTPS-aware cookies and headers). Expose it only
+> the way `docs/DEPLOY_AWS.md` describes — behind HTTPS, with PostgreSQL, SMTP email and the privacy page's
+> operator name and contact filled in. A plain `pnpm start` or Docker run stays bound to `127.0.0.1` and has
+> no HTTPS of its own.
 
 ![Dashboard](docs/screenshots/dashboard-desktop-light.png)
 
@@ -178,7 +178,7 @@ everyone; budgets cover all users' spend together.
 AI runs on your key, so it is off for new accounts: administrators always have it, and you grant it to
 others with the **AI access** switch on the Admin page. Each person can still turn AI off for themselves in
 **Settings → AI features**. Without a key, every core feature still works and AI buttons explain why they
-are unavailable. AI responses are cached in SQLite per user; opening a page never triggers an AI call.
+are unavailable. AI responses are cached in the database per user; opening a page never triggers an AI call.
 
 ## Backups
 

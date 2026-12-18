@@ -453,7 +453,8 @@ const LEARNER_TABLES: LearnerTable[] = [
     refs: { conversationId: ["aIConversation", "cascade"] },
     existing: (r) => (typeof r.id === "string" ? [{ id: r.id, conversationId: r.conversationId }] : []),
   },
-  { name: "aIUsageLog", fields: Prisma.AIUsageLogScalarFieldEnum, owned: true, hasId: true, existing: idOwned },
+  // aIUsageLog is exported but never restored: the cost records feed the system-wide AI budget, so a
+  // backup file must not be able to remove or add spend (phase 3 fix of a phase 2a open item).
   { name: "importJob", fields: Prisma.ImportJobScalarFieldEnum, owned: true, hasId: true, idMap: "importJob", existing: idOwned },
   {
     name: "importJobItem",
@@ -511,7 +512,6 @@ async function restoreLearnerTable(ctx: RestoreContext, spec: LearnerTable) {
 async function deleteOwnData(tx: Tx, userId: string) {
   const owned = { where: { userId } };
   await tx.importJob.deleteMany(owned);
-  await tx.aIUsageLog.deleteMany(owned);
   await tx.aIConversation.deleteMany(owned);
   await tx.userAchievement.deleteMany(owned);
   await tx.xpEvent.deleteMany(owned);

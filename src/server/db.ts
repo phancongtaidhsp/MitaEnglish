@@ -9,5 +9,5 @@ export const prisma: PrismaClient = globalForPrisma.__vocabflowPrisma ?? createP
 
 if (process.env.NODE_ENV !== "production") globalForPrisma.__vocabflowPrisma = prisma;
 
-export { withWriteLock } from "./write-lock";
+export { closeWriteLockConnection, withWriteLock } from "./write-lock";
 export type { PrismaClient };

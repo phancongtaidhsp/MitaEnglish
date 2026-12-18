@@ -111,7 +111,7 @@ async function snapshotOf(userId: string) {
   for (const [name, where] of Object.entries(PER_USER)) tables[name] = await tableState(name, where(userId));
   const sharedTables: Record<string, TableState> = {};
   for (const [name, where] of Object.entries(SHARED)) sharedTables[name] = await tableState(name, where);
-  return { tables, shared: sharedTables, safetyBackups: listSafetyBackups(userId) };
+  return { tables, shared: sharedTables, safetyBackups: await listSafetyBackups(userId) };
 }
 
 // ───────────────────────── Calling a manifest case ─────────────────────────

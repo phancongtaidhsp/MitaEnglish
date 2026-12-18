@@ -1,10 +1,12 @@
 # VocabFlow — guide for AI coding sessions
 
 English vocabulary learning app for Vietnamese engineers (B1–B2 → C1, IELTS 6.5–7.5), built first for one
-learner and now **multi-user** (phase 1 of 3): email + password and Google sign-in, roles USER/ADMIN, AI only
-for admins and users granted it, every piece of learner data owned by one user. SQLite, still bound to
-127.0.0.1 — not for the Internet before phases 2–3 (see README). Spaced repetition (FSRS), active recall,
-contextual practice, optional AI tutor. Design: `docs/superpowers/specs/2026-12-16-multi-user-auth-design.md`.
+learner and now **multi-user**: email + password and Google sign-in, roles USER/ADMIN, AI only for admins and
+users granted it, every piece of learner data owned by one user; sign-in limits, email confirmation and reset,
+account deletion (phase 2). SQLite by default (bound to 127.0.0.1); PostgreSQL when `DATABASE_URL` is
+`postgres://…` — the AWS target (phase 3, `docs/DEPLOY_AWS.md`; nothing is deployed). Spaced repetition
+(FSRS), active recall, contextual practice, optional AI tutor. Design:
+`docs/superpowers/specs/2026-12-16-multi-user-auth-design.md`.
 
 Read `AGENTS.md` too: this is Next.js 16 — check `node_modules/next/dist/docs/` before using unfamiliar APIs.
 
@@ -33,6 +35,9 @@ Read `AGENTS.md` too: this is Next.js 16 — check `node_modules/next/dist/docs/
 | Everything except E2E                      | `pnpm verify`                                                                            |
 | Make an existing account admin             | `pnpm admin:promote <email>`                                                             |
 | Docker                                     | `docker compose up -d --build`                                                           |
+| PostgreSQL schema after a schema change    | `pnpm db:schema:pg` (then add a PostgreSQL migration, see `docs/DEPLOY_AWS.md` §6)       |
+| Integration tests on PostgreSQL            | `INTEGRATION_DATABASE_URL=postgresql://…/throwaway pnpm test:integration:pg` (wipes it)  |
+| Copy SQLite data into PostgreSQL           | `SOURCE_DATABASE_URL=file:… TARGET_DATABASE_URL=postgresql://… pnpm db:copy-to-pg`       |
 
 ## Architecture conventions
 
@@ -46,7 +51,15 @@ Read `AGENTS.md` too: this is Next.js 16 — check `node_modules/next/dist/docs/
 - Pages: every page under `(app)`/`(focus)` calls `requirePageUser()` (or `requirePageAdmin()`, which answers 404
   to non-admins); `src/proxy.ts` only redirects cookie-less requests to `/login?next=…`.
 - Every mutating service runs inside `withWriteLock()` (`src/server/write-lock.ts`, re-entrant) and
-  uses `prisma.$transaction` when it touches several tables. Reason: the SQLite adapter uses one connection.
+  uses `prisma.$transaction` when it touches several tables. Reason: the SQLite adapter uses one connection;
+  on PostgreSQL the lock is also a database advisory lock, so several app instances write one at a time.
+  Scripts that write must call `closeWriteLockConnection()` at the end (or Node never exits on PostgreSQL).
+- **Two databases, one codebase.** `prisma/schema.prisma` is the only schema you edit;
+  `prisma/postgres/schema.prisma` is generated (`pnpm db:schema:pg`, checked by a unit test). Each has its own
+  migrations (`prisma/migrations`, `prisma/postgres/migrations`): a schema change needs both. Write queries that
+  behave the same on both: `containsText()` for case-insensitive search and `jsonKeyEquals()` for JSON filters
+  (`src/server/db-text.ts`), `sameJson()` to compare stored JSON (PostgreSQL `jsonb` reorders keys), no raw SQL.
+  Run `pnpm test:integration:pg` against a throwaway PostgreSQL before calling database work done.
 - Pages are dynamic (`export const dynamic = "force-dynamic"`); `cacheComponents` is disabled on purpose.
 - Prisma 7 client is generated to `src/generated/prisma` (gitignored) — import from `@/generated/prisma/client`.
 - Dates are stored in UTC; learning days are computed in the user's configured timezone (`src/lib/time.ts`).

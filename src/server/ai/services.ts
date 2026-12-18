@@ -20,6 +20,7 @@ import {
   vocabularyEnrichPrompt,
   vocabularyGeneratePrompt,
 } from "./prompts";
+import { jsonKeyEquals } from "@/server/db-text";
 import { cacheKey, requireAiAccess, runStructured } from "./runtime";
 import {
   aiVocabularySchema,
@@ -339,7 +340,7 @@ export async function generateQuizFromText(actor: Actor, conversation: string, c
     userId: actor.id,
   });
   const stored = await prisma.exercise.findMany({
-    where: { type: "AI_QUIZ", userId: actor.id, payload: { path: "$.quizKey", equals: quizKey } },
+    where: { type: "AI_QUIZ", userId: actor.id, payload: jsonKeyEquals("quizKey", quizKey) },
     orderBy: { createdAt: "asc" },
   });
   if (stored.length > 0) {
@@ -366,7 +367,7 @@ export async function generateQuizFromText(actor: Actor, conversation: string, c
     prisma.$transaction(async (tx) => {
       // Re-check inside the lock: a concurrent request for the same quiz may have stored it already.
       const again = await tx.exercise.findMany({
-        where: { type: "AI_QUIZ", userId: actor.id, payload: { path: "$.quizKey", equals: quizKey } },
+        where: { type: "AI_QUIZ", userId: actor.id, payload: jsonKeyEquals("quizKey", quizKey) },
         orderBy: { createdAt: "asc" },
       });
       if (again.length > 0) return again;

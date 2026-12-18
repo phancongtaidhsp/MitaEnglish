@@ -5,8 +5,6 @@ import { updateSystemSettings } from "@/server/settings/system";
 import { getAiConfig } from "@/server/ai/config";
 import { applyEnrichment, evaluateSentence, generateVocabulary, previewEnrichment } from "@/server/ai/services";
 import { sendTutorMessage } from "@/server/ai/tutor";
-import fs from "node:fs";
-import path from "node:path";
 import {
   BACKUP_FORMAT_VERSION,
   createBackup,
@@ -252,7 +250,16 @@ describe("per-user backup and restore", () => {
     for (const secret of [b.id, "bravo", a.id, a.email, b.email, a.sessionId, "passwordHash", "admin@example.com", "OPENAI_API_KEY"]) {
       expect(json, secret).not.toContain(secret);
     }
-    for (const table of ["user", "oAuthAccount", "authSession", "authAttempt", "emailToken", "systemSetting", "aIResponseCache"]) {
+    for (const table of [
+      "user",
+      "oAuthAccount",
+      "authSession",
+      "authAttempt",
+      "emailToken",
+      "safetyBackup",
+      "systemSetting",
+      "aIResponseCache",
+    ]) {
       expect(backup.tables).not.toHaveProperty(table);
     }
     expect(backup.tables.vocabulary!.map((v) => v.headword)).toEqual(["alphaword"]);
@@ -271,6 +278,19 @@ describe("per-user backup and restore", () => {
     expect(preview.counts.vocabulary).toBe(1);
   });
 
+  it("never removes or adds AI cost records on restore", async () => {
+    const u = await createTestUser();
+    await prisma.aIUsageLog.create({ data: { userId: u.id, task: "test", provider: "mock", model: "mock", costUsd: 2, success: true } });
+    const backup = await createBackup(u.id);
+    expect(backup.tables.aIUsageLog).toHaveLength(1);
+    // A doctored backup with no spend, then one with extra spend.
+    await restoreBackup(u, { ...backup, tables: { ...backup.tables, aIUsageLog: [] } }, "replace");
+    expect(await prisma.aIUsageLog.count({ where: { userId: u.id } })).toBe(1);
+    const extra = { ...backup.tables.aIUsageLog![0]!, id: "doctored-usage-row", costUsd: 999 };
+    await restoreBackup(u, { ...backup, tables: { ...backup.tables, aIUsageLog: [extra] } }, "merge");
+    expect(await prisma.aIUsageLog.aggregate({ where: { userId: u.id }, _sum: { costUsd: true } })).toMatchObject({ _sum: { costUsd: 2 } });
+  });
+
   it("replace-restore brings the user's data back and leaves other users untouched", async () => {
     const backup = await createBackup(a.id);
     const bBefore = await snapshot(b.id);
@@ -280,7 +300,7 @@ describe("per-user backup and restore", () => {
     await updateSettings(a.id, { dailyNewTarget: 3 });
 
     const result = await restoreBackup(a, backup, "replace");
-    expect(result.safetyBackup).toContain(path.join("backups", a.id, "safety-before-restore"));
+    expect(result.safetyBackup).toMatch(/^safety-before-restore-/);
     expect(await prisma.vocabulary.findMany({ where: { ownerId: a.id }, select: { headword: true } })).toEqual([{ headword: "alphaword" }]);
     expect(await prisma.flashcard.count({ where: { userId: a.id } })).toBe(2);
     expect(await prisma.reviewLog.count({ where: { userId: a.id } })).toBe(1);
@@ -300,7 +320,7 @@ describe("per-user backup and restore", () => {
     const backup = await createBackup(a.id);
     const before = await snapshot(a.id);
     const result = await restoreBackup(a, backup, "merge");
-    expect(result.safetyBackup).toContain(path.join("backups", a.id, "safety-before-merge"));
+    expect(result.safetyBackup).toMatch(/^safety-before-merge-/);
     expect(await snapshot(a.id)).toEqual(before);
     expect(result.stats.flashcard).toEqual({ inserted: 0, skipped: 2 });
     expect(result.stats.reviewLog).toEqual({ inserted: 0, skipped: 1 });
@@ -505,8 +525,9 @@ describe("v1 backups restored by an admin", () => {
 
   it("puts the vocabulary in the shared library (fill-only) and every learner row on the admin", async () => {
     const mitigateBefore = await prisma.vocabulary.findFirstOrThrow({ where: { ownerScope: "shared", normalizedKey: "mitigate" } });
+    const usageBefore = await prisma.aIUsageLog.count({ where: { userId: admin.id } });
     const result = await restoreBackup(admin, v1Backup, "replace");
-    expect(result.safetyBackup).toContain(path.join("backups", admin.id));
+    expect(result.safetyBackup).toMatch(/^safety-before-restore-/);
 
     const entries = await prisma.vocabulary.findMany({ where: { normalizedKey: { in: ["deprecate", "throughput", "mitigate"] } } });
     expect(entries.map((v) => [v.normalizedKey, v.ownerScope, v.ownerId]).sort()).toEqual([
@@ -569,7 +590,8 @@ describe("v1 backups restored by an admin", () => {
     const conversation = await prisma.aIConversation.findFirstOrThrow({ where: { userId: admin.id }, include: { messages: true } });
     expect(conversation.contextVocabularyIds).toEqual([deprecate.id]);
     expect(conversation.messages).toHaveLength(1);
-    expect(await prisma.aIUsageLog.count({ where: { userId: admin.id } })).toBe(1);
+    // AI cost records are never restored (they feed the system-wide budget).
+    expect(await prisma.aIUsageLog.count({ where: { userId: admin.id } })).toBe(usageBefore);
     const item = await prisma.importJobItem.findFirstOrThrow({ where: { job: { userId: admin.id } } });
     expect(item.savedVocabularyId).toBe(deprecate.id);
     const session = await prisma.learningSession.findFirstOrThrow({ where: { userId: admin.id }, include: { items: true } });
@@ -594,7 +616,7 @@ describe("v1 backups restored by a regular user", () => {
     const u = await createTestUser();
     const sharedBefore = await prisma.vocabulary.count({ where: { ownerScope: "shared" } });
     const result = await restoreBackup(u, v1Backup, "merge");
-    expect(result.safetyBackup).toContain(path.join("backups", u.id));
+    expect(result.safetyBackup).toMatch(/^safety-before-merge-/);
 
     const own = await prisma.vocabulary.findMany({ where: { ownerId: u.id }, orderBy: { normalizedKey: "asc" } });
     expect(own.map((v) => [v.normalizedKey, v.ownerScope])).toEqual([
@@ -627,29 +649,30 @@ describe("safety backups", () => {
     await seedTestData(2);
   });
 
-  it("are written under the user's own folder and listed only for that user", async () => {
+  it("are stored in the database for the user only, newest 10 kept", async () => {
     const a = await createTestUser();
     const b = await createTestUser();
-    const file = await writeSafetyBackup(a.id, "before-delete");
-    expect(file).toContain(path.join("backups", a.id) + path.sep);
-    const abs = path.resolve(process.cwd(), file);
-    expect(JSON.parse(fs.readFileSync(abs, "utf8"))).toMatchObject({ schemaVersion: 2 });
-    expect(listSafetyBackups(a.id).map((f) => f.file)).toContain(path.basename(file));
-    expect(listSafetyBackups(b.id)).toEqual([]);
-    await expect(writeSafetyBackup("../evil", "x")).rejects.toThrow();
-    expect(() => listSafetyBackups("../evil")).toThrow();
+    const label = await writeSafetyBackup(a.id, "before-delete");
+    expect(label).toMatch(/^safety-before-delete-.*\.json$/);
+    const row = await prisma.safetyBackup.findFirstOrThrow({ where: { userId: a.id } });
+    expect(JSON.parse(row.payload)).toMatchObject({ schemaVersion: 2 });
+    expect(row.size).toBe(Buffer.byteLength(row.payload));
+    expect((await listSafetyBackups(a.id)).map((f) => f.file)).toEqual([label]);
+    expect(await listSafetyBackups(b.id)).toEqual([]);
+    await expect(writeSafetyBackup(a.id, "../evil")).rejects.toThrow();
+    for (let i = 0; i < 11; i++) await writeSafetyBackup(a.id, "before-merge");
+    expect(await prisma.safetyBackup.count({ where: { userId: a.id } })).toBe(10);
+    expect(await prisma.safetyBackup.count({ where: { userId: a.id, reason: "before-delete" } })).toBe(0);
   });
 
-  it("the bulk delete route writes its safety backup under the caller's folder", async () => {
+  it("the bulk delete route saves a safety backup listed for the caller", async () => {
     const a = await createTestUser();
     const own = await saveVocabulary(a, draftDocument("bulkdeleteword"), { source: "MANUAL" });
     const res = await bulkPOST(authedRequest(a, "POST", "/api/vocabulary/bulk", { action: "delete", ids: [own.id] }), noParams);
     expect(res.status).toBe(200);
     const body = (await res.json()) as { safetyBackup: string };
-    expect(body.safetyBackup).toContain(path.join("backups", a.id) + path.sep);
+    expect(body.safetyBackup).toMatch(/^safety-before-delete-/);
     const list = await backupGET(authedRequest(a, "GET", "/api/backup?list=1"), noParams);
-    expect(((await list.json()) as { safetyBackups: { file: string }[] }).safetyBackups.map((f) => f.file)).toContain(
-      path.basename(body.safetyBackup),
-    );
+    expect(((await list.json()) as { safetyBackups: { file: string }[] }).safetyBackups.map((f) => f.file)).toContain(body.safetyBackup);
   });
 });

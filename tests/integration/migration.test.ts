@@ -2,9 +2,13 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import Database from "better-sqlite3";
-import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { afterAll, beforeAll, describe as baseDescribe, expect, it } from "vitest";
 import type { PrismaClient } from "@/generated/prisma/client";
 import { createPrismaClient } from "@/server/db-factory";
+
+// These upgrade tests replay the SQLite migration history on SQLite files; PostgreSQL starts from
+// its own baseline (prisma/postgres/migrations), so they do not apply to a PostgreSQL run.
+const describe = process.env.INTEGRATION_DATABASE_URL ? baseDescribe.skip : baseDescribe;
 
 /**
  * The multi-user migration moves every existing single-user row to the pre-created

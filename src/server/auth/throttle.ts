@@ -37,6 +37,24 @@ export interface ThrottleKey {
 
 /** Rows older than this are deleted whenever an attempt is recorded. */
 const RETENTION_MS = 24 * 60 * 60_000;
+/**
+ * Hard cap on stored attempts: a flood from spoofed addresses could otherwise grow the table without
+ * limit inside the 24 hours. Past it the oldest rows go first; the newest (the ones limits use) stay.
+ */
+export const MAX_ATTEMPT_ROWS = 100_000;
+
+/** Delete the oldest attempts beyond `max` rows. Call inside the write lock. */
+export async function pruneAttempts(max = MAX_ATTEMPT_ROWS): Promise<number> {
+  const total = await prisma.authAttempt.count();
+  if (total <= max) return 0;
+  const overflow = await prisma.authAttempt.findMany({
+    orderBy: [{ createdAt: "asc" }, { id: "asc" }],
+    take: total - max,
+    select: { id: true },
+  });
+  const { count } = await prisma.authAttempt.deleteMany({ where: { id: { in: overflow.map((r) => r.id) } } });
+  return count;
+}
 
 export function hashKey(value: string): string {
   return createHash("sha256").update(value).digest("hex");
@@ -118,6 +136,7 @@ async function insertAttempts(keys: ThrottleKey[], now: Date): Promise<string[]>
     ),
     prisma.authAttempt.deleteMany({ where: { createdAt: { lt: new Date(now.getTime() - RETENTION_MS) } } }),
   ]);
+  await pruneAttempts();
   return (rows.slice(0, keys.length) as { id: string }[]).map((r) => r.id);
 }
 

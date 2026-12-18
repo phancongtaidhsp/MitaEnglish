@@ -147,6 +147,7 @@ model User {
   oauthAccounts      OAuthAccount[]
   sessions           AuthSession[]
   emailTokens        EmailToken[]
+  safetyBackups      SafetyBackup[]
   profile            UserProfile?
   settings           Setting[]
   categoryPrefs      UserCategoryPref[]
@@ -890,6 +891,23 @@ model ImportJobItem {
 
   @@unique([jobId, order])
   @@index([jobId, status])
+}
+
+/// A copy of one user's own data taken before a restore or a bulk delete (the 10 newest are kept).
+/// Stored in the database, not on disk, so it survives container redeploys and goes with the account.
+model SafetyBackup {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// before-restore | before-merge | before-delete
+  reason    String
+  createdAt DateTime @default(now())
+  /// Length of `payload` in bytes.
+  size      Int
+  /// The backup document (the same JSON as a download from Settings → Backup).
+  payload   String
+
+  @@index([userId, createdAt])
 }
 
 /// One-time links sent by email (phase 2b). Only a SHA-256 of the token is stored; the raw token is in

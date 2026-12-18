@@ -2,7 +2,7 @@ import "server-only";
 import { prisma, withWriteLock } from "@/server/db";
 import { AppError, notFound } from "@/server/errors";
 import { logger } from "@/server/logger";
-import { removeSafetyBackups } from "@/server/backup/service";
+import { removeLegacySafetyBackupFiles } from "@/server/backup/service";
 import { normalizeEmail } from "./email";
 import { verifyPassword } from "./password";
 import type { AuthUser } from "./types";
@@ -69,7 +69,7 @@ export async function deleteUserAccount(userId: string, opts: { actorId: string 
   logger.info("account.deleted", { userId, actorId: opts.actorId, self: opts.actorId === userId });
   // Files last: the database deletion is what matters; a leftover folder is only logged.
   try {
-    removeSafetyBackups(userId);
+    removeLegacySafetyBackupFiles(userId);
   } catch (error) {
     logger.warn("account.delete.backups", { errorName: error instanceof Error ? error.name : typeof error });
   }

@@ -17,6 +17,7 @@ import { getAiConfig } from "../src/server/ai/config";
 import { generateVocabulary } from "../src/server/ai/services";
 import { actorById } from "../src/server/vocabulary/access";
 import { LEGACY_OWNER_ID } from "../src/server/auth/constants";
+import { closeWriteLockConnection } from "../src/server/write-lock";
 import { ROADMAP_CATEGORIES } from "../src/lib/vocabulary/constants";
 
 async function main() {
@@ -60,7 +61,10 @@ async function main() {
   }
 }
 
-main().catch((e) => {
-  console.error(e instanceof Error ? e.message : e);
-  process.exit(1);
-});
+main()
+  // On PostgreSQL the write lock holds a connection open; close it so the script can exit.
+  .then(() => closeWriteLockConnection())
+  .catch((e) => {
+    console.error(e instanceof Error ? e.message : e);
+    process.exit(1);
+  });

@@ -33,7 +33,7 @@ export default async function SettingsPage() {
         profile={profile}
         ai={{ enabled: ai.enabled, reason: ai.reason, allowed: canUseAi(user), provider: ai.provider, model: ai.model }}
         achievements={achievements}
-        safetyBackups={listSafetyBackups(user.id).slice(0, 5)}
+        safetyBackups={(await listSafetyBackups(user.id)).slice(0, 5)}
       />
     </PageContainer>
   );

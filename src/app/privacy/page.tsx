@@ -117,8 +117,9 @@ const sections: { title: string; body: React.ReactNode }[] = [
         <li>
           <b>Delete your account</b> on the Account page. Deletion is immediate and permanent: your account and all your data, including
           your own backups on the server, are removed. The cost records of AI requests you made are kept without any link to you, so the
-          server&apos;s budget stays correct. Copies of the whole database that the operator makes when upgrading the app are not changed;
-          they are kept until the operator deletes them.
+          server&apos;s budget stays correct. Backups of the whole database are not changed: copies the operator makes when upgrading the
+          app are kept until the operator deletes them, and the hosting provider&apos;s automatic backups and snapshots (if the app is
+          hosted) are kept for their retention period.
         </li>
       </ul>
     ),

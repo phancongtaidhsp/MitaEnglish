@@ -4,6 +4,7 @@ import { Prisma } from "@/generated/prisma/client";
 import { prisma, withWriteLock } from "@/server/db";
 import { badRequest } from "@/server/errors";
 import { databaseFilePath } from "@/server/db-factory";
+import { databaseProvider } from "@/server/db-provider";
 import { logger } from "@/server/logger";
 import type { Actor } from "@/server/auth/types";
 import { SHARED_SCOPE, visibleVocabularyWhere } from "@/server/vocabulary/access";
@@ -105,50 +106,53 @@ export async function previewRestore(actor: Actor, input: unknown) {
 // ───────────────────────────── Safety backups ─────────────────────────────
 
 const SAFE_NAME = /^[A-Za-z0-9_-]{1,64}$/;
+const SAFETY_BACKUPS_KEPT = 10;
 
-function backupRoot() {
-  return path.join(path.dirname(databaseFilePath()), "backups");
+function safetyLabel(reason: string, createdAt: Date): string {
+  return `safety-${reason}-${createdAt.toISOString().replace(/[:.]/g, "-")}.json`;
 }
 
-/** data/backups/<userId>/ — only ever the caller's own folder. */
-function userBackupDir(userId: string) {
-  if (!SAFE_NAME.test(userId)) throw badRequest("Invalid user id for a backup folder.");
-  return path.join(backupRoot(), userId);
-}
-
-/** Write a backup of the user's own data to data/backups/<userId>/ before a destructive operation. */
+/**
+ * Save a backup of the user's own data before a destructive operation (restore, bulk delete) and
+ * keep their 10 newest. Stored in the `SafetyBackup` table (phase 3): it survives container
+ * redeploys and is deleted with the account. Returns the backup's label.
+ */
 export async function writeSafetyBackup(userId: string, reason: string): Promise<string> {
   if (!SAFE_NAME.test(reason)) throw badRequest("Invalid safety backup reason.");
-  const dir = userBackupDir(userId);
-  fs.mkdirSync(dir, { recursive: true });
-  const file = path.join(dir, `safety-${reason}-${new Date().toISOString().replace(/[:.]/g, "-")}.json`);
-  fs.writeFileSync(file, JSON.stringify(await createBackup(userId)));
-  // Keep the 10 most recent safety backups of this user.
-  const old = fs
-    .readdirSync(dir)
-    .filter((f) => f.startsWith("safety-"))
-    .sort()
-    .reverse()
-    .slice(10);
-  for (const f of old) fs.rmSync(path.join(dir, f), { force: true });
-  return path.relative(process.cwd(), file);
+  const payload = JSON.stringify(await createBackup(userId));
+  const createdAt = new Date();
+  await withWriteLock(() =>
+    prisma.$transaction(async (tx) => {
+      await tx.safetyBackup.create({ data: { userId, reason, createdAt, size: Buffer.byteLength(payload), payload } });
+      const old = await tx.safetyBackup.findMany({
+        where: { userId },
+        orderBy: [{ createdAt: "desc" }, { id: "desc" }],
+        skip: SAFETY_BACKUPS_KEPT,
+        select: { id: true },
+      });
+      if (old.length > 0) await tx.safetyBackup.deleteMany({ where: { userId, id: { in: old.map((o) => o.id) } } });
+    }),
+  );
+  return safetyLabel(reason, createdAt);
 }
 
-/** The user's own safety backups, newest first. */
-export function listSafetyBackups(userId: string): { file: string; size: number }[] {
-  const dir = userBackupDir(userId);
-  if (!fs.existsSync(dir)) return [];
-  return fs
-    .readdirSync(dir)
-    .filter((f) => f.endsWith(".json"))
-    .sort()
-    .reverse()
-    .map((f) => ({ file: f, size: fs.statSync(path.join(dir, f)).size }));
+/** The user's own safety backups, newest first (labels and sizes, never the content). */
+export async function listSafetyBackups(userId: string): Promise<{ file: string; size: number }[]> {
+  const rows = await prisma.safetyBackup.findMany({
+    where: { userId },
+    orderBy: [{ createdAt: "desc" }, { id: "desc" }],
+    select: { reason: true, createdAt: true, size: true },
+  });
+  return rows.map((r) => ({ file: safetyLabel(r.reason, r.createdAt), size: r.size }));
 }
 
-/** Delete all of a user's safety backups (used when the account is deleted). */
-export function removeSafetyBackups(userId: string): void {
-  fs.rmSync(userBackupDir(userId), { recursive: true, force: true });
+/**
+ * Delete the user's safety backups written as files before phase 3 (data/backups/<userId>/, SQLite
+ * installs only). The table rows go with the account (cascade).
+ */
+export function removeLegacySafetyBackupFiles(userId: string): void {
+  if (databaseProvider() !== "sqlite" || !SAFE_NAME.test(userId)) return;
+  fs.rmSync(path.join(path.dirname(databaseFilePath()), "backups", userId), { recursive: true, force: true });
 }
 
 // ───────────────────────────── Restore ─────────────────────────────

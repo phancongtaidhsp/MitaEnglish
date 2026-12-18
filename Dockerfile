@@ -1,5 +1,8 @@
-# VocabFlow — single-container image (Next.js + SQLite).
-# Data lives in /app/data, mounted as a persistent volume by docker-compose.yml.
+# VocabFlow — single-container image (Next.js).
+# SQLite by default: data lives in /app/data, mounted as a persistent volume by docker-compose.yml.
+# PostgreSQL (AWS, phase 3): build with `--build-arg DATABASE_PROVIDER=postgresql` and pass a
+# postgres:// DATABASE_URL at run time (see docs/DEPLOY_AWS.md). The Prisma client is generated for
+# one provider, so an image only works with the database it was built for.
 FROM node:22-bookworm-slim AS base
 ENV NEXT_TELEMETRY_DISABLED=1 \
     PNPM_HOME=/pnpm \
@@ -16,8 +19,13 @@ COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 RUN pnpm install --frozen-lockfile
 
 FROM deps AS build
+ARG DATABASE_PROVIDER=sqlite
 COPY . .
-RUN pnpm exec prisma generate && pnpm build
+# prisma.config.ts picks the schema from DATABASE_URL; any URL of the right kind will do (the build
+# never connects to the database).
+RUN if [ "$DATABASE_PROVIDER" = "postgresql" ]; then export DATABASE_URL=postgresql://build@localhost:5432/build; fi \
+ && pnpm exec prisma generate \
+ && pnpm build
 
 FROM base AS runtime
 ENV NODE_ENV=production \

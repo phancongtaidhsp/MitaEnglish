@@ -37,7 +37,7 @@ export const POST = route(async (req, _params, user) => {
     case "delete": {
       // Refuse (403/404/409) before writing a backup for a delete that cannot happen.
       await assertVocabularyDeletable(user, body.ids);
-      // Per-user safety backup: the caller's own data only (data/backups/<userId>/).
+      // Per-user safety backup of the caller's own data only (stored in the SafetyBackup table).
       const safetyBackup = await writeSafetyBackup(user.id, "before-delete");
       const result = await deleteVocabulary(user, body.ids);
       return { ...result, safetyBackup };

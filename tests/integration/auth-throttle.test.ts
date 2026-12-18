@@ -6,7 +6,7 @@ import { POST as googlePOST } from "@/app/api/auth/google/route";
 import { PUT as passwordPUT } from "@/app/api/auth/password/route";
 import { prisma } from "@/server/db";
 import { ensureSetupCode } from "@/server/auth/setup-code";
-import { hashKey } from "@/server/auth/throttle";
+import { hashKey, MAX_ATTEMPT_ROWS, pruneAttempts } from "@/server/auth/throttle";
 import { authedRequest, createTestUser, resetDatabase, TEST_USER_PASSWORD } from "./helpers";
 
 const ORIGIN = "http://127.0.0.1:3000";
@@ -167,5 +167,19 @@ describe("sign-up and setup-code throttling", () => {
     }
     // Another IP still can claim with the right code.
     expect((await register({ email: "owner@example.com", password: PASSWORD, setupCode: code! }, "203.0.113.31")).status).toBe(201);
+  });
+});
+
+describe("attempt table cap", () => {
+  it("drops the oldest attempts beyond the cap and keeps the newest", async () => {
+    expect(MAX_ATTEMPT_ROWS).toBe(100_000);
+    const base = Date.now() - 60_000;
+    for (let i = 0; i < 7; i++) {
+      await prisma.authAttempt.create({ data: { kind: "LOGIN_IP", key: hashKey(`ip-${i}`), createdAt: new Date(base + i * 1000) } });
+    }
+    expect(await pruneAttempts(5)).toBe(2);
+    const left = await prisma.authAttempt.findMany({ orderBy: { createdAt: "asc" }, select: { key: true } });
+    expect(left.map((r) => r.key)).toEqual([2, 3, 4, 5, 6].map((i) => hashKey(`ip-${i}`)));
+    expect(await pruneAttempts(5)).toBe(0);
   });
 });

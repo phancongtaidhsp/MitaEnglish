@@ -90,7 +90,8 @@ export function rowToDocument(v: VocabularyWithDocument, personal: { sourceConte
     mnemonic: v.mnemonic,
     usageNotes: notes("USAGE_NOTE").map((n) => n.label),
     relatedWords: notes("RELATED_WORD").map((n) => n.label),
-    tags: v.tags.map((t) => t.tag.name),
+    // Alphabetical, so the order is the same on SQLite and PostgreSQL.
+    tags: v.tags.map((t) => t.tag.name).sort((a, b) => a.localeCompare(b)),
     sourceContext: personal?.sourceContext ?? null,
   });
 }

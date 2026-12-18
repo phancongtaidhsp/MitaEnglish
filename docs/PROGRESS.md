@@ -1,6 +1,6 @@
 # VocabFlow — Progress
 
-_Last updated: 2026-12-18 (phase 2b built on `main`, not committed yet)_
+_Last updated: 2026-12-18 (phase 3 app side built on `main`, not committed yet)_
 
 ## Current phase
 
@@ -12,9 +12,14 @@ admin account has been claimed. Design: `docs/superpowers/specs/2026-12-16-multi
 **Phase 2a: done and rolled out** (`4b75620`, merged, pushed; real database upgraded 2026-12-18, backup
 `data/backups/pre-migrate-20261218-143137.db`): sign-in throttling, immediate account deletion, privacy page.
 
-**Phase 2b: built** (uncommitted on `main`): email confirmation and password reset by email over SMTP — see
-"Phase 2b" below. The real database does not have its migration yet. **Next:** phase 3 (AWS: PostgreSQL, Amazon
-SES as the SMTP server, HTTPS, domain).
+**Phase 2b: done and rolled out** (`875831b`, `7e5a171`, pushed; real database upgraded 2026-12-18, backup
+`data/backups/pre-migrate-20261218-161406.db`): email confirmation and password reset by email over SMTP. Email
+stays off on the real server until SMTP settings are added.
+
+**Phase 3: app side built** (uncommitted on `main`): PostgreSQL support next to SQLite, AWS-ready container and
+runbook (`docs/DEPLOY_AWS.md`), and the open items from 2a/2b — see "Phase 3" below. **Nothing is deployed and no
+AWS resource exists.** Next: the owner approves the AWS resource list and estimate, provides AWS access as a CLI
+profile (never a password), fills in the privacy page; then deploy per the runbook.
 
 **State on 2026-12-18:** typecheck, lint, 172 unit and 577 integration tests green on `main`; seed valid
 (106 READY entries, all `AI_REVIEWED`, none `HUMAN_VERIFIED`). No `OPENAI_API_KEY`, Google OAuth client or
@@ -22,6 +27,54 @@ SES as the SMTP server, HTTPS, domain).
 
 The single-user app before it was complete and **re-audited against the original specification** (every bullet
 of §4–§27, checked in code). Those results are in `docs/VERIFICATION_REPORT.md` and the re-audit section below.
+
+## Phase 3 (2026-12-18)
+
+**Built** (decisions #41–#43)
+
+- PostgreSQL alongside SQLite, chosen by `DATABASE_URL` (`src/server/db-provider.ts`, `prisma.config.ts`):
+  generated `prisma/postgres/schema.prisma` (`pnpm db:schema:pg`, unit test keeps it in step), migrations in
+  `prisma/postgres/migrations` (baseline + CHECK constraints replacing the SQLite triggers), `@prisma/adapter-pg`
+  pool (`DATABASE_POOL_SIZE`). Case-insensitive search (`containsText`), JSON key filters (`jsonKeyEquals`),
+  key-order-insensitive JSON comparison (`sameJson`, revalidation was never idempotent on `jsonb`).
+- Write lock across app instances: a PostgreSQL advisory lock on a dedicated connection inside the in-process
+  queue; `closeWriteLockConnection()` at the end of the seed and write scripts (found when the container's
+  seed never exited).
+- Database TLS: one `DATABASE_URL` with `sslmode=verify-full&sslrootcert=…`; `migrationEngineUrl()` translates
+  it for Prisma's migration engine, which ignores `verify-full` and would otherwise connect without TLS.
+- Safety backups moved from `data/backups/<user>/` files into the `SafetyBackup` table (SQLite migration
+  `20261218161927_phase3_safety_backups`; in the PostgreSQL baseline).
+- `pnpm db:copy-to-pg`: one-transaction copy of a SQLite file into an empty, migrated PostgreSQL (dates, booleans,
+  JSON converted; FK order from the catalog; refuses a non-empty target; sessions/attempts/links not copied).
+- `pnpm test:integration:pg` (`INTEGRATION_DATABASE_URL`, wipes that database); `tests/integration/postgres.test.ts`
+  proves the lock holds across connections.
+- Container: `--build-arg DATABASE_PROVIDER=postgresql`; HSTS header (ignored by browsers over plain HTTP).
+- Open items from 2a/2b fixed: restores no longer delete or import AI cost records (could hide spend from the
+  system budget); `AuthAttempt` capped at 100,000 rows (oldest dropped); upgrade copies are named after their
+  database (`pre-migrate-<db>-<time>.db`) and only the 10 newest per database are kept (older unnamed copies are
+  left for the operator to delete).
+
+- Fresh PostgreSQL installs get the unclaimed legacy-owner account (migration `20261218170200_legacy_owner`), so
+  the first admin can be claimed with the setup code from the log; the copy tool replaces that placeholder.
+
+**Review fixes (same day):** the write lock waits at most 2 minutes (`lock_timeout`, client query timeout,
+TCP keepalive) and then answers 503 `BUSY`; a lost lock connection is logged and replaced, and late events of an
+old connection can no longer orphan a newer one; migrations always verify the database certificate
+(`sslaccept=strict`); `pnpm test:integration:pg` refuses to wipe a database whose name does not say
+test/scratch/throwaway/tmp; card and tag order made identical on both databases; runbook copies data before the
+first start and claims admin with one task; connection budget and PostgreSQL ≥15 ownership noted; privacy page
+mentions the hosting provider's database backups.
+
+**Verified:** SQLite: typecheck, lint, format, 202 unit and 628 integration tests. PostgreSQL 14 (local, scratch):
+the whole integration suite (619 passed; the SQLite-only upgrade tests skipped) with the client generated for
+PostgreSQL, typecheck against that client, the cross-instance lock tests; the dev server on a copy of the QA
+database (every page 200, uppercase search, admin); `pnpm db:copy-to-pg` from the QA database (row counts equal,
+dates/booleans/JSON spot-checked, a second run refused); TLS: right CA connects (app and migrations), wrong CA
+refused (both). Container: `--build-arg DATABASE_PROVIDER=postgresql` image on an empty database → migrations,
+seed (106 entries), server up, pages 200, HSTS header. Not verified: anything on AWS (nothing exists there).
+
+**Open:** Prisma's pg adapter issues overlapping queries inside transactions (a pg deprecation warning, removed
+in pg 9: keep pg on 8.x until Prisma changes it); emails queued in memory; the `effect` audit warning (Prisma CLI).
 
 ## Phase 2b (2026-12-18)
 

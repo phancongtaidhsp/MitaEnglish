@@ -5,6 +5,7 @@ import { prisma, withWriteLock } from "@/server/db";
 import { conflict, notFound } from "@/server/errors";
 import { hashPassword } from "./password";
 import type { Role } from "./types";
+import { containsText } from "@/server/db-text";
 
 export const ADMIN_PAGE_SIZE = 20;
 const TEMP_PASSWORD_LENGTH = 16;
@@ -71,7 +72,7 @@ export async function listUsers(query: { q?: string; page?: number }): Promise<{
   const page = Math.max(1, Math.floor(query.page ?? 1));
   const where: Prisma.UserWhereInput = {
     ...claimed,
-    ...(q ? { OR: [{ email: { contains: q.toLowerCase() } }, { name: { contains: q } }] } : {}),
+    ...(q ? { OR: [{ email: containsText(q.toLowerCase()) }, { name: containsText(q) }] } : {}),
   };
   const [rows, total] = await Promise.all([
     prisma.user.findMany({

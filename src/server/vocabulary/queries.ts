@@ -12,6 +12,7 @@ import { addDaysToKey, dayKey, endOfLearningDay, startOfDayKey, startOfLearningD
 import { buildLearningTimeline, displayAnswer, overallAccuracy } from "@/lib/vocabulary/history";
 import { canEditContent, findVisibleVocabulary, readableVocabularyWhere, SHARED_SCOPE, visibleVocabularyWhere } from "./access";
 import { documentInclude, rowToDocument } from "./mapper";
+import { containsText } from "@/server/db-text";
 
 /** Everything the learning screen / detail page needs about one entry, for one learner. */
 export interface VocabularyView {
@@ -102,17 +103,19 @@ export async function getVocabularyLearning(actor: Actor, id: string) {
   const settings = await getSettings(actor.id);
   const scheduler = createScheduler(settings);
   const now = new Date();
-  const [cards, logs, attempts, progress, vocab] = await Promise.all([
+  const [unsortedCards, logs, attempts, progress, vocab] = await Promise.all([
     prisma.flashcard.findMany({
       where: { vocabularyId: id, userId: actor.id },
       include: { sense: { select: { order: true, meaningVi: true } } },
-      orderBy: [{ sense: { order: "asc" } }, { kind: "asc" }],
     }),
     prisma.reviewLog.findMany({ where: { vocabularyId: id, userId: actor.id }, orderBy: { reviewedAt: "desc" }, take: 100 }),
     prisma.exerciseAttempt.findMany({ where: { vocabularyId: id, userId: actor.id }, orderBy: { createdAt: "desc" }, take: 100 }),
     prisma.vocabularyProgress.findUnique({ where: { userId_vocabularyId: { userId: actor.id, vocabularyId: id } } }),
     prisma.vocabulary.findUnique({ where: { id }, select: { createdAt: true } }),
   ]);
+  // Sorted here, not by the database: SQLite orders enums as text, PostgreSQL by declaration.
+  const kindRank = (k: string) => (k === "RECOGNITION" ? 0 : 1);
+  const cards = unsortedCards.sort((a, b) => a.sense.order - b.sense.order || kindRank(a.kind) - kindRank(b.kind));
   const reviews = logs.map((l) => ({
     id: l.id,
     kind: l.kind,
@@ -227,11 +230,11 @@ export async function buildLibraryWhere(actor: Actor, f: VocabularyFilters): Pro
   if (f.q) {
     and.push({
       OR: [
-        { headword: { contains: f.q } },
-        { lemma: { contains: f.q } },
-        { senses: { some: { meaningVi: { contains: f.q } } } },
-        { senses: { some: { definitionEn: { contains: f.q } } } },
-        { progress: { some: mine({ personalNotes: { contains: f.q } }) } },
+        { headword: containsText(f.q) },
+        { lemma: containsText(f.q) },
+        { senses: { some: { meaningVi: containsText(f.q) } } },
+        { senses: { some: { definitionEn: containsText(f.q) } } },
+        { progress: { some: mine({ personalNotes: containsText(f.q) }) } },
       ],
     });
   }

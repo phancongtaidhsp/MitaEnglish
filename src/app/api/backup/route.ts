@@ -8,7 +8,7 @@ import { createBackup, listSafetyBackups, previewRestore, restoreBackup } from "
  * `?list=1` lists that user's automatic safety backups.
  */
 export const GET = route(async (req, _params, user) => {
-  if (req.nextUrl.searchParams.get("list")) return { safetyBackups: listSafetyBackups(user.id) };
+  if (req.nextUrl.searchParams.get("list")) return { safetyBackups: await listSafetyBackups(user.id) };
   const backup = await createBackup(user.id);
   return new NextResponse(JSON.stringify(backup), {
     headers: {

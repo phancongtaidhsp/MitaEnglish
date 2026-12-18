@@ -1,0 +1,945 @@
+// GENERATED from prisma/schema.prisma by `pnpm db:schema:pg` — do not edit by hand.
+// Same models for PostgreSQL (phase 3); migrations live in prisma/postgres/migrations.
+
+// VocabFlow database schema (PostgreSQL, Prisma 7 with the pg driver adapter).
+// See docs/DATABASE_DESIGN.md for the entity-relationship diagram and rationale.
+// All DateTime values are stored in UTC.
+
+generator client {
+  provider     = "prisma-client"
+  output       = "../../src/generated/prisma"
+  moduleFormat = "esm"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ───────────────────────────── Enums ─────────────────────────────
+
+enum ContentStatus {
+  DRAFT
+  INCOMPLETE
+  READY
+  ARCHIVED
+}
+
+enum VocabType {
+  WORD
+  PHRASE
+  COLLOCATION
+  PHRASAL_VERB
+  IDIOM
+  EXPRESSION
+}
+
+enum ContentSource {
+  SEED
+  MANUAL
+  AI
+  IMPORT
+}
+
+enum VerificationStatus {
+  UNREVIEWED
+  AI_REVIEWED
+  HUMAN_VERIFIED
+}
+
+enum Accent {
+  UK
+  US
+}
+
+enum ExampleKind {
+  WORKPLACE
+  IELTS_SPEAKING
+  IELTS_WRITING
+  DAILY
+  GENERAL
+}
+
+enum UsageNoteKind {
+  GRAMMAR_PATTERN
+  COMMON_MISTAKE
+  CONFUSED_WITH
+  USAGE_NOTE
+  RELATED_WORD
+}
+
+enum CardKind {
+  RECOGNITION
+  PRODUCTION
+}
+
+enum LearningStatus {
+  NEW
+  LEARNING
+  FAMILIAR
+  ACTIVE
+  MASTERED
+}
+
+enum SessionType {
+  DAILY
+  REVIEW
+  PRACTICE
+  WEAK
+  TOPIC
+  PLACEMENT
+}
+
+enum SessionStatus {
+  ACTIVE
+  PAUSED
+  COMPLETED
+  ABANDONED
+}
+
+enum SessionItemStatus {
+  PENDING
+  DONE
+  SKIPPED
+}
+
+enum ImportJobStatus {
+  PENDING
+  RUNNING
+  PAUSED
+  COMPLETED
+  FAILED
+  CANCELLED
+}
+
+enum ImportItemStatus {
+  PENDING
+  PROCESSING
+  GENERATED
+  FAILED
+  SAVED
+  REJECTED
+  /// A USER imported a word that is a visible shared entry: queued for them, no copy made (spec §7.4).
+  EXISTS_SHARED
+}
+
+// ───────────────────────── Accounts & auth ─────────────────────────
+
+/// A person who can sign in. Email is always stored trimmed and lower-case.
+/// The pre-created "legacy-owner" (claimedAt = null) owns the data from the single-user era.
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  /// Set when Google confirms the email address or the user opens a confirmation or reset link.
+  emailVerified DateTime?
+  name          String?
+  /// Avatar URL from Google.
+  image         String?
+  /// Null for Google-only accounts.
+  passwordHash  String?
+  /// USER | ADMIN
+  role          String    @default("USER")
+  /// Admins always have AI access regardless of this flag.
+  aiAccess      Boolean   @default(false)
+  /// Disabled users cannot sign in and their sessions are rejected.
+  disabledAt    DateTime?
+  /// Null only for the unclaimed legacy owner.
+  claimedAt     DateTime?
+  createdAt     DateTime  @default(now())
+  lastLoginAt   DateTime?
+
+  oauthAccounts      OAuthAccount[]
+  sessions           AuthSession[]
+  emailTokens        EmailToken[]
+  safetyBackups      SafetyBackup[]
+  profile            UserProfile?
+  settings           Setting[]
+  categoryPrefs      UserCategoryPref[]
+  ownedVocabularies  Vocabulary[]
+  collections        Collection[]
+  flashcards         Flashcard[]
+  reviewLogs         ReviewLog[]
+  exercises          Exercise[]
+  exerciseAttempts   ExerciseAttempt[]
+  vocabularyProgress VocabularyProgress[]
+  learningSessions   LearningSession[]
+  dailyProgress      DailyProgress[]
+  xpEvents           XpEvent[]
+  achievements       UserAchievement[]
+  aiConversations    AIConversation[]
+  aiResponseCache    AIResponseCache[]
+  aiUsageLogs        AIUsageLog[]
+  importJobs         ImportJob[]
+}
+
+model OAuthAccount {
+  id                String   @id @default(cuid())
+  userId            String
+  user              User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// "google"
+  provider          String
+  /// Google "sub"
+  providerAccountId String
+  createdAt         DateTime @default(now())
+
+  @@unique([provider, providerAccountId])
+  @@index([userId])
+}
+
+model AuthSession {
+  /// SHA-256 (hex) of the random session token; the token itself only lives in the cookie.
+  id         String   @id
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt  DateTime @default(now())
+  expiresAt  DateTime
+  lastSeenAt DateTime @default(now())
+  /// Truncated to 200 characters; only shown so the user can recognise the device.
+  userAgent  String?
+
+  @@index([userId])
+}
+
+/// System-wide configuration, editable by admins only.
+model SystemSetting {
+  key       String   @id
+  value     Json
+  updatedAt DateTime @updatedAt
+}
+
+// ─────────────────────── Profile & settings ───────────────────────
+
+model UserProfile {
+  userId             String   @id
+  user               User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  displayName        String   @default("Learner")
+  nativeLanguage     String   @default("Vietnamese")
+  targetLanguage     String   @default("English")
+  currentLevel       String   @default("B1-B2")
+  targetLevel        String   @default("C1")
+  ieltsSpeakingGoal  String   @default("6.5-7.5")
+  ieltsWritingGoal   String   @default("6.5-7.5")
+  profession         String   @default("Software Engineer")
+  experienceYears    Int      @default(5)
+  specialization     String   @default("Backend Engineering")
+  location           String   @default("Da Nang, Vietnam")
+  workEnvironment    String   @default("International technology company")
+  technicalInterests Json
+  personalInterests  Json
+  preferredTopics    Json
+  updatedAt          DateTime @updatedAt
+}
+
+/// Per-user key/value settings; every value is validated by a Zod schema in src/server/settings.
+model Setting {
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  key       String
+  value     Json
+  updatedAt DateTime @updatedAt
+
+  @@id([userId, key])
+}
+
+/// A user's override of a roadmap category; null fields fall back to RoadmapCategory.
+model UserCategoryPref {
+  userId      String
+  user        User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  categoryKey String
+  category    RoadmapCategory @relation(fields: [categoryKey], references: [key], onDelete: Cascade)
+  enabled     Boolean?
+  priority    Int?
+  target      Int?
+
+  @@id([userId, categoryKey])
+}
+
+// ─────────────────────────── Vocabulary ───────────────────────────
+
+model RoadmapCategory {
+  key          String             @id
+  name         String
+  description  String
+  target       Int
+  priority     Int                @default(3)
+  sortOrder    Int
+  enabled      Boolean            @default(true)
+  vocabularies Vocabulary[]
+  topics       Topic[]
+  userPrefs    UserCategoryPref[]
+}
+
+model Topic {
+  id           String           @id @default(cuid())
+  name         String           @unique
+  categoryKey  String?
+  category     RoadmapCategory? @relation(fields: [categoryKey], references: [key], onDelete: SetNull)
+  vocabularies Vocabulary[]
+}
+
+model Vocabulary {
+  id                String             @id @default(cuid())
+  /// Null for the shared library; otherwise the private owner.
+  ownerId           String?
+  owner             User?              @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  /// "shared" or the owner's user id (non-null, so it can take part in unique constraints).
+  ownerScope        String             @default("shared")
+  headword          String
+  /// Lower-case normalised headword; prevents duplicate entries within one scope.
+  normalizedKey     String
+  lemma             String
+  type              VocabType          @default(WORD)
+  cefr              String?
+  cefrEstimated     Boolean            @default(true)
+  categoryKey       String?
+  category          RoadmapCategory?   @relation(fields: [categoryKey], references: [key], onDelete: SetNull)
+  topicId           String?
+  topic             Topic?             @relation(fields: [topicId], references: [id], onDelete: SetNull)
+  subtopic          String?
+  priority          Int                @default(3)
+  formality         String?
+  registerNote      String?
+  ukUsNote          String?
+  mnemonic          String?
+  contentStatus     ContentStatus      @default(DRAFT)
+  /// True when the learner explicitly keeps the entry as a draft.
+  keepAsDraft       Boolean            @default(false)
+  completenessScore Int                @default(0)
+  /// Blocking completeness issues ({ path, section, message }[]).
+  missingFields     Json
+  contentSource     ContentSource      @default(MANUAL)
+  verification      VerificationStatus @default(UNREVIEWED)
+  /// Per-section provenance: { [section]: { source, manual, model?, updatedAt } }.
+  fieldProvenance   Json
+  aiModel           String?
+  promptVersion     String?
+  archivedAt        DateTime?
+  createdAt         DateTime           @default(now())
+  updatedAt         DateTime           @updatedAt
+
+  senses         VocabularySense[]
+  pronunciations Pronunciation[]
+  wordFamily     WordFamily[]
+  usageNotes     UsageNote[]
+  tags           VocabularyTag[]
+  collections    CollectionItem[]
+  flashcards     Flashcard[]
+  reviewLogs     ReviewLog[]
+  attempts       ExerciseAttempt[]    @relation("AttemptVocabulary")
+  confusions     ExerciseAttempt[]    @relation("AttemptConfusedWith")
+  exercises      Exercise[]
+  progress       VocabularyProgress[]
+
+  @@unique([ownerScope, normalizedKey])
+  @@index([ownerId])
+  @@index([contentStatus])
+  @@index([categoryKey])
+  @@index([cefr])
+  @@index([createdAt])
+}
+
+model Pronunciation {
+  id           String     @id @default(cuid())
+  vocabularyId String
+  vocabulary   Vocabulary @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+  accent       Accent
+  ipa          String
+
+  @@unique([vocabularyId, accent])
+}
+
+model VocabularySense {
+  id                   String     @id @default(cuid())
+  vocabularyId         String
+  vocabulary           Vocabulary @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+  order                Int
+  partOfSpeech         String
+  /// Grammar details (transitivity, countability, verb forms, ...), validated by Zod.
+  grammar              Json
+  meaningVi            String
+  definitionEn         String
+  senseNoteVi          String?
+  synonymException     String?
+  collocationException String?
+
+  examples     ExampleSentence[]
+  synonyms     Synonym[]
+  antonyms     Antonym[]
+  collocations Collocation[]
+  flashcards   Flashcard[]
+
+  @@unique([vocabularyId, order])
+}
+
+model ExampleSentence {
+  id         String          @id @default(cuid())
+  senseId    String
+  sense      VocabularySense @relation(fields: [senseId], references: [id], onDelete: Cascade)
+  order      Int
+  kind       ExampleKind
+  context    String?
+  en         String
+  vi         String
+  highlights Json
+  source     ContentSource   @default(MANUAL)
+
+  @@index([senseId])
+  @@index([kind])
+}
+
+model Synonym {
+  id           String          @id @default(cuid())
+  senseId      String
+  sense        VocabularySense @relation(fields: [senseId], references: [id], onDelete: Cascade)
+  order        Int
+  word         String
+  meaningVi    String
+  partOfSpeech String?
+  note         String
+  example      String
+  source       ContentSource   @default(MANUAL)
+
+  @@index([senseId])
+}
+
+model Antonym {
+  id        String          @id @default(cuid())
+  senseId   String
+  sense     VocabularySense @relation(fields: [senseId], references: [id], onDelete: Cascade)
+  order     Int
+  word      String
+  meaningVi String
+  note      String?
+
+  @@index([senseId])
+}
+
+model Collocation {
+  id         String          @id @default(cuid())
+  senseId    String
+  sense      VocabularySense @relation(fields: [senseId], references: [id], onDelete: Cascade)
+  order      Int
+  phrase     String
+  meaningVi  String
+  example    String
+  exampleVi  String
+  highlights Json
+  source     ContentSource   @default(MANUAL)
+
+  @@index([senseId])
+}
+
+model WordFamily {
+  id           String     @id @default(cuid())
+  vocabularyId String
+  vocabulary   Vocabulary @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+  order        Int
+  word         String
+  partOfSpeech String
+  meaningVi    String?
+
+  @@index([vocabularyId])
+}
+
+/// Grammar patterns, common mistakes, confusables, usage notes and related words.
+model UsageNote {
+  id           String        @id @default(cuid())
+  vocabularyId String
+  vocabulary   Vocabulary    @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+  kind         UsageNoteKind
+  order        Int
+  /// pattern | incorrect sentence | confused word | note text | related word
+  label        String
+  /// example | correct sentence | example
+  value        String?
+  /// Vietnamese translation or explanation
+  explanation  String?
+
+  @@index([vocabularyId, kind])
+}
+
+model Tag {
+  id         String          @id @default(cuid())
+  /// "shared" or the owner's user id, like Vocabulary.ownerScope.
+  ownerScope String          @default("shared")
+  name       String
+  items      VocabularyTag[]
+
+  @@unique([ownerScope, name])
+}
+
+model VocabularyTag {
+  vocabularyId String
+  tagId        String
+  vocabulary   Vocabulary @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+  tag          Tag        @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@id([vocabularyId, tagId])
+}
+
+model Collection {
+  id          String           @id @default(cuid())
+  userId      String
+  user        User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name        String
+  description String?
+  createdAt   DateTime         @default(now())
+  items       CollectionItem[]
+
+  @@unique([userId, name])
+}
+
+model CollectionItem {
+  collectionId String
+  vocabularyId String
+  addedAt      DateTime   @default(now())
+  collection   Collection @relation(fields: [collectionId], references: [id], onDelete: Cascade)
+  vocabulary   Vocabulary @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+
+  @@id([collectionId, vocabularyId])
+}
+
+// ───────────────────── Spaced repetition (FSRS) ─────────────────────
+
+/// One FSRS card per sense and skill. Recognition and production are scheduled independently.
+model Flashcard {
+  id            String          @id @default(cuid())
+  userId        String
+  user          User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  senseId       String
+  sense         VocabularySense @relation(fields: [senseId], references: [id], onDelete: Cascade)
+  vocabularyId  String
+  vocabulary    Vocabulary      @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+  kind          CardKind
+  due           DateTime
+  stability     Float           @default(0)
+  difficulty    Float           @default(0)
+  elapsedDays   Int             @default(0)
+  scheduledDays Int             @default(0)
+  learningSteps Int             @default(0)
+  reps          Int             @default(0)
+  lapses        Int             @default(0)
+  /// ts-fsrs State: 0 New, 1 Learning, 2 Review, 3 Relearning
+  state         Int             @default(0)
+  lastReview    DateTime?
+  isLeech       Boolean         @default(false)
+  suspended     Boolean         @default(false)
+  /// Optimistic-concurrency version, incremented on every scheduling update.
+  version       Int             @default(0)
+  createdAt     DateTime        @default(now())
+  updatedAt     DateTime        @updatedAt
+  reviewLogs    ReviewLog[]
+
+  @@unique([userId, senseId, kind])
+  @@index([userId, due])
+  @@index([due])
+  @@index([vocabularyId])
+  @@index([state])
+}
+
+model ReviewLog {
+  id              String     @id @default(cuid())
+  userId          String
+  user            User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  cardId          String
+  card            Flashcard  @relation(fields: [cardId], references: [id], onDelete: Cascade)
+  vocabularyId    String
+  vocabulary      Vocabulary @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+  kind            CardKind
+  /// 1 Again, 2 Hard, 3 Good, 4 Easy
+  rating          Int
+  /// Card state *before* this review
+  state           Int
+  due             DateTime
+  stability       Float
+  difficulty      Float
+  elapsedDays     Int
+  lastElapsedDays Int
+  scheduledDays   Int
+  learningSteps   Int
+  reviewedAt      DateTime
+  /// Interval chosen by this review, in days (fractional for learning steps)
+  intervalDays    Float      @default(0)
+  durationMs      Int?
+  variant         String?
+  sessionId       String?
+  /// Idempotency key supplied by the client; prevents duplicate submissions (per user).
+  clientRequestId String
+  /// Full card snapshot before the review, used for exact undo.
+  previousCard    Json
+  dayKey          String
+
+  @@unique([userId, clientRequestId])
+  @@index([userId, reviewedAt])
+  @@index([reviewedAt])
+  @@index([cardId])
+  @@index([vocabularyId])
+  @@index([dayKey])
+}
+
+// ───────────────────────── Practice ─────────────────────────
+
+/// Stored, reusable exercises (AI-generated or saved from the tutor).
+model Exercise {
+  id            String      @id @default(cuid())
+  /// The learner the exercise was generated for; null for shared exercises.
+  userId        String?
+  user          User?       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  type          String
+  vocabularyId  String?
+  vocabulary    Vocabulary? @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+  source        String      @default("AI")
+  payload       Json
+  promptVersion String?
+  usedCount     Int         @default(0)
+  createdAt     DateTime    @default(now())
+
+  @@index([userId])
+  @@index([type])
+  @@index([vocabularyId])
+}
+
+model ExerciseAttempt {
+  id              String      @id @default(cuid())
+  userId          String
+  user            User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  exerciseType    String
+  exerciseId      String?
+  vocabularyId    String?
+  vocabulary      Vocabulary? @relation("AttemptVocabulary", fields: [vocabularyId], references: [id], onDelete: Cascade)
+  senseId         String?
+  /// RECOGNITION | PRODUCTION | MIXED
+  skill           String
+  /// SESSION | PRACTICE | WEAK | PLACEMENT
+  context         String
+  sessionId       String?
+  sessionItemId   String?
+  prompt          Json
+  userAnswer      String?
+  expectedAnswer  String?
+  isCorrect       Boolean?
+  score           Int?
+  /// EXACT | NORMALIZED | ALTERNATIVE | TYPO | SELF | AI | INCORRECT
+  gradingMethod   String
+  typoDetected    Boolean     @default(false)
+  hintUsed        Boolean     @default(false)
+  responseMs      Int?
+  feedback        Json?
+  confusedWithId  String?
+  confusedWith    Vocabulary? @relation("AttemptConfusedWith", fields: [confusedWithId], references: [id], onDelete: SetNull)
+  clientRequestId String
+  dayKey          String
+  createdAt       DateTime    @default(now())
+
+  @@unique([userId, clientRequestId])
+  @@index([userId, createdAt])
+  @@index([vocabularyId])
+  @@index([createdAt])
+  @@index([dayKey])
+  @@index([exerciseType])
+}
+
+/// One learner's state for one entry, including the learner's personal fields
+/// (favourite, notes, source context, queue/known/hidden markers).
+model VocabularyProgress {
+  userId                String
+  user                  User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  vocabularyId          String
+  vocabulary            Vocabulary     @relation(fields: [vocabularyId], references: [id], onDelete: Cascade)
+  isFavorite            Boolean        @default(false)
+  personalNotes         String?
+  sourceContext         String?
+  /// Set when the learner asks to learn this entry soon.
+  queuedAt              DateTime?
+  /// First introduction in a learning session.
+  introducedAt          DateTime?
+  /// Marked as already known (skipped from new-word introduction).
+  knownAt               DateTime?
+  /// "Don't teach me this word any more" (per learner).
+  hiddenAt              DateTime?
+  learningStatus        LearningStatus @default(NEW)
+  isWeak                Boolean        @default(false)
+  weakScore             Float          @default(0)
+  weakReasons           Json
+  recognitionAccuracy   Float?
+  productionAccuracy    Float?
+  recognitionReviews    Int            @default(0)
+  productionReviews     Int            @default(0)
+  productionSuccessDays Int            @default(0)
+  attempts              Int            @default(0)
+  correctAttempts       Int            @default(0)
+  lapses                Int            @default(0)
+  hintRate              Float          @default(0)
+  medianResponseMs      Int?
+  retrievability        Float?
+  stability             Float?
+  difficulty            Float?
+  nextDueAt             DateTime?
+  lastReviewedAt        DateTime?
+  weakSince             DateTime?
+  recoveredAt           DateTime?
+  updatedAt             DateTime       @updatedAt
+
+  @@id([userId, vocabularyId])
+  @@index([vocabularyId])
+  @@index([userId, learningStatus])
+  @@index([userId, isWeak])
+  @@index([userId, isFavorite])
+}
+
+// ───────────────────────── Sessions ─────────────────────────
+
+model LearningSession {
+  id           String                @id @default(cuid())
+  userId       String
+  user         User                  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  type         SessionType
+  status       SessionStatus         @default(ACTIVE)
+  dayKey       String
+  title        String
+  config       Json
+  currentIndex Int                   @default(0)
+  activeMs     Int                   @default(0)
+  startedAt    DateTime              @default(now())
+  pausedAt     DateTime?
+  completedAt  DateTime?
+  summary      Json?
+  updatedAt    DateTime              @updatedAt
+  items        LearningSessionItem[]
+
+  @@index([userId, status])
+  @@index([status])
+  @@index([dayKey])
+}
+
+model LearningSessionItem {
+  id           String            @id @default(cuid())
+  sessionId    String
+  session      LearningSession   @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  order        Int
+  /// WARM_UP | REVIEW | NEW | RETRIEVAL | CONTEXT | PRODUCTION | MISTAKES
+  step         String
+  /// INTRODUCE | FLASHCARD | EXERCISE
+  kind         String
+  vocabularyId String?
+  cardId       String?
+  exerciseType String?
+  payload      Json
+  optional     Boolean           @default(false)
+  status       SessionItemStatus @default(PENDING)
+  result       Json?
+  completedAt  DateTime?
+
+  @@unique([sessionId, order])
+  @@index([sessionId, status])
+}
+
+model DailyProgress {
+  userId              String
+  user                User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  dayKey              String
+  newWords            Int      @default(0)
+  reviews             Int      @default(0)
+  correctReviews      Int      @default(0)
+  attempts            Int      @default(0)
+  correctAttempts     Int      @default(0)
+  productionSuccesses Int      @default(0)
+  studyMs             Int      @default(0)
+  xp                  Int      @default(0)
+  sessionsCompleted   Int      @default(0)
+  updatedAt           DateTime @updatedAt
+
+  @@id([userId, dayKey])
+}
+
+// ───────────────────────── Gamification ─────────────────────────
+
+model XpEvent {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// Business key (e.g. review:<logId>), unique per user — prevents duplicate XP.
+  key       String
+  amount    Int
+  reason    String
+  dayKey    String
+  createdAt DateTime @default(now())
+
+  @@unique([userId, key])
+  @@index([userId, dayKey])
+  @@index([dayKey])
+}
+
+model Achievement {
+  key         String            @id
+  name        String
+  description String
+  icon        String
+  sortOrder   Int
+  unlocked    UserAchievement[]
+}
+
+model UserAchievement {
+  userId         String
+  user           User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  achievementKey String
+  achievement    Achievement @relation(fields: [achievementKey], references: [key], onDelete: Cascade)
+  unlockedAt     DateTime    @default(now())
+
+  @@id([userId, achievementKey])
+}
+
+// ───────────────────────── AI ─────────────────────────
+
+model AIConversation {
+  id                   String      @id @default(cuid())
+  userId               String
+  user                 User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title                String
+  contextVocabularyIds Json
+  createdAt            DateTime    @default(now())
+  updatedAt            DateTime    @updatedAt
+  messages             AIMessage[]
+
+  @@index([userId, updatedAt])
+}
+
+model AIMessage {
+  id             String         @id @default(cuid())
+  conversationId String
+  conversation   AIConversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  role           String
+  content        String
+  task           String?
+  structured     Json?
+  createdAt      DateTime       @default(now())
+
+  @@index([conversationId, createdAt])
+}
+
+model AIResponseCache {
+  /// Hash of the request; the user id is part of its input, so answers never cross users.
+  key           String    @id
+  userId        String
+  user          User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  task          String
+  model         String
+  promptVersion String
+  response      Json
+  hitCount      Int       @default(0)
+  createdAt     DateTime  @default(now())
+  lastHitAt     DateTime?
+  expiresAt     DateTime?
+
+  @@index([userId])
+  @@index([task])
+}
+
+model AIUsageLog {
+  id           String   @id @default(cuid())
+  /// Who caused the cost; null once that user deleted their account (the row is kept so
+  /// system-wide budgets still count it).
+  userId       String?
+  user         User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  task         String
+  provider     String
+  model        String
+  inputTokens  Int      @default(0)
+  outputTokens Int      @default(0)
+  /// Null when pricing is not configured.
+  costUsd      Float?
+  cached       Boolean  @default(false)
+  success      Boolean
+  errorCode    String?
+  latencyMs    Int      @default(0)
+  createdAt    DateTime @default(now())
+
+  @@index([userId])
+  @@index([createdAt])
+}
+
+// ───────────────────────── Import ─────────────────────────
+
+model ImportJob {
+  id         String          @id @default(cuid())
+  userId     String
+  user       User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  kind       String
+  status     ImportJobStatus @default(PENDING)
+  title      String
+  sourceText String?
+  options    Json
+  total      Int             @default(0)
+  processed  Int             @default(0)
+  failed     Int             @default(0)
+  createdAt  DateTime        @default(now())
+  updatedAt  DateTime        @updatedAt
+  items      ImportJobItem[]
+
+  @@index([userId])
+}
+
+model ImportJobItem {
+  id                   String           @id @default(cuid())
+  jobId                String
+  job                  ImportJob        @relation(fields: [jobId], references: [id], onDelete: Cascade)
+  order                Int
+  term                 String
+  sourceContext        String?
+  status               ImportItemStatus @default(PENDING)
+  payload              Json?
+  existingVocabularyId String?
+  savedVocabularyId    String?
+  error                String?
+  updatedAt            DateTime         @updatedAt
+
+  @@unique([jobId, order])
+  @@index([jobId, status])
+}
+
+/// A copy of one user's own data taken before a restore or a bulk delete (the 10 newest are kept).
+/// Stored in the database, not on disk, so it survives container redeploys and goes with the account.
+model SafetyBackup {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// before-restore | before-merge | before-delete
+  reason    String
+  createdAt DateTime @default(now())
+  /// Length of `payload` in bytes.
+  size      Int
+  /// The backup document (the same JSON as a download from Settings → Backup).
+  payload   String
+
+  @@index([userId, createdAt])
+}
+
+/// One-time links sent by email (phase 2b). Only a SHA-256 of the token is stored; the raw token is in
+/// the link. A row is deleted when it is used, when a newer link of the same purpose is sent, or with the user.
+model EmailToken {
+  /// SHA-256 (hex) of the raw token.
+  id        String   @id
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// VERIFY_EMAIL | RESET_PASSWORD
+  purpose   String
+  /// The address the link was sent to: the link stops working if the account's email changes.
+  email     String
+  createdAt DateTime @default(now())
+  expiresAt DateTime
+
+  @@index([userId, purpose])
+  @@index([expiresAt])
+}
+
+/// Failed or rate-limited authentication attempts (sign-in, sign-up, setup code, emails), used for throttling.
+/// `key` is a SHA-256 of the normalized email, the client IP, or both: no raw emails or addresses are kept.
+model AuthAttempt {
+  id        String   @id @default(cuid())
+  /// LOGIN_PAIR | LOGIN_EMAIL | LOGIN_IP | REGISTER_IP | SETUP_CODE_IP | RESET_EMAIL | RESET_IP | VERIFY_SEND_EMAIL
+  kind      String
+  key       String
+  createdAt DateTime @default(now())
+
+  @@index([kind, key, createdAt])
+  @@index([createdAt])
+}

@@ -18,6 +18,7 @@ import {
   type LibraryTarget,
 } from "./access";
 import { documentInclude, rowToDocument, senseChildrenData, usageNoteRows } from "./mapper";
+import { sameJson } from "@/lib/json";
 
 type Tx = Prisma.TransactionClient;
 type Db = PrismaClient | Tx;
@@ -426,9 +427,7 @@ export async function recomputeStatus(id: string, tx: Tx = prisma as unknown as 
   const report = assessCompleteness(rowToDocument(row));
   const status = deriveContentStatus(report, { keepAsDraft: row.keepAsDraft, archived: row.contentStatus === "ARCHIVED" });
   const changed =
-    status !== row.contentStatus ||
-    report.score !== row.completenessScore ||
-    JSON.stringify(report.errors) !== JSON.stringify(row.missingFields ?? []);
+    status !== row.contentStatus || report.score !== row.completenessScore || !sameJson(report.errors, row.missingFields ?? []);
   if (changed) {
     await tx.vocabulary.update({
       where: { id },

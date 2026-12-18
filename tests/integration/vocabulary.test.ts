@@ -93,6 +93,9 @@ describe("vocabulary CRUD", () => {
     expect(incomplete.items.every((i) => i.completenessScore < 100)).toBe(true);
     const search = await listVocabulary(admin, vocabularyFilterSchema.parse({ q: "giảm thiểu" }));
     expect(search.items.some((i) => i.headword.startsWith("mitigate"))).toBe(true);
+    // Case does not matter, on SQLite and on PostgreSQL alike.
+    const upper = await listVocabulary(admin, vocabularyFilterSchema.parse({ q: "MITIGATE" }));
+    expect(upper.items.some((i) => i.headword.startsWith("mitigate"))).toBe(true);
   });
 });
 
