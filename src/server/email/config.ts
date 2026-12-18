@@ -52,7 +52,7 @@ export function readEmailConfig(env: NodeJS.ProcessEnv = process.env): EmailConf
   const host = env.SMTP_HOST?.trim() || null;
   const appOrigin = originOf(env.APP_URL);
   const from = env.EMAIL_FROM?.trim() || DEFAULT_FROM;
-  const outboxDir = path.resolve(env.EMAIL_OUTBOX_DIR?.trim() || "data/outbox");
+  const outboxDir = path.resolve(/* turbopackIgnore: true */ process.cwd(), env.EMAIL_OUTBOX_DIR?.trim() || "data/outbox");
   if (explicit && !KINDS.has(explicit as EmailTransportKind)) {
     return { transport: "off", from, appOrigin, smtp: null, outboxDir, problem: "EMAIL_TRANSPORT must be smtp, outbox, memory or off" };
   }
