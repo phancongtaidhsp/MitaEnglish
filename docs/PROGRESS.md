@@ -1,6 +1,6 @@
 # VocabFlow — Progress
 
-_Last updated: 2026-12-18 (phase 3 app side built on `main`, not committed yet)_
+_Last updated: 2026-12-19 (deployed on AWS as one EC2 server: vocab.keocaulong.com)_
 
 ## Current phase
 
@@ -16,10 +16,12 @@ admin account has been claimed. Design: `docs/superpowers/specs/2026-12-16-multi
 `data/backups/pre-migrate-20261218-161406.db`): email confirmation and password reset by email over SMTP. Email
 stays off on the real server until SMTP settings are added.
 
-**Phase 3: app side built** (uncommitted on `main`): PostgreSQL support next to SQLite, AWS-ready container and
-runbook (`docs/DEPLOY_AWS.md`), and the open items from 2a/2b — see "Phase 3" below. **Nothing is deployed and no
-AWS resource exists.** Next: the owner approves the AWS resource list and estimate, provides AWS access as a CLI
-profile (never a password), fills in the privacy page; then deploy per the runbook.
+**Phase 3: done (app side, merged and pushed `fde0846`) and deployed on 2026-12-19** as one EC2 server in
+ap-southeast-1 (decision #44, `docs/DEPLOY_AWS.md` §0): t4g.small, SQLite, Caddy HTTPS, daily snapshots, no
+SSH, started fresh (shared library only). The app runs; HTTPS goes live once the Cloudflare DNS records exist.
+Still open: SES SMTP credentials (needs the owner's go-ahead to create a sending-only IAM user), SES
+production access, claiming the first admin, the privacy page's operator name and contact, MFA on the
+`mita-english` IAM user.
 
 **State on 2026-12-18:** typecheck, lint, 172 unit and 577 integration tests green on `main`; seed valid
 (106 READY entries, all `AI_REVIEWED`, none `HUMAN_VERIFIED`). No `OPENAI_API_KEY`, Google OAuth client or

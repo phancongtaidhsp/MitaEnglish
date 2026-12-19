@@ -1,0 +1,37 @@
+# VocabFlow on one EC2 server (decision #44, docs/DEPLOY_AWS.md "Option B").
+# Caddy terminates HTTPS (Let's Encrypt, automatic) and is the only thing published; the app is
+# reachable only through it. Data: the `vocabflow-data` volume on the encrypted root disk, covered
+# by the daily EBS snapshots.
+services:
+  app:
+    image: ${VOCABFLOW_IMAGE:?set VOCABFLOW_IMAGE}
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: file:/app/data/vocabflow.db
+      # Caddy replaces any client-sent X-Forwarded-For with the address it saw: trust exactly one hop.
+      TRUST_PROXY_HOPS: "1"
+    volumes:
+      - vocabflow-data:/app/data
+    expose:
+      - "3000"
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on:
+      - app
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      DOMAIN: ${DOMAIN:?set DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  vocabflow-data:
+  caddy-data:
+  caddy-config:

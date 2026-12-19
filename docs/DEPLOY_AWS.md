@@ -1,10 +1,62 @@
 # Deploying VocabFlow on AWS (phase 3)
 
-This is the runbook for putting VocabFlow on the Internet with AWS. The app side is ready (PostgreSQL,
-SMTP email, HTTPS-aware cookies and headers, proxy-aware rate limits, a multi-instance-safe write
-lock). **Nothing here has been created in an AWS account yet**: every resource below costs money while
-it exists, so create them yourself or have them created only after you approve the list and the
-estimate (AWS Pricing Calculator: <https://calculator.aws>).
+This is the runbook for putting VocabFlow on the Internet with AWS. Two shapes are described:
+
+- **Option B — one server (what is running now, §0):** one EC2 instance, SQLite, Caddy for HTTPS. About
+  US$22/month in ap-southeast-1 (Dec 2026 prices). Chosen by the owner on 2026-12-19 (decision #44).
+- **Option A — managed (§1–§7):** ALB + ECS Fargate + RDS PostgreSQL. About US$72/month. Use it when one
+  machine is no longer enough; `pnpm db:copy-to-pg` moves the data.
+
+Every resource costs money while it exists: create resources only after the owner approves the list and the
+estimate.
+
+## 0. Option B: the running deployment (vocab.keocaulong.com)
+
+| Resource (ap-southeast-1, tag `project=vocabflow`)                                                               | Id / value                                                            |
+| ---------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| EC2 `vocabflow`, t4g.small, Ubuntu 24.04 arm64, 20 GB gp3 encrypted, IMDSv2, termination protection              | `aws ec2 describe-instances --filters Name=tag:Name,Values=vocabflow` |
+| Elastic IP                                                                                                       | `47.130.145.91`                                                       |
+| Security group `vocabflow-web`: TCP 80/443 and UDP 443 from anywhere, **no SSH**                                 | —                                                                     |
+| IAM role + instance profile `vocabflow-ec2`: SSM management, ECR read, `/vocabflow/*` parameters                 | —                                                                     |
+| ECR repository `vocabflow` (scan on push, keeps the 5 newest images)                                             | `<account-id>.dkr.ecr.ap-southeast-1.amazonaws.com/vocabflow`         |
+| Daily EBS snapshots at 19:00 UTC (02:00 Vietnam), 7 kept (Data Lifecycle Manager, volumes tagged `backup=daily`) | —                                                                     |
+| SES identity `vocab.keocaulong.com` (Easy DKIM, 2048-bit; account still in the SES sandbox)                      | —                                                                     |
+| App settings in SSM Parameter Store under `/vocabflow/` (each becomes a line of the server's `.env`)             | `APP_URL`, `APP_TIMEZONE`, `TZ`                                       |
+
+**DNS (Cloudflare, `keocaulong.com`, all "DNS only", not proxied):** `A vocab → 47.130.145.91` and the three
+SES DKIM CNAMEs `<token>._domainkey.vocab → <token>.dkim.amazonses.com`
+(`aws sesv2 get-email-identity --email-identity vocab.keocaulong.com` lists the tokens).
+
+**On the server** (`/opt/vocabflow`, root only): `compose.yaml`, `Caddyfile` and `deploy-on-server.sh` from
+`deploy/aws-ec2/`; Docker Compose runs the app (not published) and Caddy (ports 80/443, Let's Encrypt
+certificates, renewed automatically). `TRUST_PROXY_HOPS=1`: Caddy replaces any client-sent X-Forwarded-For.
+Ubuntu installs security updates by itself and reboots at 02:30 Vietnam time when needed. There is no SSH:
+use Systems Manager (`aws ssm start-session --target <instance-id>`, needs the Session Manager plugin,
+or `aws ssm send-command`).
+
+**Release a new version** (from the repository, with the `mita-english` profile):
+
+```bash
+TAG=$(git rev-parse --short HEAD); R=$(aws sts get-caller-identity --profile mita-english --query Account --output text).dkr.ecr.ap-southeast-1.amazonaws.com
+docker build --platform linux/arm64 -t $R/vocabflow:$TAG .
+aws ecr get-login-password --profile mita-english --region ap-southeast-1 | docker login --username AWS --password-stdin $R
+docker push $R/vocabflow:$TAG
+# then on the server (via SSM): /opt/vocabflow/deploy-on-server.sh $R/vocabflow:$TAG vocab.keocaulong.com
+```
+
+Changed files in `deploy/aws-ec2/` must be copied to `/opt/vocabflow` first. Migrations and the seed run on
+every container start; the database is SQLite on the `vocabflow-data` volume.
+
+**Admin setup code** (first admin only): printed in the app's log on every start until claimed. Read it with
+`aws ssm send-command` running `docker compose -f /opt/vocabflow/compose.yaml logs app | grep "setup code"`.
+
+**Email:** off until SMTP settings are in Parameter Store (`SMTP_HOST=email-smtp.ap-southeast-1.amazonaws.com`,
+`SMTP_PORT=587`, `SMTP_USER`, `SMTP_PASSWORD` as SecureString, `EMAIL_FROM=VocabFlow <no-reply@vocab.keocaulong.com>`)
+and the app is redeployed. While SES is in the sandbox it only delivers to verified addresses (200/day);
+request production access in the SES console before inviting people.
+
+**Restore from a snapshot:** create a volume from the snapshot, stop the instance, swap the root volume (or
+mount it and copy the `vocabflow-data` volume's directory), start again.
 
 ## 1. Shape of the deployment
 

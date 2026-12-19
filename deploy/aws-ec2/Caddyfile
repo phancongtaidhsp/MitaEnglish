@@ -1,0 +1,5 @@
+# HTTPS for the VocabFlow domain; certificates are obtained and renewed automatically.
+{$DOMAIN} {
+	encode zstd gzip
+	reverse_proxy app:3000
+}
