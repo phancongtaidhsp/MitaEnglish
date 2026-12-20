@@ -47,6 +47,7 @@ session following `content/seed/plan/BATCH_BRIEF.md` (no paid AI calls), checked
 `AI_REVIEWED`, none `HUMAN_VERIFIED`. The word plan is in `content/seed/plan/` (`wordlist.json` is the master;
 near-duplicates of existing headwords were dropped, so it ends at ~2,000 rather than 2,400). New entries reach
 the live site through the container's idempotent seed on each release.
+Fixed the same day: once the library passed 999 entries every new session failed ("query parameter limit exceeded"), because the better-sqlite3 adapter reports no bind limit and Prisma fell back to 999 for its relation `IN (…)` queries; `src/server/db-factory.ts` now reports SQLite's real 32,766 (regression test in `tests/integration/session.test.ts`, "large libraries").
 Release note: the server's 19 GB disk filled up with old images (each ~2.1 GB) and an image pull stalled the SSM
 command; keep only the running and previous image (`docker rmi` older tags, they stay in ECR).
 

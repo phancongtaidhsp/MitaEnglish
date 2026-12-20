@@ -389,3 +389,18 @@ describe("practice sources read the user's own progress", () => {
     expect(await prisma.xpEvent.count({ where: { userId: bob.id, key: { startsWith: "attempt:" } } })).toBe(1);
   });
 });
+
+describe("large libraries", () => {
+  // Prisma loads relations with `IN (…parent ids)`; with SQLite's old 999-parameter default, starting
+  // any session failed once the library passed 999 entries (src/server/db-factory.ts).
+  it("starts daily and extra sessions with more than 999 entries", async () => {
+    await seedTestData(1050);
+    expect(await prisma.vocabulary.count({ where: { contentStatus: "READY" } })).toBeGreaterThan(999);
+    const user = await createTestUser();
+    expect((await loadDistractorPool(user)).length).toBeGreaterThan(999);
+    const daily = await startDailySession(user);
+    const extra = await startDailySession(user, { extra: true });
+    expect(extra.id).not.toBe(daily.id);
+    expect((await getSessionState(user.id, extra.id)).current).not.toBeNull();
+  }, 300_000);
+});
