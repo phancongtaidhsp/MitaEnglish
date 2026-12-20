@@ -1,0 +1,245 @@
+{
+  "headword": "pay down",
+  "lemma": "pay down",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Technical debt",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌpeɪ ˈdaʊn/",
+    "us": "/ˌpeɪ ˈdaʊn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "pays down",
+          "pastSimple": "paid down",
+          "pastParticiple": "paid down",
+          "presentParticiple": "paying down",
+          "irregular": true
+        },
+        "prepositions": [],
+        "notesVi": "Ngoại động từ, tách được: pay down the debt hoặc pay the debt down. Nếu tân ngữ là đại từ thì bắt buộc tách: pay it down (không nói pay down it). Tân ngữ hay gặp: debt, loan, mortgage, balance, technical debt."
+      },
+      "meaningVi": "Trả bớt, giảm dần (một khoản nợ): trả một phần để số nợ còn lại nhỏ đi, chưa trả hết. Trong ngành phần mềm dùng ẩn dụ: giảm bớt nợ kỹ thuật bằng cách dọn dẹp, refactor.",
+      "definitionEn": "To reduce a debt step by step by repaying part of it, without clearing all of it at once.",
+      "senseNoteVi": "Khác với pay off (trả hết sạch). Pay down nhấn vào quá trình giảm dần, nên hợp với khoản nợ lớn, trả theo kỳ. Trong kỹ thuật, \"pay down technical debt\" ngụ ý đầu tư thời gian đều đặn để nợ nhỏ lại, không phải một dự án dọn dẹp một lần.",
+      "synonyms": [
+        {
+          "word": "reduce",
+          "meaningVi": "giảm bớt",
+          "partOfSpeech": "VERB",
+          "note": "A general word that works for any amount; pay down is specific to a debt that you repay in parts.",
+          "example": "The company reduced its debt by selling two warehouses."
+        },
+        {
+          "word": "chip away at",
+          "meaningVi": "từng chút một xử lý",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and figurative: it stresses slow, small steps and works for any big problem, not only money.",
+          "example": "We chip away at the old bugs for an hour every Friday."
+        },
+        {
+          "word": "whittle down",
+          "meaningVi": "giảm dần dần",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; means to make something smaller bit by bit, and is used for lists, backlogs or debts alike.",
+          "example": "She has whittled down the loan from twenty thousand to six thousand dollars."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "pay down debt",
+          "meaningVi": "trả bớt nợ",
+          "example": "After the bonus, we decided to pay down debt instead of buying a new car.",
+          "exampleVi": "Sau khi nhận thưởng, chúng tôi quyết định trả bớt nợ thay vì mua xe mới.",
+          "highlights": [
+            "pay down debt"
+          ]
+        },
+        {
+          "phrase": "pay down a mortgage",
+          "meaningVi": "trả bớt khoản vay thế chấp",
+          "example": "Many couples try to pay down their mortgage early to save on interest.",
+          "exampleVi": "Nhiều cặp vợ chồng cố trả bớt khoản vay thế chấp sớm để tiết kiệm tiền lãi.",
+          "highlights": [
+            "pay",
+            "down"
+          ]
+        },
+        {
+          "phrase": "pay down the balance",
+          "meaningVi": "trả bớt số dư nợ",
+          "example": "I pay down the balance on my credit card a little every month.",
+          "exampleVi": "Mỗi tháng tôi trả bớt số dư nợ thẻ tín dụng một ít.",
+          "highlights": [
+            "pay down the balance"
+          ]
+        },
+        {
+          "phrase": "pay down the principal",
+          "meaningVi": "trả bớt tiền gốc",
+          "example": "Extra payments go straight to paying down the principal rather than the interest.",
+          "exampleVi": "Các khoản trả thêm đi thẳng vào việc trả bớt tiền gốc thay vì tiền lãi.",
+          "highlights": [
+            "paying down the principal"
+          ]
+        },
+        {
+          "phrase": "pay down technical debt",
+          "meaningVi": "giảm bớt nợ kỹ thuật",
+          "example": "The team reserves two days per sprint to pay down technical debt in the checkout flow.",
+          "exampleVi": "Nhóm dành hai ngày mỗi sprint để giảm bớt nợ kỹ thuật trong luồng thanh toán.",
+          "highlights": [
+            "pay down technical debt"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "If we pay down the debt in the auth module this sprint, every future change to login will be much faster.",
+          "vi": "Nếu sprint này chúng ta trả bớt nợ kỹ thuật ở module xác thực, mọi thay đổi sau này với phần đăng nhập sẽ nhanh hơn nhiều.",
+          "highlights": [
+            "pay down"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "We can't pay it all off before the launch, but we can pay down the worst part of it in two weeks.",
+          "vi": "Chúng ta không thể trả hết trước đợt ra mắt, nhưng có thể trả bớt phần tệ nhất trong hai tuần.",
+          "highlights": [
+            "pay down"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Finance meeting",
+          "en": "The CFO wants to pay down the bank loan by ten percent this quarter before we hire more people.",
+          "vi": "Giám đốc tài chính muốn trả bớt khoản vay ngân hàng mười phần trăm trong quý này trước khi tuyển thêm người.",
+          "highlights": [
+            "pay down"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a goal you have",
+          "en": "One of my goals is to pay down my student loan within three years, so I'm saving a fixed amount from every salary.",
+          "vi": "Một trong những mục tiêu của tôi là trả bớt khoản vay sinh viên trong ba năm, nên tôi để dành một số tiền cố định từ mỗi kỳ lương.",
+          "highlights": [
+            "pay down"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Economics and government",
+          "en": "Rather than increasing spending, some governments choose to pay down public debt in good years, which leaves them more room to respond to a future crisis.",
+          "vi": "Thay vì tăng chi tiêu, một số chính phủ chọn trả bớt nợ công trong những năm thuận lợi, điều này cho họ nhiều dư địa hơn để ứng phó khủng hoảng sau này.",
+          "highlights": [
+            "pay down"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Chatting with a friend",
+          "en": "I paid the card down a bit last month, but there is still a long way to go.",
+          "vi": "Tháng trước mình đã trả bớt thẻ tín dụng một chút, nhưng còn cả một chặng đường dài.",
+          "highlights": [
+            "paid",
+            "down"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "run up",
+          "meaningVi": "để nợ tăng lên",
+          "note": "To let a debt or bill grow, as in run up a debt."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "pay down",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "trả bớt (nợ)"
+    },
+    {
+      "word": "pay off",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "trả hết (nợ); có kết quả"
+    },
+    {
+      "word": "payment",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khoản thanh toán"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "pay down + debt/loan",
+      "example": "They paid down most of the loan in the first five years.",
+      "exampleVi": "Họ trả bớt phần lớn khoản vay trong năm năm đầu."
+    },
+    {
+      "pattern": "pay + object + down",
+      "example": "He paid the mortgage down faster than the bank expected.",
+      "exampleVi": "Anh ấy trả bớt khoản thế chấp nhanh hơn ngân hàng dự đoán."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We paid down all the loan yesterday.",
+      "correct": "We paid off the loan yesterday.",
+      "explanationVi": "Pay down chỉ trả một phần; muốn nói trả hết thì dùng pay off."
+    },
+    {
+      "incorrect": "I will pay down it next month.",
+      "correct": "I will pay it down next month.",
+      "explanationVi": "Phrasal verb tách được: tân ngữ là đại từ phải nằm giữa pay và down."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "pay off",
+      "explanationVi": "Pay off là trả dứt điểm toàn bộ khoản nợ (hoặc nghĩa khác: có kết quả tốt); pay down chỉ làm số nợ còn lại nhỏ đi.",
+      "example": "She has paid down the loan by half, but she hasn't paid it off yet."
+    },
+    {
+      "word": "pay back",
+      "explanationVi": "Pay back là hoàn lại tiền đã vay cho một người; pay down nói đến việc giảm số dư nợ nói chung.",
+      "example": "I'll pay you back on Friday."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; common in finance, business news and in engineering teams when they talk about technical debt. In casual speech people may say \"chip away at\" instead.",
+  "ukUsNote": "More frequent in American English for loans and government debt; British speakers often say \"reduce\" or \"pay off part of\".",
+  "mnemonic": "Down = đi xuống: số nợ đi xuống từng bậc khi bạn trả bớt. Pay off thì \"off\" = biến mất hẳn.",
+  "usageNotes": [
+    "Pay down ≠ pay off: down = giảm bớt, off = hết sạch.",
+    "Cụm pay down technical debt đã trở thành lối nói chuẩn trong các cuộc họp về chất lượng code."
+  ],
+  "relatedWords": [
+    "pay off",
+    "technical debt",
+    "principal",
+    "interest",
+    "refactor"
+  ],
+  "tags": [
+    "debt",
+    "finance",
+    "technical debt"
+  ]
+}

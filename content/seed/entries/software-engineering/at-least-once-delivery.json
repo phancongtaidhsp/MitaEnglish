@@ -1,0 +1,260 @@
+{
+  "headword": "at-least-once delivery",
+  "lemma": "at-least-once delivery",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Data",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ət ˌliːst ˈwʌns dɪˈlɪv.ər.i/",
+    "us": "/æt ˌliːst ˈwʌns dɪˈlɪv.ɚ.i/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "to"
+        ],
+        "notesVi": "Danh từ ghép không đếm được, gạch nối ở dạng tính từ ghép: at-least-once delivery. Cùng nhóm: at-most-once delivery, exactly-once delivery. Hay nói: a queue with at-least-once delivery / delivery is at-least-once. Người dùng thường nói tắt \"at-least-once\"."
+      },
+      "meaningVi": "Phân phối ít nhất một lần: cam kết của hệ thống nhắn tin rằng mỗi tin nhắn chắc chắn đến nơi nhận, nhưng có thể đến nhiều hơn một lần (trùng lặp) nếu có lỗi hoặc gửi lại.",
+      "definitionEn": "A promise by a messaging system that every message will reach its receiver, though the same message may arrive more than once.",
+      "senseNoteVi": "Cực kỳ phổ biến với Kafka, SQS, RabbitMQ. Hệ quả quan trọng nhất: bên nhận phải xử lý idempotent (xử lý lại cùng một tin nhắn không gây hại). Thường được so sánh với at-most-once (có thể mất tin) và exactly-once (khó và tốn kém).",
+      "synonyms": [
+        {
+          "word": "guaranteed delivery",
+          "meaningVi": "phân phối được bảo đảm",
+          "partOfSpeech": "NOUN",
+          "note": "Looser: says nothing is lost but not whether duplicates are possible. At-least-once names the exact trade-off.",
+          "example": "The vendor sells guaranteed delivery, but the fine print allows duplicates."
+        },
+        {
+          "word": "retry semantics",
+          "meaningVi": "ngữ nghĩa gửi lại",
+          "partOfSpeech": "NOUN",
+          "note": "Describes how failures are retried; at-least-once is the result of retrying until an acknowledgement arrives.",
+          "example": "Our retry semantics make duplicates possible."
+        },
+        {
+          "word": "duplicate-prone delivery",
+          "meaningVi": "phân phối dễ trùng",
+          "partOfSpeech": "NOUN",
+          "note": "An informal description of the main downside rather than the standard name; avoid in formal documents.",
+          "example": "The team described the old pipeline as duplicate-prone delivery."
+        },
+        {
+          "word": "delivery guarantee",
+          "meaningVi": "cam kết phân phối",
+          "partOfSpeech": "NOUN",
+          "note": "The general category that includes at-most-once, at-least-once and exactly-once. It is broader than this one.",
+          "example": "Each broker documents its delivery guarantee."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "support at-least-once delivery",
+          "meaningVi": "hỗ trợ phân phối ít nhất một lần",
+          "example": "The managed queue supports at-least-once delivery by default.",
+          "exampleVi": "Hàng đợi được quản lý hỗ trợ phân phối ít nhất một lần theo mặc định.",
+          "highlights": [
+            "supports at-least-once delivery"
+          ]
+        },
+        {
+          "phrase": "guarantee at-least-once delivery",
+          "meaningVi": "bảo đảm phân phối ít nhất một lần",
+          "example": "The broker guarantees at-least-once delivery as long as the consumer acknowledges messages.",
+          "exampleVi": "Broker bảo đảm phân phối ít nhất một lần miễn là bên nhận xác nhận tin nhắn.",
+          "highlights": [
+            "guarantees at-least-once delivery"
+          ]
+        },
+        {
+          "phrase": "at-least-once delivery semantics",
+          "meaningVi": "ngữ nghĩa phân phối ít nhất một lần",
+          "example": "With at-least-once delivery semantics, a crash after processing can cause the same event to be replayed.",
+          "exampleVi": "Với ngữ nghĩa phân phối ít nhất một lần, một vụ crash sau khi xử lý có thể khiến cùng sự kiện bị phát lại.",
+          "highlights": [
+            "at-least-once delivery semantics"
+          ]
+        },
+        {
+          "phrase": "handle duplicates under at-least-once delivery",
+          "meaningVi": "xử lý trùng lặp khi dùng at-least-once",
+          "example": "Every consumer must handle duplicates under at-least-once delivery.",
+          "exampleVi": "Mọi consumer phải xử lý trùng lặp khi dùng phân phối ít nhất một lần.",
+          "highlights": [
+            "under at-least-once delivery"
+          ]
+        },
+        {
+          "phrase": "rely on at-least-once delivery",
+          "meaningVi": "dựa vào at-least-once delivery",
+          "example": "Our payment events rely on at-least-once delivery plus an idempotency key.",
+          "exampleVi": "Các sự kiện thanh toán của chúng tôi dựa vào at-least-once delivery cùng một khóa idempotency.",
+          "highlights": [
+            "rely on at-least-once delivery"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review for a Kafka consumer",
+          "en": "Since the topic uses at-least-once delivery, the same order event might arrive twice, so the handler has to be idempotent.",
+          "vi": "Vì topic dùng at-least-once delivery nên cùng một sự kiện đơn hàng có thể đến hai lần, do đó handler phải idempotent.",
+          "highlights": [
+            "at-least-once delivery"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident debugging",
+          "en": "Customers got two confirmation emails because at-least-once delivery redelivered the message after the worker timed out.",
+          "vi": "Khách hàng nhận hai email xác nhận vì at-least-once delivery đã gửi lại tin nhắn sau khi worker bị timeout.",
+          "highlights": [
+            "at-least-once delivery"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Choosing a messaging service",
+          "en": "I'd take at-least-once delivery and a deduplication table over exactly-once, because it's simpler to run and easier to explain to new people.",
+          "vi": "Tôi chọn at-least-once delivery cùng một bảng khử trùng lặp hơn là exactly-once, vì nó dễ vận hành và dễ giải thích cho người mới hơn.",
+          "highlights": [
+            "at-least-once delivery"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and reliability",
+          "en": "I explain at-least-once delivery with a courier who brings your parcel again if nobody signs for it, so it is safe, but you might get two parcels.",
+          "vi": "Tôi giải thích at-least-once delivery bằng hình ảnh người giao hàng mang bưu kiện đến lần nữa nếu không ai ký nhận, nên an toàn nhưng bạn có thể nhận hai bưu kiện.",
+          "highlights": [
+            "at-least-once delivery"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – reliable communication",
+          "en": "Engineers often prefer at-least-once delivery for critical messages, because receiving a duplicate is generally less harmful than losing important information altogether.",
+          "vi": "Các kỹ sư thường ưa dùng at-least-once delivery cho những thông điệp quan trọng, vì nhận trùng thường ít gây hại hơn việc mất hẳn thông tin quan trọng.",
+          "highlights": [
+            "at-least-once delivery"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "at-most-once delivery",
+          "meaningVi": "phân phối tối đa một lần",
+          "note": "A message is sent once and never retried, so it may be lost but never duplicated."
+        },
+        {
+          "word": "exactly-once delivery",
+          "meaningVi": "phân phối đúng một lần",
+          "note": "Every message is processed exactly once; hard to achieve end to end."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "deliver",
+      "partOfSpeech": "VERB",
+      "meaningVi": "phân phối, gửi đến"
+    },
+    {
+      "word": "delivery",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự phân phối"
+    },
+    {
+      "word": "redelivery",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự gửi lại"
+    },
+    {
+      "word": "deliverable",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sản phẩm bàn giao"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X uses / offers at-least-once delivery",
+      "example": "The queue offers at-least-once delivery.",
+      "exampleVi": "Hàng đợi này cung cấp at-least-once delivery."
+    },
+    {
+      "pattern": "with / under at-least-once delivery, + clause",
+      "example": "With at-least-once delivery, consumers must expect duplicates.",
+      "exampleVi": "Với at-least-once delivery, consumer phải chấp nhận có trùng lặp."
+    },
+    {
+      "pattern": "at-least-once + noun (compound modifier)",
+      "example": "We rely on an at-least-once pipeline.",
+      "exampleVi": "Chúng tôi dựa vào một pipeline at-least-once."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "At-least-once delivery means the message arrives exactly one time.",
+      "correct": "At-least-once delivery means the message arrives one or more times.",
+      "explanationVi": "\"At least\" nghĩa là tối thiểu; có thể trùng lặp. Đúng một lần là exactly-once."
+    },
+    {
+      "incorrect": "The queue has at least once delivery.",
+      "correct": "The queue has at-least-once delivery.",
+      "explanationVi": "Dùng dấu gạch nối vì đây là tính từ ghép/danh từ ghép."
+    },
+    {
+      "incorrect": "With at-least-once delivery we can lose messages.",
+      "correct": "With at-most-once delivery we can lose messages; with at-least-once delivery we can get duplicates.",
+      "explanationVi": "At-least-once thì không mất tin nhưng có thể trùng; mất tin là rủi ro của at-most-once."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "exactly-once delivery",
+      "explanationVi": "Exactly-once là mỗi tin nhắn được xử lý đúng một lần; trong thực tế thường đạt được bằng at-least-once cộng với xử lý idempotent.",
+      "example": "Kafka's exactly-once feature is built on at-least-once delivery and deduplication."
+    },
+    {
+      "word": "at-most-once delivery",
+      "explanationVi": "At-most-once gửi tối đa một lần và không gửi lại, nên có thể mất tin; at-least-once thì ngược lại, có thể trùng nhưng không mất.",
+      "example": "A metrics stream can use at-most-once delivery because losing one point doesn't matter."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Technical term used in architecture, messaging and backend interviews. Normally written with hyphens; spoken fast as \"at-least-once\".",
+  "ukUsNote": "Same in British and American English; only the pronunciation of \"delivery\" differs slightly.",
+  "mnemonic": "At least once = ít nhất một lần: giống shipper gọi cho đến khi bạn nhận máy, nên bạn có thể bị gọi hai ba cuộc.",
+  "usageNotes": [
+    "Luôn đi kèm câu hỏi: \"Is the consumer idempotent?\".",
+    "Bộ ba cần nhớ: at-most-once (có thể mất), at-least-once (có thể trùng), exactly-once (khó).",
+    "Redelivery xảy ra khi consumer không ack kịp, bị timeout hoặc crash giữa chừng."
+  ],
+  "relatedWords": [
+    "idempotent",
+    "exactly-once",
+    "message queue",
+    "acknowledgement",
+    "retry",
+    "deduplication"
+  ],
+  "tags": [
+    "messaging",
+    "data",
+    "distributed-systems"
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "headword": "rate limit",
+  "lemma": "rate limit",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈreɪt ˌlɪm.ɪt/",
+    "us": "/ˈreɪt ˌlɪm.ɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "rate limits",
+        "prepositions": [
+          "on",
+          "of",
+          "per"
+        ],
+        "notesVi": "Danh từ đếm được: a rate limit of 100 requests per minute; a rate limit on the API. Làm tính từ thì viết có gạch nối: rate-limited, rate-limiting. Động từ \"to rate-limit\" (rate-limit a client) cũng gặp trong tech."
+      },
+      "meaningVi": "Giới hạn tốc độ: số request tối đa mà một client hay người dùng được phép gửi trong một khoảng thời gian; vượt mức này thì request bị từ chối hoặc phải chờ.",
+      "definitionEn": "The maximum number of requests that a user or client is allowed to send to a service in a fixed period of time.",
+      "senseNoteVi": "Quy tắc (con số) do server hoặc nhà cung cấp API đặt ra, ví dụ 60 request mỗi phút, thường trả về mã lỗi HTTP 429 khi vượt. Rate limit là cái LUẬT; còn throttle là HÀNH ĐỘNG làm chậm/giữ lại request (xem mục throttle). Đừng nhầm với quota: quota thường là tổng lượng được dùng trong ngày/tháng.",
+      "synonyms": [
+        {
+          "word": "quota",
+          "meaningVi": "hạn mức",
+          "partOfSpeech": "NOUN",
+          "note": "Usually a total allowance for a longer period (per day or per month), often tied to billing. A rate limit controls how fast you can send requests, not how many in total.",
+          "example": "Our free plan has a quota of ten thousand calls per month."
+        },
+        {
+          "word": "cap",
+          "meaningVi": "mức trần",
+          "partOfSpeech": "NOUN",
+          "note": "A general word for an upper limit on anything (spending, data, users). Not specific to request speed.",
+          "example": "The provider puts a cap on how many messages one account can send."
+        },
+        {
+          "word": "usage limit",
+          "meaningVi": "giới hạn sử dụng",
+          "partOfSpeech": "NOUN",
+          "note": "Plain, non-technical wording for the same idea; you will see it in pricing pages and error messages.",
+          "example": "You have reached your usage limit, so please try again in an hour."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "hit the rate limit",
+          "meaningVi": "chạm giới hạn tốc độ",
+          "example": "Our nightly import hit the rate limit after about two minutes and started failing.",
+          "exampleVi": "Job import ban đêm của chúng tôi chạm giới hạn tốc độ sau khoảng hai phút và bắt đầu lỗi.",
+          "highlights": [
+            "hit the rate limit"
+          ]
+        },
+        {
+          "phrase": "exceed the rate limit",
+          "meaningVi": "vượt giới hạn tốc độ",
+          "example": "Clients that exceed the rate limit receive a 429 response with a Retry-After header.",
+          "exampleVi": "Client nào vượt giới hạn tốc độ sẽ nhận phản hồi 429 kèm header Retry-After.",
+          "highlights": [
+            "exceed the rate limit"
+          ]
+        },
+        {
+          "phrase": "enforce a rate limit",
+          "meaningVi": "áp dụng giới hạn tốc độ",
+          "example": "The gateway enforces a rate limit of 100 requests per minute for each API key.",
+          "exampleVi": "Gateway áp dụng giới hạn 100 request mỗi phút cho từng API key.",
+          "highlights": [
+            "enforces a rate limit"
+          ]
+        },
+        {
+          "phrase": "raise the rate limit",
+          "meaningVi": "nâng giới hạn tốc độ",
+          "example": "We asked the vendor to raise the rate limit before our product launch.",
+          "exampleVi": "Chúng tôi đã đề nghị nhà cung cấp nâng giới hạn tốc độ trước đợt ra mắt sản phẩm.",
+          "highlights": [
+            "raise the rate limit"
+          ]
+        },
+        {
+          "phrase": "rate limit exceeded",
+          "meaningVi": "vượt giới hạn (thông báo lỗi)",
+          "example": "The logs were full of \"rate limit exceeded\" errors from the payment provider.",
+          "exampleVi": "Log đầy các lỗi \"rate limit exceeded\" từ nhà cung cấp thanh toán.",
+          "highlights": [
+            "rate limit exceeded"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging a failing integration",
+          "en": "The sync keeps failing because we are over the rate limit of the CRM's public API.",
+          "vi": "Việc đồng bộ liên tục lỗi vì chúng ta đã vượt rate limit của API công khai bên CRM.",
+          "highlights": [
+            "rate limit"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Let's add a rate limit to the login endpoint this sprint so nobody can brute-force passwords.",
+          "vi": "Sprint này mình thêm rate limit cho endpoint đăng nhập để không ai brute-force được mật khẩu nhé.",
+          "highlights": [
+            "rate limit"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a vendor",
+          "en": "Could you tell us whether the rate limit applies per account or per IP address?",
+          "vi": "Anh/chị cho chúng tôi biết rate limit áp dụng theo tài khoản hay theo địa chỉ IP được không?",
+          "highlights": [
+            "rate limit"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Apps",
+          "en": "Some apps stop me when I try to log in too many times; I think it's a rate limit to protect my account.",
+          "vi": "Một số ứng dụng chặn tôi khi tôi đăng nhập quá nhiều lần; tôi nghĩ đó là giới hạn tốc độ để bảo vệ tài khoản của tôi.",
+          "highlights": [
+            "rate limit"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and online security",
+          "en": "Imposing a strict rate limit on login attempts is a simple measure that makes automated attacks far less effective.",
+          "vi": "Áp đặt giới hạn tốc độ chặt chẽ cho các lần đăng nhập là một biện pháp đơn giản giúp các cuộc tấn công tự động kém hiệu quả hơn nhiều.",
+          "highlights": [
+            "rate limit"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Buying concert tickets",
+          "en": "The ticket website showed a message about a rate limit, so I had to wait a minute before refreshing again.",
+          "vi": "Trang bán vé hiện thông báo về giới hạn tốc độ nên tôi phải đợi một phút rồi mới tải lại.",
+          "highlights": [
+            "rate limit"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "rate limit",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "giới hạn tốc độ"
+    },
+    {
+      "word": "rate-limit",
+      "partOfSpeech": "VERB",
+      "meaningVi": "áp giới hạn tốc độ cho (to rate-limit a client)"
+    },
+    {
+      "word": "rate limiting",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc giới hạn tốc độ (cơ chế)"
+    },
+    {
+      "word": "rate-limited",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị giới hạn tốc độ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a rate limit of + number + per + time",
+      "example": "The API has a rate limit of 600 requests per minute.",
+      "exampleVi": "API có giới hạn 600 request mỗi phút."
+    },
+    {
+      "pattern": "be rate-limited (by + someone)",
+      "example": "We were rate-limited by the map service during the load test.",
+      "exampleVi": "Chúng tôi bị dịch vụ bản đồ giới hạn tốc độ trong lúc load test."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We made a rate limit to our API by a throttle.",
+      "correct": "We added a rate limit to our API.",
+      "explanationVi": "\"Rate limit\" là danh từ chỉ quy tắc; đi với add/set/enforce/hit/exceed. Đừng dùng \"throttle\" như một danh từ thay thế một cách máy móc."
+    },
+    {
+      "incorrect": "The rate limit is 100 request per minute.",
+      "correct": "The rate limit is 100 requests per minute.",
+      "explanationVi": "Sau số lớn hơn một phải dùng danh từ số nhiều: requests."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "throttle",
+      "explanationVi": "Rate limit = quy tắc đặt ra (bao nhiêu request/phút), thường từ chối request vượt mức bằng lỗi 429. Throttle = hành động làm chậm hoặc giữ request lại để giảm tải, đôi khi chỉ làm chậm chứ không từ chối.",
+      "example": "The rate limit is 100 per minute, and beyond that we throttle the client instead of rejecting it."
+    },
+    {
+      "word": "quota",
+      "explanationVi": "Quota = tổng lượng được dùng trong chu kỳ dài (ngày/tháng). Rate limit = tốc độ gửi trong thời gian ngắn.",
+      "example": "You can stay under the rate limit and still run out of quota by the end of the month."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ kỹ thuật chuẩn, dùng thoải mái trong tài liệu API, code review và họp kỹ thuật. Người ngoài ngành thường gặp qua thông báo lỗi của app.",
+  "ukUsNote": "Không khác biệt giữa Anh và Mỹ.",
+  "mnemonic": "Rate = tốc độ, limit = giới hạn: \"giới hạn tốc độ\" như biển báo tốc độ tối đa trên đường cho các request.",
+  "usageNotes": [
+    "Mã HTTP chuẩn khi vượt giới hạn là 429 Too Many Requests; header Retry-After cho biết bao lâu nữa thì thử lại.",
+    "Cách xử lý phía client thường là retry với exponential backoff."
+  ],
+  "relatedWords": [
+    "throttle",
+    "quota",
+    "backoff",
+    "429",
+    "API gateway"
+  ],
+  "tags": [
+    "api",
+    "performance",
+    "security"
+  ]
+}

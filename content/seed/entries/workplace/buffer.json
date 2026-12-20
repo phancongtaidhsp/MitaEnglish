@@ -1,0 +1,331 @@
+{
+  "headword": "buffer",
+  "lemma": "buffer",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Scope and deadlines",
+  "subtopic": "Safety margin",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈbʌf.ər/",
+    "us": "/ˈbʌf.ɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "against",
+          "between"
+        ],
+        "notesVi": "Danh từ đếm được: a buffer, two buffers. Cũng dùng như không đếm được trong cụm some buffer. Thường: build in/add a buffer, a buffer for + sự cố, a buffer of + khoảng thời gian."
+      },
+      "meaningVi": "Khoảng thời gian (hoặc nguồn lực) dự phòng được thêm vào kế hoạch để hấp thụ các sự cố hay chậm trễ bất ngờ.",
+      "definitionEn": "An amount of extra time, money or resources added to a plan so that unexpected problems do not cause a delay.",
+      "senseNoteVi": "Trong quản lý dự án và ước lượng: thêm buffer vào ước lượng để không trễ hạn. Nghe tích cực, chuyên nghiệp. Khác với padding (hơi tiêu cực, ngụ ý cố tình thổi phồng ước lượng).",
+      "synonyms": [
+        {
+          "word": "cushion",
+          "meaningVi": "khoảng đệm",
+          "partOfSpeech": "NOUN",
+          "note": "A general word for a safety margin in time or money; buffer is more technical and tied to planning.",
+          "example": "The extra budget gives us a cushion if the cloud costs rise."
+        },
+        {
+          "word": "margin",
+          "meaningVi": "biên độ an toàn",
+          "partOfSpeech": "NOUN",
+          "note": "Often used with numbers, such as a margin of error; slightly more formal.",
+          "example": "We left a small margin before the audit date in case the documents were late."
+        },
+        {
+          "word": "slack",
+          "meaningVi": "thời gian dự phòng",
+          "partOfSpeech": "NOUN",
+          "note": "Time that can be lost on a task without delaying the project; it describes spare time already in the schedule.",
+          "example": "There are two days of slack on the testing task, so a short delay won't matter."
+        },
+        {
+          "word": "contingency",
+          "meaningVi": "dự phòng",
+          "partOfSpeech": "NOUN",
+          "note": "Formal planning term for time or money held in reserve for specific risks.",
+          "example": "The plan includes ten percent contingency for unexpected hardware costs."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "build in a buffer",
+          "meaningVi": "tính thêm khoảng dự phòng",
+          "example": "Always build in a buffer when you estimate work that depends on another team.",
+          "exampleVi": "Hãy luôn tính thêm khoảng dự phòng khi bạn ước lượng công việc phụ thuộc vào nhóm khác.",
+          "highlights": [
+            "build in a buffer"
+          ]
+        },
+        {
+          "phrase": "add a buffer",
+          "meaningVi": "thêm khoảng dự phòng",
+          "example": "I added a two-day buffer before the client demo.",
+          "exampleVi": "Tôi đã thêm hai ngày dự phòng trước buổi demo cho khách hàng.",
+          "highlights": [
+            "added a two-day buffer"
+          ]
+        },
+        {
+          "phrase": "a time buffer",
+          "meaningVi": "khoảng đệm thời gian",
+          "example": "A time buffer between releases gives us room to fix surprises.",
+          "exampleVi": "Một khoảng đệm thời gian giữa các lần phát hành giúp chúng tôi có chỗ để xử lý bất ngờ.",
+          "highlights": [
+            "time buffer"
+          ]
+        },
+        {
+          "phrase": "a buffer against",
+          "meaningVi": "lớp đệm chống lại",
+          "example": "Savings are a useful buffer against sudden expenses.",
+          "exampleVi": "Tiền tiết kiệm là một lớp đệm hữu ích trước các khoản chi bất ngờ.",
+          "highlights": [
+            "buffer against"
+          ]
+        },
+        {
+          "phrase": "act as a buffer",
+          "meaningVi": "đóng vai trò làm vùng đệm",
+          "example": "The product owner acts as a buffer between stakeholders and the developers.",
+          "exampleVi": "Product owner đóng vai trò vùng đệm giữa các bên liên quan và nhóm phát triển.",
+          "highlights": [
+            "acts as a buffer"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Let's keep a buffer of about 20 percent in the sprint, because production support always takes more time than we expect.",
+          "vi": "Hãy giữ khoảng 20% dự phòng trong sprint, vì việc hỗ trợ production luôn tốn nhiều thời gian hơn ta nghĩ.",
+          "highlights": [
+            "buffer"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Estimating a project",
+          "en": "We promised the client Friday, but internally we added a buffer, so the real target is Wednesday.",
+          "vi": "Chúng tôi hứa với khách hàng là thứ Sáu, nhưng nội bộ chúng tôi thêm thời gian dự phòng nên mục tiêu thực sự là thứ Tư.",
+          "highlights": [
+            "added a buffer"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "There is no buffer between the code freeze and the launch, so any late bug will push the release.",
+          "vi": "Không có khoảng đệm nào giữa lúc đóng băng code và lúc ra mắt, nên bất kỳ lỗi muộn nào cũng sẽ làm lùi bản phát hành.",
+          "highlights": [
+            "no buffer"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Time management",
+          "en": "I always leave a buffer when I plan a trip, because delays are common at airports.",
+          "vi": "Tôi luôn để dư thời gian khi lên kế hoạch chuyến đi vì sân bay thường xuyên có chậm trễ.",
+          "highlights": [
+            "leave a buffer"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Personal finance",
+          "en": "A financial buffer allows families to cope with a sudden loss of income without falling into debt.",
+          "vi": "Một khoản dự phòng tài chính giúp các gia đình đối phó với việc mất thu nhập đột ngột mà không rơi vào nợ nần.",
+          "highlights": [
+            "financial buffer"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Commuting",
+          "en": "I leave home thirty minutes early as a buffer in case there's a traffic jam on the bridge.",
+          "vi": "Tôi ra khỏi nhà sớm ba mươi phút để dự phòng trường hợp kẹt xe trên cầu.",
+          "highlights": [
+            "buffer"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "tight schedule",
+          "meaningVi": "lịch kín, không có dư",
+          "note": "A plan with no spare time at all."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "of"
+        ],
+        "notesVi": "Danh từ đếm được trong lập trình và hệ thống: a buffer, the buffers. Đi kèm các cụm: read into a buffer, write to a buffer, buffer size."
+      },
+      "meaningVi": "Bộ đệm: vùng bộ nhớ tạm dùng để giữ dữ liệu trong lúc chuyển từ nơi này sang nơi khác.",
+      "definitionEn": "A small area of computer memory where data is kept for a short time while it is being moved or processed.",
+      "senseNoteVi": "Thuật ngữ kỹ thuật phổ biến trong backend, mạng, streaming, I/O. Động từ buffer cũng có: video đang buffer là video tạm dừng để tải thêm.",
+      "synonyms": [
+        {
+          "word": "temporary storage",
+          "meaningVi": "vùng lưu tạm",
+          "partOfSpeech": "NOUN",
+          "note": "A general description. A buffer is specifically used to smooth the flow between two things working at different speeds.",
+          "example": "The service keeps incoming events in temporary storage until the database is ready."
+        },
+        {
+          "word": "queue",
+          "meaningVi": "hàng đợi",
+          "partOfSpeech": "NOUN",
+          "note": "Items are processed in order; a buffer is just the space and may not enforce any order.",
+          "example": "Messages wait in a queue before the worker picks them up."
+        }
+      ],
+      "synonymException": "Không có từ đồng nghĩa hoàn toàn trong nghĩa kỹ thuật: cache (lưu bản sao để dùng lại) và queue (xử lý theo thứ tự) khác về mục đích, nên chỉ liệt kê hai thuật ngữ gần nghĩa nhất.",
+      "collocations": [
+        {
+          "phrase": "buffer size",
+          "meaningVi": "kích thước bộ đệm",
+          "example": "Increasing the buffer size reduced the number of disk writes.",
+          "exampleVi": "Tăng kích thước bộ đệm đã giảm số lần ghi đĩa.",
+          "highlights": [
+            "buffer size"
+          ]
+        },
+        {
+          "phrase": "buffer overflow",
+          "meaningVi": "tràn bộ đệm",
+          "example": "A buffer overflow in the old library caused a serious security problem.",
+          "exampleVi": "Lỗi tràn bộ đệm trong thư viện cũ gây ra một vấn đề bảo mật nghiêm trọng.",
+          "highlights": [
+            "buffer overflow"
+          ]
+        },
+        {
+          "phrase": "read into a buffer",
+          "meaningVi": "đọc vào bộ đệm",
+          "example": "The parser reads the file into a buffer and then processes it line by line.",
+          "exampleVi": "Trình phân tích đọc tệp vào bộ đệm rồi xử lý từng dòng.",
+          "highlights": [
+            "into a buffer"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This loop writes every byte straight to disk; we should use a buffer and write in larger chunks.",
+          "vi": "Vòng lặp này ghi từng byte thẳng vào đĩa; chúng ta nên dùng một bộ đệm và ghi theo từng khối lớn hơn.",
+          "highlights": [
+            "buffer"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging session",
+          "en": "The stream stuttered because the buffer was too small to absorb the network jitter.",
+          "vi": "Luồng dữ liệu bị giật vì bộ đệm quá nhỏ để hấp thụ độ trễ dao động của mạng.",
+          "highlights": [
+            "buffer"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "buffer",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "vùng/khoảng đệm"
+    },
+    {
+      "word": "buffer",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đệm; (video) tạm dừng để tải"
+    },
+    {
+      "word": "buffering",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc tải đệm"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "build in / add + a buffer (for + problem)",
+      "example": "We built in a buffer for review comments.",
+      "exampleVi": "Chúng tôi tính thêm thời gian dự phòng cho các góp ý khi review."
+    },
+    {
+      "pattern": "a buffer between + A + and + B",
+      "example": "The queue is a buffer between the API and the database.",
+      "exampleVi": "Hàng đợi là một lớp đệm giữa API và cơ sở dữ liệu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I put some buffers in the schedule.",
+      "correct": "I put some buffer in the schedule. / I put a buffer in the schedule.",
+      "explanationVi": "Khi nói về thời gian dự phòng chung, người bản ngữ thường dùng buffer ở dạng không đếm được hoặc a buffer."
+    },
+    {
+      "incorrect": "We have a buffer time.",
+      "correct": "We have a time buffer. / We have some buffer time.",
+      "explanationVi": "Thứ tự tự nhiên là time buffer; buffer time dùng được khi có some hoặc không có mạo từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "buffer vs cache",
+      "explanationVi": "Buffer giữ dữ liệu tạm khi đang truyền; cache lưu bản sao để lấy lại nhanh lần sau.",
+      "example": "The video player uses a buffer, and the CDN keeps a cache."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng thoải mái trong cả họp hành lẫn tài liệu kỹ thuật.",
+  "ukUsNote": "Phát âm khác nhau ở cuối từ: Anh /ˈbʌf.ər/ (r thường không đọc khi đứng cuối), Mỹ /ˈbʌf.ɚ/ (r rõ).",
+  "mnemonic": "Buffer là chiếc đệm (như đệm giảm xóc ở đầu toa tàu): hấp thụ cú va chạm để kế hoạch không bị hỏng.",
+  "usageNotes": [
+    "Nghĩa kế hoạch: thường nói build in / add a buffer.",
+    "Nghĩa kỹ thuật: thường đi với size, overflow, stream."
+  ],
+  "relatedWords": [
+    "contingency",
+    "slack",
+    "cache",
+    "queue"
+  ],
+  "tags": [
+    "estimation",
+    "planning",
+    "memory"
+  ]
+}

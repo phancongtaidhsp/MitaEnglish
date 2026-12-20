@@ -1,0 +1,245 @@
+{
+  "headword": "abstraction",
+  "lemma": "abstraction",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/æbˈstræk.ʃən/",
+    "us": "/æbˈstræk.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "BOTH",
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "over"
+        ],
+        "notesVi": "Vừa đếm được vừa không đếm được: a useful abstraction (đếm được, một lớp cụ thể), abstraction is key (không đếm được, khái niệm chung). Thường đi với of/over: an abstraction over the database."
+      },
+      "meaningVi": "Sự trừu tượng hóa; một lớp đơn giản hóa che đi chi tiết phức tạp để người dùng chỉ cần dùng mà không cần biết bên trong chạy thế nào.",
+      "definitionEn": "A simpler way of seeing or using something that hides its complicated details.",
+      "senseNoteVi": "Trong lập trình: hàm, class, API, thư viện đều là các lớp trừu tượng che chi tiết cài đặt. Một lớp trừu tượng tốt giúp giảm tải suy nghĩ; chọn sai (quá sớm hay quá nhiều lớp) làm code khó hiểu. Khác với 'leaky abstraction' là trường hợp lớp này để lộ chi tiết bên trong.",
+      "synonyms": [
+        {
+          "word": "generalization",
+          "meaningVi": "sự khái quát hóa",
+          "partOfSpeech": "NOUN",
+          "note": "Taking what several cases share and treating them as one; abstraction is more about hiding detail than grouping cases.",
+          "example": "Treating all payment methods as one type is a useful generalization."
+        },
+        {
+          "word": "encapsulation",
+          "meaningVi": "sự đóng gói",
+          "partOfSpeech": "NOUN",
+          "note": "A specific programming technique for keeping data and behaviour together and hidden; abstraction is the wider idea of simplifying.",
+          "example": "Encapsulation keeps the balance field private inside the account class."
+        },
+        {
+          "word": "layer",
+          "meaningVi": "lớp",
+          "partOfSpeech": "NOUN",
+          "note": "An informal word for one level in a system; it describes position, not the idea of hiding detail.",
+          "example": "We added a service layer between the controllers and the database."
+        },
+        {
+          "word": "simplification",
+          "meaningVi": "sự đơn giản hóa",
+          "partOfSpeech": "NOUN",
+          "note": "Making something easier, but possibly by dropping detail; an abstraction hides detail while keeping it available underneath.",
+          "example": "The diagram is a simplification of the real network."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "layer of abstraction",
+          "meaningVi": "lớp trừu tượng",
+          "example": "Each layer of abstraction should make the code easier to reason about.",
+          "exampleVi": "Mỗi lớp trừu tượng nên làm code dễ suy luận hơn.",
+          "highlights": [
+            "layer of abstraction"
+          ]
+        },
+        {
+          "phrase": "level of abstraction",
+          "meaningVi": "mức độ trừu tượng",
+          "example": "Keep the functions in a module at the same level of abstraction.",
+          "exampleVi": "Giữ các hàm trong một module ở cùng mức độ trừu tượng.",
+          "highlights": [
+            "level of abstraction"
+          ]
+        },
+        {
+          "phrase": "abstraction layer",
+          "meaningVi": "lớp trừu tượng hóa",
+          "example": "We built an abstraction layer so we could switch cloud providers later.",
+          "exampleVi": "Chúng tôi xây một lớp trừu tượng hóa để sau này có thể đổi nhà cung cấp cloud.",
+          "highlights": [
+            "abstraction layer"
+          ]
+        },
+        {
+          "phrase": "premature abstraction",
+          "meaningVi": "trừu tượng hóa quá sớm",
+          "example": "Premature abstraction made a simple feature hard to change.",
+          "exampleVi": "Việc trừu tượng hóa quá sớm khiến một tính năng đơn giản trở nên khó thay đổi.",
+          "highlights": [
+            "premature abstraction"
+          ]
+        },
+        {
+          "phrase": "introduce an abstraction",
+          "meaningVi": "đưa vào một lớp trừu tượng",
+          "example": "We introduced an abstraction to hide the differences between the two payment APIs.",
+          "exampleVi": "Chúng tôi đưa vào một lớp trừu tượng để che sự khác biệt giữa hai API thanh toán.",
+          "highlights": [
+            "introduced an abstraction"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I don't think this interface is worth it yet; we only have one implementation, so the abstraction adds more complexity than it removes.",
+          "vi": "Tôi chưa thấy interface này đáng làm; mới có một implementation nên lớp trừu tượng này thêm phức tạp hơn là giảm bớt.",
+          "highlights": [
+            "abstraction"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design discussion",
+          "en": "The queue client gives the team a clean abstraction, so product engineers never need to know whether it's Kafka or SQS underneath.",
+          "vi": "Client của queue cho nhóm một lớp trừu tượng gọn gàng, nên product engineer không cần biết bên dưới là Kafka hay SQS.",
+          "highlights": [
+            "abstraction"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding session",
+          "en": "When you read this module, notice the level of abstraction: the top-level function describes what happens, and the helpers hide how.",
+          "vi": "Khi đọc module này, hãy chú ý mức độ trừu tượng: hàm cấp cao mô tả điều gì xảy ra, còn các hàm phụ che cách thực hiện.",
+          "highlights": [
+            "level of abstraction"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a piece of technology you use often",
+          "en": "I like my phone because it's a great abstraction: I just tap an icon to call a taxi, and I never think about the maps, payments or servers behind it.",
+          "vi": "Tôi thích điện thoại vì đó là một lớp trừu tượng rất tốt: tôi chỉ chạm một biểu tượng là gọi được taxi, không cần nghĩ đến bản đồ, thanh toán hay máy chủ phía sau.",
+          "highlights": [
+            "abstraction"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and society",
+          "en": "Modern cars offer a powerful abstraction, since drivers can travel hundreds of kilometres without understanding how an engine works.",
+          "vi": "Ô tô hiện đại cung cấp một lớp trừu tượng mạnh mẽ, vì người lái có thể đi hàng trăm cây số mà không cần hiểu động cơ hoạt động thế nào.",
+          "highlights": [
+            "abstraction"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home",
+          "en": "A recipe is a kind of abstraction: it tells you to 'fold the egg whites' without teaching you the chemistry.",
+          "vi": "Công thức nấu ăn là một kiểu trừu tượng hóa: nó bảo bạn 'trộn nhẹ lòng trắng trứng' mà không dạy bạn hóa học.",
+          "highlights": [
+            "abstraction"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "implementation detail",
+          "meaningVi": "chi tiết cài đặt",
+          "note": "The inner working that an abstraction hides."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "abstract",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "trừu tượng"
+    },
+    {
+      "word": "abstract",
+      "partOfSpeech": "VERB",
+      "meaningVi": "trừu tượng hóa; rút ra"
+    },
+    {
+      "word": "abstraction",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự trừu tượng hóa"
+    },
+    {
+      "word": "abstractly",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách trừu tượng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "an abstraction over/of + something",
+      "example": "The ORM is an abstraction over SQL.",
+      "exampleVi": "ORM là một lớp trừu tượng nằm trên SQL."
+    },
+    {
+      "pattern": "at a high/low level of abstraction",
+      "example": "The design doc stays at a high level of abstraction.",
+      "exampleVi": "Tài liệu thiết kế giữ ở mức độ trừu tượng cao."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We should abstraction the database access.",
+      "correct": "We should abstract the database access.",
+      "explanationVi": "Abstraction là danh từ; động từ là abstract (/æbˈstrækt/)."
+    },
+    {
+      "incorrect": "This class is very abstraction.",
+      "correct": "This class is very abstract.",
+      "explanationVi": "Tính từ là abstract, không dùng danh từ abstraction làm tính từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "abstract (adj.)",
+      "explanationVi": "Abstract = trừu tượng (không cụ thể); abstraction = sự/lớp trừu tượng hóa. Trong bài báo khoa học, abstract còn là phần tóm tắt.",
+      "example": "The idea of justice is abstract, while an interface is an abstraction we can write down."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Core term in programming and design discussions; also used in academic writing for general, non-concrete ideas.",
+  "ukUsNote": "No difference in spelling or meaning.",
+  "mnemonic": "Liên tưởng: abs-traction = 'kéo' (traction) chi tiết ra khỏi tầm nhìn, chỉ để lại phần cốt lõi, giống như bản đồ bỏ bớt chi tiết.",
+  "usageNotes": [
+    "Một lớp trừu tượng tốt nên giúp người dùng quên đi chi tiết bên dưới; nếu họ vẫn phải hiểu chi tiết thì đó là leaky abstraction.",
+    "Trong code review thường nói 'the wrong abstraction is worse than duplication' (trừu tượng sai còn tệ hơn lặp code)."
+  ],
+  "relatedWords": [
+    "interface",
+    "encapsulation",
+    "layer",
+    "leaky abstraction"
+  ],
+  "tags": [
+    "design",
+    "architecture"
+  ]
+}

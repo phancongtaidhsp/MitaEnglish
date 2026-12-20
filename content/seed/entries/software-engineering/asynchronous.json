@@ -1,0 +1,247 @@
+{
+  "headword": "asynchronous",
+  "lemma": "asynchronous",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Concurrency",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/eɪˈsɪŋ.krə.nəs/",
+    "us": "/eɪˈsɪŋ.krə.nəs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Tính từ không so sánh được (không nói more asynchronous). Trạng từ: asynchronously. Danh từ: asynchrony (hiếm). Dạng rút gọn rất hay dùng: async. Đặt trước danh từ: an asynchronous call, asynchronous communication."
+      },
+      "meaningVi": "Không diễn ra cùng lúc hoặc không bắt bên này phải chờ bên kia; công việc được bắt đầu rồi xử lý tiếp sau, kết quả trả về khi xong.",
+      "definitionEn": "Not happening at the same time, or not making one side wait while the other finishes; the work is started now and its result arrives later.",
+      "senseNoteVi": "Trong lập trình, asynchronous code (async/await, callback, promise) cho phép chương trình làm việc khác trong khi chờ I/O. Trong công việc nhóm, asynchronous communication nghĩa là trao đổi không cần cùng thời gian thực (email, tài liệu, comment), rất hợp với đội làm việc ở nhiều múi giờ. Đối lập là synchronous.",
+      "synonyms": [
+        {
+          "word": "non-blocking",
+          "meaningVi": "không chặn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Chỉ dùng cho code và hệ thống: không làm luồng bị chặn. Asynchronous rộng hơn và dùng được cho giao tiếp.",
+          "example": "A non-blocking server can handle other requests while it waits for the database."
+        },
+        {
+          "word": "non-real-time",
+          "meaningVi": "không thời gian thực",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Nhấn mạnh trao đổi không diễn ra tức thì; không nói gì về cách code được viết.",
+          "example": "We moved the weekly review to a non-real-time format, with comments in a shared document."
+        }
+      ],
+      "synonymException": "Rất ít từ đồng nghĩa chính xác: các từ gần nghĩa chỉ phủ một phần (non-blocking cho code, non-real-time cho giao tiếp), và những từ như \"delayed\" hay \"later\" làm mất sắc thái kỹ thuật là hai bên không cần chờ nhau.",
+      "collocations": [
+        {
+          "phrase": "asynchronous communication",
+          "meaningVi": "giao tiếp bất đồng bộ",
+          "example": "Our team prefers asynchronous communication, so nobody has to be online at midnight.",
+          "exampleVi": "Đội mình thích giao tiếp bất đồng bộ nên không ai phải online lúc nửa đêm.",
+          "highlights": [
+            "asynchronous communication"
+          ]
+        },
+        {
+          "phrase": "an asynchronous call",
+          "meaningVi": "một lời gọi bất đồng bộ",
+          "example": "Make it an asynchronous call so the page doesn't freeze.",
+          "exampleVi": "Hãy làm nó thành một lời gọi bất đồng bộ để trang không bị đơ.",
+          "highlights": [
+            "asynchronous call"
+          ]
+        },
+        {
+          "phrase": "asynchronous processing",
+          "meaningVi": "xử lý bất đồng bộ",
+          "example": "Asynchronous processing keeps the checkout fast, even when emails are slow.",
+          "exampleVi": "Xử lý bất đồng bộ giữ cho thanh toán nhanh, kể cả khi gửi email chậm.",
+          "highlights": [
+            "Asynchronous processing"
+          ]
+        },
+        {
+          "phrase": "an asynchronous function",
+          "meaningVi": "một hàm bất đồng bộ",
+          "example": "This asynchronous function returns a promise.",
+          "exampleVi": "Hàm bất đồng bộ này trả về một promise.",
+          "highlights": [
+            "asynchronous function"
+          ]
+        },
+        {
+          "phrase": "work asynchronously",
+          "meaningVi": "làm việc bất đồng bộ",
+          "example": "Engineers across three time zones work asynchronously.",
+          "exampleVi": "Các kỹ sư ở ba múi giờ làm việc bất đồng bộ.",
+          "highlights": [
+            "asynchronously"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This handler is asynchronous, so you need to await it; otherwise the response is sent before the data is saved.",
+          "vi": "Handler này là bất đồng bộ nên bạn cần await nó; nếu không thì response được gửi trước khi dữ liệu được lưu.",
+          "highlights": [
+            "asynchronous"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "Let's make the invoice generation asynchronous and publish an event, instead of making the user wait for the PDF.",
+          "vi": "Hãy làm việc tạo hóa đơn thành bất đồng bộ và publish một event thay vì bắt người dùng chờ file PDF.",
+          "highlights": [
+            "asynchronous"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Remote team policy",
+          "en": "We keep meetings short and rely on asynchronous updates in the channel, because half the team is in a different time zone.",
+          "vi": "Chúng tôi giữ họp ngắn và dựa vào cập nhật bất đồng bộ trong kênh, vì một nửa đội ở múi giờ khác.",
+          "highlights": [
+            "asynchronous"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Online learning",
+          "en": "Asynchronous classes are great for people with jobs, because you can watch the lessons whenever you have time.",
+          "vi": "Các lớp học bất đồng bộ rất tốt cho người đi làm, vì bạn có thể xem bài giảng bất cứ khi nào có thời gian.",
+          "highlights": [
+            "Asynchronous"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – distance learning",
+          "en": "Asynchronous learning gives students flexibility, but it requires a level of self-discipline that not every learner has.",
+          "vi": "Học bất đồng bộ cho học sinh sự linh hoạt, nhưng đòi hỏi mức độ tự kỷ luật mà không phải ai cũng có.",
+          "highlights": [
+            "Asynchronous"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Messaging friends",
+          "en": "Texting is asynchronous: you send it, then do other things until your friend replies.",
+          "vi": "Nhắn tin là bất đồng bộ: bạn gửi rồi làm việc khác cho đến khi bạn bè trả lời.",
+          "highlights": [
+            "asynchronous"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "synchronous",
+          "meaningVi": "đồng bộ",
+          "note": "Các việc diễn ra theo thứ tự, bên này chờ bên kia xong."
+        },
+        {
+          "word": "real-time",
+          "meaningVi": "thời gian thực",
+          "note": "Diễn ra tức thì; dùng cho họp trực tiếp hoặc chat trực tiếp."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "asynchronously",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách bất đồng bộ"
+    },
+    {
+      "word": "asynchrony",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính bất đồng bộ"
+    },
+    {
+      "word": "async",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "dạng rút gọn thân mật"
+    },
+    {
+      "word": "synchronous",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đồng bộ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "asynchronous + noun",
+      "example": "Use asynchronous messaging between services.",
+      "exampleVi": "Hãy dùng messaging bất đồng bộ giữa các service."
+    },
+    {
+      "pattern": "do something asynchronously",
+      "example": "Process the upload asynchronously.",
+      "exampleVi": "Xử lý việc upload một cách bất đồng bộ."
+    },
+    {
+      "pattern": "go async",
+      "example": "We went async for the daily update.",
+      "exampleVi": "Chúng tôi chuyển sang cập nhật bất đồng bộ cho buổi daily."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The code is more asynchronous than before.",
+      "correct": "The code is now asynchronous.",
+      "explanationVi": "Asynchronous là tính chất có/không, thường không dùng more."
+    },
+    {
+      "incorrect": "Asynchronous means the code runs faster.",
+      "correct": "Asynchronous means the caller does not have to wait for the result.",
+      "explanationVi": "Async không tự làm code nhanh hơn; nó chỉ giúp không bị chặn khi chờ."
+    },
+    {
+      "incorrect": "The call works asynchronous.",
+      "correct": "The call works asynchronously.",
+      "explanationVi": "Bổ nghĩa cho động từ cần trạng từ asynchronously."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "parallel",
+      "explanationVi": "Parallel là nhiều việc thật sự chạy cùng lúc trên nhiều lõi; asynchronous là không chờ nhau, nhưng có thể chỉ chạy trên một luồng.",
+      "example": "Async code can be single-threaded, while parallel code uses several cores."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật nhưng cũng được dùng rộng trong môi trường làm việc từ xa và giáo dục (online learning). Viết tắt async trong lời nói và code.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ.",
+  "mnemonic": "A- = không; synchronous = cùng thời gian (syn = cùng, chronos = thời gian). Asynchronous = không cùng thời gian.",
+  "usageNotes": [
+    "Hay đi cùng await, promise, callback, queue, event.",
+    "Trong họp nhóm quốc tế, asynchronous communication giúp giảm số cuộc họp.",
+    "Đối lập là synchronous: hai bên cùng chờ."
+  ],
+  "relatedWords": [
+    "synchronous",
+    "await",
+    "callback",
+    "promise",
+    "non-blocking",
+    "message queue"
+  ],
+  "tags": [
+    "concurrency",
+    "programming",
+    "remote work"
+  ]
+}

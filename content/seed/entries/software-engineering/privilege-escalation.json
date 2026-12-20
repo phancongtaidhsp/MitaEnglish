@@ -1,0 +1,250 @@
+{
+  "headword": "privilege escalation",
+  "lemma": "privilege escalation",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈprɪv.ɪ.lɪdʒ ˌes.kəˈleɪ.ʃən/",
+    "us": "/ˈprɪv.lɪdʒ ˌes.kəˈleɪ.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "to",
+          "from"
+        ],
+        "notesVi": "Thường là danh từ không đếm được khi nói chung (prevent privilege escalation), nhưng có thể đếm được khi chỉ một lỗ hổng cụ thể (a privilege escalation bug, two privilege escalations). \"Escalation\" đọc nhấn âm 3: /ˌes.kəˈleɪ.ʃən/. Động từ gốc: escalate privileges."
+      },
+      "meaningVi": "Leo thang đặc quyền: việc một người dùng hoặc tiến trình giành được quyền cao hơn mức được cấp, ví dụ từ tài khoản thường lên quyền admin hoặc root.",
+      "definitionEn": "An attack or flaw that lets someone gain more access or control in a system than they are supposed to have.",
+      "senseNoteVi": "Thuật ngữ bảo mật. Có hai loại: vertical (user thường lên admin) và horizontal (truy cập dữ liệu của user khác cùng cấp). Nghĩa chỉ lỗ hổng hoặc kỹ thuật tấn công, không phải việc được cấp quyền hợp lệ (đó là \"grant access\" hay \"promote\").",
+      "synonyms": [
+        {
+          "word": "elevation of privilege",
+          "meaningVi": "nâng quyền trái phép",
+          "partOfSpeech": "COLLOCATION",
+          "note": "The formal term used in security advisories and threat-modelling frameworks; the meaning is the same, but it sounds more official.",
+          "example": "The advisory describes an elevation of privilege flaw in the Windows kernel driver."
+        },
+        {
+          "word": "privilege elevation",
+          "meaningVi": "nâng quyền",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Slightly broader: it can also describe a legitimate, approved action such as running a command as administrator, so check the context.",
+          "example": "The installer asks for privilege elevation before it writes to the system folder."
+        },
+        {
+          "word": "permission escalation",
+          "meaningVi": "leo thang quyền",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Less common and a little informal; used when the system calls its rights \"permissions\" rather than \"privileges\".",
+          "example": "The audit found a permission escalation path through the shared service account."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "prevent privilege escalation",
+          "meaningVi": "ngăn chặn leo thang đặc quyền",
+          "example": "Running containers as a non-root user helps prevent privilege escalation if one of them is compromised.",
+          "exampleVi": "Chạy container bằng user không phải root giúp ngăn leo thang đặc quyền nếu một container bị xâm nhập.",
+          "highlights": [
+            "prevent privilege escalation"
+          ]
+        },
+        {
+          "phrase": "a privilege escalation vulnerability",
+          "meaningVi": "một lỗ hổng leo thang đặc quyền",
+          "example": "The scanner flagged a privilege escalation vulnerability in an outdated library.",
+          "exampleVi": "Công cụ quét đã đánh dấu một lỗ hổng leo thang đặc quyền trong một thư viện lỗi thời.",
+          "highlights": [
+            "privilege escalation vulnerability"
+          ]
+        },
+        {
+          "phrase": "local privilege escalation",
+          "meaningVi": "leo thang đặc quyền cục bộ",
+          "example": "An attacker with a normal login could use a local privilege escalation to take over the server.",
+          "exampleVi": "Kẻ tấn công có tài khoản thường có thể dùng leo thang đặc quyền cục bộ để chiếm quyền điều khiển máy chủ.",
+          "highlights": [
+            "local privilege escalation"
+          ]
+        },
+        {
+          "phrase": "exploit a privilege escalation",
+          "meaningVi": "khai thác lỗ hổng leo thang đặc quyền",
+          "example": "The attackers exploited a privilege escalation to read every customer's records.",
+          "exampleVi": "Những kẻ tấn công đã khai thác một lỗ hổng leo thang đặc quyền để đọc hồ sơ của mọi khách hàng.",
+          "highlights": [
+            "exploited a privilege escalation"
+          ]
+        },
+        {
+          "phrase": "guard against privilege escalation",
+          "meaningVi": "đề phòng leo thang đặc quyền",
+          "example": "Strict role checks on every endpoint guard against privilege escalation through guessed IDs.",
+          "exampleVi": "Kiểm tra vai trò chặt chẽ ở mọi endpoint giúp đề phòng leo thang đặc quyền qua việc đoán ID.",
+          "highlights": [
+            "guard against privilege escalation"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Security review",
+          "en": "The penetration test found a privilege escalation in the admin API: any logged-in user could call it by changing one header.",
+          "vi": "Bài kiểm thử xâm nhập đã tìm ra một lỗ hổng leo thang đặc quyền trong admin API: bất kỳ user nào đăng nhập cũng gọi được bằng cách đổi một header.",
+          "highlights": [
+            "privilege escalation"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident postmortem",
+          "en": "The root cause was a privilege escalation through an over-broad IAM role, which let the build job delete production buckets.",
+          "vi": "Nguyên nhân gốc là leo thang đặc quyền qua một IAM role quá rộng, khiến job build xóa được các bucket production.",
+          "highlights": [
+            "privilege escalation"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request discussion",
+          "en": "Can we validate the role on the server? Otherwise this endpoint is an easy target for privilege escalation.",
+          "vi": "Chúng ta có thể kiểm tra vai trò ở phía server không? Nếu không, endpoint này là mục tiêu dễ dàng để leo thang đặc quyền.",
+          "highlights": [
+            "privilege escalation"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Online security",
+          "en": "I think the scariest attacks are the quiet ones, like privilege escalation, where someone starts as an ordinary user and slowly ends up controlling everything.",
+          "vi": "Tôi nghĩ những cuộc tấn công đáng sợ nhất là những vụ âm thầm, như leo thang đặc quyền, khi ai đó bắt đầu là một người dùng bình thường rồi dần dần kiểm soát mọi thứ.",
+          "highlights": [
+            "privilege escalation"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Cybersecurity and organisations",
+          "en": "Many data breaches begin with a minor account takeover and become catastrophic only through privilege escalation, which is why access controls deserve as much attention as passwords.",
+          "vi": "Nhiều vụ rò rỉ dữ liệu bắt đầu từ việc chiếm một tài khoản nhỏ và chỉ trở nên thảm khốc nhờ leo thang đặc quyền, vì thế kiểm soát truy cập đáng được quan tâm không kém mật khẩu.",
+          "highlights": [
+            "privilege escalation"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Chatting with a friend who studies security",
+          "en": "He told me a student once got admin rights on the school network through a simple privilege escalation, and everyone panicked.",
+          "vi": "Anh ấy kể có lần một học sinh lấy được quyền admin trên mạng của trường chỉ qua một lỗi leo thang đặc quyền đơn giản, và ai cũng hoảng.",
+          "highlights": [
+            "privilege escalation"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "least privilege",
+          "meaningVi": "đặc quyền tối thiểu",
+          "note": "The principle that gives each account only the access it needs, which limits the damage of an escalation."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "privilege escalation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "leo thang đặc quyền"
+    },
+    {
+      "word": "escalate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "leo thang, nâng lên"
+    },
+    {
+      "word": "escalation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự leo thang"
+    },
+    {
+      "word": "privilege",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đặc quyền, quyền hạn"
+    },
+    {
+      "word": "privileged",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có đặc quyền"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "privilege escalation + via/through + weakness",
+      "example": "The attacker achieved privilege escalation through a misconfigured sudo rule.",
+      "exampleVi": "Kẻ tấn công đạt được leo thang đặc quyền qua một quy tắc sudo cấu hình sai."
+    },
+    {
+      "pattern": "escalate + privileges (verb form)",
+      "example": "Malware tried to escalate its privileges as soon as it started.",
+      "exampleVi": "Mã độc cố gắng leo thang đặc quyền ngay khi vừa chạy."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The user got privilege escalation to become an admin by the manager.",
+      "correct": "The manager granted the user admin rights.",
+      "explanationVi": "Privilege escalation là việc giành quyền trái phép, không dùng cho việc được cấp quyền hợp lệ."
+    },
+    {
+      "incorrect": "We fixed an escalation privilege bug.",
+      "correct": "We fixed a privilege escalation bug.",
+      "explanationVi": "Thứ tự từ cố định là privilege escalation, không đảo thành escalation privilege."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "escalate an issue",
+      "explanationVi": "Đừng nhầm với \"escalate an issue\" nghĩa là chuyển vấn đề lên cấp cao hơn để xử lý; privilege escalation chỉ nói về quyền truy cập.",
+      "example": "I escalated the outage to my manager, but that is not a privilege escalation."
+    },
+    {
+      "word": "authentication bypass",
+      "explanationVi": "Authentication bypass là vượt qua bước đăng nhập; privilege escalation xảy ra sau khi đã đăng nhập, khi quyền được nâng lên trái phép.",
+      "example": "An authentication bypass skips the login, while privilege escalation raises the rights of an existing account."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Technical and formal; standard in security reports, advisories, CVE descriptions and engineering reviews. Often shortened to privesc in security chat.",
+  "ukUsNote": "No difference. The word \"privilege\" has the same spelling in both varieties.",
+  "mnemonic": "Escalator (thang cuốn) cho quyền: bạn đứng ở tầng thấp (user) mà bị thang cuốn đưa lên tầng cao (admin) khi không ai cho phép.",
+  "usageNotes": [
+    "Hay gặp trong báo cáo lỗ hổng, mô hình đe dọa (STRIDE gọi là Elevation of Privilege).",
+    "Cách phòng thủ phổ biến: least privilege, kiểm tra quyền ở server, tách vai trò."
+  ],
+  "relatedWords": [
+    "least privilege",
+    "vulnerability",
+    "exploit",
+    "authorization",
+    "role-based access control"
+  ],
+  "tags": [
+    "security",
+    "vulnerability",
+    "access control"
+  ]
+}

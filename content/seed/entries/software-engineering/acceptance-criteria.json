@@ -1,0 +1,240 @@
+{
+  "headword": "acceptance criteria",
+  "lemma": "acceptance criteria",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Planning",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/əkˌsep.təns kraɪˈtɪə.ri.ə/",
+    "us": "/əkˌsep.təns kraɪˈtɪr.i.ə/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "acceptance criteria",
+        "prepositions": [
+          "for",
+          "of"
+        ],
+        "notesVi": "Gần như luôn ở số nhiều và đi với động từ số nhiều: The acceptance criteria are clear. Số ít là \"acceptance criterion\" (một tiêu chí). Viết tắt: AC. Dùng \"for\" + story/ticket: acceptance criteria for this story."
+      },
+      "meaningVi": "Tiêu chí nghiệm thu: danh sách các điều kiện cụ thể, kiểm tra được, mà một tính năng hoặc ticket phải đáp ứng thì mới được coi là xong và được khách hàng hoặc product owner chấp nhận.",
+      "definitionEn": "A list of specific conditions that a feature or task must meet before the customer or product owner will agree that it is finished.",
+      "senseNoteVi": "Thường nằm trong user story hoặc ticket, viết dạng gạch đầu dòng hoặc Given/When/Then. Tốt khi mỗi tiêu chí kiểm tra được (testable) và không mơ hồ. Khác Definition of Done: DoD áp dụng cho MỌI story của đội; acceptance criteria riêng cho TỪNG story.",
+      "synonyms": [
+        {
+          "word": "requirements",
+          "meaningVi": "yêu cầu",
+          "partOfSpeech": "NOUN",
+          "note": "Broader: what the product should do overall. Acceptance criteria are the checkable conditions for one story.",
+          "example": "The requirements changed twice in a month."
+        },
+        {
+          "word": "success criteria",
+          "meaningVi": "tiêu chí thành công",
+          "partOfSpeech": "NOUN",
+          "note": "Often used for projects, experiments or goals; the idea is close, but it is less tied to a user story and to formal sign-off.",
+          "example": "The success criteria for the pilot are a 20 percent faster checkout."
+        },
+        {
+          "word": "conditions of satisfaction",
+          "meaningVi": "điều kiện để chấp nhận",
+          "partOfSpeech": "NOUN",
+          "note": "Formal Agile term used in some teams with almost the same meaning; much rarer in everyday talk.",
+          "example": "We wrote the conditions of satisfaction together with the client."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "write acceptance criteria",
+          "meaningVi": "viết tiêu chí nghiệm thu",
+          "example": "Product owners write acceptance criteria before the story enters the sprint.",
+          "exampleVi": "Product owner viết tiêu chí nghiệm thu trước khi story vào sprint.",
+          "highlights": [
+            "write acceptance criteria"
+          ]
+        },
+        {
+          "phrase": "meet the acceptance criteria",
+          "meaningVi": "đáp ứng tiêu chí nghiệm thu",
+          "example": "The login page meets all the acceptance criteria, so we can close the ticket.",
+          "exampleVi": "Trang đăng nhập đáp ứng mọi tiêu chí nghiệm thu nên ta có thể đóng ticket.",
+          "highlights": [
+            "meets all the acceptance criteria"
+          ]
+        },
+        {
+          "phrase": "clear acceptance criteria",
+          "meaningVi": "tiêu chí nghiệm thu rõ ràng",
+          "example": "Without clear acceptance criteria, testers and developers will argue about what \"done\" means.",
+          "exampleVi": "Không có tiêu chí nghiệm thu rõ ràng thì tester và developer sẽ cãi nhau về nghĩa của \"xong\".",
+          "highlights": [
+            "clear acceptance criteria"
+          ]
+        },
+        {
+          "phrase": "agree on acceptance criteria",
+          "meaningVi": "thống nhất tiêu chí nghiệm thu",
+          "example": "Let's agree on acceptance criteria with the client before we start coding.",
+          "exampleVi": "Hãy thống nhất tiêu chí nghiệm thu với khách hàng trước khi bắt đầu code.",
+          "highlights": [
+            "agree on acceptance criteria"
+          ]
+        },
+        {
+          "phrase": "fail the acceptance criteria",
+          "meaningVi": "không đạt tiêu chí nghiệm thu",
+          "example": "The export feature failed the acceptance criteria because large files timed out.",
+          "exampleVi": "Tính năng export không đạt tiêu chí nghiệm thu vì file lớn bị timeout.",
+          "highlights": [
+            "failed the acceptance criteria"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Backlog refinement",
+          "en": "This story has no acceptance criteria yet, so I can't estimate it. What exactly should happen when the payment fails?",
+          "vi": "Story này chưa có tiêu chí nghiệm thu nên tôi chưa ước lượng được. Chính xác thì chuyện gì phải xảy ra khi thanh toán lỗi?",
+          "highlights": [
+            "acceptance criteria"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Before I approve this pull request, I'll check it against the acceptance criteria in the ticket.",
+          "vi": "Trước khi duyệt pull request này, tôi sẽ đối chiếu nó với tiêu chí nghiệm thu trong ticket.",
+          "highlights": [
+            "acceptance criteria"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint demo",
+          "en": "The demo passed every acceptance criterion except the one about mobile layouts.",
+          "vi": "Buổi demo đạt mọi tiêu chí nghiệm thu, trừ tiêu chí về giao diện trên di động.",
+          "highlights": [
+            "acceptance criterion"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a project you worked on",
+          "en": "My manager always wrote very detailed acceptance criteria, so everyone knew exactly what we had to deliver.",
+          "vi": "Quản lý của tôi luôn viết tiêu chí nghiệm thu rất chi tiết nên ai cũng biết chính xác mình phải bàn giao điều gì.",
+          "highlights": [
+            "acceptance criteria"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education and assessment",
+          "en": "Clear acceptance criteria for assignments help students understand what a successful submission looks like.",
+          "vi": "Tiêu chí đánh giá rõ ràng cho bài tập giúp sinh viên hiểu một bài nộp đạt yêu cầu trông như thế nào.",
+          "highlights": [
+            "acceptance criteria"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Renovating an apartment",
+          "en": "We gave the builder our own acceptance criteria: no cracks, level floors and working sockets.",
+          "vi": "Chúng tôi đưa cho thợ xây tiêu chí nghiệm thu riêng: không nứt, sàn bằng phẳng và ổ điện hoạt động.",
+          "highlights": [
+            "acceptance criteria"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "acceptance criteria",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tiêu chí nghiệm thu"
+    },
+    {
+      "word": "acceptance criterion",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "một tiêu chí nghiệm thu"
+    },
+    {
+      "word": "acceptance",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự chấp nhận"
+    },
+    {
+      "word": "accept",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chấp nhận"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "acceptance criteria for + story/feature",
+      "example": "What are the acceptance criteria for the password reset flow?",
+      "exampleVi": "Tiêu chí nghiệm thu của luồng đặt lại mật khẩu là gì?"
+    },
+    {
+      "pattern": "Given … when … then … (cách viết AC)",
+      "example": "Given a locked account, when the user resets the password, then the account is unlocked.",
+      "exampleVi": "Cho một tài khoản bị khóa, khi người dùng đặt lại mật khẩu thì tài khoản được mở khóa."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The acceptance criteria is not clear.",
+      "correct": "The acceptance criteria are not clear.",
+      "explanationVi": "\"Criteria\" là số nhiều của \"criterion\", nên đi với động từ số nhiều."
+    },
+    {
+      "incorrect": "This is the acceptance criteria of the story.",
+      "correct": "These are the acceptance criteria for the story. / This is an acceptance criterion.",
+      "explanationVi": "Một tiêu chí = criterion; nhiều tiêu chí = criteria. Dùng \"for\" với story."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "definition of done",
+      "explanationVi": "Definition of Done áp dụng cho mọi hạng mục của đội (code được review, test pass, đã deploy). Acceptance criteria dành riêng cho một story cụ thể.",
+      "example": "A story is finished only when it meets its acceptance criteria and the team's definition of done."
+    },
+    {
+      "word": "requirements",
+      "explanationVi": "Requirements mô tả toàn bộ yêu cầu của sản phẩm; acceptance criteria là các điều kiện kiểm tra được để chấp nhận một phần việc.",
+      "example": "The requirements are broad; the acceptance criteria turn them into checks."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ quản lý dự án/Agile chuẩn. Trong họp thường nói tắt \"AC\".",
+  "ukUsNote": "Không khác biệt; phát âm criteria: UK /kraɪˈtɪə.ri.ə/, US /kraɪˈtɪr.i.ə/.",
+  "mnemonic": "Acceptance = sự chấp nhận, criteria = tiêu chuẩn: những tiêu chuẩn để khách hàng gật đầu \"chấp nhận\".",
+  "usageNotes": [
+    "Tiêu chí tốt thường kiểm tra được (testable) và viết từ góc nhìn người dùng.",
+    "Dạng \"Given/When/Then\" xuất phát từ BDD (behaviour-driven development)."
+  ],
+  "relatedWords": [
+    "user story",
+    "definition of done",
+    "requirements",
+    "sign-off",
+    "backlog refinement"
+  ],
+  "tags": [
+    "agile",
+    "planning",
+    "requirements"
+  ]
+}

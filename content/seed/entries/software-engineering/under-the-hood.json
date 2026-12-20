@@ -1,0 +1,221 @@
+{
+  "headword": "under the hood",
+  "lemma": "under the hood",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌʌn.də ðə ˈhʊd/",
+    "us": "/ˌʌn.dɚ ðə ˈhʊd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Thành ngữ cố định, hoạt động như trạng ngữ: Under the hood, it uses a hash map. Có thể làm bổ ngữ: What's going on under the hood? Dạng mở rộng: under the hood of + hệ thống/xe. Không đổi mạo từ (không nói under a hood)."
+      },
+      "meaningVi": "Bên trong, phía sau lớp vỏ: cách một hệ thống thực sự hoạt động ở bên trong mà người dùng bình thường không thấy.",
+      "definitionEn": "In the inner part of a machine or system, where its real workings are hidden from the person using it.",
+      "senseNoteVi": "Gốc từ nắp capo ô tô (hood): mở capo là thấy động cơ. Trong lập trình thường nói 'under the hood, it's just…' để giải thích cơ chế bên trong của thư viện/framework mà người dùng không để ý. Thường dùng với look/peek/see/work under the hood.",
+      "synonyms": [
+        {
+          "word": "behind the scenes",
+          "meaningVi": "đằng sau hậu trường",
+          "partOfSpeech": "IDIOM",
+          "note": "Wider: it also covers people and events that the public does not see, not only the inside of a machine.",
+          "example": "Behind the scenes, three teams worked on the launch."
+        },
+        {
+          "word": "beneath the surface",
+          "meaningVi": "bên dưới bề mặt",
+          "partOfSpeech": "IDIOM",
+          "note": "Suggests something deeper than what is visible, often problems or feelings; under the hood is more technical.",
+          "example": "The project looked healthy, but there were problems beneath the surface."
+        },
+        {
+          "word": "internally",
+          "meaningVi": "bên trong, về mặt nội bộ",
+          "partOfSpeech": "ADVERB",
+          "note": "A plain word with no image; it says only that something happens inside.",
+          "example": "Internally, the cache stores each entry as a string."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "look under the hood",
+          "meaningVi": "nhìn vào bên trong",
+          "example": "Let's look under the hood to see why the query is slow.",
+          "exampleVi": "Hãy nhìn vào bên trong để xem tại sao truy vấn chậm.",
+          "highlights": [
+            "look under the hood"
+          ]
+        },
+        {
+          "phrase": "what's happening under the hood",
+          "meaningVi": "chuyện gì đang diễn ra bên trong",
+          "example": "I want to understand what's happening under the hood when the page loads.",
+          "exampleVi": "Tôi muốn hiểu chuyện gì đang diễn ra bên trong khi trang được tải.",
+          "highlights": [
+            "happening under the hood"
+          ]
+        },
+        {
+          "phrase": "peek under the hood",
+          "meaningVi": "liếc vào bên trong",
+          "example": "If you peek under the hood, you'll see the framework just wraps a few system calls.",
+          "exampleVi": "Nếu liếc vào bên trong, bạn sẽ thấy framework chỉ bọc vài lời gọi hệ thống.",
+          "highlights": [
+            "peek under the hood"
+          ]
+        },
+        {
+          "phrase": "under the hood of",
+          "meaningVi": "bên trong (hệ thống nào đó)",
+          "example": "Under the hood of this library is a very simple state machine.",
+          "exampleVi": "Bên trong thư viện này là một state machine rất đơn giản.",
+          "highlights": [
+            "Under the hood of"
+          ]
+        },
+        {
+          "phrase": "work under the hood",
+          "meaningVi": "hoạt động bên trong",
+          "example": "Most of the optimizations work under the hood, so users never notice them.",
+          "exampleVi": "Hầu hết các tối ưu hóa hoạt động bên trong nên người dùng không hề nhận ra.",
+          "highlights": [
+            "work under the hood"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding session",
+          "en": "You don't need to know every detail, but it helps to understand what the ORM does under the hood when you call save().",
+          "vi": "Bạn không cần biết mọi chi tiết, nhưng hiểu ORM làm gì bên trong khi gọi save() sẽ có ích.",
+          "highlights": [
+            "under the hood"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Tech talk",
+          "en": "Under the hood, the garbage collector pauses the program for a few milliseconds every time memory fills up.",
+          "vi": "Bên trong, bộ gom rác tạm dừng chương trình vài mili giây mỗi khi bộ nhớ đầy.",
+          "highlights": [
+            "Under the hood"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance debugging",
+          "en": "The profiler lets us look under the hood and see which function is eating the CPU.",
+          "vi": "Profiler cho phép chúng tôi nhìn vào bên trong và thấy hàm nào đang ngốn CPU.",
+          "highlights": [
+            "under the hood"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a gadget you like",
+          "en": "I'm not very technical about cameras, but I enjoy learning what happens under the hood, like how the sensor turns light into a photo.",
+          "vi": "Tôi không rành kỹ thuật về máy ảnh, nhưng tôi thích tìm hiểu bên trong nó vận hành ra sao, ví dụ cảm biến biến ánh sáng thành ảnh như thế nào.",
+          "highlights": [
+            "under the hood"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and education",
+          "en": "Schools should teach students what happens under the hood of the apps they use, so that they become informed users rather than passive consumers.",
+          "vi": "Trường học nên dạy học sinh điều gì diễn ra bên trong các ứng dụng mình dùng, để các em trở thành người dùng hiểu biết thay vì tiêu dùng thụ động.",
+          "highlights": [
+            "under the hood"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Hobbies",
+          "en": "My uncle loves old cars, and he can spend a whole weekend under the hood fixing one.",
+          "vi": "Chú tôi mê xe cũ và có thể dành cả cuối tuần chui vào dưới nắp capo để sửa một chiếc.",
+          "highlights": [
+            "under the hood"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "hood",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "nắp capo (Mỹ); mũ trùm"
+    },
+    {
+      "word": "bonnet",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "nắp capo (Anh)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "Under the hood, + clause",
+      "example": "Under the hood, the tool just calls our REST API.",
+      "exampleVi": "Bên trong, công cụ này chỉ gọi REST API của chúng tôi."
+    },
+    {
+      "pattern": "look/peek under the hood (of + something)",
+      "example": "Let's peek under the hood of the scheduler.",
+      "exampleVi": "Hãy liếc vào bên trong bộ lập lịch."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Under hood, it uses a queue.",
+      "correct": "Under the hood, it uses a queue.",
+      "explanationVi": "Thành ngữ cố định, cần có mạo từ the."
+    },
+    {
+      "incorrect": "Under the bonnet is the same as under the hood in the US.",
+      "correct": "Under the hood (US) = under the bonnet (UK).",
+      "explanationVi": "Người Anh nói nắp capo là bonnet, người Mỹ là hood. Nghĩa bóng, cả hai nước đều chủ yếu dùng under the hood."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "behind the scenes",
+      "explanationVi": "Behind the scenes = những việc người ngoài không thấy, kể cả hoạt động của con người; under the hood = bên trong của máy móc/hệ thống.",
+      "example": "Behind the scenes, volunteers set up the stage while the app handled tickets under the hood."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Conversational in technical talks, blogs and documentation; avoid in very formal reports.",
+  "ukUsNote": "The literal object is a 'bonnet' in British English and a 'hood' in American English, but the idiom 'under the hood' is widely used in both.",
+  "mnemonic": "Hình dung: mở nắp capo (hood) xe để nhìn động cơ – cái mà người lái bình thường không thấy.",
+  "usageNotes": [
+    "Hay dùng để giải thích cơ chế bên trong của thư viện, framework, công cụ.",
+    "Đi với look, peek, see, understand, what's going on."
+  ],
+  "relatedWords": [
+    "implementation detail",
+    "internals",
+    "abstraction",
+    "behind the scenes"
+  ],
+  "tags": [
+    "idiom",
+    "architecture"
+  ]
+}

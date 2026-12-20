@@ -1,0 +1,244 @@
+{
+  "headword": "underestimate",
+  "lemma": "underestimate",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Estimation",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌʌn.dərˈes.tɪ.meɪt/",
+    "us": "/ˌʌn.dɚˈes.tə.meɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "underestimates",
+          "pastSimple": "underestimated",
+          "pastParticiple": "underestimated",
+          "presentParticiple": "underestimating"
+        },
+        "prepositions": [],
+        "notesVi": "Ngoại động từ thông thường, có tân ngữ: underestimate the effort / the risk / a colleague. Có thể dùng bị động: The task was underestimated. Danh từ: underestimate (phát âm /ˈʌn.dər.es.tɪ.mət/, trọng âm đầu), underestimation. Trái nghĩa: overestimate."
+      },
+      "meaningVi": "Đánh giá thấp: cho rằng một việc nhỏ hơn, dễ hơn, ít tốn công hay ít nguy hiểm hơn so với thực tế; cũng có nghĩa coi thường năng lực của ai đó.",
+      "definitionEn": "To think that something will be smaller, easier, cheaper or less serious than it really turns out to be, or to think that someone is less capable than they really are.",
+      "senseNoteVi": "Rất hay gặp khi nói về ước lượng (estimate) công việc: lỗi kinh điển của kỹ sư là underestimate độ phức tạp, thời gian kiểm thử hoặc tích hợp. Cũng dùng với người: \"Don't underestimate her\" (đừng coi thường cô ấy). Thường đi với trạng từ nhấn mạnh như grossly, severely, badly.",
+      "synonyms": [
+        {
+          "word": "underrate",
+          "meaningVi": "đánh giá thấp (giá trị, chất lượng)",
+          "partOfSpeech": "VERB",
+          "note": "Used mostly for quality or talent (an underrated film, an underrated player). Underestimate is about amounts such as time, cost, difficulty and risk.",
+          "example": "Many people underrate how much a good night's sleep helps concentration."
+        },
+        {
+          "word": "undervalue",
+          "meaningVi": "định giá thấp",
+          "partOfSpeech": "VERB",
+          "note": "About worth or price: you give something less value than it deserves. It does not mean you misjudged the size of a task.",
+          "example": "The company undervalues the people who maintain old systems."
+        },
+        {
+          "word": "miscalculate",
+          "meaningVi": "tính sai",
+          "partOfSpeech": "VERB",
+          "note": "Neutral error in judging or counting; the result may be too high or too low. Underestimate always means too low.",
+          "example": "We miscalculated how many servers we would need on launch day."
+        },
+        {
+          "word": "play down",
+          "meaningVi": "hạ thấp, nói giảm đi",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "A deliberate act: you say something is less important than it is. Underestimate is usually an honest mistake.",
+          "example": "The vendor played down the risk of data loss in the contract."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "underestimate the complexity",
+          "meaningVi": "đánh giá thấp độ phức tạp",
+          "example": "We underestimated the complexity of moving customer data between two formats.",
+          "exampleVi": "Chúng tôi đã đánh giá thấp độ phức tạp của việc chuyển dữ liệu khách hàng giữa hai định dạng.",
+          "highlights": ["underestimated the complexity"]
+        },
+        {
+          "phrase": "grossly underestimate",
+          "meaningVi": "đánh giá thấp nghiêm trọng",
+          "example": "The first estimate grossly underestimated the testing time we would need.",
+          "exampleVi": "Bản ước lượng đầu tiên đã đánh giá thấp nghiêm trọng thời gian kiểm thử mà chúng tôi cần.",
+          "highlights": ["grossly underestimated"]
+        },
+        {
+          "phrase": "underestimate the effort",
+          "meaningVi": "đánh giá thấp công sức",
+          "example": "New managers often underestimate the effort required to hire a good engineer.",
+          "exampleVi": "Các quản lý mới thường đánh giá thấp công sức cần để tuyển được một kỹ sư giỏi.",
+          "highlights": ["underestimate the effort"]
+        },
+        {
+          "phrase": "easy to underestimate",
+          "meaningVi": "dễ bị đánh giá thấp",
+          "example": "Data cleaning is easy to underestimate because it looks like a small step.",
+          "exampleVi": "Việc làm sạch dữ liệu rất dễ bị đánh giá thấp vì trông nó như một bước nhỏ.",
+          "highlights": ["easy to underestimate"]
+        },
+        {
+          "phrase": "never underestimate",
+          "meaningVi": "đừng bao giờ xem thường",
+          "example": "Never underestimate the value of a clear commit message when you debug at midnight.",
+          "exampleVi": "Đừng bao giờ xem thường giá trị của một commit message rõ ràng khi bạn debug lúc nửa đêm.",
+          "highlights": ["Never underestimate"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint retrospective",
+          "en": "We underestimated the migration by about two weeks because nobody had counted the legacy reports.",
+          "vi": "Chúng tôi đã ước lượng thiếu cho đợt migration khoảng hai tuần vì không ai đếm các báo cáo cũ.",
+          "highlights": ["underestimated"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Planning with a product manager",
+          "en": "Please don't underestimate the review time: the security team needs at least three working days.",
+          "vi": "Xin đừng ước lượng thiếu thời gian review: đội bảo mật cần ít nhất ba ngày làm việc.",
+          "highlights": ["underestimate"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-incident review",
+          "en": "In hindsight, we underestimated how much traffic the marketing campaign would bring to the checkout page.",
+          "vi": "Nhìn lại thì chúng tôi đã đánh giá thấp lượng truy cập mà chiến dịch marketing sẽ đưa đến trang thanh toán.",
+          "highlights": ["underestimated"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you were too optimistic",
+          "en": "I underestimated how hard it would be to learn the guitar, and after a month my fingers hurt so much that I almost quit.",
+          "vi": "Tôi đã đánh giá thấp việc học guitar khó đến mức nào, và sau một tháng ngón tay đau đến nỗi tôi suýt bỏ cuộc.",
+          "highlights": ["underestimated"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society – the impact of technology",
+          "en": "Governments often underestimate the speed at which automation changes the labour market, so workers are left without the skills they need.",
+          "vi": "Chính phủ thường đánh giá thấp tốc độ tự động hóa làm thay đổi thị trường lao động, nên người lao động thiếu những kỹ năng cần thiết.",
+          "highlights": ["underestimate"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "We underestimated the walk to the waterfall; it took three hours and we ran out of water.",
+          "vi": "Chúng tôi đã đánh giá thấp quãng đường đi bộ tới thác nước; nó mất ba tiếng và chúng tôi hết nước uống.",
+          "highlights": ["underestimated"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "overestimate",
+          "meaningVi": "đánh giá quá cao",
+          "note": "To think something is bigger, better or more likely than it really is."
+        },
+        {
+          "word": "overrate",
+          "meaningVi": "đánh giá cao quá mức (giá trị)",
+          "note": "Opposite of underrate: to think something or someone is better than they really are."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "underestimate",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự ước lượng thấp"
+    },
+    {
+      "word": "underestimation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc đánh giá thấp"
+    },
+    {
+      "word": "overestimate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đánh giá quá cao"
+    },
+    {
+      "word": "estimate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "ước lượng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "underestimate + how + adjective + clause",
+      "example": "I underestimated how tired I would feel after the trip.",
+      "exampleVi": "Tôi đã đánh giá thấp mức mệt mỏi của mình sau chuyến đi."
+    },
+    {
+      "pattern": "underestimate + the + noun (effort / risk / cost)",
+      "example": "Don't underestimate the cost of maintenance.",
+      "exampleVi": "Đừng đánh giá thấp chi phí bảo trì."
+    },
+    {
+      "pattern": "be underestimated (passive)",
+      "example": "The importance of testing is often underestimated.",
+      "exampleVi": "Tầm quan trọng của kiểm thử thường bị đánh giá thấp."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I under-estimate the time.",
+      "correct": "I underestimated the time.",
+      "explanationVi": "Từ này viết liền (underestimate), và khi nói về sai lầm trong quá khứ thì dùng thì quá khứ."
+    },
+    {
+      "incorrect": "We underestimated about the risk.",
+      "correct": "We underestimated the risk.",
+      "explanationVi": "Underestimate là ngoại động từ, đi thẳng với tân ngữ, không thêm giới từ about."
+    },
+    {
+      "incorrect": "We overestimated the task, so it took much longer than planned.",
+      "correct": "We underestimated the task, so it took much longer than planned.",
+      "explanationVi": "Nhầm lẫn underestimate với overestimate. Nếu việc mất nhiều thời gian hơn dự kiến thì bạn đã ước lượng thiếu (underestimate), không phải ước lượng thừa."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "underrate",
+      "explanationVi": "Underrate nói về chất lượng hay tài năng (an underrated player). Underestimate nói về lượng, thời gian, độ khó, rủi ro.",
+      "example": "He is an underrated designer, but he underestimated the time needed for the logo."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard in everyday speech, business writing and academic essays. In project talk it is a neutral way to admit an estimate was too low without blaming anyone.",
+  "ukUsNote": "Same spelling in British and American English. The noun and the verb differ in the last syllable: the verb ends with /-meɪt/, the noun with /-mət/.",
+  "mnemonic": "Under (dưới) + estimate (ước lượng) = ước lượng ở mức thấp hơn thực tế. Hãy nhớ hình ảnh tảng băng trôi: phần chìm bị underestimate.",
+  "usageNotes": [
+    "Trong ước lượng phần mềm, hay nói \"We underestimated the unknowns\" (chúng tôi đã đánh giá thấp các yếu tố chưa biết).",
+    "Trái nghĩa overestimate cũng quan trọng: tránh cả hai bằng cách ước lượng theo khoảng.",
+    "Để nói nhẹ nhàng khi góp ý: \"I think we may be underestimating the testing effort.\""
+  ],
+  "relatedWords": [
+    "estimate",
+    "overestimate",
+    "contingency",
+    "buffer",
+    "scope creep",
+    "risk"
+  ],
+  "tags": [
+    "estimation",
+    "planning",
+    "risk"
+  ]
+}

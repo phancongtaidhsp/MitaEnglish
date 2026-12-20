@@ -1,0 +1,245 @@
+{
+  "headword": "non-negotiable",
+  "lemma": "non-negotiable",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Negotiation",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌnɒn.nɪˈɡəʊ.ʃi.ə.bəl/",
+    "us": "/ˌnɑːn.nɪˈɡoʊ.ʃi.ə.bəl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Tính từ không so sánh được (không nói more non-negotiable). Có thể đứng sau động từ to be/remain: This point is non-negotiable; hoặc trước danh từ: non-negotiable terms. Cũng viết là nonnegotiable ở Mỹ."
+      },
+      "meaningVi": "Không thể thương lượng; không có chỗ để nhượng bộ hay thay đổi.",
+      "definitionEn": "Not open to discussion or change, because one side has decided that it cannot accept anything different.",
+      "senseNoteVi": "Dùng cho yêu cầu, điều kiện, giá trị, hạn chót mà một bên khẳng định sẽ không lùi bước. Giọng điệu khá cứng; nên cân nhắc khi dùng với sếp hoặc khách hàng.",
+      "synonyms": [
+        {
+          "word": "fixed",
+          "meaningVi": "cố định",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes something already set, but does not say that you refuse to discuss it.",
+          "example": "The release date is fixed because of the marketing event."
+        },
+        {
+          "word": "absolute",
+          "meaningVi": "tuyệt đối",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stronger and more general; it stresses that there are no exceptions, not that you are refusing to bargain.",
+          "example": "We have an absolute ban on sharing customer data."
+        },
+        {
+          "word": "uncompromising",
+          "meaningVi": "không khoan nhượng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes a person or attitude, not a point or condition, so it is not interchangeable in most sentences.",
+          "example": "The client took an uncompromising position on security."
+        },
+        {
+          "word": "set in stone",
+          "meaningVi": "đã chốt, không thể thay đổi",
+          "partOfSpeech": "IDIOM",
+          "note": "Informal idiom meaning that a plan cannot change; usually negative: not set in stone.",
+          "example": "The schedule is not set in stone, so tell me if it clashes with your trip."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "non-negotiable terms",
+          "meaningVi": "điều khoản không thể thương lượng",
+          "example": "The contract had two non-negotiable terms: payment upfront and a signed security policy.",
+          "exampleVi": "Hợp đồng có hai điều khoản không thể thương lượng: thanh toán trước và chính sách bảo mật đã được ký.",
+          "highlights": [
+            "non-negotiable terms"
+          ]
+        },
+        {
+          "phrase": "non-negotiable demand",
+          "meaningVi": "yêu cầu không thể thương lượng",
+          "example": "Data encryption was a non-negotiable demand from the bank.",
+          "exampleVi": "Mã hoá dữ liệu là một yêu cầu không thể thương lượng của ngân hàng.",
+          "highlights": [
+            "non-negotiable demand"
+          ]
+        },
+        {
+          "phrase": "remain non-negotiable",
+          "meaningVi": "vẫn không thể thương lượng",
+          "example": "Our quality standards remain non-negotiable, whatever the deadline.",
+          "exampleVi": "Tiêu chuẩn chất lượng của chúng tôi vẫn không thể thương lượng, dù hạn chót ra sao.",
+          "highlights": [
+            "remain non-negotiable"
+          ]
+        },
+        {
+          "phrase": "make it non-negotiable",
+          "meaningVi": "coi là không thể thương lượng",
+          "example": "We made code review non-negotiable after the last outage.",
+          "exampleVi": "Chúng tôi coi việc review code là bắt buộc, không thể thương lượng, sau sự cố ngừng dịch vụ lần trước.",
+          "highlights": [
+            "made code review non-negotiable"
+          ]
+        },
+        {
+          "phrase": "non-negotiable condition",
+          "meaningVi": "điều kiện không thể thương lượng",
+          "example": "Remote work was a non-negotiable condition for me when I accepted the offer.",
+          "exampleVi": "Làm việc từ xa là điều kiện không thể thương lượng đối với tôi khi tôi nhận lời mời làm việc.",
+          "highlights": [
+            "non-negotiable condition"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Negotiating a contract with a client",
+          "en": "I understand your budget, but a 99.9% uptime guarantee is non-negotiable for us.",
+          "vi": "Tôi hiểu ngân sách của anh, nhưng cam kết uptime 99,9% là điều không thể thương lượng đối với chúng tôi.",
+          "highlights": [
+            "non-negotiable"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Job offer discussion",
+          "en": "For me, health insurance for my family is non-negotiable; we can talk about everything else.",
+          "vi": "Với tôi, bảo hiểm sức khoẻ cho gia đình là điều không thể thương lượng; những thứ còn lại thì chúng ta có thể bàn.",
+          "highlights": [
+            "non-negotiable"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team working agreement",
+          "en": "In our team, writing tests for every new endpoint is non-negotiable.",
+          "vi": "Trong team chúng tôi, viết test cho mọi endpoint mới là điều bắt buộc, không thương lượng.",
+          "highlights": [
+            "non-negotiable"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a rule you follow",
+          "en": "My parents set one non-negotiable rule: no phones at the dinner table.",
+          "vi": "Bố mẹ tôi đặt ra một quy tắc không thể thương lượng: không dùng điện thoại trong bữa ăn.",
+          "highlights": [
+            "non-negotiable"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education",
+          "en": "Basic literacy should be a non-negotiable goal of every national education system.",
+          "vi": "Biết đọc biết viết cơ bản nên là mục tiêu không thể thương lượng của mọi hệ thống giáo dục quốc gia.",
+          "highlights": [
+            "non-negotiable"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "negotiable",
+          "meaningVi": "có thể thương lượng",
+          "note": "Open to discussion or change."
+        },
+        {
+          "word": "flexible",
+          "meaningVi": "linh hoạt",
+          "note": "Willing to change or adapt."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "negotiate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "thương lượng"
+    },
+    {
+      "word": "negotiation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cuộc thương lượng"
+    },
+    {
+      "word": "negotiable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có thể thương lượng"
+    },
+    {
+      "word": "non-negotiable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không thể thương lượng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X is non-negotiable (for us/me)",
+      "example": "The deadline is non-negotiable for the client.",
+      "exampleVi": "Hạn chót là điều không thể thương lượng đối với khách hàng."
+    },
+    {
+      "pattern": "treat/consider/make + X + non-negotiable",
+      "example": "We treat user privacy as non-negotiable.",
+      "exampleVi": "Chúng tôi coi quyền riêng tư của người dùng là không thể thương lượng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This price is not negotiable at all.",
+      "correct": "This price is non-negotiable.",
+      "explanationVi": "Non-negotiable đã mang nghĩa phủ định, không dùng \"not\" ở trước; dạng \"not negotiable\" cũng đúng nhưng đó là cách nói khác, không nên trộn lẫn."
+    },
+    {
+      "incorrect": "Our requirement is very non-negotiable.",
+      "correct": "Our requirement is non-negotiable.",
+      "explanationVi": "Non-negotiable là tính từ tuyệt đối, không dùng với very/more; muốn nhấn mạnh hãy nói completely/absolutely non-negotiable."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "must-have",
+      "explanationVi": "Must-have nói về thứ cần thiết để sản phẩm hoặc thoả thuận thành công (tính năng, yêu cầu); non-negotiable nói về lập trường bạn sẽ không nhượng bộ trong đàm phán.",
+      "example": "Single sign-on is a must-have, but the price is non-negotiable."
+    },
+    {
+      "word": "firm",
+      "explanationVi": "Firm chỉ thái độ kiên quyết nhưng vẫn có thể linh hoạt; non-negotiable là tuyệt đối, đóng cửa việc mặc cả.",
+      "example": "We were firm on the date, but the budget is non-negotiable."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thường dùng trong đàm phán, hợp đồng, nội quy. Giọng cứng, nên dùng khi bạn thật sự không thể nhượng bộ.",
+  "ukUsNote": "Viết là non-negotiable (Anh) hoặc nonnegotiable/non-negotiable (Mỹ). Âm /əʊ/ (Anh) và /oʊ/ (Mỹ) khác nhau.",
+  "mnemonic": "Liên tưởng: non (không) + negotiable (thương lượng được) = \"không mặc cả\" — như biển \"giá cố định\" ở cửa hàng.",
+  "usageNotes": [
+    "Nói \"X is non-negotiable\" là một tuyên bố mạnh: dùng khi bạn thật sự không thể nhượng bộ, đừng dùng cho sở thích nhỏ.",
+    "Có thể làm mềm: \"This is really important to us\" hoặc \"We have very little flexibility on this\" khi muốn lịch sự hơn."
+  ],
+  "relatedWords": [
+    "deal-breaker",
+    "bottom line",
+    "red line",
+    "compromise"
+  ],
+  "tags": [
+    "negotiation",
+    "contract"
+  ]
+}

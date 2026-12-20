@@ -1,0 +1,238 @@
+{
+  "headword": "sync up",
+  "lemma": "sync up",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stand-ups and updates",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌsɪŋk ˈʌp/",
+    "us": "/ˌsɪŋk ˈʌp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "syncs up",
+          "pastSimple": "synced up",
+          "pastParticiple": "synced up",
+          "presentParticiple": "syncing up",
+          "irregular": false
+        },
+        "prepositions": [
+          "with",
+          "on"
+        ],
+        "notesVi": "Dùng như nội động từ: sync up with Lan on the API (gặp/trao đổi với ai về việc gì). Cũng có thể có tân ngữ: sync the data up (đồng bộ hóa). Quá khứ: synced up; hiện tại phân từ: syncing up. Danh từ: a sync-up (một buổi họp ngắn)."
+      },
+      "meaningVi": "Gặp hoặc trao đổi nhanh với ai đó để cập nhật và thống nhất cách làm, đảm bảo mọi người cùng hiểu một thứ.",
+      "definitionEn": "To meet or talk briefly with someone so that you both know the latest news and agree on what to do next.",
+      "senseNoteVi": "Rất phổ biến trong công ty công nghệ, nhất là khi làm việc nhiều múi giờ: \"Let's sync up tomorrow\". Cuộc trao đổi thường ngắn, thân mật, không cần agenda chính thức.",
+      "synonyms": [
+        {
+          "word": "touch base",
+          "meaningVi": "trao đổi nhanh để cập nhật",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and light; often only a short check-in to see how things are, not always to agree on details.",
+          "example": "Let's touch base on Thursday about the release."
+        },
+        {
+          "word": "catch up",
+          "meaningVi": "cập nhật tình hình",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Can mean sharing news in a social way, or learning what you missed; less about aligning on a shared plan.",
+          "example": "I need to catch up with the team after my holiday."
+        },
+        {
+          "word": "align",
+          "meaningVi": "thống nhất, đồng bộ cách làm",
+          "partOfSpeech": "VERB",
+          "note": "More formal; focuses on making sure everyone agrees on goals or plans.",
+          "example": "We should align on priorities before the sprint starts."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "sync up with someone",
+          "meaningVi": "trao đổi/đồng bộ với ai",
+          "example": "I need to sync up with the backend team before I change the API.",
+          "exampleVi": "Tôi cần trao đổi với nhóm backend trước khi thay đổi API.",
+          "highlights": [
+            "sync up with"
+          ]
+        },
+        {
+          "phrase": "sync up on something",
+          "meaningVi": "thống nhất về việc gì",
+          "example": "Can we sync up on the deployment plan after lunch?",
+          "exampleVi": "Chúng ta có thể thống nhất về kế hoạch triển khai sau bữa trưa không?",
+          "highlights": [
+            "sync up on"
+          ]
+        },
+        {
+          "phrase": "sync up quickly",
+          "meaningVi": "trao đổi nhanh",
+          "example": "Let's sync up quickly before the client call.",
+          "exampleVi": "Hãy trao đổi nhanh trước cuộc gọi với khách hàng.",
+          "highlights": [
+            "sync up quickly"
+          ]
+        },
+        {
+          "phrase": "sync up before the meeting",
+          "meaningVi": "thống nhất trước cuộc họp",
+          "example": "The leads synced up before the meeting so they could give one message.",
+          "exampleVi": "Các trưởng nhóm đã thống nhất trước cuộc họp để đưa ra một thông điệp chung.",
+          "highlights": [
+            "synced up before the meeting"
+          ]
+        },
+        {
+          "phrase": "a quick sync-up",
+          "meaningVi": "một buổi họp trao đổi nhanh",
+          "example": "I scheduled a quick sync-up with the designer for tomorrow morning.",
+          "exampleVi": "Tôi đã đặt một buổi trao đổi nhanh với designer vào sáng mai.",
+          "highlights": [
+            "quick sync-up"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily stand-up",
+          "en": "Let's sync up after stand-up for ten minutes, because my pull request depends on your database change.",
+          "vi": "Hãy trao đổi nhanh mười phút sau stand-up, vì pull request của tôi phụ thuộc vào thay đổi cơ sở dữ liệu của bạn.",
+          "highlights": [
+            "sync up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Working across time zones",
+          "en": "Since the London team starts when we finish, I will sync up with them at 3 p.m. our time.",
+          "vi": "Vì nhóm ở London bắt đầu khi chúng ta tan làm, tôi sẽ trao đổi với họ lúc 3 giờ chiều giờ của chúng ta.",
+          "highlights": [
+            "sync up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to a stakeholder",
+          "en": "Do you have time to sync up on the new requirements before I update the ticket?",
+          "vi": "Bạn có thời gian trao đổi về các yêu cầu mới trước khi tôi cập nhật ticket không?",
+          "highlights": [
+            "sync up"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a group activity",
+          "en": "Before the badminton tournament, we synced up on who would play doubles, so everyone knew their role.",
+          "vi": "Trước giải cầu lông, chúng tôi đã thống nhất ai sẽ đánh đôi, để mọi người biết vai trò của mình.",
+          "highlights": [
+            "synced up"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and work",
+          "en": "Video calls allow remote workers to sync up with colleagues in other countries without the cost of travel.",
+          "vi": "Cuộc gọi video cho phép nhân viên làm việc từ xa trao đổi với đồng nghiệp ở các nước khác mà không tốn chi phí đi lại.",
+          "highlights": [
+            "sync up"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family trip",
+          "en": "We should sync up on the plan tonight so that nobody books the same hotel twice.",
+          "vi": "Chúng ta nên thống nhất kế hoạch tối nay để không ai đặt trùng khách sạn.",
+          "highlights": [
+            "sync up"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "sync",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đồng bộ"
+    },
+    {
+      "word": "sync",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự đồng bộ; buổi họp nhanh"
+    },
+    {
+      "word": "synchronize",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đồng bộ hóa (trang trọng)"
+    },
+    {
+      "word": "out of sync",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không đồng bộ, lệch nhau"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "sync up + with + person (+ on + topic)",
+      "example": "I will sync up with Phuong on the test plan.",
+      "exampleVi": "Tôi sẽ trao đổi với Phương về kế hoạch kiểm thử."
+    },
+    {
+      "pattern": "Let's sync up + (time)",
+      "example": "Let's sync up on Monday morning.",
+      "exampleVi": "Hãy gặp trao đổi vào sáng thứ Hai."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Let's sync up us tomorrow.",
+      "correct": "Let's sync up tomorrow.",
+      "explanationVi": "Sync up khi nghĩa là gặp nhau thường là nội động từ; không thêm tân ngữ us."
+    },
+    {
+      "incorrect": "I will sync up to the team.",
+      "correct": "I will sync up with the team.",
+      "explanationVi": "Giới từ đúng là with khi nói về người, và on khi nói về chủ đề."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "sync (data)",
+      "explanationVi": "Trong kỹ thuật, sync còn nghĩa là đồng bộ dữ liệu giữa thiết bị hoặc hệ thống; sync up với người nghĩa là trao đổi, thống nhất.",
+      "example": "The app syncs your notes across devices, and we sync up weekly to review the plan."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Informal workplace English, especially in tech companies, Slack and meeting invites. In a very formal email, use \"align\" or \"discuss\".",
+  "ukUsNote": "Very common in American tech English; also widely understood and used in British workplaces.",
+  "mnemonic": "Liên tưởng: sync như đồng bộ dữ liệu — hai người \"sync up\" để cả hai cùng có phiên bản thông tin giống nhau.",
+  "usageNotes": [
+    "Lịch họp ngắn thường đặt tên là \"Sync\" hoặc \"Weekly sync\".",
+    "Danh từ: \"a sync\" hoặc \"a sync-up\" = một buổi họp ngắn để cập nhật."
+  ],
+  "relatedWords": [
+    "touch base",
+    "stand-up",
+    "align",
+    "catch up"
+  ],
+  "tags": [
+    "meetings",
+    "communication"
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "headword": "downstream",
+  "lemma": "downstream",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌdaʊnˈstriːm/",
+    "us": "/ˌdaʊnˈstriːm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "from"
+        ],
+        "notesVi": "Là tính từ khi đứng trước danh từ (a downstream service) và là trạng từ khi đứng sau động từ (the error propagates downstream). Cũng đứng sau be + of: The billing service is downstream of the order service. Không so sánh hơn.",
+        "comparative": null,
+        "superlative": null
+      },
+      "meaningVi": "Ở phía sau, ở hạ nguồn: nằm sau trong một luồng dữ liệu hoặc công việc, nhận kết quả từ bước trước và phụ thuộc vào nó.",
+      "definitionEn": "Coming later in a flow of data or work, and receiving or depending on what comes before.",
+      "senseNoteVi": "Nguồn gốc là xuôi theo dòng sông. Trong hệ thống: downstream là bên nhận dữ liệu/đầu ra (consumer), chịu ảnh hưởng khi bên trước thay đổi hoặc lỗi. Nghĩa đối lập với upstream (bên cung cấp, đứng trước). Cũng dùng cho hậu quả xảy ra sau đó (downstream effects) và nghĩa đen về sông.",
+      "synonyms": [
+        {
+          "word": "subsequent",
+          "meaningVi": "tiếp theo, sau đó",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Only says something comes later in time or order; downstream also says it depends on what came before.",
+          "example": "Subsequent requests reuse the cached connection."
+        },
+        {
+          "word": "dependent",
+          "meaningVi": "phụ thuộc",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Focuses on relying on something; downstream also shows the direction of the flow.",
+          "example": "Several dependent services failed when the database slowed down."
+        },
+        {
+          "word": "knock-on",
+          "meaningVi": "dây chuyền, kéo theo",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Used for effects that follow from an earlier event, as in knock-on effects; it is not used for systems or places.",
+          "example": "The delay had knock-on effects for the whole release schedule."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "downstream services",
+          "meaningVi": "các dịch vụ phía sau",
+          "example": "A timeout here can overload downstream services.",
+          "exampleVi": "Timeout ở đây có thể làm quá tải các dịch vụ phía sau.",
+          "highlights": [
+            "downstream services"
+          ]
+        },
+        {
+          "phrase": "downstream consumers",
+          "meaningVi": "các bên tiêu thụ phía sau",
+          "example": "We version the events so downstream consumers are not surprised.",
+          "exampleVi": "Chúng tôi đánh phiên bản cho các event để các bên tiêu thụ phía sau không bị bất ngờ.",
+          "highlights": [
+            "downstream consumers"
+          ]
+        },
+        {
+          "phrase": "downstream impact",
+          "meaningVi": "tác động phía sau",
+          "example": "Please check the downstream impact before you change the field name.",
+          "exampleVi": "Hãy kiểm tra tác động phía sau trước khi đổi tên trường này.",
+          "highlights": [
+            "downstream impact"
+          ]
+        },
+        {
+          "phrase": "downstream effects",
+          "meaningVi": "hệ quả kéo theo",
+          "example": "The downstream effects of the bug took days to clean up.",
+          "exampleVi": "Những hệ quả kéo theo của lỗi này mất nhiều ngày để dọn dẹp.",
+          "highlights": [
+            "downstream effects"
+          ]
+        },
+        {
+          "phrase": "downstream teams",
+          "meaningVi": "các nhóm phía sau",
+          "example": "Downstream teams depend on our data being ready by 8 a.m.",
+          "exampleVi": "Các nhóm phía sau phụ thuộc vào việc dữ liệu của chúng tôi sẵn sàng lúc 8 giờ sáng.",
+          "highlights": [
+            "downstream teams"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Before we merge this, who are the downstream consumers of this topic? Dropping the column will break their jobs.",
+          "vi": "Trước khi merge, ai là các consumer phía sau của topic này? Bỏ cột đó sẽ làm hỏng job của họ.",
+          "highlights": [
+            "downstream"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident response",
+          "en": "The root cause was in the ingestion job, but the alerts fired in every downstream dashboard.",
+          "vi": "Nguyên nhân gốc nằm ở job ingestion, nhưng cảnh báo lại nổ ở mọi dashboard phía sau.",
+          "highlights": [
+            "downstream"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "If the payment provider is slow, our checkout service backs up and the delay moves downstream to the email and invoice services.",
+          "vi": "Nếu nhà cung cấp thanh toán chậm, checkout bị dồn ứ và độ trễ lan xuống các dịch vụ email và hóa đơn phía sau.",
+          "highlights": [
+            "downstream"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a place near water",
+          "en": "There's a small village downstream from my grandparents' house where people still catch fish in the river every morning.",
+          "vi": "Có một ngôi làng nhỏ ở hạ nguồn gần nhà ông bà tôi, nơi mọi người vẫn đánh cá trên sông mỗi sáng.",
+          "highlights": [
+            "downstream"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment",
+          "en": "When a factory releases untreated waste into a river, the communities downstream bear the health costs.",
+          "vi": "Khi một nhà máy xả chất thải chưa xử lý ra sông, các cộng đồng ở hạ lưu phải gánh chi phí sức khỏe.",
+          "highlights": [
+            "downstream"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weather",
+          "en": "After two days of heavy rain, the river rose and the villages downstream were flooded by Sunday morning.",
+          "vi": "Sau hai ngày mưa lớn, nước sông dâng lên và các làng ở hạ lưu bị ngập vào sáng Chủ nhật.",
+          "highlights": [
+            "downstream"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "upstream",
+          "meaningVi": "phía trước, thượng nguồn",
+          "note": "The earlier part of a flow; the source that downstream parts depend on."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "downstream",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "ở phía sau, hạ nguồn"
+    },
+    {
+      "word": "downstream",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "xuôi dòng, về phía sau"
+    },
+    {
+      "word": "stream",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "dòng chảy, luồng"
+    },
+    {
+      "word": "upstream",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "phía trước, thượng nguồn"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X is downstream of Y",
+      "example": "The reporting database is downstream of the main database.",
+      "exampleVi": "Cơ sở dữ liệu báo cáo nằm phía sau cơ sở dữ liệu chính."
+    },
+    {
+      "pattern": "verb + downstream (adverb)",
+      "example": "Bad data flows downstream and corrupts every report.",
+      "exampleVi": "Dữ liệu xấu chảy xuống phía sau và làm hỏng mọi báo cáo."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The downstream is slow.",
+      "correct": "The downstream service is slow.",
+      "explanationVi": "Downstream thường là tính từ, cần danh từ đi sau (service, system, team)."
+    },
+    {
+      "incorrect": "Downstream means the service that calls us.",
+      "correct": "Downstream means the service we send data to or that depends on us.",
+      "explanationVi": "Nhiều người nhầm hướng. Downstream = bên nhận phía sau; bên gọi và cung cấp cho ta mới là upstream (trong luồng dữ liệu)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "upstream",
+      "explanationVi": "Hai từ ngược hướng: upstream = nguồn, phía trước; downstream = phía sau, bên nhận. Mẹo: nước chảy từ upstream xuống downstream.",
+      "example": "Our team is upstream of analytics, so analytics is downstream of us."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Technical and project-management vocabulary; the river meaning is common in news and general English.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Liên tưởng: down + stream = xuôi dòng sông. Rác thả ở thượng nguồn trôi xuống hạ nguồn: lỗi của bên trước làm hại bên sau.",
+  "usageNotes": [
+    "Hướng của luồng quyết định: bên nhận dữ liệu là downstream. Hãy xác định rõ luồng trước khi gọi.",
+    "Có thể dùng như trạng từ: The change ripples downstream."
+  ],
+  "relatedWords": [
+    "upstream",
+    "consumer",
+    "dependency",
+    "ripple effect"
+  ],
+  "tags": [
+    "architecture",
+    "dependency"
+  ]
+}

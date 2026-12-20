@@ -1,0 +1,250 @@
+{
+  "headword": "maintainability",
+  "lemma": "maintainability",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Technical debt",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/meɪnˌteɪ.nəˈbɪl.ə.ti/",
+    "us": "/meɪnˌteɪ.nəˈbɪl.ə.t̬i/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "for"
+        ],
+        "notesVi": "Danh từ không đếm được, không có dạng số nhiều. Hay đi với of + hệ thống (the maintainability of the code). Trọng âm chính ở âm tiết \"bil\"; phần đầu là /meɪnˌteɪ/ với \"main\" đọc như \"mane\"."
+      },
+      "meaningVi": "Khả năng bảo trì: mức độ dễ dàng để sửa lỗi, cải tiến hoặc điều chỉnh phần mềm sau khi đã triển khai.",
+      "definitionEn": "How easy it is to fix, update or improve a piece of software after it has been released.",
+      "senseNoteVi": "Là một thuộc tính chất lượng phần mềm (cùng với reliability, performance, security). Maintainability cao thường do code dễ đọc, được tách module rõ ràng, có test tự động và tài liệu. Đôi khi dùng cho phần cứng hoặc thiết bị, nhưng trong lập trình nghĩa phổ biến nhất là dễ sửa đổi.",
+      "synonyms": [
+        {
+          "word": "serviceability",
+          "meaningVi": "khả năng bảo dưỡng, sửa chữa",
+          "partOfSpeech": "NOUN",
+          "note": "Used for machines and operations (how quickly a fault can be found and repaired); in software it sounds more like an operations concern.",
+          "example": "The new design improves serviceability because each module can be replaced on its own."
+        },
+        {
+          "word": "modifiability",
+          "meaningVi": "khả năng dễ sửa đổi",
+          "partOfSpeech": "NOUN",
+          "note": "A narrower quality-attribute term: only how easily the software can be changed, not how easy it is to diagnose or repair.",
+          "example": "Modifiability was our main goal when we split the monolith into services."
+        },
+        {
+          "word": "ease of maintenance",
+          "meaningVi": "mức độ dễ bảo trì",
+          "partOfSpeech": "NOUN",
+          "note": "A plain phrase for the same idea; less formal and not used as a single technical term in standards.",
+          "example": "Ease of maintenance matters more to us than raw speed for this internal tool."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "improve maintainability",
+          "meaningVi": "cải thiện khả năng bảo trì",
+          "example": "Adding clear module boundaries will improve maintainability over the next year.",
+          "exampleVi": "Thêm ranh giới module rõ ràng sẽ cải thiện khả năng bảo trì trong năm tới.",
+          "highlights": [
+            "improve maintainability"
+          ]
+        },
+        {
+          "phrase": "long-term maintainability",
+          "meaningVi": "khả năng bảo trì lâu dài",
+          "example": "We chose a boring framework for long-term maintainability, not because it is fashionable.",
+          "exampleVi": "Chúng tôi chọn một framework nhàm chán vì khả năng bảo trì lâu dài, không phải vì nó đang thịnh hành.",
+          "highlights": [
+            "long-term maintainability"
+          ]
+        },
+        {
+          "phrase": "hurt maintainability",
+          "meaningVi": "làm hại khả năng bảo trì",
+          "example": "Too many clever shortcuts can hurt maintainability, even when the code is fast.",
+          "exampleVi": "Quá nhiều mẹo thông minh có thể làm hại khả năng bảo trì, dù code chạy nhanh.",
+          "highlights": [
+            "hurt maintainability"
+          ]
+        },
+        {
+          "phrase": "code maintainability",
+          "meaningVi": "khả năng bảo trì của code",
+          "example": "Reviewers should pay attention to code maintainability, not just whether the tests pass.",
+          "exampleVi": "Người review nên chú ý đến khả năng bảo trì của code, không chỉ việc test có qua hay không.",
+          "highlights": [
+            "code maintainability"
+          ]
+        },
+        {
+          "phrase": "readability and maintainability",
+          "meaningVi": "khả năng đọc và bảo trì",
+          "example": "Naming conventions help both readability and maintainability across a large team.",
+          "exampleVi": "Quy ước đặt tên giúp cả khả năng đọc lẫn bảo trì trong một nhóm lớn.",
+          "highlights": [
+            "readability and maintainability"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design discussion",
+          "en": "I prefer the simpler approach because the maintainability of this service matters more than saving a few milliseconds.",
+          "vi": "Tôi thích cách đơn giản hơn vì khả năng bảo trì của service này quan trọng hơn việc tiết kiệm vài mili giây.",
+          "highlights": [
+            "maintainability"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "The logic works, but the deeply nested conditions are going to hurt maintainability. Could we split them into small functions?",
+          "vi": "Logic chạy đúng, nhưng các điều kiện lồng sâu sẽ làm hại khả năng bảo trì. Chúng ta tách chúng thành các hàm nhỏ được không?",
+          "highlights": [
+            "maintainability"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint retrospective",
+          "en": "Our metrics show that maintainability has dropped since the rush before the release, so let's reserve time to fix it.",
+          "vi": "Số liệu cho thấy khả năng bảo trì đã giảm kể từ đợt chạy nước rút trước khi release, nên hãy dành thời gian để sửa.",
+          "highlights": [
+            "maintainability"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Quality of products",
+          "en": "Whenever I choose a tool or a gadget, I ask myself about its maintainability: can I repair it easily if it breaks, or do I have to throw it away?",
+          "vi": "Mỗi khi chọn một công cụ hay thiết bị, tôi tự hỏi về khả năng bảo trì của nó: nếu hỏng thì tôi có sửa dễ được không, hay phải vứt đi?",
+          "highlights": [
+            "maintainability"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and sustainability",
+          "en": "Designers should consider the maintainability of products from the start, since goods that are easy to repair reduce waste and cost consumers less in the long run.",
+          "vi": "Nhà thiết kế nên cân nhắc khả năng bảo trì của sản phẩm ngay từ đầu, vì hàng hóa dễ sửa chữa làm giảm rác thải và tốn ít chi phí hơn cho người tiêu dùng về lâu dài.",
+          "highlights": [
+            "maintainability"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Choosing a second-hand motorbike",
+          "en": "I don't care if it's the fastest model; I care about maintainability, because parts for this brand are cheap everywhere.",
+          "vi": "Mình không quan tâm nó có nhanh nhất không; mình quan tâm khả năng bảo trì, vì phụ tùng của hãng này ở đâu cũng rẻ.",
+          "highlights": [
+            "maintainability"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "unmaintainability",
+          "meaningVi": "tính khó bảo trì",
+          "note": "Rare as a noun; people usually say that code is unmaintainable or hard to maintain."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "maintainability",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khả năng bảo trì"
+    },
+    {
+      "word": "maintain",
+      "partOfSpeech": "VERB",
+      "meaningVi": "duy trì, bảo trì"
+    },
+    {
+      "word": "maintainable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "dễ bảo trì"
+    },
+    {
+      "word": "unmaintainable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không thể bảo trì"
+    },
+    {
+      "word": "maintenance",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự bảo trì"
+    },
+    {
+      "word": "maintainer",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người bảo trì (dự án)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the maintainability of + system",
+      "example": "The maintainability of the data pipeline is our biggest worry.",
+      "exampleVi": "Khả năng bảo trì của data pipeline là nỗi lo lớn nhất của chúng tôi."
+    },
+    {
+      "pattern": "for the sake of / in the interest of + maintainability",
+      "example": "We kept the module small for the sake of maintainability.",
+      "exampleVi": "Chúng tôi giữ module nhỏ vì khả năng bảo trì."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This code has high maintenance.",
+      "correct": "This code has high maintainability. / This code is high-maintenance.",
+      "explanationVi": "Maintenance là việc bảo trì; maintainability là mức độ dễ bảo trì. \"High maintenance\" lại có nghĩa là tốn nhiều công bảo trì (nghĩa xấu)."
+    },
+    {
+      "incorrect": "We need to increase the maintainabilities.",
+      "correct": "We need to increase maintainability.",
+      "explanationVi": "Danh từ không đếm được, không thêm -s."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "maintenance",
+      "explanationVi": "Maintenance là hoạt động bảo trì đang diễn ra (scheduled maintenance, maintenance window); maintainability là đặc tính chỉ việc đó dễ hay khó.",
+      "example": "Maintenance on this module takes days because its maintainability is poor."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Formal and technical. Common in architecture documents, ISO 25010, code review comments and technical interviews; in casual chat people say \"easy to maintain\".",
+  "ukUsNote": "No difference between British and American English apart from the flapped /t̬/ in US speech.",
+  "mnemonic": "Maintain + ability = khả năng (ability) giữ cho thứ gì đó tiếp tục chạy tốt (maintain).",
+  "usageNotes": [
+    "Là một trong những thuộc tính chất lượng quan trọng khi trình bày quyết định kiến trúc (trade-off giữa performance và maintainability).",
+    "Từ dài, hay bị đọc sai trọng âm: nhấn vào \"bil\"."
+  ],
+  "relatedWords": [
+    "readability",
+    "technical debt",
+    "refactoring",
+    "scalability",
+    "modularity"
+  ],
+  "tags": [
+    "quality attributes",
+    "architecture",
+    "maintenance"
+  ]
+}

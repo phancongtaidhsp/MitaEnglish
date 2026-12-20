@@ -1,0 +1,270 @@
+{
+  "headword": "approve a pull request",
+  "lemma": "approve a pull request",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/əˌpruːv ə ˈpʊl rɪˌkwest/",
+    "us": "/əˌpruv ə ˈpʊl rɪˌkwɛst/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "approves",
+          "pastSimple": "approved",
+          "pastParticiple": "approved",
+          "presentParticiple": "approving",
+          "irregular": false
+        },
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Cụm động từ + danh từ: approve a pull request / approve the PR. Có thể nói approve someone's PR hoặc approve a PR for merge. Danh từ: approval (sự phê duyệt); trên GitHub trạng thái là \"Approved\"."
+      },
+      "meaningVi": "Xác nhận chính thức trong quá trình code review rằng thay đổi trong pull request đạt yêu cầu và có thể được merge.",
+      "definitionEn": "To officially say, as a reviewer, that the code changes in a proposed update are good enough to be added to the main code.",
+      "senseNoteVi": "Trên GitHub/GitLab, approve là một hành động rõ ràng của reviewer, khác với việc chỉ để lại comment. Nhiều team yêu cầu ít nhất một hoặc hai approval trước khi được merge. Approve không có nghĩa là bạn đã viết code đó, mà là bạn chịu một phần trách nhiệm vì đã đồng ý với nó.",
+      "synonyms": [
+        {
+          "word": "sign off on",
+          "meaningVi": "đồng ý, ký duyệt",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Nghe trang trọng hơn và dùng cho nhiều thứ ngoài code (kế hoạch, ngân sách). Không phải nút bấm cụ thể trong công cụ review.",
+          "example": "My manager signed off on the release plan this morning."
+        },
+        {
+          "word": "give the go-ahead for",
+          "meaningVi": "cho phép tiến hành",
+          "partOfSpeech": "PHRASE",
+          "note": "Nói về sự cho phép nói chung; không nhất thiết là sau khi đã đọc từng dòng code như khi approve.",
+          "example": "The tech lead gave the go-ahead for the migration."
+        },
+        {
+          "word": "greenlight",
+          "meaningVi": "bật đèn xanh",
+          "partOfSpeech": "VERB",
+          "note": "Thân mật, hay dùng cho dự án hoặc ý tưởng; ít dùng cho từng pull request nhỏ.",
+          "example": "Management greenlit the new search feature."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "approve a pull request",
+          "meaningVi": "approve một pull request",
+          "example": "Could someone approve my pull request before lunch? It is a one-line fix.",
+          "exampleVi": "Ai đó có thể approve pull request của mình trước giờ ăn trưa không? Chỉ là sửa một dòng thôi.",
+          "highlights": [
+            "approve",
+            "pull request"
+          ]
+        },
+        {
+          "phrase": "approve a PR for merge",
+          "meaningVi": "approve PR để merge",
+          "example": "I'll approve the PR for merge once the tests turn green.",
+          "exampleVi": "Mình sẽ approve PR để merge khi test chuyển xanh.",
+          "highlights": [
+            "approve",
+            "PR"
+          ]
+        },
+        {
+          "phrase": "get a pull request approved",
+          "meaningVi": "được approve pull request",
+          "example": "How long does it usually take to get a pull request approved on your team?",
+          "exampleVi": "Ở team bạn thường mất bao lâu để pull request được approve?",
+          "highlights": [
+            "get a pull request approved"
+          ]
+        },
+        {
+          "phrase": "approve with comments",
+          "meaningVi": "approve kèm góp ý",
+          "example": "She approved the change with a few minor comments.",
+          "exampleVi": "Cô ấy approve thay đổi kèm vài góp ý nhỏ.",
+          "highlights": [
+            "approved"
+          ]
+        },
+        {
+          "phrase": "approval from",
+          "meaningVi": "sự approve từ",
+          "example": "We need approval from two reviewers before we can merge.",
+          "exampleVi": "Chúng ta cần được hai reviewer approve trước khi merge.",
+          "highlights": [
+            "approval"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "I'm blocked until someone approves my pull request, so I'll start on the next ticket in the meantime.",
+          "vi": "Mình đang bị chặn cho đến khi có người approve pull request, nên mình sẽ bắt đầu ticket kế tiếp trong lúc chờ.",
+          "highlights": [
+            "approves",
+            "pull request"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I read through the whole diff and tested it locally, so I'm happy to approve this pull request.",
+          "vi": "Mình đã đọc hết diff và chạy thử ở máy, nên mình sẵn sàng approve pull request này.",
+          "highlights": [
+            "approve",
+            "pull request"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "Please don't approve a pull request that touches the payment module unless the finance team has seen it.",
+          "vi": "Đừng approve pull request nào đụng đến module thanh toán nếu đội tài chính chưa xem qua.",
+          "highlights": [
+            "approve",
+            "pull request"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you received feedback",
+          "en": "My senior colleague approved my first pull request after only one round of comments, and I felt really proud.",
+          "vi": "Đồng nghiệp cấp cao đã approve pull request đầu tiên của tôi chỉ sau một vòng góp ý, và tôi cảm thấy rất tự hào.",
+          "highlights": [
+            "approved",
+            "pull request"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – quality control",
+          "en": "Requiring a second engineer to approve a pull request before it is merged is a simple way to catch mistakes that the author cannot see.",
+          "vi": "Yêu cầu một kỹ sư thứ hai approve pull request trước khi merge là cách đơn giản để phát hiện những lỗi mà tác giả không thể nhìn ra.",
+          "highlights": [
+            "approve",
+            "pull request"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Chatting with a friend",
+          "en": "My brother wrote a small tool for his club, and I agreed to approve the pull request on his repository.",
+          "vi": "Anh trai mình viết một công cụ nhỏ cho câu lạc bộ, và mình đồng ý approve pull request trên repo của anh ấy.",
+          "highlights": [
+            "approve",
+            "pull request"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "request changes",
+          "meaningVi": "yêu cầu sửa",
+          "note": "Reviewer chưa đồng ý và muốn tác giả sửa lại trước khi merge."
+        },
+        {
+          "word": "reject",
+          "meaningVi": "từ chối",
+          "note": "Mạnh hơn; từ chối hẳn thay đổi thay vì yêu cầu sửa."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "approval",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự phê duyệt"
+    },
+    {
+      "word": "approve",
+      "partOfSpeech": "VERB",
+      "meaningVi": "phê duyệt"
+    },
+    {
+      "word": "approver",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người phê duyệt"
+    },
+    {
+      "word": "approved",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã được phê duyệt"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "approve a pull request",
+      "example": "I approved the pull request this morning.",
+      "exampleVi": "Sáng nay mình đã approve pull request."
+    },
+    {
+      "pattern": "get / have a PR approved",
+      "example": "We got the PR approved in under an hour.",
+      "exampleVi": "Chúng tôi được approve PR trong chưa đầy một giờ."
+    },
+    {
+      "pattern": "approval from + reviewer",
+      "example": "The PR still needs approval from the security team.",
+      "exampleVi": "PR vẫn cần được đội bảo mật approve."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please approve to my pull request.",
+      "correct": "Please approve my pull request.",
+      "explanationVi": "Approve là ngoại động từ, đi thẳng với tân ngữ, không có giới từ to."
+    },
+    {
+      "incorrect": "I approved on your PR.",
+      "correct": "I approved your PR.",
+      "explanationVi": "Không dùng on sau approve khi nói về việc phê duyệt; on chỉ xuất hiện trong cụm sign off on."
+    },
+    {
+      "incorrect": "I accepted your pull request, so it's approved and merged.",
+      "correct": "I approved your pull request, and then it was merged.",
+      "explanationVi": "Approve và merge là hai việc riêng: approve là đồng ý, merge là đưa code vào nhánh chính."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "merge a pull request",
+      "explanationVi": "Merge là đưa code vào nhánh chính; approve chỉ là sự đồng ý của reviewer. Hai bước này có thể do hai người khác nhau làm.",
+      "example": "She approved the pull request, but the author merged it."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thông dụng trong môi trường kỹ thuật, trong Slack, GitHub và họp team. Nói tắt là \"approve the PR\" hoặc \"LGTM\" (looks good to me) khi bình luận.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Approve = đồng ý; pull request = đề nghị kéo code vào. Approve a pull request = bấm nút đồng ý cho code được kéo vào.",
+  "usageNotes": [
+    "Thường đi với thời điểm: approve before lunch, approve once the tests pass.",
+    "Reviewer có thể approve, comment hoặc request changes; ba trạng thái này khác nhau.",
+    "Hay dùng bị động: The PR was approved by two people."
+  ],
+  "relatedWords": [
+    "pull request",
+    "review",
+    "merge",
+    "LGTM",
+    "approval",
+    "reviewer"
+  ],
+  "tags": [
+    "code review",
+    "git",
+    "collaboration"
+  ]
+}

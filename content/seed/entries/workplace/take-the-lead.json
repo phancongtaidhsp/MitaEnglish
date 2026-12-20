@@ -1,0 +1,245 @@
+{
+  "headword": "take the lead",
+  "lemma": "take the lead",
+  "type": "IDIOM",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Teamwork",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌteɪk ðə ˈliːd/",
+    "us": "/ˌteɪk ðə ˈliːd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "takes the lead",
+          "pastSimple": "took the lead",
+          "pastParticiple": "taken the lead",
+          "presentParticiple": "taking the lead",
+          "irregular": true
+        },
+        "prepositions": [
+          "on",
+          "in"
+        ],
+        "notesVi": "Thành ngữ cố định: lead ở đây là danh từ /liːd/. Hay dùng take the lead on + việc/dự án hoặc take the lead in + V-ing. Có thể chia: She took the lead on the migration. Take là động từ bất quy tắc (take – took – taken)."
+      },
+      "meaningVi": "Đứng ra dẫn dắt, nhận vai trò chủ trì hoặc đi đầu trong một việc.",
+      "definitionEn": "To be the person who guides a group or starts organizing an activity, so that others can follow.",
+      "senseNoteVi": "Nhấn mạnh việc đứng ra điều phối hoặc đi đầu cho cả nhóm. Khác với 'take the initiative' (chủ động làm mà không cần ai bảo): take the lead là làm người dẫn dắt. Trong thi đấu còn có nghĩa 'vươn lên dẫn đầu' (Vietnam took the lead after ten minutes).",
+      "synonyms": [
+        {
+          "word": "take charge",
+          "meaningVi": "đảm nhận quyền điều hành",
+          "partOfSpeech": "IDIOM",
+          "note": "Stronger: suggests taking control, sometimes because nobody else is doing it.",
+          "example": "When the manager left, Mai took charge of the release."
+        },
+        {
+          "word": "spearhead",
+          "meaningVi": "dẫn đầu, tiên phong thực hiện",
+          "partOfSpeech": "VERB",
+          "note": "More formal; used for a campaign, project or change that someone drives from the front.",
+          "example": "Linh will spearhead the effort to improve our onboarding."
+        },
+        {
+          "word": "head up",
+          "meaningVi": "đứng đầu, phụ trách",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal business English for being the person in charge of a team or project.",
+          "example": "Who is going to head up the new platform team?"
+        },
+        {
+          "word": "lead the way",
+          "meaningVi": "đi đầu, dẫn đường",
+          "partOfSpeech": "IDIOM",
+          "note": "Often suggests being first or setting an example, rather than organizing others.",
+          "example": "Our team led the way in adopting automated testing."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "take the lead on",
+          "meaningVi": "đứng ra phụ trách",
+          "example": "Could you take the lead on the database migration this quarter?",
+          "exampleVi": "Bạn có thể đứng ra phụ trách việc migration cơ sở dữ liệu trong quý này được không?",
+          "highlights": [
+            "take the lead on"
+          ]
+        },
+        {
+          "phrase": "take the lead in",
+          "meaningVi": "đi đầu trong việc",
+          "example": "Our team took the lead in cutting build times.",
+          "exampleVi": "Nhóm chúng tôi đã đi đầu trong việc rút ngắn thời gian build.",
+          "highlights": [
+            "took the lead in"
+          ]
+        },
+        {
+          "phrase": "volunteer to take the lead",
+          "meaningVi": "xung phong dẫn dắt",
+          "example": "Ngoc volunteered to take the lead on the hackathon project.",
+          "exampleVi": "Ngọc xung phong dẫn dắt dự án hackathon.",
+          "highlights": [
+            "to take the lead"
+          ]
+        },
+        {
+          "phrase": "let someone take the lead",
+          "meaningVi": "để ai đó dẫn dắt",
+          "example": "In unfamiliar areas, I let the domain expert take the lead.",
+          "exampleVi": "Với mảng chưa quen, tôi để chuyên gia lĩnh vực đó dẫn dắt.",
+          "highlights": [
+            "take the lead"
+          ]
+        },
+        {
+          "phrase": "take the lead from",
+          "meaningVi": "noi theo, làm theo sự dẫn dắt của",
+          "example": "Junior engineers often take the lead from their tech lead.",
+          "exampleVi": "Các kỹ sư mới thường làm theo cách làm của tech lead.",
+          "highlights": [
+            "take the lead from"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Kickoff meeting",
+          "en": "Since nobody owns the logging cleanup, I'm happy to take the lead on it and share a plan by Friday.",
+          "vi": "Vì chưa ai phụ trách việc dọn dẹp logging, tôi sẵn sàng đứng ra làm và gửi kế hoạch vào thứ Sáu.",
+          "highlights": [
+            "take the lead"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident response",
+          "en": "During the outage, Hung took the lead on communication while the rest of us debugged.",
+          "vi": "Trong sự cố, Hùng đứng ra phụ trách việc thông báo trong khi chúng tôi gỡ lỗi.",
+          "highlights": [
+            "took the lead"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design discussion",
+          "en": "I'd like Minh to take the lead in the design review because he knows the payment flow best.",
+          "vi": "Tôi muốn Minh dẫn dắt buổi design review vì anh ấy hiểu rõ luồng thanh toán nhất.",
+          "highlights": [
+            "take the lead"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you led a group",
+          "en": "On our trip to Hue, nobody had a plan, so I took the lead and booked the hotel and the motorbikes.",
+          "vi": "Trong chuyến đi Huế, chẳng ai có kế hoạch nên tôi đứng ra đặt khách sạn và thuê xe máy.",
+          "highlights": [
+            "took the lead"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Leadership and society",
+          "en": "Governments in wealthy countries should take the lead in reducing carbon emissions, as they have historically produced the most.",
+          "vi": "Chính phủ các nước giàu nên đi đầu trong việc giảm khí thải carbon vì từ trước đến nay họ thải nhiều nhất.",
+          "highlights": [
+            "take the lead"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Sports",
+          "en": "Our badminton pair took the lead in the third game and never gave it back.",
+          "vi": "Cặp đánh cầu lông của chúng tôi vươn lên dẫn trước ở ván ba và không để mất lợi thế.",
+          "highlights": [
+            "took the lead"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "lead",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "vai trò dẫn đầu; vị trí dẫn trước"
+    },
+    {
+      "word": "lead",
+      "partOfSpeech": "VERB",
+      "meaningVi": "dẫn dắt"
+    },
+    {
+      "word": "leader",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người lãnh đạo"
+    },
+    {
+      "word": "leadership",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khả năng lãnh đạo"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "take the lead on + project/task",
+      "example": "She took the lead on the security audit.",
+      "exampleVi": "Cô ấy đứng ra phụ trách đợt kiểm tra bảo mật."
+    },
+    {
+      "pattern": "take the lead in + V-ing",
+      "example": "Engineers should take the lead in documenting their own decisions.",
+      "exampleVi": "Kỹ sư nên đi đầu trong việc ghi lại các quyết định của chính mình."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will take a lead on this task.",
+      "correct": "I will take the lead on this task.",
+      "explanationVi": "Thành ngữ cố định dùng mạo từ the; không nói 'take a lead'."
+    },
+    {
+      "incorrect": "He took the lead to the migration.",
+      "correct": "He took the lead on the migration.",
+      "explanationVi": "Giới từ đi kèm là on (hoặc in + V-ing), không phải to."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "take the initiative",
+      "explanationVi": "Take the initiative = tự chủ động làm khi chưa ai yêu cầu; take the lead = đứng ra dẫn dắt người khác hoặc đi đầu.",
+      "example": "She took the initiative to fix the flaky test, then took the lead in cleaning up the whole suite."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Natural in both spoken and written business English; also common in sports commentary and news.",
+  "ukUsNote": "Used the same way in British and American English.",
+  "mnemonic": "Liên tưởng: lead là 'dây dắt' (dắt chó đi dạo) → take the lead = cầm sợi dây dắt, đi trước để cả nhóm đi theo.",
+  "usageNotes": [
+    "Lead trong thành ngữ này đọc /liːd/, khác với lead (chì) đọc /led/.",
+    "Cũng dùng trong thi đấu: take the lead = vươn lên dẫn trước; ngược lại là lose the lead."
+  ],
+  "relatedWords": [
+    "take the initiative",
+    "take ownership",
+    "lead by example",
+    "step up"
+  ],
+  "tags": [
+    "leadership",
+    "teamwork"
+  ]
+}

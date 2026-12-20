@@ -1,0 +1,238 @@
+{
+  "headword": "side effect",
+  "lemma": "side effect",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Health",
+  "subtopic": "Medicine",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈsaɪd ɪˌfekt/",
+    "us": "/ˈsaɪd ɪˌfekt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "from"
+        ],
+        "notesVi": "Danh từ ghép đếm được: a side effect, many side effects. Hay dùng: side effects of + thuốc/phương pháp."
+      },
+      "meaningVi": "Tác dụng phụ (hiệu ứng không mong muốn của thuốc hoặc một thay đổi); cũng chỉ hệ quả phụ của một quyết định.",
+      "definitionEn": "An unwanted result of taking a medicine or doing something, in addition to the main result.",
+      "senseNoteVi": "Nghĩa gốc là của thuốc (buồn ngủ, buồn nôn). Nghĩa mở rộng dùng cho chính sách, công nghệ: an unexpected side effect of the new policy. Trong lập trình, \"side effect\" lại là thuật ngữ riêng (hàm làm thay đổi trạng thái bên ngoài).",
+      "synonyms": [
+        {
+          "word": "adverse reaction",
+          "meaningVi": "phản ứng bất lợi",
+          "partOfSpeech": "NOUN",
+          "note": "Medical and formal; usually stronger or more serious than an ordinary side effect.",
+          "example": "She had an adverse reaction to the antibiotic and went to hospital."
+        },
+        {
+          "word": "knock-on effect",
+          "meaningVi": "hiệu ứng dây chuyền",
+          "partOfSpeech": "NOUN",
+          "note": "Used for chains of events, not medicines: one change causes another.",
+          "example": "The strike had a knock-on effect on delivery times."
+        },
+        {
+          "word": "by-product",
+          "meaningVi": "sản phẩm phụ, hệ quả phụ",
+          "partOfSpeech": "NOUN",
+          "note": "Something that appears as a secondary result of a process; not always bad.",
+          "example": "Cheap flights are a by-product of competition between airlines."
+        },
+        {
+          "word": "downside",
+          "meaningVi": "mặt trái",
+          "partOfSpeech": "NOUN",
+          "note": "The negative point of something, not a physical reaction.",
+          "example": "The only downside of the job is the long commute."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "common side effects",
+          "meaningVi": "các tác dụng phụ thường gặp",
+          "example": "Headaches are among the common side effects of this medicine.",
+          "exampleVi": "Đau đầu là một trong các tác dụng phụ thường gặp của loại thuốc này.",
+          "highlights": [
+            "common side effects"
+          ]
+        },
+        {
+          "phrase": "suffer from side effects",
+          "meaningVi": "chịu tác dụng phụ",
+          "example": "Some patients suffer from side effects such as dizziness.",
+          "exampleVi": "Một số bệnh nhân bị tác dụng phụ như chóng mặt.",
+          "highlights": [
+            "suffer from side effects"
+          ]
+        },
+        {
+          "phrase": "have no side effects",
+          "meaningVi": "không có tác dụng phụ",
+          "example": "The doctor said the vitamin has no side effects.",
+          "exampleVi": "Bác sĩ nói loại vitamin này không có tác dụng phụ.",
+          "highlights": [
+            "no side effects"
+          ]
+        },
+        {
+          "phrase": "a harmful side effect",
+          "meaningVi": "tác dụng phụ có hại",
+          "example": "A harmful side effect was found during the trial.",
+          "exampleVi": "Một tác dụng phụ có hại đã được phát hiện trong thử nghiệm.",
+          "highlights": [
+            "harmful side effect"
+          ]
+        },
+        {
+          "phrase": "a side effect of + noun",
+          "meaningVi": "tác dụng phụ của …",
+          "example": "Drowsiness is a side effect of many allergy pills.",
+          "exampleVi": "Buồn ngủ là tác dụng phụ của nhiều loại thuốc dị ứng.",
+          "highlights": [
+            "side effect of many allergy pills"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "Before we ship the schema change, let's list every possible side effect on the reporting service.",
+          "vi": "Trước khi phát hành thay đổi schema, hãy liệt kê mọi tác dụng phụ có thể xảy ra đối với dịch vụ báo cáo.",
+          "highlights": [
+            "side effect"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Taking sick leave",
+          "en": "The new medication has a side effect of drowsiness, so I'd rather not drive to the client site tomorrow.",
+          "vi": "Thuốc mới có tác dụng phụ là buồn ngủ, nên ngày mai mình không muốn lái xe đến chỗ khách hàng.",
+          "highlights": [
+            "side effect"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Medicine",
+          "en": "I think people should read about side effects before they start a treatment, even if the medicine is cheap.",
+          "vi": "Tôi nghĩ mọi người nên đọc về tác dụng phụ trước khi bắt đầu điều trị, dù thuốc rẻ.",
+          "highlights": [
+            "side effects"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology in society",
+          "en": "One unintended side effect of social media is that people compare their lives with edited images of others.",
+          "vi": "Một tác dụng phụ ngoài ý muốn của mạng xã hội là con người so sánh cuộc sống của mình với hình ảnh đã chỉnh sửa của người khác.",
+          "highlights": [
+            "side effect"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At the pharmacy",
+          "en": "Are there any side effects I should know about if I take this with coffee?",
+          "vi": "Có tác dụng phụ nào mình cần biết không nếu uống thuốc này cùng cà phê?",
+          "highlights": [
+            "side effects"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "benefit",
+          "meaningVi": "lợi ích",
+          "note": "The intended positive result of a treatment."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "side effect",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tác dụng phụ"
+    },
+    {
+      "word": "effect",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tác động"
+    },
+    {
+      "word": "effective",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "hiệu quả"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "experience / have + side effects",
+      "example": "She experienced mild side effects.",
+      "exampleVi": "Cô ấy gặp tác dụng phụ nhẹ."
+    },
+    {
+      "pattern": "side effects + such as + noun",
+      "example": "Side effects such as nausea are rare.",
+      "exampleVi": "Các tác dụng phụ như buồn nôn rất hiếm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The medicine has a side-effect.",
+      "correct": "The medicine has a side effect.",
+      "explanationVi": "Thường viết rời hai từ khi là danh từ; \"side-effect\" gạch nối cũng gặp nhưng ít."
+    },
+    {
+      "incorrect": "It has bad affects.",
+      "correct": "It has bad effects.",
+      "explanationVi": "Effect (danh từ) khác affect (động từ): a side effect, không phải side affect."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "affect",
+      "explanationVi": "Affect là động từ (ảnh hưởng), còn effect là danh từ (kết quả, tác động).",
+      "example": "The pills can affect your sleep; drowsiness is a known effect."
+    },
+    {
+      "word": "after-effect",
+      "explanationVi": "After-effect là hậu quả kéo dài sau một sự việc (bệnh, tai nạn), còn side effect xảy ra cùng lúc với tác dụng chính.",
+      "example": "He still feels the after-effects of the flu."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; used in everyday talk, medical leaflets and news.",
+  "ukUsNote": "No difference in spelling or meaning between British and American English.",
+  "mnemonic": "\"Side\" = bên cạnh, \"effect\" = tác dụng: tác dụng đi \"bên cạnh\" tác dụng chính.",
+  "usageNotes": [
+    "Thường ở số nhiều khi nói về thuốc.",
+    "Trong lập trình, \"side effect\" cũng là một thuật ngữ quen thuộc."
+  ],
+  "relatedWords": [
+    "adverse reaction",
+    "dosage",
+    "allergy",
+    "drowsiness"
+  ],
+  "tags": [
+    "health",
+    "medicine",
+    "effect"
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "headword": "benchmark",
+  "lemma": "benchmark",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈbentʃ.mɑːk/",
+    "us": "/ˈbentʃ.mɑːrk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "benchmarks",
+        "prepositions": [
+          "for",
+          "of",
+          "against"
+        ],
+        "notesVi": "Danh từ đếm được: a benchmark, benchmark results. Mẫu: a benchmark for + điều gì; benchmark against + đối tượng. Cũng là động từ (benchmark, benchmarks, benchmarked, benchmarking): to benchmark two databases."
+      },
+      "meaningVi": "Chuẩn so sánh / bài đo hiệu năng: tiêu chuẩn hay bài kiểm tra dùng để đánh giá và so sánh chất lượng, tốc độ của một thứ với thứ khác hoặc với mức đã thống nhất.",
+      "definitionEn": "A standard or test used to measure and compare how well something performs against other things or against an agreed level.",
+      "senseNoteVi": "Trong kỹ thuật, benchmark vừa là bài đo (run a benchmark: chạy thử để lấy số đo tốc độ) vừa là kết quả chuẩn dùng để so sánh. Khác baseline: baseline là số đo của chính bạn trước khi thay đổi. Ngoài kỹ thuật: industry benchmark (chuẩn ngành), benchmark of success.",
+      "synonyms": [
+        {
+          "word": "standard",
+          "meaningVi": "tiêu chuẩn",
+          "partOfSpeech": "NOUN",
+          "note": "General word for a level of quality that is expected. A benchmark is a specific, often measured point used for comparison.",
+          "example": "The new service meets the company's security standard."
+        },
+        {
+          "word": "yardstick",
+          "meaningVi": "thước đo",
+          "partOfSpeech": "NOUN",
+          "note": "Figurative: anything you judge success against. More literary and less technical than benchmark.",
+          "example": "Profit is not the only yardstick of a good business."
+        },
+        {
+          "word": "gauge",
+          "meaningVi": "chỉ báo, thước đo",
+          "partOfSpeech": "NOUN",
+          "note": "An indicator that shows how something is going; looser than a benchmark and not a formal standard.",
+          "example": "Customer reviews are a good gauge of quality."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "industry benchmark",
+          "meaningVi": "chuẩn ngành",
+          "example": "Our uptime is well above the industry benchmark of 99.9 percent.",
+          "exampleVi": "Thời gian hoạt động của chúng tôi cao hơn hẳn chuẩn ngành 99,9 phần trăm.",
+          "highlights": [
+            "industry benchmark"
+          ]
+        },
+        {
+          "phrase": "run a benchmark",
+          "meaningVi": "chạy bài đo hiệu năng",
+          "example": "Let's run a benchmark on both libraries before we choose one.",
+          "exampleVi": "Hãy chạy bài đo hiệu năng cho cả hai thư viện trước khi chọn.",
+          "highlights": [
+            "run a benchmark"
+          ]
+        },
+        {
+          "phrase": "benchmark results",
+          "meaningVi": "kết quả đo",
+          "example": "The benchmark results show the new engine is twice as fast.",
+          "exampleVi": "Kết quả đo cho thấy engine mới nhanh gấp đôi.",
+          "highlights": [
+            "benchmark results"
+          ]
+        },
+        {
+          "phrase": "set a benchmark",
+          "meaningVi": "đặt ra một chuẩn",
+          "example": "The first release set a benchmark that every later version had to beat.",
+          "exampleVi": "Bản phát hành đầu tiên đặt ra một chuẩn mà mọi phiên bản sau đều phải vượt qua.",
+          "highlights": [
+            "set a benchmark"
+          ]
+        },
+        {
+          "phrase": "a benchmark for",
+          "meaningVi": "một chuẩn cho",
+          "example": "This project is now a benchmark for how teams should write documentation.",
+          "exampleVi": "Dự án này giờ là chuẩn mực về cách các đội nên viết tài liệu.",
+          "highlights": [
+            "a benchmark for"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Library evaluation",
+          "en": "The benchmark shows the new parser handles forty thousand messages per second, nearly twice as many as the old one.",
+          "vi": "Bài đo cho thấy parser mới xử lý bốn mươi nghìn message mỗi giây, gần gấp đôi parser cũ.",
+          "highlights": [
+            "benchmark"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance discussion",
+          "en": "Be careful with micro-benchmarks: the JIT hadn't warmed up, so those numbers don't mean much.",
+          "vi": "Hãy cẩn thận với micro-benchmark: JIT chưa kịp warm up nên những con số đó không có nhiều ý nghĩa.",
+          "highlights": [
+            "benchmarks"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Evaluating a vendor",
+          "en": "Ask the vendor to share the benchmark methodology, not only a headline number.",
+          "vi": "Hãy yêu cầu nhà cung cấp chia sẻ phương pháp đo, chứ không chỉ một con số nổi bật.",
+          "highlights": [
+            "benchmark"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Studying",
+          "en": "In my class, the best student's score is the benchmark that everyone else measures themselves against.",
+          "vi": "Trong lớp tôi, điểm của bạn giỏi nhất là chuẩn mà mọi người khác dùng để so sánh với chính mình.",
+          "highlights": [
+            "benchmark"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education and international tests",
+          "en": "International test scores are often treated as a benchmark of a country's education quality, although they ignore creativity and student well-being.",
+          "vi": "Điểm thi quốc tế thường được coi là thước đo chất lượng giáo dục của một quốc gia, dù chúng bỏ qua sự sáng tạo và sức khỏe tinh thần của học sinh.",
+          "highlights": [
+            "benchmark"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Choosing a hotel",
+          "en": "Most hotels in this town charge about thirty dollars a night, so that is my benchmark; anything higher has to be really good.",
+          "vi": "Hầu hết khách sạn ở thị trấn này giá khoảng ba mươi đô một đêm, nên đó là mốc của tôi; cao hơn thì phải thật tốt.",
+          "highlights": [
+            "benchmark"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "benchmark",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "chuẩn so sánh, bài đo"
+    },
+    {
+      "word": "benchmark",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đo và so sánh hiệu năng"
+    },
+    {
+      "word": "benchmarking",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc đo chuẩn"
+    },
+    {
+      "word": "micro-benchmark",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bài đo vi mô (một đoạn code nhỏ)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "benchmark against + thing",
+      "example": "We benchmarked our API against two competitors.",
+      "exampleVi": "Chúng tôi đã đo API của mình so với hai đối thủ."
+    },
+    {
+      "pattern": "a benchmark for + noun",
+      "example": "This test is the benchmark for database speed.",
+      "exampleVi": "Bài kiểm tra này là chuẩn cho tốc độ cơ sở dữ liệu."
+    },
+    {
+      "pattern": "benchmark results / numbers / suite",
+      "example": "Share the benchmark numbers in the pull request.",
+      "exampleVi": "Hãy chia sẻ số liệu benchmark trong pull request."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We benchmark the new build before the old one, so we know the baseline.",
+      "correct": "We record the baseline on the old build first, then benchmark the new build against it.",
+      "explanationVi": "Baseline phải đo trên phiên bản cũ trước khi thay đổi; benchmark là bài đo dùng để so sánh sau đó."
+    },
+    {
+      "incorrect": "This is the benchmark of success.",
+      "correct": "This is the benchmark for success. / This is a benchmark of success.",
+      "explanationVi": "Cụm tự nhiên hơn là \"a benchmark for\" (chuẩn cho điều gì); tránh \"the benchmark of\" khi không có cả cụm danh từ cụ thể."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "baseline",
+      "explanationVi": "Baseline = mức đo của chính hệ thống trước khi thay đổi. Benchmark = bài kiểm tra hay chuẩn để so sánh, cả với hệ thống khác.",
+      "example": "We kept our old numbers as the baseline and ran a public benchmark for comparison."
+    },
+    {
+      "word": "bookmark",
+      "explanationVi": "Bookmark = đánh dấu trang web/trang sách. Benchmark có chữ \"bench\", nghĩa gốc là vết đánh dấu độ cao của người đo đạc.",
+      "example": "I saved the page as a bookmark; the lab uses a benchmark to compare chips."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng rộng trong kỹ thuật, kinh doanh và học thuật; cả danh từ và động từ.",
+  "ukUsNote": "Cách viết giống nhau. Phát âm Mỹ có âm r: /ˈbentʃ.mɑːrk/.",
+  "mnemonic": "Bench + mark: vạch dấu trên băng ghế (bench) của người đo đạc để so độ cao: đây là mốc chuẩn so sánh.",
+  "usageNotes": [
+    "Hai nghĩa: chuẩn (a benchmark) và đo để so sánh (to benchmark).",
+    "Một benchmark tốt cần lặp lại được (cùng điều kiện, cùng dữ liệu) và nói rõ cách đo.",
+    "Trong tài chính, benchmark là chỉ số tham chiếu (ví dụ chỉ số thị trường)."
+  ],
+  "relatedWords": [
+    "baseline",
+    "throughput",
+    "latency",
+    "regression",
+    "metric",
+    "performance test"
+  ],
+  "tags": [
+    "performance",
+    "testing",
+    "metrics"
+  ]
+}

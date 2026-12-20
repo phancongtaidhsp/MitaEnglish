@@ -1,0 +1,269 @@
+{
+  "headword": "data loss",
+  "lemma": "data loss",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Data",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈdeɪ.tə ˌlɒs/",
+    "us": "/ˈdeɪ.t̬ə ˌlɔːs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "from"
+        ],
+        "notesVi": "Danh từ ghép không đếm được: data loss, không nói \"a data loss\" hoặc \"data losses\" trong nghĩa chung (nói a loss of data hoặc incidents of data loss). Đi với: cause / prevent / risk / suffer / avoid data loss. Từ loại: noun phrase."
+      },
+      "meaningVi": "Mất dữ liệu: tình trạng thông tin đã lưu bị xóa, ghi đè hoặc hỏng và không thể khôi phục được, do lỗi phần mềm, phần cứng hoặc thao tác của con người.",
+      "definitionEn": "A situation in which stored information is destroyed or cannot be recovered, so some or all of it is gone for good.",
+      "senseNoteVi": "Một trong những sự cố nghiêm trọng nhất trong kỹ thuật phần mềm vì khác với downtime, thường không sửa lại được. Gặp nhiều trong postmortem, thiết kế backup và migration database. Hay đi với các từ chỉ mức độ: potential, permanent, catastrophic, minimal.",
+      "synonyms": [
+        {
+          "word": "data corruption",
+          "meaningVi": "hỏng dữ liệu",
+          "partOfSpeech": "NOUN",
+          "note": "Data still exists but is wrong or unreadable. Loss means it is missing; the two often happen together but are not the same.",
+          "example": "The disk error led to data corruption in three tables."
+        },
+        {
+          "word": "data destruction",
+          "meaningVi": "hủy dữ liệu",
+          "partOfSpeech": "NOUN",
+          "note": "Usually deliberate, such as secure deletion at the end of a contract. Data loss is normally accidental.",
+          "example": "The contract requires certified data destruction when a customer leaves."
+        },
+        {
+          "word": "data leak",
+          "meaningVi": "rò rỉ dữ liệu",
+          "partOfSpeech": "NOUN",
+          "note": "Information gets out to people who should not see it. Nothing is lost; the problem is privacy, not disappearance.",
+          "example": "The misconfigured bucket caused a data leak, not a data loss."
+        },
+        {
+          "word": "information loss",
+          "meaningVi": "mất thông tin",
+          "partOfSpeech": "NOUN",
+          "note": "Less technical and wider; can describe a summary or a compression that drops details, not only storage failures.",
+          "example": "Compressing the photo too hard caused visible information loss."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "cause data loss",
+          "meaningVi": "gây mất dữ liệu",
+          "example": "A badly written migration script can cause data loss without anyone noticing for days.",
+          "exampleVi": "Một script migration viết ẩu có thể gây mất dữ liệu mà nhiều ngày sau không ai hay biết.",
+          "highlights": [
+            "cause data loss"
+          ]
+        },
+        {
+          "phrase": "prevent data loss",
+          "meaningVi": "ngăn mất dữ liệu",
+          "example": "Daily backups and point-in-time recovery help to prevent data loss.",
+          "exampleVi": "Sao lưu hằng ngày và khôi phục theo thời điểm giúp ngăn mất dữ liệu.",
+          "highlights": [
+            "prevent data loss"
+          ]
+        },
+        {
+          "phrase": "risk of data loss",
+          "meaningVi": "nguy cơ mất dữ liệu",
+          "example": "Running the update without a transaction carries a risk of data loss.",
+          "exampleVi": "Chạy bản cập nhật mà không dùng transaction có nguy cơ mất dữ liệu.",
+          "highlights": [
+            "risk of data loss"
+          ]
+        },
+        {
+          "phrase": "suffer data loss",
+          "meaningVi": "chịu thiệt hại mất dữ liệu",
+          "example": "Several customers suffered data loss after the storage node failed.",
+          "exampleVi": "Một số khách hàng bị mất dữ liệu sau khi node lưu trữ hỏng.",
+          "highlights": [
+            "suffered data loss"
+          ]
+        },
+        {
+          "phrase": "zero data loss",
+          "meaningVi": "không mất dữ liệu",
+          "example": "The replication setup promises zero data loss, even if the primary crashes.",
+          "exampleVi": "Cách cấu hình replication cam kết không mất dữ liệu, kể cả khi primary bị sập.",
+          "highlights": [
+            "zero data loss"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem meeting",
+          "en": "Our biggest worry during the outage was not downtime but data loss, because the last backup was already six hours old.",
+          "vi": "Điều chúng tôi lo nhất trong sự cố không phải là downtime mà là mất dữ liệu, vì bản sao lưu gần nhất đã cũ sáu tiếng.",
+          "highlights": [
+            "data loss"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Reviewing a deletion feature",
+          "en": "Before we ship this cleanup job, let's add a dry-run mode; one wrong filter and we'd have permanent data loss.",
+          "vi": "Trước khi phát hành job dọn dẹp này, hãy thêm chế độ chạy thử; chỉ cần một bộ lọc sai là chúng ta mất dữ liệu vĩnh viễn.",
+          "highlights": [
+            "data loss"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Message to the client",
+          "en": "We can confirm that the incident did not result in any data loss, and all orders placed during the outage were recovered.",
+          "vi": "Chúng tôi xác nhận sự cố không gây mất dữ liệu nào và mọi đơn hàng đặt trong lúc ngừng hoạt động đều đã được khôi phục.",
+          "highlights": [
+            "data loss"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem with technology",
+          "en": "My laptop suddenly stopped working during my university project, and I was terrified of data loss because I hadn't saved a copy anywhere else.",
+          "vi": "Laptop của tôi đột ngột hỏng trong lúc làm dự án đại học và tôi rất sợ mất dữ liệu vì chưa lưu bản sao ở đâu khác.",
+          "highlights": [
+            "data loss"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – digital storage",
+          "en": "As more public records move online, governments must invest in secure backups, since even a small amount of data loss could damage citizens' trust.",
+          "vi": "Khi ngày càng nhiều hồ sơ công được chuyển lên mạng, chính phủ phải đầu tư vào sao lưu an toàn, vì dù chỉ một lượng nhỏ dữ liệu bị mất cũng có thể làm tổn hại niềm tin của người dân.",
+          "highlights": [
+            "data loss"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone photos",
+          "en": "I turned on automatic cloud backup on my phone to avoid data loss if it falls in the water.",
+          "vi": "Tôi bật sao lưu đám mây tự động trên điện thoại để không mất dữ liệu nếu nó rơi xuống nước.",
+          "highlights": [
+            "data loss"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "data integrity",
+          "meaningVi": "tính toàn vẹn dữ liệu",
+          "note": "The state where information stays complete and correct."
+        },
+        {
+          "word": "data durability",
+          "meaningVi": "độ bền dữ liệu",
+          "note": "The guarantee that stored data survives failures."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "data loss",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự mất dữ liệu"
+    },
+    {
+      "word": "lose data",
+      "partOfSpeech": "VERB",
+      "meaningVi": "mất dữ liệu"
+    },
+    {
+      "word": "lost",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị mất"
+    },
+    {
+      "word": "lossless",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không mất dữ liệu (nén không tổn hao)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "data loss + during / after + event",
+      "example": "We saw data loss after the failover.",
+      "exampleVi": "Chúng tôi thấy mất dữ liệu sau lần failover."
+    },
+    {
+      "pattern": "avoid / prevent / minimize data loss",
+      "example": "Retries minimize data loss when the network drops.",
+      "exampleVi": "Việc thử lại giảm thiểu mất dữ liệu khi mạng bị rớt."
+    },
+    {
+      "pattern": "without (any) data loss",
+      "example": "The migration finished without any data loss.",
+      "exampleVi": "Việc migration kết thúc mà không mất dữ liệu nào."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We had a data loss yesterday.",
+      "correct": "We had a data-loss incident yesterday. / We lost some data yesterday.",
+      "explanationVi": "Data loss là danh từ không đếm được; muốn đếm, thêm incident hoặc dùng động từ lose data."
+    },
+    {
+      "incorrect": "The data lose was serious.",
+      "correct": "The data loss was serious.",
+      "explanationVi": "Lose là động từ; danh từ là loss (một chữ s)."
+    },
+    {
+      "incorrect": "The server was down, so we got data loss.",
+      "correct": "The server was down, but there was no data loss.",
+      "explanationVi": "Downtime (ngừng dịch vụ) khác data loss (mất dữ liệu); đừng nhầm hai khái niệm."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "data corruption",
+      "explanationVi": "Corruption là dữ liệu còn đó nhưng bị sai/hỏng; loss là dữ liệu biến mất hẳn.",
+      "example": "The backup restored fine, but data corruption had already damaged the invoices."
+    },
+    {
+      "word": "downtime",
+      "explanationVi": "Downtime là thời gian hệ thống không hoạt động (thường tự hết); data loss là mất thông tin vĩnh viễn.",
+      "example": "Two hours of downtime is painful, but data loss is worse."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral technical term used in incident reports, contracts, SLAs and news about cyber incidents. Suitable for writing and speaking.",
+  "ukUsNote": "Same in British and American English; only the vowel of \"data\" and \"loss\" differs in IPA.",
+  "mnemonic": "Data = thông tin, loss = sự mất. Hãy nhớ \"mất\" là mất thật: không có nút undo.",
+  "usageNotes": [
+    "Thường gắn với RPO (recovery point objective): lượng dữ liệu tối đa chấp nhận mất khi có sự cố.",
+    "Cặp đối lập thường nghe: downtime vs data loss — hệ thống chạy lại được nhưng dữ liệu đã mất.",
+    "Cụm cố định: \"data loss prevention\" (DLP) nhưng DLP thường nói về ngăn rò rỉ."
+  ],
+  "relatedWords": [
+    "backup",
+    "restore",
+    "RPO",
+    "corruption",
+    "durability",
+    "replication"
+  ],
+  "tags": [
+    "data",
+    "incident",
+    "reliability"
+  ]
+}

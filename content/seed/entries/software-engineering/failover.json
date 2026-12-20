@@ -1,0 +1,248 @@
+{
+  "headword": "failover",
+  "lemma": "failover",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "Switching to a backup",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈfeɪl.əʊ.və/",
+    "us": "/ˈfeɪl.oʊ.vɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "BOTH",
+        "verbForms": null,
+        "plural": "failovers",
+        "prepositions": [
+          "to",
+          "from",
+          "between"
+        ],
+        "notesVi": "Danh từ (đếm được hoặc không): a failover, automatic failover, failover to the replica. Động từ là cụm \"fail over\" (viết tách): the database failed over to the standby. Tính từ: failover time, failover test."
+      },
+      "meaningVi": "Chuyển đổi dự phòng: việc tự động hoặc thủ công chuyển tải sang hệ thống dự phòng khi hệ thống chính bị hỏng.",
+      "definitionEn": "The switch of work from a broken system or server to a backup one so that the service can keep running.",
+      "senseNoteVi": "Là cơ chế, không phải mục tiêu. Thường là automatic failover (có health check và leader election) hoặc manual failover. Không đồng nghĩa với backup (bản sao dữ liệu để khôi phục sau). Khi bản chính hoạt động trở lại: failback. Các chỉ số liên quan: RTO, RPO.",
+      "synonyms": [
+        {
+          "word": "switchover",
+          "meaningVi": "chuyển đổi chủ động",
+          "partOfSpeech": "NOUN",
+          "note": "A planned, controlled switch, for example during maintenance. Failover happens because of a failure.",
+          "example": "We did a switchover to the standby before upgrading the primary."
+        },
+        {
+          "word": "fallback",
+          "meaningVi": "phương án dự phòng",
+          "partOfSpeech": "NOUN",
+          "note": "The alternative you use when the first option does not work; it can be a method, not necessarily a standby system.",
+          "example": "The app has an offline fallback for when the network drops."
+        },
+        {
+          "word": "redundancy",
+          "meaningVi": "tính dự phòng",
+          "partOfSpeech": "NOUN",
+          "note": "Having extra components. Failover is the act of switching to them.",
+          "example": "Redundancy in the network gives us more options if a link fails."
+        },
+        {
+          "word": "backup",
+          "meaningVi": "bản dự phòng",
+          "partOfSpeech": "NOUN",
+          "note": "A saved copy of data, or a spare system; a backup alone does not switch over automatically.",
+          "example": "We restored the file from last night's backup."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "automatic failover",
+          "meaningVi": "chuyển đổi dự phòng tự động",
+          "example": "Automatic failover moved traffic to the replica in under thirty seconds.",
+          "exampleVi": "Chuyển đổi dự phòng tự động đã đưa lưu lượng sang bản sao trong chưa đầy ba mươi giây.",
+          "highlights": [
+            "Automatic failover"
+          ]
+        },
+        {
+          "phrase": "trigger a failover",
+          "meaningVi": "kích hoạt failover",
+          "example": "A failed health check triggered a failover to the second region.",
+          "exampleVi": "Một health check thất bại đã kích hoạt failover sang vùng thứ hai.",
+          "highlights": [
+            "triggered a failover"
+          ]
+        },
+        {
+          "phrase": "failover to",
+          "meaningVi": "failover sang",
+          "example": "In a disaster, we can fail over to the Singapore region within minutes.",
+          "exampleVi": "Khi có thảm hoạ, chúng ta có thể chuyển sang vùng Singapore trong vài phút.",
+          "highlights": [
+            "fail over to"
+          ]
+        },
+        {
+          "phrase": "test the failover",
+          "meaningVi": "kiểm thử failover",
+          "example": "We test the failover every quarter, so nobody panics in a real outage.",
+          "exampleVi": "Chúng tôi kiểm thử failover mỗi quý để không ai hoảng khi có sự cố thật.",
+          "highlights": [
+            "test the failover"
+          ]
+        },
+        {
+          "phrase": "failover time",
+          "meaningVi": "thời gian failover",
+          "example": "A long failover time means customers see errors before the standby takes over.",
+          "exampleVi": "Thời gian failover dài nghĩa là khách hàng thấy lỗi trước khi bản dự phòng tiếp quản.",
+          "highlights": [
+            "failover time"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Database operations",
+          "en": "The primary crashed at 2 a.m., but failover worked and the standby took over without anyone waking up.",
+          "vi": "Bản chính sập lúc 2 giờ sáng, nhưng failover hoạt động và bản dự phòng tiếp quản mà không ai phải thức dậy.",
+          "highlights": [
+            "failover"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture meeting",
+          "en": "Our failover is only as good as our last test, and we haven't tested it since the migration.",
+          "vi": "Failover của chúng ta chỉ tốt bằng lần kiểm thử gần nhất, mà chúng ta chưa kiểm thử kể từ đợt migration.",
+          "highlights": [
+            "failover"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message during an incident",
+          "en": "Failover to the replica is done, but replication lag means some orders from the last two seconds are missing.",
+          "vi": "Failover sang bản sao đã xong, nhưng độ trễ replication khiến một số đơn hàng trong hai giây cuối bị thiếu.",
+          "highlights": [
+            "Failover"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Reliability of services",
+          "en": "Hospitals need a backup power system with automatic failover, so surgery isn't interrupted if the grid fails.",
+          "vi": "Bệnh viện cần hệ thống điện dự phòng có chuyển đổi tự động để ca mổ không bị gián đoạn khi lưới điện hỏng.",
+          "highlights": [
+            "failover"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology in critical services",
+          "en": "Online banks invest heavily in failover systems because a few minutes of downtime can erode customer trust.",
+          "vi": "Các ngân hàng trực tuyến đầu tư mạnh vào hệ thống chuyển đổi dự phòng vì chỉ vài phút ngừng hoạt động có thể làm xói mòn niềm tin của khách hàng.",
+          "highlights": [
+            "failover"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "single point of failure",
+          "meaningVi": "điểm lỗi duy nhất",
+          "note": "The situation without failover: one broken part stops everything."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "failover",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "chuyển đổi dự phòng"
+    },
+    {
+      "word": "fail over",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chuyển sang hệ thống dự phòng"
+    },
+    {
+      "word": "failback",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "chuyển ngược về hệ thống chính"
+    },
+    {
+      "word": "fail",
+      "partOfSpeech": "VERB",
+      "meaningVi": "hỏng, thất bại"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "fail over + to + backup",
+      "example": "The service failed over to the standby.",
+      "exampleVi": "Dịch vụ đã chuyển sang bản dự phòng."
+    },
+    {
+      "pattern": "failover + between + A and B",
+      "example": "Failover between regions takes a minute.",
+      "exampleVi": "Failover giữa các vùng mất một phút."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The system failovered to the replica.",
+      "correct": "The system failed over to the replica.",
+      "explanationVi": "Động từ là cụm \"fail over\" (tách), chia: fail over, failed over, failing over."
+    },
+    {
+      "incorrect": "We do failover every day to make backups.",
+      "correct": "We take backups every day; failover is for outages.",
+      "explanationVi": "Failover không phải là sao lưu."
+    },
+    {
+      "incorrect": "a fail over time",
+      "correct": "a failover time",
+      "explanationVi": "Danh từ/tính từ viết liền: failover."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "fallback",
+      "explanationVi": "Fallback là phương án khác khi cách đầu thất bại (có thể là mã xử lý); failover là chuyển sang hệ thống dự phòng.",
+      "example": "If the cache is down, the fallback reads from the database."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ vận hành và hạ tầng (database, mạng, cloud). Rất hay xuất hiện trong phỏng vấn system design.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Fail (hỏng) + over (chuyển sang): hỏng thì chuyển sang chỗ khác.",
+  "usageNotes": [
+    "Danh từ viết liền failover, động từ viết tách fail over.",
+    "Luôn nên kiểm thử failover định kỳ.",
+    "Đi cùng RTO (thời gian khôi phục) và RPO (dữ liệu có thể mất)."
+  ],
+  "relatedWords": [
+    "failback",
+    "replica",
+    "standby",
+    "redundancy",
+    "high availability",
+    "disaster recovery"
+  ],
+  "tags": [
+    "reliability",
+    "infrastructure",
+    "disaster-recovery"
+  ]
+}

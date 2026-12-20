@@ -1,0 +1,251 @@
+{
+  "headword": "data integrity",
+  "lemma": "data integrity",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Data",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌdeɪ.tə ɪnˈteɡ.rə.ti/",
+    "us": "/ˌdeɪ.t̬ə ɪnˈtɛɡ.rə.t̬i/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Danh từ ghép không đếm được: data integrity. Mẫu: ensure/maintain/protect data integrity, the integrity of the data. Tính từ liên quan: intact. Không dùng a data integrity."
+      },
+      "meaningVi": "Tính chính xác, đầy đủ và nhất quán của dữ liệu trong suốt vòng đời của nó, không bị thay đổi sai hoặc mất mát ngoài ý muốn.",
+      "definitionEn": "The quality of data being accurate, complete and unchanged by mistake, so that people can trust it.",
+      "senseNoteVi": "Data integrity là mục tiêu của khóa ngoại, ràng buộc unique, transaction, checksum và backup. Mất integrity nghĩa là dữ liệu bị hỏng, trùng, mồ côi hoặc mâu thuẫn. Hay dùng khi bàn về migration, quyền ghi, và lỗi đồng thời, và trong các lĩnh vực như tài chính, y tế phải tuân thủ quy định.",
+      "synonyms": [
+        {
+          "word": "data accuracy",
+          "meaningVi": "độ chính xác của dữ liệu",
+          "partOfSpeech": "NOUN",
+          "note": "Hẹp hơn: dữ liệu đúng với thực tế; integrity còn gồm việc không bị hỏng hay mất, và các quan hệ vẫn hợp lệ.",
+          "example": "Data accuracy improved after we added validation on the form."
+        },
+        {
+          "word": "data consistency",
+          "meaningVi": "tính nhất quán của dữ liệu",
+          "partOfSpeech": "NOUN",
+          "note": "Chỉ việc các bản sao hoặc bảng không mâu thuẫn; là một phần của integrity chứ không phải toàn bộ.",
+          "example": "Data consistency across replicas is expensive to guarantee."
+        },
+        {
+          "word": "data reliability",
+          "meaningVi": "độ tin cậy của dữ liệu",
+          "partOfSpeech": "NOUN",
+          "note": "Rộng và mơ hồ hơn, nói về mức độ tin được; ít mang nghĩa kỹ thuật về ràng buộc và hỏng dữ liệu.",
+          "example": "The audit raised concerns about data reliability."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "ensure data integrity",
+          "meaningVi": "đảm bảo tính toàn vẹn dữ liệu",
+          "example": "Foreign keys help ensure data integrity between orders and customers.",
+          "exampleVi": "Khóa ngoại giúp đảm bảo tính toàn vẹn dữ liệu giữa đơn hàng và khách hàng.",
+          "highlights": [
+            "ensure data integrity"
+          ]
+        },
+        {
+          "phrase": "maintain data integrity",
+          "meaningVi": "duy trì tính toàn vẹn dữ liệu",
+          "example": "The migration must maintain data integrity at every step.",
+          "exampleVi": "Việc migration phải duy trì tính toàn vẹn dữ liệu ở mọi bước.",
+          "highlights": [
+            "maintain data integrity"
+          ]
+        },
+        {
+          "phrase": "compromise data integrity",
+          "meaningVi": "làm tổn hại tính toàn vẹn dữ liệu",
+          "example": "A partial write can compromise data integrity.",
+          "exampleVi": "Một lần ghi dở dang có thể làm tổn hại tính toàn vẹn dữ liệu.",
+          "highlights": [
+            "compromise data integrity"
+          ]
+        },
+        {
+          "phrase": "a data integrity issue",
+          "meaningVi": "một vấn đề toàn vẹn dữ liệu",
+          "example": "We found a data integrity issue in the customer table.",
+          "exampleVi": "Chúng tôi phát hiện một vấn đề toàn vẹn dữ liệu trong bảng khách hàng.",
+          "highlights": [
+            "data integrity issue"
+          ]
+        },
+        {
+          "phrase": "data integrity checks",
+          "meaningVi": "các kiểm tra toàn vẹn dữ liệu",
+          "example": "Our nightly job runs data integrity checks on the ledger.",
+          "exampleVi": "Job chạy hằng đêm của chúng tôi thực hiện các kiểm tra toàn vẹn dữ liệu trên sổ cái.",
+          "highlights": [
+            "data integrity checks"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Migration planning",
+          "en": "Before we move the tables, let's agree on how we'll verify data integrity: row counts, checksums and a sample review.",
+          "vi": "Trước khi chuyển các bảng, hãy thống nhất cách xác minh tính toàn vẹn dữ liệu: đếm dòng, checksum và xem mẫu.",
+          "highlights": [
+            "data integrity"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Deleting the parent row without deleting the children puts data integrity at risk; can we use a cascade or a soft delete?",
+          "vi": "Xóa dòng cha mà không xóa dòng con đặt tính toàn vẹn dữ liệu vào rủi ro; mình dùng cascade hoặc soft delete được không?",
+          "highlights": [
+            "data integrity"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "The duplicate orders were a data integrity failure, so we added a unique constraint to stop it happening again.",
+          "vi": "Các đơn hàng trùng là một sự cố toàn vẹn dữ liệu nên chúng tôi thêm ràng buộc unique để không tái diễn.",
+          "highlights": [
+            "data integrity"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and privacy",
+          "en": "Companies must protect data integrity, because wrong records in a hospital system can be dangerous for patients.",
+          "vi": "Các công ty phải bảo vệ tính toàn vẹn dữ liệu, vì hồ sơ sai trong hệ thống bệnh viện có thể nguy hiểm cho bệnh nhân.",
+          "highlights": [
+            "data integrity"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – digital records",
+          "en": "Without reliable data integrity, digital records lose their value, since decisions based on corrupted information can cause serious harm.",
+          "vi": "Nếu không có tính toàn vẹn dữ liệu đáng tin cậy, hồ sơ số mất giá trị, vì các quyết định dựa trên thông tin bị hỏng có thể gây hại nghiêm trọng.",
+          "highlights": [
+            "data integrity"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone backup",
+          "en": "I checked that my photos were all there after the transfer, because I worry about data integrity when changing phones.",
+          "vi": "Mình kiểm tra xem ảnh còn đủ sau khi chuyển không, vì mình lo về tính toàn vẹn dữ liệu khi đổi điện thoại.",
+          "highlights": [
+            "data integrity"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "data corruption",
+          "meaningVi": "dữ liệu bị hỏng",
+          "note": "Dữ liệu bị thay đổi hoặc hỏng ngoài ý muốn."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "integrity",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính toàn vẹn"
+    },
+    {
+      "word": "integral",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thiết yếu, nguyên vẹn"
+    },
+    {
+      "word": "intact",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "còn nguyên vẹn"
+    },
+    {
+      "word": "corrupt",
+      "partOfSpeech": "VERB",
+      "meaningVi": "làm hỏng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "ensure / maintain data integrity",
+      "example": "The database ensures data integrity.",
+      "exampleVi": "Cơ sở dữ liệu đảm bảo tính toàn vẹn dữ liệu."
+    },
+    {
+      "pattern": "the integrity of the data",
+      "example": "We checked the integrity of the data.",
+      "exampleVi": "Chúng tôi kiểm tra tính toàn vẹn của dữ liệu."
+    },
+    {
+      "pattern": "a threat to data integrity",
+      "example": "Manual edits are a threat to data integrity.",
+      "exampleVi": "Sửa tay là mối đe dọa với tính toàn vẹn dữ liệu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need a data integrity.",
+      "correct": "We need to protect data integrity.",
+      "explanationVi": "Không đếm được, không dùng a."
+    },
+    {
+      "incorrect": "Data integrity means keeping the data secret.",
+      "correct": "Data integrity means keeping the data correct and complete.",
+      "explanationVi": "Giữ bí mật là confidentiality; integrity là sự đúng đắn và đầy đủ."
+    },
+    {
+      "incorrect": "The integrity data is broken.",
+      "correct": "The data has lost its integrity. / Data integrity is broken.",
+      "explanationVi": "Thứ tự từ trong cụm là data integrity."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "data consistency",
+      "explanationVi": "Consistency là các bản sao hoặc bảng không mâu thuẫn nhau; integrity rộng hơn, gồm cả tính đúng, đầy đủ và không bị hỏng.",
+      "example": "Replicas can be consistent while the data itself has lost integrity."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng trong kỹ thuật, kiểm toán, y tế, tài chính. Tương đối trang trọng trong văn bản chuyên môn.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Integrity = nguyên vẹn. Data integrity = dữ liệu nguyên vẹn, không sứt mẻ, không sai.",
+  "usageNotes": [
+    "Công cụ: ràng buộc, khóa ngoại, transaction, checksum, validation.",
+    "Cùng với confidentiality và availability tạo nên bộ ba bảo mật.",
+    "Dùng trong kiểm toán: data integrity audit."
+  ],
+  "relatedWords": [
+    "constraint",
+    "transaction",
+    "checksum",
+    "validation",
+    "data corruption",
+    "consistency"
+  ],
+  "tags": [
+    "database",
+    "quality",
+    "security"
+  ]
+}

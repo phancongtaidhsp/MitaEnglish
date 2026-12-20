@@ -1,0 +1,240 @@
+{
+  "headword": "upstream",
+  "lemma": "upstream",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌʌpˈstriːm/",
+    "us": "/ˌʌpˈstriːm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "from"
+        ],
+        "notesVi": "Tính từ khi đứng trước danh từ (an upstream service) và trạng từ khi đứng sau động từ (push the fix upstream). Đi với of: The producer is upstream of the consumer. Không so sánh hơn.",
+        "comparative": null,
+        "superlative": null
+      },
+      "meaningVi": "Ở phía trước, thượng nguồn: là nguồn cung cấp dữ liệu, công việc hoặc mã cho các phần phía sau; trong open source là dự án gốc mà bản fork dựa vào.",
+      "definitionEn": "Coming earlier in a flow, as the source that later parts depend on; also the original project that a copy was made from.",
+      "senseNoteVi": "Upstream là bên cung cấp: dịch vụ, nhóm hoặc dữ liệu đứng trước. Khác với downstream (bên nhận). Trong Git/open source: upstream repository là kho gốc; 'contribute upstream' là gửi bản sửa về dự án gốc thay vì giữ riêng. Nghĩa đen: ngược dòng sông.",
+      "synonyms": [
+        {
+          "word": "preceding",
+          "meaningVi": "đứng trước",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Only says something comes before; upstream also says the later parts depend on it.",
+          "example": "The preceding step of the pipeline cleans the data."
+        },
+        {
+          "word": "prior",
+          "meaningVi": "trước đó",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes an earlier time or step, without the idea of a source that feeds the next part.",
+          "example": "Prior approval is needed for production access."
+        },
+        {
+          "word": "source",
+          "meaningVi": "nguồn",
+          "partOfSpeech": "NOUN",
+          "note": "Used before another noun (source system); upstream additionally contrasts with the systems that come after it.",
+          "example": "Check the source system for missing records."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "upstream service",
+          "meaningVi": "dịch vụ phía trước",
+          "example": "The error came from an upstream service, not from our code.",
+          "exampleVi": "Lỗi đến từ một dịch vụ phía trước, không phải code của chúng tôi.",
+          "highlights": [
+            "upstream service"
+          ]
+        },
+        {
+          "phrase": "upstream repository",
+          "meaningVi": "kho mã gốc",
+          "example": "Add the original project as the upstream repository before you rebase.",
+          "exampleVi": "Hãy thêm dự án gốc làm upstream repository trước khi rebase.",
+          "highlights": [
+            "upstream repository"
+          ]
+        },
+        {
+          "phrase": "upstream team",
+          "meaningVi": "nhóm phía trước",
+          "example": "The upstream team promised to fix the schema next sprint.",
+          "exampleVi": "Nhóm phía trước hứa sẽ sửa schema ở sprint sau.",
+          "highlights": [
+            "upstream team"
+          ]
+        },
+        {
+          "phrase": "push changes upstream",
+          "meaningVi": "đẩy thay đổi lên dự án gốc",
+          "example": "We should push our fix upstream so we don't maintain a fork forever.",
+          "exampleVi": "Chúng ta nên đẩy bản sửa lên dự án gốc để không phải duy trì một bản fork mãi mãi.",
+          "highlights": [
+            "push our fix upstream"
+          ]
+        },
+        {
+          "phrase": "upstream provider",
+          "meaningVi": "nhà cung cấp phía trước",
+          "example": "Our upstream provider had an outage that affected every customer.",
+          "exampleVi": "Nhà cung cấp phía trước của chúng tôi gặp sự cố ảnh hưởng đến mọi khách hàng.",
+          "highlights": [
+            "upstream provider"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident response",
+          "en": "The bad data is coming from an upstream service, so let's tell their on-call before we change anything on our side.",
+          "vi": "Dữ liệu lỗi đến từ một dịch vụ phía trước, nên hãy báo cho người trực của họ trước khi sửa gì bên mình.",
+          "highlights": [
+            "upstream"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Open source contribution",
+          "en": "We patched the library locally, but the right thing is to open a pull request upstream and drop our fork.",
+          "vi": "Chúng tôi vá thư viện tại chỗ, nhưng cách đúng là mở pull request lên dự án gốc rồi bỏ bản fork.",
+          "highlights": [
+            "upstream"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "Our release depends on the upstream team's API change, so we can't promise a date until they confirm theirs.",
+          "vi": "Bản phát hành của chúng ta phụ thuộc thay đổi API của nhóm phía trước, nên chưa thể hứa ngày cho đến khi họ xác nhận.",
+          "highlights": [
+            "upstream"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a trip you took",
+          "en": "We hiked upstream for two hours until we reached a waterfall, and the water was so cold we could hardly stay in it.",
+          "vi": "Chúng tôi đi bộ ngược dòng suối hai tiếng cho đến khi tới một thác nước, nước lạnh đến mức khó ở lại lâu.",
+          "highlights": [
+            "upstream"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Public health",
+          "en": "Spending on healthy school meals tackles obesity upstream, which is cheaper than treating its consequences in hospitals years later.",
+          "vi": "Chi tiền cho bữa ăn lành mạnh ở trường giải quyết béo phì từ gốc, rẻ hơn việc điều trị hậu quả trong bệnh viện nhiều năm sau.",
+          "highlights": [
+            "upstream"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "Our boat driver rowed upstream against the current, and the trip took twice as long as the way back.",
+          "vi": "Người lái thuyền chèo ngược dòng nên chuyến đi mất gấp đôi thời gian so với lúc về.",
+          "highlights": [
+            "upstream"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "downstream",
+          "meaningVi": "phía sau, hạ nguồn",
+          "note": "The later part of a flow that receives from the source."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "upstream",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "phía trước, thượng nguồn"
+    },
+    {
+      "word": "upstream",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "ngược dòng, về phía nguồn"
+    },
+    {
+      "word": "stream",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "dòng chảy, luồng"
+    },
+    {
+      "word": "downstream",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "phía sau, hạ nguồn"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X is upstream of Y",
+      "example": "The auth service is upstream of every API.",
+      "exampleVi": "Dịch vụ xác thực đứng trước mọi API."
+    },
+    {
+      "pattern": "contribute/send/push + something + upstream",
+      "example": "Please send the patch upstream.",
+      "exampleVi": "Hãy gửi bản vá lên dự án gốc."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I pushed the fix to upstream.",
+      "correct": "I pushed the fix upstream.",
+      "explanationVi": "Ở đây upstream là trạng từ chỉ hướng nên không cần giới từ to. Nếu muốn dùng danh từ thì nói: I pushed the fix to the upstream repository."
+    },
+    {
+      "incorrect": "We need to merge upstream to the fork.",
+      "correct": "We need to merge upstream changes into the fork.",
+      "explanationVi": "Upstream là tính từ ở đây; sau merge cần danh từ (changes) rồi giới từ into."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "downstream",
+      "explanationVi": "Upstream = bên cung cấp, phía trước; downstream = bên nhận, phía sau. Đọc cặp từ này theo hướng nước chảy.",
+      "example": "A schema change upstream can break every downstream job."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Technical in engineering and open source; figurative 'tackle the problem upstream' is used in policy and health writing.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Liên tưởng: up + stream = ngược dòng, đi lên đầu nguồn nơi nước bắt đầu chảy; lỗi ở đầu nguồn làm đục cả dòng phía sau.",
+  "usageNotes": [
+    "Quan hệ upstream/downstream phụ thuộc hướng của luồng dữ liệu hoặc sự phụ thuộc, nên có thể đảo ngược tùy bài toán.",
+    "Trong Git, 'upstream' thường là remote đặt tên upstream trỏ tới kho gốc của một bản fork."
+  ],
+  "relatedWords": [
+    "downstream",
+    "fork",
+    "producer",
+    "root cause"
+  ],
+  "tags": [
+    "architecture",
+    "git"
+  ]
+}

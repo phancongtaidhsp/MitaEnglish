@@ -1,0 +1,244 @@
+{
+  "headword": "restore service",
+  "lemma": "restore service",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/rɪˌstɔː ˈsɜː.vɪs/",
+    "us": "/rɪˌstɔːr ˈsɝː.vɪs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "restores service",
+          "pastSimple": "restored service",
+          "pastParticiple": "restored service",
+          "presentParticiple": "restoring service"
+        },
+        "prepositions": ["to", "after", "within"],
+        "notesVi": "Cụm động từ + danh từ không đếm được: restore service (không có mạo từ). Mẫu: restore service to customers / users; restore service after an outage / within two hours. Bị động rất hay gặp trong thông báo: Service has been restored."
+      },
+      "meaningVi": "Khôi phục dịch vụ: làm cho hệ thống hoặc sản phẩm hoạt động bình thường trở lại với người dùng sau khi nó bị ngừng hoặc hỏng.",
+      "definitionEn": "To make a system or product work normally again for its users after it stopped working or worked badly.",
+      "senseNoteVi": "Cụm chuẩn trong quản lý sự cố: ưu tiên số một của người xử lý là khôi phục dịch vụ nhanh (kể cả bằng giải pháp tạm như rollback), còn tìm nguyên nhân gốc để sau. Thường xuất hiện trong status page: \"We have restored service\". Không nhất thiết đã sửa xong lỗi gốc.",
+      "synonyms": [
+        {
+          "word": "bring back online",
+          "meaningVi": "đưa trở lại hoạt động",
+          "partOfSpeech": "PHRASE",
+          "note": "A little more informal and often about a specific server, system or connection. Restore service refers to what users can do again.",
+          "example": "The team brought the database cluster back online after the power cut."
+        },
+        {
+          "word": "recover",
+          "meaningVi": "phục hồi",
+          "partOfSpeech": "VERB",
+          "note": "Can be intransitive (the system recovered) or about getting data back (recover files). Restore service always names who or what regains a working service.",
+          "example": "The system recovered on its own after the network came back."
+        },
+        {
+          "word": "resolve the incident",
+          "meaningVi": "giải quyết sự cố",
+          "partOfSpeech": "PHRASE",
+          "note": "Wider: it may include fixing the root cause and closing the incident. You can restore service first and resolve the incident later.",
+          "example": "We resolved the incident once the permanent fix was in production."
+        },
+        {
+          "word": "get back up",
+          "meaningVi": "chạy lại được",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal, usually about systems or sites (get the site back up). It is not used in formal status updates.",
+          "example": "Let's get the checkout back up first and investigate afterwards."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "restore service to customers",
+          "meaningVi": "khôi phục dịch vụ cho khách hàng",
+          "example": "Our first priority is to restore service to customers, and the investigation will come second.",
+          "exampleVi": "Ưu tiên đầu tiên của chúng tôi là khôi phục dịch vụ cho khách hàng, còn điều tra sẽ đến sau.",
+          "highlights": ["restore service to customers"]
+        },
+        {
+          "phrase": "quickly restore service",
+          "meaningVi": "khôi phục dịch vụ nhanh chóng",
+          "example": "A tested rollback plan helped us quickly restore service after the bad release.",
+          "exampleVi": "Một kế hoạch rollback đã được kiểm thử giúp chúng tôi khôi phục dịch vụ nhanh chóng sau bản phát hành lỗi.",
+          "highlights": ["quickly restore service"]
+        },
+        {
+          "phrase": "fully restore service",
+          "meaningVi": "khôi phục dịch vụ hoàn toàn",
+          "example": "We expect to fully restore service within the next hour.",
+          "exampleVi": "Chúng tôi dự kiến khôi phục dịch vụ hoàn toàn trong vòng một giờ tới.",
+          "highlights": ["fully restore service"]
+        },
+        {
+          "phrase": "service was restored",
+          "meaningVi": "dịch vụ đã được khôi phục",
+          "example": "Service was restored at 02:40, about fifty minutes after the first alert.",
+          "exampleVi": "Dịch vụ đã được khôi phục lúc 02:40, khoảng năm mươi phút sau cảnh báo đầu tiên.",
+          "highlights": ["Service was restored"]
+        },
+        {
+          "phrase": "work to restore service",
+          "meaningVi": "đang nỗ lực khôi phục dịch vụ",
+          "example": "Engineers are working to restore service, and we will update this page every thirty minutes.",
+          "exampleVi": "Các kỹ sư đang nỗ lực khôi phục dịch vụ, và chúng tôi sẽ cập nhật trang này mỗi ba mươi phút.",
+          "highlights": ["working to restore service"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Live incident in the chat channel",
+          "en": "Let's roll back the release now and restore service; we can find the bug once customers can log in again.",
+          "vi": "Hãy rollback bản phát hành ngay và khôi phục dịch vụ; chúng ta sẽ tìm lỗi khi khách hàng đăng nhập lại được.",
+          "highlights": ["restore service"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Status page update",
+          "en": "We have restored service for all users in Asia; European users may still see slow responses while the cache warms up.",
+          "vi": "Chúng tôi đã khôi phục dịch vụ cho tất cả người dùng ở châu Á; người dùng châu Âu có thể vẫn thấy phản hồi chậm trong khi cache khởi động lại.",
+          "highlights": ["restored service"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Writing a postmortem",
+          "en": "It took 47 minutes to restore service because the rollback script had not been tested against the new schema.",
+          "vi": "Phải mất 47 phút để khôi phục dịch vụ vì script rollback chưa được kiểm thử với schema mới.",
+          "highlights": ["restore service"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Public services",
+          "en": "When there is a storm, I think the priority of the power company should be to restore service to hospitals first and homes after that.",
+          "vi": "Khi có bão, tôi nghĩ ưu tiên của công ty điện lực nên là khôi phục dịch vụ cho bệnh viện trước rồi mới tới các hộ gia đình.",
+          "highlights": ["restore service"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government – infrastructure",
+          "en": "After a natural disaster, how quickly authorities can restore service to water and electricity networks largely determines how fast communities recover.",
+          "vi": "Sau một thảm họa thiên nhiên, tốc độ chính quyền khôi phục dịch vụ cho mạng lưới nước và điện phần lớn quyết định cộng đồng hồi phục nhanh đến đâu.",
+          "highlights": ["restore service"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home internet",
+          "en": "The provider says they will restore service to our street by the evening, so I'm working at a café today.",
+          "vi": "Nhà cung cấp nói họ sẽ khôi phục dịch vụ cho con đường nhà tôi vào buổi tối, nên hôm nay tôi làm việc ở quán cà phê.",
+          "highlights": ["restore service"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "take down",
+          "meaningVi": "ngừng hoạt động, tắt",
+          "note": "To stop a system or site from working, on purpose or by accident."
+        },
+        {
+          "word": "interrupt service",
+          "meaningVi": "làm gián đoạn dịch vụ",
+          "note": "A formal phrase for causing a break in a working service."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "restore",
+      "partOfSpeech": "VERB",
+      "meaningVi": "khôi phục"
+    },
+    {
+      "word": "restoration",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự khôi phục"
+    },
+    {
+      "word": "restored",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã được khôi phục"
+    },
+    {
+      "word": "service restoration",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc khôi phục dịch vụ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "restore service to + users / customers / region",
+      "example": "We restored service to the Singapore region at noon.",
+      "exampleVi": "Chúng tôi đã khôi phục dịch vụ cho khu vực Singapore vào buổi trưa."
+    },
+    {
+      "pattern": "Service has been restored (passive)",
+      "example": "Service has been restored and we are monitoring the system.",
+      "exampleVi": "Dịch vụ đã được khôi phục và chúng tôi đang theo dõi hệ thống."
+    },
+    {
+      "pattern": "time to restore service",
+      "example": "Our average time to restore service dropped from two hours to twenty minutes.",
+      "exampleVi": "Thời gian trung bình để khôi phục dịch vụ của chúng tôi giảm từ hai giờ xuống hai mươi phút."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We restored a service yesterday.",
+      "correct": "We restored service yesterday.",
+      "explanationVi": "Ở nghĩa chung \"dịch vụ cho người dùng\", service không có mạo từ. Nếu nói về một service cụ thể trong hệ thống thì có thể nói \"we restored the payment service\"."
+    },
+    {
+      "incorrect": "We resumed back the service.",
+      "correct": "We restored service. / We resumed service.",
+      "explanationVi": "Không thêm back sau resume; restore đã bao hàm nghĩa \"trở lại\"."
+    },
+    {
+      "incorrect": "Service is restore.",
+      "correct": "Service is restored.",
+      "explanationVi": "Cần dùng quá khứ phân từ restored khi dùng ở dạng bị động."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "resolve",
+      "explanationVi": "Resolve an incident là xử lý xong cả sự cố, có thể gồm sửa nguyên nhân gốc. Restore service chỉ là đưa dịch vụ chạy lại cho người dùng, có thể bằng giải pháp tạm.",
+      "example": "We restored service at 3 a.m. and resolved the incident two days later."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and standard in status updates, incident reports and customer emails. It is also used for utilities such as electricity, water and telecoms.",
+  "ukUsNote": "Same in both varieties; the r after the vowel is pronounced in US English (/rɪˌstɔːr/).",
+  "mnemonic": "Restore = đưa về trạng thái cũ, service = dịch vụ: đưa dịch vụ về trạng thái đang chạy. Như việc khôi phục điện sau bão.",
+  "usageNotes": [
+    "Trong sự cố, thứ tự hay gặp: detect, mitigate, restore service, resolve, postmortem.",
+    "Chỉ số liên quan: time to restore service (MTTR, mean time to recovery).",
+    "Một câu thường thấy trên status page: \"We are working to restore service.\""
+  ],
+  "relatedWords": [
+    "outage",
+    "rollback",
+    "mitigate",
+    "incident",
+    "downtime",
+    "status page"
+  ],
+  "tags": [
+    "incident",
+    "operations",
+    "communication"
+  ]
+}

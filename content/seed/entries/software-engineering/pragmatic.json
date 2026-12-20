@@ -1,0 +1,251 @@
+{
+  "headword": "pragmatic",
+  "lemma": "pragmatic",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/præɡˈmæt.ɪk/",
+    "us": "/præɡˈmæt̬.ɪk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": ["about", "in"],
+        "notesVi": "Tính từ có thể so sánh: more pragmatic, most pragmatic. Dùng trước danh từ (a pragmatic approach) hoặc sau to be (We need to be pragmatic). Mẫu: be pragmatic about + việc gì. Trạng từ: pragmatically. Danh từ: pragmatism (chủ nghĩa thực dụng), pragmatist (người thực tế).",
+        "comparative": "more pragmatic",
+        "superlative": "most pragmatic"
+      },
+      "meaningVi": "Thực tế, thực dụng: chọn cách làm hiệu quả trong điều kiện thực tế (thời gian, nguồn lực, giới hạn), thay vì theo đuổi giải pháp lý tưởng hay hoàn hảo trên lý thuyết.",
+      "definitionEn": "Dealing with problems in a sensible, realistic way based on what is possible in the situation, rather than following ideas or rules that are perfect in theory.",
+      "senseNoteVi": "Là lời khen trong hầu hết ngữ cảnh: người/giải pháp pragmatic biết cân bằng giữa chất lượng và thực tế. Trong kỹ thuật, nó thường đối lập với giải pháp \"hoàn hảo nhưng mất quá nhiều thời gian\". Đôi khi hàm ý hơi hạ thấp tiêu chuẩn (\"chỉ vì thực dụng\"), nhưng mặc định là tích cực.",
+      "synonyms": [
+        {
+          "word": "practical",
+          "meaningVi": "thiết thực",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Broader: it also describes useful things and skills (practical advice, practical shoes). Pragmatic is about a choice that accepts compromise to get a result.",
+          "example": "She gave us some practical advice about running the migration at night."
+        },
+        {
+          "word": "realistic",
+          "meaningVi": "thực tế",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stresses seeing the situation as it really is, including limits. Pragmatic adds the idea of choosing an action that works under those limits.",
+          "example": "It isn't realistic to rewrite the whole system in one quarter."
+        },
+        {
+          "word": "sensible",
+          "meaningVi": "hợp lý, biết điều",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Everyday word for good judgement. It is weaker and less technical than pragmatic and does not suggest accepting a compromise.",
+          "example": "Taking a short break before the release was the sensible thing to do."
+        },
+        {
+          "word": "down-to-earth",
+          "meaningVi": "thực tế, giản dị",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Informal and mostly about a person's character: honest and not showy. It rarely describes a technical solution.",
+          "example": "Our new manager is very down-to-earth and easy to talk to."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a pragmatic approach",
+          "meaningVi": "một cách tiếp cận thực tế",
+          "example": "We took a pragmatic approach and shipped the simple version first.",
+          "exampleVi": "Chúng tôi chọn cách tiếp cận thực tế và phát hành phiên bản đơn giản trước.",
+          "highlights": ["pragmatic approach"]
+        },
+        {
+          "phrase": "a pragmatic solution",
+          "meaningVi": "một giải pháp thực tế",
+          "example": "A cron job is not elegant, but it is a pragmatic solution for now.",
+          "exampleVi": "Một cron job không thanh lịch, nhưng là giải pháp thực tế cho lúc này.",
+          "highlights": ["pragmatic solution"]
+        },
+        {
+          "phrase": "be pragmatic about",
+          "meaningVi": "thực tế về (việc gì)",
+          "example": "We have to be pragmatic about what we can finish before the demo.",
+          "exampleVi": "Chúng ta phải thực tế về những gì có thể hoàn thành trước buổi demo.",
+          "highlights": ["be pragmatic about"]
+        },
+        {
+          "phrase": "a pragmatic decision",
+          "meaningVi": "một quyết định thực dụng",
+          "example": "Dropping the old browser was a pragmatic decision, not a technical one.",
+          "exampleVi": "Bỏ hỗ trợ trình duyệt cũ là một quyết định thực dụng, không phải quyết định kỹ thuật.",
+          "highlights": ["pragmatic decision"]
+        },
+        {
+          "phrase": "take a pragmatic view",
+          "meaningVi": "nhìn nhận một cách thực tế",
+          "example": "I tend to take a pragmatic view of technical debt: pay it when it slows us down.",
+          "exampleVi": "Tôi thường nhìn nợ kỹ thuật một cách thực tế: trả nó khi nó làm chúng ta chậm lại.",
+          "highlights": ["take a pragmatic view"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Prioritising before a release",
+          "en": "Let's be pragmatic: we can't fix all forty bugs before Friday, so we'll fix the five that block customers.",
+          "vi": "Hãy thực tế: chúng ta không thể sửa hết bốn mươi lỗi trước thứ Sáu, nên sẽ sửa năm lỗi chặn khách hàng.",
+          "highlights": ["pragmatic"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "The query isn't perfectly normalised, but it's a pragmatic choice because the report only runs once a day.",
+          "vi": "Câu truy vấn chưa được chuẩn hóa hoàn hảo, nhưng đó là lựa chọn thực tế vì báo cáo chỉ chạy một lần mỗi ngày.",
+          "highlights": ["pragmatic"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "My manager praised me for being pragmatic when I chose an existing library instead of building our own.",
+          "vi": "Quản lý khen tôi biết thực tế khi tôi chọn một thư viện có sẵn thay vì tự xây.",
+          "highlights": ["pragmatic"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Decision making",
+          "en": "I think young people today are more pragmatic, so they choose a university major based on job prospects rather than only on interest.",
+          "vi": "Tôi nghĩ giới trẻ ngày nay thực tế hơn, nên họ chọn ngành đại học dựa trên triển vọng việc làm chứ không chỉ theo sở thích.",
+          "highlights": ["pragmatic"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government – environmental policy",
+          "en": "Rather than demanding an immediate ban on all fossil fuels, a pragmatic government would phase them out gradually while investing in renewable energy.",
+          "vi": "Thay vì đòi cấm ngay tất cả nhiên liệu hóa thạch, một chính phủ thực tế sẽ loại bỏ dần chúng trong khi đầu tư vào năng lượng tái tạo.",
+          "highlights": ["pragmatic"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shopping",
+          "en": "I wanted the red jacket, but I took the grey one because it was more pragmatic: it goes with everything and it was half the price.",
+          "vi": "Tôi muốn chiếc áo khoác đỏ, nhưng đã lấy chiếc xám vì nó thực tế hơn: hợp với mọi thứ và giá chỉ bằng một nửa.",
+          "highlights": ["pragmatic"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "idealistic",
+          "meaningVi": "lý tưởng hóa",
+          "note": "Guided by high ideals and hopes even when they are not realistic."
+        },
+        {
+          "word": "dogmatic",
+          "meaningVi": "giáo điều",
+          "note": "Insisting that one set of rules is correct and refusing to adapt to the situation."
+        },
+        {
+          "word": "impractical",
+          "meaningVi": "không thực tế",
+          "note": "Not likely to work well in real conditions."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "pragmatic",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thực tế, thực dụng"
+    },
+    {
+      "word": "pragmatically",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách thực tế"
+    },
+    {
+      "word": "pragmatism",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "chủ nghĩa thực dụng, sự thực tế"
+    },
+    {
+      "word": "pragmatist",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người thực tế"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be pragmatic about + noun / V-ing",
+      "example": "We should be pragmatic about reusing old code.",
+      "exampleVi": "Chúng ta nên thực tế về việc tái sử dụng code cũ."
+    },
+    {
+      "pattern": "It is pragmatic to + V",
+      "example": "It is pragmatic to start with a small pilot.",
+      "exampleVi": "Bắt đầu bằng một thử nghiệm nhỏ là cách thực tế."
+    },
+    {
+      "pattern": "pragmatic + noun",
+      "example": "She gave a pragmatic answer to a tricky question.",
+      "exampleVi": "Cô ấy đưa ra một câu trả lời thực tế cho câu hỏi hóc búa."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "He is a very pragmatical person.",
+      "correct": "He is a very pragmatic person.",
+      "explanationVi": "Tính từ là pragmatic, không có dạng pragmatical trong tiếng Anh hiện đại."
+    },
+    {
+      "incorrect": "Pragmatic means lazy and does not care about quality.",
+      "correct": "Pragmatic means choosing what works in the real situation.",
+      "explanationVi": "Pragmatic không có nghĩa là cẩu thả; nó là biết chọn giải pháp hợp lý với điều kiện thực tế."
+    },
+    {
+      "incorrect": "We should be pragmatic with the deadline.",
+      "correct": "We should be pragmatic about the deadline.",
+      "explanationVi": "Giới từ thường đi với be pragmatic là about."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "practical",
+      "explanationVi": "Practical rộng hơn: chỉ thứ hữu ích, dễ áp dụng (practical tips) hoặc người giỏi làm việc tay chân. Pragmatic nói về cách ra quyết định thực tế, thường chấp nhận thỏa hiệp.",
+      "example": "A practical keyboard is comfortable; a pragmatic choice is the one that gets the job done."
+    },
+    {
+      "word": "realistic",
+      "explanationVi": "Realistic nhấn vào việc nhìn đúng thực tế; pragmatic thêm ý \"và hành động sao cho hiệu quả với thực tế đó\".",
+      "example": "A realistic estimate admits the risks; a pragmatic plan decides what to cut."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to slightly formal; common in business, politics, engineering discussions and academic writing. In linguistics, \"pragmatics\" is a different technical field about how context shapes meaning.",
+  "ukUsNote": "Same in both varieties; US speakers use a flapped /t/ in the middle of the word.",
+  "mnemonic": "Pragmatic nghe gần giống \"practice\" (thực hành): người pragmatic quan tâm điều gì chạy được trong thực hành, không chỉ trên giấy.",
+  "usageNotes": [
+    "Cụm \"pragmatic programmer\" nổi tiếng trong ngành: lập trình viên coi trọng việc giải quyết vấn đề thật.",
+    "Nói \"Let's be pragmatic\" thường là cách lịch sự để đề nghị bỏ bớt yêu cầu hoặc chọn giải pháp đơn giản hơn.",
+    "Tránh dùng cho vật cụ thể như \"a pragmatic bag\"; hãy dùng practical."
+  ],
+  "relatedWords": [
+    "practical",
+    "realistic",
+    "trade-off",
+    "good enough",
+    "compromise",
+    "idealistic"
+  ],
+  "tags": [
+    "attitude",
+    "decision-making",
+    "design"
+  ]
+}

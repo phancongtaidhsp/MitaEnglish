@@ -1,0 +1,249 @@
+{
+  "headword": "win someone over",
+  "lemma": "win someone over",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stakeholder management",
+  "subtopic": "Persuading sceptics",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌwɪn ˈsʌm.wʌn ˈəʊ.vər/",
+    "us": "/ˌwɪn ˈsʌm.wʌn ˈoʊ.vɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "wins",
+          "pastSimple": "won",
+          "pastParticiple": "won",
+          "presentParticiple": "winning",
+          "irregular": true
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to",
+          "with"
+        ],
+        "notesVi": "Cụm động từ tách được: win someone over hoặc win over someone; nếu tân ngữ là đại từ thì bắt buộc tách: win him over (không nói win over him). Win bất quy tắc: win – won – won. Có thể thêm to + ý tưởng: win them over to the idea."
+      },
+      "meaningVi": "Thuyết phục ai đó (đang nghi ngờ hoặc phản đối) chuyển sang ủng hộ hoặc có thiện cảm với mình, bằng sự chân thành, lập luận hoặc kết quả cụ thể.",
+      "definitionEn": "To persuade someone who was doubtful or against you to like you or support your idea.",
+      "senseNoteVi": "Nhấn mạnh sự thay đổi thái độ của người ban đầu hoài nghi. Thường dùng cho đồng nghiệp khó tính, khách hàng nghi ngại, stakeholders. Mang sắc thái tích cực: thuyết phục bằng giá trị chứ không ép buộc.",
+      "synonyms": [
+        {
+          "word": "persuade",
+          "meaningVi": "thuyết phục",
+          "partOfSpeech": "VERB",
+          "note": "General word for making someone agree or do something; win over adds the idea of changing someone's feelings or attitude.",
+          "example": "I persuaded the security team to approve the new login flow."
+        },
+        {
+          "word": "convince",
+          "meaningVi": "làm cho tin",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on making someone believe something is true or right, usually with facts.",
+          "example": "The load test results convinced the director that the new design was safe."
+        },
+        {
+          "word": "bring around",
+          "meaningVi": "thuyết phục đổi ý",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; it suggests slowly changing someone's opinion, often a stubborn person.",
+          "example": "It took two meetings, but we brought the client around to our proposal."
+        },
+        {
+          "word": "sway",
+          "meaningVi": "làm lung lay, lái ý kiến",
+          "partOfSpeech": "VERB",
+          "note": "Used for influencing an opinion or a decision, often a group or a vote; less personal than win over.",
+          "example": "The demo swayed several managers who had doubts."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "win over a sceptic",
+          "meaningVi": "thuyết phục được người hoài nghi",
+          "example": "A clear prototype can win over even the most sceptical stakeholder.",
+          "exampleVi": "Một bản mẫu rõ ràng có thể thuyết phục cả bên liên quan hoài nghi nhất.",
+          "highlights": [
+            "win over even the most sceptical stakeholder"
+          ]
+        },
+        {
+          "phrase": "win someone over to an idea",
+          "meaningVi": "thuyết phục ai đó theo ý tưởng",
+          "example": "She slowly won her manager over to the idea of a four-day sprint review.",
+          "exampleVi": "Cô ấy dần dần thuyết phục được quản lý chấp nhận ý tưởng review sprint bốn ngày.",
+          "highlights": [
+            "won her manager over to the idea"
+          ]
+        },
+        {
+          "phrase": "win over the client",
+          "meaningVi": "chiếm được thiện cảm khách hàng",
+          "example": "Honest communication won the client over after the first failed release.",
+          "exampleVi": "Sự giao tiếp trung thực đã chiếm lại thiện cảm của khách hàng sau lần phát hành thất bại đầu tiên.",
+          "highlights": [
+            "won the client over"
+          ]
+        },
+        {
+          "phrase": "hard to win over",
+          "meaningVi": "khó thuyết phục",
+          "example": "Senior architects can be hard to win over unless you bring data.",
+          "exampleVi": "Các kiến trúc sư cấp cao có thể khó thuyết phục nếu bạn không mang dữ liệu đến.",
+          "highlights": [
+            "hard to win over"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Proposing a new tool",
+          "en": "The team was against moving to Kubernetes at first, but a small pilot on one service won them over.",
+          "vi": "Ban đầu nhóm phản đối việc chuyển sang Kubernetes, nhưng một dự án thử nghiệm nhỏ trên một service đã thuyết phục được họ.",
+          "highlights": [
+            "won them over"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Dealing with a difficult stakeholder",
+          "en": "To win over the finance director, I showed how the new reporting feature would save his team ten hours a week.",
+          "vi": "Để thuyết phục giám đốc tài chính, tôi cho thấy tính năng báo cáo mới sẽ giúp nhóm của ông tiết kiệm mười giờ mỗi tuần.",
+          "highlights": [
+            "win over"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Joining a new team",
+          "en": "I'm trying to win my new colleagues over by fixing small annoying bugs before I suggest bigger changes.",
+          "vi": "Tôi đang cố lấy thiện cảm của các đồng nghiệp mới bằng cách sửa những lỗi vặt gây khó chịu trước khi đề xuất những thay đổi lớn hơn.",
+          "highlights": [
+            "win",
+            "over"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a person you persuaded",
+          "en": "My dad didn't want me to join the badminton club, but I won him over by showing him how much it improved my health.",
+          "vi": "Bố tôi không muốn tôi tham gia câu lạc bộ cầu lông, nhưng tôi đã thuyết phục được ông bằng cách cho ông thấy nó cải thiện sức khỏe của tôi nhiều thế nào.",
+          "highlights": [
+            "won",
+            "over"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Politics and the public",
+          "en": "Political leaders must win voters over with concrete results rather than slogans if they want long-term support.",
+          "vi": "Các nhà lãnh đạo chính trị phải thuyết phục cử tri bằng kết quả cụ thể thay vì khẩu hiệu nếu họ muốn có sự ủng hộ lâu dài.",
+          "highlights": [
+            "win",
+            "over"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Neighbours",
+          "en": "The neighbours were upset about our dog, but a plate of fruit and a friendly chat won them over.",
+          "vi": "Hàng xóm bực mình vì con chó của chúng tôi, nhưng một đĩa trái cây và cuộc trò chuyện thân thiện đã làm họ dịu lại.",
+          "highlights": [
+            "won",
+            "over"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "alienate",
+          "meaningVi": "làm xa lánh",
+          "note": "To make someone feel unfriendly or distant."
+        },
+        {
+          "word": "put off",
+          "meaningVi": "làm mất thiện cảm",
+          "note": "To make someone dislike something."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "win",
+      "partOfSpeech": "VERB",
+      "meaningVi": "giành, thắng"
+    },
+    {
+      "word": "winner",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người thắng"
+    },
+    {
+      "word": "winning",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chiến thắng; cuốn hút"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "win + someone + over (to + idea)",
+      "example": "I won my manager over to the idea of pair programming.",
+      "exampleVi": "Tôi đã thuyết phục được quản lý chấp nhận ý tưởng pair programming."
+    },
+    {
+      "pattern": "win over + noun phrase",
+      "example": "The demo won over the sceptical board members.",
+      "exampleVi": "Buổi demo đã thuyết phục được các thành viên hội đồng đang hoài nghi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I won over him.",
+      "correct": "I won him over.",
+      "explanationVi": "Với đại từ, tân ngữ phải đứng giữa win và over."
+    },
+    {
+      "incorrect": "We won him over by an excellent demo.",
+      "correct": "We won him over with an excellent demo.",
+      "explanationVi": "Phương tiện thuyết phục đi với giới từ with, không dùng by trước danh từ này."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "win over vs win",
+      "explanationVi": "Win là thắng một cuộc thi hoặc giành thứ gì; win over là thuyết phục người khác thay đổi thái độ.",
+      "example": "She won the award and won her critics over."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được trong họp, email và văn nói; tích cực và thường mang ý lịch thiệp.",
+  "ukUsNote": "Giống nhau; Anh thường viết sceptic/sceptical, Mỹ viết skeptic/skeptical.",
+  "mnemonic": "Win (giành) + over (sang phía mình): kéo ai đó từ phía bên kia sang phía bạn.",
+  "usageNotes": [
+    "Thường đi sau một bước tạo niềm tin: chứng minh bằng data, demo hoặc kết quả nhỏ.",
+    "Dùng \"win over\" cho người cụ thể hoặc nhóm: win the board over."
+  ],
+  "relatedWords": [
+    "buy-in",
+    "persuade",
+    "sceptic",
+    "stakeholder"
+  ],
+  "tags": [
+    "persuasion",
+    "stakeholders"
+  ]
+}

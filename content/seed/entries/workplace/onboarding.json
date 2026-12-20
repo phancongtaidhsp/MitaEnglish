@@ -1,0 +1,238 @@
+{
+  "headword": "onboarding",
+  "lemma": "onboarding",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Leadership and mentoring",
+  "subtopic": "Welcoming new people",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈɒn.bɔː.dɪŋ/",
+    "us": "/ˈɑːn.bɔːr.dɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "for",
+          "of"
+        ],
+        "notesVi": "Danh từ không đếm được: the onboarding, smooth onboarding. Có thể làm danh từ ghép: onboarding process / onboarding guide. Động từ gốc là onboard (to onboard a new hire)."
+      },
+      "meaningVi": "Quá trình hội nhập nhân viên mới: giúp người mới làm quen với công ty, đồng nghiệp, công cụ và công việc trong những tuần đầu.",
+      "definitionEn": "The process of helping a new employee or customer settle in and learn what they need to start working or using a service.",
+      "senseNoteVi": "Trong công ty, onboarding thường kéo dài vài tuần đến vài tháng (tài khoản, tài liệu, buddy, mục tiêu 30-60-90 ngày). Cũng dùng cho khách hàng mới của sản phẩm (customer onboarding, user onboarding).",
+      "synonyms": [
+        {
+          "word": "induction",
+          "meaningVi": "buổi định hướng nhân viên mới",
+          "partOfSpeech": "NOUN",
+          "note": "Mainly British; often a short formal programme in the first days, while onboarding is the whole longer process.",
+          "example": "The induction on Monday covered security rules and the office tour."
+        },
+        {
+          "word": "orientation",
+          "meaningVi": "buổi định hướng",
+          "partOfSpeech": "NOUN",
+          "note": "Common in American English; usually a one-off session, not the weeks of support that onboarding includes.",
+          "example": "New hires attend a half-day orientation before they meet their teams."
+        },
+        {
+          "word": "ramp-up",
+          "meaningVi": "giai đoạn làm quen để đạt năng suất",
+          "partOfSpeech": "NOUN",
+          "note": "Focuses on how quickly a new person reaches full productivity, rather than the activities used.",
+          "example": "The ramp-up for backend engineers is usually about two months."
+        },
+        {
+          "word": "integration",
+          "meaningVi": "sự hoà nhập",
+          "partOfSpeech": "NOUN",
+          "note": "More general and abstract; it can also mean joining systems together, so it is less specific.",
+          "example": "Good integration of new staff reduces turnover in the first year."
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "onboarding process",
+          "meaningVi": "quy trình onboarding",
+          "example": "Our onboarding process includes a setup guide and a first small ticket.",
+          "exampleVi": "Quy trình onboarding của chúng tôi gồm hướng dẫn cài đặt và một ticket nhỏ đầu tiên.",
+          "highlights": [
+            "onboarding process"
+          ]
+        },
+        {
+          "phrase": "onboarding checklist",
+          "meaningVi": "danh sách việc cần làm khi onboard",
+          "example": "The onboarding checklist reminds managers to request laptop and access on day one.",
+          "exampleVi": "Danh sách onboarding nhắc quản lý yêu cầu laptop và quyền truy cập ngay từ ngày đầu.",
+          "highlights": [
+            "onboarding checklist"
+          ]
+        },
+        {
+          "phrase": "onboarding buddy",
+          "meaningVi": "người đồng hành onboarding",
+          "example": "My onboarding buddy answered all my small questions during the first week.",
+          "exampleVi": "Người đồng hành onboarding của tôi đã trả lời mọi câu hỏi nhỏ trong tuần đầu tiên.",
+          "highlights": [
+            "onboarding buddy"
+          ]
+        },
+        {
+          "phrase": "smooth onboarding",
+          "meaningVi": "onboarding suôn sẻ",
+          "example": "A smooth onboarding makes new people productive much sooner.",
+          "exampleVi": "Một quá trình onboarding suôn sẻ giúp người mới làm việc hiệu quả nhanh hơn nhiều.",
+          "highlights": [
+            "smooth onboarding"
+          ]
+        },
+        {
+          "phrase": "customer onboarding",
+          "meaningVi": "onboarding khách hàng",
+          "example": "Customer onboarding takes only ten minutes if the guide is clear.",
+          "exampleVi": "Onboarding khách hàng chỉ mất mười phút nếu hướng dẫn rõ ràng.",
+          "highlights": [
+            "Customer onboarding"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team meeting",
+          "en": "Can someone update the README before the new joiners arrive? The onboarding is painful when the setup steps are out of date.",
+          "vi": "Ai đó cập nhật README trước khi người mới đến được không? Onboarding rất vất vả khi các bước cài đặt đã lỗi thời.",
+          "highlights": [
+            "onboarding"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "One-on-one with a manager",
+          "en": "During onboarding I mostly shadowed senior engineers and fixed small bugs, which helped me understand the codebase.",
+          "vi": "Trong thời gian onboarding tôi chủ yếu đi theo các kỹ sư senior và sửa vài bug nhỏ, điều đó giúp tôi hiểu codebase.",
+          "highlights": [
+            "onboarding"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to HR",
+          "en": "Could you share the onboarding schedule for next Monday's hire so I can book the first meetings?",
+          "vi": "Chị gửi giúp lịch onboarding của người mới vào thứ Hai tuần sau để em đặt các cuộc họp đầu tiên được không?",
+          "highlights": [
+            "onboarding"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "In my first month the onboarding was really helpful, because my buddy took me for lunch and introduced me to everyone.",
+          "vi": "Trong tháng đầu tiên, onboarding rất hữu ích, vì người đồng hành rủ tôi đi ăn trưa và giới thiệu tôi với mọi người.",
+          "highlights": [
+            "onboarding"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Employment and training",
+          "en": "Structured onboarding can reduce the stress of changing jobs and help organisations retain new staff.",
+          "vi": "Quá trình onboarding có cấu trúc có thể giảm áp lực khi đổi việc và giúp tổ chức giữ chân nhân viên mới.",
+          "highlights": [
+            "onboarding"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Using an app",
+          "en": "The app's onboarding was so short that I started using it within a minute.",
+          "vi": "Phần hướng dẫn làm quen của ứng dụng ngắn đến mức tôi bắt đầu dùng ngay trong một phút.",
+          "highlights": [
+            "onboarding"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "offboarding",
+          "meaningVi": "quy trình khi nhân viên rời công ty",
+          "note": "The process of handling someone's departure, such as returning equipment and removing access."
+        }
+      ],
+      "synonymException": null,
+      "collocationException": null
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "onboard",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đưa người mới vào làm quen"
+    },
+    {
+      "word": "onboarding",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "quá trình hội nhập"
+    },
+    {
+      "word": "onboarded",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã được onboard"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "onboarding + for/of + new hires",
+      "example": "The onboarding for interns is two weeks long.",
+      "exampleVi": "Quá trình onboarding cho thực tập sinh kéo dài hai tuần."
+    },
+    {
+      "pattern": "be onboarded + onto + system/team",
+      "example": "She was onboarded onto the payments team last week.",
+      "exampleVi": "Cô ấy vừa được đưa vào nhóm thanh toán tuần trước."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have three onboardings this year.",
+      "correct": "We have onboarded three new engineers this year.",
+      "explanationVi": "Onboarding thường là danh từ không đếm được; để đếm người, dùng động từ onboard hoặc nói three new hires."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "on board",
+      "explanationVi": "On board (hai từ) nghĩa là đang ở trên tàu/máy bay, hoặc đồng ý tham gia kế hoạch (I'm on board with that). Onboarding là quá trình đón người mới.",
+      "example": "Are you on board with the new release plan?"
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ vựng chuẩn của HR và công ty công nghệ; nghe tự nhiên trong họp, email và phỏng vấn. Trong văn phong rất trang trọng của Anh có thể gặp induction.",
+  "ukUsNote": "Người Anh hay nói induction, người Mỹ hay nói orientation; onboarding phổ biến ở cả hai nhất là trong công ty công nghệ. Phát âm UK /ˈɒn/, US /ˈɑːn/ (đôi khi /ˈɔːn/).",
+  "mnemonic": "On board = lên tàu: ngày đầu bạn bước lên con tàu mới và cần có người chỉ chỗ ngồi, phòng máy và đường đi.",
+  "usageNotes": [
+    "Dạng động từ: We onboard new hires every month; the new hire was onboarded in a week.",
+    "Mô tả sản phẩm: user onboarding là các bước hướng dẫn người dùng mới lần đầu mở ứng dụng."
+  ],
+  "relatedWords": [
+    "induction",
+    "new hire",
+    "buddy",
+    "probation",
+    "ramp-up",
+    "30-60-90 plan"
+  ],
+  "tags": [
+    "hr",
+    "new-hire"
+  ]
+}

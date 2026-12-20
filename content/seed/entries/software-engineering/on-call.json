@@ -1,0 +1,232 @@
+{
+  "headword": "on-call",
+  "lemma": "on-call",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌɒn ˈkɔːl/",
+    "us": "/ˌɑːn ˈkɑːl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": ["for"],
+        "notesVi": "Tính từ không so sánh. Đứng trước danh từ viết có gạch nối: an on-call engineer, the on-call rota. Sau động từ be, viết rời: I'm on call this week. Mẫu: be on call for + đội/dịch vụ. Cũng dùng như danh từ trong văn nói: \"Who's the on-call today?\"."
+      },
+      "meaningVi": "Trực (sẵn sàng khi cần): đang trong ca trực, không nhất thiết đang làm việc nhưng phải sẵn sàng nhận cảnh báo hoặc cuộc gọi và xử lý sự cố ngay, kể cả ngoài giờ.",
+      "definitionEn": "Ready to deal with a problem or an emergency at any time during a period of duty, even when you are not at work or are not doing anything at the moment.",
+      "senseNoteVi": "Rất phổ biến ở đội vận hành và phát triển có hệ thống production. Người trực nhận alert qua điện thoại hoặc công cụ như PagerDuty. Cũng dùng với bác sĩ, kỹ thuật viên, dịch vụ khẩn cấp: an on-call doctor. Có thể đi kèm nhiều ca xoay vòng (rotation) và phụ cấp.",
+      "synonyms": [
+        {
+          "word": "on standby",
+          "meaningVi": "ở trạng thái chờ sẵn sàng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Very close, but wider: it applies to equipment and plans as well as people (a standby server). On-call is mostly about a person who may be called.",
+          "example": "A second engineer is on standby in case the first cannot reach the office."
+        },
+        {
+          "word": "on duty",
+          "meaningVi": "đang trong ca làm việc",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Means you are officially working now, usually at your post. On-call means you are ready to work if needed, and may be at home.",
+          "example": "The nurse who was on duty called the doctor immediately."
+        },
+        {
+          "word": "available",
+          "meaningVi": "có mặt, sẵn sàng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "General and weaker: nothing says that you are responsible for answering a problem. On-call is a formal duty with a schedule.",
+          "example": "I'm available after four if you need to discuss the release."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "on-call engineer",
+          "meaningVi": "kỹ sư trực",
+          "example": "The on-call engineer restarted the worker and wrote down what she saw.",
+          "exampleVi": "Kỹ sư trực đã khởi động lại worker và ghi lại những gì cô ấy thấy.",
+          "highlights": ["on-call engineer"]
+        },
+        {
+          "phrase": "on-call rotation",
+          "meaningVi": "lịch trực luân phiên",
+          "example": "New joiners usually enter the on-call rotation after three months.",
+          "exampleVi": "Người mới vào thường tham gia lịch trực luân phiên sau ba tháng.",
+          "highlights": ["on-call rotation"]
+        },
+        {
+          "phrase": "be on call",
+          "meaningVi": "đang trực",
+          "example": "I'm on call this weekend, so I can't go hiking far from the city.",
+          "exampleVi": "Cuối tuần này tôi đang trực, nên không thể đi leo núi xa thành phố.",
+          "highlights": ["on call"]
+        },
+        {
+          "phrase": "on-call schedule",
+          "meaningVi": "lịch trực",
+          "example": "Please update the on-call schedule if you swap shifts with someone.",
+          "exampleVi": "Hãy cập nhật lịch trực nếu bạn đổi ca với ai đó.",
+          "highlights": ["on-call schedule"]
+        },
+        {
+          "phrase": "on-call shift",
+          "meaningVi": "ca trực",
+          "example": "My on-call shift starts on Monday at nine and ends the next Monday.",
+          "exampleVi": "Ca trực của tôi bắt đầu lúc chín giờ thứ Hai và kết thúc vào thứ Hai tuần sau.",
+          "highlights": ["on-call shift"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Handover between shifts",
+          "en": "I'm handing over on-call to Linh at nine; there's one open alert about disk space, but it isn't urgent.",
+          "vi": "Chín giờ tôi sẽ bàn giao ca trực cho Linh; có một cảnh báo về dung lượng ổ đĩa đang mở, nhưng chưa khẩn cấp.",
+          "highlights": ["on-call"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Escalating a problem",
+          "en": "If the page keeps firing, escalate to the on-call manager rather than waiting until morning.",
+          "vi": "Nếu cảnh báo cứ tiếp tục kêu, hãy leo thang lên quản lý trực thay vì chờ đến sáng.",
+          "highlights": ["on-call"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team meeting about workload",
+          "en": "Being on call every fourth week is too much for a team of four, so we're asking to hire two more engineers.",
+          "vi": "Trực mỗi tuần thứ tư là quá nhiều với đội bốn người, nên chúng ta đang xin tuyển thêm hai kỹ sư.",
+          "highlights": ["on call"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "My job sometimes includes being on call at night, so I keep my phone loud and my laptop close to the bed.",
+          "vi": "Công việc của tôi đôi khi gồm việc trực đêm, nên tôi để chuông điện thoại to và laptop gần giường.",
+          "highlights": ["on call"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – work-life balance",
+          "en": "Employers who expect staff to stay on call outside working hours should pay for that availability, because it limits what employees can do in their own time.",
+          "vi": "Những nhà tuyển dụng yêu cầu nhân viên trực ngoài giờ làm việc nên trả tiền cho sự sẵn sàng đó, vì nó hạn chế những gì nhân viên có thể làm trong thời gian riêng.",
+          "highlights": ["on call"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Healthcare",
+          "en": "My cousin is a doctor and she's on call tonight, so she left the restaurant before dessert.",
+          "vi": "Em họ tôi là bác sĩ và tối nay chị ấy đang trực, nên chị đã rời nhà hàng trước món tráng miệng.",
+          "highlights": ["on call"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "off duty",
+          "meaningVi": "hết ca, nghỉ",
+          "note": "Not working and not expected to respond; a common opposite of on duty."
+        },
+        {
+          "word": "off the clock",
+          "meaningVi": "ngoài giờ làm việc",
+          "note": "Informal: outside paid work time."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "on-call",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đang trực"
+    },
+    {
+      "word": "on-call",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người đang trực (thân mật)"
+    },
+    {
+      "word": "call out",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "gọi người trực đến xử lý"
+    },
+    {
+      "word": "page",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gọi người trực qua hệ thống cảnh báo"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be on call (for + team/service)",
+      "example": "She is on call for the payments team this week.",
+      "exampleVi": "Tuần này cô ấy trực cho đội thanh toán."
+    },
+    {
+      "pattern": "on-call + noun",
+      "example": "The on-call phone rang at three in the morning.",
+      "exampleVi": "Điện thoại trực reo lúc ba giờ sáng."
+    },
+    {
+      "pattern": "go on call / come off call",
+      "example": "I go on call at nine and come off call on Friday evening.",
+      "exampleVi": "Tôi bắt đầu trực lúc chín giờ và hết trực vào tối thứ Sáu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I am oncall this week.",
+      "correct": "I am on call this week.",
+      "explanationVi": "Sau động từ be, viết rời hai từ on call; chỉ dùng on-call có gạch nối trước danh từ."
+    },
+    {
+      "incorrect": "He is on a call tonight.",
+      "correct": "He is on call tonight.",
+      "explanationVi": "On call (không có mạo từ a) là đang trực. On a call là đang trong một cuộc gọi."
+    },
+    {
+      "incorrect": "She works on-call the whole week.",
+      "correct": "She is on call the whole week.",
+      "explanationVi": "On-call không đóng vai động từ làm việc; dùng be on call hoặc \"has on-call duty\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "on duty",
+      "explanationVi": "On duty là đang làm việc chính thức tại vị trí. On call là sẵn sàng được gọi, có thể đang ở nhà hoặc đang nghỉ.",
+      "example": "The receptionist is on duty until six; the technician is on call all night."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard in workplace speech and writing in tech, healthcare, and emergency services. Informal conversation often shortens it to \"I'm on call\" or \"I'm on-call\".",
+  "ukUsNote": "British English sometimes says \"on call\" for the state and \"on-call rota\" for the schedule, while American English prefers \"on-call rotation\" or \"schedule\". Pronunciation differs in the first vowel: UK /ɒ/, US /ɑː/.",
+  "mnemonic": "On (đang) + call (cuộc gọi): đang ở trạng thái chờ cuộc gọi. Điện thoại có thể reo bất cứ lúc nào, kể cả lúc bạn đang ngủ.",
+  "usageNotes": [
+    "Người trực thường nhận cảnh báo tự động (page) và có thời hạn phản hồi, ví dụ trong 15 phút.",
+    "Nhắc việc trong lịch: \"Who's on call this week?\" là câu hỏi rất tự nhiên trong đội vận hành.",
+    "Nhiều công ty có trực chính (primary) và trực dự phòng (secondary)."
+  ],
+  "relatedWords": [
+    "incident",
+    "alert",
+    "escalate",
+    "rota",
+    "runbook",
+    "pager"
+  ],
+  "tags": [
+    "incident",
+    "operations",
+    "work-life"
+  ]
+}

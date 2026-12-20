@@ -1,0 +1,210 @@
+{
+  "headword": "order of magnitude",
+  "lemma": "order of magnitude",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Estimation",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌɔː.də əv ˈmæɡ.nɪ.tjuːd/",
+    "us": "/ˌɔːr.dɚ əv ˈmæɡ.nə.tuːd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "orders of magnitude",
+        "prepositions": ["of", "by", "within"],
+        "notesVi": "Danh từ ghép đếm được: an order of magnitude, several orders of magnitude (số nhiều: orders, không phải magnitudes). Mẫu: an order of magnitude + so sánh hơn (faster, larger); by an order of magnitude; within an order of magnitude of + số; orders of magnitude + so sánh hơn (nhanh hơn nhiều bậc)."
+      },
+      "meaningVi": "Bậc độ lớn, cấp số mười: một đại lượng gấp khoảng 10 lần đại lượng kia thì hơn một bậc; hơn hai bậc là khoảng 100 lần. Dùng khi chỉ cần ước lượng thô quy mô, không cần con số chính xác.",
+      "definitionEn": "A way of comparing sizes using powers of ten: something that is one step bigger is about ten times as large, and two steps bigger is about a hundred times as large.",
+      "senseNoteVi": "Phổ biến trong ước lượng (back-of-the-envelope) và so sánh hiệu năng: \"This is an order of magnitude faster\" nghĩa là nhanh khoảng 10 lần. Dạng \"orders of magnitude\" (không có số cụ thể) thường chỉ \"nhiều lần, rất nhiều\" và dùng khá thoải mái trong văn nói. Trong khoa học, chữ này dùng chính xác hơn.",
+      "synonyms": [
+        {
+          "word": "tenfold",
+          "meaningVi": "gấp mười lần",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Exactly ten times, used as an adjective or adverb (a tenfold increase). An order of magnitude is rougher and can be extended to hundreds or thousands.",
+          "example": "The company reported a tenfold increase in traffic after the launch."
+        },
+        {
+          "word": "factor of ten",
+          "meaningVi": "hệ số mười",
+          "partOfSpeech": "NOUN",
+          "note": "Precise and mathematical: exactly ten times. Order of magnitude is the more natural phrase in everyday technical talk.",
+          "example": "The new index reduces query time by a factor of ten."
+        }
+      ],
+      "synonymException": "No other expression is an exact match: order of magnitude is the standard phrase for ranking sizes in powers of ten. \"Tenfold\" and \"factor of ten\" cover only the exact ten-times case, and words like \"a lot\" or \"significantly\" do not say how big the difference is.",
+      "collocations": [
+        {
+          "phrase": "an order of magnitude faster",
+          "meaningVi": "nhanh hơn khoảng 10 lần",
+          "example": "The rewritten parser is an order of magnitude faster than the old one.",
+          "exampleVi": "Bộ phân tích viết lại nhanh hơn bản cũ khoảng mười lần.",
+          "highlights": ["an order of magnitude faster"]
+        },
+        {
+          "phrase": "by an order of magnitude",
+          "meaningVi": "hơn kém một bậc (khoảng 10 lần)",
+          "example": "Our storage costs grew by an order of magnitude after we started keeping raw logs.",
+          "exampleVi": "Chi phí lưu trữ của chúng tôi tăng khoảng mười lần sau khi bắt đầu giữ log thô.",
+          "highlights": ["by an order of magnitude"]
+        },
+        {
+          "phrase": "orders of magnitude larger",
+          "meaningVi": "lớn hơn nhiều bậc",
+          "example": "The real dataset is orders of magnitude larger than the one we used in testing.",
+          "exampleVi": "Tập dữ liệu thật lớn hơn nhiều bậc so với tập chúng tôi dùng khi kiểm thử.",
+          "highlights": ["orders of magnitude larger"]
+        },
+        {
+          "phrase": "within an order of magnitude",
+          "meaningVi": "trong phạm vi sai khác chừng 10 lần",
+          "example": "At this stage I only need the number to be right within an order of magnitude.",
+          "exampleVi": "Ở giai đoạn này tôi chỉ cần con số đúng trong phạm vi sai khác chừng mười lần.",
+          "highlights": ["within an order of magnitude"]
+        },
+        {
+          "phrase": "differ by an order of magnitude",
+          "meaningVi": "chênh nhau một bậc",
+          "example": "The two vendors' prices differ by an order of magnitude, so one of them must have misunderstood the scope.",
+          "exampleVi": "Giá của hai nhà cung cấp chênh nhau một bậc, nên chắc một bên đã hiểu sai phạm vi.",
+          "highlights": ["differ by an order of magnitude"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Capacity planning",
+          "en": "We don't need an exact number yet; just tell me whether we expect thousands or millions of requests, an order of magnitude is enough.",
+          "vi": "Chúng ta chưa cần con số chính xác; chỉ cần nói với tôi là kỳ vọng hàng nghìn hay hàng triệu request, biết bậc độ lớn là đủ.",
+          "highlights": ["an order of magnitude"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review of a change",
+          "en": "Moving the lookup into memory cut latency by an order of magnitude, from about 200 milliseconds to 20.",
+          "vi": "Đưa phần tra cứu vào bộ nhớ đã giảm độ trễ khoảng mười lần, từ chừng 200 mili giây xuống 20.",
+          "highlights": ["by an order of magnitude"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Cost discussion with finance",
+          "en": "The cloud bill is an order of magnitude higher than our estimate, so something in the pipeline must be running in a loop.",
+          "vi": "Hóa đơn đám mây cao hơn ước tính của chúng ta khoảng mười lần, nên chắc có thứ gì trong pipeline đang chạy lặp vô tận.",
+          "highlights": ["an order of magnitude higher"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and change",
+          "en": "Phones today are orders of magnitude more powerful than computers from thirty years ago, which is hard to imagine.",
+          "vi": "Điện thoại ngày nay mạnh hơn máy tính của ba mươi năm trước nhiều bậc, thật khó tưởng tượng.",
+          "highlights": ["orders of magnitude more powerful"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health – medical research",
+          "en": "The cost of sequencing a human genome has fallen by several orders of magnitude, which has transformed what is possible in medicine.",
+          "vi": "Chi phí giải trình tự bộ gen người đã giảm nhiều bậc, điều đã thay đổi những gì có thể làm được trong y học.",
+          "highlights": ["orders of magnitude"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Comparing prices",
+          "en": "The two flats look similar online, but the rent in the city centre is nearly an order of magnitude higher than in my neighbourhood.",
+          "vi": "Hai căn hộ trông giống nhau trên mạng, nhưng giá thuê ở trung tâm gần gấp mười lần so với khu tôi ở.",
+          "highlights": ["an order of magnitude higher"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "magnitude",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "độ lớn, quy mô"
+    },
+    {
+      "word": "order",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thứ bậc, cấp"
+    },
+    {
+      "word": "tenfold",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "gấp mười lần"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "an order of magnitude + comparative adjective + than + noun",
+      "example": "This dataset is an order of magnitude bigger than the last one.",
+      "exampleVi": "Tập dữ liệu này lớn hơn tập trước khoảng mười lần."
+    },
+    {
+      "pattern": "(several) orders of magnitude + comparative",
+      "example": "Reading from memory is orders of magnitude faster than reading from disk.",
+      "exampleVi": "Đọc từ bộ nhớ nhanh hơn đọc từ đĩa nhiều bậc."
+    },
+    {
+      "pattern": "within an order of magnitude of + number",
+      "example": "Our guess was within an order of magnitude of the real figure.",
+      "exampleVi": "Dự đoán của chúng tôi nằm trong phạm vi sai khác chừng mười lần so với số thực."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "It is two orders of magnitudes faster.",
+      "correct": "It is two orders of magnitude faster.",
+      "explanationVi": "Chỉ order được chia số nhiều; magnitude giữ nguyên: orders of magnitude."
+    },
+    {
+      "incorrect": "An order of magnitude means two times.",
+      "correct": "An order of magnitude means about ten times.",
+      "explanationVi": "Một bậc độ lớn là khoảng 10 lần, không phải 2 lần. Hai lần chỉ là \"twice as much\"."
+    },
+    {
+      "incorrect": "It is faster order of magnitude.",
+      "correct": "It is an order of magnitude faster.",
+      "explanationVi": "Cần mạo từ an trước order of magnitude, và nó đứng trước tính từ so sánh hơn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "magnitude",
+      "explanationVi": "Magnitude đơn lẻ nghĩa là độ lớn (ví dụ cường độ động đất). Order of magnitude là cách so sánh độ lớn theo lũy thừa của mười.",
+      "example": "The earthquake had a magnitude of 6, but the damage was of a different order of magnitude from last year's."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Technical but widely understood among engineers, scientists and economists. In casual speech \"orders of magnitude\" is often used loosely to mean \"vastly\".",
+  "ukUsNote": "Same in both varieties. Pronunciation differs slightly in the last syllable, with /tjuːd/ common in the UK and /tuːd/ in the US.",
+  "mnemonic": "Order = bậc, magnitude = độ lớn. Mỗi bậc là thêm một số 0 phía sau: 10, 100, 1000. Nhớ \"mỗi bậc = thêm một số 0\".",
+  "usageNotes": [
+    "Dùng nhiều trong ước lượng nhanh: \"What's the order of magnitude here, tens or thousands?\"",
+    "Nếu muốn nói \"khoảng 10 lần\" thì nói an order of magnitude; \"khoảng 100 lần\" là two orders of magnitude.",
+    "Trong văn nói đời thường, nên tránh nghĩa lỏng lẻo nếu người nghe cần con số chính xác."
+  ],
+  "relatedWords": [
+    "ballpark figure",
+    "rough estimate",
+    "tenfold",
+    "back-of-the-envelope",
+    "scale",
+    "exponential"
+  ],
+  "tags": [
+    "estimation",
+    "performance",
+    "numbers"
+  ]
+}

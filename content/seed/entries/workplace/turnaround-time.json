@@ -1,0 +1,228 @@
+{
+  "headword": "turnaround time",
+  "lemma": "turnaround time",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Scope and deadlines",
+  "subtopic": "Speed of delivery",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈtɜː.nə.raʊnd ˌtaɪm/",
+    "us": "/ˈtɝː.nə.raʊnd ˌtaɪm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "BOTH",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "of"
+        ],
+        "notesVi": "Thường dùng dạng số ít, có mạo từ: a fast/short/quick turnaround time. Hay đi với for + loại yêu cầu (turnaround time for support tickets) hoặc of + khoảng thời gian (a turnaround time of 24 hours). Cũng có thể nói gọn là turnaround."
+      },
+      "meaningVi": "Thời gian xử lý: khoảng thời gian từ lúc nhận một yêu cầu hay công việc đến lúc hoàn thành và trả kết quả.",
+      "definitionEn": "The amount of time between receiving a request or task and finishing it and giving the result back.",
+      "senseNoteVi": "Đo tốc độ phản hồi của một quy trình hoặc một nhóm: review code, hỗ trợ khách hàng, kiểm thử, in ấn. Khác lead time (cả vòng đời từ ý tưởng đến giao) ở chỗ chỉ tính từ lúc nhận việc.",
+      "synonyms": [
+        {
+          "word": "response time",
+          "meaningVi": "thời gian phản hồi",
+          "partOfSpeech": "NOUN",
+          "note": "Only the time until the first answer; turnaround time includes the time to finish the work.",
+          "example": "Our response time is under an hour, but the turnaround time for a full fix is two days."
+        },
+        {
+          "word": "lead time",
+          "meaningVi": "thời gian từ yêu cầu đến giao",
+          "partOfSpeech": "NOUN",
+          "note": "Covers the whole period from the idea or order to delivery, often including waiting in a queue.",
+          "example": "The lead time for new servers is three weeks because of the approval process."
+        },
+        {
+          "word": "processing time",
+          "meaningVi": "thời gian xử lý",
+          "partOfSpeech": "NOUN",
+          "note": "Focuses on the time spent handling the item, such as a payment or a document, not on how fast you replied.",
+          "example": "The processing time for a refund is up to five working days."
+        },
+        {
+          "word": "delivery time",
+          "meaningVi": "thời gian giao hàng",
+          "partOfSpeech": "NOUN",
+          "note": "Used for goods or finished work arriving at the customer; turnaround time can describe internal tasks too.",
+          "example": "The estimated delivery time for the report is Friday morning."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a quick turnaround time",
+          "meaningVi": "thời gian xử lý nhanh",
+          "example": "Clients like us because we offer a quick turnaround time on bug fixes.",
+          "exampleVi": "Khách hàng thích chúng tôi vì chúng tôi sửa lỗi với thời gian xử lý nhanh.",
+          "highlights": [
+            "quick turnaround time"
+          ]
+        },
+        {
+          "phrase": "a short turnaround time",
+          "meaningVi": "thời gian xử lý ngắn",
+          "example": "The team had a short turnaround time, so we skipped the optional features.",
+          "exampleVi": "Nhóm có thời gian xử lý ngắn nên chúng tôi bỏ qua các tính năng không bắt buộc.",
+          "highlights": [
+            "short turnaround time"
+          ]
+        },
+        {
+          "phrase": "reduce the turnaround time",
+          "meaningVi": "rút ngắn thời gian xử lý",
+          "example": "Automating the checks helped us reduce the turnaround time for pull requests.",
+          "exampleVi": "Tự động hóa các bước kiểm tra giúp chúng tôi rút ngắn thời gian xử lý pull request.",
+          "highlights": [
+            "reduce the turnaround time"
+          ]
+        },
+        {
+          "phrase": "the average turnaround time",
+          "meaningVi": "thời gian xử lý trung bình",
+          "example": "The average turnaround time for support tickets dropped from two days to six hours.",
+          "exampleVi": "Thời gian xử lý trung bình của ticket hỗ trợ giảm từ hai ngày xuống sáu giờ.",
+          "highlights": [
+            "average turnaround time"
+          ]
+        },
+        {
+          "phrase": "a turnaround time of 24 hours",
+          "meaningVi": "thời gian xử lý 24 giờ",
+          "example": "We promise a turnaround time of 24 hours for security patches.",
+          "exampleVi": "Chúng tôi cam kết thời gian xử lý 24 giờ đối với các bản vá bảo mật.",
+          "highlights": [
+            "turnaround time of 24 hours"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review process",
+          "en": "Our turnaround time for code reviews is about four hours, and we want to bring it down to two.",
+          "vi": "Thời gian xử lý code review của chúng tôi khoảng bốn giờ và chúng tôi muốn giảm xuống hai giờ.",
+          "highlights": [
+            "turnaround time"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Replying to a client",
+          "en": "Thanks for the request. The turnaround time for a change like this is usually three working days, including testing.",
+          "vi": "Cảm ơn anh/chị đã gửi yêu cầu. Thời gian xử lý cho thay đổi kiểu này thường là ba ngày làm việc, đã bao gồm kiểm thử.",
+          "highlights": [
+            "turnaround time"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Planning with the translation vendor",
+          "en": "Because the vendor has a slow turnaround, we need to send the new strings a full week before the release.",
+          "vi": "Vì bên cung cấp xử lý chậm nên chúng ta cần gửi các chuỗi văn bản mới trước ngày phát hành cả một tuần.",
+          "highlights": [
+            "slow turnaround"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Online shopping",
+          "en": "I usually choose shops with a fast turnaround time, because I hate waiting more than two days for my orders.",
+          "vi": "Tôi thường chọn những cửa hàng xử lý đơn nhanh vì tôi ghét phải đợi quá hai ngày cho đơn hàng của mình.",
+          "highlights": [
+            "turnaround time"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Public services",
+          "en": "Governments could improve public satisfaction by digitising paperwork, which would shorten the turnaround time for permits and licences.",
+          "vi": "Chính phủ có thể tăng mức độ hài lòng của người dân bằng cách số hóa giấy tờ, từ đó rút ngắn thời gian xử lý giấy phép.",
+          "highlights": [
+            "turnaround time"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "turn around",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "quay đầu; xoay chuyển tình hình"
+    },
+    {
+      "word": "turnaround",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thời gian xử lý; sự xoay chuyển"
+    },
+    {
+      "word": "turnaround time",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thời gian xử lý"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a + adjective + turnaround time for + noun",
+      "example": "We offer a fast turnaround time for urgent patches.",
+      "exampleVi": "Chúng tôi xử lý nhanh các bản vá khẩn cấp."
+    },
+    {
+      "pattern": "turnaround time of + period",
+      "example": "The turnaround time of the audit is five days.",
+      "exampleVi": "Thời gian xử lý cuộc kiểm toán là năm ngày."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The turnaround time is fastly.",
+      "correct": "The turnaround time is fast.",
+      "explanationVi": "Fast vừa là tính từ vừa là trạng từ; fastly không phải từ chuẩn. Quick/short/fast đều đúng."
+    },
+    {
+      "incorrect": "The turnaround time of this task is 2 hours long.",
+      "correct": "The turnaround time of this task is two hours.",
+      "explanationVi": "Không cần long sau số giờ; hoặc nói \"takes two hours\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "turnaround vs turnround",
+      "explanationVi": "Turnaround là cách viết phổ biến (cả Anh và Mỹ); turnround là biến thể ít gặp trong tiếng Anh Anh.",
+      "example": "We improved the ticket turnaround."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng nhiều trong kinh doanh, dịch vụ và vận hành; thường có số liệu đi kèm.",
+  "ukUsNote": "Cả hai dùng turnaround; một số văn bản Anh viết turnround hoặc turn-round time.",
+  "mnemonic": "Việc \"quay vòng\" (turn around) xong thì gửi về cho người nhờ: thời gian quay vòng chính là turnaround time.",
+  "usageNotes": [
+    "Hay xuất hiện trong SLA (service-level agreement) và hợp đồng dịch vụ.",
+    "Có thể nói rút gọn: a quick turnaround (không có time)."
+  ],
+  "relatedWords": [
+    "SLA",
+    "response time",
+    "lead time",
+    "cycle time"
+  ],
+  "tags": [
+    "SLA",
+    "delivery"
+  ]
+}

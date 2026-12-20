@@ -1,0 +1,247 @@
+{
+  "headword": "degradation",
+  "lemma": "degradation",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌdeɡ.rəˈdeɪ.ʃən/",
+    "us": "/ˌdeɡ.rəˈdeɪ.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "",
+        "prepositions": [
+          "in",
+          "of"
+        ],
+        "notesVi": "Danh từ không đếm được: performance degradation, gradual degradation. Mẫu: degradation in/of + chất lượng, hiệu năng. Động từ: degrade (degrades, degraded, degrading)."
+      },
+      "meaningVi": "Sự suy giảm: quá trình chất lượng, hiệu năng hay trạng thái của một thứ dần trở nên tệ hơn.",
+      "definitionEn": "The process of becoming worse in quality, condition or performance, usually slowly over time or under pressure.",
+      "senseNoteVi": "Trong kỹ thuật: performance degradation (hiệu năng giảm), service degradation (dịch vụ suy giảm một phần, chưa sập hẳn). Ngoài kỹ thuật: environmental degradation (suy thoái môi trường), signal degradation (tín hiệu yếu đi). Khác \"graceful degradation\" là một kiểu thiết kế có chủ đích; ở đây chỉ là sự xấu đi nói chung.",
+      "synonyms": [
+        {
+          "word": "deterioration",
+          "meaningVi": "sự xấu đi",
+          "partOfSpeech": "NOUN",
+          "note": "Very close and a bit more general: getting worse in condition, including health or buildings. Used less often for software performance.",
+          "example": "The deterioration of the road made driving slow and dangerous."
+        },
+        {
+          "word": "decline",
+          "meaningVi": "sự giảm sút",
+          "partOfSpeech": "NOUN",
+          "note": "A fall in quantity or quality over time; often neutral and about numbers (sales, interest). Degradation stresses loss of quality or function.",
+          "example": "There has been a steady decline in the number of active users."
+        },
+        {
+          "word": "worsening",
+          "meaningVi": "sự tồi tệ hơn",
+          "partOfSpeech": "NOUN",
+          "note": "Plain, neutral word for something getting worse. Less technical and less formal than degradation.",
+          "example": "Doctors warned about a worsening of the patient's condition."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "performance degradation",
+          "meaningVi": "suy giảm hiệu năng",
+          "example": "We saw a clear performance degradation after the dependency upgrade.",
+          "exampleVi": "Chúng tôi thấy hiệu năng giảm rõ rệt sau khi nâng cấp dependency.",
+          "highlights": [
+            "performance degradation"
+          ]
+        },
+        {
+          "phrase": "noticeable degradation",
+          "meaningVi": "sự suy giảm rõ rệt",
+          "example": "Users reported a noticeable degradation in search speed during peak hours.",
+          "exampleVi": "Người dùng báo cáo tốc độ tìm kiếm suy giảm rõ rệt vào giờ cao điểm.",
+          "highlights": [
+            "noticeable degradation"
+          ]
+        },
+        {
+          "phrase": "service degradation",
+          "meaningVi": "dịch vụ bị suy giảm",
+          "example": "The status page announced a partial service degradation in the Asia region.",
+          "exampleVi": "Trang trạng thái thông báo một phần dịch vụ bị suy giảm ở khu vực châu Á.",
+          "highlights": [
+            "service degradation"
+          ]
+        },
+        {
+          "phrase": "environmental degradation",
+          "meaningVi": "suy thoái môi trường",
+          "example": "Rapid industrialisation has led to severe environmental degradation in many river basins.",
+          "exampleVi": "Công nghiệp hóa nhanh đã dẫn tới suy thoái môi trường nghiêm trọng ở nhiều lưu vực sông.",
+          "highlights": [
+            "environmental degradation"
+          ]
+        },
+        {
+          "phrase": "degradation in quality",
+          "meaningVi": "sự suy giảm chất lượng",
+          "example": "The video shows a visible degradation in quality when the connection is weak.",
+          "exampleVi": "Video cho thấy chất lượng suy giảm rõ khi kết nối yếu.",
+          "highlights": [
+            "degradation in quality"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Release review",
+          "en": "Users reported a noticeable degradation in search speed after we enabled the new ranking model.",
+          "vi": "Người dùng báo cáo tốc độ tìm kiếm suy giảm rõ rệt sau khi chúng tôi bật mô hình xếp hạng mới.",
+          "highlights": [
+            "degradation"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem",
+          "en": "The incident started as a minor performance degradation and turned into a full outage when retries piled up.",
+          "vi": "Sự cố bắt đầu chỉ là một sự suy giảm hiệu năng nhỏ và trở thành sập toàn bộ khi các lần retry dồn lại.",
+          "highlights": [
+            "degradation"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Status page update",
+          "en": "We are investigating a degradation of the notification service; some messages may arrive late.",
+          "vi": "Chúng tôi đang điều tra việc dịch vụ thông báo bị suy giảm; một số tin nhắn có thể đến muộn.",
+          "highlights": [
+            "degradation"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Environment",
+          "en": "In my hometown, the degradation of the river is obvious: it was clean when I was a kid, but now it is full of plastic.",
+          "vi": "Ở quê tôi, sự xuống cấp của con sông rất rõ: hồi nhỏ nó còn sạch, nhưng giờ đầy rác nhựa.",
+          "highlights": [
+            "degradation"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment and agriculture",
+          "en": "Deforestation causes soil degradation, which reduces harvests and forces farmers to clear even more land.",
+          "vi": "Phá rừng gây thoái hóa đất, làm giảm sản lượng thu hoạch và buộc nông dân phải khai phá thêm nhiều đất hơn.",
+          "highlights": [
+            "degradation"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Old headphones",
+          "en": "The degradation in the sound of my old headphones got so bad that I finally bought a new pair.",
+          "vi": "Chất lượng âm thanh của chiếc tai nghe cũ suy giảm đến mức cuối cùng tôi phải mua một cặp mới.",
+          "highlights": [
+            "degradation"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "degradation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự suy giảm"
+    },
+    {
+      "word": "degrade",
+      "partOfSpeech": "VERB",
+      "meaningVi": "làm suy giảm, xuống cấp"
+    },
+    {
+      "word": "degraded",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị suy giảm (degraded performance)"
+    },
+    {
+      "word": "degrading",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "làm nhục, hạ thấp (nghĩa khác)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "degradation in / of + noun",
+      "example": "There is a degradation in response time under load.",
+      "exampleVi": "Có sự suy giảm thời gian phản hồi khi chịu tải."
+    },
+    {
+      "pattern": "adjective + degradation",
+      "example": "Gradual degradation is harder to notice than a crash.",
+      "exampleVi": "Sự suy giảm dần khó nhận thấy hơn một vụ crash."
+    },
+    {
+      "pattern": "degradation + due to / caused by",
+      "example": "The degradation was caused by a slow disk.",
+      "exampleVi": "Sự suy giảm này do ổ đĩa chậm gây ra."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have degradation performance.",
+      "correct": "We have performance degradation.",
+      "explanationVi": "Danh từ ghép đúng thứ tự: performance degradation (danh từ bổ nghĩa đứng trước)."
+    },
+    {
+      "incorrect": "The server has a degradation, so we downgrade it.",
+      "correct": "The service has degraded, so we are investigating.",
+      "explanationVi": "Degrade = xuống cấp, tệ đi; downgrade = hạ cấp có chủ đích (phiên bản, gói dịch vụ). Hai từ khác nhau."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "graceful degradation",
+      "explanationVi": "Graceful degradation là phương pháp thiết kế có chủ đích để hệ thống giảm bớt tính năng khi có lỗi. Degradation tự nó chỉ là hiện tượng xấu đi, thường không mong muốn.",
+      "example": "The page showed graceful degradation, but the earlier degradation in speed was an unplanned problem."
+    },
+    {
+      "word": "downgrade",
+      "explanationVi": "Downgrade = hạ xuống mức thấp hơn do chủ đích (phiên bản phần mềm, gói dịch vụ). Degradation = tự xấu đi.",
+      "example": "We had to downgrade the library to avoid the degradation."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Trang trọng và kỹ thuật; trong đời thường người ta hay nói \"getting worse\".",
+  "ukUsNote": "Cách viết giống nhau (tránh nhầm với \"degredation\"). Cả Anh và Mỹ dùng như nhau.",
+  "mnemonic": "De- (xuống) + grade (bậc): đi xuống từng bậc. Degradation = rớt bậc dần dần.",
+  "usageNotes": [
+    "Nhớ cách viết: d-e-g-r-a-d-a-t-i-o-n (không phải degredation).",
+    "Trong hóa học/sinh học: sự phân hủy (the degradation of plastic).",
+    "Trong ngữ cảnh đạo đức, \"degrading\" (làm nhục) là nghĩa khác, mang sắc thái xúc phạm."
+  ],
+  "relatedWords": [
+    "deterioration",
+    "regression",
+    "graceful degradation",
+    "outage",
+    "slowdown",
+    "decline"
+  ],
+  "tags": [
+    "performance",
+    "reliability",
+    "incident"
+  ]
+}

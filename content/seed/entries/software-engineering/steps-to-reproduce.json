@@ -1,0 +1,259 @@
+{
+  "headword": "steps to reproduce",
+  "lemma": "steps to reproduce",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌsteps tə ˌriː.prəˈdjuːs/",
+    "us": "/ˌsteps tə ˌri.prəˈduːs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Cụm danh từ số nhiều, thường viết tắt STR hoặc \"repro steps\". Cấu trúc: steps to reproduce (the bug / the issue) / the steps to reproduce it. Là mục bắt buộc trong bug report. Động từ đi kèm: add, include, provide, list, follow."
+      },
+      "meaningVi": "Các bước tái hiện (lỗi): danh sách thao tác theo thứ tự mà ai đó có thể làm theo để lỗi xảy ra lại, thường nằm trong một báo cáo lỗi.",
+      "definitionEn": "A numbered list of actions that anyone can follow to make a problem appear again, written in a bug report.",
+      "senseNoteVi": "Phần quan trọng nhất của một bug report tốt: nếu không có steps to reproduce, lập trình viên gần như không sửa được. Một bộ steps tốt gồm điều kiện ban đầu, hành động cụ thể, kết quả thực tế và kết quả mong đợi. Dân tech nói tắt là \"repro steps\" hoặc \"STR\".",
+      "synonyms": [
+        {
+          "word": "reproduction steps",
+          "meaningVi": "các bước tái hiện",
+          "partOfSpeech": "NOUN",
+          "note": "Very close in meaning and equally common; slightly more formal and often seen in bug-tracker field names.",
+          "example": "The form has a field for reproduction steps."
+        },
+        {
+          "word": "repro steps",
+          "meaningVi": "các bước repro",
+          "partOfSpeech": "NOUN",
+          "note": "Informal spoken shortcut among developers. Do not use it in formal reports to customers.",
+          "example": "Can you drop your repro steps in the ticket?"
+        },
+        {
+          "word": "recipe",
+          "meaningVi": "công thức để gây lỗi",
+          "partOfSpeech": "NOUN",
+          "note": "Informal and humorous; describes a precise sequence that always causes the bug, not the written report as a whole.",
+          "example": "Here's a recipe for crashing the app: rotate the phone twice while it uploads."
+        },
+        {
+          "word": "test case",
+          "meaningVi": "kịch bản kiểm thử",
+          "partOfSpeech": "NOUN",
+          "note": "A planned check written by testers, with expected results. Steps to reproduce describe a bug that has already been seen.",
+          "example": "QA turned the bug into an automated test case."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "provide steps to reproduce",
+          "meaningVi": "cung cấp các bước tái hiện",
+          "example": "Please provide steps to reproduce, otherwise we'll have to close the ticket.",
+          "exampleVi": "Vui lòng cung cấp các bước tái hiện, nếu không chúng tôi sẽ phải đóng ticket.",
+          "highlights": [
+            "provide steps to reproduce"
+          ]
+        },
+        {
+          "phrase": "clear steps to reproduce",
+          "meaningVi": "các bước tái hiện rõ ràng",
+          "example": "Her report had clear steps to reproduce, so the bug was fixed within an hour.",
+          "exampleVi": "Báo cáo của cô ấy có các bước tái hiện rõ ràng nên lỗi được sửa trong vòng một tiếng.",
+          "highlights": [
+            "clear steps to reproduce"
+          ]
+        },
+        {
+          "phrase": "follow the steps to reproduce",
+          "meaningVi": "làm theo các bước tái hiện",
+          "example": "I followed the steps to reproduce on a fresh install and saw the same crash.",
+          "exampleVi": "Tôi làm theo các bước tái hiện trên bản cài mới và thấy cùng một vụ crash.",
+          "highlights": [
+            "followed the steps to reproduce"
+          ]
+        },
+        {
+          "phrase": "missing steps to reproduce",
+          "meaningVi": "thiếu các bước tái hiện",
+          "example": "The issue is labelled needs-info because of the missing steps to reproduce.",
+          "exampleVi": "Issue được gắn nhãn needs-info vì thiếu các bước tái hiện.",
+          "highlights": [
+            "missing steps to reproduce"
+          ]
+        },
+        {
+          "phrase": "minimal steps to reproduce",
+          "meaningVi": "các bước tái hiện tối giản",
+          "example": "Try to reduce it to the minimal steps to reproduce before filing the bug.",
+          "exampleVi": "Hãy rút gọn xuống các bước tái hiện tối giản trước khi tạo bug.",
+          "highlights": [
+            "minimal steps to reproduce"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Bug triage meeting",
+          "en": "This ticket has no steps to reproduce, only a screenshot, so I'll ask the customer which browser and account type they used.",
+          "vi": "Ticket này không có các bước tái hiện, chỉ có ảnh chụp màn hình, nên tôi sẽ hỏi khách dùng trình duyệt và loại tài khoản nào.",
+          "highlights": [
+            "steps to reproduce"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Writing a bug report",
+          "en": "Steps to reproduce: 1. Log in as an admin. 2. Open the Reports page. 3. Select a date range longer than a year. Result: the page freezes.",
+          "vi": "Các bước tái hiện: 1. Đăng nhập bằng tài khoản admin. 2. Mở trang Báo cáo. 3. Chọn khoảng ngày dài hơn một năm. Kết quả: trang bị treo.",
+          "highlights": [
+            "Steps to reproduce"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review comment",
+          "en": "Please add the steps to reproduce to the pull request description, so the reviewer can check that your fix really works.",
+          "vi": "Hãy thêm các bước tái hiện vào mô tả pull request để người review kiểm tra được bản sửa của bạn có thực sự hiệu quả.",
+          "highlights": [
+            "steps to reproduce"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you helped a colleague",
+          "en": "I helped a colleague by writing down the exact steps to reproduce the problem, so the support team could understand it immediately.",
+          "vi": "Tôi đã giúp một đồng nghiệp bằng cách viết ra chính xác các bước tái hiện vấn đề để đội hỗ trợ hiểu ngay.",
+          "highlights": [
+            "steps to reproduce"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – software quality",
+          "en": "Reliable software depends on communication: when users supply precise steps to reproduce a fault, developers can repair it faster and with fewer misunderstandings.",
+          "vi": "Phần mềm đáng tin cậy phụ thuộc vào giao tiếp: khi người dùng cung cấp các bước tái hiện lỗi chính xác, lập trình viên có thể sửa nhanh hơn và ít hiểu lầm hơn.",
+          "highlights": [
+            "steps to reproduce"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "intermittent issue",
+          "meaningVi": "lỗi ngẫu nhiên",
+          "note": "A problem that appears only sometimes and has no reliable steps."
+        },
+        {
+          "word": "cannot reproduce",
+          "meaningVi": "không tái hiện được",
+          "note": "The status when developers cannot make the bug happen."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "reproduce",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tái hiện, tái tạo"
+    },
+    {
+      "word": "reproduction",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tái hiện"
+    },
+    {
+      "word": "reproducible",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có thể tái hiện"
+    },
+    {
+      "word": "repro",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "(nói tắt) bản tái hiện lỗi"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "steps to reproduce + the issue / bug",
+      "example": "Steps to reproduce the issue are listed below.",
+      "exampleVi": "Các bước để tái hiện vấn đề được liệt kê bên dưới."
+    },
+    {
+      "pattern": "provide / include / add + steps to reproduce",
+      "example": "Always include steps to reproduce when you report a bug.",
+      "exampleVi": "Luôn đưa vào các bước tái hiện khi báo cáo lỗi."
+    },
+    {
+      "pattern": "follow + the steps to reproduce",
+      "example": "I followed the steps to reproduce, but nothing happened.",
+      "exampleVi": "Tôi làm theo các bước tái hiện nhưng không có gì xảy ra."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please give me the step to reproduce.",
+      "correct": "Please give me the steps to reproduce.",
+      "explanationVi": "Cụm cố định ở số nhiều: steps, vì lỗi cần nhiều thao tác liên tiếp."
+    },
+    {
+      "incorrect": "Steps for reproducing: open the app.",
+      "correct": "Steps to reproduce: open the app.",
+      "explanationVi": "Cụm chuẩn là steps to reproduce (to-infinitive), không dùng for + V-ing."
+    },
+    {
+      "incorrect": "The bug has no steps to reproducing.",
+      "correct": "The bug has no steps to reproduce.",
+      "explanationVi": "Sau to dùng động từ nguyên mẫu reproduce; không dùng V-ing."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "test case",
+      "explanationVi": "Test case là kịch bản kiểm thử được viết trước để kiểm tra chức năng; steps to reproduce mô tả cách làm cho một lỗi đã thấy xảy ra lại.",
+      "example": "QA turned the steps to reproduce into a test case."
+    },
+    {
+      "word": "workaround",
+      "explanationVi": "Workaround là cách tạm thời để tránh lỗi; steps to reproduce là cách gây ra lỗi.",
+      "example": "The report lists the steps to reproduce and a workaround."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and standard in bug trackers, open-source projects and customer support. The abbreviations STR and \"repro steps\" are informal.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Steps = các bước; reproduce = làm lại. Cứ nhớ: \"Steps to reproduce\" = công thức nấu ra đúng cái lỗi đó.",
+  "usageNotes": [
+    "Một bug report đầy đủ có: Environment, Steps to reproduce, Expected result, Actual result.",
+    "Nếu lỗi ngẫu nhiên, vẫn nên ghi tần suất (e.g. happens about 1 in 5 times).",
+    "Có thể kèm video hoặc log để tăng độ rõ ràng."
+  ],
+  "relatedWords": [
+    "bug report",
+    "expected result",
+    "actual result",
+    "reproduce a bug",
+    "workaround",
+    "environment"
+  ],
+  "tags": [
+    "debugging",
+    "bug-report",
+    "communication"
+  ]
+}

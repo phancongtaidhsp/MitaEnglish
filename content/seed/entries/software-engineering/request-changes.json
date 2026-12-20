@@ -1,0 +1,257 @@
+{
+  "headword": "request changes",
+  "lemma": "request changes",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/rɪˌkwest ˈtʃeɪn.dʒɪz/",
+    "us": "/rɪˌkwɛst ˈtʃeɪn.dʒɪz/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "requests",
+          "pastSimple": "requested",
+          "pastParticiple": "requested",
+          "presentParticiple": "requesting",
+          "irregular": false
+        },
+        "prepositions": [
+          "on"
+        ],
+        "notesVi": "Cụm động từ + danh từ số nhiều: request changes (on a pull request). Dạng đầy đủ: request changes from the author. Trên GitHub \"Request changes\" là một trạng thái review. Quá khứ: requested changes; danh từ: a change request."
+      },
+      "meaningVi": "Là reviewer, chính thức yêu cầu tác giả sửa code trước khi thay đổi có thể được duyệt và merge.",
+      "definitionEn": "To tell the author, as a reviewer, that the proposed code must be improved before it can be accepted.",
+      "senseNoteVi": "Trong GitHub/GitLab, request changes khác với comment thường: nó thường chặn việc merge cho đến khi tác giả sửa xong và reviewer xem lại. Vì mang tính chặn, hãy dùng khi có vấn đề thật (bug, rủi ro bảo mật, thiếu test), còn góp ý nhỏ thì để comment. Nên giải thích rõ lý do để lời góp ý không bị hiểu thành phê phán cá nhân.",
+      "synonyms": [
+        {
+          "word": "send back",
+          "meaningVi": "trả lại để sửa",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Thân mật, nói chung về việc trả công việc cho người làm sửa; không nhất thiết là hành động trong công cụ review.",
+          "example": "The reviewer sent the pull request back with two bugs to fix."
+        },
+        {
+          "word": "ask for revisions",
+          "meaningVi": "yêu cầu chỉnh sửa",
+          "partOfSpeech": "PHRASE",
+          "note": "Trang trọng và rộng hơn: dùng được cho văn bản, báo cáo, thiết kế.",
+          "example": "The editor asked for revisions before printing the article."
+        },
+        {
+          "word": "ask for rework",
+          "meaningVi": "yêu cầu làm lại",
+          "partOfSpeech": "PHRASE",
+          "note": "Gợi ý phải làm lại nhiều, nặng hơn request changes (thường chỉ là sửa).",
+          "example": "The client asked for rework on the whole dashboard."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "request changes on a pull request",
+          "meaningVi": "yêu cầu sửa trên một pull request",
+          "example": "I had to request changes on the pull request because it had no tests.",
+          "exampleVi": "Mình phải yêu cầu sửa trên pull request vì nó không có test.",
+          "highlights": [
+            "request changes"
+          ]
+        },
+        {
+          "phrase": "request changes from the author",
+          "meaningVi": "yêu cầu tác giả sửa",
+          "example": "Please request changes from the author instead of fixing it yourself.",
+          "exampleVi": "Hãy yêu cầu tác giả sửa chứ đừng tự sửa thay họ.",
+          "highlights": [
+            "request changes"
+          ]
+        },
+        {
+          "phrase": "requested changes",
+          "meaningVi": "các thay đổi được yêu cầu",
+          "example": "I've pushed the requested changes; could you take another look?",
+          "exampleVi": "Mình đã push các thay đổi được yêu cầu; bạn xem lại giúp nhé?",
+          "highlights": [
+            "requested changes"
+          ]
+        },
+        {
+          "phrase": "address the requested changes",
+          "meaningVi": "xử lý các thay đổi đã yêu cầu",
+          "example": "Please address the requested changes before we merge.",
+          "exampleVi": "Hãy xử lý các thay đổi đã yêu cầu trước khi chúng ta merge.",
+          "highlights": [
+            "requested changes"
+          ]
+        },
+        {
+          "phrase": "a review requesting changes",
+          "meaningVi": "một review yêu cầu sửa",
+          "example": "I got a review requesting changes in the first ten minutes.",
+          "exampleVi": "Mình nhận được một review yêu cầu sửa chỉ trong mười phút đầu.",
+          "highlights": [
+            "requesting changes"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I'm going to request changes here: the endpoint accepts any user id, so a user could read another person's data.",
+          "vi": "Mình sẽ request changes ở đây: endpoint chấp nhận mọi user id, nên một người dùng có thể đọc dữ liệu của người khác.",
+          "highlights": [
+            "request changes"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack",
+          "en": "Heads up, I requested changes on your PR, but they're small; the main logic looks great.",
+          "vi": "Báo trước nhé, mình đã request changes trên PR của bạn, nhưng chỉ là chỉnh nhỏ; logic chính rất tốt.",
+          "highlights": [
+            "requested changes"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team agreement",
+          "en": "We only request changes for bugs, missing tests and security problems; style preferences go in a normal comment.",
+          "vi": "Chúng ta chỉ request changes với bug, thiếu test và vấn đề bảo mật; sở thích về style thì để trong comment thường.",
+          "highlights": [
+            "request changes"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Feedback and criticism",
+          "en": "If I have to request changes from a colleague, I start with something good and then explain my concern politely.",
+          "vi": "Nếu phải yêu cầu đồng nghiệp sửa, tôi bắt đầu bằng điều tốt rồi giải thích mối lo ngại một cách lịch sự.",
+          "highlights": [
+            "request changes"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – giving feedback",
+          "en": "Teams that request changes with clear explanations tend to build trust, whereas vague criticism often creates conflict.",
+          "vi": "Những nhóm yêu cầu chỉnh sửa kèm giải thích rõ ràng thường xây dựng được sự tin tưởng, còn lời chê mơ hồ thường gây xung đột.",
+          "highlights": [
+            "request changes"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Group project",
+          "en": "The teacher requested changes to our group slides because the text was too small.",
+          "vi": "Cô giáo yêu cầu sửa các slide nhóm của chúng tôi vì chữ quá nhỏ.",
+          "highlights": [
+            "requested changes"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "approve",
+          "meaningVi": "phê duyệt",
+          "note": "Reviewer đồng ý để merge."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "request",
+      "partOfSpeech": "VERB",
+      "meaningVi": "yêu cầu"
+    },
+    {
+      "word": "request",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lời yêu cầu"
+    },
+    {
+      "word": "change request",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "yêu cầu thay đổi"
+    },
+    {
+      "word": "requester",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người yêu cầu"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "request changes on + PR",
+      "example": "I requested changes on the PR.",
+      "exampleVi": "Mình đã yêu cầu sửa trên PR."
+    },
+    {
+      "pattern": "address / resolve the requested changes",
+      "example": "She addressed the requested changes quickly.",
+      "exampleVi": "Cô ấy xử lý nhanh các thay đổi được yêu cầu."
+    },
+    {
+      "pattern": "changes were requested",
+      "example": "Changes were requested by two reviewers.",
+      "exampleVi": "Hai reviewer đã yêu cầu thay đổi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I request change on your code.",
+      "correct": "I'm requesting changes on your code.",
+      "explanationVi": "Trong cụm này changes dùng số nhiều, và thường đi với on."
+    },
+    {
+      "incorrect": "He requested me to change the function.",
+      "correct": "He asked me to change the function.",
+      "explanationVi": "Request thường không đi với tân ngữ chỉ người + to-V; dùng ask someone to do something."
+    },
+    {
+      "incorrect": "I requested to change the name.",
+      "correct": "I requested a change to the name.",
+      "explanationVi": "Dùng request + danh từ, không dùng request to + V cho nghĩa này."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "comment",
+      "explanationVi": "Comment chỉ để lại ý kiến, không chặn merge; request changes là yêu cầu chính thức và thường chặn merge.",
+      "example": "I only left a comment because the naming issue isn't serious enough to request changes."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng trong công cụ review (GitHub, GitLab) và hội thoại team. Trong văn bản nên mềm hơn bằng lời giải thích và cảm ơn.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Request = đề nghị; changes = thay đổi. Request changes = đề nghị sửa lại trước khi tôi đồng ý.",
+  "usageNotes": [
+    "Nên giải thích rõ vì sao yêu cầu sửa để tác giả biết cách làm.",
+    "Sau khi tác giả sửa, reviewer thường \"re-review\" hoặc \"take another look\".",
+    "Trạng thái \"Changes requested\" xuất hiện trên PR."
+  ],
+  "relatedWords": [
+    "approve",
+    "review",
+    "comment",
+    "nit",
+    "pull request",
+    "re-review"
+  ],
+  "tags": [
+    "code review",
+    "git",
+    "feedback"
+  ]
+}

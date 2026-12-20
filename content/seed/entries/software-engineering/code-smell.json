@@ -1,0 +1,239 @@
+{
+  "headword": "code smell",
+  "lemma": "code smell",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Technical debt",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈkəʊd ˌsmel/",
+    "us": "/ˈkoʊd ˌsmel/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "in"
+        ],
+        "notesVi": "Danh từ đếm được: a code smell, several code smells. Trong tên chung của nhóm khái niệm có thể nói \"code smells\". Thường đi với giới từ in (a code smell in this class). Cũng viết \"code-smell\" khi làm tính từ ghép hiếm gặp."
+      },
+      "meaningVi": "Mùi code (dấu hiệu code có vấn đề): một đặc điểm trong code cho thấy có thể tồn tại một vấn đề thiết kế sâu hơn, dù code vẫn chạy đúng.",
+      "definitionEn": "A feature of a program's source that is not a bug by itself but suggests the design may be poor and could cause trouble later.",
+      "senseNoteVi": "Là gợi ý chứ không phải bằng chứng: gặp code smell thì nên xem xét kỹ và có thể refactor, nhưng không phải lúc nào cũng phải sửa. Ví dụ kinh điển: hàm quá dài, class quá lớn, code lặp lại, danh sách tham số dài. Khác với bug: code smell không làm chương trình sai ngay.",
+      "synonyms": [
+        {
+          "word": "anti-pattern",
+          "meaningVi": "phản mẫu (giải pháp tồi lặp lại)",
+          "partOfSpeech": "NOUN",
+          "note": "Broader and stronger: a whole recurring bad solution to a common problem, not just a small warning sign in a piece of code.",
+          "example": "Using a single giant class for everything is a well-known anti-pattern."
+        },
+        {
+          "word": "red flag",
+          "meaningVi": "dấu hiệu cảnh báo",
+          "partOfSpeech": "NOUN",
+          "note": "General everyday phrase for any warning sign, not only in code; it sounds stronger and more worrying than a smell.",
+          "example": "A function with twelve parameters is a red flag for me."
+        },
+        {
+          "word": "warning sign",
+          "meaningVi": "dấu hiệu cảnh báo",
+          "partOfSpeech": "NOUN",
+          "note": "Plain, neutral wording for something that signals a problem; it has none of the programming-specific meaning.",
+          "example": "Duplicated logic in three services is a warning sign that the boundaries are wrong."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "spot a code smell",
+          "meaningVi": "phát hiện một code smell",
+          "example": "She was quick to spot a code smell in the new payment module.",
+          "exampleVi": "Cô ấy nhanh chóng phát hiện một code smell trong module thanh toán mới.",
+          "highlights": [
+            "spot a code smell"
+          ]
+        },
+        {
+          "phrase": "a classic code smell",
+          "meaningVi": "một code smell kinh điển",
+          "example": "A method that is hundreds of lines long is a classic code smell.",
+          "exampleVi": "Một phương thức dài hàng trăm dòng là một code smell kinh điển.",
+          "highlights": [
+            "classic code smell"
+          ]
+        },
+        {
+          "phrase": "detect code smells",
+          "meaningVi": "phát hiện các code smell",
+          "example": "Our linter can detect code smells such as duplicated blocks automatically.",
+          "exampleVi": "Linter của chúng tôi có thể tự động phát hiện các code smell như các khối bị lặp.",
+          "highlights": [
+            "detect code smells"
+          ]
+        },
+        {
+          "phrase": "introduce a code smell",
+          "meaningVi": "vô tình tạo ra code smell",
+          "example": "Copying the validation logic would introduce a code smell we would regret.",
+          "exampleVi": "Sao chép logic validation sẽ tạo ra một code smell mà chúng ta sẽ hối tiếc.",
+          "highlights": [
+            "introduce a code smell"
+          ]
+        },
+        {
+          "phrase": "a code smell in",
+          "meaningVi": "một code smell ở",
+          "example": "There is a code smell in the order service: it knows far too much about inventory.",
+          "exampleVi": "Có một code smell trong order service: nó biết quá nhiều về kho hàng.",
+          "highlights": [
+            "code smell in"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This isn't a bug, but the nested if statements are a code smell. Can we extract a helper so the logic is easier to read?",
+          "vi": "Đây không phải bug, nhưng các câu lệnh if lồng nhau là một code smell. Chúng ta tách một hàm hỗ trợ ra để logic dễ đọc hơn được không?",
+          "highlights": [
+            "code smell"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Mentoring a junior developer",
+          "en": "When a test needs ten lines of setup, treat that as a code smell: the class under test probably has too many dependencies.",
+          "vi": "Khi một test cần mười dòng khởi tạo, hãy coi đó là code smell: class đang test có lẽ có quá nhiều phụ thuộc.",
+          "highlights": [
+            "code smell"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Refactoring planning",
+          "en": "Before we add the new feature, let's list the code smells in this folder and decide which ones are worth fixing now.",
+          "vi": "Trước khi thêm tính năng mới, hãy liệt kê các code smell trong thư mục này và quyết định cái nào đáng sửa ngay.",
+          "highlights": [
+            "code smells"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a skill you learned",
+          "en": "The best habit I picked up as a developer was noticing a code smell early, like a function that does too many things, and cleaning it up before it grows.",
+          "vi": "Thói quen tốt nhất tôi học được khi làm lập trình viên là nhận ra code smell từ sớm, như một hàm làm quá nhiều việc, và dọn nó trước khi nó phình to.",
+          "highlights": [
+            "code smell"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology in the workplace",
+          "en": "Experienced engineers treat a code smell not as a failure but as an early warning, because correcting small design flaws is far cheaper than rebuilding a system later.",
+          "vi": "Các kỹ sư giàu kinh nghiệm coi code smell không phải là thất bại mà là lời cảnh báo sớm, vì sửa những lỗi thiết kế nhỏ rẻ hơn nhiều so với xây lại cả hệ thống sau này.",
+          "highlights": [
+            "code smell"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Talking with a friend learning to code",
+          "en": "My first project had a code smell on every page, but I learned more from cleaning it up than from writing it.",
+          "vi": "Dự án đầu tiên của mình có code smell ở mọi trang, nhưng mình học được từ việc dọn nó nhiều hơn là viết nó.",
+          "highlights": [
+            "code smell"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "clean code",
+          "meaningVi": "code sạch",
+          "note": "Code that is easy to read, change and test, with few smells."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "code smell",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mùi code"
+    },
+    {
+      "word": "smell",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mùi"
+    },
+    {
+      "word": "smelly",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có mùi hôi (thân mật: code kém)"
+    },
+    {
+      "word": "refactor",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tái cấu trúc code"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X is a code smell",
+      "example": "Global mutable state is a code smell in most teams.",
+      "exampleVi": "Trạng thái toàn cục có thể thay đổi là code smell ở hầu hết các nhóm."
+    },
+    {
+      "pattern": "smell + code smell (verbal use)",
+      "example": "This class smells: it has too many responsibilities.",
+      "exampleVi": "Class này có mùi: nó đảm nhiệm quá nhiều trách nhiệm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This code smell makes the app crash.",
+      "correct": "This bug makes the app crash. The long method is a code smell.",
+      "explanationVi": "Code smell không gây lỗi ngay; nếu code làm app crash thì đó là bug."
+    },
+    {
+      "incorrect": "This code has a bad smell code.",
+      "correct": "This code has a bad smell. / This is a code smell.",
+      "explanationVi": "Trật tự đúng là code smell (smell là danh từ chính), không nói smell code."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "bug",
+      "explanationVi": "Bug là chương trình hoạt động sai; code smell là code vẫn chạy đúng nhưng cấu trúc đáng ngờ, có thể sinh bug hoặc làm khó sửa về sau.",
+      "example": "The duplicated block is a code smell, not a bug, because both copies still work."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard engineering jargon, used in code review, retrospectives and books on refactoring. Slightly informal and playful, so fine in meetings but not needed in formal reports.",
+  "ukUsNote": "No difference between British and American English.",
+  "mnemonic": "Smell = mùi. Nhà có mùi lạ chưa chắc cháy, nhưng bạn nên đi kiểm tra: code smell cũng vậy, chưa phải lỗi nhưng đáng xem lại.",
+  "usageNotes": [
+    "Cụm này do Kent Beck và Martin Fowler phổ biến trong sách về refactoring.",
+    "Dùng để mở đầu cuộc trao đổi nhẹ nhàng trong code review: \"this looks like a code smell\" lịch sự hơn \"this is wrong\"."
+  ],
+  "relatedWords": [
+    "refactoring",
+    "anti-pattern",
+    "technical debt",
+    "duplicate code",
+    "clean code"
+  ],
+  "tags": [
+    "refactoring",
+    "code quality",
+    "jargon"
+  ]
+}

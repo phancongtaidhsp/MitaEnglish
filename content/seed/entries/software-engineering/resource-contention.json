@@ -1,0 +1,246 @@
+{
+  "headword": "resource contention",
+  "lemma": "resource contention",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Concurrency",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/rɪˈsɔːs kənˈten.ʃən/",
+    "us": "/ˈri.sɔrs kənˈtɛn.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "for",
+          "between"
+        ],
+        "notesVi": "Danh từ ghép không đếm được: resource contention. Mẫu: contention for a resource, contention between processes. Hay đi với high/heavy: heavy resource contention. Dạng ngắn: contention. Cũng có lock contention, CPU contention."
+      },
+      "meaningVi": "Tình trạng nhiều tiến trình, luồng hoặc người dùng cùng tranh giành một tài nguyên hạn chế (CPU, bộ nhớ, kết nối, lock), khiến chúng phải chờ nhau và hệ thống chậm lại.",
+      "definitionEn": "A situation in which several processes, threads or users compete for the same limited thing, such as processor time, memory or a database connection, so they have to wait.",
+      "senseNoteVi": "Resource contention thường là lý do khi hệ thống chậm dần theo tải dù không có lỗi rõ ràng: CPU quá tải, connection pool cạn, nhiều thread tranh một lock. Nó khác deadlock vì các bên vẫn tiến lên được, chỉ chậm. Hay xuất hiện trong báo cáo hiệu năng, post-mortem và khi bàn về kích thước pool.",
+      "synonyms": [
+        {
+          "word": "competition for resources",
+          "meaningVi": "sự tranh giành tài nguyên",
+          "partOfSpeech": "NOUN",
+          "note": "Cách nói tự nhiên, không chuyên môn; giải thích ý nghĩa nhưng ít được dùng làm thuật ngữ trong báo cáo kỹ thuật.",
+          "example": "Competition for resources slowed down all three services."
+        },
+        {
+          "word": "congestion",
+          "meaningVi": "sự nghẽn",
+          "partOfSpeech": "NOUN",
+          "note": "Thường dùng cho mạng và giao thông; nhấn mạnh quá tải vì đường truyền đông hơn là nhiều bên tranh một lock.",
+          "example": "Network congestion made the video call unstable."
+        },
+        {
+          "word": "bottleneck",
+          "meaningVi": "nút cổ chai",
+          "partOfSpeech": "NOUN",
+          "note": "Là điểm hạn chế làm cả hệ thống chậm; contention là hiện tượng tranh giành, thường gây ra bottleneck.",
+          "example": "The database became the bottleneck during peak hours."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "cause resource contention",
+          "meaningVi": "gây tranh chấp tài nguyên",
+          "example": "Running all the batch jobs at midnight causes resource contention.",
+          "exampleVi": "Chạy toàn bộ batch job lúc nửa đêm gây tranh chấp tài nguyên.",
+          "highlights": [
+            "causes resource contention"
+          ]
+        },
+        {
+          "phrase": "reduce resource contention",
+          "meaningVi": "giảm tranh chấp tài nguyên",
+          "example": "Sharding the table helped reduce resource contention.",
+          "exampleVi": "Việc chia nhỏ bảng giúp giảm tranh chấp tài nguyên.",
+          "highlights": [
+            "reduce resource contention"
+          ]
+        },
+        {
+          "phrase": "heavy resource contention",
+          "meaningVi": "tranh chấp tài nguyên nặng",
+          "example": "The profiler shows heavy resource contention on the connection pool.",
+          "exampleVi": "Profiler cho thấy tranh chấp tài nguyên nặng ở connection pool.",
+          "highlights": [
+            "heavy resource contention"
+          ]
+        },
+        {
+          "phrase": "resource contention between",
+          "meaningVi": "tranh chấp tài nguyên giữa",
+          "example": "There is resource contention between the API and the reporting job.",
+          "exampleVi": "Có tranh chấp tài nguyên giữa API và job báo cáo.",
+          "highlights": [
+            "resource contention between"
+          ]
+        },
+        {
+          "phrase": "suffer from resource contention",
+          "meaningVi": "chịu tranh chấp tài nguyên",
+          "example": "Shared build servers often suffer from resource contention.",
+          "exampleVi": "Các build server dùng chung thường chịu tranh chấp tài nguyên.",
+          "highlights": [
+            "suffer from resource contention"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-mortem",
+          "en": "The slowdown came from resource contention: the nightly export and the live dashboards were fighting over the same database replica.",
+          "vi": "Sự chậm trễ do tranh chấp tài nguyên: job xuất dữ liệu ban đêm và các dashboard trực tiếp cùng tranh một database replica.",
+          "highlights": [
+            "resource contention"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "Latency grows steadily with load, which points to resource contention rather than a bug in the handler.",
+          "vi": "Độ trễ tăng đều theo tải, điều đó cho thấy tranh chấp tài nguyên chứ không phải lỗi trong handler.",
+          "highlights": [
+            "resource contention"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Infrastructure planning",
+          "en": "To avoid resource contention in CI, we'll limit each team to four concurrent jobs.",
+          "vi": "Để tránh tranh chấp tài nguyên trong CI, chúng ta sẽ giới hạn mỗi đội bốn job chạy đồng thời.",
+          "highlights": [
+            "resource contention"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a crowded place",
+          "en": "The café had terrible resource contention at lunchtime: too many students and too few power sockets.",
+          "vi": "Quán cà phê có sự tranh giành tài nguyên khủng khiếp vào giờ trưa: quá nhiều sinh viên mà quá ít ổ điện.",
+          "highlights": [
+            "resource contention"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – urban growth",
+          "en": "Rapid urbanisation creates resource contention, as households and industries compete for limited supplies of water and energy.",
+          "vi": "Đô thị hóa nhanh tạo ra sự tranh giành tài nguyên, khi các hộ gia đình và ngành công nghiệp cạnh tranh nguồn nước và năng lượng hạn chế.",
+          "highlights": [
+            "resource contention"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home",
+          "en": "With four people sharing one bathroom in the morning, we have real resource contention.",
+          "vi": "Bốn người dùng chung một phòng tắm vào buổi sáng, nên chúng tôi gặp tranh giành tài nguyên thật sự.",
+          "highlights": [
+            "resource contention"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "contend",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tranh giành"
+    },
+    {
+      "word": "contention",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tranh giành"
+    },
+    {
+      "word": "contended",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị tranh giành"
+    },
+    {
+      "word": "resource",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tài nguyên"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "resource contention between A and B",
+      "example": "Resource contention between tests slows the pipeline.",
+      "exampleVi": "Tranh chấp tài nguyên giữa các test làm pipeline chậm."
+    },
+    {
+      "pattern": "contention for + resource",
+      "example": "There is contention for the connection pool.",
+      "exampleVi": "Có tranh giành connection pool."
+    },
+    {
+      "pattern": "under contention",
+      "example": "The lock performs badly under contention.",
+      "exampleVi": "Lock chạy tệ khi bị tranh giành."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "There is a resource contentions.",
+      "correct": "There is resource contention.",
+      "explanationVi": "Danh từ không đếm được, không thêm s và không dùng a."
+    },
+    {
+      "incorrect": "The two jobs contention each other.",
+      "correct": "The two jobs contend for the same resource.",
+      "explanationVi": "Contention là danh từ; động từ là contend."
+    },
+    {
+      "incorrect": "Resource contention is a bug in the code.",
+      "correct": "Resource contention is a performance problem caused by sharing limited resources.",
+      "explanationVi": "Đó không nhất thiết là bug mà là hệ quả của việc dùng chung tài nguyên hạn chế."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "bottleneck",
+      "explanationVi": "Bottleneck là điểm làm cả hệ thống chậm; resource contention là việc nhiều bên tranh một tài nguyên, thường là nguyên nhân tạo ra bottleneck.",
+      "example": "The contention on the lock created a bottleneck in the order flow."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật dùng trong báo cáo hiệu năng và vận hành; nghĩa bóng dùng ít trong đời thường.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; resource /rɪˈsɔːs/ (UK) so với /ˈriːsɔːrs/ (US) khác nhau về trọng âm.",
+  "mnemonic": "Contend = tranh đấu. Resource contention = các bên tranh đấu để giành một tài nguyên ít ỏi.",
+  "usageNotes": [
+    "Hay thấy trong profile CPU, connection pool, lock, đĩa, mạng.",
+    "Giải pháp phổ biến: tăng tài nguyên, tách tải, hàng đợi, rate limiting.",
+    "Khác deadlock: contention làm chậm, deadlock làm đứng hẳn."
+  ],
+  "relatedWords": [
+    "lock",
+    "bottleneck",
+    "connection pool",
+    "rate limiting",
+    "load",
+    "deadlock"
+  ],
+  "tags": [
+    "concurrency",
+    "performance",
+    "infrastructure"
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "headword": "legacy code",
+  "lemma": "legacy code",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Technical debt",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈleɡ.ə.si ˌkəʊd/",
+    "us": "/ˈleɡ.ə.si ˌkoʊd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "in",
+          "of"
+        ],
+        "notesVi": "Danh từ không đếm được: legacy code (không nói \"a legacy code\" hay \"legacy codes\"). \"Legacy\" còn là tính từ đứng trước danh từ khác: a legacy system, a legacy application. Khi dùng riêng, \"legacy\" là danh từ nghĩa là di sản."
+      },
+      "meaningVi": "Code cũ, code kế thừa: phần mã nguồn đã có từ lâu, viết bởi người khác hoặc bằng công nghệ lỗi thời, nhưng vẫn đang chạy trong hệ thống và phải được duy trì.",
+      "definitionEn": "Old computer code that is still in use, usually written by earlier developers or with outdated tools, and often hard to understand or change.",
+      "senseNoteVi": "Không chỉ \"code cũ\" về tuổi: trong cuốn sách của Michael Feathers, legacy code là code không có test. Từ này thường mang sắc thái hơi tiêu cực (khó đọc, sợ sửa) nhưng cũng nhắc rằng code đó đang tạo ra giá trị cho doanh nghiệp.",
+      "synonyms": [
+        {
+          "word": "inherited code",
+          "meaningVi": "code thừa kế",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Focuses on who owns the code now: you did not write it, you received it. It need not be old or outdated.",
+          "example": "I spent my first month reading inherited code from the previous team."
+        },
+        {
+          "word": "legacy codebase",
+          "meaningVi": "toàn bộ codebase cũ",
+          "partOfSpeech": "COLLOCATION",
+          "note": "The whole body of old code in a project, rather than a piece of it; it is countable.",
+          "example": "Migrating a legacy codebase one module at a time is safer than a full rewrite."
+        },
+        {
+          "word": "legacy system",
+          "meaningVi": "hệ thống cũ",
+          "partOfSpeech": "COLLOCATION",
+          "note": "A whole old application or platform, including servers and data, not only its source code.",
+          "example": "The bank still runs a legacy system written in COBOL."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "maintain legacy code",
+          "meaningVi": "bảo trì code cũ",
+          "example": "Half the team spends its time maintaining legacy code that nobody fully understands.",
+          "exampleVi": "Một nửa nhóm dành thời gian bảo trì code cũ mà không ai hiểu hết.",
+          "highlights": [
+            "maintaining legacy code"
+          ]
+        },
+        {
+          "phrase": "work with legacy code",
+          "meaningVi": "làm việc với code cũ",
+          "example": "Learning to work with legacy code safely is a skill every backend developer needs.",
+          "exampleVi": "Biết làm việc an toàn với code cũ là kỹ năng mà lập trình viên backend nào cũng cần.",
+          "highlights": [
+            "work with legacy code"
+          ]
+        },
+        {
+          "phrase": "rewrite legacy code",
+          "meaningVi": "viết lại code cũ",
+          "example": "Rewriting legacy code from scratch sounds attractive, but it is usually riskier than it looks.",
+          "exampleVi": "Viết lại code cũ từ đầu nghe hấp dẫn, nhưng thường rủi ro hơn vẻ ngoài.",
+          "highlights": [
+            "Rewriting legacy code"
+          ]
+        },
+        {
+          "phrase": "untangle legacy code",
+          "meaningVi": "gỡ rối code cũ",
+          "example": "It took us three months to untangle legacy code in the invoicing module.",
+          "exampleVi": "Chúng tôi mất ba tháng để gỡ rối code cũ trong module hóa đơn.",
+          "highlights": [
+            "untangle legacy code"
+          ]
+        },
+        {
+          "phrase": "modernise legacy code",
+          "meaningVi": "hiện đại hóa code cũ",
+          "example": "The plan is to modernise legacy code gradually, starting with the parts that change most.",
+          "exampleVi": "Kế hoạch là hiện đại hóa code cũ dần dần, bắt đầu từ những phần thay đổi nhiều nhất.",
+          "highlights": [
+            "modernise legacy code"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding",
+          "en": "Don't be afraid of the legacy code in the reporting service; it's ugly, but it has run for eight years without a major incident.",
+          "vi": "Đừng ngại code cũ trong reporting service; nó xấu, nhưng đã chạy tám năm mà không có sự cố lớn nào.",
+          "highlights": [
+            "legacy code"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Estimating a task",
+          "en": "Adding this field looks simple, but the legacy code has no tests, so I'd like an extra day to add some before I touch it.",
+          "vi": "Thêm trường này nhìn có vẻ đơn giản, nhưng code cũ không có test, nên tôi muốn thêm một ngày để viết vài test trước khi sửa.",
+          "highlights": [
+            "legacy code"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture meeting",
+          "en": "We can't switch off the old billing module yet, because too much legacy code still depends on it.",
+          "vi": "Chúng ta chưa thể tắt module thanh toán cũ vì còn quá nhiều code cũ phụ thuộc vào nó.",
+          "highlights": [
+            "legacy code"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "In my job I often deal with legacy code, which can be frustrating, but it also teaches me how real systems grow over time.",
+          "vi": "Trong công việc tôi thường phải xử lý code cũ, việc này có lúc gây bực bội, nhưng nó cũng dạy tôi cách các hệ thống thật phát triển theo thời gian.",
+          "highlights": [
+            "legacy code"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and business",
+          "en": "Many established companies are held back by legacy code, because every new feature must fit around decisions made by engineers who left years ago.",
+          "vi": "Nhiều công ty lâu đời bị kìm hãm bởi code cũ, vì mọi tính năng mới đều phải khớp với những quyết định của các kỹ sư đã nghỉ từ nhiều năm trước.",
+          "highlights": [
+            "legacy code"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Talking with a friend",
+          "en": "My uncle still uses legacy code from the nineties to run his shop's stock list, and he refuses to change anything.",
+          "vi": "Chú mình vẫn dùng code cũ từ thập niên chín mươi để chạy danh sách hàng tồn của cửa hàng, và chú nhất quyết không đổi gì.",
+          "highlights": [
+            "legacy code"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "greenfield code",
+          "meaningVi": "code mới hoàn toàn",
+          "note": "New code in a project started from scratch, with no old system to fit around."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "legacy code",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "code cũ"
+    },
+    {
+      "word": "legacy",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "di sản; thứ để lại"
+    },
+    {
+      "word": "legacy",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "cũ, kế thừa (system, app)"
+    },
+    {
+      "word": "bequeath",
+      "partOfSpeech": "VERB",
+      "meaningVi": "để lại (di sản)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "deal with / work on + legacy code",
+      "example": "I have been working on legacy code since I joined the company.",
+      "exampleVi": "Tôi làm việc với code cũ từ khi vào công ty."
+    },
+    {
+      "pattern": "legacy + noun",
+      "example": "We still support a legacy API for older mobile apps.",
+      "exampleVi": "Chúng tôi vẫn hỗ trợ một API cũ cho các ứng dụng di động đời cũ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have many legacy codes in this project.",
+      "correct": "We have a lot of legacy code in this project.",
+      "explanationVi": "Legacy code là danh từ không đếm được, không thêm -s và không dùng \"many\"."
+    },
+    {
+      "incorrect": "Legacy code means code with bugs.",
+      "correct": "Legacy code means old code that is still in use.",
+      "explanationVi": "Code cũ không nhất thiết có bug; điểm chính là nó cũ, đang chạy và khó thay đổi."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "dead code",
+      "explanationVi": "Dead code là code không bao giờ được chạy và có thể xóa; legacy code vẫn đang chạy và đang phục vụ người dùng.",
+      "example": "Delete the dead code, but be careful with legacy code that still handles real orders."
+    },
+    {
+      "word": "spaghetti code",
+      "explanationVi": "Spaghetti code nói về cấu trúc rối rắm, có thể ở cả code mới; legacy code nói về tuổi và việc kế thừa.",
+      "example": "A brand-new script can be spaghetti code, but it is not legacy code yet."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard and neutral in engineering teams and in management meetings. Slightly negative in tone, so in a client-facing context some people say \"existing system\" instead.",
+  "ukUsNote": "No difference between British and American English, but \"modernise\" is British and \"modernize\" is American.",
+  "mnemonic": "Legacy = di sản. Người đi trước để lại code như để lại căn nhà cũ: bạn được dùng, nhưng cũng phải sửa dột.",
+  "usageNotes": [
+    "Tránh nói \"old code\" khi muốn nói về hệ thống đang chạy thật; \"legacy\" nhấn mạnh rằng nó vẫn có giá trị kinh doanh.",
+    "Hay đi với động từ: maintain, work with, rewrite, untangle, modernise, migrate away from."
+  ],
+  "relatedWords": [
+    "refactor",
+    "technical debt",
+    "migration",
+    "dead code",
+    "codebase"
+  ],
+  "tags": [
+    "legacy",
+    "maintenance",
+    "refactoring"
+  ]
+}

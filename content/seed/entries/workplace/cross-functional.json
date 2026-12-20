@@ -1,0 +1,237 @@
+{
+  "headword": "cross-functional",
+  "lemma": "cross-functional",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Teamwork",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌkrɒs ˈfʌŋk.ʃən.əl/",
+    "us": "/ˌkrɔːs ˈfʌŋk.ʃən.əl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Tính từ ghép, thường đứng trước danh từ (a cross-functional team) và không so sánh hơn. Viết có gạch nối. Cũng có thể đứng sau động từ to be: The group is cross-functional.",
+        "comparative": null,
+        "superlative": null
+      },
+      "meaningVi": "Liên chức năng, có sự tham gia của nhiều bộ phận hoặc chuyên môn khác nhau (kỹ sư, thiết kế, sản phẩm, QA...).",
+      "definitionEn": "Involving people from different departments or areas of expertise who work together towards one goal.",
+      "senseNoteVi": "Rất phổ biến trong công ty công nghệ: cross-functional team là nhóm gồm người của nhiều chức năng (dev, design, product, QA) cùng chịu trách nhiệm một sản phẩm. Khác với nhóm chỉ gồm một loại chuyên môn.",
+      "synonyms": [
+        {
+          "word": "interdepartmental",
+          "meaningVi": "giữa các phòng ban",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stresses that people come from different departments; cross-functional stresses different skills and roles, which may sit in the same department.",
+          "example": "The interdepartmental meeting was about the new expense policy."
+        },
+        {
+          "word": "multidisciplinary",
+          "meaningVi": "đa ngành, đa chuyên môn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Common in medicine, research and education; it describes mixed fields of knowledge more than company roles.",
+          "example": "A multidisciplinary panel of doctors reviewed the case."
+        },
+        {
+          "word": "interdisciplinary",
+          "meaningVi": "liên ngành",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "More academic: it describes work that combines several fields of study, not working groups in a company.",
+          "example": "She is doing interdisciplinary research on language and computing."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "cross-functional team",
+          "meaningVi": "nhóm liên chức năng",
+          "example": "Our cross-functional team includes two backend engineers, a designer and a product manager.",
+          "exampleVi": "Nhóm liên chức năng của chúng tôi gồm hai backend engineer, một designer và một product manager.",
+          "highlights": [
+            "cross-functional team"
+          ]
+        },
+        {
+          "phrase": "cross-functional collaboration",
+          "meaningVi": "sự phối hợp liên chức năng",
+          "example": "Good cross-functional collaboration kept the launch on schedule.",
+          "exampleVi": "Sự phối hợp liên chức năng tốt đã giúp đợt ra mắt đúng tiến độ.",
+          "highlights": [
+            "cross-functional collaboration"
+          ]
+        },
+        {
+          "phrase": "cross-functional project",
+          "meaningVi": "dự án liên chức năng",
+          "example": "The payment redesign was a large cross-functional project with six teams.",
+          "exampleVi": "Việc thiết kế lại thanh toán là một dự án liên chức năng lớn với sáu nhóm tham gia.",
+          "highlights": [
+            "cross-functional project"
+          ]
+        },
+        {
+          "phrase": "cross-functional stakeholders",
+          "meaningVi": "các bên liên quan từ nhiều bộ phận",
+          "example": "We shared the roadmap with cross-functional stakeholders before the planning meeting.",
+          "exampleVi": "Chúng tôi chia sẻ roadmap với các bên liên quan từ nhiều bộ phận trước buổi họp lập kế hoạch.",
+          "highlights": [
+            "cross-functional stakeholders"
+          ]
+        },
+        {
+          "phrase": "cross-functional alignment",
+          "meaningVi": "sự thống nhất giữa các bộ phận",
+          "example": "The kickoff call gave us the cross-functional alignment we had been missing.",
+          "exampleVi": "Cuộc họp khởi động đã mang lại sự thống nhất giữa các bộ phận mà chúng tôi còn thiếu.",
+          "highlights": [
+            "cross-functional alignment"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Because the feature touches billing, support and mobile, we formed a cross-functional squad instead of assigning it to one team.",
+          "vi": "Vì tính năng này liên quan đến billing, support và mobile, chúng tôi lập một squad liên chức năng thay vì giao cho một nhóm duy nhất.",
+          "highlights": [
+            "cross-functional"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "The cross-functional review caught a legal requirement that no engineer had noticed.",
+          "vi": "Buổi review liên chức năng đã phát hiện một yêu cầu pháp lý mà không kỹ sư nào để ý.",
+          "highlights": [
+            "cross-functional"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident retrospective",
+          "en": "After the outage, we set up a cross-functional working group to rewrite the escalation process together with support.",
+          "vi": "Sau sự cố, chúng tôi lập một nhóm làm việc liên chức năng để cùng bộ phận support viết lại quy trình escalation.",
+          "highlights": [
+            "cross-functional"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a team project you enjoyed",
+          "en": "I loved a school project where our group was really cross-functional: one friend filmed, another wrote the script and I handled the editing.",
+          "vi": "Tôi rất thích một dự án ở trường khi nhóm có đủ các vai trò: một bạn quay phim, một bạn viết kịch bản còn tôi dựng phim.",
+          "highlights": [
+            "cross-functional"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business and management",
+          "en": "Companies that build cross-functional teams tend to respond to customer needs faster than those with strictly separated departments.",
+          "vi": "Các công ty xây dựng đội nhóm liên chức năng thường đáp ứng nhu cầu khách hàng nhanh hơn những công ty có các phòng ban tách biệt hoàn toàn.",
+          "highlights": [
+            "cross-functional"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Community",
+          "en": "Our neighbourhood clean-up needed a cross-functional effort: someone to book the truck, someone to recruit volunteers and someone to talk to the council.",
+          "vi": "Buổi dọn dẹp khu phố cần sự phối hợp nhiều vai trò: người thuê xe tải, người tìm tình nguyện viên và người làm việc với chính quyền.",
+          "highlights": [
+            "cross-functional"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "siloed",
+          "meaningVi": "làm việc tách biệt, thiếu kết nối",
+          "note": "Describes teams or departments that work alone and share little information."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "cross-functional",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "liên chức năng"
+    },
+    {
+      "word": "function",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "chức năng, bộ phận"
+    },
+    {
+      "word": "functional",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thuộc chức năng; hoạt động được"
+    },
+    {
+      "word": "cross-functionally",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách liên chức năng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a cross-functional + team/group/effort",
+      "example": "We need a cross-functional group to own the migration.",
+      "exampleVi": "Chúng ta cần một nhóm liên chức năng để chịu trách nhiệm việc migration."
+    },
+    {
+      "pattern": "work cross-functionally (with + people/teams)",
+      "example": "Staff engineers often work cross-functionally with product and design.",
+      "exampleVi": "Staff engineer thường làm việc liên chức năng với product và design."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have a cross function team.",
+      "correct": "We have a cross-functional team.",
+      "explanationVi": "Phải dùng dạng tính từ cross-functional (có gạch nối và đuôi -al), không phải danh từ function."
+    },
+    {
+      "incorrect": "It is a cross-functional of five departments.",
+      "correct": "It is a cross-functional team of five departments.",
+      "explanationVi": "Cross-functional là tính từ nên cần danh từ đi sau (team, group, project)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "cross-cultural",
+      "explanationVi": "Cross-cultural = giữa các nền văn hóa; cross-functional = giữa các chức năng/bộ phận trong tổ chức.",
+      "example": "Cross-cultural training helped our teams in Da Nang and Berlin understand each other."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Business jargon used in meetings, job ads and company blogs. In everyday speech people just say 'a mixed team' or 'people from different teams'.",
+  "ukUsNote": "Same meaning in both varieties; cross is pronounced /krɒs/ in UK and /krɔːs/ in US.",
+  "mnemonic": "Liên tưởng: cross = băng qua, function = chức năng → băng qua ranh giới các chức năng, nhóm gồm nhiều chức năng cùng làm.",
+  "usageNotes": [
+    "Hay đi với team, collaboration, project, stakeholders, alignment, partners.",
+    "Trong bài IELTS, có thể thay bằng 'multidisciplinary' khi nói về nhóm chuyên gia nhiều ngành."
+  ],
+  "relatedWords": [
+    "stakeholder",
+    "silo",
+    "collaboration",
+    "alignment"
+  ],
+  "tags": [
+    "teamwork",
+    "agile"
+  ]
+}

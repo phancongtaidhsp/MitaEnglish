@@ -1,0 +1,356 @@
+{
+  "headword": "contract",
+  "lemma": "contract",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "API design",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈkɒn.trækt/",
+    "us": "/ˈkɑːn.trækt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "between",
+          "with"
+        ],
+        "notesVi": "Danh từ đếm được: a contract / contracts. Trọng âm ở âm đầu khi là danh từ: CON-tract. (Động từ contract /kənˈtrækt/ nghĩa là co lại, không dùng trong nghĩa này.)"
+      },
+      "meaningVi": "Hợp đồng (giao kèo) về giao diện: thỏa thuận rõ ràng giữa các bên về dữ liệu đầu vào, đầu ra và hành vi của một API hay dịch vụ (API contract).",
+      "definitionEn": "A clear agreement about what a service accepts and what it promises to return, so other teams can build on it safely.",
+      "senseNoteVi": "Trong kỹ thuật phần mềm, contract không phải văn bản pháp lý mà là cam kết về giao diện: endpoint, schema request/response, mã lỗi, hành vi. Phá vỡ contract (breaking change) làm các bên dùng API bị lỗi.",
+      "synonyms": [
+        {
+          "word": "specification",
+          "meaningVi": "đặc tả",
+          "partOfSpeech": "NOUN",
+          "note": "A written description of how something should work; a contract is the promise that consumers can depend on, which the specification documents.",
+          "example": "The OpenAPI specification describes every endpoint."
+        },
+        {
+          "word": "interface",
+          "meaningVi": "giao diện",
+          "partOfSpeech": "NOUN",
+          "note": "The shape of how two parts talk to each other. A contract also includes promised behaviour, such as errors and limits.",
+          "example": "The service exposes a small, stable interface."
+        },
+        {
+          "word": "schema",
+          "meaningVi": "lược đồ dữ liệu",
+          "partOfSpeech": "NOUN",
+          "note": "Only the structure of the data; a contract covers structure and behaviour.",
+          "example": "We validate every message against a JSON schema."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "API contract",
+          "meaningVi": "hợp đồng API",
+          "example": "Frontend and backend agreed on the API contract before writing any code.",
+          "exampleVi": "Frontend và backend thống nhất API contract trước khi viết bất kỳ dòng code nào.",
+          "highlights": [
+            "API contract"
+          ]
+        },
+        {
+          "phrase": "break the contract",
+          "meaningVi": "phá vỡ contract",
+          "example": "Renaming that field would break the contract with our mobile clients.",
+          "exampleVi": "Đổi tên trường đó sẽ phá vỡ contract với các client di động của chúng tôi.",
+          "highlights": [
+            "break the contract"
+          ]
+        },
+        {
+          "phrase": "honor the contract",
+          "meaningVi": "tuân thủ contract",
+          "example": "Even after the refactor, the new service must honor the contract of the old one.",
+          "exampleVi": "Dù đã refactor, dịch vụ mới vẫn phải tuân thủ contract của dịch vụ cũ.",
+          "highlights": [
+            "honor the contract"
+          ]
+        },
+        {
+          "phrase": "contract test",
+          "meaningVi": "kiểm thử contract",
+          "example": "A contract test fails as soon as the provider changes a response field.",
+          "exampleVi": "Một contract test sẽ lỗi ngay khi bên cung cấp đổi một trường trong response.",
+          "highlights": [
+            "contract test"
+          ]
+        },
+        {
+          "phrase": "contract between services",
+          "meaningVi": "contract giữa các dịch vụ",
+          "example": "The contract between services is stored in a shared repository.",
+          "exampleVi": "Contract giữa các dịch vụ được lưu trong một repository dùng chung.",
+          "highlights": [
+            "contract between services"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This change removes a required field, so it breaks the contract. Can we add a new version of the endpoint instead?",
+          "vi": "Thay đổi này bỏ một trường bắt buộc nên phá vỡ contract. Chúng ta thêm phiên bản mới của endpoint thay vì sửa được không?",
+          "highlights": [
+            "breaks the contract"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design doc",
+          "en": "Let's write down the contract first: request body, response codes and rate limits. Then both teams can start in parallel.",
+          "vi": "Hãy viết contract trước: request body, mã phản hồi và rate limit. Sau đó hai nhóm có thể làm song song.",
+          "highlights": [
+            "contract"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident postmortem",
+          "en": "The outage happened because the provider changed the response format without telling anyone, which violated our contract with them.",
+          "vi": "Sự cố xảy ra vì bên cung cấp đổi định dạng response mà không báo ai, vi phạm contract giữa hai bên.",
+          "highlights": [
+            "contract"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Chatting with a friend",
+          "en": "A good function name is like a small contract: it tells you what you give and what you get back.",
+          "vi": "Tên hàm tốt giống như một contract nhỏ: nó cho bạn biết bạn đưa gì vào và nhận lại gì.",
+          "highlights": [
+            "contract"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "with",
+          "between",
+          "for"
+        ],
+        "notesVi": "Danh từ đếm được: sign a contract with someone, a contract for work. Phân biệt với động từ contract /kənˈtrækt/ (co lại; mắc bệnh)."
+      },
+      "meaningVi": "Hợp đồng pháp lý: văn bản thỏa thuận có giá trị ràng buộc giữa hai hay nhiều bên (hợp đồng lao động, hợp đồng với nhà cung cấp).",
+      "definitionEn": "A written agreement between people or companies that is legally binding.",
+      "senseNoteVi": "Nghĩa phổ biến trong đời sống và công việc: hợp đồng lao động (employment contract), hợp đồng với nhà cung cấp, hợp đồng thuê nhà. Đi với các động từ sign, renew, terminate, breach.",
+      "synonyms": [
+        {
+          "word": "agreement",
+          "meaningVi": "thỏa thuận",
+          "partOfSpeech": "NOUN",
+          "note": "More general; an agreement can be spoken or informal, while a contract is usually written and legally binding.",
+          "example": "We reached an agreement on the delivery date."
+        },
+        {
+          "word": "deal",
+          "meaningVi": "thỏa thuận (thương mại)",
+          "partOfSpeech": "NOUN",
+          "note": "Informal and often used for business or price negotiations; not always written.",
+          "example": "They closed a deal with a new cloud provider."
+        },
+        {
+          "word": "commitment",
+          "meaningVi": "cam kết",
+          "partOfSpeech": "NOUN",
+          "note": "Can be a promise without a legal document; a contract is formal and enforceable.",
+          "example": "The company made a commitment to support the product for five years."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "sign a contract",
+          "meaningVi": "ký hợp đồng",
+          "example": "She signed a contract with a vendor to handle our payroll.",
+          "exampleVi": "Cô ấy ký hợp đồng với một nhà cung cấp để xử lý bảng lương.",
+          "highlights": [
+            "signed a contract"
+          ]
+        },
+        {
+          "phrase": "fixed-term contract",
+          "meaningVi": "hợp đồng có thời hạn",
+          "example": "He is on a fixed-term contract that ends in December.",
+          "exampleVi": "Anh ấy làm theo hợp đồng có thời hạn, kết thúc vào tháng Mười hai.",
+          "highlights": [
+            "fixed-term contract"
+          ]
+        },
+        {
+          "phrase": "terminate a contract",
+          "meaningVi": "chấm dứt hợp đồng",
+          "example": "The company can terminate the contract with thirty days' notice.",
+          "exampleVi": "Công ty có thể chấm dứt hợp đồng nếu báo trước ba mươi ngày.",
+          "highlights": [
+            "terminate the contract"
+          ]
+        },
+        {
+          "phrase": "breach of contract",
+          "meaningVi": "vi phạm hợp đồng",
+          "example": "Missing the agreed delivery date may count as a breach of contract.",
+          "exampleVi": "Trễ ngày giao hàng đã thỏa thuận có thể bị coi là vi phạm hợp đồng.",
+          "highlights": [
+            "breach of contract"
+          ]
+        },
+        {
+          "phrase": "renew a contract",
+          "meaningVi": "gia hạn hợp đồng",
+          "example": "We need to renew the contract with our monitoring provider before it expires.",
+          "exampleVi": "Chúng ta cần gia hạn hợp đồng với nhà cung cấp giám sát trước khi hết hạn.",
+          "highlights": [
+            "renew the contract"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Vendor discussion",
+          "en": "Before we sign the contract, let's check that the uptime guarantee is written in it and not just on the website.",
+          "vi": "Trước khi ký hợp đồng, hãy kiểm tra xem cam kết uptime có được ghi trong đó chứ không chỉ trên website.",
+          "highlights": [
+            "contract"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Hiring planning",
+          "en": "The contractor's contract ends in March, so we should decide soon whether to offer a permanent position.",
+          "vi": "Hợp đồng của nhân sự thời vụ kết thúc vào tháng Ba, nên chúng ta cần sớm quyết định có đề nghị vị trí chính thức hay không.",
+          "highlights": [
+            "contract"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "I have a permanent contract now, which gives me a sense of security that my freelance years never did.",
+          "vi": "Giờ tôi có hợp đồng không thời hạn, nó cho tôi cảm giác an toàn mà những năm làm tự do chưa bao giờ có.",
+          "highlights": [
+            "contract"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work and employment",
+          "en": "Zero-hours contracts give employers flexibility but leave workers with an unpredictable income.",
+          "vi": "Hợp đồng không đảm bảo số giờ làm giúp nhà tuyển dụng linh hoạt nhưng khiến người lao động có thu nhập không ổn định.",
+          "highlights": [
+            "contracts"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Housing",
+          "en": "We read the rental contract twice before signing because of the deposit rules.",
+          "vi": "Chúng tôi đọc hợp đồng thuê nhà hai lần trước khi ký vì các quy định về tiền đặt cọc.",
+          "highlights": [
+            "contract"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "contract",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "hợp đồng"
+    },
+    {
+      "word": "contract",
+      "partOfSpeech": "VERB",
+      "meaningVi": "co lại; ký hợp đồng (trang trọng)"
+    },
+    {
+      "word": "contractor",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "nhà thầu, nhân sự theo hợp đồng"
+    },
+    {
+      "word": "contractual",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thuộc hợp đồng"
+    },
+    {
+      "word": "subcontract",
+      "partOfSpeech": "VERB",
+      "meaningVi": "thuê thầu phụ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a contract between A and B / with someone",
+      "example": "We have a contract with a data provider.",
+      "exampleVi": "Chúng tôi có hợp đồng với một nhà cung cấp dữ liệu."
+    },
+    {
+      "pattern": "the contract of + service/function (API sense)",
+      "example": "The contract of this function says it never returns null.",
+      "exampleVi": "Contract của hàm này nói rằng nó không bao giờ trả về null."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The API contract is breaking when we remove the field.",
+      "correct": "Removing the field breaks the API contract.",
+      "explanationVi": "Chủ thể của break là hành động (xóa trường), còn contract là tân ngữ bị phá vỡ."
+    },
+    {
+      "incorrect": "I made a contract with the vendor yesterday.",
+      "correct": "I signed a contract with the vendor yesterday.",
+      "explanationVi": "Collocation tự nhiên là sign a contract; make a contract nghe không tự nhiên."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "contact",
+      "explanationVi": "Contact /ˈkɒn.tækt/ = liên lạc; contract = hợp đồng. Hai từ chỉ khác một chữ r nhưng khác nghĩa hoàn toàn.",
+      "example": "Please contact me if you have questions about the contract."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "In software teams, 'contract' in the API sense is a normal term in design docs and code review; the legal sense belongs to business and HR.",
+  "ukUsNote": "Same spelling in both; the US /ˈkɑːn.trækt/ has an open 'a' sound in the first syllable.",
+  "mnemonic": "Liên tưởng: con-tract ≈ 'con' (cùng) + 'tract' (kéo) → hai bên cùng kéo về một giao kèo, cam kết với nhau.",
+  "usageNotes": [
+    "Nghĩa API: contract = cam kết về interface giữa nhà cung cấp và người dùng; thay đổi vi phạm contract gọi là breaking change.",
+    "Trọng âm: danh từ CON-tract, động từ con-TRACT."
+  ],
+  "relatedWords": [
+    "breaking change",
+    "interface",
+    "schema",
+    "SLA"
+  ],
+  "tags": [
+    "api",
+    "legal"
+  ]
+}

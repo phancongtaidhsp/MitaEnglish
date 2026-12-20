@@ -1,0 +1,258 @@
+{
+  "headword": "single source of truth",
+  "lemma": "single source of truth",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Data",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌsɪŋ.ɡəl ˈsɔːs əv ˈtruːθ/",
+    "us": "/ˌsɪŋ.ɡəl ˈsɔrs əv ˈtruθ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "for",
+          "of"
+        ],
+        "notesVi": "Cụm danh từ đếm được: a single source of truth; viết tắt SSOT. Mẫu: the single source of truth for X (nguồn sự thật duy nhất cho X), make X the single source of truth. Thường có mạo từ a/the.",
+        "plural": "single sources of truth"
+      },
+      "meaningVi": "Một nơi duy nhất lưu trữ thông tin chính thức về một thứ, để mọi người và mọi hệ thống khác đều lấy từ đó thay vì giữ bản riêng.",
+      "definitionEn": "One place that holds the official and correct version of some information, so that everyone and every system uses it instead of keeping their own copies.",
+      "senseNoteVi": "Trong thiết kế hệ thống và dữ liệu, SSOT tránh việc mỗi nơi giữ một bản khác nhau dẫn đến mâu thuẫn. Có thể là một database, một service, một file cấu hình hay một tài liệu. Hay dùng khi bàn về cấu hình, dữ liệu khách hàng và tài liệu nội bộ. Đối lập là các silo dữ liệu bị trùng lặp.",
+      "synonyms": [
+        {
+          "word": "system of record",
+          "meaningVi": "hệ thống ghi nhận chính thức",
+          "partOfSpeech": "NOUN",
+          "note": "Thuật ngữ dùng nhiều trong doanh nghiệp và dữ liệu: hệ thống mà bản ghi chính thức nằm ở đó; rất gần nghĩa.",
+          "example": "The CRM is our system of record for customer contacts."
+        },
+        {
+          "word": "authoritative source",
+          "meaningVi": "nguồn có thẩm quyền",
+          "partOfSpeech": "NOUN",
+          "note": "Nhấn mạnh độ tin cậy và thẩm quyền của nguồn; trang trọng hơn, ít mang ý \"chỉ có một\".",
+          "example": "The registry is the authoritative source for domain names."
+        },
+        {
+          "word": "golden source",
+          "meaningVi": "nguồn chuẩn",
+          "partOfSpeech": "NOUN",
+          "note": "Cách nói trong dữ liệu và tài chính cho bản dữ liệu chuẩn nhất; ít dùng ngoài lĩnh vực này.",
+          "example": "Reference data comes from the golden source each morning."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "serve as the single source of truth",
+          "meaningVi": "đóng vai trò nguồn sự thật duy nhất",
+          "example": "The configuration repository serves as the single source of truth for every environment.",
+          "exampleVi": "Repo cấu hình đóng vai trò nguồn sự thật duy nhất cho mọi môi trường.",
+          "highlights": [
+            "serves as the single source of truth"
+          ]
+        },
+        {
+          "phrase": "establish a single source of truth",
+          "meaningVi": "thiết lập một nguồn sự thật duy nhất",
+          "example": "We want to establish a single source of truth for pricing.",
+          "exampleVi": "Chúng tôi muốn thiết lập một nguồn sự thật duy nhất cho giá.",
+          "highlights": [
+            "establish a single source of truth"
+          ]
+        },
+        {
+          "phrase": "treat X as the single source of truth",
+          "meaningVi": "coi X là nguồn sự thật duy nhất",
+          "example": "Treat the database as the single source of truth, and rebuild the cache from it.",
+          "exampleVi": "Hãy coi database là nguồn sự thật duy nhất và dựng lại cache từ đó.",
+          "highlights": [
+            "single source of truth"
+          ]
+        },
+        {
+          "phrase": "a single source of truth for",
+          "meaningVi": "một nguồn sự thật duy nhất cho",
+          "example": "This wiki should be a single source of truth for onboarding.",
+          "exampleVi": "Wiki này nên là một nguồn sự thật duy nhất cho việc onboarding.",
+          "highlights": [
+            "single source of truth"
+          ]
+        },
+        {
+          "phrase": "maintain a single source of truth",
+          "meaningVi": "duy trì một nguồn sự thật duy nhất",
+          "example": "It's hard to maintain a single source of truth across ten teams.",
+          "exampleVi": "Rất khó duy trì một nguồn sự thật duy nhất giữa mười đội.",
+          "highlights": [
+            "single source of truth"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "The user service should be the single source of truth for profiles; other services must call it instead of copying the data.",
+          "vi": "User service nên là nguồn sự thật duy nhất cho hồ sơ; các service khác phải gọi nó thay vì sao chép dữ liệu.",
+          "highlights": [
+            "single source of truth"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Documentation cleanup",
+          "en": "We have three wikis with different deployment steps, so let's pick one as the single source of truth and delete the rest.",
+          "vi": "Chúng ta có ba wiki với các bước deploy khác nhau, nên hãy chọn một cái làm nguồn sự thật duy nhất và xóa phần còn lại.",
+          "highlights": [
+            "single source of truth"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "The two dashboards disagreed because each team calculated revenue separately; we need a single source of truth for the metric.",
+          "vi": "Hai dashboard lệch nhau vì mỗi đội tính doanh thu riêng; chúng ta cần một nguồn sự thật duy nhất cho chỉ số này.",
+          "highlights": [
+            "single source of truth"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Information and news",
+          "en": "Having a single source of truth is hard in the news, because every outlet tells the story in a slightly different way.",
+          "vi": "Có một nguồn sự thật duy nhất rất khó trong tin tức, vì mỗi tờ báo kể câu chuyện hơi khác nhau.",
+          "highlights": [
+            "single source of truth"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business – information management",
+          "en": "Organisations that rely on a single source of truth for their records reduce confusion, since every department works from the same figures.",
+          "vi": "Các tổ chức dựa vào một nguồn sự thật duy nhất cho hồ sơ giảm được nhầm lẫn, vì mọi phòng ban cùng làm việc từ cùng số liệu.",
+          "highlights": [
+            "single source of truth"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family planning",
+          "en": "We keep one shared calendar as the single source of truth for the family's schedule, so nobody double-books.",
+          "vi": "Gia đình mình dùng một lịch chung làm nguồn sự thật duy nhất cho lịch trình, nên không ai bị đặt trùng.",
+          "highlights": [
+            "single source of truth"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "data silo",
+          "meaningVi": "kho dữ liệu cô lập",
+          "note": "Mỗi nhóm giữ dữ liệu riêng, tách biệt và thường lệch nhau."
+        },
+        {
+          "word": "duplicated data",
+          "meaningVi": "dữ liệu trùng lặp",
+          "note": "Cùng một thông tin tồn tại ở nhiều nơi."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "source",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "nguồn"
+    },
+    {
+      "word": "truth",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự thật"
+    },
+    {
+      "word": "true",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đúng"
+    },
+    {
+      "word": "SSOT",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "viết tắt"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the single source of truth for + X",
+      "example": "The ledger is the single source of truth for payments.",
+      "exampleVi": "Sổ cái là nguồn sự thật duy nhất cho thanh toán."
+    },
+    {
+      "pattern": "make X the single source of truth",
+      "example": "Let's make the config file the single source of truth.",
+      "exampleVi": "Hãy biến file cấu hình thành nguồn sự thật duy nhất."
+    },
+    {
+      "pattern": "derive from the single source of truth",
+      "example": "All reports derive from the single source of truth.",
+      "exampleVi": "Mọi báo cáo đều được lấy từ nguồn sự thật duy nhất."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need a single truth source.",
+      "correct": "We need a single source of truth.",
+      "explanationVi": "Cụm cố định: single source of truth, không đổi thứ tự."
+    },
+    {
+      "incorrect": "It is the single source of the truth.",
+      "correct": "It is the single source of truth.",
+      "explanationVi": "Không dùng the trước truth trong cụm cố định."
+    },
+    {
+      "incorrect": "A single source of truth means a single server.",
+      "correct": "A single source of truth means one authoritative place for the data, not necessarily one server.",
+      "explanationVi": "Là một nơi chính thức duy nhất, không nhất thiết một máy chủ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "system of record",
+      "explanationVi": "Gần nghĩa; system of record nói rõ hệ thống lưu bản ghi chính thức, còn single source of truth là nguyên tắc rộng hơn để mọi nơi đều tham chiếu về một nguồn.",
+      "example": "The CRM is the system of record, and we treat it as the single source of truth."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng trong kỹ thuật, quản lý dữ liệu, tài liệu và kinh doanh. Thường nói tắt là SSOT trong văn bản.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Single = duy nhất; source = nguồn; truth = sự thật. Chỉ tin một nguồn duy nhất.",
+  "usageNotes": [
+    "Hay đi cùng database, config, documentation, metric.",
+    "Hệ quả: cập nhật một chỗ, mọi nơi cùng thấy.",
+    "Nếu có hai nơi, sẽ có lúc chúng mâu thuẫn."
+  ],
+  "relatedWords": [
+    "system of record",
+    "data silo",
+    "consistency",
+    "duplication",
+    "source control",
+    "documentation"
+  ],
+  "tags": [
+    "data",
+    "architecture",
+    "documentation"
+  ]
+}

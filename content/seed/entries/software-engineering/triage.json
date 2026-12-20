@@ -1,0 +1,242 @@
+{
+  "headword": "triage",
+  "lemma": "triage",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈtriː.ɑːʒ/",
+    "us": "/triˈɑːʒ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "",
+        "prepositions": [
+          "of",
+          "for"
+        ],
+        "notesVi": "Danh từ không đếm được: bug triage, a quick triage. Cũng dùng như động từ: to triage a ticket (triage, triages, triaged, triaging). Mẫu: triage of + danh sách vấn đề."
+      },
+      "meaningVi": "Phân loại ưu tiên (triage): xem nhanh và sắp xếp bug, ticket hay sự cố theo mức độ khẩn cấp để quyết định xử lý cái nào trước, ai xử lý.",
+      "definitionEn": "The process of sorting problems or requests by how urgent and serious they are, so that the most important ones are handled first.",
+      "senseNoteVi": "Gốc từ y tế (phân loại bệnh nhân ở phòng cấp cứu), nay rất phổ biến trong IT: bug triage, incident triage, ticket triage. Triage KHÔNG phải là sửa lỗi; nó trả lời các câu hỏi: lỗi này có thật không, mức ưu tiên là gì (P0/P1/P2), ai sẽ nhận.",
+      "synonyms": [
+        {
+          "word": "prioritization",
+          "meaningVi": "sự sắp xếp thứ tự ưu tiên",
+          "partOfSpeech": "NOUN",
+          "note": "Broader and more general: ordering any tasks by importance. Triage also includes the quick first assessment and deciding who takes each item.",
+          "example": "Prioritization of the backlog is the product owner's job."
+        },
+        {
+          "word": "sorting",
+          "meaningVi": "sự phân loại",
+          "partOfSpeech": "NOUN",
+          "note": "Plain, everyday word for putting things into groups. It does not say that urgency is the main criterion, as triage does.",
+          "example": "The sorting of incoming emails takes me twenty minutes each morning."
+        },
+        {
+          "word": "screening",
+          "meaningVi": "sự sàng lọc",
+          "partOfSpeech": "NOUN",
+          "note": "A first check that filters out items that do not need attention. Screening removes; triage ranks what remains.",
+          "example": "Initial screening of the applications removed half of the candidates."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "bug triage",
+          "meaningVi": "phân loại ưu tiên bug",
+          "example": "We hold bug triage every Tuesday, and nothing stays unowned for more than a week.",
+          "exampleVi": "Chúng tôi họp phân loại bug vào mỗi thứ Ba, và không có bug nào quá một tuần mà chưa có người nhận.",
+          "highlights": [
+            "bug triage"
+          ]
+        },
+        {
+          "phrase": "a triage meeting",
+          "meaningVi": "cuộc họp phân loại",
+          "example": "The triage meeting is short: we read each ticket, set a priority and assign an owner.",
+          "exampleVi": "Cuộc họp phân loại rất ngắn: chúng tôi đọc từng ticket, đặt mức ưu tiên và giao người phụ trách.",
+          "highlights": [
+            "triage meeting"
+          ]
+        },
+        {
+          "phrase": "initial triage",
+          "meaningVi": "bước phân loại ban đầu",
+          "example": "Initial triage showed that only two of the forty alerts needed human attention.",
+          "exampleVi": "Bước phân loại ban đầu cho thấy chỉ có hai trong bốn mươi cảnh báo cần người xử lý.",
+          "highlights": [
+            "Initial triage"
+          ]
+        },
+        {
+          "phrase": "the triage queue",
+          "meaningVi": "hàng đợi chờ phân loại",
+          "example": "New customer reports go to the triage queue before they reach the developers.",
+          "exampleVi": "Các báo cáo mới từ khách hàng vào hàng đợi chờ phân loại trước khi đến tay lập trình viên.",
+          "highlights": [
+            "triage queue"
+          ]
+        },
+        {
+          "phrase": "triage process",
+          "meaningVi": "quy trình phân loại",
+          "example": "A clear triage process stops every issue from being labelled urgent.",
+          "exampleVi": "Một quy trình phân loại rõ ràng giúp tránh việc vấn đề nào cũng bị gắn nhãn khẩn cấp.",
+          "highlights": [
+            "triage process"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Bug triage meeting",
+          "en": "During Monday's triage we marked three issues as P1 and moved the rest to the backlog.",
+          "vi": "Trong buổi triage hôm thứ Hai, chúng tôi đánh dấu ba issue là P1 và chuyển phần còn lại vào backlog.",
+          "highlights": [
+            "triage"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "On-call handover",
+          "en": "Before anyone starts fixing things, let's spend ten minutes on triage so we know which alerts are real.",
+          "vi": "Trước khi ai bắt đầu sửa, hãy dành mười phút để triage cho biết cảnh báo nào là thật.",
+          "highlights": [
+            "triage"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack, support escalation",
+          "en": "Tickets sit in triage until an engineer decides whether they are bugs or user mistakes.",
+          "vi": "Các ticket nằm ở khâu triage cho đến khi một kỹ sư quyết định đó là bug hay là lỗi của người dùng.",
+          "highlights": [
+            "triage"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you were very busy",
+          "en": "When three clients complained at once, I did a quick triage in my head: the payment bug first, the slow page second and the typo last.",
+          "vi": "Khi ba khách hàng cùng phàn nàn một lúc, tôi nhanh chóng phân loại trong đầu: lỗi thanh toán trước, trang chậm thứ hai và lỗi chính tả cuối cùng.",
+          "highlights": [
+            "triage"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Public health and hospitals",
+          "en": "In overcrowded emergency departments, effective triage ensures that patients with life-threatening conditions are treated before those with minor injuries.",
+          "vi": "Ở các khoa cấp cứu quá tải, việc phân loại hiệu quả đảm bảo bệnh nhân nguy kịch được điều trị trước những người chỉ bị thương nhẹ.",
+          "highlights": [
+            "triage"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "After a power cut at home",
+          "en": "After the power cut, my mum did triage on the fridge: she cooked what would spoil first and froze everything else.",
+          "vi": "Sau khi mất điện, mẹ tôi phân loại đồ trong tủ lạnh: nấu những thứ nhanh hỏng trước và cho phần còn lại vào ngăn đá.",
+          "highlights": [
+            "triage"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "triage",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phân loại ưu tiên"
+    },
+    {
+      "word": "triage",
+      "partOfSpeech": "VERB",
+      "meaningVi": "phân loại ưu tiên (to triage a bug)"
+    },
+    {
+      "word": "triaged",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã được phân loại (a triaged ticket)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "do / hold / run + triage",
+      "example": "We run triage on every new alert before paging anyone.",
+      "exampleVi": "Chúng tôi triage mọi cảnh báo mới trước khi gọi ai."
+    },
+    {
+      "pattern": "triage + something (verb)",
+      "example": "Could you triage these tickets before the stand-up?",
+      "exampleVi": "Bạn triage giúp những ticket này trước buổi stand-up được không?"
+    },
+    {
+      "pattern": "triage of + issues",
+      "example": "The triage of the backlog took two hours.",
+      "exampleVi": "Việc phân loại backlog mất hai tiếng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We triaged the bug, so now it is fixed.",
+      "correct": "We triaged the bug, so now it has an owner and a priority.",
+      "explanationVi": "Triage chỉ là đánh giá và phân loại, chưa phải sửa. Bug đã triage nghĩa là đã có mức ưu tiên và người nhận."
+    },
+    {
+      "incorrect": "Please do triage to the tickets.",
+      "correct": "Please triage the tickets. / Please do triage on the tickets.",
+      "explanationVi": "Triage dùng được như động từ chuyển tiếp (triage the tickets); khi dùng danh từ thì đi với on/of, không đi với to."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "prioritize",
+      "explanationVi": "Prioritize = xếp thứ tự ưu tiên cho công việc nói chung. Triage = quy trình đánh giá nhanh, phân loại và giao việc, nhất là khi quá tải.",
+      "example": "We need to prioritize the roadmap, but this morning we only have time to triage the alerts."
+    },
+    {
+      "word": "root cause analysis",
+      "explanationVi": "Triage diễn ra sớm và nhanh để quyết định ưu tiên; root cause analysis diễn ra sau, tìm nguyên nhân gốc của sự cố.",
+      "example": "Triage took ten minutes; the root cause analysis took three days."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong đội kỹ thuật, y tế và vận hành. Trong tin nhắn công việc, \"triage\" cũng hay được dùng làm động từ: \"Can you triage this?\"",
+  "ukUsNote": "Phát âm khác nhau: Anh thường nhấn âm đầu /ˈtriː.ɑːʒ/, Mỹ thường nhấn âm sau /triˈɑːʒ/ (Mỹ cũng có thể nói /ˈtriː.ɑːʒ/). Nghĩa và cách viết giống nhau.",
+  "mnemonic": "Tri- gần \"try\": thử sức \"try\" xem việc nào cứu được trước. Hoặc nhớ cảnh phòng cấp cứu: bệnh nặng nhất được khám trước.",
+  "usageNotes": [
+    "Phát âm cuối là /ɑːʒ/ như \"garage\", không đọc là \"tri-ếch\" hay \"tri-ây-gì\".",
+    "Thường đi với bug, incident, support, ticket: bug triage, incident triage.",
+    "\"Triage\" gốc tiếng Pháp (trier = chọn lọc), dùng trong quân y từ thế kỷ 19."
+  ],
+  "relatedWords": [
+    "prioritization",
+    "backlog",
+    "severity",
+    "incident",
+    "on-call",
+    "escalation"
+  ],
+  "tags": [
+    "incident",
+    "process",
+    "bugs"
+  ]
+}

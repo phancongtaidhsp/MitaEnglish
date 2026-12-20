@@ -1,0 +1,261 @@
+{
+  "headword": "I'm afraid there's a problem",
+  "lemma": "I'm afraid there's a problem",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Complaining politely",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/aɪm əˌfreɪd ðeəz ə ˈprɒbləm/",
+    "us": "/aɪm əˌfreɪd ðerz ə ˈprɑːbləm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "with"
+        ],
+        "notesVi": "Cấu trúc: I'm afraid (that) + mệnh đề. Ở đây \"afraid\" không có nghĩa sợ hãi mà là lời mở đầu lịch sự cho tin xấu. Thường thêm with/about: \"I'm afraid there's a problem with my order.\" Có thể bỏ that."
+      },
+      "meaningVi": "Tôi e là có vấn đề: cách mở đầu lịch sự để báo hoặc phàn nàn về điều không ổn mà không nghe quá gay gắt.",
+      "definitionEn": "A polite way to tell someone that something is wrong or that you have bad news for them.",
+      "senseNoteVi": "Dùng khi phàn nàn ở khách sạn, nhà hàng, cửa hàng hoặc báo tin xấu cho khách hàng. \"I'm afraid\" làm mềm câu, giúp bạn nghe lịch sự và bớt đối đầu; sau đó nên nêu rõ vấn đề và điều bạn mong muốn.",
+      "synonyms": [
+        {
+          "word": "there seems to be a problem",
+          "meaningVi": "có vẻ có vấn đề",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Even softer; it suggests you are not completely sure yet.",
+          "example": "There seems to be a problem with the Wi-Fi in my room."
+        },
+        {
+          "word": "I'm sorry to say",
+          "meaningVi": "tiếc là phải nói",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Shows more personal regret and is often used for bad news, not a complaint.",
+          "example": "I'm sorry to say that the flight has been cancelled."
+        },
+        {
+          "word": "unfortunately",
+          "meaningVi": "đáng tiếc là",
+          "partOfSpeech": "ADVERB",
+          "note": "More formal and common in writing; it states the bad news without a personal feeling.",
+          "example": "Unfortunately, the item you ordered is out of stock."
+        },
+        {
+          "word": "I'm afraid we have an issue",
+          "meaningVi": "e là chúng ta có vấn đề",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Slightly more business-like; \"issue\" sounds less serious than \"problem\".",
+          "example": "I'm afraid we have an issue with the delivery address."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "I'm afraid there's a problem with",
+          "meaningVi": "e là có vấn đề với",
+          "example": "I'm afraid there's a problem with the invoice you sent.",
+          "exampleVi": "Tôi e là có vấn đề với hóa đơn bạn đã gửi.",
+          "highlights": [
+            "I'm afraid there's a problem with"
+          ]
+        },
+        {
+          "phrase": "I'm afraid there's been a mistake",
+          "meaningVi": "e là đã có sự nhầm lẫn",
+          "example": "I'm afraid there's been a mistake; we ordered the vegetarian set.",
+          "exampleVi": "Tôi e là đã có nhầm lẫn; chúng tôi gọi suất chay.",
+          "highlights": [
+            "I'm afraid there's been a mistake"
+          ]
+        },
+        {
+          "phrase": "I'm afraid I have to",
+          "meaningVi": "e là tôi phải",
+          "example": "I'm afraid I have to ask you to turn the music down.",
+          "exampleVi": "Tôi e là tôi phải nhờ bạn vặn nhỏ nhạc xuống.",
+          "highlights": [
+            "I'm afraid I have to"
+          ]
+        },
+        {
+          "phrase": "I'm afraid it's not",
+          "meaningVi": "e là nó không",
+          "example": "I'm afraid it's not what I ordered.",
+          "exampleVi": "Tôi e là nó không phải món tôi đã gọi.",
+          "highlights": [
+            "I'm afraid it's not"
+          ]
+        },
+        {
+          "phrase": "I'm afraid so / not",
+          "meaningVi": "e là vậy / không",
+          "example": "Is the table ready? I'm afraid not, it'll be another ten minutes.",
+          "exampleVi": "Bàn đã sẵn sàng chưa? E là chưa, phải thêm mười phút nữa.",
+          "highlights": [
+            "I'm afraid not"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Reporting a defect to a vendor",
+          "en": "I'm afraid there's a problem with the latest build; the login page returns a blank screen on mobile.",
+          "vi": "Tôi e là có vấn đề với bản build mới nhất; trang đăng nhập hiện màn hình trắng trên di động.",
+          "highlights": [
+            "I'm afraid there's a problem"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer meeting",
+          "en": "I'm afraid there's a problem with the timeline: the data we need from your team hasn't arrived yet.",
+          "vi": "Tôi e là có vấn đề với tiến độ: dữ liệu chúng tôi cần từ nhóm của quý vị vẫn chưa đến.",
+          "highlights": [
+            "I'm afraid there's a problem"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to the facilities team",
+          "en": "I'm afraid there's a problem with the air conditioning in meeting room 3. Could someone take a look this afternoon?",
+          "vi": "Tôi e là máy lạnh ở phòng họp số 3 có vấn đề. Chiều nay có ai xem giúp được không?",
+          "highlights": [
+            "I'm afraid there's a problem"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you complained",
+          "en": "At a hotel in Hue, I said, \"I'm afraid there's a problem with our room; the shower isn't working.\" The staff moved us to a better room within minutes.",
+          "vi": "Ở một khách sạn tại Huế, tôi nói: \"Tôi e là phòng có vấn đề, vòi sen không hoạt động.\" Nhân viên chuyển chúng tôi sang phòng tốt hơn chỉ trong vài phút.",
+          "highlights": [
+            "I'm afraid there's a problem"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Task 2 – Customer service",
+          "en": "Employees trained to say \"I'm afraid there's a problem\" rather than \"you've made a mistake\" tend to calm tense customers and keep their trust.",
+          "vi": "Nhân viên được huấn luyện nói \"tôi e là có vấn đề\" thay vì \"bạn đã mắc lỗi\" thường làm dịu khách hàng căng thẳng và giữ được lòng tin của họ.",
+          "highlights": [
+            "I'm afraid there's a problem"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At a restaurant",
+          "en": "Excuse me, I'm afraid there's a problem with my soup; it's cold.",
+          "vi": "Xin lỗi, tôi e là món súp của tôi có vấn đề; nó bị nguội.",
+          "highlights": [
+            "I'm afraid there's a problem"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At a shop counter",
+          "en": "I'm afraid there's a problem with this charger; it doesn't fit my laptop.",
+          "vi": "Tôi e là cái sạc này có vấn đề; nó không vừa laptop của tôi.",
+          "highlights": [
+            "I'm afraid there's a problem"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "everything is fine",
+          "meaningVi": "mọi thứ đều ổn",
+          "note": "Used to say there is nothing wrong."
+        },
+        {
+          "word": "no problem at all",
+          "meaningVi": "không vấn đề gì",
+          "note": "Used to say all is well or you do not mind."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "afraid",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "sợ; trong câu này là e rằng"
+    },
+    {
+      "word": "problem",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "vấn đề"
+    },
+    {
+      "word": "problematic",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có vấn đề, gây rắc rối"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "I'm afraid (that) + clause",
+      "example": "I'm afraid the room isn't ready.",
+      "exampleVi": "Tôi e là phòng chưa sẵn sàng."
+    },
+    {
+      "pattern": "I'm afraid there's a problem with + noun",
+      "example": "I'm afraid there's a problem with my booking.",
+      "exampleVi": "Tôi e là có vấn đề với đặt chỗ của tôi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I afraid there is a problem.",
+      "correct": "I'm afraid there's a problem.",
+      "explanationVi": "Thiếu động từ be: I'm (I am) afraid."
+    },
+    {
+      "incorrect": "I'm afraid of there's a problem.",
+      "correct": "I'm afraid there's a problem.",
+      "explanationVi": "Không dùng \"of\" trước mệnh đề; \"afraid of + noun/V-ing\" nghĩa là sợ."
+    },
+    {
+      "incorrect": "I'm scared there's a problem.",
+      "correct": "I'm afraid there's a problem.",
+      "explanationVi": "Scared mang nghĩa sợ thật sự, không lịch sự mềm mỏng như afraid trong tình huống này."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "I'm afraid of",
+      "explanationVi": "I'm afraid of + danh từ nghĩa là sợ cái gì thật sự; I'm afraid + mệnh đề chỉ là cách nói lịch sự.",
+      "example": "I'm afraid of heights."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Polite and slightly formal; ideal for service situations, emails and phone calls. With close friends it can sound stiff or sarcastic.",
+  "ukUsNote": "Both British and American English use it, but it feels a little more natural and common in British English.",
+  "mnemonic": "Afraid = e rằng. Hình dung bạn \"e dè\" khi phải báo tin không vui, nên nói nhẹ nhàng trước: I'm afraid...",
+  "usageNotes": [
+    "Sau câu này hãy nêu cụ thể vấn đề và điều bạn mong muốn: \"Could you replace it?\"",
+    "Dùng \"I'm afraid so\" hoặc \"I'm afraid not\" để trả lời lịch sự câu hỏi có/không về tin xấu."
+  ],
+  "relatedWords": [
+    "there seems to be a problem",
+    "unfortunately",
+    "I'm sorry to say",
+    "I'd like to make a complaint"
+  ],
+  "tags": [
+    "complaint",
+    "polite",
+    "service"
+  ]
+}

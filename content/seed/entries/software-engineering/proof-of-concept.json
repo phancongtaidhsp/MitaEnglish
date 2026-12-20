@@ -1,0 +1,232 @@
+{
+  "headword": "proof of concept",
+  "lemma": "proof of concept",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Planning",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌpruːf əv ˈkɒn.sept/",
+    "us": "/ˌpruːf əv ˈkɑːn.sept/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "proofs of concept",
+        "prepositions": [
+          "of",
+          "for"
+        ],
+        "notesVi": "Danh từ đếm được; số nhiều là \"proofs of concept\". Viết tắt PoC hoặc POC (đọc \"pee-oh-see\"). Đứng trước danh từ thì có gạch nối: a proof-of-concept project. Đi với \"for\": a proof of concept for the new search engine."
+      },
+      "meaningVi": "Bản thử nghiệm nhỏ, làm nhanh để chứng minh một ý tưởng hoặc giải pháp kỹ thuật thực sự khả thi, trước khi đầu tư làm đầy đủ.",
+      "definitionEn": "A small, quick experiment built to show that an idea or technical solution can really work before a team spends time and money on the full version.",
+      "senseNoteVi": "Thường bỏ qua giao diện đẹp, bảo mật hay xử lý lỗi; mục tiêu là trả lời \"liệu có làm được không?\". Khác prototype (mô hình để thử trải nghiệm/thiết kế) và khác MVP (sản phẩm tối thiểu đưa cho người dùng thật).",
+      "synonyms": [
+        {
+          "word": "prototype",
+          "meaningVi": "bản mẫu",
+          "partOfSpeech": "NOUN",
+          "note": "A model of the product used to test design or how it feels. A proof of concept tests whether the idea is technically possible.",
+          "example": "The designers showed a clickable prototype of the new app."
+        },
+        {
+          "word": "pilot",
+          "meaningVi": "chương trình thí điểm",
+          "partOfSpeech": "NOUN",
+          "note": "A small real-world trial with actual users; a proof of concept is usually internal and technical.",
+          "example": "We ran a pilot with two branches before opening it to all customers."
+        },
+        {
+          "word": "feasibility study",
+          "meaningVi": "nghiên cứu tính khả thi",
+          "partOfSpeech": "NOUN",
+          "note": "A formal, often written investigation of cost, time and risk. A proof of concept actually builds something small.",
+          "example": "The feasibility study said the project would cost too much."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "build a proof of concept",
+          "meaningVi": "làm một bản PoC",
+          "example": "We built a proof of concept in a week to see whether the model could run on a phone.",
+          "exampleVi": "Chúng tôi làm một bản PoC trong một tuần để xem mô hình có chạy được trên điện thoại không.",
+          "highlights": [
+            "built a proof of concept"
+          ]
+        },
+        {
+          "phrase": "a working proof of concept",
+          "meaningVi": "PoC chạy được",
+          "example": "A working proof of concept convinced the board to fund the whole project.",
+          "exampleVi": "Một PoC chạy được đã thuyết phục ban lãnh đạo tài trợ cả dự án.",
+          "highlights": [
+            "A working proof of concept"
+          ]
+        },
+        {
+          "phrase": "a proof-of-concept project",
+          "meaningVi": "dự án PoC",
+          "example": "This is only a proof-of-concept project, so please don't use it in production.",
+          "exampleVi": "Đây chỉ là dự án PoC nên xin đừng dùng nó trên production.",
+          "highlights": [
+            "proof-of-concept project"
+          ]
+        },
+        {
+          "phrase": "move beyond the proof of concept",
+          "meaningVi": "vượt qua giai đoạn PoC",
+          "example": "The team now needs to move beyond the proof of concept and add tests and monitoring.",
+          "exampleVi": "Đội giờ cần vượt qua giai đoạn PoC và bổ sung test cùng giám sát.",
+          "highlights": [
+            "move beyond the proof of concept"
+          ]
+        },
+        {
+          "phrase": "run a proof of concept",
+          "meaningVi": "chạy thử một PoC",
+          "example": "The vendor offered to run a proof of concept with our own data.",
+          "exampleVi": "Nhà cung cấp đề nghị chạy thử một PoC với dữ liệu thật của chúng ta.",
+          "highlights": [
+            "run a proof of concept"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture meeting",
+          "en": "Before we commit to Kafka, can someone build a quick proof of concept with our real message sizes?",
+          "vi": "Trước khi chọn Kafka, ai đó có thể làm nhanh một PoC với kích thước message thật của ta không?",
+          "highlights": [
+            "proof of concept"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "The proof of concept works, but the code is a mess, so I need two more sprints to make it production-ready.",
+          "vi": "PoC chạy được nhưng code rất lộn xộn, nên tôi cần thêm hai sprint để đưa nó lên chuẩn production.",
+          "highlights": [
+            "proof of concept"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe an idea you would like to try",
+          "en": "I'd like to build a small proof of concept for an app that helps players book badminton courts nearby.",
+          "vi": "Tôi muốn làm một PoC nhỏ cho ứng dụng giúp người chơi đặt sân cầu lông gần nhà.",
+          "highlights": [
+            "proof of concept"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Innovation and business",
+          "en": "Many start-ups create a proof of concept before approaching investors, since it shows that the idea is realistic.",
+          "vi": "Nhiều công ty khởi nghiệp làm một bản chứng minh khái niệm trước khi gặp nhà đầu tư vì nó cho thấy ý tưởng khả thi.",
+          "highlights": [
+            "proof of concept"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weekend hobby",
+          "en": "My cousin made a proof of concept of a smart plant pot with a cheap sensor, just to see if it works.",
+          "vi": "Anh họ tôi làm thử một chậu cây thông minh bằng cảm biến rẻ tiền, chỉ để xem có chạy được không.",
+          "highlights": [
+            "proof of concept"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "proof of concept",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bản chứng minh khái niệm"
+    },
+    {
+      "word": "PoC",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "viết tắt của proof of concept"
+    },
+    {
+      "word": "proof",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bằng chứng"
+    },
+    {
+      "word": "concept",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khái niệm, ý tưởng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a proof of concept for + project",
+      "example": "We need a proof of concept for the new search feature.",
+      "exampleVi": "Chúng ta cần một PoC cho tính năng tìm kiếm mới."
+    },
+    {
+      "pattern": "a proof-of-concept + noun",
+      "example": "It's a proof-of-concept implementation, not the final design.",
+      "exampleVi": "Đó là bản triển khai PoC, không phải thiết kế cuối cùng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We made a proof of concept of production.",
+      "correct": "We made a proof of concept for production use / that is not production-ready.",
+      "explanationVi": "PoC không phải sản phẩm cuối. Đừng nhầm với MVP hay bản chạy thật."
+    },
+    {
+      "incorrect": "Two proof of concepts",
+      "correct": "Two proofs of concept",
+      "explanationVi": "Số nhiều là danh từ đầu: proofs of concept."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "prototype",
+      "explanationVi": "Prototype thử thiết kế hoặc trải nghiệm; proof of concept thử tính khả thi kỹ thuật.",
+      "example": "The prototype shows the screens; the proof of concept shows the engine can process the data."
+    },
+    {
+      "word": "MVP",
+      "explanationVi": "MVP là sản phẩm tối thiểu để đưa cho người dùng thật và học từ thị trường; PoC thường chỉ để nội bộ xác nhận khả thi.",
+      "example": "After the proof of concept, we shipped an MVP to ten customers."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong công nghệ, kinh doanh và nghiên cứu. Nói tắt \"PoC\" rất thường gặp trong họp.",
+  "ukUsNote": "Không khác biệt; phát âm concept: UK /ˈkɒn.sept/, US /ˈkɑːn.sept/.",
+  "mnemonic": "Proof = chứng minh, concept = ý tưởng: làm ra bằng chứng nhỏ rằng ý tưởng sống được.",
+  "usageNotes": [
+    "PoC thường là code bỏ đi (throwaway); dặn rõ đừng đưa nó lên production.",
+    "Một số người nói \"proof of value\" khi muốn chứng minh lợi ích kinh doanh, không chỉ khả thi kỹ thuật."
+  ],
+  "relatedWords": [
+    "prototype",
+    "MVP",
+    "spike",
+    "feasibility",
+    "pilot",
+    "demo"
+  ],
+  "tags": [
+    "planning",
+    "innovation",
+    "architecture"
+  ]
+}

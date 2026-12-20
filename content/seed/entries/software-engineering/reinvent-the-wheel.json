@@ -1,0 +1,220 @@
+{
+  "headword": "reinvent the wheel",
+  "lemma": "reinvent the wheel",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌriː.ɪnˈvent ðə ˈwiːl/",
+    "us": "/ˌriː.ɪnˈvent ðə ˈwiːl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "reinvents the wheel",
+          "pastSimple": "reinvented the wheel",
+          "pastParticiple": "reinvented the wheel",
+          "presentParticiple": "reinventing the wheel"
+        },
+        "prepositions": [],
+        "notesVi": "Thành ngữ cố định, giữ nguyên \"the wheel\" (không đổi thành \"a wheel\"). Chia động từ reinvent như bình thường: reinvent / reinvented / reinventing. Thường dùng ở dạng phủ định hoặc lời khuyên: Don't reinvent the wheel; There is no need to reinvent the wheel; without reinventing the wheel."
+      },
+      "meaningVi": "Làm lại từ đầu một việc đã có sẵn lời giải tốt, tức tốn công sức vô ích để tự làm thứ mà người khác đã làm xong.",
+      "definitionEn": "To waste time and effort creating something from the beginning when a good version of it already exists.",
+      "senseNoteVi": "Rất phổ biến trong phần mềm: tự viết thư viện, framework hay công cụ trong khi đã có giải pháp trưởng thành. Gần như luôn là lời cảnh báo hoặc phê bình nhẹ. Ngoại lệ: đôi khi tự làm lại là chủ ý (để học hoặc để kiểm soát hoàn toàn), khi đó có thể nói \"Sometimes it's worth reinventing the wheel\".",
+      "synonyms": [
+        {
+          "word": "duplicate effort",
+          "meaningVi": "làm trùng lặp công sức",
+          "partOfSpeech": "NOUN",
+          "note": "A noun phrase, not a verb idiom. It describes the waste but does not suggest that something good already exists to be reused.",
+          "example": "Two teams building the same tool is duplicate effort."
+        },
+        {
+          "word": "start from scratch",
+          "meaningVi": "làm lại từ đầu",
+          "partOfSpeech": "IDIOM",
+          "note": "Neutral: beginning with nothing, which may be necessary. Reinvent the wheel is always negative because the work was unnecessary.",
+          "example": "The old design was too broken, so we started from scratch."
+        }
+      ],
+      "synonymException": "Few exact synonyms exist because the idiom carries a criticism: the work already exists elsewhere. \"Duplicate effort\" and \"start from scratch\" cover parts of the meaning only, and \"redo\" is too general.",
+      "collocations": [
+        {
+          "phrase": "no need to reinvent the wheel",
+          "meaningVi": "không cần làm lại từ đầu",
+          "example": "There is no need to reinvent the wheel; the standard library already has a function for this.",
+          "exampleVi": "Không cần làm lại từ đầu; thư viện chuẩn đã có hàm cho việc này.",
+          "highlights": ["reinvent the wheel"]
+        },
+        {
+          "phrase": "don't reinvent the wheel",
+          "meaningVi": "đừng làm lại cái đã có",
+          "example": "Don't reinvent the wheel: check whether another team already built an authentication service.",
+          "exampleVi": "Đừng làm lại cái đã có: hãy kiểm tra xem đội khác đã xây dịch vụ xác thực chưa.",
+          "highlights": ["reinvent the wheel"]
+        },
+        {
+          "phrase": "waste time reinventing the wheel",
+          "meaningVi": "phí thời gian làm lại từ đầu",
+          "example": "Many young developers waste time reinventing the wheel because they don't search for existing tools.",
+          "exampleVi": "Nhiều lập trình viên trẻ phí thời gian làm lại từ đầu vì không tìm công cụ có sẵn.",
+          "highlights": ["reinventing the wheel"]
+        },
+        {
+          "phrase": "without reinventing the wheel",
+          "meaningVi": "mà không phải làm lại từ đầu",
+          "example": "Using an open-source library lets us add a calendar view without reinventing the wheel.",
+          "exampleVi": "Dùng một thư viện mã nguồn mở cho phép chúng ta thêm giao diện lịch mà không phải làm lại từ đầu.",
+          "highlights": ["reinventing the wheel"]
+        },
+        {
+          "phrase": "end up reinventing the wheel",
+          "meaningVi": "rốt cuộc lại đi làm lại cái đã có",
+          "example": "Without a shared documentation site, teams end up reinventing the wheel.",
+          "exampleVi": "Nếu không có một trang tài liệu dùng chung, các đội rốt cuộc lại làm lại cái đã có.",
+          "highlights": ["reinventing the wheel"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I see you wrote your own date parser here; are we sure we want to reinvent the wheel when the platform already has one?",
+          "vi": "Mình thấy bạn tự viết bộ phân tích ngày ở đây; chúng ta có chắc muốn làm lại từ đầu khi nền tảng đã có sẵn không?",
+          "highlights": ["reinvent the wheel"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "Building our own message broker would be reinventing the wheel, so I suggest we use the managed queue from our cloud provider.",
+          "vi": "Tự xây message broker riêng sẽ là làm lại cái đã có, nên tôi đề xuất dùng hàng đợi được quản lý của nhà cung cấp đám mây.",
+          "highlights": ["reinventing the wheel"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Cross-team meeting",
+          "en": "Before we start the new dashboard, let's ask the data team what they have, so we don't reinvent the wheel.",
+          "vi": "Trước khi bắt đầu dashboard mới, hãy hỏi đội dữ liệu xem họ có gì, để chúng ta không làm lại từ đầu.",
+          "highlights": ["reinvent the wheel"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you learned from others",
+          "en": "When I started cooking, my mother told me not to reinvent the wheel and just follow her recipes, and that really saved me from many bad dinners.",
+          "vi": "Khi mới tập nấu ăn, mẹ bảo tôi đừng làm lại từ đầu mà cứ làm theo công thức của bà, và điều đó cứu tôi khỏi nhiều bữa tối dở tệ.",
+          "highlights": ["reinvent the wheel"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Science – sharing research",
+          "en": "When research findings are published openly, scientists do not have to reinvent the wheel, and progress in the field can be much faster.",
+          "vi": "Khi kết quả nghiên cứu được công bố công khai, các nhà khoa học không phải làm lại từ đầu, và tiến bộ trong lĩnh vực này có thể nhanh hơn nhiều.",
+          "highlights": ["reinvent the wheel"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Organising a party",
+          "en": "I used last year's guest list and menu; there's no point reinventing the wheel for every birthday.",
+          "vi": "Tôi dùng lại danh sách khách và thực đơn năm ngoái; chẳng có lý do gì phải làm lại từ đầu cho mỗi sinh nhật.",
+          "highlights": ["reinventing the wheel"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "reuse",
+          "meaningVi": "tái sử dụng",
+          "note": "Using something that already exists instead of making a new one."
+        },
+        {
+          "word": "build on existing work",
+          "meaningVi": "xây tiếp trên cái đã có",
+          "note": "A neutral phrase for improving earlier work rather than repeating it."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "reinvent",
+      "partOfSpeech": "VERB",
+      "meaningVi": "phát minh lại, làm mới hoàn toàn"
+    },
+    {
+      "word": "reinvention",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tạo mới hoàn toàn"
+    },
+    {
+      "word": "invent",
+      "partOfSpeech": "VERB",
+      "meaningVi": "phát minh"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "no need to / no point (in) reinventing the wheel",
+      "example": "There's no point reinventing the wheel when a good tool exists.",
+      "exampleVi": "Chẳng ích gì khi làm lại từ đầu trong lúc đã có công cụ tốt."
+    },
+    {
+      "pattern": "try not to / avoid reinventing the wheel",
+      "example": "Try not to reinvent the wheel; ask around first.",
+      "exampleVi": "Cố đừng làm lại cái đã có; hãy hỏi quanh trước."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We should not invent the wheel again.",
+      "correct": "We should not reinvent the wheel.",
+      "explanationVi": "Thành ngữ cố định dùng reinvent, không thay bằng invent again."
+    },
+    {
+      "incorrect": "Don't reinvent a wheel.",
+      "correct": "Don't reinvent the wheel.",
+      "explanationVi": "Phải dùng mạo từ the; thành ngữ không đổi thành a wheel."
+    },
+    {
+      "incorrect": "He reinvented the wheel, so he made a great new product.",
+      "correct": "He reinvented the wheel, so he wasted weeks on something that already existed.",
+      "explanationVi": "Thành ngữ này mang nghĩa tiêu cực (làm lại vô ích), không dùng để khen sự sáng tạo."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "innovate",
+      "explanationVi": "Innovate là tạo ra điều mới, hữu ích. Reinvent the wheel là lặp lại cái đã có, không tạo thêm giá trị.",
+      "example": "Real innovation adds something new; reinventing the wheel only repeats old work."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Common idiom in spoken English and workplace writing; fine in emails and code review comments, but in very formal essays use a plainer phrase such as \"duplicate existing work\".",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Bánh xe đã được phát minh hàng nghìn năm rồi; ai ngồi chế lại bánh xe thì đang tốn thời gian một cách vô ích.",
+  "usageNotes": [
+    "Thường xuất hiện trong lời khuyên: \"Let's not reinvent the wheel\" nghĩa là hãy tìm xem đã có gì sẵn.",
+    "Trong phần mềm, thường kèm lý lẽ về chi phí bảo trì: tự viết thì phải tự sửa lỗi và bảo trì.",
+    "Nên nói nhẹ nhàng khi góp ý đồng nghiệp, ví dụ \"Are we sure we're not reinventing the wheel here?\""
+  ],
+  "relatedWords": [
+    "off-the-shelf",
+    "reuse",
+    "open source",
+    "build vs buy",
+    "from scratch",
+    "boilerplate"
+  ],
+  "tags": [
+    "idiom",
+    "design",
+    "efficiency"
+  ]
+}

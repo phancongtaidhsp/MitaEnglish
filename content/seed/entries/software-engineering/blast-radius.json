@@ -1,0 +1,211 @@
+{
+  "headword": "blast radius",
+  "lemma": "blast radius",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈblɑːst ˌreɪ.di.əs/",
+    "us": "/ˈblæst ˌreɪ.di.əs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": ["of"],
+        "notesVi": "Danh từ ghép, trong kỹ thuật thường dùng như danh từ không đếm được hoặc với mạo từ: a small blast radius, the blast radius of a change. Số nhiều (blast radii) hiếm. Động từ đi kèm: limit, reduce, contain, minimise, understand, estimate the blast radius."
+      },
+      "meaningVi": "Bán kính ảnh hưởng (của sự cố): phạm vi phần hệ thống, số người dùng hay dịch vụ bị hỏng khi một lỗi xảy ra hoặc một thay đổi rủi ro bị triển khai.",
+      "definitionEn": "The amount of damage a failure or a risky change can cause, measured by how many parts of a system or how many users are affected.",
+      "senseNoteVi": "Mượn từ vụ nổ bom (vùng bị phá hủy quanh tâm nổ). Trong triển khai và vận hành, giảm blast radius là mục tiêu chính của canary release, feature flag, cell-based architecture và quyền hạn tối thiểu. Hỏi \"What's the blast radius?\" nghĩa là \"nếu hỏng thì ảnh hưởng tới đâu?\".",
+      "synonyms": [
+        {
+          "word": "scope of impact",
+          "meaningVi": "phạm vi tác động",
+          "partOfSpeech": "NOUN",
+          "note": "A neutral, formal phrase with the same idea, used in reports. It lacks the vivid image of an explosion and is less common in spoken engineering talk.",
+          "example": "The report describes the scope of impact in terms of affected accounts."
+        },
+        {
+          "word": "fallout",
+          "meaningVi": "hậu quả lan rộng",
+          "partOfSpeech": "NOUN",
+          "note": "About the bad consequences after something has happened, including reputation or business problems. Blast radius can be estimated before anything happens.",
+          "example": "The fallout from the data leak lasted for months."
+        },
+        {
+          "word": "impact",
+          "meaningVi": "tác động",
+          "partOfSpeech": "NOUN",
+          "note": "General word for any effect, good or bad, and does not describe how far a failure spreads. Blast radius is about the spread of damage.",
+          "example": "The impact on customers was limited to the payment page."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "limit the blast radius",
+          "meaningVi": "giới hạn phạm vi ảnh hưởng",
+          "example": "Rolling out to one percent of users first limits the blast radius if something goes wrong.",
+          "exampleVi": "Triển khai trước cho một phần trăm người dùng sẽ giới hạn phạm vi ảnh hưởng nếu có gì sai.",
+          "highlights": ["limits the blast radius"]
+        },
+        {
+          "phrase": "reduce the blast radius",
+          "meaningVi": "thu hẹp phạm vi ảnh hưởng",
+          "example": "Separate credentials for each service reduce the blast radius of a leaked password.",
+          "exampleVi": "Thông tin đăng nhập riêng cho mỗi service giúp thu hẹp phạm vi ảnh hưởng của một mật khẩu bị lộ.",
+          "highlights": ["reduce the blast radius"]
+        },
+        {
+          "phrase": "a large blast radius",
+          "meaningVi": "phạm vi ảnh hưởng lớn",
+          "example": "Changing the shared load balancer has a large blast radius, so we need a rollback plan.",
+          "exampleVi": "Thay đổi bộ cân bằng tải dùng chung có phạm vi ảnh hưởng lớn, nên chúng ta cần kế hoạch rollback.",
+          "highlights": ["large blast radius"]
+        },
+        {
+          "phrase": "contain the blast radius",
+          "meaningVi": "khoanh vùng phạm vi ảnh hưởng",
+          "example": "Isolating each customer's data helps contain the blast radius of a bug.",
+          "exampleVi": "Cô lập dữ liệu của từng khách hàng giúp khoanh vùng phạm vi ảnh hưởng của một lỗi.",
+          "highlights": ["contain the blast radius"]
+        },
+        {
+          "phrase": "understand the blast radius",
+          "meaningVi": "hiểu rõ phạm vi ảnh hưởng",
+          "example": "Before you run the script on production, make sure you understand the blast radius.",
+          "exampleVi": "Trước khi chạy script trên production, hãy chắc là bạn hiểu rõ phạm vi ảnh hưởng.",
+          "highlights": ["understand the blast radius"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Deployment planning",
+          "en": "We'll deploy to a single region first; if the change is bad, the blast radius will be small and we can roll back quickly.",
+          "vi": "Chúng ta sẽ triển khai trước ở một region; nếu thay đổi có vấn đề thì phạm vi ảnh hưởng sẽ nhỏ và có thể rollback nhanh.",
+          "highlights": ["blast radius"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Reviewing a database migration",
+          "en": "What's the blast radius if this migration locks the orders table for ten minutes?",
+          "vi": "Phạm vi ảnh hưởng sẽ là gì nếu migration này khóa bảng đơn hàng trong mười phút?",
+          "highlights": ["blast radius"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security review",
+          "en": "A single admin token for every environment gives a compromised laptop a huge blast radius, so we should split the permissions.",
+          "vi": "Một token quản trị duy nhất cho mọi môi trường khiến một chiếc laptop bị xâm nhập có phạm vi ảnh hưởng rất lớn, nên chúng ta cần tách quyền.",
+          "highlights": ["blast radius"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Risk and safety",
+          "en": "In my work we think about the blast radius of every change, and I try to do the same in daily life, for example by testing a new route before I rely on it.",
+          "vi": "Trong công việc chúng tôi cân nhắc phạm vi ảnh hưởng của mỗi thay đổi, và tôi cố làm như vậy trong cuộc sống, ví dụ thử một tuyến đường mới trước khi dựa vào nó.",
+          "highlights": ["blast radius"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – digital infrastructure",
+          "en": "When a few companies control most of the world's cloud infrastructure, a single technical fault can have a blast radius that reaches banks, hospitals and schools at the same time.",
+          "vi": "Khi một vài công ty kiểm soát phần lớn hạ tầng đám mây của thế giới, một lỗi kỹ thuật đơn lẻ có thể có phạm vi ảnh hưởng chạm tới ngân hàng, bệnh viện và trường học cùng lúc.",
+          "highlights": ["blast radius"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home electronics",
+          "en": "I tried the new firmware on my old phone first, so if it broke anything the blast radius would be small.",
+          "vi": "Tôi thử bản firmware mới trên chiếc điện thoại cũ trước, nên nếu có hỏng gì thì phạm vi ảnh hưởng sẽ nhỏ.",
+          "highlights": ["blast radius"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "blast",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "vụ nổ"
+    },
+    {
+      "word": "radius",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bán kính"
+    },
+    {
+      "word": "contain",
+      "partOfSpeech": "VERB",
+      "meaningVi": "kiềm chế, khoanh vùng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the blast radius of + noun",
+      "example": "The blast radius of this bug includes all mobile users.",
+      "exampleVi": "Phạm vi ảnh hưởng của lỗi này bao gồm toàn bộ người dùng di động."
+    },
+    {
+      "pattern": "limit / reduce / contain + the blast radius",
+      "example": "Feature flags help us limit the blast radius.",
+      "exampleVi": "Feature flag giúp chúng tôi giới hạn phạm vi ảnh hưởng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The blast radius is the time the system was down.",
+      "correct": "The blast radius is how much of the system or how many users were affected.",
+      "explanationVi": "Blast radius nói về phạm vi (bao nhiêu thứ bị ảnh hưởng), không phải thời lượng sự cố."
+    },
+    {
+      "incorrect": "We should increase the blast radius.",
+      "correct": "We should reduce the blast radius.",
+      "explanationVi": "Blast radius là rủi ro, nên ta thường muốn giảm, giới hạn hoặc khoanh vùng nó, không phải tăng."
+    },
+    {
+      "incorrect": "The blast of this change is small.",
+      "correct": "The blast radius of this change is small.",
+      "explanationVi": "Phải dùng đủ cụm blast radius; không rút gọn thành blast."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "impact",
+      "explanationVi": "Impact là tác động nói chung (có thể tốt). Blast radius chỉ nói về độ lan rộng của thiệt hại khi có sự cố.",
+      "example": "The impact was serious, but the blast radius stayed inside one service."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Engineering jargon, common in operations, security and deployment discussions. It is understood in meetings and written postmortems, but is not suitable for general formal writing unless explained.",
+  "ukUsNote": "Same in both varieties. Only the vowel in \"blast\" differs: UK /ɑː/ and US /æ/.",
+  "mnemonic": "Blast = vụ nổ, radius = bán kính. Hình dung vòng tròn thiệt hại quanh tâm vụ nổ: bạn muốn vòng tròn đó càng nhỏ càng tốt.",
+  "usageNotes": [
+    "Câu hỏi quen thuộc trong design review: \"What's the blast radius?\"",
+    "Các cách giảm blast radius: canary release, feature flag, tách môi trường, giới hạn quyền, cell-based architecture.",
+    "Dùng được cả trong bảo mật: blast radius của một tài khoản bị xâm nhập."
+  ],
+  "relatedWords": [
+    "canary release",
+    "rollback",
+    "feature flag",
+    "isolation",
+    "incident",
+    "least privilege"
+  ],
+  "tags": [
+    "incident",
+    "risk",
+    "deployment"
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "headword": "low-hanging fruit",
+  "lemma": "low-hanging fruit",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Planning",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌləʊ ˌhæŋ.ɪŋ ˈfruːt/",
+    "us": "/ˌloʊ ˌhæŋ.ɪŋ ˈfruːt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": null,
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Thường không đếm được: There is plenty of low-hanging fruit. Dùng với pick / grab / go for / harvest. Viết có gạch nối khi đứng trước danh từ khác (low-hanging fruit) hoặc tách rời; cả hai đều gặp. Cũng gặp dạng \"low hanging fruit\"."
+      },
+      "meaningVi": "Việc dễ làm, tốn ít công sức nhưng mang lại lợi ích rõ ràng; thường nên làm trước khi xử lý những việc khó hơn.",
+      "definitionEn": "Tasks or opportunities that need little effort but still give a clear benefit, so people do them first.",
+      "senseNoteVi": "Nghĩa bóng từ quả chín ở cành thấp: đưa tay là hái được. Dùng khi ưu tiên công việc, tối ưu hiệu năng, cắt giảm chi phí. Lưu ý: đôi khi ngụ ý \"chỉ làm việc dễ\" mà tránh việc khó, nên cân nhắc ngữ điệu.",
+      "synonyms": [
+        {
+          "word": "quick win",
+          "meaningVi": "chiến thắng nhanh",
+          "partOfSpeech": "NOUN",
+          "note": "Very common in business; a result you get fast and visibly. Often used for the outcome, while low-hanging fruit describes the task or opportunity.",
+          "example": "Fixing the slow image loading was a quick win for the website."
+        },
+        {
+          "word": "easy win",
+          "meaningVi": "thắng lợi dễ dàng",
+          "partOfSpeech": "NOUN",
+          "note": "Almost the same, a little more casual.",
+          "example": "Updating the outdated error message is an easy win."
+        },
+        {
+          "word": "easy pickings",
+          "meaningVi": "món dễ ăn",
+          "partOfSpeech": "NOUN",
+          "note": "Suggests things that are very easy to take, sometimes with the idea of taking advantage of others. Less professional than low-hanging fruit.",
+          "example": "Unprotected servers are easy pickings for attackers."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "pick the low-hanging fruit",
+          "meaningVi": "hái trái dễ hái, làm việc dễ trước",
+          "example": "Let's pick the low-hanging fruit first and leave the big rewrite for next quarter.",
+          "exampleVi": "Hãy làm các việc dễ trước và để việc viết lại lớn sang quý sau.",
+          "highlights": [
+            "pick the low-hanging fruit"
+          ]
+        },
+        {
+          "phrase": "go for the low-hanging fruit",
+          "meaningVi": "nhắm vào việc dễ làm",
+          "example": "If we want results by Friday, we have to go for the low-hanging fruit.",
+          "exampleVi": "Nếu muốn có kết quả vào thứ Sáu thì ta phải nhắm vào những việc dễ làm.",
+          "highlights": [
+            "go for the low-hanging fruit"
+          ]
+        },
+        {
+          "phrase": "plenty of low-hanging fruit",
+          "meaningVi": "còn rất nhiều việc dễ",
+          "example": "The old reports page still has plenty of low-hanging fruit for performance.",
+          "exampleVi": "Trang báo cáo cũ vẫn còn rất nhiều việc dễ để cải thiện hiệu năng.",
+          "highlights": [
+            "plenty of low-hanging fruit"
+          ]
+        },
+        {
+          "phrase": "harvest the low-hanging fruit",
+          "meaningVi": "gặt hái những thành quả dễ",
+          "example": "We harvested the low-hanging fruit in the first week and cut our cloud bill by a fifth.",
+          "exampleVi": "Chúng tôi gặt các thành quả dễ trong tuần đầu và giảm một phần năm hóa đơn cloud.",
+          "highlights": [
+            "harvested the low-hanging fruit"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review meeting",
+          "en": "Adding an index to that one table is low-hanging fruit: ten minutes of work and the page loads twice as fast.",
+          "vi": "Thêm index cho đúng bảng đó là việc dễ ăn: mười phút làm mà trang tải nhanh gấp đôi.",
+          "highlights": [
+            "low-hanging fruit"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Roadmap discussion",
+          "en": "Before we plan a new architecture, let's list the low-hanging fruit that can reduce incidents right now.",
+          "vi": "Trước khi lên kế hoạch cho một kiến trúc mới, hãy liệt kê những việc dễ làm có thể giảm sự cố ngay bây giờ.",
+          "highlights": [
+            "low-hanging fruit"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding a new teammate",
+          "en": "For your first pull request, I'd pick some low-hanging fruit from the board, like fixing typos in the docs.",
+          "vi": "Với pull request đầu tiên, tôi gợi ý bạn chọn vài việc dễ trên board, như sửa lỗi chính tả trong tài liệu.",
+          "highlights": [
+            "low-hanging fruit"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Study habits",
+          "en": "When I have a lot of revision, I start with the low-hanging fruit, like short vocabulary lists, to build momentum.",
+          "vi": "Khi có nhiều thứ phải ôn, tôi bắt đầu bằng việc dễ như các danh sách từ vựng ngắn để lấy đà.",
+          "highlights": [
+            "low-hanging fruit"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment",
+          "en": "Cities should first target the low-hanging fruit, such as better insulation and efficient lighting, before investing in expensive new infrastructure.",
+          "vi": "Các thành phố nên nhắm vào những giải pháp dễ làm trước, như cách nhiệt tốt hơn và chiếu sáng tiết kiệm, rồi mới đầu tư hạ tầng mới đắt đỏ.",
+          "highlights": [
+            "low-hanging fruit"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Spring cleaning",
+          "en": "Clearing the old boxes from the hallway was the low-hanging fruit that made the flat feel bigger.",
+          "vi": "Dọn mấy thùng cũ khỏi hành lang là việc dễ nhất mà làm căn hộ trông rộng hơn.",
+          "highlights": [
+            "low-hanging fruit"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "heavy lifting",
+          "meaningVi": "phần việc nặng nhọc",
+          "note": "The hard, time-consuming part of a task that cannot be avoided."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "low-hanging fruit",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc dễ làm, lợi ích rõ"
+    },
+    {
+      "word": "fruit",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "quả, thành quả"
+    },
+    {
+      "word": "hang",
+      "partOfSpeech": "VERB",
+      "meaningVi": "treo, đeo"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "pick / go for the low-hanging fruit",
+      "example": "Start with the low-hanging fruit and measure the result.",
+      "exampleVi": "Hãy bắt đầu bằng việc dễ và đo kết quả."
+    },
+    {
+      "pattern": "be low-hanging fruit",
+      "example": "Upgrading the library is low-hanging fruit.",
+      "exampleVi": "Nâng cấp thư viện là việc dễ ăn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This task is a low-hanging fruit.",
+      "correct": "This task is low-hanging fruit.",
+      "explanationVi": "Thành ngữ thường dùng như danh từ không đếm được, không có mạo từ a."
+    },
+    {
+      "incorrect": "We should pick the low-hanged fruit.",
+      "correct": "We should pick the low-hanging fruit.",
+      "explanationVi": "Là hanging (đang treo), không phải hanged."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "quick win",
+      "explanationVi": "Quick win nhấn mạnh KẾT QUẢ nhanh và thấy rõ; low-hanging fruit nhấn mạnh việc dễ làm. Hai cụm thường dùng thay nhau.",
+      "example": "Compressing the images was low-hanging fruit and a quick win."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Thành ngữ phổ biến trong môi trường công sở và kinh doanh; dùng được trong họp, nhưng ít dùng trong văn bản học thuật rất trang trọng.",
+  "ukUsNote": "Không khác biệt; cả Anh và Mỹ đều dùng.",
+  "mnemonic": "Hình dung quả chín ở cành thấp: không cần thang, đưa tay là hái, nên ai cũng hái trước.",
+  "usageNotes": [
+    "Ngụ ý nên làm trước, nhưng đừng chỉ làm việc dễ: \"We've picked all the low-hanging fruit; the rest needs real work.\"",
+    "Hay gặp khi nói về tối ưu hóa, giảm chi phí cloud, SEO."
+  ],
+  "relatedWords": [
+    "quick win",
+    "prioritise",
+    "effort",
+    "impact",
+    "pick off",
+    "heavy lifting"
+  ],
+  "tags": [
+    "planning",
+    "idiom",
+    "prioritisation"
+  ]
+}

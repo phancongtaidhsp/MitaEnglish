@@ -1,0 +1,265 @@
+{
+  "headword": "consistency guarantee",
+  "lemma": "consistency guarantee",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Data",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/kənˈsɪs.tən.si ˌɡær.ən.tiː/",
+    "us": "/kənˈsɪs.tən.si ˌɡer.ən.tiː/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "for"
+        ],
+        "notesVi": "Danh từ ghép đếm được: a consistency guarantee, strong/weaker consistency guarantees (thường dùng số nhiều). Giới từ: the consistency guarantees of / provided by the database. Động từ đi kèm: provide, offer, give, weaken, relax, rely on."
+      },
+      "meaningVi": "Cam kết nhất quán: lời hứa của một hệ thống (thường là database hoặc hệ thống phân tán) về việc những lần đọc sẽ thấy dữ liệu như thế nào sau khi có ghi, ví dụ luôn thấy bản mới nhất hay có thể thấy bản cũ trong chốc lát.",
+      "definitionEn": "A promise that a data system makes about which values readers will see after a change has been written.",
+      "senseNoteVi": "Dùng khi so sánh các database hoặc thiết kế hệ thống phân tán: strong consistency (mạnh), eventual consistency (cuối cùng), read-your-writes… Người nói thường hỏi \"What consistency guarantees do we get?\" để biết có thể tin vào dữ liệu đọc được đến mức nào.",
+      "synonyms": [
+        {
+          "word": "consistency model",
+          "meaningVi": "mô hình nhất quán",
+          "partOfSpeech": "NOUN",
+          "note": "Names the whole family of rules (strong, eventual, causal). A guarantee is the specific promise a given product gives, so the two are often used together.",
+          "example": "The paper compares three consistency models for geo-replicated stores."
+        },
+        {
+          "word": "isolation level",
+          "meaningVi": "mức cô lập",
+          "partOfSpeech": "NOUN",
+          "note": "Specific to transactions in databases (read committed, serializable). It is one kind of consistency guarantee, not a general synonym.",
+          "example": "We raised the isolation level to stop two payments from overwriting each other."
+        },
+        {
+          "word": "data contract",
+          "meaningVi": "hợp đồng dữ liệu",
+          "partOfSpeech": "NOUN",
+          "note": "About the shape and meaning of the data between teams, not about when changes become visible.",
+          "example": "The data contract says that the field can never be empty."
+        },
+        {
+          "word": "delivery guarantee",
+          "meaningVi": "cam kết phân phối",
+          "partOfSpeech": "NOUN",
+          "note": "The messaging counterpart: how many times a message arrives. A consistency guarantee is about what readers see, not about how often something is delivered.",
+          "example": "The queue offers a weaker delivery guarantee than we need."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "strong consistency guarantee",
+          "meaningVi": "cam kết nhất quán mạnh",
+          "example": "The bank requires a strong consistency guarantee, because a customer must never see an old balance.",
+          "exampleVi": "Ngân hàng yêu cầu cam kết nhất quán mạnh vì khách hàng không bao giờ được thấy số dư cũ.",
+          "highlights": [
+            "strong consistency guarantee"
+          ]
+        },
+        {
+          "phrase": "weaken the consistency guarantees",
+          "meaningVi": "làm yếu bớt cam kết nhất quán",
+          "example": "We weakened the consistency guarantees on the feed to make it scale across regions.",
+          "exampleVi": "Chúng tôi làm yếu bớt cam kết nhất quán của feed để nó mở rộng được qua nhiều vùng.",
+          "highlights": [
+            "weakened the consistency guarantees"
+          ]
+        },
+        {
+          "phrase": "provide consistency guarantees",
+          "meaningVi": "cung cấp cam kết nhất quán",
+          "example": "Not every NoSQL database provides the same consistency guarantees.",
+          "exampleVi": "Không phải cơ sở dữ liệu NoSQL nào cũng cung cấp cùng một cam kết nhất quán.",
+          "highlights": [
+            "provides the same consistency guarantees"
+          ]
+        },
+        {
+          "phrase": "rely on a consistency guarantee",
+          "meaningVi": "dựa vào cam kết nhất quán",
+          "example": "Our code relies on a consistency guarantee that only holds for a single partition.",
+          "exampleVi": "Mã của chúng ta dựa vào một cam kết nhất quán chỉ đúng trong một partition.",
+          "highlights": [
+            "relies on a consistency guarantee"
+          ]
+        },
+        {
+          "phrase": "trade off consistency guarantees for availability",
+          "meaningVi": "đánh đổi cam kết nhất quán lấy tính sẵn sàng",
+          "example": "During a partition, the system trades consistency guarantees for availability.",
+          "exampleVi": "Khi mạng bị chia cắt, hệ thống đánh đổi cam kết nhất quán lấy tính sẵn sàng.",
+          "highlights": [
+            "trades consistency guarantees for availability"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "Before we choose a database for the shopping cart, we need to be clear about the consistency guarantees: can a customer see an old basket after adding an item?",
+          "vi": "Trước khi chọn database cho giỏ hàng, chúng ta cần rõ về cam kết nhất quán: khách có thể thấy giỏ hàng cũ sau khi thêm sản phẩm không?",
+          "highlights": [
+            "consistency guarantees"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging a flaky test",
+          "en": "The test only fails on the replica, which makes me think we assumed a stronger consistency guarantee than the cluster really gives.",
+          "vi": "Bài test chỉ lỗi trên replica, nên tôi nghĩ chúng ta đã giả định một cam kết nhất quán mạnh hơn cái mà cluster thực sự đưa ra.",
+          "highlights": [
+            "consistency guarantee"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Writing a design document",
+          "en": "The document should list which operations need strong consistency guarantees and which can live with a delay of a few seconds.",
+          "vi": "Tài liệu nên liệt kê thao tác nào cần cam kết nhất quán mạnh và thao tác nào chấp nhận trễ vài giây.",
+          "highlights": [
+            "consistency guarantees"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Banking and trust",
+          "en": "People expect their banks to give a clear guarantee that the balance they see is the real one, and I think that kind of consistency guarantee matters more than speed.",
+          "vi": "Mọi người mong ngân hàng cam kết rõ ràng rằng số dư họ thấy là số dư thật, và tôi nghĩ cam kết nhất quán như vậy quan trọng hơn tốc độ.",
+          "highlights": [
+            "consistency guarantee"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – distributed systems in society",
+          "en": "Online services that handle medical or financial records should offer strict consistency guarantees, even if this makes them slightly slower than services for entertainment.",
+          "vi": "Các dịch vụ trực tuyến xử lý hồ sơ y tế hoặc tài chính nên đưa ra cam kết nhất quán chặt chẽ, dù điều đó khiến chúng chậm hơn một chút so với dịch vụ giải trí.",
+          "highlights": [
+            "consistency guarantees"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "eventual consistency",
+          "meaningVi": "nhất quán cuối cùng",
+          "note": "A weaker promise: replicas may differ for a short time but will agree later."
+        },
+        {
+          "word": "no guarantee",
+          "meaningVi": "không có cam kết",
+          "note": "The system promises nothing about what readers will see."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "consistency",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính nhất quán"
+    },
+    {
+      "word": "consistent",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nhất quán"
+    },
+    {
+      "word": "guarantee",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đảm bảo"
+    },
+    {
+      "word": "guarantee",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự bảo đảm, cam kết"
+    },
+    {
+      "word": "inconsistency",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự không nhất quán"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "offer / provide + (adj) + consistency guarantees",
+      "example": "The service offers weaker consistency guarantees across regions.",
+      "exampleVi": "Dịch vụ đưa ra cam kết nhất quán yếu hơn giữa các vùng."
+    },
+    {
+      "pattern": "the consistency guarantees of + system",
+      "example": "The consistency guarantees of this store are documented clearly.",
+      "exampleVi": "Cam kết nhất quán của kho dữ liệu này được ghi rõ."
+    },
+    {
+      "pattern": "depend on / rely on + guarantee",
+      "example": "Never rely on a guarantee that the docs don't mention.",
+      "exampleVi": "Đừng bao giờ dựa vào một cam kết mà tài liệu không nhắc tới."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The database has consistency guarantee.",
+      "correct": "The database has a consistency guarantee. / The database has consistency guarantees.",
+      "explanationVi": "Danh từ đếm được, phải có mạo từ a hoặc dùng số nhiều."
+    },
+    {
+      "incorrect": "We guarantee consistent of the data.",
+      "correct": "We guarantee the consistency of the data.",
+      "explanationVi": "Consistent là tính từ; sau guarantee cần danh từ consistency."
+    },
+    {
+      "incorrect": "Strong consistency guarantee means that the system is always fast.",
+      "correct": "Strong consistency guarantee means readers always see the latest write, often at the cost of speed.",
+      "explanationVi": "Nhất quán mạnh nói về việc thấy bản mới nhất, không liên quan đến tốc độ; thường còn làm chậm hệ thống."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "consistency model",
+      "explanationVi": "Consistency model là loại quy tắc nói chung; guarantee là lời cam kết cụ thể mà một hệ thống đưa ra theo mô hình đó.",
+      "example": "The model is eventual consistency; the guarantee is that updates reach every replica within seconds."
+    },
+    {
+      "word": "ACID consistency",
+      "explanationVi": "Chữ C trong ACID nói về giữ các ràng buộc dữ liệu hợp lệ sau mỗi transaction; consistency guarantee trong hệ phân tán nói về những gì người đọc thấy sau khi ghi.",
+      "example": "ACID consistency keeps balances non-negative; a consistency guarantee tells you when the replica shows the new balance."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Technical and fairly formal; typical in architecture reviews, database documentation and papers about distributed systems. Not used in everyday conversation.",
+  "ukUsNote": "Same in British and American English; the stressed vowel of \"guarantee\" is /æ/ in UK and often /e/ in US IPA.",
+  "mnemonic": "Guarantee = lời hứa có bảo hành. Consistency guarantee = lời hứa \"đọc là thấy đúng\" của hệ thống dữ liệu.",
+  "usageNotes": [
+    "Khi đọc tài liệu database, tìm mục \"consistency\" hoặc \"read concern\" để biết hệ thống thực sự hứa gì.",
+    "Câu hỏi design review hay gặp: \"Which operations need strong consistency?\".",
+    "Liên quan chặt tới định lý CAP và PACELC: nhất quán mạnh thường đổi bằng độ trễ hoặc tính sẵn sàng."
+  ],
+  "relatedWords": [
+    "eventual consistency",
+    "strong consistency",
+    "CAP theorem",
+    "replica",
+    "isolation level",
+    "durability"
+  ],
+  "tags": [
+    "data",
+    "distributed-systems",
+    "database"
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "headword": "hand off",
+  "lemma": "hand off",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Collaboration",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈhænd ˌɒf/",
+    "us": "/ˈhænd ˌɔf/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "hands off",
+          "pastSimple": "handed off",
+          "pastParticiple": "handed off",
+          "presentParticiple": "handing off",
+          "irregular": false
+        },
+        "prepositions": [
+          "to"
+        ],
+        "notesVi": "Cụm động từ tách được: hand off the task / hand the task off. Khi tân ngữ là đại từ thì phải tách: hand it off. Người nhận đi sau to: hand it off to QA. Danh từ: a handoff (cũng viết hand-off). Đừng nhầm với tính từ hands-off (không can thiệp)."
+      },
+      "meaningVi": "Chuyển một phần công việc đang làm dở cho người hoặc nhóm khác để họ làm tiếp bước tiếp theo.",
+      "definitionEn": "To pass work that is in progress to another person, team or system so that they can continue it from that point.",
+      "senseNoteVi": "Hand off gợi hình ảnh chuyền gậy trong chạy tiếp sức: công việc đi từ bước này sang bước khác (dev sang QA, đội ngày sang đội đêm, một service sang worker nền). Người nhận thường làm tiếp một giai đoạn, còn hand over nghiêng về chuyển hẳn trách nhiệm hoặc quyền kiểm soát (khi nghỉ phép, đổi dự án). Người Mỹ dùng hand off rất phổ biến trong công việc; hai cụm này nhiều khi thay thế nhau được.",
+      "synonyms": [
+        {
+          "word": "pass on",
+          "meaningVi": "chuyển cho",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Nghĩa rộng hơn: chuyển thông tin hoặc việc cho người khác, không nhất thiết là bước tiếp theo của một quy trình.",
+          "example": "I'll pass your question on to the networking team."
+        },
+        {
+          "word": "pass along",
+          "meaningVi": "chuyển tiếp",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Gần như pass on; hay dùng với thông tin, lời nhắn, email hơn là công việc đang làm dở.",
+          "example": "Could you pass this message along to the night shift?"
+        },
+        {
+          "word": "transfer",
+          "meaningVi": "chuyển giao",
+          "partOfSpeech": "VERB",
+          "note": "Trang trọng hơn, thường dùng cho quyền sở hữu hoặc việc điều chuyển chính thức; ít mang sắc thái chuyền gậy.",
+          "example": "We transferred the ticket to the infrastructure team."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "hand off to",
+          "meaningVi": "chuyển cho",
+          "example": "Once the feature is built, we hand it off to QA.",
+          "exampleVi": "Khi tính năng làm xong, chúng tôi chuyển cho QA.",
+          "highlights": [
+            "hand it off"
+          ]
+        },
+        {
+          "phrase": "hand off a task",
+          "meaningVi": "chuyển giao một việc",
+          "example": "I'd like to hand off the migration task before my trip.",
+          "exampleVi": "Mình muốn chuyển giao việc migration trước chuyến đi.",
+          "highlights": [
+            "hand off"
+          ]
+        },
+        {
+          "phrase": "hand off the baton",
+          "meaningVi": "chuyền gậy",
+          "example": "Engineers hand off the baton to the on-call team at six.",
+          "exampleVi": "Kỹ sư chuyền gậy cho đội on-call lúc sáu giờ.",
+          "highlights": [
+            "hand off the baton"
+          ]
+        },
+        {
+          "phrase": "a clean handoff",
+          "meaningVi": "một lần bàn giao gọn gàng",
+          "example": "A clean handoff needs a clear owner and a written summary.",
+          "exampleVi": "Một lần bàn giao gọn gàng cần có người chịu trách nhiệm rõ ràng và bản tóm tắt bằng văn bản.",
+          "highlights": [
+            "handoff"
+          ]
+        },
+        {
+          "phrase": "hand off between teams",
+          "meaningVi": "bàn giao giữa các đội",
+          "example": "The hand-off between design and development is where details often get lost.",
+          "exampleVi": "Khâu bàn giao giữa thiết kế và phát triển là nơi các chi tiết hay bị thất lạc.",
+          "highlights": [
+            "hand-off"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Shift change",
+          "en": "Before I log off, I'll hand off the open incident to the on-call engineer in Europe with my notes.",
+          "vi": "Trước khi offline, mình sẽ chuyển sự cố đang mở cho kỹ sư on-call bên châu Âu kèm ghi chú.",
+          "highlights": [
+            "hand",
+            "off"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint review",
+          "en": "We hand off finished stories to QA every afternoon, so they can test while we start new work.",
+          "vi": "Mỗi chiều chúng tôi chuyển các story đã xong cho QA để họ test trong lúc chúng tôi bắt đầu việc mới.",
+          "highlights": [
+            "hand",
+            "off"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "The API should hand off long-running exports to a background worker instead of making the user wait.",
+          "vi": "API nên chuyển các tác vụ xuất dữ liệu chạy lâu cho một worker nền thay vì bắt người dùng chờ.",
+          "highlights": [
+            "hand",
+            "off"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Teamwork",
+          "en": "In a good team, people hand off their work smoothly, so the next person never has to guess what is finished.",
+          "vi": "Trong một đội tốt, mọi người chuyển việc cho nhau trơn tru, nên người tiếp theo không bao giờ phải đoán việc nào đã xong.",
+          "highlights": [
+            "hand",
+            "off"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business – communication",
+          "en": "Poor communication at the point where one department hands off a project to another is a common cause of delays and wasted effort.",
+          "vi": "Giao tiếp kém ở thời điểm một phòng ban chuyển dự án cho phòng ban khác là nguyên nhân thường gặp gây chậm trễ và lãng phí công sức.",
+          "highlights": [
+            "hands",
+            "off"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Sports",
+          "en": "In the relay, he handed off the baton to me so smoothly that we didn't lose a second.",
+          "vi": "Trong cuộc chạy tiếp sức, anh ấy chuyền gậy cho tôi mượt đến mức chúng tôi không mất một giây nào.",
+          "highlights": [
+            "handed",
+            "off"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "take over",
+          "meaningVi": "tiếp quản",
+          "note": "Người nhận nhận lại công việc hoặc trách nhiệm từ người trước."
+        },
+        {
+          "word": "pick up",
+          "meaningVi": "nhặt lại, làm tiếp",
+          "note": "Thân mật; nhận phần việc người khác bỏ dở."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "handoff",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự bàn giao (từng bước)"
+    },
+    {
+      "word": "hand-off",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cách viết có gạch nối"
+    },
+    {
+      "word": "hand over",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "bàn giao hẳn"
+    },
+    {
+      "word": "hands-off",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không can thiệp"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "hand off + object + to + person",
+      "example": "She handed off the release to Linh.",
+      "exampleVi": "Cô ấy chuyển việc phát hành cho Linh."
+    },
+    {
+      "pattern": "hand it off (pronoun splits)",
+      "example": "I'll hand it off tomorrow.",
+      "exampleVi": "Mai mình sẽ chuyển nó."
+    },
+    {
+      "pattern": "the handoff between A and B",
+      "example": "The handoff between support and engineering is slow.",
+      "exampleVi": "Khâu bàn giao giữa hỗ trợ và kỹ thuật chậm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I handed off him the task.",
+      "correct": "I handed the task off to him.",
+      "explanationVi": "Người nhận đi sau to, không đặt thẳng sau động từ như give."
+    },
+    {
+      "incorrect": "I will hand off it tomorrow.",
+      "correct": "I will hand it off tomorrow.",
+      "explanationVi": "Cụm động từ tách được: đại từ phải đứng giữa hand và off."
+    },
+    {
+      "incorrect": "The two teams have a hands-off every Friday.",
+      "correct": "The two teams have a handoff every Friday.",
+      "explanationVi": "Danh từ là handoff; hands-off là tính từ mang nghĩa không can thiệp."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "hand over",
+      "explanationVi": "Hand over thường là chuyển hẳn trách nhiệm hoặc quyền kiểm soát (khi nghỉ phép, đổi dự án, giao chìa khóa). Hand off là chuyền việc đang dở sang bước hoặc người kế tiếp trong một quy trình để họ làm tiếp. Hai cụm này hay thay thế nhau, nhất là trong tiếng Anh Mỹ.",
+      "example": "I handed over my old project to Hoa when I moved teams, then handed off each new ticket to QA."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thông dụng trong công việc; hand off đặc biệt phổ biến trong tiếng Anh Mỹ và trong ngành phần mềm, y tế (bàn giao ca) và thể thao.",
+  "ukUsNote": "Người Mỹ dùng hand off nhiều hơn; người Anh thường nói hand over hoặc handover cho cùng ngữ cảnh. Cả hai dạng danh từ handoff và hand-off đều có.",
+  "mnemonic": "Hand + off: đưa khỏi tay mình. Nhớ hình ảnh chạy tiếp sức: chuyền gậy rồi người kia chạy tiếp.",
+  "usageNotes": [
+    "Hay đi cùng QA, on-call, ticket, worker, baton.",
+    "Khi bàn giao nên có ghi chú rõ ràng: việc nào xong, việc nào dở, rủi ro là gì.",
+    "Trong hệ thống, hand off cũng dùng cho việc chuyển request sang thành phần khác xử lý."
+  ],
+  "relatedWords": [
+    "hand over",
+    "take over",
+    "delegate",
+    "on-call",
+    "QA",
+    "baton"
+  ],
+  "tags": [
+    "collaboration",
+    "teamwork",
+    "workflow"
+  ]
+}

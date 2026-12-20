@@ -1,0 +1,230 @@
+{
+  "headword": "at scale",
+  "lemma": "at scale",
+  "type": "PHRASE",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/æt ˈskeɪl/",
+    "us": "/æt ˈskeɪl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": "",
+        "prepositions": [
+          "with",
+          "for"
+        ],
+        "notesVi": "Cụm trạng ngữ (adverbial), thường đứng cuối câu hoặc sau động từ: run at scale, work at scale. Cũng dùng đầu câu: At scale, small inefficiencies become expensive. Không nói \"in scale\"."
+      },
+      "meaningVi": "Ở quy mô lớn: khi hệ thống, quy trình hay hoạt động vận hành với lượng người dùng, request, dữ liệu hoặc máy chủ rất lớn.",
+      "definitionEn": "Used about something that is done or working with a very large number of users, requests, items or machines.",
+      "senseNoteVi": "Ngụ ý rằng ở quy mô lớn thì vấn đề khác hẳn quy mô nhỏ: thứ chạy ổn với 1.000 người dùng có thể hỏng khi có 10 triệu. Rất hay gặp trong kiến trúc hệ thống, hiệu năng, vận hành (run Kafka at scale, solve problems at scale).",
+      "synonyms": [
+        {
+          "word": "on a large scale",
+          "meaningVi": "ở quy mô lớn",
+          "partOfSpeech": "PHRASE",
+          "note": "More general and more formal; used for any activity (farming, crime, production), not only technology. Less typical in engineering talk.",
+          "example": "The company produces batteries on a large scale."
+        },
+        {
+          "word": "at volume",
+          "meaningVi": "với khối lượng lớn",
+          "partOfSpeech": "PHRASE",
+          "note": "Stresses the quantity of items processed, not the system growing. Common in business and manufacturing.",
+          "example": "The printer works well at volume, handling thousands of pages a day."
+        }
+      ],
+      "synonymException": "Only two reasonably close expressions exist (on a large scale, at volume), and each differs in register or focus; no other phrase carries the same \"stays working when it grows very large\" meaning in engineering.",
+      "collocations": [
+        {
+          "phrase": "run at scale",
+          "meaningVi": "vận hành ở quy mô lớn",
+          "example": "Running a database at scale requires careful planning of backups and failover.",
+          "exampleVi": "Vận hành cơ sở dữ liệu ở quy mô lớn đòi hỏi lập kế hoạch cẩn thận cho sao lưu và failover.",
+          "highlights": [
+            "Running a database at scale"
+          ]
+        },
+        {
+          "phrase": "operate at scale",
+          "meaningVi": "hoạt động ở quy mô lớn",
+          "example": "Few companies can operate at scale without a dedicated reliability team.",
+          "exampleVi": "Rất ít công ty có thể hoạt động ở quy mô lớn mà không có đội đảm bảo độ tin cậy riêng.",
+          "highlights": [
+            "operate at scale"
+          ]
+        },
+        {
+          "phrase": "work at scale",
+          "meaningVi": "hoạt động tốt ở quy mô lớn",
+          "example": "The algorithm is elegant, but it does not work at scale.",
+          "exampleVi": "Thuật toán này rất đẹp, nhưng nó không hoạt động tốt ở quy mô lớn.",
+          "highlights": [
+            "work at scale"
+          ]
+        },
+        {
+          "phrase": "problems at scale",
+          "meaningVi": "các vấn đề ở quy mô lớn",
+          "example": "Most problems at scale come from small design choices made years ago.",
+          "exampleVi": "Hầu hết các vấn đề ở quy mô lớn đến từ những lựa chọn thiết kế nhỏ được đưa ra từ nhiều năm trước.",
+          "highlights": [
+            "problems at scale"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "A single Postgres instance is fine for now, but it won't survive at scale without read replicas.",
+          "vi": "Một instance Postgres đơn lẻ hiện giờ vẫn ổn, nhưng nó sẽ không trụ nổi ở quy mô lớn nếu không có read replica.",
+          "highlights": [
+            "at scale"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Tech talk",
+          "en": "Running Kafka at scale taught us that most outages come from configuration, not code.",
+          "vi": "Vận hành Kafka ở quy mô lớn dạy chúng tôi rằng hầu hết sự cố đến từ cấu hình, không phải từ code.",
+          "highlights": [
+            "at scale"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request comment",
+          "en": "This loop is harmless for ten items, but at scale it turns into a million database calls.",
+          "vi": "Vòng lặp này vô hại với mười phần tử, nhưng ở quy mô lớn nó biến thành một triệu lần gọi database.",
+          "highlights": [
+            "at scale"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a business you admire",
+          "en": "I admire how delivery apps can handle food orders at scale, in dozens of cities, and still bring a meal to my door in twenty minutes.",
+          "vi": "Tôi ngưỡng mộ cách các ứng dụng giao đồ ăn xử lý đơn hàng ở quy mô lớn, trong hàng chục thành phố, mà vẫn mang bữa ăn đến cửa nhà tôi trong hai mươi phút.",
+          "highlights": [
+            "at scale"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Online education",
+          "en": "Online platforms can deliver high-quality lessons at scale, giving students in remote areas access to teachers they would never otherwise meet.",
+          "vi": "Các nền tảng trực tuyến có thể cung cấp bài giảng chất lượng cao ở quy mô lớn, giúp học sinh vùng xa tiếp cận những giáo viên mà họ khó có cơ hội gặp.",
+          "highlights": [
+            "at scale"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Cooking for a wedding",
+          "en": "Cooking dinner for four is easy, but cooking at scale for a wedding of three hundred guests needs a completely different plan.",
+          "vi": "Nấu bữa tối cho bốn người thì dễ, nhưng nấu ở quy mô lớn cho đám cưới ba trăm khách thì cần một kế hoạch hoàn toàn khác.",
+          "highlights": [
+            "at scale"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "scale",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "quy mô"
+    },
+    {
+      "word": "scale",
+      "partOfSpeech": "VERB",
+      "meaningVi": "mở rộng quy mô (scale up/out)"
+    },
+    {
+      "word": "scalable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có thể mở rộng quy mô"
+    },
+    {
+      "word": "scalability",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khả năng mở rộng"
+    },
+    {
+      "word": "at scale",
+      "partOfSpeech": "PHRASE",
+      "meaningVi": "ở quy mô lớn"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "verb + at scale",
+      "example": "We deploy hundreds of services at scale every day.",
+      "exampleVi": "Chúng tôi triển khai hàng trăm service ở quy mô lớn mỗi ngày."
+    },
+    {
+      "pattern": "At scale, + clause",
+      "example": "At scale, even a one-percent failure rate means thousands of unhappy users.",
+      "exampleVi": "Ở quy mô lớn, ngay cả tỉ lệ lỗi một phần trăm cũng nghĩa là hàng nghìn người dùng không hài lòng."
+    },
+    {
+      "pattern": "noun + at scale",
+      "example": "Debugging at scale is mostly about good logging.",
+      "exampleVi": "Debug ở quy mô lớn chủ yếu là có log tốt."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We tested the app in big scale.",
+      "correct": "We tested the app at scale. / We tested the app on a large scale.",
+      "explanationVi": "Cụm cố định là \"at scale\" (hoặc \"on a large scale\"); không dùng \"in big scale\"."
+    },
+    {
+      "incorrect": "The app works at scale of 1,000 users.",
+      "correct": "The app works for up to 1,000 users.",
+      "explanationVi": "\"At scale\" không đi kèm con số; nó mô tả quy mô rất lớn nói chung. Muốn nêu con số, dùng \"up to / for\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "scalable",
+      "explanationVi": "Scalable = có khả năng mở rộng (tính từ, mô tả hệ thống). At scale = khi đang hoạt động ở quy mô lớn (trạng ngữ).",
+      "example": "A scalable design is the only way to run at scale."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Rất phổ biến trong tech và kinh doanh; nghe tự nhiên trong cả văn nói và văn viết chuyên môn.",
+  "ukUsNote": "Cách dùng và cách viết giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Scale = thang đo / quy mô. At scale = \"ở trên thang lớn\": hình dung thang đo bị kéo dài ra rất xa.",
+  "usageNotes": [
+    "Đừng dùng \"at scale\" với số cụ thể; nó chỉ quy mô rất lớn.",
+    "Hay đi với run, operate, deploy, test, work, build.",
+    "Đồng nghĩa không hoàn toàn: \"at large scale\" cũng gặp trong văn nói kỹ thuật."
+  ],
+  "relatedWords": [
+    "scalability",
+    "bottleneck",
+    "throughput",
+    "load",
+    "capacity",
+    "distributed"
+  ],
+  "tags": [
+    "performance",
+    "architecture"
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "headword": "guardrail",
+  "lemma": "guardrail",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Process",
+  "subtopic": "Limits that prevent mistakes",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈɡɑːd.reɪl/",
+    "us": "/ˈɡɑːrd.reɪl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "guardrails",
+        "prepositions": [
+          "around",
+          "for",
+          "on"
+        ],
+        "notesVi": "Danh từ đếm được, thường dùng số nhiều: put guardrails in place / around / on + hệ thống. Cũng viết tách \"guard rail\" (nghĩa đen là thanh chắn đường), nhưng trong kỹ thuật thường viết liền."
+      },
+      "meaningVi": "Rào chắn an toàn (nghĩa bóng): quy tắc, giới hạn hoặc cơ chế tự động giúp mọi người và hệ thống không đi chệch sang vùng nguy hiểm hay sai lầm.",
+      "definitionEn": "A rule, limit or automatic check that stops people or systems from making serious mistakes while they still have freedom to work.",
+      "senseNoteVi": "Nghĩa gốc là thanh chắn ở mép đường. Trong kỹ thuật, guardrail là giới hạn MỀM dẫn hướng, không chặn hết mọi việc: policy as code, giới hạn chi phí cloud, kiểm tra trong CI, bộ lọc đầu ra của mô hình AI. Khác \"restriction\" (cấm hẳn) ở chỗ vẫn cho tự do làm việc trong khuôn khổ an toàn.",
+      "synonyms": [
+        {
+          "word": "safeguard",
+          "meaningVi": "biện pháp bảo vệ",
+          "partOfSpeech": "NOUN",
+          "note": "Broader: any measure that protects against harm. A guardrail is a safeguard that keeps you inside safe limits while working.",
+          "example": "Encryption is an important safeguard for customer data."
+        },
+        {
+          "word": "safety net",
+          "meaningVi": "lưới an toàn",
+          "partOfSpeech": "NOUN",
+          "note": "Catches you after you fall; a guardrail tries to stop you from falling in the first place.",
+          "example": "Automated backups are our safety net if a migration goes wrong."
+        },
+        {
+          "word": "control",
+          "meaningVi": "biện pháp kiểm soát",
+          "partOfSpeech": "NOUN",
+          "note": "Formal word in audits and security; more about checking and enforcement than guiding behaviour.",
+          "example": "The auditors tested each access control in the system."
+        },
+        {
+          "word": "constraint",
+          "meaningVi": "ràng buộc",
+          "partOfSpeech": "NOUN",
+          "note": "Something that limits what is possible; it does not suggest protection from harm.",
+          "example": "Limited memory is the main constraint on this device."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "put guardrails in place",
+          "meaningVi": "đặt ra các rào chắn an toàn",
+          "example": "After the outage, we put guardrails in place to block risky changes on Fridays.",
+          "exampleVi": "Sau sự cố, chúng tôi đặt ra các rào chắn để chặn thay đổi rủi ro vào thứ Sáu.",
+          "highlights": [
+            "put guardrails in place"
+          ]
+        },
+        {
+          "phrase": "set up guardrails",
+          "meaningVi": "thiết lập guardrail",
+          "example": "The platform team set up guardrails so no one can create public storage buckets by accident.",
+          "exampleVi": "Nhóm platform thiết lập guardrail để không ai vô tình tạo bucket công khai.",
+          "highlights": [
+            "set up guardrails"
+          ]
+        },
+        {
+          "phrase": "guardrails around",
+          "meaningVi": "các rào chắn quanh",
+          "example": "We need clear guardrails around how the model can use customer data.",
+          "exampleVi": "Chúng ta cần guardrail rõ ràng quanh cách mô hình được dùng dữ liệu khách hàng.",
+          "highlights": [
+            "guardrails around"
+          ]
+        },
+        {
+          "phrase": "cost guardrails",
+          "meaningVi": "giới hạn kiểm soát chi phí",
+          "example": "Cost guardrails send an alert when a team's cloud spending doubles overnight.",
+          "exampleVi": "Guardrail chi phí gửi cảnh báo khi chi tiêu cloud của một nhóm tăng gấp đôi qua đêm.",
+          "highlights": [
+            "Cost guardrails"
+          ]
+        },
+        {
+          "phrase": "safety guardrails",
+          "meaningVi": "rào chắn an toàn",
+          "example": "The chatbot has safety guardrails that stop it from giving medical advice.",
+          "exampleVi": "Chatbot có các guardrail an toàn ngăn nó đưa lời khuyên y tế.",
+          "highlights": [
+            "safety guardrails"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Platform team meeting",
+          "en": "Instead of reviewing every Terraform change by hand, we added guardrails that reject anything opening port 22 to the internet.",
+          "vi": "Thay vì xem xét thủ công mọi thay đổi Terraform, chúng tôi thêm guardrail để từ chối bất cứ thứ gì mở cổng 22 ra internet.",
+          "highlights": [
+            "guardrails"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective after an incident",
+          "en": "Our deployment guardrails didn't fail; they just didn't cover database migrations, and that's the gap we're closing.",
+          "vi": "Guardrail khi deploy không hỏng; chúng chỉ không bao phủ migration cơ sở dữ liệu, và đó là lỗ hổng chúng ta đang bịt.",
+          "highlights": [
+            "guardrails"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a product manager",
+          "en": "Good guardrails let junior engineers ship quickly without needing a senior to approve every change.",
+          "vi": "Guardrail tốt cho phép kỹ sư mới ship nhanh mà không cần người cấp cao duyệt mọi thay đổi.",
+          "highlights": [
+            "guardrails"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and safety",
+          "en": "I think AI tools need strong guardrails, because people may trust their answers too much.",
+          "vi": "Tôi nghĩ các công cụ AI cần guardrail chặt chẽ, vì mọi người có thể tin quá mức vào câu trả lời của chúng.",
+          "highlights": [
+            "guardrails"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Artificial intelligence regulation",
+          "en": "Governments should establish legal guardrails that protect citizens without discouraging responsible innovation.",
+          "vi": "Chính phủ nên thiết lập các khuôn khổ pháp lý bảo vệ công dân mà không làm nản lòng đổi mới có trách nhiệm.",
+          "highlights": [
+            "guardrails"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Driving in the mountains",
+          "en": "The road to Ba Na Hills has a guardrail on every sharp bend, so I felt safe even in the rain.",
+          "vi": "Con đường lên Bà Nà có guardrail ở mọi khúc cua gấp nên tôi thấy an toàn ngay cả khi trời mưa.",
+          "highlights": [
+            "guardrail"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "free-for-all",
+          "meaningVi": "tình trạng không kiểm soát",
+          "note": "The opposite situation: no rules, so anything can happen."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "guardrail",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "rào chắn an toàn"
+    },
+    {
+      "word": "guardrails",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "các rào chắn (số nhiều)"
+    },
+    {
+      "word": "guard",
+      "partOfSpeech": "VERB",
+      "meaningVi": "bảo vệ, canh giữ"
+    },
+    {
+      "word": "rail",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thanh ray, thanh chắn"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "put + guardrails + in place / around + noun",
+      "example": "We put guardrails around production access.",
+      "exampleVi": "Chúng tôi đặt guardrail quanh quyền truy cập production."
+    },
+    {
+      "pattern": "guardrails + for + V-ing",
+      "example": "We need guardrails for deploying on Fridays.",
+      "exampleVi": "Chúng ta cần guardrail cho việc deploy vào thứ Sáu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need more guardrails to prevent errors, but it should not restrict developers anymore.",
+      "correct": "We need more guardrails to prevent errors without restricting developers.",
+      "explanationVi": "Dùng \"without restricting\" để diễn đạt guardrail KHÔNG làm mất tự do; \"anymore\" ở đây thừa và sai nghĩa."
+    },
+    {
+      "incorrect": "The guardrail were added last week.",
+      "correct": "The guardrails were added last week.",
+      "explanationVi": "Danh từ đếm được: số nhiều guardrails đi với were."
+    },
+    {
+      "incorrect": "a guardrail of the system",
+      "correct": "guardrails on / around the system",
+      "explanationVi": "Dùng giới từ on/around/for, không dùng of."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "restriction",
+      "explanationVi": "\"Restriction\" là cấm hoặc giới hạn cứng; guardrail dẫn hướng và vẫn cho người dùng tự do trong vùng an toàn.",
+      "example": "The new rule is a restriction, while the budget alert is a guardrail."
+    },
+    {
+      "word": "safety net",
+      "explanationVi": "Safety net đỡ khi đã xảy ra lỗi; guardrail ngăn lỗi xảy ra.",
+      "example": "Backups are a safety net; branch protection is a guardrail."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Rất phổ biến trong platform engineering, DevOps, AI safety và quản lý; thường là ẩn dụ từ thanh chắn trên đường.",
+  "ukUsNote": "Same in British and American English. British writers sometimes write \"guard rail\" for the road barrier; \"crash barrier\" is the British word for the road object.",
+  "mnemonic": "Guard (canh giữ) + rail (thanh chắn): thanh chắn bên đường giúp xe không rơi xuống vực, mà vẫn cho xe chạy thoải mái.",
+  "usageNotes": [
+    "Guardrail dẫn hướng, không chặn: đội vẫn tự do làm việc trong vùng an toàn.",
+    "Thường đi với động từ put in place, set up, add, enforce.",
+    "Hay dùng trong: policy as code, AI safety, cost control, branch protection."
+  ],
+  "relatedWords": [
+    "safeguard",
+    "policy as code",
+    "constraint",
+    "safety net",
+    "best practice"
+  ],
+  "tags": [
+    "process",
+    "safety",
+    "platform",
+    "governance"
+  ]
+}

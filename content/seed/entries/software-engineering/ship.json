@@ -1,0 +1,400 @@
+{
+  "headword": "ship",
+  "lemma": "ship",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Deployment",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ʃɪp/",
+    "us": "/ʃɪp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "ships",
+          "pastSimple": "shipped",
+          "pastParticiple": "shipped",
+          "presentParticiple": "shipping"
+        },
+        "prepositions": [],
+        "notesVi": "Nghĩa tech: ngoại động từ ship + a feature / a product / a fix; cũng dùng nội động từ: The feature ships next week. Gấp đôi chữ p ở quá khứ và V-ing (shipped, shipping). Không dùng \"ship up\" hay \"ship out\" cho nghĩa phát hành phần mềm."
+      },
+      "meaningVi": "Phát hành (đưa sản phẩm hoặc tính năng đến tay người dùng), tức là hoàn thành và cho ra mắt thật sự, chứ không chỉ viết xong mã.",
+      "definitionEn": "To release a product or feature to its users, so that it is really available to them.",
+      "senseNoteVi": "Từ lóng-chuyên môn rất phổ biến trong sản phẩm và startup: \"ship it\", \"ship fast\", \"ship or die\". Nhấn mạnh việc hoàn tất và đưa ra tay người dùng hơn là chỉ làm xong code. Trái nghĩa gần: to sit on / to delay.",
+      "synonyms": [
+        {
+          "word": "release",
+          "meaningVi": "phát hành",
+          "partOfSpeech": "VERB",
+          "note": "Neutral, works in formal reports. Ship is more casual and carries the sense of finishing and delivering.",
+          "example": "We released the update on Tuesday."
+        },
+        {
+          "word": "launch",
+          "meaningVi": "ra mắt",
+          "partOfSpeech": "VERB",
+          "note": "Used for products and campaigns, often with public announcement. A feature can ship quietly without a launch.",
+          "example": "The company launched its new app in Vietnam."
+        },
+        {
+          "word": "deliver",
+          "meaningVi": "giao (sản phẩm)",
+          "partOfSpeech": "VERB",
+          "note": "Stresses meeting a promise to the customer or manager, not necessarily releasing to the public.",
+          "example": "The team delivered the report on time."
+        },
+        {
+          "word": "deploy",
+          "meaningVi": "triển khai",
+          "partOfSpeech": "VERB",
+          "note": "The technical act of putting code on servers. You may deploy many times before you ship a feature to users.",
+          "example": "We deployed the service to staging."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "ship a feature",
+          "meaningVi": "phát hành một tính năng",
+          "example": "We want to ship a feature every sprint, not once a quarter.",
+          "exampleVi": "Chúng tôi muốn phát hành một tính năng mỗi sprint chứ không phải mỗi quý một lần.",
+          "highlights": [
+            "ship a feature"
+          ]
+        },
+        {
+          "phrase": "ship on time",
+          "meaningVi": "phát hành đúng hạn",
+          "example": "Cutting scope was the only way to ship on time.",
+          "exampleVi": "Cắt giảm phạm vi là cách duy nhất để phát hành đúng hạn.",
+          "highlights": [
+            "ship on time"
+          ]
+        },
+        {
+          "phrase": "ship to production",
+          "meaningVi": "phát hành lên production",
+          "example": "Nothing ships to production without a second reviewer.",
+          "exampleVi": "Không thứ gì được phát hành lên production nếu chưa có người review thứ hai.",
+          "highlights": [
+            "ships to production"
+          ]
+        },
+        {
+          "phrase": "ship fast",
+          "meaningVi": "phát hành nhanh",
+          "example": "Startups learn by shipping fast and listening to real users.",
+          "exampleVi": "Các startup học bằng cách phát hành nhanh và lắng nghe người dùng thật.",
+          "highlights": [
+            "shipping fast"
+          ]
+        },
+        {
+          "phrase": "ready to ship",
+          "meaningVi": "sẵn sàng phát hành",
+          "example": "Is the new onboarding flow ready to ship?",
+          "exampleVi": "Luồng onboarding mới đã sẵn sàng phát hành chưa?",
+          "highlights": [
+            "ready to ship"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "If we skip the animations, we can ship the new search by Thursday and polish it in the next sprint.",
+          "vi": "Nếu bỏ phần hiệu ứng, chúng ta có thể phát hành tìm kiếm mới vào thứ Năm và hoàn thiện nó ở sprint sau.",
+          "highlights": [
+            "ship"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "We shipped three features this month, but only one of them is actually used by customers.",
+          "vi": "Tháng này chúng tôi đã phát hành ba tính năng nhưng chỉ một trong số đó thực sự được khách hàng dùng.",
+          "highlights": [
+            "shipped"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Product review",
+          "en": "I'd rather ship a small version now than wait six months for a perfect one that nobody has tested.",
+          "vi": "Tôi thà phát hành một phiên bản nhỏ ngay bây giờ còn hơn chờ sáu tháng cho một bản hoàn hảo mà chưa ai thử.",
+          "highlights": [
+            "ship"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe something you made",
+          "en": "Our final-year project was a mobile app, and the proudest moment was when we finally shipped it and strangers started to download it.",
+          "vi": "Dự án năm cuối của chúng tôi là một ứng dụng di động và niềm tự hào nhất là khi chúng tôi cuối cùng phát hành nó và người lạ bắt đầu tải về.",
+          "highlights": [
+            "shipped"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business – innovation",
+          "en": "Companies that ship products quickly gain valuable feedback, but they must be careful not to sacrifice safety for speed.",
+          "vi": "Các công ty phát hành sản phẩm nhanh sẽ có được phản hồi giá trị, nhưng họ phải cẩn thận để không hy sinh an toàn vì tốc độ.",
+          "highlights": [
+            "ship"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "postpone",
+          "meaningVi": "hoãn",
+          "note": "To move to a later date."
+        },
+        {
+          "word": "scrap",
+          "meaningVi": "hủy bỏ",
+          "note": "To cancel a project before release."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "ships",
+          "pastSimple": "shipped",
+          "pastParticiple": "shipped",
+          "presentParticiple": "shipping"
+        },
+        "prepositions": [
+          "to",
+          "from",
+          "by"
+        ],
+        "notesVi": "Ngoại động từ: ship goods to a customer / from a warehouse / by sea. Cũng dùng bị động: orders are shipped within two days. Danh từ: shipment (lô hàng), shipping (vận chuyển, phí vận chuyển)."
+      },
+      "meaningVi": "Gửi hàng hóa đến nơi khác, thường bằng đường biển, đường hàng không hoặc đường bộ, đặc biệt khi bán hàng.",
+      "definitionEn": "To send goods to a customer or another place, usually by a transport company.",
+      "senseNoteVi": "Dùng trong thương mại điện tử và logistics. Dù ban đầu chỉ nói tàu thuyền, nay ship dùng cho mọi phương tiện. Cụm hay gặp: free shipping, shipping address, shipping cost.",
+      "synonyms": [
+        {
+          "word": "send",
+          "meaningVi": "gửi",
+          "partOfSpeech": "VERB",
+          "note": "The everyday word for any item or message. Ship is used for commercial goods, usually in larger quantities or by a company.",
+          "example": "I sent my cousin a gift by post."
+        },
+        {
+          "word": "dispatch",
+          "meaningVi": "điều phát, gửi đi",
+          "partOfSpeech": "VERB",
+          "note": "More formal and used by businesses; it often means sending something off quickly.",
+          "example": "The warehouse dispatches orders before noon."
+        },
+        {
+          "word": "deliver",
+          "meaningVi": "giao",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on arriving at the destination. Ship focuses on sending goods on their journey.",
+          "example": "They deliver groceries to your door."
+        },
+        {
+          "word": "transport",
+          "meaningVi": "vận chuyển",
+          "partOfSpeech": "VERB",
+          "note": "Technical and wide; moving people or goods by any means. Ship suggests a seller sending goods to a buyer.",
+          "example": "The company transports fruit by truck."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "ship an order",
+          "meaningVi": "gửi một đơn hàng",
+          "example": "We ship every order within 24 hours of payment.",
+          "exampleVi": "Chúng tôi gửi mọi đơn hàng trong vòng 24 giờ kể từ khi thanh toán.",
+          "highlights": [
+            "ship every order"
+          ]
+        },
+        {
+          "phrase": "ship internationally",
+          "meaningVi": "gửi đi quốc tế",
+          "example": "The store ships internationally, but customs fees apply.",
+          "exampleVi": "Cửa hàng gửi hàng quốc tế nhưng có áp dụng phí hải quan.",
+          "highlights": [
+            "ships internationally"
+          ]
+        },
+        {
+          "phrase": "free shipping",
+          "meaningVi": "miễn phí vận chuyển",
+          "example": "The shop offers free shipping on orders over fifty dollars.",
+          "exampleVi": "Cửa hàng miễn phí vận chuyển cho đơn hàng trên năm mươi đô la.",
+          "highlights": [
+            "free shipping"
+          ]
+        },
+        {
+          "phrase": "ship by sea",
+          "meaningVi": "gửi bằng đường biển",
+          "example": "Furniture is cheaper to ship by sea than by air.",
+          "exampleVi": "Nội thất gửi bằng đường biển rẻ hơn đường hàng không.",
+          "highlights": [
+            "ship by sea"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer support email",
+          "en": "Your order has been shipped, and you'll receive a tracking number within a few hours.",
+          "vi": "Đơn hàng của bạn đã được gửi đi và bạn sẽ nhận được mã theo dõi trong vài giờ tới.",
+          "highlights": [
+            "shipped"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Logistics meeting",
+          "en": "We can't ship the servers to the Da Nang office until customs approves the paperwork.",
+          "vi": "Chúng ta không thể gửi máy chủ đến văn phòng Đà Nẵng cho đến khi hải quan duyệt giấy tờ.",
+          "highlights": [
+            "ship"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Online shopping",
+          "en": "The seller said they would ship my camera lens tomorrow morning.",
+          "vi": "Người bán nói họ sẽ gửi ống kính máy ảnh của tôi vào sáng mai.",
+          "highlights": [
+            "ship"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "receive",
+          "meaningVi": "nhận",
+          "note": "To get something that has been sent."
+        },
+        {
+          "word": "return",
+          "meaningVi": "trả lại",
+          "note": "To send goods back to the seller."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "ship",
+      "partOfSpeech": "VERB",
+      "meaningVi": "phát hành; gửi hàng"
+    },
+    {
+      "word": "ship",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "con tàu"
+    },
+    {
+      "word": "shipment",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lô hàng"
+    },
+    {
+      "word": "shipping",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự vận chuyển, phí vận chuyển"
+    },
+    {
+      "word": "shipper",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bên gửi hàng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "ship + feature / product / fix",
+      "example": "We shipped the fix on Friday evening.",
+      "exampleVi": "Chúng tôi đã phát hành bản sửa vào tối thứ Sáu."
+    },
+    {
+      "pattern": "ship + to + customer / place",
+      "example": "They ship to more than fifty countries.",
+      "exampleVi": "Họ gửi hàng đến hơn năm mươi quốc gia."
+    },
+    {
+      "pattern": "X ships + time (intransitive)",
+      "example": "The new version ships in March.",
+      "exampleVi": "Phiên bản mới sẽ được phát hành vào tháng Ba."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We shiped the feature yesterday.",
+      "correct": "We shipped the feature yesterday.",
+      "explanationVi": "Gấp đôi phụ âm cuối p khi thêm -ed hoặc -ing: shipped, shipping."
+    },
+    {
+      "incorrect": "The feature will be ship next week.",
+      "correct": "The feature will ship next week. / will be shipped next week.",
+      "explanationVi": "Dùng ship (nội động từ) hoặc bị động be shipped; không dùng be + động từ nguyên mẫu."
+    },
+    {
+      "incorrect": "We ship the code to the server.",
+      "correct": "We deploy the code to the server.",
+      "explanationVi": "Ship là đưa sản phẩm đến người dùng; đưa mã lên máy chủ là deploy."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "deploy",
+      "explanationVi": "Deploy là đưa mã lên máy chủ/môi trường; ship là phát hành đến người dùng. Có thể deploy nhiều lần trước khi ship.",
+      "example": "We deployed the code on Friday, but we won't ship the feature until Monday."
+    },
+    {
+      "word": "release",
+      "explanationVi": "Release trung tính, hay dùng trong văn bản chính thức; ship thân mật hơn và nhấn mạnh việc hoàn tất, đến tay người dùng.",
+      "example": "The team released v2.0; everyone was proud that we finally shipped."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to informal. In product and engineering culture, \"ship\" is casual and energetic; in formal documents prefer \"release\". The transport sense is neutral and common in business English.",
+  "ukUsNote": "Same in British and American English. In British English \"post\" is often used for sending by mail, and \"ship\" for large goods.",
+  "mnemonic": "Ship = con tàu chở hàng ra khơi. Hãy hình dung tính năng của bạn lên tàu và rời bến: chỉ khi tàu đi thì người dùng mới nhận được.",
+  "usageNotes": [
+    "Văn hóa startup: \"Ship early, ship often\".",
+    "\"Ship it\" là lời duyệt thân mật trong code review (thường kèm emoji).",
+    "Không nhầm với deploy: deploy là kỹ thuật, ship là chuyện sản phẩm đến tay người dùng."
+  ],
+  "relatedWords": [
+    "release",
+    "deploy",
+    "launch",
+    "shipment",
+    "delivery",
+    "feature"
+  ],
+  "tags": [
+    "release",
+    "product",
+    "logistics"
+  ]
+}

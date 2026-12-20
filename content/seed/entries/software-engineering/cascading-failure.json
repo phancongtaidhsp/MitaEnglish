@@ -1,0 +1,247 @@
+{
+  "headword": "cascading failure",
+  "lemma": "cascading failure",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "Failures that spread",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/kæsˌkeɪ.dɪŋ ˈfeɪl.jər/",
+    "us": "/kæsˌkeɪ.dɪŋ ˈfeɪl.jɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "cascading failures",
+        "prepositions": [
+          "across",
+          "through",
+          "of"
+        ],
+        "notesVi": "Danh từ ghép đếm được: a cascading failure, cascading failures. \"Cascading\" là tính từ (từ động từ cascade = đổ xuống như thác). Mẫu: trigger / cause / prevent / avoid a cascading failure; a cascading failure across services."
+      },
+      "meaningVi": "Lỗi dây chuyền: sự cố ở một thành phần làm các thành phần khác quá tải hoặc hỏng theo, rồi lan ra khiến cả hệ thống sập.",
+      "definitionEn": "A failure in which the breakdown of one part puts extra load on other parts, so they fail too, one after another.",
+      "senseNoteVi": "Thường xảy ra khi một dịch vụ chậm khiến nơi gọi nó chất đống request, hết thread hoặc retry dồn dập. Đặc trưng là SỰ LAN RỘNG. Khác single point of failure (một điểm duy nhất làm sập hệ thống). Các biện pháp phòng: circuit breaker, timeout, backoff, load shedding, bulkhead.",
+      "synonyms": [
+        {
+          "word": "chain reaction",
+          "meaningVi": "phản ứng dây chuyền",
+          "partOfSpeech": "NOUN",
+          "note": "General word, also used in chemistry and everyday life; it does not mean a technical failure by itself.",
+          "example": "One small argument set off a chain reaction in the team."
+        },
+        {
+          "word": "domino effect",
+          "meaningVi": "hiệu ứng domino",
+          "partOfSpeech": "NOUN",
+          "note": "Informal and visual; used in news and business talk. Cascading failure is the precise engineering term.",
+          "example": "The supplier's bankruptcy had a domino effect on the whole industry."
+        },
+        {
+          "word": "knock-on effect",
+          "meaningVi": "hệ quả kéo theo",
+          "partOfSpeech": "NOUN",
+          "note": "British-leaning and milder; one event causes further events, not always failures.",
+          "example": "Rising fuel prices had a knock-on effect on food costs."
+        },
+        {
+          "word": "ripple effect",
+          "meaningVi": "hiệu ứng lan toả",
+          "partOfSpeech": "NOUN",
+          "note": "Spreading effects that become weaker with distance; a cascading failure usually gets worse as it spreads.",
+          "example": "The policy change had a ripple effect across several departments."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "trigger a cascading failure",
+          "meaningVi": "gây ra lỗi dây chuyền",
+          "example": "A bad config push triggered a cascading failure across the whole region.",
+          "exampleVi": "Một lần đẩy cấu hình sai đã gây ra lỗi dây chuyền trên cả khu vực.",
+          "highlights": [
+            "triggered a cascading failure"
+          ]
+        },
+        {
+          "phrase": "prevent cascading failures",
+          "meaningVi": "ngăn lỗi dây chuyền",
+          "example": "Timeouts and circuit breakers help prevent cascading failures between services.",
+          "exampleVi": "Timeout và circuit breaker giúp ngăn lỗi dây chuyền giữa các dịch vụ.",
+          "highlights": [
+            "prevent cascading failures"
+          ]
+        },
+        {
+          "phrase": "avoid a cascading failure",
+          "meaningVi": "tránh lỗi dây chuyền",
+          "example": "By shedding low-priority traffic, we avoided a cascading failure during the sale.",
+          "exampleVi": "Bằng cách loại bỏ lưu lượng ưu tiên thấp, chúng tôi đã tránh được lỗi dây chuyền trong đợt giảm giá.",
+          "highlights": [
+            "avoided a cascading failure"
+          ]
+        },
+        {
+          "phrase": "a cascading failure across",
+          "meaningVi": "lỗi dây chuyền lan khắp",
+          "example": "The postmortem described a cascading failure across eleven microservices.",
+          "exampleVi": "Báo cáo hậu kiểm mô tả một lỗi dây chuyền lan khắp mười một microservice.",
+          "highlights": [
+            "a cascading failure across"
+          ]
+        },
+        {
+          "phrase": "risk of cascading failure",
+          "meaningVi": "nguy cơ lỗi dây chuyền",
+          "example": "Unlimited retries increase the risk of cascading failure.",
+          "exampleVi": "Retry không giới hạn làm tăng nguy cơ lỗi dây chuyền.",
+          "highlights": [
+            "risk of cascading failure"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "The slow database made every API call wait, the threads ran out, and what began as one slow query became a cascading failure.",
+          "vi": "Cơ sở dữ liệu chậm khiến mọi lệnh gọi API phải chờ, thread cạn kiệt, và một truy vấn chậm đã trở thành lỗi dây chuyền.",
+          "highlights": [
+            "cascading failure"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review of a payment service",
+          "en": "If the fraud service goes down, will checkout hang too? I'm worried about a cascading failure here.",
+          "vi": "Nếu dịch vụ chống gian lận sập thì checkout có treo theo không? Tôi lo về lỗi dây chuyền ở chỗ này.",
+          "highlights": [
+            "cascading failure"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem meeting",
+          "en": "The retries from the mobile app tripled traffic to the recovering service, so the cascading failure kept going for an hour.",
+          "vi": "Các lần retry từ ứng dụng di động làm lưu lượng tới dịch vụ đang phục hồi tăng gấp ba, nên lỗi dây chuyền kéo dài một giờ.",
+          "highlights": [
+            "cascading failure"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Power cuts and technology",
+          "en": "When the power goes out, a cascading failure can follow, because traffic lights, phones and hospitals all depend on it.",
+          "vi": "Khi mất điện, một sự cố dây chuyền có thể xảy ra, vì đèn giao thông, điện thoại và bệnh viện đều phụ thuộc vào nó.",
+          "highlights": [
+            "cascading failure"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Infrastructure and society",
+          "en": "A cascading failure in the national grid can paralyse transport, healthcare and communications within hours.",
+          "vi": "Một sự cố dây chuyền trong lưới điện quốc gia có thể làm tê liệt giao thông, y tế và truyền thông trong vài giờ.",
+          "highlights": [
+            "cascading failure"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "isolated failure",
+          "meaningVi": "lỗi cô lập",
+          "note": "A failure that stays in one component and does not spread."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "cascade",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đổ dồn, lan truyền như thác"
+    },
+    {
+      "word": "cascade",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "chuỗi, thác nước nhỏ"
+    },
+    {
+      "word": "cascading",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "mang tính dây chuyền"
+    },
+    {
+      "word": "failure",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự cố, sự hỏng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a cascading failure + across / through + systems",
+      "example": "A cascading failure through the queue stopped all workers.",
+      "exampleVi": "Một lỗi dây chuyền qua hàng đợi đã dừng mọi worker."
+    },
+    {
+      "pattern": "be vulnerable to + cascading failures",
+      "example": "Tightly coupled systems are vulnerable to cascading failures.",
+      "exampleVi": "Các hệ thống gắn kết chặt dễ bị lỗi dây chuyền."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "a cascade failure",
+      "correct": "a cascading failure",
+      "explanationVi": "Cụm chuẩn là \"cascading failure\" (đôi khi \"cascade failure\"); ưu tiên dạng -ing."
+    },
+    {
+      "incorrect": "The failure cascading was bad.",
+      "correct": "The cascading failure was bad.",
+      "explanationVi": "Khi là tính từ đứng trước danh từ, dùng \"cascading failure\"."
+    },
+    {
+      "incorrect": "a cascading failure of one service",
+      "correct": "the failure of one service caused a cascading failure",
+      "explanationVi": "Cascading failure là kết quả lan rộng, không phải lỗi của chỉ một dịch vụ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "single point of failure",
+      "explanationVi": "Single point of failure là MỘT thành phần mà nếu hỏng thì cả hệ thống ngừng; cascading failure là cách sự cố LAN RỘNG sang các thành phần khác.",
+      "example": "A single point of failure can start a cascading failure."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ tiêu chuẩn trong SRE, postmortem và hạ tầng; cũng dùng cho lưới điện, tài chính.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Cascade = thác nước nhiều bậc: nước đổ từ bậc trên xuống các bậc dưới. Lỗi đổ từ dịch vụ này sang dịch vụ khác.",
+  "usageNotes": [
+    "Thường có nguyên nhân gốc (root cause) và các lỗi lan truyền (secondary failures).",
+    "Phòng ngừa: timeout, circuit breaker, backoff, load shedding.",
+    "Dùng nhiều trong postmortem."
+  ],
+  "relatedWords": [
+    "circuit breaker",
+    "load shedding",
+    "retry storm",
+    "blast radius",
+    "single point of failure"
+  ],
+  "tags": [
+    "reliability",
+    "incident",
+    "distributed-systems"
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "headword": "go live",
+  "lemma": "go live",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Deployment",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ɡəʊ ˈlaɪv/",
+    "us": "/ɡoʊ ˈlaɪv/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "goes live",
+          "pastSimple": "went live",
+          "pastParticiple": "gone live",
+          "presentParticiple": "going live",
+          "irregular": true
+        },
+        "prepositions": [
+          "with",
+          "on"
+        ],
+        "notesVi": "Nội động từ, bất quy tắc: go – went – gone. Live ở đây là tính từ /laɪv/ (không phải động từ /lɪv/). Dùng với thời điểm: go live on Monday / at midnight, hoặc go live with + sản phẩm. Danh từ: go-live (có gạch nối), go-live date."
+      },
+      "meaningVi": "Chính thức hoạt động: bắt đầu chạy thật cho người dùng, tức là đưa hệ thống, website hoặc tính năng ra môi trường production thay vì thử nghiệm.",
+      "definitionEn": "To start working in the real world for actual users, after being built and tested.",
+      "senseNoteVi": "Rất thông dụng trong quản lý dự án và phát hành: ngày go-live là ngày hệ thống chính thức mở cho người dùng. Trong ngành truyền thông, go live cũng có nghĩa là bắt đầu phát trực tiếp.",
+      "synonyms": [
+        {
+          "word": "launch",
+          "meaningVi": "ra mắt",
+          "partOfSpeech": "VERB",
+          "note": "Often used with a product (to launch an app) and can be transitive. Go live is intransitive and focuses on the system starting to operate.",
+          "example": "We launch the new app next week."
+        },
+        {
+          "word": "release",
+          "meaningVi": "phát hành",
+          "partOfSpeech": "VERB",
+          "note": "More general; a release can happen to testers or to users. Go live means that the real users are using it.",
+          "example": "The beta was released to a small group."
+        },
+        {
+          "word": "deploy",
+          "meaningVi": "triển khai",
+          "partOfSpeech": "VERB",
+          "note": "The technical act of putting code onto servers. A deploy can finish without the feature going live (for example when it is hidden behind a flag).",
+          "example": "We deployed the code on Friday, but the feature went live on Monday."
+        },
+        {
+          "word": "roll out",
+          "meaningVi": "triển khai dần",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Suggests a gradual spread to more users. Go live is a single moment; roll out is a process.",
+          "example": "The feature is rolling out to ten percent of users."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "go live on",
+          "meaningVi": "chính thức hoạt động vào",
+          "example": "The new payment gateway will go live on 1 March.",
+          "exampleVi": "Cổng thanh toán mới sẽ chính thức hoạt động vào ngày 1 tháng 3.",
+          "highlights": [
+            "go live on"
+          ]
+        },
+        {
+          "phrase": "go live with",
+          "meaningVi": "đưa vào hoạt động",
+          "example": "We plan to go live with the first module in the spring.",
+          "exampleVi": "Chúng tôi dự định đưa mô-đun đầu tiên vào hoạt động vào mùa xuân.",
+          "highlights": [
+            "go live with"
+          ]
+        },
+        {
+          "phrase": "go-live date",
+          "meaningVi": "ngày chính thức hoạt động",
+          "example": "The go-live date moved twice because of security issues.",
+          "exampleVi": "Ngày go-live đã dời hai lần vì các vấn đề bảo mật.",
+          "highlights": [
+            "go-live date"
+          ]
+        },
+        {
+          "phrase": "before we go live",
+          "meaningVi": "trước khi chính thức chạy",
+          "example": "Let's test the rollback script before we go live.",
+          "exampleVi": "Hãy kiểm thử script rollback trước khi chúng ta chính thức chạy.",
+          "highlights": [
+            "before we go live"
+          ]
+        },
+        {
+          "phrase": "go live in production",
+          "meaningVi": "chính thức chạy trên production",
+          "example": "The service went live in production without a single alert.",
+          "exampleVi": "Dịch vụ đã chính thức chạy trên production mà không có một cảnh báo nào.",
+          "highlights": [
+            "went live in production"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Project status meeting",
+          "en": "If nothing blocks us, the customer portal goes live next Tuesday at 6 a.m. Vietnam time.",
+          "vi": "Nếu không có gì cản trở, cổng khách hàng sẽ chính thức hoạt động vào sáng thứ Ba tuần sau lúc 6 giờ theo giờ Việt Nam.",
+          "highlights": [
+            "goes live"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Checklist review",
+          "en": "We can't go live until security signs off and the on-call schedule for launch week is confirmed.",
+          "vi": "Chúng ta không thể go live cho đến khi bộ phận bảo mật duyệt và lịch trực cho tuần ra mắt được xác nhận.",
+          "highlights": [
+            "go live"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to stakeholders",
+          "en": "The new inventory system went live this morning, and the first orders are already flowing through it.",
+          "vi": "Hệ thống tồn kho mới đã chính thức hoạt động sáng nay và những đơn hàng đầu tiên đã chạy qua nó.",
+          "highlights": [
+            "went live"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe an exciting event at work",
+          "en": "The most exciting moment was when our online booking system finally went live and I watched the first customers use it.",
+          "vi": "Khoảnh khắc thú vị nhất là khi hệ thống đặt chỗ trực tuyến của chúng tôi cuối cùng cũng chính thức hoạt động và tôi xem những khách đầu tiên sử dụng nó.",
+          "highlights": [
+            "went live"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government – digital services",
+          "en": "Before a public online service goes live, it should be tested with real citizens to make sure that elderly users are not left behind.",
+          "vi": "Trước khi một dịch vụ công trực tuyến chính thức hoạt động, nó nên được thử nghiệm với người dân thực để bảo đảm người cao tuổi không bị bỏ lại phía sau.",
+          "highlights": [
+            "goes live"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Social media",
+          "en": "My favourite band is going live on Instagram tonight at nine.",
+          "vi": "Ban nhạc tôi thích sẽ phát trực tiếp trên Instagram tối nay lúc chín giờ.",
+          "highlights": [
+            "going live"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "take offline",
+          "meaningVi": "ngừng hoạt động",
+          "note": "To make a system unavailable to users."
+        },
+        {
+          "word": "decommission",
+          "meaningVi": "ngừng sử dụng hẳn",
+          "note": "To permanently stop using an old system."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "go live",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "chính thức hoạt động"
+    },
+    {
+      "word": "go-live",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thời điểm chính thức hoạt động"
+    },
+    {
+      "word": "live",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đang hoạt động, trực tiếp"
+    },
+    {
+      "word": "goes live",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "(ngôi thứ ba) chính thức hoạt động"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "go live + on / at + time",
+      "example": "The service will go live at midnight.",
+      "exampleVi": "Dịch vụ sẽ chính thức hoạt động lúc nửa đêm."
+    },
+    {
+      "pattern": "go live with + product",
+      "example": "We went live with the new CRM in June.",
+      "exampleVi": "Chúng tôi đưa CRM mới vào hoạt động vào tháng Sáu."
+    },
+    {
+      "pattern": "be ready to go live",
+      "example": "Is the migration ready to go live?",
+      "exampleVi": "Việc migration đã sẵn sàng để chạy thật chưa?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The site was gone live yesterday.",
+      "correct": "The site went live yesterday.",
+      "explanationVi": "Went là quá khứ đơn; gone live chỉ đi sau have/has/had: The site has gone live."
+    },
+    {
+      "incorrect": "We will go to live next week.",
+      "correct": "We will go live next week.",
+      "explanationVi": "Go live là cụm cố định, không thêm to; live ở đây là tính từ."
+    },
+    {
+      "incorrect": "We went lived on Monday.",
+      "correct": "We went live on Monday.",
+      "explanationVi": "Live đứng nguyên dạng tính từ, không chia -d."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "deploy",
+      "explanationVi": "Deploy là hành động kỹ thuật đưa mã lên máy chủ; go live là thời điểm người dùng thật bắt đầu dùng.",
+      "example": "The code was deployed on Friday and went live on Monday."
+    },
+    {
+      "word": "launch",
+      "explanationVi": "Launch hay dùng với sản phẩm, có thể có tân ngữ và mang tính marketing; go live nghiêng về kỹ thuật và vận hành.",
+      "example": "We launched the app, and it went live in Vietnam first."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and widely used in IT, project management and media. \"Go-live\" as a noun is common in schedules and checklists.",
+  "ukUsNote": "Same in British and American English; /laɪv/ here rhymes with five, not with give.",
+  "mnemonic": "Live = sống. Go live = hệ thống \"sống dậy\" với người dùng thật, không còn là bản thử trong phòng lab.",
+  "usageNotes": [
+    "Từ hay đi cùng: go-live checklist, go-live plan, go-live support.",
+    "Live (tính từ) đối lập với staging/test: \"This is live\" = đang là production.",
+    "Phân biệt phát âm: go live /laɪv/ (tính từ) khác live /lɪv/ (động từ, sống)."
+  ],
+  "relatedWords": [
+    "production",
+    "launch",
+    "deploy",
+    "roll out",
+    "cutover",
+    "go-live date"
+  ],
+  "tags": [
+    "deployment",
+    "release",
+    "project-management"
+  ]
+}

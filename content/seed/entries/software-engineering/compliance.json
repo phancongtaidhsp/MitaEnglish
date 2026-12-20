@@ -1,0 +1,245 @@
+{
+  "headword": "compliance",
+  "lemma": "compliance",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Rules, laws and audits",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/kəmˈplaɪ.əns/",
+    "us": "/kəmˈplaɪ.əns/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "",
+        "prepositions": [
+          "with"
+        ],
+        "notesVi": "Danh từ không đếm được: compliance with + quy định (KHÔNG dùng \"compliance to\" trong văn chuẩn). Tính từ: compliant (be compliant with GDPR). Động từ: comply with. Thường dùng không mạo từ: Compliance requires..., in compliance with the law."
+      },
+      "meaningVi": "Sự tuân thủ: việc làm đúng theo luật, quy định, tiêu chuẩn hoặc chính sách của tổ chức (ví dụ GDPR, PCI DSS, SOC 2).",
+      "definitionEn": "The act of following laws, rules or standards, and the proof that an organisation does this.",
+      "senseNoteVi": "Trong công ty công nghệ, compliance thường chỉ tuân thủ pháp lý và tiêu chuẩn bảo mật/dữ liệu, có audit (kiểm toán) và bằng chứng (evidence). Không đồng nghĩa với security: hệ thống có thể compliant nhưng vẫn kém an toàn. Cũng có nhóm/phòng Compliance riêng trong công ty.",
+      "synonyms": [
+        {
+          "word": "conformity",
+          "meaningVi": "sự phù hợp",
+          "partOfSpeech": "NOUN",
+          "note": "More formal and general; used for matching a standard or a norm, including social ones.",
+          "example": "The conformity of the product to the standard was confirmed."
+        },
+        {
+          "word": "adherence",
+          "meaningVi": "sự tuân theo",
+          "partOfSpeech": "NOUN",
+          "note": "Sticking to rules or a plan, including voluntary ones like a diet; often used with guidelines, not only laws.",
+          "example": "Adherence to the style guide keeps our code consistent."
+        },
+        {
+          "word": "observance",
+          "meaningVi": "sự tuân thủ",
+          "partOfSpeech": "NOUN",
+          "note": "Formal; following a law, custom or religious rule, rarely used in tech.",
+          "example": "The observance of safety rules is part of the job."
+        },
+        {
+          "word": "obedience",
+          "meaningVi": "sự vâng lời",
+          "partOfSpeech": "NOUN",
+          "note": "Doing what a person in authority tells you; it feels personal and can sound negative, unlike neutral compliance.",
+          "example": "The dog's obedience impressed the trainer."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "compliance with",
+          "meaningVi": "sự tuân thủ (quy định)",
+          "example": "Compliance with GDPR is mandatory for any company handling EU data.",
+          "exampleVi": "Tuân thủ GDPR là bắt buộc với mọi công ty xử lý dữ liệu của EU.",
+          "highlights": [
+            "Compliance with GDPR"
+          ]
+        },
+        {
+          "phrase": "in compliance with",
+          "meaningVi": "tuân thủ theo",
+          "example": "All logs are stored in compliance with company policy.",
+          "exampleVi": "Mọi log được lưu trữ theo đúng chính sách công ty.",
+          "highlights": [
+            "in compliance with company policy"
+          ]
+        },
+        {
+          "phrase": "ensure compliance",
+          "meaningVi": "đảm bảo tuân thủ",
+          "example": "We use automated scans to ensure compliance across hundreds of accounts.",
+          "exampleVi": "Chúng tôi dùng quét tự động để đảm bảo tuân thủ trên hàng trăm tài khoản.",
+          "highlights": [
+            "ensure compliance"
+          ]
+        },
+        {
+          "phrase": "compliance audit",
+          "meaningVi": "kiểm toán tuân thủ",
+          "example": "The compliance audit starts Monday, so please update the access records.",
+          "exampleVi": "Cuộc kiểm toán tuân thủ bắt đầu vào thứ Hai, vì vậy hãy cập nhật hồ sơ truy cập.",
+          "highlights": [
+            "compliance audit"
+          ]
+        },
+        {
+          "phrase": "regulatory compliance",
+          "meaningVi": "tuân thủ quy định pháp lý",
+          "example": "Regulatory compliance adds paperwork, but it also protects customers.",
+          "exampleVi": "Tuân thủ quy định pháp lý làm tăng giấy tờ nhưng cũng bảo vệ khách hàng.",
+          "highlights": [
+            "Regulatory compliance"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Security review",
+          "en": "Before we launch in Europe, someone needs to confirm compliance with data-residency rules.",
+          "vi": "Trước khi ra mắt ở châu Âu, cần có người xác nhận việc tuân thủ các quy định về nơi lưu trữ dữ liệu.",
+          "highlights": [
+            "compliance"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer call",
+          "en": "Our enterprise customers require compliance evidence, such as SOC 2 reports, before signing a contract.",
+          "vi": "Khách hàng doanh nghiệp yêu cầu bằng chứng tuân thủ, như báo cáo SOC 2, trước khi ký hợp đồng.",
+          "highlights": [
+            "compliance"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Passing the audit isn't the same as being secure, but compliance gives us a baseline to improve from.",
+          "vi": "Qua được kiểm toán không đồng nghĩa với an toàn, nhưng tuân thủ cho chúng ta một nền tảng để cải thiện.",
+          "highlights": [
+            "compliance"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Rules in society",
+          "en": "In my country, compliance with traffic rules is improving, but many people still ignore them when no police are around.",
+          "vi": "Ở nước tôi, việc tuân thủ luật giao thông đang cải thiện, nhưng nhiều người vẫn phớt lờ khi không có cảnh sát.",
+          "highlights": [
+            "compliance"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Data privacy",
+          "en": "Strict enforcement is necessary to guarantee corporate compliance with privacy regulations.",
+          "vi": "Việc thực thi nghiêm ngặt là cần thiết để đảm bảo các doanh nghiệp tuân thủ quy định về quyền riêng tư.",
+          "highlights": [
+            "compliance"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "non-compliance",
+          "meaningVi": "sự không tuân thủ",
+          "note": "Failure to follow a rule or law, which can lead to fines."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "compliance",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tuân thủ"
+    },
+    {
+      "word": "comply",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tuân thủ"
+    },
+    {
+      "word": "compliant",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "tuân thủ, phù hợp quy định"
+    },
+    {
+      "word": "non-compliance",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự không tuân thủ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "compliance + with + regulation",
+      "example": "Compliance with PCI DSS is required.",
+      "exampleVi": "Tuân thủ PCI DSS là bắt buộc."
+    },
+    {
+      "pattern": "be compliant + with + standard",
+      "example": "The platform is compliant with ISO 27001.",
+      "exampleVi": "Nền tảng tuân thủ ISO 27001."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "compliance to the law",
+      "correct": "compliance with the law",
+      "explanationVi": "Dùng giới từ with, không dùng to."
+    },
+    {
+      "incorrect": "We are complied with GDPR.",
+      "correct": "We comply with GDPR. / We are compliant with GDPR.",
+      "explanationVi": "Comply là nội động từ đi với with, không dùng bị động."
+    },
+    {
+      "incorrect": "a compliance person",
+      "correct": "someone in compliance",
+      "explanationVi": "Nói \"works in compliance\" hoặc \"compliance officer\" tự nhiên hơn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "security",
+      "explanationVi": "Security là thực sự an toàn trước tấn công; compliance là đáp ứng các quy định và tiêu chuẩn. Có thể compliant mà chưa đủ secure.",
+      "example": "The system passed the audit, which proves compliance but not perfect security."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Dùng trong pháp lý, tài chính, y tế, bảo mật và hợp đồng doanh nghiệp.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Com (cùng) + ply (gấp, uốn): uốn mình theo cùng quy định.",
+  "usageNotes": [
+    "Compliance là không đếm được, không có \"a compliance\" theo nghĩa này.",
+    "Đi với với giới từ with.",
+    "Thường kèm audit, policy, regulation, evidence."
+  ],
+  "relatedWords": [
+    "audit",
+    "regulation",
+    "policy",
+    "certification",
+    "GDPR"
+  ],
+  "tags": [
+    "security",
+    "legal",
+    "audit"
+  ]
+}

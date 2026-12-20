@@ -1,0 +1,337 @@
+{
+  "headword": "blameless",
+  "lemma": "blameless",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈbleɪm.ləs/",
+    "us": "/ˈbleɪm.ləs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": ["in", "for"],
+        "notesVi": "Tính từ ghép với hậu tố -less (không có lỗi). Thường không so sánh (hoặc rất hiếm: more blameless). Dùng trước danh từ (a blameless record) hoặc sau to be/find (be found blameless, remain blameless). Mẫu: blameless in the matter / blameless for the failure.",
+        "comparative": "more blameless",
+        "superlative": "most blameless"
+      },
+      "meaningVi": "Vô tội, không có lỗi: đã không làm gì sai, không đáng bị chê trách về một việc cụ thể.",
+      "definitionEn": "Having done nothing wrong; not deserving to be criticised or held responsible for something bad that happened.",
+      "senseNoteVi": "Nghĩa gốc, hơi trang trọng, thường gặp trong văn viết hoặc khi điều tra một sự việc. Ví dụ: a blameless life (cuộc sống không tì vết), found blameless (được kết luận là không có lỗi). Với nghĩa này không bàn đến việc có trách nhiệm hay không, mà nói rõ người đó không sai.",
+      "synonyms": [
+        {
+          "word": "innocent",
+          "meaningVi": "vô tội",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Most common word, and the only one that fits legal contexts (innocent of a crime). It can also mean naive, which blameless cannot.",
+          "example": "The engineer was innocent: the fault was in the supplier's software."
+        },
+        {
+          "word": "faultless",
+          "meaningVi": "không có lỗi",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Can describe a person or a performance (a faultless demo). Blameless is about responsibility for a bad outcome.",
+          "example": "Her presentation was faultless from the first slide to the last."
+        },
+        {
+          "word": "guiltless",
+          "meaningVi": "không có tội",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Formal and rare; stresses a clear conscience and moral innocence rather than the result of an investigation.",
+          "example": "He felt guiltless, because he had followed every rule."
+        },
+        {
+          "word": "irreproachable",
+          "meaningVi": "không thể chê trách",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Very formal; describes conduct so good that nobody can criticise it, not just the absence of blame in one case.",
+          "example": "The auditor praised the manager's irreproachable record-keeping."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "found blameless",
+          "meaningVi": "được kết luận là không có lỗi",
+          "example": "After the review, the junior engineer was found blameless; the alert had been misconfigured.",
+          "exampleVi": "Sau buổi rà soát, kỹ sư mới được kết luận không có lỗi; cảnh báo đã bị cấu hình sai.",
+          "highlights": ["found blameless"]
+        },
+        {
+          "phrase": "a blameless record",
+          "meaningVi": "một hồ sơ không tì vết",
+          "example": "The driver has a blameless record after twenty years on the road.",
+          "exampleVi": "Người lái xe có hồ sơ không tì vết sau hai mươi năm trên đường.",
+          "highlights": ["blameless record"]
+        },
+        {
+          "phrase": "lead a blameless life",
+          "meaningVi": "sống một cuộc đời không tì vết",
+          "example": "My grandfather led a blameless life and was respected by the whole village.",
+          "exampleVi": "Ông tôi sống một cuộc đời không tì vết và được cả làng kính trọng.",
+          "highlights": ["led a blameless life"]
+        },
+        {
+          "phrase": "completely blameless",
+          "meaningVi": "hoàn toàn không có lỗi",
+          "example": "The client was completely blameless; the delay came from our side.",
+          "exampleVi": "Khách hàng hoàn toàn không có lỗi; sự chậm trễ đến từ phía chúng tôi.",
+          "highlights": ["completely blameless"]
+        },
+        {
+          "phrase": "remain blameless",
+          "meaningVi": "vẫn không có lỗi",
+          "example": "Even if the outage looked like human error, the operator may remain blameless.",
+          "exampleVi": "Dù sự cố có vẻ do lỗi con người, người vận hành vẫn có thể không có lỗi.",
+          "highlights": ["remain blameless"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Reporting findings of an investigation",
+          "en": "The review concluded that the new hire was blameless, because the deployment guide he followed was out of date.",
+          "vi": "Buổi rà soát kết luận rằng người mới vào không có lỗi, vì hướng dẫn triển khai anh ấy làm theo đã lỗi thời.",
+          "highlights": ["blameless"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager about a customer complaint",
+          "en": "In this case our support team is blameless: the customer sent the wrong file and we only processed what we received.",
+          "vi": "Trong trường hợp này đội hỗ trợ không có lỗi: khách hàng gửi sai tệp và chúng tôi chỉ xử lý những gì nhận được.",
+          "highlights": ["blameless"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Responsibility",
+          "en": "When a group project fails, it is rare for everyone to be completely blameless, but it is also unfair to blame only one person.",
+          "vi": "Khi một dự án nhóm thất bại, hiếm khi mọi người hoàn toàn vô tội, nhưng cũng không công bằng nếu chỉ đổ lỗi cho một người.",
+          "highlights": ["blameless"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Crime and justice – punishment",
+          "en": "A fair legal system must protect those who are blameless as carefully as it punishes those who are guilty.",
+          "vi": "Một hệ thống pháp luật công bằng phải bảo vệ những người vô tội cẩn thận như cách nó trừng phạt những người có tội.",
+          "highlights": ["blameless"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family",
+          "en": "Don't look at me; I'm blameless this time, because the cat knocked the vase off the shelf.",
+          "vi": "Đừng nhìn tôi; lần này tôi vô tội, vì con mèo làm rơi cái bình khỏi kệ.",
+          "highlights": ["blameless"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "guilty",
+          "meaningVi": "có tội, có lỗi",
+          "note": "Responsible for a wrong action, either legally or morally."
+        },
+        {
+          "word": "culpable",
+          "meaningVi": "đáng bị khiển trách",
+          "note": "Formal; deserving blame for a fault or crime."
+        },
+        {
+          "word": "at fault",
+          "meaningVi": "có lỗi",
+          "note": "Common neutral phrase: being the cause of a mistake or accident."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Dùng trước danh từ như một tính từ bổ nghĩa: a blameless postmortem / culture / review. Không dùng để mô tả một người cụ thể ở nghĩa này (xem nghĩa 1). Không có dạng so sánh phổ biến."
+      },
+      "meaningVi": "Không đổ lỗi (cho cá nhân): nói về cách xem lại sự cố hay sai sót bằng việc tìm điểm yếu trong quy trình và hệ thống, thay vì tìm người để phạt hoặc chỉ trích.",
+      "definitionEn": "Describing a way of looking at mistakes that looks for weak points in processes and tools instead of looking for a person to punish or criticise.",
+      "senseNoteVi": "Cách dùng chuyên ngành, rất phổ biến trong văn hóa DevOps/SRE: blameless postmortem, blameless culture. Ý tưởng: con người luôn có thể sai, nên hệ thống nên chịu được sai sót. Không có nghĩa là không ai chịu trách nhiệm; vẫn có action item và người phụ trách, chỉ là không công kích cá nhân.",
+      "synonyms": [
+        {
+          "word": "no-blame",
+          "meaningVi": "không quy lỗi",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Hyphenated adjective with almost the same meaning; common in healthcare and management as well as engineering (a no-blame culture).",
+          "example": "We try to keep a no-blame atmosphere in every review."
+        },
+        {
+          "word": "non-punitive",
+          "meaningVi": "không mang tính trừng phạt",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "More formal and legal-sounding: it says that nobody will be punished for reporting a mistake.",
+          "example": "The company has a non-punitive policy for reporting security mistakes."
+        }
+      ],
+      "synonymException": "Only two close synonyms exist (no-blame, non-punitive). \"Fair\" and \"constructive\" describe related qualities but do not say that individuals are not blamed.",
+      "collocations": [
+        {
+          "phrase": "a blameless postmortem",
+          "meaningVi": "postmortem không đổ lỗi",
+          "example": "A blameless postmortem asks why the system allowed the mistake, not who made it.",
+          "exampleVi": "Một postmortem không đổ lỗi hỏi vì sao hệ thống cho phép sai sót xảy ra, chứ không hỏi ai gây ra.",
+          "highlights": ["blameless postmortem"]
+        },
+        {
+          "phrase": "a blameless culture",
+          "meaningVi": "văn hóa không đổ lỗi",
+          "example": "A blameless culture makes engineers more willing to report their own mistakes.",
+          "exampleVi": "Văn hóa không đổ lỗi khiến kỹ sư sẵn sàng báo cáo sai sót của chính mình hơn.",
+          "highlights": ["blameless culture"]
+        },
+        {
+          "phrase": "a blameless review",
+          "meaningVi": "buổi rà soát không đổ lỗi",
+          "example": "We hold a blameless review after every serious outage.",
+          "exampleVi": "Chúng tôi tổ chức một buổi rà soát không đổ lỗi sau mỗi sự cố nghiêm trọng.",
+          "highlights": ["blameless review"]
+        },
+        {
+          "phrase": "keep it blameless",
+          "meaningVi": "giữ cho buổi họp không đổ lỗi",
+          "example": "Please keep it blameless: describe what happened, not who clicked the button.",
+          "exampleVi": "Hãy giữ cho buổi họp không đổ lỗi: mô tả điều gì đã xảy ra chứ không nói ai đã bấm nút.",
+          "highlights": ["keep it blameless"]
+        },
+        {
+          "phrase": "a blameless approach",
+          "meaningVi": "cách tiếp cận không đổ lỗi",
+          "example": "A blameless approach to incidents does not remove accountability; it moves it to fixing the system.",
+          "exampleVi": "Cách tiếp cận không đổ lỗi với sự cố không loại bỏ trách nhiệm; nó chuyển trách nhiệm sang việc sửa hệ thống.",
+          "highlights": ["blameless approach"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Opening a postmortem meeting",
+          "en": "Before we begin, a reminder that this is a blameless postmortem, so please talk about decisions and tools, not individuals.",
+          "vi": "Trước khi bắt đầu, xin nhắc rằng đây là một postmortem không đổ lỗi, nên hãy nói về các quyết định và công cụ, không nói về cá nhân.",
+          "highlights": ["blameless postmortem"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Engineering culture discussion",
+          "en": "Since we introduced a blameless culture, junior engineers have started to admit mistakes within minutes instead of hiding them.",
+          "vi": "Từ khi chúng tôi xây dựng văn hóa không đổ lỗi, các kỹ sư mới bắt đầu thừa nhận sai sót trong vài phút thay vì che giấu.",
+          "highlights": ["blameless culture"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Writing the postmortem document",
+          "en": "I rewrote the timeline in a blameless style: instead of \"Minh deleted the table\", it now says \"the table was deleted by a manual command\".",
+          "vi": "Tôi đã viết lại timeline theo phong cách không đổ lỗi: thay vì \"Minh đã xóa bảng\", giờ nó ghi \"bảng đã bị xóa bởi một lệnh thủ công\".",
+          "highlights": ["blameless"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "punitive",
+          "meaningVi": "mang tính trừng phạt",
+          "note": "Aiming to punish people for mistakes."
+        },
+        {
+          "word": "finger-pointing",
+          "meaningVi": "đổ lỗi qua lại",
+          "note": "Informal noun or adjective for a habit of accusing others instead of solving the problem."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "blame",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đổ lỗi, trách"
+    },
+    {
+      "word": "blame",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự đổ lỗi, trách nhiệm"
+    },
+    {
+      "word": "blameless",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "vô tội; không đổ lỗi"
+    },
+    {
+      "word": "blameworthy",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đáng trách"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be found / declared blameless",
+      "example": "The pilot was found blameless after the investigation.",
+      "exampleVi": "Phi công được kết luận không có lỗi sau cuộc điều tra."
+    },
+    {
+      "pattern": "a blameless + postmortem / culture / review",
+      "example": "We run a blameless review once a month.",
+      "exampleVi": "Chúng tôi tổ chức một buổi rà soát không đổ lỗi mỗi tháng một lần."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The postmortem was blameless of the engineer.",
+      "correct": "The engineer was found blameless in the postmortem.",
+      "explanationVi": "Ở nghĩa 1, blameless mô tả người (không có lỗi); ở nghĩa 2, mô tả loại hoạt động (postmortem không đổ lỗi). Không nối bằng giới từ of."
+    },
+    {
+      "incorrect": "Blameless means nobody is responsible.",
+      "correct": "Blameless means we do not blame individuals, but we still fix the causes and assign actions.",
+      "explanationVi": "Văn hóa không đổ lỗi vẫn đòi hỏi trách nhiệm đối với việc cải thiện; chỉ không công kích cá nhân."
+    },
+    {
+      "incorrect": "He is a blameful person.",
+      "correct": "He is a blameless person. / He is quick to blame others.",
+      "explanationVi": "Không có từ blameful phổ biến; dùng blameless (không có lỗi) hoặc nói \"quick to blame others\" (hay đổ lỗi)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "innocent",
+      "explanationVi": "Innocent hợp trong ngữ cảnh pháp luật và có thể mang nghĩa ngây thơ. Blameless nhấn vào việc không đáng bị chê trách về một sự việc, và còn có nghĩa chuyên ngành \"không đổ lỗi\".",
+      "example": "A child is innocent; an engineer who followed the runbook is blameless."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Sense 1 is formal and a little literary. Sense 2 is neutral jargon in engineering, healthcare and aviation safety, and is common in conversation inside those fields.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Blame (đổ lỗi) + less (không có) = không có lỗi / không đổ lỗi. Postmortem blameless: sửa hệ thống, không săn tìm người.",
+  "usageNotes": [
+    "Trong kỹ thuật, nhớ cụm \"blameless postmortem\" cùng \"just culture\" (một khái niệm gần).",
+    "Khi viết postmortem, tránh tên riêng trong câu mô tả lỗi; dùng \"an engineer\" hoặc \"the on-call\".",
+    "Nghĩa vô tội (nghĩa 1) thường xuất hiện trong báo chí, truyện và văn bản pháp lý."
+  ],
+  "relatedWords": [
+    "postmortem",
+    "root cause",
+    "accountability",
+    "just culture",
+    "innocent",
+    "incident review"
+  ],
+  "tags": [
+    "culture",
+    "incident",
+    "team"
+  ]
+}

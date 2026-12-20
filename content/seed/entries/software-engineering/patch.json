@@ -1,0 +1,388 @@
+{
+  "headword": "patch",
+  "lemma": "patch",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Fixing known problems",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/pætʃ/",
+    "us": "/pætʃ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "patches",
+        "prepositions": [
+          "for",
+          "to"
+        ],
+        "notesVi": "Danh từ đếm được: a patch, patches. Mẫu: a patch for + lỗi/phần mềm; a security patch; release / apply / install a patch. Khác \"update\": patch thường nhỏ, tập trung vá một lỗi cụ thể."
+      },
+      "meaningVi": "Bản vá: một đoạn sửa nhỏ cho phần mềm để sửa lỗi hoặc lỗ hổng bảo mật mà không phải cài lại toàn bộ chương trình.",
+      "definitionEn": "A small piece of software released to fix a problem or security weakness in a program.",
+      "senseNoteVi": "Bản vá bảo mật (security patch) rất quan trọng: nhiều vụ tấn công khai thác lỗ hổng ĐÃ CÓ bản vá nhưng chưa được cài. Hot patch là vá khi hệ thống đang chạy. Khác hotfix (sửa gấp trên production), upgrade (nâng cấp lớn).",
+      "synonyms": [
+        {
+          "word": "hotfix",
+          "meaningVi": "sửa nóng",
+          "partOfSpeech": "NOUN",
+          "note": "An urgent fix pushed quickly to production. A patch can also be planned and regular.",
+          "example": "We shipped a hotfix within an hour of the report."
+        },
+        {
+          "word": "update",
+          "meaningVi": "bản cập nhật",
+          "partOfSpeech": "NOUN",
+          "note": "Broader: may add features as well as fix bugs. A patch usually only fixes.",
+          "example": "The update adds dark mode and fixes two bugs."
+        },
+        {
+          "word": "fix",
+          "meaningVi": "bản sửa",
+          "partOfSpeech": "NOUN",
+          "note": "General word for a correction; patch means a packaged fix released to users.",
+          "example": "The fix was a one-line change."
+        },
+        {
+          "word": "security update",
+          "meaningVi": "bản cập nhật bảo mật",
+          "partOfSpeech": "NOUN",
+          "note": "Plain phrase for a patch that closes a security hole; more common with non-technical users.",
+          "example": "Install the security update as soon as possible."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "apply a patch",
+          "meaningVi": "áp dụng bản vá",
+          "example": "Please apply the patch to all production servers before Friday.",
+          "exampleVi": "Hãy áp dụng bản vá cho mọi máy chủ production trước thứ Sáu.",
+          "highlights": [
+            "apply the patch"
+          ]
+        },
+        {
+          "phrase": "release a patch",
+          "meaningVi": "phát hành bản vá",
+          "example": "The vendor released a patch two days after the flaw became public.",
+          "exampleVi": "Nhà cung cấp phát hành bản vá hai ngày sau khi lỗ hổng bị công khai.",
+          "highlights": [
+            "released a patch"
+          ]
+        },
+        {
+          "phrase": "security patch",
+          "meaningVi": "bản vá bảo mật",
+          "example": "A security patch for the library fixed a remote code execution bug.",
+          "exampleVi": "Một bản vá bảo mật cho thư viện đã sửa lỗi thực thi mã từ xa.",
+          "highlights": [
+            "security patch"
+          ]
+        },
+        {
+          "phrase": "a patch for",
+          "meaningVi": "bản vá cho",
+          "example": "There is already a patch for that vulnerability in version 2.4.1.",
+          "exampleVi": "Đã có bản vá cho lỗ hổng đó trong phiên bản 2.4.1.",
+          "highlights": [
+            "a patch for"
+          ]
+        },
+        {
+          "phrase": "patch management",
+          "meaningVi": "quản lý bản vá",
+          "example": "Good patch management means servers are updated within days of a release.",
+          "exampleVi": "Quản lý bản vá tốt nghĩa là máy chủ được cập nhật trong vài ngày sau khi phát hành.",
+          "highlights": [
+            "patch management"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Vulnerability triage",
+          "en": "A patch for the OpenSSL bug came out this morning; can we test it on staging today and roll it out tomorrow?",
+          "vi": "Bản vá cho lỗi OpenSSL ra sáng nay; chúng ta có thể thử trên staging hôm nay và triển khai vào ngày mai không?",
+          "highlights": [
+            "patch"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security team stand-up",
+          "en": "Half of our servers are missing the latest patch, so the audit will flag them as high risk.",
+          "vi": "Một nửa số máy chủ của chúng ta thiếu bản vá mới nhất nên kiểm toán sẽ đánh dấu là rủi ro cao.",
+          "highlights": [
+            "patch"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "The patch changes only three lines, but we still need to run the full regression suite before shipping.",
+          "vi": "Bản vá chỉ thay đổi ba dòng, nhưng chúng ta vẫn phải chạy toàn bộ regression suite trước khi phát hành.",
+          "highlights": [
+            "patch"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe an app problem",
+          "en": "My phone stopped charging after an update, but a patch fixed it a week later.",
+          "vi": "Điện thoại của tôi ngừng sạc sau một lần cập nhật, nhưng một bản vá đã sửa nó sau một tuần.",
+          "highlights": [
+            "patch"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Cybercrime",
+          "en": "Many data breaches could be avoided if organisations installed each security patch promptly.",
+          "vi": "Nhiều vụ rò rỉ dữ liệu có thể tránh được nếu các tổ chức cài từng bản vá bảo mật kịp thời.",
+          "highlights": [
+            "patch"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "patches",
+          "pastSimple": "patched",
+          "pastParticiple": "patched",
+          "presentParticiple": "patching",
+          "irregular": false
+        },
+        "plural": "",
+        "prepositions": [
+          "up",
+          "with"
+        ],
+        "notesVi": "Ngoại động từ: patch + hệ thống/lỗ hổng: patch the server, patch a vulnerability. Bị động rất phổ biến: The servers were patched. Cụm: patch up (vá tạm / hàn gắn), patch + sth + with + bản vá."
+      },
+      "meaningVi": "Vá lỗi: cài bản vá hoặc sửa phần mềm, máy chủ để đóng một lỗ hổng hay sửa lỗi.",
+      "definitionEn": "To fix a weakness or error in software or a system by installing or applying a small update.",
+      "senseNoteVi": "Thường nói \"patch a vulnerability / a server / a library\". Khác \"fix\": patch nhấn mạnh việc cài một bản vá có sẵn lên hệ thống. Nghĩa ẩn dụ \"patch things up\" (làm lành) là cụm khác.",
+      "synonyms": [
+        {
+          "word": "fix",
+          "meaningVi": "sửa",
+          "partOfSpeech": "VERB",
+          "note": "General: correct any problem. Patch is specific to software or systems, usually with a packaged update.",
+          "example": "I fixed the typo in the README."
+        },
+        {
+          "word": "update",
+          "meaningVi": "cập nhật",
+          "partOfSpeech": "VERB",
+          "note": "Bring to a newer version; it may add features, not just fix issues.",
+          "example": "Update the dependencies before the release."
+        },
+        {
+          "word": "remediate",
+          "meaningVi": "khắc phục",
+          "partOfSpeech": "VERB",
+          "note": "Formal; used in security reports for any action that removes the risk, not only installing a patch.",
+          "example": "The team remediated the finding by rotating all keys."
+        },
+        {
+          "word": "mend",
+          "meaningVi": "vá, sửa",
+          "partOfSpeech": "VERB",
+          "note": "Informal and physical, like mending clothes; it is not used for software.",
+          "example": "She mended the torn bag."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "patch a vulnerability",
+          "meaningVi": "vá một lỗ hổng",
+          "example": "We patched the vulnerability within hours of the disclosure.",
+          "exampleVi": "Chúng tôi đã vá lỗ hổng trong vài giờ sau khi nó được công bố.",
+          "highlights": [
+            "patched the vulnerability"
+          ]
+        },
+        {
+          "phrase": "patch the servers",
+          "meaningVi": "vá các máy chủ",
+          "example": "Operations will patch the servers during Saturday's maintenance window.",
+          "exampleVi": "Bộ phận vận hành sẽ vá các máy chủ trong khung bảo trì thứ Bảy.",
+          "highlights": [
+            "patch the servers"
+          ]
+        },
+        {
+          "phrase": "patch a library",
+          "meaningVi": "vá một thư viện",
+          "example": "We forked the library and patched it ourselves because the maintainer was inactive.",
+          "exampleVi": "Chúng tôi fork thư viện và tự vá vì người bảo trì không còn hoạt động.",
+          "highlights": [
+            "patched it"
+          ]
+        },
+        {
+          "phrase": "get patched",
+          "meaningVi": "được vá",
+          "example": "The old CMS never got patched, and that's how the attackers got in.",
+          "exampleVi": "CMS cũ chưa bao giờ được vá, và đó là cách kẻ tấn công xâm nhập.",
+          "highlights": [
+            "got patched"
+          ]
+        },
+        {
+          "phrase": "patch quickly",
+          "meaningVi": "vá nhanh",
+          "example": "If we patch quickly, the window of exposure stays short.",
+          "exampleVi": "Nếu chúng ta vá nhanh thì thời gian bị phơi nhiễm vẫn ngắn.",
+          "highlights": [
+            "patch quickly"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident response",
+          "en": "We need to patch the load balancers tonight, because the exploit is already being used in the wild.",
+          "vi": "Chúng ta cần vá các load balancer tối nay, vì mã khai thác đã được dùng ngoài thực tế.",
+          "highlights": [
+            "patch"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Dependency review",
+          "en": "Dependabot opened pull requests to patch six libraries, and two of them have critical issues.",
+          "vi": "Dependabot mở pull request để vá sáu thư viện, và hai trong số đó có vấn đề nghiêm trọng.",
+          "highlights": [
+            "patch"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology habits",
+          "en": "I always patch my laptop as soon as the system asks me, because I don't want my data stolen.",
+          "vi": "Tôi luôn vá máy tính ngay khi hệ thống nhắc, vì tôi không muốn dữ liệu bị đánh cắp.",
+          "highlights": [
+            "patch"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Online security",
+          "en": "Companies that fail to patch known weaknesses promptly put their customers' personal data at risk.",
+          "vi": "Các công ty không vá kịp thời các điểm yếu đã biết đặt dữ liệu cá nhân của khách hàng vào nguy cơ.",
+          "highlights": [
+            "patch"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "exploit",
+          "meaningVi": "khai thác (lỗ hổng)",
+          "note": "What attackers do to a weakness; patching removes the opportunity."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "patch",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bản vá, mảnh vá"
+    },
+    {
+      "word": "patch",
+      "partOfSpeech": "VERB",
+      "meaningVi": "vá lỗi"
+    },
+    {
+      "word": "patched",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã được vá"
+    },
+    {
+      "word": "unpatched",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chưa được vá"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "patch + sth + against + threat",
+      "example": "We patched the system against the new exploit.",
+      "exampleVi": "Chúng tôi đã vá hệ thống chống lại mã khai thác mới."
+    },
+    {
+      "pattern": "apply + a patch + to + system",
+      "example": "Apply the patch to staging first.",
+      "exampleVi": "Hãy áp dụng bản vá cho staging trước."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "install a patch of the vulnerability",
+      "correct": "install a patch for the vulnerability",
+      "explanationVi": "Bản vá dùng giới từ for, không dùng of."
+    },
+    {
+      "incorrect": "We patched the bug in the new version.",
+      "correct": "We fixed the bug in the new version.",
+      "explanationVi": "Patch thường là bản vá phát hành riêng; sửa lỗi trong bản mới thì dùng fix."
+    },
+    {
+      "incorrect": "an unpatch server",
+      "correct": "an unpatched server",
+      "explanationVi": "Tính từ là unpatched (đuôi -ed)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "hotfix",
+      "explanationVi": "Hotfix là bản sửa khẩn cấp đẩy thẳng lên production; patch là bản vá nói chung, có thể theo lịch.",
+      "example": "We shipped a hotfix today, and the vendor's patch will follow next week."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Rất phổ biến trong CNTT, DevOps và bảo mật; cũng nghĩa là miếng vá vải hoặc mảng (a patch of grass).",
+  "ukUsNote": "Same in both varieties. In British English, \"patch\" also means an area a police officer or salesperson covers.",
+  "mnemonic": "Patch = miếng vá trên áo: đắp lên chỗ rách (lỗi) để không lan thêm.",
+  "usageNotes": [
+    "Nghĩa khác ngoài CNTT: miếng vá, mảng nhỏ (a patch of ice).",
+    "Luôn kiểm thử bản vá trên staging trước.",
+    "Unpatched system là mục tiêu của nhiều cuộc tấn công."
+  ],
+  "relatedWords": [
+    "hotfix",
+    "vulnerability",
+    "update",
+    "exploit",
+    "CVE",
+    "patch management"
+  ],
+  "tags": [
+    "security",
+    "maintenance",
+    "devops"
+  ]
+}

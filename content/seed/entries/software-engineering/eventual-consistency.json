@@ -1,0 +1,243 @@
+{
+  "headword": "eventual consistency",
+  "lemma": "eventual consistency",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Data",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ɪˌven.tʃu.əl kənˈsɪs.tən.si/",
+    "us": "/ɪˌvɛn.tʃu.əl kənˈsɪs.tən.si/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "with"
+        ],
+        "notesVi": "Danh từ ghép không đếm được: eventual consistency. Tính từ: eventually consistent (a system that is eventually consistent). Cẩn thận: eventual nghĩa là \"cuối cùng sẽ xảy ra\", không phải \"có thể\"."
+      },
+      "meaningVi": "Mô hình trong hệ thống phân tán: các bản sao dữ liệu có thể khác nhau trong một lúc, nhưng nếu không có thay đổi mới thì cuối cùng tất cả sẽ giống nhau.",
+      "definitionEn": "A rule for systems with many copies of data: the copies may differ for a short time, but if no new changes arrive they will all end up the same.",
+      "senseNoteVi": "Eventual consistency là đánh đổi để đạt tính sẵn sàng và tốc độ: đọc có thể thấy dữ liệu cũ trong vài giây. Hay gặp ở NoSQL, cache, replica đọc, hệ thống event-driven. Cần hiểu rõ khi thiết kế UI (hiển thị dữ liệu cũ) và nghiệp vụ (chấp nhận trễ). Đối lập là strong consistency.",
+      "synonyms": [
+        {
+          "word": "weak consistency",
+          "meaningVi": "nhất quán yếu",
+          "partOfSpeech": "NOUN",
+          "note": "Nhóm rộng hơn: không đảm bảo thời điểm các bản sao khớp nhau; eventual consistency là dạng cụ thể hứa là cuối cùng sẽ khớp.",
+          "example": "With weak consistency a reader may never see the latest write."
+        }
+      ],
+      "synonymException": "Khó có từ đồng nghĩa chính xác: đây là tên của một mô hình cụ thể; chỉ weak consistency là khái niệm gần và rộng hơn, còn các cách nói như \"delayed consistency\" không phải thuật ngữ chuẩn.",
+      "collocations": [
+        {
+          "phrase": "rely on eventual consistency",
+          "meaningVi": "dựa vào nhất quán cuối cùng",
+          "example": "The shopping cart relies on eventual consistency, so it stays fast.",
+          "exampleVi": "Giỏ hàng dựa vào nhất quán cuối cùng nên luôn nhanh.",
+          "highlights": [
+            "eventual consistency"
+          ]
+        },
+        {
+          "phrase": "accept eventual consistency",
+          "meaningVi": "chấp nhận nhất quán cuối cùng",
+          "example": "For likes and view counts we can accept eventual consistency.",
+          "exampleVi": "Với lượt thích và lượt xem, chúng ta có thể chấp nhận nhất quán cuối cùng.",
+          "highlights": [
+            "eventual consistency"
+          ]
+        },
+        {
+          "phrase": "eventual consistency model",
+          "meaningVi": "mô hình nhất quán cuối cùng",
+          "example": "DynamoDB offers an eventual consistency model for reads.",
+          "exampleVi": "DynamoDB cung cấp mô hình nhất quán cuối cùng cho thao tác đọc.",
+          "highlights": [
+            "eventual consistency model"
+          ]
+        },
+        {
+          "phrase": "strong versus eventual consistency",
+          "meaningVi": "nhất quán mạnh so với nhất quán cuối cùng",
+          "example": "The trade-off between strong and eventual consistency drives our design.",
+          "exampleVi": "Sự đánh đổi giữa nhất quán mạnh và nhất quán cuối cùng định hướng thiết kế của chúng tôi.",
+          "highlights": [
+            "eventual consistency"
+          ]
+        },
+        {
+          "phrase": "achieve eventual consistency",
+          "meaningVi": "đạt nhất quán cuối cùng",
+          "example": "The replicas achieve eventual consistency within a few seconds.",
+          "exampleVi": "Các replica đạt nhất quán cuối cùng trong vài giây.",
+          "highlights": [
+            "eventual consistency"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "We can't promise instant updates across regions; we'll design for eventual consistency and show a pending state in the UI.",
+          "vi": "Chúng ta không thể hứa cập nhật tức thì giữa các vùng; hãy thiết kế theo nhất quán cuối cùng và hiển thị trạng thái đang chờ trên UI.",
+          "highlights": [
+            "eventual consistency"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Support escalation",
+          "en": "The customer's profile looked stale because the read replica is only eventually consistent; it caught up after about two seconds.",
+          "vi": "Hồ sơ của khách trông cũ vì read replica chỉ nhất quán cuối cùng; nó đã bắt kịp sau khoảng hai giây.",
+          "highlights": [
+            "eventually consistent"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Is eventual consistency acceptable for the account balance? I doubt it; here we need strong consistency.",
+          "vi": "Nhất quán cuối cùng có chấp nhận được cho số dư tài khoản không? Mình nghi ngờ; ở đây cần nhất quán mạnh.",
+          "highlights": [
+            "eventual consistency"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Social media",
+          "en": "On social networks, eventual consistency is why a friend's post sometimes appears on your phone a few seconds after it appears on theirs.",
+          "vi": "Trên mạng xã hội, nhất quán cuối cùng là lý do bài đăng của bạn bè đôi khi hiện trên điện thoại bạn chậm vài giây so với của họ.",
+          "highlights": [
+            "eventual consistency"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – large systems",
+          "en": "Global online services often adopt eventual consistency, accepting brief inconsistencies in exchange for speed and availability for users around the world.",
+          "vi": "Các dịch vụ trực tuyến toàn cầu thường áp dụng nhất quán cuối cùng, chấp nhận sự lệch ngắn hạn để đổi lấy tốc độ và tính sẵn sàng cho người dùng khắp thế giới.",
+          "highlights": [
+            "eventual consistency"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Group chat",
+          "en": "Messages in our group chat show up in a different order for different people at first, but eventually everyone sees the same thing.",
+          "vi": "Tin nhắn trong nhóm chat ban đầu hiện thứ tự khác nhau với mỗi người, nhưng cuối cùng ai cũng thấy giống nhau.",
+          "highlights": [
+            "eventually"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "strong consistency",
+          "meaningVi": "nhất quán mạnh",
+          "note": "Mọi lần đọc đều thấy lần ghi mới nhất, đổi lại chậm hơn hoặc kém sẵn sàng hơn."
+        },
+        {
+          "word": "immediate consistency",
+          "meaningVi": "nhất quán tức thì",
+          "note": "Cách nói khác của strong consistency trong ngôn ngữ thông thường."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "eventual",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "cuối cùng, sau cùng"
+    },
+    {
+      "word": "eventually",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "cuối cùng thì"
+    },
+    {
+      "word": "consistent",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nhất quán"
+    },
+    {
+      "word": "consistency",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính nhất quán"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "eventually consistent",
+      "example": "The cache is eventually consistent.",
+      "exampleVi": "Cache là nhất quán cuối cùng."
+    },
+    {
+      "pattern": "trade strong consistency for X",
+      "example": "We traded strong consistency for availability.",
+      "exampleVi": "Chúng tôi đánh đổi nhất quán mạnh lấy tính sẵn sàng."
+    },
+    {
+      "pattern": "eventual consistency of + data",
+      "example": "The eventual consistency of replicas is acceptable.",
+      "exampleVi": "Nhất quán cuối cùng của các replica là chấp nhận được."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Eventual consistency means the data may be wrong forever.",
+      "correct": "Eventual consistency means the data will converge, given no new writes.",
+      "explanationVi": "Eventual nghĩa là chắc chắn sẽ xảy ra sau cùng, không phải \"có thể\"."
+    },
+    {
+      "incorrect": "Eventual consistency means maybe consistent.",
+      "correct": "Eventual consistency means consistent at some point later.",
+      "explanationVi": "Tiếng Việt dễ dịch nhầm eventual là \"có thể\"; thực ra là \"cuối cùng\"."
+    },
+    {
+      "incorrect": "We use an eventual consistent database.",
+      "correct": "We use an eventually consistent database.",
+      "explanationVi": "Bổ nghĩa cho tính từ consistent cần trạng từ eventually."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "eventually",
+      "explanationVi": "Chú ý: eventual (cuối cùng) không phải \"có thể\" (possible). Đừng nhầm với possible/maybe.",
+      "example": "The replicas will eventually match, not possibly match."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật thường dùng trong thiết kế hệ thống phân tán, phỏng vấn system design và tài liệu cơ sở dữ liệu.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Eventual = cuối cùng. Eventual consistency = rồi cuối cùng cũng nhất quán, chưa ngay bây giờ.",
+  "usageNotes": [
+    "Hay đi cùng CAP theorem, replica, cache, availability.",
+    "Phù hợp: lượt like, feed, tìm kiếm. Không phù hợp: số dư, tồn kho cuối.",
+    "UI nên cho người dùng biết dữ liệu có thể cũ trong giây lát."
+  ],
+  "relatedWords": [
+    "strong consistency",
+    "replication",
+    "CAP theorem",
+    "availability",
+    "cache",
+    "idempotent"
+  ],
+  "tags": [
+    "distributed systems",
+    "database",
+    "architecture"
+  ]
+}

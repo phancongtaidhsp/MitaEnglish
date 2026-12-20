@@ -1,0 +1,244 @@
+{
+  "headword": "throttle",
+  "lemma": "throttle",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈθrɒt.əl/",
+    "us": "/ˈθrɑː.t̬əl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "throttles",
+          "pastSimple": "throttled",
+          "pastParticiple": "throttled",
+          "presentParticiple": "throttling",
+          "irregular": false
+        },
+        "plural": null,
+        "prepositions": [
+          "to",
+          "back"
+        ],
+        "notesVi": "Ngoại động từ: throttle requests / bandwidth / a client. Thường dùng bị động: The API is being throttled. Cụm \"throttle back\" = giảm bớt tốc độ/công suất. Danh từ: throttling (việc điều tiết), hoặc \"throttle\" là cần ga của xe (nghĩa khác)."
+      },
+      "meaningVi": "Cố ý làm chậm hoặc giới hạn tốc độ xử lý hoặc lượng request/dữ liệu, để bảo vệ hệ thống khỏi quá tải hoặc để giữ mức sử dụng trong giới hạn.",
+      "definitionEn": "To deliberately slow down or limit how fast something is processed or how much of it is allowed through, so that a system is not overloaded.",
+      "senseNoteVi": "Throttle là HÀNH ĐỘNG điều tiết: có thể làm chậm request thay vì từ chối hẳn (rate limit thường từ chối với 429 khi vượt ngưỡng). Dùng cho server, băng thông mạng (nhà mạng throttle tốc độ), và cả CPU (thermal throttling khi máy quá nóng, tự giảm xung nhịp).",
+      "synonyms": [
+        {
+          "word": "restrict",
+          "meaningVi": "hạn chế",
+          "partOfSpeech": "VERB",
+          "note": "Broad: to limit by any rule. It does not say that speed or flow is being reduced.",
+          "example": "The firewall restricts access to the admin panel."
+        },
+        {
+          "word": "curb",
+          "meaningVi": "kiềm chế",
+          "partOfSpeech": "VERB",
+          "note": "Slightly formal; to hold back something harmful or excessive, such as costs or abuse.",
+          "example": "We added a delay between retries to curb the load on the database."
+        },
+        {
+          "word": "slow down",
+          "meaningVi": "làm chậm lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Everyday and neutral. Throttle suggests control by a system or a policy, while slow down can be accidental.",
+          "example": "Heavy traffic slowed down the whole site."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "throttle requests",
+          "meaningVi": "điều tiết request",
+          "example": "The proxy throttles requests from any client that sends more than fifty per second.",
+          "exampleVi": "Proxy điều tiết request của bất kỳ client nào gửi hơn năm mươi cái mỗi giây.",
+          "highlights": [
+            "throttles requests"
+          ]
+        },
+        {
+          "phrase": "throttle bandwidth",
+          "meaningVi": "giới hạn băng thông",
+          "example": "Some mobile providers throttle bandwidth once you have used your monthly data.",
+          "exampleVi": "Một số nhà mạng giới hạn băng thông khi bạn đã dùng hết dung lượng data của tháng.",
+          "highlights": [
+            "throttle bandwidth"
+          ]
+        },
+        {
+          "phrase": "be throttled",
+          "meaningVi": "bị điều tiết",
+          "example": "Our crawler was throttled after it hit the website too aggressively.",
+          "exampleVi": "Crawler của chúng tôi bị điều tiết sau khi truy cập website quá dồn dập.",
+          "highlights": [
+            "was throttled"
+          ]
+        },
+        {
+          "phrase": "throttle back",
+          "meaningVi": "giảm bớt, hãm lại",
+          "example": "If the queue keeps growing, the worker should throttle back and let consumers catch up.",
+          "exampleVi": "Nếu hàng đợi cứ dài ra, worker nên giảm tốc để consumer kịp xử lý.",
+          "highlights": [
+            "throttle back"
+          ]
+        },
+        {
+          "phrase": "CPU throttling",
+          "meaningVi": "giảm xung nhịp CPU",
+          "example": "The build agents suffer from CPU throttling when their container limits are too low.",
+          "exampleVi": "Các build agent bị giảm xung nhịp CPU khi giới hạn của container đặt quá thấp.",
+          "highlights": [
+            "CPU throttling"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Rather than reject the extra traffic, we could throttle the bulk-import endpoint so the interactive pages stay fast.",
+          "vi": "Thay vì từ chối lượng traffic dư, ta có thể điều tiết endpoint import hàng loạt để các trang tương tác vẫn nhanh.",
+          "highlights": [
+            "throttle"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem",
+          "en": "The cloud provider throttled our disk writes during the incident, which explains why the backups took six hours.",
+          "vi": "Nhà cung cấp cloud đã giới hạn tốc độ ghi đĩa của chúng ta trong sự cố, nên các bản sao lưu mất sáu tiếng.",
+          "highlights": [
+            "throttled"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Internet",
+          "en": "My mobile network throttles the speed after I use up my data, so videos load very slowly.",
+          "vi": "Nhà mạng điện thoại của tôi giới hạn tốc độ sau khi tôi dùng hết data, nên video tải rất chậm.",
+          "highlights": [
+            "throttles"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and society",
+          "en": "Governments should prevent internet providers from throttling certain websites, as this undermines fair access to information.",
+          "vi": "Chính phủ nên ngăn các nhà cung cấp internet cố ý làm chậm một số trang web nhất định, vì điều này làm suy yếu quyền tiếp cận thông tin công bằng.",
+          "highlights": [
+            "throttling"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Old laptop",
+          "en": "My laptop gets so hot in summer that it throttles itself and everything starts to lag.",
+          "vi": "Laptop của tôi nóng đến mức mùa hè nó tự giảm xung nhịp và mọi thứ bắt đầu giật lag.",
+          "highlights": [
+            "throttles"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "unrestrict",
+          "meaningVi": "gỡ giới hạn",
+          "note": "Less common; engineers usually say \"lift the limit\" or \"remove the throttle\"."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "throttle",
+      "partOfSpeech": "VERB",
+      "meaningVi": "điều tiết, hãm tốc độ"
+    },
+    {
+      "word": "throttling",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc điều tiết"
+    },
+    {
+      "word": "throttled",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị điều tiết (a throttled connection)"
+    },
+    {
+      "word": "throttle",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cần ga; bộ điều tiết"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "throttle + something + to + number",
+      "example": "The service throttles each client to ten requests per second.",
+      "exampleVi": "Dịch vụ giới hạn mỗi client ở mười request mỗi giây."
+    },
+    {
+      "pattern": "be throttled by + provider/system",
+      "example": "We were throttled by the storage service during the migration.",
+      "exampleVi": "Chúng tôi bị dịch vụ lưu trữ giới hạn tốc độ trong lúc migration."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The server throttled our request, so it returned error.",
+      "correct": "The server rejected our request with an error / throttled our requests.",
+      "explanationVi": "Throttle thường là làm chậm hoặc giới hạn dòng request nói chung, không phải từ chối một request lẻ. Để nói \"từ chối\" hãy dùng reject."
+    },
+    {
+      "incorrect": "They throttle up the system to handle more traffic.",
+      "correct": "They scale up the system to handle more traffic.",
+      "explanationVi": "Throttle nghĩa là giảm/giới hạn, không phải tăng. Muốn tăng công suất dùng scale up."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "rate limit",
+      "explanationVi": "Rate limit là quy tắc/con số (ví dụ 100 request mỗi phút). Throttle là hành động làm chậm hoặc giữ request lại để tuân theo quy tắc đó hoặc để giảm tải.",
+      "example": "We set a rate limit of 100 per minute and throttle any client who goes beyond it."
+    },
+    {
+      "word": "debounce",
+      "explanationVi": "Debounce gom nhiều sự kiện liên tiếp thành một lần xử lý sau khi dừng; throttle cho xử lý đều đặn tối đa một lần mỗi khoảng thời gian (thường nói về sự kiện giao diện).",
+      "example": "We throttle the scroll handler but debounce the search box."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được trong cả văn nói kỹ thuật và báo chí công nghệ (net neutrality). Ít gặp ngoài ngữ cảnh công nghệ/xe cộ.",
+  "ukUsNote": "Không khác biệt đáng kể; phát âm khác nhẹ: UK /ˈθrɒt.əl/, US /ˈθrɑː.t̬əl/.",
+  "mnemonic": "Throttle = cần ga: kéo cần ga lại thì xe chạy chậm. Throttle request = bóp \"cần ga\" của dòng request.",
+  "usageNotes": [
+    "Thermal throttling: CPU/GPU tự giảm tốc khi quá nóng.",
+    "Trong frontend, throttle và debounce là hai kỹ thuật khác nhau để giới hạn tần suất gọi hàm."
+  ],
+  "relatedWords": [
+    "rate limit",
+    "backpressure",
+    "bandwidth",
+    "debounce",
+    "load shedding",
+    "429"
+  ],
+  "tags": [
+    "performance",
+    "networking",
+    "api"
+  ]
+}

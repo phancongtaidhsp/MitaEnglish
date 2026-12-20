@@ -1,0 +1,218 @@
+{
+  "headword": "thundering herd",
+  "lemma": "thundering herd",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌθʌn.dər.ɪŋ ˈhɜːd/",
+    "us": "/ˌθʌn.dɚ.ɪŋ ˈhɝːd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "thundering herds",
+        "prepositions": [
+          "of",
+          "on"
+        ],
+        "notesVi": "Danh từ đếm được nhưng thường gọi chung là \"the thundering herd problem\". Cấu trúc: a thundering herd of retries / clients. Nghĩa đen là \"đàn thú gầm vang chạy ầm ầm\"."
+      },
+      "meaningVi": "Hiện tượng rất nhiều client hoặc tiến trình cùng lúc phản ứng với một sự kiện (cache hết hạn, server hồi phục, tiến trình được đánh thức) và dồn vào một tài nguyên, làm nó quá tải.",
+      "definitionEn": "A situation where a very large number of clients or processes all react to the same event at once and rush to use one resource, overloading it.",
+      "senseNoteVi": "Ví dụ kinh điển: cache của một key nóng hết hạn, hàng nghìn request cùng lúc đổ xuống database. Hoặc server sập rồi dậy, mọi client retry đồng loạt. Cách giảm: jitter cho retry, exponential backoff, request coalescing, khóa khi làm mới cache.",
+      "synonyms": [
+        {
+          "word": "cache stampede",
+          "meaningVi": "bão cache",
+          "partOfSpeech": "NOUN",
+          "note": "Specific case: many requests miss the cache together and all rebuild the same value. Thundering herd is the wider pattern.",
+          "example": "A cache stampede hit the database when the popular key expired."
+        },
+        {
+          "word": "retry storm",
+          "meaningVi": "bão retry",
+          "partOfSpeech": "NOUN",
+          "note": "Focuses on clients retrying failed calls at the same time and making the outage worse. A herd can also happen without failures.",
+          "example": "The failed deploy caused a retry storm that kept the service down."
+        },
+        {
+          "word": "dogpile effect",
+          "meaningVi": "hiệu ứng dogpile",
+          "partOfSpeech": "NOUN",
+          "note": "Another name, mostly used for the cache version of the problem.",
+          "example": "Locking the refresh prevents the dogpile effect when the cache is empty."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "the thundering herd problem",
+          "meaningVi": "vấn đề đàn thú xô tới",
+          "example": "Jittered backoff is the standard answer to the thundering herd problem.",
+          "exampleVi": "Backoff có jitter là câu trả lời chuẩn cho vấn đề thundering herd.",
+          "highlights": [
+            "thundering herd problem"
+          ]
+        },
+        {
+          "phrase": "cause a thundering herd",
+          "meaningVi": "gây ra thundering herd",
+          "example": "If every client retries after exactly one second, you will cause a thundering herd.",
+          "exampleVi": "Nếu mọi client đều retry sau đúng một giây thì bạn sẽ gây ra thundering herd.",
+          "highlights": [
+            "cause a thundering herd"
+          ]
+        },
+        {
+          "phrase": "avoid a thundering herd",
+          "meaningVi": "tránh thundering herd",
+          "example": "Adding random jitter to the expiry time helps us avoid a thundering herd on the cache.",
+          "exampleVi": "Thêm jitter ngẫu nhiên vào thời gian hết hạn giúp tránh thundering herd lên cache.",
+          "highlights": [
+            "avoid a thundering herd"
+          ]
+        },
+        {
+          "phrase": "a thundering herd of retries",
+          "meaningVi": "hàng loạt retry đồng thời",
+          "example": "The recovered API was immediately crushed by a thundering herd of retries.",
+          "exampleVi": "API vừa hồi phục đã bị một loạt retry đồng thời đè bẹp ngay.",
+          "highlights": [
+            "a thundering herd of retries"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem",
+          "en": "When the cache restarted empty, a thundering herd of requests hit the database and it fell over within seconds.",
+          "vi": "Khi cache khởi động lại trống, một đàn request ào xuống database và nó sập chỉ trong vài giây.",
+          "highlights": [
+            "thundering herd"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Our mobile app refreshes the config at midnight sharp, so we'll create a thundering herd unless we add some random delay.",
+          "vi": "App di động của ta làm mới config đúng nửa đêm, nên sẽ gây thundering herd nếu không thêm độ trễ ngẫu nhiên.",
+          "highlights": [
+            "thundering herd"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you were stuck in a crowd",
+          "en": "When the shop opened its doors, a thundering herd of shoppers ran for the discounted TVs, and I just stepped aside.",
+          "vi": "Khi cửa hàng mở cửa, cả đàn người mua lao tới những chiếc TV giảm giá, còn tôi chỉ biết tránh sang một bên.",
+          "highlights": [
+            "thundering herd"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and public services",
+          "en": "Government portals often fail on deadline day because a thundering herd of citizens logs in at the same moment.",
+          "vi": "Các cổng thông tin chính phủ thường sập vào ngày hết hạn vì cả một đàn người dân đăng nhập cùng một thời điểm.",
+          "highlights": [
+            "thundering herd"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Train station",
+          "en": "After the match, a thundering herd of fans rushed into the metro station and no one could move.",
+          "vi": "Sau trận đấu, cả đàn cổ động viên ào vào ga tàu điện và không ai nhúc nhích nổi.",
+          "highlights": [
+            "thundering herd"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "thundering herd",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "hiện tượng đồng loạt dồn vào tài nguyên"
+    },
+    {
+      "word": "herd",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đàn (thú)"
+    },
+    {
+      "word": "thundering",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "ầm ầm như sấm"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a thundering herd of + clients / requests / retries",
+      "example": "A thundering herd of workers woke up when the lock was released.",
+      "exampleVi": "Cả đàn worker thức dậy khi khóa được giải phóng."
+    },
+    {
+      "pattern": "prevent / mitigate + a thundering herd",
+      "example": "Request coalescing mitigates a thundering herd on hot keys.",
+      "exampleVi": "Gộp request giúp giảm thundering herd trên các key nóng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "A thundering herd means a lot of traffic.",
+      "correct": "A thundering herd means many clients acting at the same moment.",
+      "explanationVi": "Điểm mấu chốt là sự ĐỒNG LOẠT, không chỉ lượng lớn. Traffic cao nhưng rải đều thì không phải thundering herd."
+    },
+    {
+      "incorrect": "We fixed thundering herd by adding more servers.",
+      "correct": "We reduced the thundering herd by adding jitter and backoff.",
+      "explanationVi": "Thêm server thường không giải quyết được; cần phá tính đồng bộ (jitter) hoặc gộp request."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "spike",
+      "explanationVi": "Spike là mô tả hình dạng biểu đồ (tăng vọt). Thundering herd là nguyên nhân cụ thể: nhiều client phản ứng đồng bộ với cùng một sự kiện.",
+      "example": "The spike on the graph was caused by a thundering herd of retries."
+    },
+    {
+      "word": "DDoS",
+      "explanationVi": "DDoS là tấn công cố ý; thundering herd thường do chính client hợp lệ vô tình hành xử đồng bộ.",
+      "example": "It looked like a DDoS, but it was just our own clients in a thundering herd."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật quen thuộc trong kỹ sư backend/SRE; người ngoài ngành hiểu theo nghĩa bóng \"đàn người ào ào\".",
+  "ukUsNote": "Không khác biệt giữa Anh và Mỹ; phát âm herd: UK /hɜːd/, US /hɝːd/.",
+  "mnemonic": "Hình dung một đàn trâu rừng (herd) cùng lao xuống một con suối (database): ai cũng muốn uống cùng lúc nên suối cạn.",
+  "usageNotes": [
+    "Cách phòng: exponential backoff + jitter, request coalescing, khóa/lease khi làm mới cache, thời gian hết hạn ngẫu nhiên.",
+    "Thường xuất hiện cùng retry storm, cache stampede và load shedding."
+  ],
+  "relatedWords": [
+    "retry storm",
+    "cache stampede",
+    "jitter",
+    "backoff",
+    "request coalescing",
+    "load shedding"
+  ],
+  "tags": [
+    "performance",
+    "reliability",
+    "caching"
+  ]
+}

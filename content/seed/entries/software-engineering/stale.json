@@ -1,0 +1,261 @@
+{
+  "headword": "stale",
+  "lemma": "stale",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Data",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/steɪl/",
+    "us": "/steɪl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Tính từ; so sánh: staler / the stalest (hiếm), thường dùng nguyên dạng. Đi sau be/become/go: the cache is stale, the data went stale. Trong tech: stale data, stale cache, stale read, stale branch. Danh từ: staleness."
+      },
+      "meaningVi": "Lỗi thời, cũ: dữ liệu hoặc bản sao (cache, replica, branch, bản đọc) không còn phản ánh trạng thái mới nhất của nguồn gốc.",
+      "definitionEn": "Out of date, because it still shows an old version of information that has since changed.",
+      "senseNoteVi": "Rất hay gặp khi nói về cache, replica của database và nhánh Git. Đây là nghĩa kỹ thuật của một từ vốn dùng cho bánh mì \"cũ, ỉu\". Stale không có nghĩa là sai ngay từ đầu, mà là từng đúng nhưng đã bị bỏ lại phía sau.",
+      "synonyms": [
+        {
+          "word": "outdated",
+          "meaningVi": "lỗi thời",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Very common and general; works for software, advice and ideas. It does not suggest that a copy has fallen behind its source.",
+          "example": "The outdated dashboard still shows last week's figures."
+        },
+        {
+          "word": "out of date",
+          "meaningVi": "cũ, hết hạn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Almost the same, but written as a phrase and used after the verb: the docs are out of date. It is less typical before a noun in technical talk.",
+          "example": "Our API documentation is badly out of date."
+        },
+        {
+          "word": "obsolete",
+          "meaningVi": "lỗi thời hẳn, không còn dùng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Much stronger: something no longer useful at all. Stale data can still be refreshed; an obsolete library should be replaced.",
+          "example": "The old authentication library became obsolete when the vendor ended support."
+        },
+        {
+          "word": "expired",
+          "meaningVi": "hết hạn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "A fixed time limit has passed, such as a token or a cache entry with a TTL. Stale data may not have reached any formal expiry.",
+          "example": "The cache entry expired after sixty seconds."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "stale data",
+          "meaningVi": "dữ liệu cũ",
+          "example": "Users complained about stale data because the report was only refreshed once a day.",
+          "exampleVi": "Người dùng phàn nàn về dữ liệu cũ vì báo cáo chỉ được làm mới mỗi ngày một lần.",
+          "highlights": [
+            "stale data"
+          ]
+        },
+        {
+          "phrase": "stale cache",
+          "meaningVi": "cache cũ",
+          "example": "A stale cache sent customers to a product page that no longer existed.",
+          "exampleVi": "Một cache cũ đã đưa khách hàng tới trang sản phẩm không còn tồn tại.",
+          "highlights": [
+            "stale cache"
+          ]
+        },
+        {
+          "phrase": "serve stale content",
+          "meaningVi": "trả về nội dung cũ",
+          "example": "If the origin server is down, the CDN can serve stale content instead of an error page.",
+          "exampleVi": "Nếu máy chủ gốc ngừng hoạt động, CDN có thể trả về nội dung cũ thay vì trang lỗi.",
+          "highlights": [
+            "serve stale content"
+          ]
+        },
+        {
+          "phrase": "go stale",
+          "meaningVi": "trở nên cũ",
+          "example": "Feature branches go stale quickly when ten people merge every day.",
+          "exampleVi": "Các nhánh tính năng nhanh chóng bị cũ khi mỗi ngày có mười người merge.",
+          "highlights": [
+            "go stale"
+          ]
+        },
+        {
+          "phrase": "stale read",
+          "meaningVi": "đọc phải dữ liệu cũ",
+          "example": "A stale read from the replica made the order look unpaid for a few seconds.",
+          "exampleVi": "Một lần đọc dữ liệu cũ từ replica khiến đơn hàng trông như chưa thanh toán trong vài giây.",
+          "highlights": [
+            "stale read"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging in the daily standup",
+          "en": "The bug turned out to be a stale cache entry: we updated the price in the database, but the website kept showing the old one.",
+          "vi": "Hóa ra lỗi là do một mục cache cũ: chúng tôi đã cập nhật giá trong database nhưng website vẫn hiện giá cũ.",
+          "highlights": [
+            "stale"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Please rebase before merging; your branch is stale and doesn't include last week's security fix.",
+          "vi": "Hãy rebase trước khi merge; nhánh của bạn đã cũ và không có bản sửa bảo mật tuần trước.",
+          "highlights": [
+            "stale"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to a teammate",
+          "en": "If the data on the dashboard looks stale, hard-refresh the page and check the last updated time in the corner.",
+          "vi": "Nếu dữ liệu trên dashboard có vẻ cũ, hãy tải lại cứng trang và xem thời gian cập nhật cuối ở góc màn hình.",
+          "highlights": [
+            "stale"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Information and news",
+          "en": "I think people get stale information if they only read headlines on social media, because the story keeps changing during the day.",
+          "vi": "Tôi nghĩ người ta nhận thông tin đã cũ nếu chỉ đọc tiêu đề trên mạng xã hội, vì câu chuyện thay đổi liên tục trong ngày.",
+          "highlights": [
+            "stale"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – curriculum",
+          "en": "If textbooks are not revised regularly, students risk learning stale facts that no longer match scientific knowledge.",
+          "vi": "Nếu sách giáo khoa không được chỉnh sửa thường xuyên, học sinh có nguy cơ học những kiến thức cũ không còn khớp với hiểu biết khoa học.",
+          "highlights": [
+            "stale"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Kitchen",
+          "en": "This bread is stale; let's make toast out of it.",
+          "vi": "Ổ bánh mì này đã cũ rồi; làm bánh mì nướng đi.",
+          "highlights": [
+            "stale"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fresh",
+          "meaningVi": "mới, tươi",
+          "note": "Contains the latest information; a fresh cache has just been refilled from the source."
+        },
+        {
+          "word": "up to date",
+          "meaningVi": "cập nhật",
+          "note": "Matches the current state of the source."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "stale",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "cũ, lỗi thời"
+    },
+    {
+      "word": "staleness",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "độ cũ của dữ liệu"
+    },
+    {
+      "word": "staleness window",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khoảng thời gian dữ liệu có thể cũ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be / go / become stale",
+      "example": "The replica went stale during the network split.",
+      "exampleVi": "Replica đã bị cũ trong lúc mạng bị chia cắt."
+    },
+    {
+      "pattern": "stale + data / cache / branch / token",
+      "example": "A stale token can't open a new session.",
+      "exampleVi": "Một token cũ không thể mở phiên mới."
+    },
+    {
+      "pattern": "risk / avoid + stale + noun",
+      "example": "We avoid stale reads by always querying the primary.",
+      "exampleVi": "Chúng tôi tránh đọc dữ liệu cũ bằng cách luôn truy vấn primary."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The cache is staled.",
+      "correct": "The cache is stale.",
+      "explanationVi": "Stale là tính từ, không phải động từ; không thêm -ed."
+    },
+    {
+      "incorrect": "The data is stale now, I will make it more fresh.",
+      "correct": "The data is stale now; I will refresh it.",
+      "explanationVi": "Dùng refresh/update thay vì \"make fresh\"; fresh là từ trái nghĩa nên đi với refresh."
+    },
+    {
+      "incorrect": "Stale means that the data is wrong.",
+      "correct": "Stale means that the data used to be right but is now out of date.",
+      "explanationVi": "Stale là từng đúng nhưng đã cũ, không phải sai từ đầu (khác với incorrect hoặc corrupted)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "outdated",
+      "explanationVi": "Outdated dùng rộng cho mọi thứ lỗi thời; stale nhấn mạnh một bản sao (cache, replica, nhánh) đã tụt lại so với nguồn đang thay đổi.",
+      "example": "The outdated library is still used, but the cache is stale."
+    },
+    {
+      "word": "corrupt",
+      "explanationVi": "Corrupt là dữ liệu bị hỏng, sai cấu trúc; stale là dữ liệu còn nguyên vẹn nhưng cũ.",
+      "example": "The file is corrupt, but the cached copy is only stale."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Technical and neutral. In engineering, almost always about caches, replicas, branches, tokens or documentation. Also the everyday word for bread or air that is no longer fresh, and for a person or idea that has lost energy.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Stale = bánh mì để qua đêm. Dữ liệu cũng giống thế: lúc mới ra lò thì ngon, để lâu mà không làm mới thì ỉu.",
+  "usageNotes": [
+    "Cụm hay gặp trong thiết kế hệ thống: \"stale-while-revalidate\" (trả bản cũ trong lúc tải bản mới).",
+    "Stale read thường xảy ra khi đọc từ replica chưa kịp đồng bộ, liên quan đến eventual consistency.",
+    "Ngoài tech, stale còn nói về không khí, bánh, câu đùa (a stale joke) hoặc ý tưởng nhàm chán."
+  ],
+  "relatedWords": [
+    "cache",
+    "replica",
+    "TTL",
+    "cache invalidation",
+    "freshness",
+    "outdated"
+  ],
+  "tags": [
+    "data",
+    "caching",
+    "consistency"
+  ]
+}

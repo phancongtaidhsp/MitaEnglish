@@ -1,0 +1,324 @@
+{
+  "headword": "spike",
+  "lemma": "spike",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/spaɪk/",
+    "us": "/spaɪk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "spikes",
+        "prepositions": [
+          "in",
+          "of"
+        ],
+        "notesVi": "Danh từ đếm được: a spike in traffic / CPU usage / errors. Giới từ thường dùng là \"in\" (a spike in demand), không phải \"of\". Động từ \"to spike\" cũng phổ biến: Latency spiked at noon."
+      },
+      "meaningVi": "Sự tăng vọt đột ngột (rồi thường giảm lại nhanh) của một con số như lưu lượng truy cập, CPU, độ trễ hay số lỗi.",
+      "definitionEn": "A sudden, sharp rise in a measured amount, such as traffic or errors, that usually falls again soon afterwards.",
+      "senseNoteVi": "Dùng khi nhìn biểu đồ monitoring: đường đi lên thành một \"mũi nhọn\". Khác với xu hướng tăng dần (steady growth); spike là ngắn và đột ngột.",
+      "synonyms": [
+        {
+          "word": "surge",
+          "meaningVi": "đợt tăng mạnh",
+          "partOfSpeech": "NOUN",
+          "note": "Often a rise that lasts longer and feels like a wave (a surge in demand). A spike is shorter and sharper on a graph.",
+          "example": "The shop saw a surge in orders after the TV advert."
+        },
+        {
+          "word": "jump",
+          "meaningVi": "bước nhảy vọt",
+          "partOfSpeech": "NOUN",
+          "note": "Neutral and general; it describes the size of the rise but not that it is brief.",
+          "example": "There was a jump in error rates right after the deploy."
+        },
+        {
+          "word": "peak",
+          "meaningVi": "đỉnh",
+          "partOfSpeech": "NOUN",
+          "note": "The highest point reached, not the whole sudden rise. You can describe a spike by its peak.",
+          "example": "Traffic reached its peak at 9 p.m. and then dropped."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a spike in traffic",
+          "meaningVi": "lưu lượng tăng vọt",
+          "example": "A newsletter link caused a spike in traffic that our single server could not handle.",
+          "exampleVi": "Một đường link trong bản tin gây ra lưu lượng tăng vọt mà server đơn lẻ của chúng tôi không chịu nổi.",
+          "highlights": [
+            "a spike in traffic"
+          ]
+        },
+        {
+          "phrase": "a sudden spike",
+          "meaningVi": "một đợt tăng vọt bất ngờ",
+          "example": "We noticed a sudden spike in memory usage just before the crash.",
+          "exampleVi": "Chúng tôi thấy mức dùng bộ nhớ tăng vọt bất ngờ ngay trước khi sập.",
+          "highlights": [
+            "a sudden spike"
+          ]
+        },
+        {
+          "phrase": "a CPU spike",
+          "meaningVi": "CPU tăng vọt",
+          "example": "A CPU spike every hour pointed us to the cron job that rebuilds the index.",
+          "exampleVi": "CPU tăng vọt mỗi giờ giúp chúng tôi lần ra cron job dựng lại index.",
+          "highlights": [
+            "A CPU spike"
+          ]
+        },
+        {
+          "phrase": "handle a spike",
+          "meaningVi": "xử lý đợt tăng đột biến",
+          "example": "Autoscaling lets us handle a spike without paying for idle machines all month.",
+          "exampleVi": "Autoscaling giúp chúng tôi xử lý đợt tăng đột biến mà không phải trả tiền cho máy rảnh cả tháng.",
+          "highlights": [
+            "handle a spike"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "The spike in 500 errors started within a minute of the config change, which is why we rolled it back.",
+          "vi": "Lượng lỗi 500 tăng vọt ngay trong vòng một phút sau khi đổi config, nên chúng tôi đã rollback.",
+          "highlights": [
+            "spike"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Capacity planning meeting",
+          "en": "Black Friday will cause a spike far bigger than anything in our load tests, so let's scale the database early.",
+          "vi": "Black Friday sẽ gây ra đợt tăng vọt lớn hơn mọi thứ trong load test, nên mình scale database sớm.",
+          "highlights": [
+            "spike"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Shopping",
+          "en": "There's always a spike in online orders before holidays, and delivery companies struggle to keep up.",
+          "vi": "Trước các dịp lễ luôn có đợt đơn hàng online tăng vọt và các công ty giao hàng rất vất vả để theo kịp.",
+          "highlights": [
+            "spike"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Energy and the environment",
+          "en": "A sudden spike in electricity demand during heat waves puts great pressure on the national grid.",
+          "vi": "Nhu cầu điện tăng vọt đột ngột trong các đợt nắng nóng gây áp lực rất lớn lên lưới điện quốc gia.",
+          "highlights": [
+            "spike"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Fitness tracker",
+          "en": "My heart rate shows a spike whenever I sprint at the end of a badminton game.",
+          "vi": "Nhịp tim của tôi tăng vọt mỗi khi tôi chạy nước rút ở cuối trận cầu lông.",
+          "highlights": [
+            "spike"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "dip",
+          "meaningVi": "sự tụt xuống ngắn",
+          "note": "A short, sharp fall in a number, the opposite shape on a graph."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "spikes",
+        "prepositions": [
+          "on",
+          "into"
+        ],
+        "notesVi": "Danh từ đếm được trong Agile: a spike on caching, a spike into the new payment API. Động từ: \"to spike something\" (informal) = làm một spike để tìm hiểu."
+      },
+      "meaningVi": "Spike (Agile): một việc nghiên cứu hoặc thử nghiệm ngắn, giới hạn thời gian, để tìm hiểu một vấn đề kỹ thuật hoặc giảm rủi ro trước khi bắt tay làm thật.",
+      "definitionEn": "A short, time-limited task in which a team researches or tries out an idea to answer a question, instead of building a finished feature.",
+      "senseNoteVi": "Thuật ngữ của Scrum/XP, thường có một câu hỏi rõ ràng và thời hạn cố định (ví dụ hai ngày). Kết quả là kiến thức hoặc quyết định, không phải tính năng hoàn chỉnh; code của spike thường bỏ đi. Khác proof of concept ở chỗ spike thiên về trả lời câu hỏi, PoC thiên về chứng minh ý tưởng chạy được.",
+      "synonyms": [
+        {
+          "word": "investigation",
+          "meaningVi": "cuộc điều tra, tìm hiểu",
+          "partOfSpeech": "NOUN",
+          "note": "General word for looking into something. A spike is a specific, time-boxed kind of investigation in an agile team.",
+          "example": "The team scheduled an investigation of the memory leak."
+        },
+        {
+          "word": "research task",
+          "meaningVi": "việc nghiên cứu",
+          "partOfSpeech": "NOUN",
+          "note": "Plain description of what a spike involves; it does not carry the idea of a fixed time limit.",
+          "example": "Learning the new API was a research task, not a feature."
+        }
+      ],
+      "synonymException": "Spike là một thuật ngữ Agile khá riêng. Chỉ có từ gần nghĩa chung chung (investigation, research task); prototype và proof of concept là những việc khác (tạo ra sản phẩm thử), nên không liệt kê như từ đồng nghĩa.",
+      "collocations": [
+        {
+          "phrase": "do a spike",
+          "meaningVi": "làm một spike",
+          "example": "Let's do a spike first to find out whether the library supports streaming.",
+          "exampleVi": "Mình làm một spike trước để xem thư viện có hỗ trợ streaming không.",
+          "highlights": [
+            "do a spike"
+          ]
+        },
+        {
+          "phrase": "a time-boxed spike",
+          "meaningVi": "spike có giới hạn thời gian",
+          "example": "It is a time-boxed spike of two days, not a commitment to build the feature.",
+          "exampleVi": "Đó là một spike giới hạn hai ngày, không phải cam kết sẽ làm tính năng.",
+          "highlights": [
+            "a time-boxed spike"
+          ]
+        },
+        {
+          "phrase": "a spike story",
+          "meaningVi": "story dạng spike",
+          "example": "Create a spike story for the migration and link it to the epic.",
+          "exampleVi": "Hãy tạo một spike story cho việc migration và gắn nó vào epic.",
+          "highlights": [
+            "a spike story"
+          ]
+        },
+        {
+          "phrase": "a spike on",
+          "meaningVi": "một spike về",
+          "example": "Priya is running a spike on how to cache search results.",
+          "exampleVi": "Priya đang chạy một spike về cách cache kết quả tìm kiếm.",
+          "highlights": [
+            "a spike on"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "We can't estimate this ticket yet, so I suggest a two-day spike to try the vendor's SDK.",
+          "vi": "Chưa thể ước lượng ticket này, nên tôi đề xuất một spike hai ngày để thử SDK của nhà cung cấp.",
+          "highlights": [
+            "spike"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "Yesterday I finished the spike on message queues, and I'll write up the findings today.",
+          "vi": "Hôm qua tôi đã xong spike về message queue, hôm nay tôi sẽ viết lại kết quả tìm hiểu.",
+          "highlights": [
+            "spike"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "spike",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đợt tăng vọt; (Agile) việc nghiên cứu có giới hạn thời gian"
+    },
+    {
+      "word": "spike",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tăng vọt (Latency spiked)"
+    },
+    {
+      "word": "spiky",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nhọn, thất thường (spiky traffic)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a spike in + metric",
+      "example": "There was a spike in disk usage overnight.",
+      "exampleVi": "Qua đêm có đợt tăng vọt dung lượng đĩa."
+    },
+    {
+      "pattern": "spike + to + number",
+      "example": "Response times spiked to eight seconds during the sale.",
+      "exampleVi": "Thời gian phản hồi tăng vọt lên tám giây trong đợt giảm giá."
+    },
+    {
+      "pattern": "a spike to + verb (Agile)",
+      "example": "We need a spike to decide which framework to use.",
+      "exampleVi": "Chúng ta cần một spike để quyết định dùng framework nào."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "There was a spike of traffic.",
+      "correct": "There was a spike in traffic.",
+      "explanationVi": "Dùng \"spike in\" cho thứ bị tăng; \"of\" ít tự nhiên."
+    },
+    {
+      "incorrect": "We made a spike of the new feature, so it is ready for users.",
+      "correct": "We did a spike on the new feature to learn how hard it is.",
+      "explanationVi": "Spike (Agile) là để học hỏi, không phải để giao tính năng hoàn chỉnh. Động từ đi cùng là do/run/timebox."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "surge",
+      "explanationVi": "Surge là đợt tăng dài hơn, như một con sóng; spike là mũi nhọn ngắn.",
+      "example": "A surge in demand lasted all week, while the spike lasted five minutes."
+    },
+    {
+      "word": "proof of concept",
+      "explanationVi": "PoC chứng minh một ý tưởng chạy được bằng một bản thử nghiệm nhỏ; spike (Agile) là việc nghiên cứu có giới hạn thời gian để trả lời một câu hỏi.",
+      "example": "The spike answered the question, and the proof of concept then showed it worked."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Nghĩa tăng vọt dùng được ở mọi ngữ cảnh. Nghĩa Agile chỉ dùng trong các đội phần mềm.",
+  "ukUsNote": "Không khác biệt giữa Anh và Mỹ.",
+  "mnemonic": "Spike = cây đinh nhọn: trên biểu đồ là mũi nhọn dựng lên; trong Agile là một \"mũi khoan\" nhanh vào một vấn đề lạ.",
+  "usageNotes": [
+    "Nghĩa tăng vọt đi với in (a spike in X); nói \"to spike\" khi là động từ.",
+    "Spike trong Agile thường nên có đầu ra rõ (một tài liệu, một quyết định) và thời hạn cố định."
+  ],
+  "relatedWords": [
+    "surge",
+    "peak",
+    "load",
+    "autoscaling",
+    "time-box",
+    "proof of concept",
+    "story point"
+  ],
+  "tags": [
+    "performance",
+    "monitoring",
+    "agile"
+  ]
+}

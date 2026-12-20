@@ -1,0 +1,247 @@
+{
+  "headword": "observability",
+  "lemma": "observability",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Monitoring",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/əbˌzɜː.vəˈbɪl.ə.ti/",
+    "us": "/əbˌzɝː.vəˈbɪl.ə.t̬i/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "",
+        "prepositions": [
+          "of",
+          "into"
+        ],
+        "notesVi": "Danh từ không đếm được: improve observability, poor observability. Mẫu: observability into + hệ thống (observability into our payment flow). Viết tắt thông dụng: o11y."
+      },
+      "meaningVi": "Khả năng quan sát được: mức độ mà đội vận hành hiểu được điều đang xảy ra bên trong hệ thống nhờ dữ liệu hệ thống phát ra (log, metric, trace).",
+      "definitionEn": "How well the people running a system can understand what is happening inside it by looking at the data it produces, such as logs, metrics and traces.",
+      "senseNoteVi": "Khác monitoring: monitoring theo dõi những chỉ số đã biết trước (CPU có quá 80% không?), còn observability giúp bạn đặt câu hỏi mới khi gặp sự cố chưa từng thấy. Ba trụ cột thường nhắc: logs, metrics, traces. Dân kỹ thuật hay viết tắt là o11y.",
+      "synonyms": [
+        {
+          "word": "visibility",
+          "meaningVi": "khả năng nhìn thấy",
+          "partOfSpeech": "NOUN",
+          "note": "Everyday word for being able to see something. In engineering it is looser than observability, which means understanding internal state from the data a system outputs.",
+          "example": "We have almost no visibility into what happens between the gateway and the database."
+        },
+        {
+          "word": "monitoring",
+          "meaningVi": "sự giám sát",
+          "partOfSpeech": "NOUN",
+          "note": "Watching specific signals you chose in advance. Not interchangeable: you can monitor a system that has poor observability, but you will struggle to explain new problems.",
+          "example": "Monitoring told us the service was down, but not why."
+        },
+        {
+          "word": "insight",
+          "meaningVi": "sự thấu hiểu",
+          "partOfSpeech": "NOUN",
+          "note": "Looser word for the understanding you gain, not the ability to gain it. Observability is the capability that produces insight.",
+          "example": "The new dashboards gave us real insight into how customers use the app."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "improve observability",
+          "meaningVi": "cải thiện khả năng quan sát",
+          "example": "The first goal of the quarter is to improve observability around the payment flow.",
+          "exampleVi": "Mục tiêu đầu tiên của quý là cải thiện khả năng quan sát quanh luồng thanh toán.",
+          "highlights": [
+            "improve observability"
+          ]
+        },
+        {
+          "phrase": "poor observability",
+          "meaningVi": "khả năng quan sát kém",
+          "example": "Poor observability meant that nobody could tell which region was failing.",
+          "exampleVi": "Khả năng quan sát kém nghĩa là không ai biết region nào đang lỗi.",
+          "highlights": [
+            "Poor observability"
+          ]
+        },
+        {
+          "phrase": "observability platform",
+          "meaningVi": "nền tảng quan sát",
+          "example": "The observability platform collects logs, metrics and traces from all our services.",
+          "exampleVi": "Nền tảng quan sát thu thập log, metric và trace từ tất cả service của chúng tôi.",
+          "highlights": [
+            "observability platform"
+          ]
+        },
+        {
+          "phrase": "observability tools",
+          "meaningVi": "công cụ quan sát",
+          "example": "Good observability tools let you search a single request across every service.",
+          "exampleVi": "Công cụ quan sát tốt cho phép bạn lần theo một request xuyên qua mọi service.",
+          "highlights": [
+            "observability tools"
+          ]
+        },
+        {
+          "phrase": "end-to-end observability",
+          "meaningVi": "khả năng quan sát từ đầu đến cuối",
+          "example": "End-to-end observability means we can follow a click in the app all the way to the database.",
+          "exampleVi": "Quan sát từ đầu đến cuối nghĩa là ta có thể lần theo một cú nhấp trong app đến tận cơ sở dữ liệu.",
+          "highlights": [
+            "End-to-end observability"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem review",
+          "en": "The postmortem concluded that poor observability turned a ten-minute fix into a three-hour search.",
+          "vi": "Bản postmortem kết luận rằng khả năng quan sát kém đã biến một việc sửa mười phút thành ba tiếng đi tìm lỗi.",
+          "highlights": [
+            "observability"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture planning",
+          "en": "Adding distributed tracing will give us the observability we need to follow a request across all twelve services.",
+          "vi": "Thêm distributed tracing sẽ cho chúng ta khả năng quan sát cần thiết để lần theo một request qua cả mười hai service.",
+          "highlights": [
+            "observability"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Choosing a vendor",
+          "en": "Before we buy an observability platform, let's list the questions we could not answer during the last outage.",
+          "vi": "Trước khi mua nền tảng observability, hãy liệt kê các câu hỏi mà chúng ta không trả lời được trong lần sập hệ thống vừa rồi.",
+          "highlights": [
+            "observability"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem you solved",
+          "en": "I once spent a whole night hunting for a bug because we had almost no observability, so now I always add proper logging before I ship anything.",
+          "vi": "Có lần tôi mất cả đêm săn một con bug vì chúng tôi gần như không có khả năng quan sát, nên giờ tôi luôn thêm log đầy đủ trước khi phát hành bất cứ thứ gì.",
+          "highlights": [
+            "observability"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and public services",
+          "en": "As public services move online, governments must invest in observability so that failures in critical systems are detected and explained rather than hidden.",
+          "vi": "Khi dịch vụ công chuyển lên mạng, chính phủ phải đầu tư vào khả năng quan sát để các lỗi trong hệ thống quan trọng được phát hiện và giải thích thay vì bị che giấu.",
+          "highlights": [
+            "observability"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "A smart fridge at home",
+          "en": "After our fridge broke, my dad installed a small sensor, and now we have observability into its temperature and get a message before the food spoils.",
+          "vi": "Sau khi tủ lạnh hỏng, bố tôi lắp một cảm biến nhỏ, và giờ chúng tôi theo dõi được nhiệt độ của nó và nhận tin nhắn trước khi thức ăn hỏng.",
+          "highlights": [
+            "observability"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "observability",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khả năng quan sát"
+    },
+    {
+      "word": "observable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có thể quan sát được"
+    },
+    {
+      "word": "observe",
+      "partOfSpeech": "VERB",
+      "meaningVi": "quan sát"
+    },
+    {
+      "word": "observer",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người quan sát"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "observability into + system",
+      "example": "We lack observability into the queue consumers.",
+      "exampleVi": "Chúng tôi thiếu khả năng quan sát vào các consumer của hàng đợi."
+    },
+    {
+      "pattern": "add / improve / invest in + observability",
+      "example": "The team invested in observability before the launch.",
+      "exampleVi": "Đội đã đầu tư vào khả năng quan sát trước ngày ra mắt."
+    },
+    {
+      "pattern": "observability of + system",
+      "example": "The observability of our batch jobs is very poor.",
+      "exampleVi": "Khả năng quan sát các batch job của chúng tôi rất kém."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Our system has many observabilities.",
+      "correct": "Our system has good observability.",
+      "explanationVi": "Observability không đếm được, không có dạng số nhiều trong cách dùng thông thường."
+    },
+    {
+      "incorrect": "We need observability to know when CPU is over 80%.",
+      "correct": "We need monitoring and alerts to know when CPU is over 80%.",
+      "explanationVi": "Theo dõi chỉ số đã biết trước là monitoring. Observability là khả năng tìm hiểu cả những vấn đề bạn chưa lường trước."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "monitoring",
+      "explanationVi": "Monitoring = theo dõi các chỉ số và cảnh báo đã định sẵn (known unknowns). Observability = đủ dữ liệu để điều tra những câu hỏi mới (unknown unknowns).",
+      "example": "Monitoring fired the alert; observability let us find the cause."
+    },
+    {
+      "word": "observation",
+      "explanationVi": "Observation = sự quan sát, nhận xét (trong đời thường, khoa học). Observability là thuật ngữ kỹ thuật chỉ năng lực hiểu hệ thống từ dữ liệu của nó.",
+      "example": "The nurse made a careful observation of the patient."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ kỹ thuật khá mới (khoảng những năm 2010). Phổ biến trong DevOps/SRE; người ngoài ngành ít dùng.",
+  "ukUsNote": "Cách viết giống nhau ở Anh và Mỹ; chỉ khác chữ cuối khi nói: Anh /ə.ti/, Mỹ thường nói /ə.t̬i/.",
+  "mnemonic": "Observe + ability = khả năng quan sát. Hãy nghĩ tới đài quan sát (observatory): bạn có đủ \"kính thiên văn\" để nhìn vào bên trong hệ thống không?",
+  "usageNotes": [
+    "Âm tiết nhấn: ob-ser-va-BIL-i-ty (nhấn âm thứ tư).",
+    "Thường nói \"logs, metrics and traces\" là ba trụ cột của observability.",
+    "Cũng có nghĩa toán học trong lý thuyết điều khiển, ít gặp trong công việc hằng ngày."
+  ],
+  "relatedWords": [
+    "monitoring",
+    "logging",
+    "tracing",
+    "telemetry",
+    "alerting",
+    "dashboard"
+  ],
+  "tags": [
+    "monitoring",
+    "sre",
+    "devops"
+  ]
+}

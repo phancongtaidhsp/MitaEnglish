@@ -1,0 +1,241 @@
+{
+  "headword": "test coverage",
+  "lemma": "test coverage",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Testing",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈtest ˌkʌv.ər.ɪdʒ/",
+    "us": "/ˈtest ˌkʌv.ɚ.ɪdʒ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "for",
+          "on"
+        ],
+        "notesVi": "Danh từ không đếm được: test coverage (không nói a test coverage hay test coverages khi nói chung). Thường kèm phần trăm: 80% test coverage. Giới từ: coverage of the payment module, coverage for the API."
+      },
+      "meaningVi": "Độ bao phủ của test: tỷ lệ code hoặc hành vi của hệ thống được các bài test kiểm tra, thường tính bằng phần trăm số dòng, nhánh hoặc hàm được chạy trong lúc test.",
+      "definitionEn": "A measure of how much of a program is checked by automated tests, usually shown as a percentage of the code that the tests run.",
+      "senseNoteVi": "Là con số cho biết test chạm tới bao nhiêu code, chứ không đo chất lượng test: 100% coverage vẫn có thể bỏ sót lỗi nếu test không kiểm tra kết quả đúng. Thường dùng làm ngưỡng trong CI (ví dụ yêu cầu tối thiểu 80%).",
+      "synonyms": [
+        {
+          "word": "code coverage",
+          "meaningVi": "độ bao phủ code",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Almost identical in use; code coverage names the thing measured (code), while test coverage can also mean how much of the requirements the tests cover.",
+          "example": "Our code coverage dropped to seventy percent after the merge."
+        },
+        {
+          "word": "coverage",
+          "meaningVi": "độ bao phủ (nói tắt)",
+          "partOfSpeech": "NOUN",
+          "note": "The short form used in conversation and tools; clear in a testing context, but too vague elsewhere.",
+          "example": "The tool prints a coverage report after every run."
+        },
+        {
+          "word": "test suite coverage",
+          "meaningVi": "độ bao phủ của bộ test",
+          "partOfSpeech": "COLLOCATION",
+          "note": "A longer, more formal form that stresses the whole set of tests rather than a single test.",
+          "example": "Test suite coverage is highest in the domain layer and lowest in the API layer."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "increase test coverage",
+          "meaningVi": "tăng độ bao phủ test",
+          "example": "The goal this quarter is to increase test coverage of the billing code to eighty percent.",
+          "exampleVi": "Mục tiêu quý này là tăng độ bao phủ test của code thanh toán lên tám mươi phần trăm.",
+          "highlights": [
+            "increase test coverage"
+          ]
+        },
+        {
+          "phrase": "high test coverage",
+          "meaningVi": "độ bao phủ test cao",
+          "example": "High test coverage gives us the confidence to refactor without fear.",
+          "exampleVi": "Độ bao phủ test cao cho chúng tôi sự tự tin để refactor mà không sợ.",
+          "highlights": [
+            "High test coverage"
+          ]
+        },
+        {
+          "phrase": "low test coverage",
+          "meaningVi": "độ bao phủ test thấp",
+          "example": "Modules with low test coverage are the ones that cause most of our incidents.",
+          "exampleVi": "Những module có độ bao phủ test thấp là nơi gây ra phần lớn sự cố của chúng tôi.",
+          "highlights": [
+            "low test coverage"
+          ]
+        },
+        {
+          "phrase": "measure test coverage",
+          "meaningVi": "đo độ bao phủ test",
+          "example": "We measure test coverage on every pull request with a coverage tool.",
+          "exampleVi": "Chúng tôi đo độ bao phủ test trên mỗi pull request bằng một công cụ đo coverage.",
+          "highlights": [
+            "measure test coverage"
+          ]
+        },
+        {
+          "phrase": "a drop in test coverage",
+          "meaningVi": "sự sụt giảm độ bao phủ test",
+          "example": "The pipeline blocks any change that causes a drop in test coverage.",
+          "exampleVi": "Pipeline chặn mọi thay đổi gây sụt giảm độ bao phủ test.",
+          "highlights": [
+            "drop in test coverage"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request",
+          "en": "Nice fix! Could you add one test for the empty-cart case? Test coverage on this file is only forty percent.",
+          "vi": "Sửa tốt đấy! Bạn thêm giúp một test cho trường hợp giỏ hàng trống được không? Độ bao phủ test của file này mới bốn mươi phần trăm.",
+          "highlights": [
+            "Test coverage"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team meeting",
+          "en": "I wouldn't chase one hundred percent test coverage; I'd rather cover the risky payment paths very well.",
+          "vi": "Tôi sẽ không chạy theo độ bao phủ test một trăm phần trăm; tôi thà bao phủ thật tốt các luồng thanh toán rủi ro.",
+          "highlights": [
+            "test coverage"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Quality report",
+          "en": "Test coverage rose from fifty-five to seventy-two percent, but the number alone doesn't tell us if the tests are any good.",
+          "vi": "Độ bao phủ test tăng từ năm mươi lăm lên bảy mươi hai phần trăm, nhưng riêng con số này không cho ta biết các test có tốt hay không.",
+          "highlights": [
+            "Test coverage"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and jobs",
+          "en": "In my team we track test coverage closely, but I think good judgement is just as important as a high percentage.",
+          "vi": "Trong nhóm của tôi, chúng tôi theo dõi độ bao phủ test rất sát, nhưng tôi nghĩ sự phán đoán tốt cũng quan trọng không kém tỷ lệ phần trăm cao.",
+          "highlights": [
+            "test coverage"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and quality",
+          "en": "Although high test coverage reduces the risk of software failure, it cannot guarantee quality, because tests may run code without checking whether the result is correct.",
+          "vi": "Mặc dù độ bao phủ test cao làm giảm rủi ro lỗi phần mềm, nó không thể đảm bảo chất lượng, vì test có thể chạy code mà không kiểm tra kết quả có đúng hay không.",
+          "highlights": [
+            "test coverage"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Talking about school exams",
+          "en": "The teacher said our practice quiz had full coverage of the syllabus, so I wasn't worried about the final exam.",
+          "vi": "Cô giáo nói bài kiểm tra thử của chúng mình bao phủ toàn bộ giáo trình, nên mình không lo cho kỳ thi cuối.",
+          "highlights": [
+            "coverage"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "untested code",
+          "meaningVi": "code chưa được test",
+          "note": "Code that no automated test runs."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "test coverage",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "độ bao phủ test"
+    },
+    {
+      "word": "coverage",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mức độ bao phủ"
+    },
+    {
+      "word": "cover",
+      "partOfSpeech": "VERB",
+      "meaningVi": "bao phủ, bao gồm"
+    },
+    {
+      "word": "uncovered",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chưa được bao phủ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X% test coverage + on / for + module",
+      "example": "We have ninety percent test coverage on the core library.",
+      "exampleVi": "Chúng tôi có chín mươi phần trăm độ bao phủ test trên thư viện lõi."
+    },
+    {
+      "pattern": "cover + code/case (verb)",
+      "example": "This test covers the case where the user has no address.",
+      "exampleVi": "Test này bao phủ trường hợp người dùng không có địa chỉ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have a test coverage of 80%.",
+      "correct": "We have 80% test coverage.",
+      "explanationVi": "Test coverage là danh từ không đếm được; cách tự nhiên là đặt phần trăm trước, không dùng mạo từ a."
+    },
+    {
+      "incorrect": "High test coverage means there are no bugs.",
+      "correct": "High test coverage means most of the code is run by tests, but bugs can still remain.",
+      "explanationVi": "Coverage chỉ đo lượng code được chạy, không đảm bảo test kiểm tra đúng."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "test quality",
+      "explanationVi": "Test coverage trả lời \"bao nhiêu code được chạy\", còn chất lượng test trả lời \"test có thật sự phát hiện lỗi không\"; có thể có coverage cao nhưng test yếu.",
+      "example": "Coverage is at ninety percent, but the tests have almost no assertions, so their quality is poor."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard engineering vocabulary, common in CI dashboards, code review and technical interviews. Suitable for both spoken and written professional English.",
+  "ukUsNote": "No difference between British and American English.",
+  "mnemonic": "Coverage = tấm chăn (cover): test phủ được bao nhiêu phần code thì code ấm (an toàn) bấy nhiêu, chỗ nào hở thì lạnh (dễ lỗi).",
+  "usageNotes": [
+    "Đừng dùng coverage như mục tiêu duy nhất; thường kết hợp với đánh giá rủi ro.",
+    "Các loại coverage: line, branch, function, statement."
+  ],
+  "relatedWords": [
+    "unit test",
+    "code coverage",
+    "assertion",
+    "regression",
+    "CI pipeline"
+  ],
+  "tags": [
+    "testing",
+    "metrics",
+    "CI"
+  ]
+}

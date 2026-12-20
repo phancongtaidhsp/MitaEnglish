@@ -1,0 +1,279 @@
+{
+  "headword": "diagnose",
+  "lemma": "diagnose",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈdaɪ.əɡ.nəʊz/",
+    "us": "/ˈdaɪ.əɡ.noʊs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "diagnoses",
+          "pastSimple": "diagnosed",
+          "pastParticiple": "diagnosed",
+          "presentParticiple": "diagnosing"
+        },
+        "prepositions": [
+          "as",
+          "with"
+        ],
+        "notesVi": "Ngoại động từ: diagnose a problem / a fault / the cause. Với người bệnh: diagnose someone with a disease; bị động: be diagnosed with / as. Trong tech, tân ngữ là lỗi, sự cố hoặc nguyên nhân. Phát âm đuôi -s hoặc -z đều gặp. Danh từ: diagnosis (số nhiều diagnoses), diagnostics."
+      },
+      "meaningVi": "Chẩn đoán: xác định nguyên nhân của một lỗi, sự cố hoặc hiện tượng bất thường bằng cách quan sát các triệu chứng và kiểm tra dần.",
+      "definitionEn": "To find out what is wrong with something by studying its signs and testing possible causes.",
+      "senseNoteVi": "Trong tech, diagnose nhấn vào bước tìm ra nguyên nhân (root cause) chứ chưa phải sửa. Hay gặp: diagnose a performance issue, diagnose the root cause. Cùng từ được dùng trong y tế (chẩn đoán bệnh), nên ở IELTS nó linh hoạt cho cả hai chủ đề.",
+      "synonyms": [
+        {
+          "word": "troubleshoot",
+          "meaningVi": "xử lý sự cố",
+          "partOfSpeech": "VERB",
+          "note": "Covers the whole process of finding and fixing a problem. Diagnose stops at identifying the cause.",
+          "example": "Support troubleshot the printer for an hour without success."
+        },
+        {
+          "word": "pinpoint",
+          "meaningVi": "xác định chính xác",
+          "partOfSpeech": "VERB",
+          "note": "Stresses finding the exact place or cause. Diagnose can be a longer process with several steps.",
+          "example": "We pinpointed the slowdown to one SQL query."
+        },
+        {
+          "word": "identify",
+          "meaningVi": "nhận ra, xác định",
+          "partOfSpeech": "VERB",
+          "note": "General and works for people, causes and risks. It does not suggest testing symptoms like diagnose.",
+          "example": "The audit identified three weak points in the login flow."
+        },
+        {
+          "word": "investigate",
+          "meaningVi": "điều tra",
+          "partOfSpeech": "VERB",
+          "note": "Describes looking into a problem, not necessarily finding an answer. Diagnose implies reaching a conclusion about the cause.",
+          "example": "The team investigated the outage for two days."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "diagnose a problem",
+          "meaningVi": "chẩn đoán một vấn đề",
+          "example": "It took us a full morning to diagnose the problem with the slow checkout page.",
+          "exampleVi": "Chúng tôi mất cả buổi sáng để chẩn đoán vấn đề của trang thanh toán chậm.",
+          "highlights": [
+            "diagnose the problem"
+          ]
+        },
+        {
+          "phrase": "diagnose the root cause",
+          "meaningVi": "xác định nguyên nhân gốc",
+          "example": "Good logs make it much easier to diagnose the root cause of a failure.",
+          "exampleVi": "Log tốt giúp xác định nguyên nhân gốc của một sự cố dễ hơn nhiều.",
+          "highlights": [
+            "diagnose the root cause"
+          ]
+        },
+        {
+          "phrase": "diagnose a fault",
+          "meaningVi": "chẩn đoán lỗi (thiết bị)",
+          "example": "The engineer used a diagnostic tool to diagnose a fault in the network card.",
+          "exampleVi": "Kỹ sư dùng một công cụ chẩn đoán để tìm ra lỗi ở card mạng.",
+          "highlights": [
+            "diagnose a fault"
+          ]
+        },
+        {
+          "phrase": "difficult to diagnose",
+          "meaningVi": "khó chẩn đoán",
+          "example": "Memory leaks are difficult to diagnose because the symptoms appear hours later.",
+          "exampleVi": "Rò rỉ bộ nhớ khó chẩn đoán vì triệu chứng chỉ xuất hiện nhiều giờ sau.",
+          "highlights": [
+            "difficult to diagnose"
+          ]
+        },
+        {
+          "phrase": "be diagnosed with",
+          "meaningVi": "được chẩn đoán mắc",
+          "example": "My uncle was diagnosed with diabetes last year.",
+          "exampleVi": "Chú tôi được chẩn đoán mắc bệnh tiểu đường vào năm ngoái.",
+          "highlights": [
+            "was diagnosed with"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel",
+          "en": "Let's not guess; I'll pull the metrics for the last hour so we can diagnose why the API is returning timeouts.",
+          "vi": "Đừng đoán nữa; tôi sẽ lấy các chỉ số của một tiếng qua để chúng ta chẩn đoán vì sao API trả về timeout.",
+          "highlights": [
+            "diagnose"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "I spent yesterday trying to diagnose the flaky test, and it turns out the order of the test cases matters.",
+          "vi": "Hôm qua tôi dành thời gian chẩn đoán bài test không ổn định và hóa ra thứ tự các test case có ảnh hưởng.",
+          "highlights": [
+            "diagnose"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Ticket to the support team",
+          "en": "Could you attach the application logs? Without them, we can't diagnose the crash on the customer's machine.",
+          "vi": "Bạn đính kèm log ứng dụng được không? Thiếu chúng, chúng tôi không thể chẩn đoán vụ crash trên máy của khách hàng.",
+          "highlights": [
+            "diagnose"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you fixed something",
+          "en": "My motorbike kept stalling, and my friend, a mechanic, diagnosed the problem in five minutes: a dirty spark plug.",
+          "vi": "Xe máy của tôi cứ chết máy và bạn tôi, một thợ máy, đã chẩn đoán ra vấn đề trong năm phút: bugi bị bẩn.",
+          "highlights": [
+            "diagnosed"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health – early detection",
+          "en": "Artificial intelligence can help doctors to diagnose diseases earlier, which improves the chances of successful treatment.",
+          "vi": "Trí tuệ nhân tạo có thể giúp bác sĩ chẩn đoán bệnh sớm hơn, từ đó tăng cơ hội điều trị thành công.",
+          "highlights": [
+            "diagnose"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At the clinic",
+          "en": "The doctor diagnosed her cough as a mild allergy.",
+          "vi": "Bác sĩ chẩn đoán cơn ho của cô ấy là dị ứng nhẹ.",
+          "highlights": [
+            "diagnosed"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "misdiagnose",
+          "meaningVi": "chẩn đoán sai",
+          "note": "To wrongly identify the cause of a problem or illness."
+        },
+        {
+          "word": "overlook",
+          "meaningVi": "bỏ sót",
+          "note": "To fail to notice a problem at all."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "diagnose",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chẩn đoán"
+    },
+    {
+      "word": "diagnosis",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự chẩn đoán, kết quả chẩn đoán"
+    },
+    {
+      "word": "diagnostic",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thuộc chẩn đoán"
+    },
+    {
+      "word": "diagnostics",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "công cụ/dữ liệu chẩn đoán"
+    },
+    {
+      "word": "misdiagnose",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chẩn đoán sai"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "diagnose + problem / cause / fault",
+      "example": "We diagnosed a deadlock in the payment job.",
+      "exampleVi": "Chúng tôi chẩn đoán ra một deadlock trong job thanh toán."
+    },
+    {
+      "pattern": "be difficult / easy to diagnose",
+      "example": "Intermittent errors are hard to diagnose.",
+      "exampleVi": "Lỗi ngắt quãng rất khó chẩn đoán."
+    },
+    {
+      "pattern": "diagnose + sth + as + noun",
+      "example": "Engineers diagnosed the slowdown as a connection pool problem.",
+      "exampleVi": "Các kỹ sư chẩn đoán sự chậm trễ là do vấn đề connection pool."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We diagnosed the bug and fixed it with a restart.",
+      "correct": "We diagnosed the bug (cause) and then fixed it by restarting.",
+      "explanationVi": "Diagnose chỉ là tìm nguyên nhân; sửa lỗi là fix. Đừng dùng diagnose cho hành động sửa."
+    },
+    {
+      "incorrect": "The doctor diagnosed me a flu.",
+      "correct": "The doctor diagnosed me with the flu. / The doctor diagnosed the flu.",
+      "explanationVi": "Với người, dùng diagnose someone with + bệnh; không đặt hai tân ngữ liền nhau."
+    },
+    {
+      "incorrect": "I need a diagnose of this error.",
+      "correct": "I need a diagnosis of this error.",
+      "explanationVi": "Danh từ là diagnosis (số nhiều diagnoses), không phải diagnose."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "debug",
+      "explanationVi": "Debug là tìm và sửa lỗi trong mã; diagnose là xác định nguyên nhân và có thể áp dụng cho cả hệ thống, thiết bị, bệnh nhân.",
+      "example": "I diagnosed the slowdown as a network issue, then debugged the retry logic."
+    },
+    {
+      "word": "detect",
+      "explanationVi": "Detect là phát hiện ra có vấn đề; diagnose là xác định vấn đề đó là gì và do đâu.",
+      "example": "The monitor detected high latency; engineers diagnosed a bad index."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; used in engineering, medicine and mechanics. In a technical context it sounds a bit more professional than \"figure out\".",
+  "ukUsNote": "Same meaning in British and American English. The final consonant is /z/ in UK and often /s/ in US.",
+  "mnemonic": "Dia- (qua, xuyên) + gnosis (hiểu biết) = nhìn xuyên qua triệu chứng để hiểu nguyên nhân thật.",
+  "usageNotes": [
+    "Thường theo sau là fix/resolve: diagnose first, then fix.",
+    "Dùng với triệu chứng: symptom, error message, log, metric.",
+    "Cùng gốc với diagnostics, một thuật ngữ cho công cụ kiểm tra hệ thống."
+  ],
+  "relatedWords": [
+    "debug",
+    "root cause",
+    "troubleshoot",
+    "symptom",
+    "diagnosis",
+    "diagnostics"
+  ],
+  "tags": [
+    "debugging",
+    "incident",
+    "analysis"
+  ]
+}

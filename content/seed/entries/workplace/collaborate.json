@@ -1,0 +1,254 @@
+{
+  "headword": "collaborate",
+  "lemma": "collaborate",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Teamwork",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/kəˈlæb.ə.reɪt/",
+    "us": "/kəˈlæb.ə.reɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "collaborates",
+          "pastSimple": "collaborated",
+          "pastParticiple": "collaborated",
+          "presentParticiple": "collaborating",
+          "irregular": false
+        },
+        "prepositions": [
+          "with",
+          "on"
+        ],
+        "notesVi": "Nội động từ: collaborate with someone (on something). Có thể đi với between và across: collaborate across teams. Không có tân ngữ trực tiếp."
+      },
+      "meaningVi": "Cộng tác, cùng làm việc với người khác để tạo ra hoặc hoàn thành một việc.",
+      "definitionEn": "To work together with other people or groups to make something or reach a shared goal.",
+      "senseNoteVi": "Nhấn mạnh việc cùng tạo ra kết quả chung (thiết kế, mã nguồn, báo cáo), khác với chỉ trao đổi thông tin. Rất hay gặp trong mô tả công việc và đánh giá hiệu suất.",
+      "synonyms": [
+        {
+          "word": "cooperate",
+          "meaningVi": "hợp tác",
+          "partOfSpeech": "VERB",
+          "note": "Often means to help or follow what others ask; collaborate suggests actively creating something together.",
+          "example": "The two departments cooperate on security reviews."
+        },
+        {
+          "word": "work together",
+          "meaningVi": "làm việc cùng nhau",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Plain and spoken; it is less formal and works in every situation.",
+          "example": "Frontend and backend engineers work together on each ticket."
+        },
+        {
+          "word": "team up",
+          "meaningVi": "bắt tay hợp tác",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; usually for a particular task or short period, often with a clear goal.",
+          "example": "I teamed up with Lan to fix the memory leak."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "collaborate with",
+          "meaningVi": "cộng tác với",
+          "example": "Our team collaborates with a design agency in Singapore.",
+          "exampleVi": "Nhóm chúng tôi cộng tác với một công ty thiết kế ở Singapore.",
+          "highlights": [
+            "collaborates with"
+          ]
+        },
+        {
+          "phrase": "collaborate on a project",
+          "meaningVi": "cộng tác trong một dự án",
+          "example": "Three teams collaborated on the new search project.",
+          "exampleVi": "Ba nhóm đã cộng tác trong dự án tìm kiếm mới.",
+          "highlights": [
+            "collaborated on the new search project"
+          ]
+        },
+        {
+          "phrase": "collaborate closely",
+          "meaningVi": "cộng tác chặt chẽ",
+          "example": "Developers and testers need to collaborate closely during release week.",
+          "exampleVi": "Lập trình viên và tester cần cộng tác chặt chẽ trong tuần phát hành.",
+          "highlights": [
+            "collaborate closely"
+          ]
+        },
+        {
+          "phrase": "collaborate effectively",
+          "meaningVi": "cộng tác hiệu quả",
+          "example": "Clear documentation helps remote teams collaborate effectively.",
+          "exampleVi": "Tài liệu rõ ràng giúp các nhóm làm việc từ xa cộng tác hiệu quả.",
+          "highlights": [
+            "collaborate effectively"
+          ]
+        },
+        {
+          "phrase": "collaborate across teams",
+          "meaningVi": "cộng tác giữa các nhóm",
+          "example": "Good engineers know how to collaborate across teams and time zones.",
+          "exampleVi": "Kỹ sư giỏi biết cách cộng tác giữa các nhóm và múi giờ.",
+          "highlights": [
+            "collaborate across teams"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design discussion",
+          "en": "I would like to collaborate with the data team on this feature, because they know the reporting tables better than we do.",
+          "vi": "Tôi muốn cộng tác với nhóm dữ liệu cho tính năng này, vì họ hiểu các bảng báo cáo hơn chúng ta.",
+          "highlights": [
+            "collaborate with"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "This quarter I collaborated closely with the QA engineers, and we cut the number of bugs found after release.",
+          "vi": "Quý này tôi đã cộng tác chặt chẽ với các kỹ sư QA, và chúng tôi giảm số lỗi được phát hiện sau khi phát hành.",
+          "highlights": [
+            "collaborated closely"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request comment",
+          "en": "Let's collaborate on the interface in a shared document first, so we don't rewrite the code later.",
+          "vi": "Hãy cộng tác trên phần interface trong một tài liệu chung trước, để sau này không phải viết lại code.",
+          "highlights": [
+            "collaborate on"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Teamwork",
+          "en": "In my experience, people collaborate best when everyone feels free to share ideas, even small ones.",
+          "vi": "Theo kinh nghiệm của tôi, mọi người cộng tác tốt nhất khi ai cũng cảm thấy thoải mái chia sẻ ý tưởng, kể cả những ý nhỏ.",
+          "highlights": [
+            "collaborate"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Science and global issues",
+          "en": "Countries should collaborate on climate research, because no single nation can solve the problem alone.",
+          "vi": "Các quốc gia nên cộng tác trong nghiên cứu khí hậu, vì không một nước nào có thể giải quyết vấn đề một mình.",
+          "highlights": [
+            "collaborate on"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Hobbies",
+          "en": "My friends and I collaborated on a short photography project about the streets of Hue.",
+          "vi": "Tôi và bạn bè đã cộng tác làm một dự án nhiếp ảnh ngắn về các con phố ở Huế.",
+          "highlights": [
+            "collaborated on"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "compete",
+          "meaningVi": "cạnh tranh",
+          "note": "To try to win or do better than others."
+        },
+        {
+          "word": "work alone",
+          "meaningVi": "làm việc một mình",
+          "note": "To do tasks without help from other people."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "collaborate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "cộng tác"
+    },
+    {
+      "word": "collaboration",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự cộng tác"
+    },
+    {
+      "word": "collaborator",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người cộng tác"
+    },
+    {
+      "word": "collaborative",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "mang tính cộng tác"
+    },
+    {
+      "word": "collaboratively",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách cộng tác"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "collaborate + with + someone + on + something",
+      "example": "I collaborated with Thu on the migration script.",
+      "exampleVi": "Tôi đã cộng tác với Thu về script migration."
+    },
+    {
+      "pattern": "collaborate + to + verb",
+      "example": "The teams collaborated to reduce response time.",
+      "exampleVi": "Các nhóm đã cộng tác để giảm thời gian phản hồi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We collaborate the design team.",
+      "correct": "We collaborate with the design team.",
+      "explanationVi": "Collaborate là nội động từ; cần giới từ with trước người hoặc nhóm."
+    },
+    {
+      "incorrect": "I collaborate on John.",
+      "correct": "I collaborate with John.",
+      "explanationVi": "Dùng with cho người; on dùng cho việc hoặc dự án."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "cooperate",
+      "explanationVi": "Cooperate thường là phối hợp, chấp hành, giúp đỡ nhau; collaborate là cùng nhau tạo ra thứ gì đó mới.",
+      "example": "Please cooperate with the audit; we also collaborate with them on the new policy."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Very common in business, education and technology. Appears in CVs, job ads and everyday office talk.",
+  "ukUsNote": "Same in British and American English; the stress is on the second syllable.",
+  "mnemonic": "Liên tưởng: co- (cùng) + labor (lao động) = cùng lao động. \"Col-labor-ate\" = cùng nhau làm việc.",
+  "usageNotes": [
+    "Hiếm khi mang nghĩa xấu: \"collaborate with the enemy\" (thông đồng với kẻ địch) — chỉ gặp trong ngữ cảnh lịch sử, chính trị.",
+    "Danh từ collaboration cũng rất phổ biến: \"close collaboration between teams\"."
+  ],
+  "relatedWords": [
+    "cooperate",
+    "teamwork",
+    "partner",
+    "synergy"
+  ],
+  "tags": [
+    "teamwork",
+    "verb"
+  ]
+}

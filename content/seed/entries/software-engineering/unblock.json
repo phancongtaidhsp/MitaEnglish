@@ -1,0 +1,239 @@
+{
+  "headword": "unblock",
+  "lemma": "unblock",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Planning",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ʌnˈblɒk/",
+    "us": "/ʌnˈblɑːk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "unblocks",
+          "pastSimple": "unblocked",
+          "pastParticiple": "unblocked",
+          "presentParticiple": "unblocking",
+          "irregular": false
+        },
+        "plural": null,
+        "prepositions": [
+          "by",
+          "on"
+        ],
+        "notesVi": "Ngoại động từ: unblock someone / a task / the release / a user. Hay dùng bị động hoặc get unblocked: I'm finally unblocked. Cấu trúc: unblock someone by doing something; unblocked on something (đã được gỡ vướng ở việc gì)."
+      },
+      "meaningVi": "Gỡ vướng: loại bỏ điều đang cản trở một người, một công việc hoặc một hệ thống, để họ có thể tiếp tục tiến hành.",
+      "definitionEn": "To remove whatever is preventing a person, task or system from moving forward, so that work can continue.",
+      "senseNoteVi": "Rất hay dùng trong standup: \"I'm blocked on X\" → \"I'll unblock you today\". Ngoài ra còn nghĩa kỹ thuật là bỏ chặn (unblock a user, a port, a website). Ý chính luôn là gỡ cái đang chặn đường.",
+      "synonyms": [
+        {
+          "word": "clear",
+          "meaningVi": "dọn đường, gỡ",
+          "partOfSpeech": "VERB",
+          "note": "Used for removing an obstacle (clear the way, clear a blocker). Unblock is specifically about someone or something that was stuck.",
+          "example": "I cleared the review queue so the release could go out."
+        },
+        {
+          "word": "free up",
+          "meaningVi": "giải phóng, giúp rảnh tay",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Makes time, people or resources available again; it does not necessarily solve what stopped the work.",
+          "example": "Merging this will free up two developers for the new project."
+        },
+        {
+          "word": "enable",
+          "meaningVi": "tạo điều kiện cho",
+          "partOfSpeech": "VERB",
+          "note": "More general and formal; helps something become possible, without the idea of removing a specific obstacle.",
+          "example": "The new API enables partners to integrate faster."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "unblock someone",
+          "meaningVi": "gỡ vướng cho ai",
+          "example": "Can you review my pull request today? It would unblock Minh.",
+          "exampleVi": "Hôm nay bạn review pull request của tôi được không? Nó sẽ gỡ vướng cho Minh.",
+          "highlights": [
+            "unblock Minh"
+          ]
+        },
+        {
+          "phrase": "unblock the release",
+          "meaningVi": "gỡ vướng cho bản phát hành",
+          "example": "Fixing the failing test will unblock the release.",
+          "exampleVi": "Sửa test đang lỗi sẽ gỡ vướng cho bản phát hành.",
+          "highlights": [
+            "unblock the release"
+          ]
+        },
+        {
+          "phrase": "get unblocked",
+          "meaningVi": "được gỡ vướng",
+          "example": "I got unblocked as soon as the platform team gave me access.",
+          "exampleVi": "Tôi được gỡ vướng ngay khi đội platform cấp quyền truy cập.",
+          "highlights": [
+            "got unblocked"
+          ]
+        },
+        {
+          "phrase": "unblock yourself",
+          "meaningVi": "tự gỡ vướng",
+          "example": "Try to unblock yourself first, then ask for help if you are still stuck after an hour.",
+          "exampleVi": "Hãy thử tự gỡ vướng trước, rồi nhờ giúp nếu sau một giờ vẫn bí.",
+          "highlights": [
+            "unblock yourself"
+          ]
+        },
+        {
+          "phrase": "unblock a user",
+          "meaningVi": "bỏ chặn người dùng",
+          "example": "Support asked us to unblock a user who was locked out by mistake.",
+          "exampleVi": "Bộ phận hỗ trợ nhờ chúng tôi bỏ chặn một người dùng bị khóa nhầm.",
+          "highlights": [
+            "unblock a user"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "I'm waiting for the API contract from the backend team, so if anyone can unblock me on that, I can finish the form today.",
+          "vi": "Tôi đang chờ API contract từ đội backend, nên ai gỡ vướng cho tôi được thì hôm nay tôi hoàn thành form.",
+          "highlights": [
+            "unblock"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to a lead",
+          "en": "I've pushed a temporary fix to unblock QA while we work on the proper solution.",
+          "vi": "Tôi đã đẩy một bản sửa tạm để gỡ vướng cho QA trong lúc ta làm giải pháp đúng.",
+          "highlights": [
+            "unblock"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you helped a colleague",
+          "en": "I once stayed late to unblock a teammate who couldn't test his work because the server wouldn't start.",
+          "vi": "Có lần tôi ở lại muộn để gỡ vướng cho một đồng nghiệp không thể test vì server không khởi động được.",
+          "highlights": [
+            "unblock"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work and management",
+          "en": "Good managers actively unblock their staff by removing obstacles, which keeps projects moving and morale high.",
+          "vi": "Các nhà quản lý giỏi chủ động gỡ vướng cho nhân viên bằng cách loại bỏ trở ngại, giúp dự án tiếp tục và tinh thần luôn cao.",
+          "highlights": [
+            "unblock"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone settings",
+          "en": "I accidentally blocked my friend's number, so I went into the settings to unblock it.",
+          "vi": "Tôi vô tình chặn số của bạn nên đã vào phần cài đặt để bỏ chặn.",
+          "highlights": [
+            "unblock"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "block",
+          "meaningVi": "cản trở, chặn",
+          "note": "To stop a person or task from making progress."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "unblock",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gỡ vướng, bỏ chặn"
+    },
+    {
+      "word": "block",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chặn, cản trở"
+    },
+    {
+      "word": "blocker",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc/vật cản đang chặn tiến độ"
+    },
+    {
+      "word": "unblocked",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không bị chặn nữa"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "unblock + person + on + task",
+      "example": "Can you unblock me on the deployment script?",
+      "exampleVi": "Bạn gỡ vướng cho tôi về script deploy được không?"
+    },
+    {
+      "pattern": "unblock + something + by + V-ing",
+      "example": "I unblocked the build by pinning the old version.",
+      "exampleVi": "Tôi gỡ vướng cho build bằng cách ghim phiên bản cũ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I need you to unblock for me.",
+      "correct": "I need you to unblock me.",
+      "explanationVi": "Unblock là ngoại động từ, có tân ngữ trực tiếp, không cần for."
+    },
+    {
+      "incorrect": "The task is unblocking.",
+      "correct": "The task is unblocked. / We are unblocking the task.",
+      "explanationVi": "\"Unblocked\" là trạng thái đã được gỡ; \"unblocking\" là đang làm hành động gỡ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "blocker",
+      "explanationVi": "Blocker là danh từ chỉ cái đang chặn đường (một bug, một việc chưa xong). Unblock là động từ gỡ cái chặn đó.",
+      "example": "The missing credentials were a blocker; giving me access unblocked me."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Văn nói và Slack/standup rất phổ biến; cũng có trong tài liệu kỹ thuật và quản lý dự án.",
+  "ukUsNote": "Không khác biệt; phát âm khác nhẹ ở nguyên âm: UK /ʌnˈblɒk/, US /ʌnˈblɑːk/.",
+  "mnemonic": "Un- (gỡ bỏ) + block (chặn): gỡ cái chặn để dòng công việc chảy lại.",
+  "usageNotes": [
+    "Mẫu hội thoại: \"I'm blocked on …\" → \"What do you need to get unblocked?\"",
+    "Trong mạng, unblock còn nghĩa bỏ chặn (port, IP, tài khoản)."
+  ],
+  "relatedWords": [
+    "blocker",
+    "dependency",
+    "escalate",
+    "workaround",
+    "standup",
+    "stuck"
+  ],
+  "tags": [
+    "planning",
+    "teamwork",
+    "agile"
+  ]
+}

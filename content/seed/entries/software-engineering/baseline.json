@@ -1,0 +1,243 @@
+{
+  "headword": "baseline",
+  "lemma": "baseline",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈbeɪs.laɪn/",
+    "us": "/ˈbeɪs.laɪn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "baselines",
+        "prepositions": [
+          "for",
+          "of",
+          "against"
+        ],
+        "notesVi": "Danh từ đếm được: a baseline, performance baselines. Mẫu: establish / set a baseline; compare against the baseline; the baseline for + metric."
+      },
+      "meaningVi": "Mức chuẩn ban đầu (baseline): số đo hoặc kết quả ghi lại trước khi thay đổi, dùng làm mốc để so sánh xem sau đó tốt lên hay xấu đi.",
+      "definitionEn": "A starting measurement or level that is recorded first, so that later results can be compared with it to see what has changed.",
+      "senseNoteVi": "Baseline là số đo của CHÍNH hệ thống bạn trước khi tối ưu; còn benchmark là bài kiểm tra hay chuẩn tham chiếu (có thể so với đối thủ, tiêu chuẩn ngành). Trong machine learning, baseline model là mô hình đơn giản dùng làm mốc để mô hình phức tạp phải vượt qua.",
+      "synonyms": [
+        {
+          "word": "starting point",
+          "meaningVi": "điểm xuất phát",
+          "partOfSpeech": "NOUN",
+          "note": "Everyday phrase for where something begins. Baseline is more precise: it is a recorded measurement, not just a place to start.",
+          "example": "Let's treat today's numbers as the starting point for the project."
+        },
+        {
+          "word": "reference point",
+          "meaningVi": "điểm tham chiếu",
+          "partOfSpeech": "NOUN",
+          "note": "Anything used for comparison, even a non-measured one. A baseline is always a recorded value from the same system.",
+          "example": "The old design is a useful reference point for the new one."
+        },
+        {
+          "word": "control",
+          "meaningVi": "nhóm đối chứng",
+          "partOfSpeech": "NOUN",
+          "note": "Used in experiments: the group or condition that gets no change. It serves the same purpose as a baseline but belongs to a controlled test.",
+          "example": "The control group received the old interface; the other group saw the new one."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "establish a baseline",
+          "meaningVi": "xác lập mức chuẩn",
+          "example": "We need to establish a baseline before we change the cache settings.",
+          "exampleVi": "Chúng ta cần xác lập mức chuẩn trước khi đổi cấu hình cache.",
+          "highlights": [
+            "establish a baseline"
+          ]
+        },
+        {
+          "phrase": "compare against the baseline",
+          "meaningVi": "so sánh với mức chuẩn",
+          "example": "Compare every new build against the baseline and flag any regression.",
+          "exampleVi": "Hãy so sánh mỗi bản build mới với mức chuẩn và đánh dấu mọi trường hợp suy giảm.",
+          "highlights": [
+            "against the baseline"
+          ]
+        },
+        {
+          "phrase": "baseline performance",
+          "meaningVi": "hiệu năng chuẩn ban đầu",
+          "example": "Baseline performance on this laptop is about sixty frames per second.",
+          "exampleVi": "Hiệu năng chuẩn ban đầu trên chiếc laptop này là khoảng sáu mươi khung hình mỗi giây.",
+          "highlights": [
+            "Baseline performance"
+          ]
+        },
+        {
+          "phrase": "baseline metrics",
+          "meaningVi": "các chỉ số chuẩn",
+          "example": "Without baseline metrics, nobody can prove that the refactoring helped.",
+          "exampleVi": "Không có các chỉ số chuẩn thì không ai chứng minh được việc refactor có hiệu quả.",
+          "highlights": [
+            "baseline metrics"
+          ]
+        },
+        {
+          "phrase": "return to baseline",
+          "meaningVi": "trở về mức chuẩn",
+          "example": "After the fix, the error rate returned to baseline within minutes.",
+          "exampleVi": "Sau khi sửa, tỉ lệ lỗi trở về mức chuẩn chỉ trong vài phút.",
+          "highlights": [
+            "returned to baseline"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Optimising a slow query",
+          "en": "Before we touch the query, run it ten times and record the baseline so we can prove the fix actually helped.",
+          "vi": "Trước khi đụng tới câu query, hãy chạy nó mười lần và ghi lại mức chuẩn để chứng minh bản sửa thực sự có tác dụng.",
+          "highlights": [
+            "baseline"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint review",
+          "en": "Our baseline for page load is 2.8 seconds on a mid-range phone, and the target is under two.",
+          "vi": "Mức chuẩn tải trang của chúng ta là 2,8 giây trên điện thoại tầm trung, và mục tiêu là dưới hai giây.",
+          "highlights": [
+            "baseline"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Machine learning review",
+          "en": "The simple logistic regression gives us a baseline; the neural network has to beat it by a clear margin to justify its cost.",
+          "vi": "Mô hình hồi quy logistic đơn giản cho chúng ta một mức chuẩn; mạng nơ-ron phải vượt nó với khoảng cách rõ ràng thì mới xứng với chi phí.",
+          "highlights": [
+            "baseline"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a skill you improved",
+          "en": "When I started jogging, I measured my baseline by timing one lap around the lake, and it took me nearly twelve minutes.",
+          "vi": "Khi bắt đầu chạy bộ, tôi đo mức xuất phát bằng cách bấm giờ một vòng quanh hồ, và tôi mất gần mười hai phút.",
+          "highlights": [
+            "baseline"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education and teaching methods",
+          "en": "Without a baseline measure of students' reading skills at the start of the year, it is impossible to judge whether a new teaching method has worked.",
+          "vi": "Nếu không có số đo ban đầu về kỹ năng đọc của học sinh vào đầu năm, thì không thể đánh giá một phương pháp giảng dạy mới có hiệu quả hay không.",
+          "highlights": [
+            "baseline"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Starting a diet",
+          "en": "I weighed myself on the first day of the diet to get a baseline.",
+          "vi": "Tôi cân mình vào ngày đầu của chế độ ăn kiêng để có một mức xuất phát.",
+          "highlights": [
+            "baseline"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "baseline",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mức chuẩn ban đầu"
+    },
+    {
+      "word": "baseline",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "(thuộc) mức cơ sở (baseline level)"
+    },
+    {
+      "word": "base",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "nền, cơ sở"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "baseline for + metric",
+      "example": "What is the baseline for memory usage?",
+      "exampleVi": "Mức chuẩn của lượng bộ nhớ sử dụng là bao nhiêu?"
+    },
+    {
+      "pattern": "above / below / at baseline",
+      "example": "Traffic is still above baseline after the campaign.",
+      "exampleVi": "Lưu lượng vẫn cao hơn mức chuẩn sau chiến dịch."
+    },
+    {
+      "pattern": "record / measure / take a baseline",
+      "example": "Take a baseline first, then change one thing at a time.",
+      "exampleVi": "Hãy đo mức chuẩn trước, rồi mỗi lần chỉ thay đổi một thứ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We compared the result with the baseline after we deleted it.",
+      "correct": "We recorded the baseline first, then compared the result with it.",
+      "explanationVi": "Baseline phải được ghi lại TRƯỚC khi thay đổi; nếu không sẽ không còn mốc để so sánh."
+    },
+    {
+      "incorrect": "Our baseline is 100 requests per second, so we can't go higher.",
+      "correct": "Our baseline is 100 requests per second; the maximum capacity is higher.",
+      "explanationVi": "Baseline là mức hiện tại dùng làm mốc, không phải giới hạn tối đa."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "benchmark",
+      "explanationVi": "Baseline = số đo của chính hệ thống bạn trước khi thay đổi. Benchmark = bài kiểm tra hay chuẩn tham chiếu để so sánh (với đối thủ, ngành, hoặc giữa các hệ thống).",
+      "example": "We measured our baseline, then ran an industry benchmark to see how we compare."
+    },
+    {
+      "word": "threshold",
+      "explanationVi": "Baseline là mức bình thường để so sánh. Threshold là mức kích hoạt hành động (ví dụ cảnh báo).",
+      "example": "The alert threshold is set at twice the baseline."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng nhiều trong kỹ thuật, khoa học, y tế (baseline data) và tài chính.",
+  "ukUsNote": "Cách viết giống nhau ở Anh và Mỹ (một từ, không tách thành \"base line\").",
+  "mnemonic": "Base + line: \"đường nền\". Hình dung đường kẻ đầu tiên bạn vẽ trên đồ thị, mọi thay đổi sau này so với đường đó.",
+  "usageNotes": [
+    "Nguyên tắc vàng: đo baseline trước, rồi mới tối ưu.",
+    "Trong thể thao, baseline còn là đường cuối sân (tennis, cầu lông, bóng rổ), nghĩa khác.",
+    "Trong y học: \"baseline measurements\" là kết quả đo trước khi điều trị."
+  ],
+  "relatedWords": [
+    "benchmark",
+    "metric",
+    "regression",
+    "target",
+    "control group",
+    "reference"
+  ],
+  "tags": [
+    "performance",
+    "testing",
+    "metrics"
+  ]
+}

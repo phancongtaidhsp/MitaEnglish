@@ -1,0 +1,242 @@
+{
+  "headword": "headroom",
+  "lemma": "headroom",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈhed.ruːm/",
+    "us": "/ˈhed.ruːm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "",
+        "prepositions": [
+          "for",
+          "in"
+        ],
+        "notesVi": "Danh từ không đếm được: plenty of headroom, no headroom. Mẫu: headroom for growth / for traffic spikes; headroom in the budget."
+      },
+      "meaningVi": "Dư địa, phần dung lượng còn dư: lượng tài nguyên hay khả năng chịu tải mà hệ thống vẫn còn trước khi chạm giới hạn.",
+      "definitionEn": "The amount of extra capacity or space that remains before a limit is reached.",
+      "senseNoteVi": "Dùng cho CPU, bộ nhớ, ổ đĩa, ngân sách, thời gian ước tính. Có headroom nghĩa là còn an toàn khi tải tăng đột biến. Nghĩa đen: khoảng trống phía trên đầu (xe hơi, cửa, trần nhà).",
+      "synonyms": [
+        {
+          "word": "margin",
+          "meaningVi": "biên độ an toàn",
+          "partOfSpeech": "NOUN",
+          "note": "Often a deliberate safety gap (a margin of error). Headroom is the unused capacity that happens to be left.",
+          "example": "We kept a ten percent margin in the budget."
+        },
+        {
+          "word": "buffer",
+          "meaningVi": "vùng đệm",
+          "partOfSpeech": "NOUN",
+          "note": "Something put in place on purpose to absorb shocks. Headroom is the room that exists; a buffer is the room you create for protection.",
+          "example": "The queue acts as a buffer between the API and the database."
+        },
+        {
+          "word": "leeway",
+          "meaningVi": "khoảng tự do",
+          "partOfSpeech": "NOUN",
+          "note": "Freedom to act or extra time and flexibility; used for people and deadlines, rarely for machines.",
+          "example": "The manager gave us some leeway on the deadline."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "plenty of headroom",
+          "meaningVi": "còn rất nhiều dư địa",
+          "example": "With plenty of headroom on the database, we can ignore scaling for a while.",
+          "exampleVi": "Cơ sở dữ liệu còn rất nhiều dư địa nên chúng ta chưa cần lo việc mở rộng một thời gian.",
+          "highlights": [
+            "plenty of headroom"
+          ]
+        },
+        {
+          "phrase": "leave some headroom",
+          "meaningVi": "chừa lại chút dư địa",
+          "example": "Please leave some headroom when you size the instance, because traffic will grow.",
+          "exampleVi": "Hãy chừa lại chút dư địa khi chọn kích cỡ instance, vì lưu lượng sẽ tăng.",
+          "highlights": [
+            "leave some headroom"
+          ]
+        },
+        {
+          "phrase": "little headroom",
+          "meaningVi": "gần như không còn dư địa",
+          "example": "We have very little headroom on memory, so any new feature could cause trouble.",
+          "exampleVi": "Bộ nhớ gần như không còn dư địa nên bất kỳ tính năng mới nào cũng có thể gây rắc rối.",
+          "highlights": [
+            "little headroom"
+          ]
+        },
+        {
+          "phrase": "headroom for growth",
+          "meaningVi": "dư địa để tăng trưởng",
+          "example": "The cluster was designed with enough headroom for growth over the next two years.",
+          "exampleVi": "Cụm máy được thiết kế với đủ dư địa để tăng trưởng trong hai năm tới.",
+          "highlights": [
+            "headroom for growth"
+          ]
+        },
+        {
+          "phrase": "CPU headroom",
+          "meaningVi": "dư địa CPU",
+          "example": "CPU headroom drops fast during the nightly batch job.",
+          "exampleVi": "Dư địa CPU giảm nhanh trong lúc chạy batch job ban đêm.",
+          "highlights": [
+            "CPU headroom"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Capacity planning",
+          "en": "At sixty percent CPU we still have plenty of headroom for the Black Friday traffic.",
+          "vi": "Với CPU ở mức sáu mươi phần trăm, chúng ta vẫn còn rất nhiều dư địa cho lượng truy cập ngày Black Friday.",
+          "highlights": [
+            "headroom"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Storage review",
+          "en": "The database has almost no headroom left on storage, so we need to expand the volume this week.",
+          "vi": "Cơ sở dữ liệu gần như không còn dư địa lưu trữ nên chúng ta cần mở rộng ổ trong tuần này.",
+          "highlights": [
+            "headroom"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Estimating a task",
+          "en": "I'd like to build some headroom into the estimate, because the third-party API has been unreliable.",
+          "vi": "Tôi muốn đưa thêm chút dư địa vào bản ước tính, vì API của bên thứ ba vốn không ổn định.",
+          "highlights": [
+            "headroom"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Money",
+          "en": "I try to keep some headroom in my monthly budget in case something unexpected comes up.",
+          "vi": "Tôi cố giữ chút dư địa trong ngân sách hằng tháng phòng khi có chuyện bất ngờ.",
+          "highlights": [
+            "headroom"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Infrastructure and energy",
+          "en": "Cities that expand their power grids ahead of demand keep enough headroom to cope with heat waves instead of relying on emergency blackouts.",
+          "vi": "Các thành phố mở rộng lưới điện trước nhu cầu sẽ giữ đủ dư địa để đối phó với những đợt nắng nóng, thay vì phải cắt điện khẩn cấp.",
+          "highlights": [
+            "headroom"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "In a small car",
+          "en": "There's not much headroom in the back seat, so my tall brother always hits his head.",
+          "vi": "Ghế sau không có nhiều khoảng trống phía trên đầu, nên anh trai cao của tôi lúc nào cũng bị đụng đầu.",
+          "highlights": [
+            "headroom"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "headroom",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "dư địa, khoảng trống phía trên"
+    },
+    {
+      "word": "room",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "chỗ, khoảng trống"
+    },
+    {
+      "word": "head",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đầu, phần trên"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "have / leave / keep + headroom",
+      "example": "We keep thirty percent headroom on every node.",
+      "exampleVi": "Chúng tôi giữ ba mươi phần trăm dư địa trên mỗi node."
+    },
+    {
+      "pattern": "headroom + for + noun",
+      "example": "There is headroom for another ten services on this cluster.",
+      "exampleVi": "Cụm này còn dư địa cho thêm mười service nữa."
+    },
+    {
+      "pattern": "run out of headroom",
+      "example": "We ran out of headroom during the sale.",
+      "exampleVi": "Chúng tôi đã hết dư địa trong đợt khuyến mãi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have many headroom on the server.",
+      "correct": "We have plenty of headroom on the server.",
+      "explanationVi": "Headroom là danh từ không đếm được: dùng plenty of / a lot of / little, không dùng many."
+    },
+    {
+      "incorrect": "The headroom of the server is 100%.",
+      "correct": "The server is at 100%, so there is no headroom left.",
+      "explanationVi": "Headroom là phần CÒN LẠI; khi đã chạm 100% thì headroom bằng không."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "capacity",
+      "explanationVi": "Capacity = tổng khả năng tối đa. Headroom = phần capacity còn chưa dùng.",
+      "example": "The capacity is 1,000 requests per second; at 700, we have 300 of headroom."
+    },
+    {
+      "word": "overhead",
+      "explanationVi": "Overhead = phần tài nguyên tốn thêm để vận hành. Headroom = phần dư còn lại trước khi chạm giới hạn.",
+      "example": "Encryption adds overhead and reduces headroom."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong kỹ thuật, tài chính và đời thường (headroom trong xe, trong ngân sách).",
+  "ukUsNote": "Cách viết giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Head + room: khoảng trống phía trên đầu. Còn khoảng trống trên đầu thì chưa bị đụng trần.",
+  "usageNotes": [
+    "Nghĩa đen: khoảng trống phía trên đầu (headroom of a tunnel); nghĩa bóng: phần dư còn lại.",
+    "Khi nói về ngân sách: \"There is no headroom in the budget.\" = không còn dư địa trong ngân sách.",
+    "Thường dùng phần trăm: \"We keep 20% headroom.\""
+  ],
+  "relatedWords": [
+    "capacity",
+    "margin",
+    "buffer",
+    "overhead",
+    "bottleneck",
+    "load"
+  ],
+  "tags": [
+    "performance",
+    "capacity",
+    "planning"
+  ]
+}

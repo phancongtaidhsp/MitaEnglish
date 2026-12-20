@@ -1,0 +1,234 @@
+{
+  "headword": "nice to have",
+  "lemma": "nice to have",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Planning",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈnaɪs tə hæv/",
+    "us": "/ˈnaɪs tə hæv/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Có hai cách dùng: danh từ đếm được (a nice-to-have, some nice-to-haves) và tính từ đứng trước danh từ, thường có gạch nối: a nice-to-have feature. Viết có gạch nối khi làm định ngữ."
+      },
+      "meaningVi": "Thứ có thì tốt nhưng không bắt buộc; điều mong muốn thêm, không phải yêu cầu cần thiết.",
+      "definitionEn": "Something that would be good to have, but that is not necessary for the work or plan to succeed.",
+      "senseNoteVi": "Dùng khi xếp thứ tự ưu tiên yêu cầu, tính năng, kỹ năng ứng viên. Thường đi cùng must-have để phân biệt: must-have là bắt buộc, nice-to-have là có thì tốt, không có cũng không sao.",
+      "synonyms": [
+        {
+          "word": "optional",
+          "meaningVi": "tuỳ chọn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Neutral and formal; says that something may be chosen or left out, without saying it is a good thing.",
+          "example": "Attendance at the workshop is optional."
+        },
+        {
+          "word": "desirable",
+          "meaningVi": "đáng mong muốn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Formal; common in job adverts (desirable skills) with the same meaning as nice-to-have.",
+          "example": "Experience with Docker is desirable but not essential."
+        },
+        {
+          "word": "extra",
+          "meaningVi": "bổ sung",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Simply means additional; it does not say that it is less important.",
+          "example": "We added an extra check for the final release."
+        },
+        {
+          "word": "bonus",
+          "meaningVi": "phần thưởng thêm",
+          "partOfSpeech": "NOUN",
+          "note": "Something good that you get in addition; often a happy surprise rather than a planned lower-priority item.",
+          "example": "Free parking is a bonus."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a nice-to-have feature",
+          "meaningVi": "một tính năng có thì tốt",
+          "example": "Dark mode is a nice-to-have feature, so we'll add it after the release.",
+          "exampleVi": "Chế độ nền tối là tính năng có thì tốt, nên chúng ta sẽ thêm sau khi phát hành.",
+          "highlights": [
+            "a nice-to-have feature"
+          ]
+        },
+        {
+          "phrase": "a nice-to-have skill",
+          "meaningVi": "một kỹ năng có thì tốt",
+          "example": "Knowing Rust is a nice-to-have skill for this backend role.",
+          "exampleVi": "Biết Rust là kỹ năng có thì tốt cho vị trí backend này.",
+          "highlights": [
+            "a nice-to-have skill"
+          ]
+        },
+        {
+          "phrase": "just a nice-to-have",
+          "meaningVi": "chỉ là thứ có thì tốt",
+          "example": "For this sprint, dashboards are just a nice-to-have.",
+          "exampleVi": "Trong sprint này, dashboard chỉ là thứ có thì tốt.",
+          "highlights": [
+            "just a nice-to-have"
+          ]
+        },
+        {
+          "phrase": "move to nice-to-have",
+          "meaningVi": "chuyển sang loại có thì tốt",
+          "example": "Because of the deadline, we moved the reporting page to nice-to-have.",
+          "exampleVi": "Vì hạn chót, chúng tôi chuyển trang báo cáo sang loại có thì tốt.",
+          "highlights": [
+            "moved the reporting page to nice-to-have"
+          ]
+        },
+        {
+          "phrase": "list the nice-to-haves",
+          "meaningVi": "liệt kê những thứ có thì tốt",
+          "example": "In the job description, we listed the nice-to-haves after the requirements.",
+          "exampleVi": "Trong mô tả công việc, chúng tôi liệt kê những điều có thì tốt sau phần yêu cầu.",
+          "highlights": [
+            "listed the nice-to-haves"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Backlog grooming",
+          "en": "Let's mark the export-to-PDF button as a nice-to-have and focus on the login flow first.",
+          "vi": "Hãy đánh dấu nút xuất PDF là có thì tốt và tập trung vào luồng đăng nhập trước.",
+          "highlights": [
+            "nice-to-have"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Interview feedback",
+          "en": "The candidate was strong on Node.js; her Kubernetes experience was a nice-to-have for us, not a requirement.",
+          "vi": "Ứng viên mạnh về Node.js; kinh nghiệm Kubernetes của cô ấy là điểm cộng với chúng tôi chứ không phải yêu cầu.",
+          "highlights": [
+            "nice-to-have"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirements discussion with a client",
+          "en": "Real-time notifications would be nice to have, but they should not delay the launch.",
+          "vi": "Thông báo theo thời gian thực sẽ tốt nếu có, nhưng không nên làm chậm việc ra mắt.",
+          "highlights": [
+            "nice to have"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Home",
+          "en": "A balcony would be nice to have in my apartment, but it isn't something I really need.",
+          "vi": "Có ban công thì tốt trong căn hộ của tôi, nhưng đó không phải thứ tôi thực sự cần.",
+          "highlights": [
+            "nice to have"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Consumer society",
+          "en": "Many modern gadgets are nice-to-haves rather than necessities, yet people spend large parts of their income on them.",
+          "vi": "Nhiều thiết bị hiện đại là thứ có thì tốt chứ không phải nhu yếu phẩm, vậy mà người ta chi một phần lớn thu nhập cho chúng.",
+          "highlights": [
+            "nice-to-haves"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "must-have",
+          "meaningVi": "bắt buộc phải có",
+          "note": "Something you cannot do without."
+        },
+        {
+          "word": "essential",
+          "meaningVi": "thiết yếu",
+          "note": "Absolutely necessary."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "nice-to-have",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có thì tốt (định ngữ)"
+    },
+    {
+      "word": "nice-to-have",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thứ có thì tốt"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X would be nice to have",
+      "example": "A staging cluster would be nice to have.",
+      "exampleVi": "Có một cụm staging thì sẽ tốt."
+    },
+    {
+      "pattern": "It's a nice-to-have, not a must-have",
+      "example": "The report is a nice-to-have, not a must-have.",
+      "exampleVi": "Báo cáo này có thì tốt, không phải bắt buộc."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The feature is nice to have, so we must build it.",
+      "correct": "The feature is nice to have, so we can build it later.",
+      "explanationVi": "Nice to have nghĩa là không bắt buộc, vì vậy không đi cùng \"must\"; dùng \"can/could\" hoặc \"if there is time\"."
+    },
+    {
+      "incorrect": "a nice to have feature",
+      "correct": "a nice-to-have feature",
+      "explanationVi": "Khi làm định ngữ trước danh từ, viết có gạch nối (nice-to-have)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "good to have",
+      "explanationVi": "Good to have thường nghĩa là có thì thấy yên tâm; nice-to-have mang nghĩa ưu tiên thấp trong danh sách yêu cầu.",
+      "example": "It's good to have a spare laptop; a docking station is a nice-to-have."
+    },
+    {
+      "word": "must-have",
+      "explanationVi": "Must-have là yêu cầu bắt buộc (nội dung ngược nghĩa); nice-to-have là điều bổ sung, có thể bỏ nếu thiếu thời gian.",
+      "example": "Search is a must-have; autocomplete is a nice-to-have."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Rất phổ biến trong quản lý sản phẩm, tuyển dụng và dự án. Ít dùng trong văn bản học thuật trang trọng; ở đó thường viết desirable hoặc optional.",
+  "ukUsNote": "Dùng giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Liên tưởng: \"nice\" = dễ chịu, \"to have\" = có — có thì dễ chịu hơn, nhưng thiếu cũng không sao, như tách trà kèm theo bánh.",
+  "usageNotes": [
+    "Dùng nice-to-have để xếp ưu tiên: must-have > should-have > nice-to-have (theo MoSCoW).",
+    "Trong tin tuyển dụng, phần \"Nice to have\" liệt kê kỹ năng không bắt buộc; thiếu vẫn có thể ứng tuyển."
+  ],
+  "relatedWords": [
+    "must-have",
+    "priority",
+    "scope",
+    "MoSCoW"
+  ],
+  "tags": [
+    "planning",
+    "requirements",
+    "priority"
+  ]
+}

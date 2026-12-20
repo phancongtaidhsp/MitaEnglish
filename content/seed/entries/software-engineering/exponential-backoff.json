@@ -1,0 +1,246 @@
+{
+  "headword": "exponential backoff",
+  "lemma": "exponential backoff",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "Retrying politely",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌek.spəˈnen.ʃəl ˈbæk.ɒf/",
+    "us": "/ˌek.spoʊˈnen.ʃəl ˈbæk.ɑːf/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "",
+        "prepositions": [
+          "with",
+          "for"
+        ],
+        "notesVi": "Danh từ ghép không đếm được: use exponential backoff, retry with exponential backoff. \"Backoff\" là danh từ viết liền; động từ là cụm \"back off\" (lùi lại). Thường đi kèm jitter (độ ngẫu nhiên): exponential backoff with jitter."
+      },
+      "meaningVi": "Thuật toán thử lại với thời gian chờ tăng gấp bội: sau mỗi lần thất bại, thời gian chờ trước lần thử kế tiếp tăng lên (ví dụ 1s, 2s, 4s, 8s) để không làm quá tải dịch vụ đang lỗi.",
+      "definitionEn": "A way of repeating a failed request in which the waiting time gets much longer after each failure, usually doubling it.",
+      "senseNoteVi": "Mục đích là tránh retry storm (cơn bão retry): nếu mọi client thử lại ngay lập tức, dịch vụ đang quá tải không thể hồi phục. Thường kết hợp giới hạn tối đa (max delay, max attempts) và jitter. Khác linear backoff (tăng đều) và fixed interval (chờ cố định).",
+      "synonyms": [
+        {
+          "word": "retry with delay",
+          "meaningVi": "thử lại có chờ",
+          "partOfSpeech": "NOUN",
+          "note": "Plain description of waiting before retrying; it doesn't say that the waiting time grows.",
+          "example": "The client uses a retry with a short delay after each error."
+        },
+        {
+          "word": "progressive delay",
+          "meaningVi": "độ trễ tăng dần",
+          "partOfSpeech": "NOUN",
+          "note": "Less technical and less exact; the delay may grow in any pattern, not necessarily by multiplying.",
+          "example": "A progressive delay is applied after repeated failed logins."
+        },
+        {
+          "word": "throttling",
+          "meaningVi": "điều tiết",
+          "partOfSpeech": "NOUN",
+          "note": "Limiting the rate of requests, usually by the server; backoff is done by the client itself.",
+          "example": "The API uses throttling to protect the service from heavy users."
+        },
+        {
+          "word": "rate limiting",
+          "meaningVi": "giới hạn tần suất",
+          "partOfSpeech": "NOUN",
+          "note": "A cap on requests per time period. Exponential backoff is how a client reacts when it is limited.",
+          "example": "Rate limiting returns a 429 error when you send too many requests."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "retry with exponential backoff",
+          "meaningVi": "thử lại với exponential backoff",
+          "example": "The SDK retries failed uploads with exponential backoff.",
+          "exampleVi": "SDK thử lại các lần tải lên thất bại với exponential backoff.",
+          "highlights": [
+            "retries failed uploads with exponential backoff"
+          ]
+        },
+        {
+          "phrase": "exponential backoff with jitter",
+          "meaningVi": "exponential backoff kèm jitter",
+          "example": "We switched to exponential backoff with jitter so clients don't all retry at the same moment.",
+          "exampleVi": "Chúng tôi chuyển sang exponential backoff kèm jitter để các client không cùng thử lại một lúc.",
+          "highlights": [
+            "exponential backoff with jitter"
+          ]
+        },
+        {
+          "phrase": "implement exponential backoff",
+          "meaningVi": "triển khai exponential backoff",
+          "example": "Please implement exponential backoff in the consumer before we release.",
+          "exampleVi": "Hãy triển khai exponential backoff trong consumer trước khi chúng ta phát hành.",
+          "highlights": [
+            "implement exponential backoff"
+          ]
+        },
+        {
+          "phrase": "use exponential backoff",
+          "meaningVi": "dùng exponential backoff",
+          "example": "Most cloud SDKs use exponential backoff by default.",
+          "exampleVi": "Hầu hết SDK của cloud dùng exponential backoff theo mặc định.",
+          "highlights": [
+            "use exponential backoff"
+          ]
+        },
+        {
+          "phrase": "cap the exponential backoff",
+          "meaningVi": "đặt trần cho backoff",
+          "example": "Cap the exponential backoff at one minute, or users will wait forever.",
+          "exampleVi": "Hãy đặt trần cho exponential backoff ở một phút, nếu không người dùng sẽ chờ mãi.",
+          "highlights": [
+            "Cap the exponential backoff"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "The retry loop hammers the server every 100 ms; please use exponential backoff instead.",
+          "vi": "Vòng lặp retry dồn dập vào máy chủ mỗi 100 ms; hãy dùng exponential backoff thay thế.",
+          "highlights": [
+            "exponential backoff"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident follow-up",
+          "en": "Without exponential backoff, the mobile clients kept retrying and kept the recovering API under maximum load.",
+          "vi": "Không có exponential backoff, các client di động cứ thử lại và giữ API đang phục hồi ở mức tải tối đa.",
+          "highlights": [
+            "exponential backoff"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack discussion with a teammate",
+          "en": "With exponential backoff, the delays go 1, 2, 4, 8 seconds, so the Kafka consumer gives the broker time to recover.",
+          "vi": "Với exponential backoff, độ trễ lần lượt là 1, 2, 4, 8 giây nên consumer Kafka cho broker thời gian phục hồi.",
+          "highlights": [
+            "exponential backoff"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you waited for something",
+          "en": "When my payment app failed, I waited a bit longer each time before trying again, a bit like exponential backoff.",
+          "vi": "Khi ứng dụng thanh toán của tôi lỗi, mỗi lần tôi chờ lâu hơn một chút trước khi thử lại, hơi giống exponential backoff.",
+          "highlights": [
+            "exponential backoff"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and fairness",
+          "en": "Engineers use exponential backoff so that millions of devices recovering from the same outage do not overwhelm a shared service.",
+          "vi": "Kỹ sư dùng exponential backoff để hàng triệu thiết bị phục hồi sau cùng một sự cố không làm quá tải dịch vụ chung.",
+          "highlights": [
+            "exponential backoff"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "immediate retry",
+          "meaningVi": "thử lại ngay",
+          "note": "Retrying right away without waiting, which can overload a failing service."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "exponential",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "theo cấp số nhân"
+    },
+    {
+      "word": "exponentially",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách theo cấp số nhân"
+    },
+    {
+      "word": "back off",
+      "partOfSpeech": "VERB",
+      "meaningVi": "lùi lại, nới ra"
+    },
+    {
+      "word": "backoff",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cơ chế chờ/lùi lại"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "retry + with + exponential backoff",
+      "example": "The job retries with exponential backoff.",
+      "exampleVi": "Công việc thử lại với exponential backoff."
+    },
+    {
+      "pattern": "exponential backoff + up to + limit",
+      "example": "Use exponential backoff up to five attempts.",
+      "exampleVi": "Dùng exponential backoff tối đa năm lần thử."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "exponent backoff",
+      "correct": "exponential backoff",
+      "explanationVi": "Tính từ là exponential, không phải exponent."
+    },
+    {
+      "incorrect": "We back-off the request exponentially.",
+      "correct": "We apply exponential backoff to the request.",
+      "explanationVi": "Backoff (danh từ) khác back off (cụm động từ); cụm cố định là exponential backoff."
+    },
+    {
+      "incorrect": "exponential backoff means retry forever",
+      "correct": "exponential backoff still needs a max retry count",
+      "explanationVi": "Backoff không bỏ giới hạn; vẫn cần số lần thử tối đa."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "rate limiting",
+      "explanationVi": "Rate limiting là server giới hạn số request; exponential backoff là cách client chờ lâu hơn sau mỗi lần lỗi.",
+      "example": "The server applies rate limiting, and the client responds with exponential backoff."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật phổ biến trong tài liệu API, SDK và thiết kế hệ thống phân tán.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Exponential (nhân lên) + backoff (lùi lại): mỗi lần lỗi, lùi lại gấp đôi thời gian chờ.",
+  "usageNotes": [
+    "Thường kết hợp jitter, max delay, max attempts.",
+    "Phòng retry storm.",
+    "Dùng nhiều với HTTP 429/503, kết nối mạng, hàng đợi."
+  ],
+  "relatedWords": [
+    "retry",
+    "jitter",
+    "rate limiting",
+    "circuit breaker",
+    "retry storm"
+  ],
+  "tags": [
+    "reliability",
+    "networking",
+    "api"
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "headword": "sanity check",
+  "lemma": "sanity check",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Testing",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈsæn.ə.ti ˌtʃek/",
+    "us": "/ˈsæn.ə.t̬i ˌtʃek/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": "COUNTABLE",
+        "verbForms": {
+          "thirdPerson": "runs",
+          "pastSimple": "ran",
+          "pastParticiple": "run",
+          "presentParticiple": "running",
+          "irregular": true
+        },
+        "prepositions": [
+          "on",
+          "of"
+        ],
+        "notesVi": "Danh từ đếm được: a sanity check, two sanity checks. Hay đi với run, do, perform. Phần động từ run: runs / ran / run / running. Còn dùng làm động từ có gạch nối: sanity-check the numbers (kiểm tra nhanh xem số liệu có hợp lý không), chia thường: sanity-checked, sanity-checking."
+      },
+      "meaningVi": "Kiểm tra nhanh tính hợp lý: một lần kiểm tra đơn giản để chắc chắn kết quả, con số hoặc quyết định không sai một cách quá rõ ràng.",
+      "definitionEn": "A quick and simple check to make sure that a result, number or idea is reasonable and not clearly wrong.",
+      "senseNoteVi": "Trong phần mềm: kiểm tra nhanh sau khi deploy hoặc thay đổi xem hệ thống có hoạt động ở mức cơ bản không, thường trước khi làm test sâu hơn. Ngoài đời: soát lại một ý định hay con số xem có vô lý không. Lưu ý: một số nhóm tránh từ \"sanity\" vì cho là thiếu tế nhị với người có vấn đề sức khỏe tinh thần, và dùng \"quick check\" hoặc \"confidence check\" thay thế.",
+      "synonyms": [
+        {
+          "word": "quick check",
+          "meaningVi": "kiểm tra nhanh",
+          "partOfSpeech": "COLLOCATION",
+          "note": "The plainest and safest alternative; it fits every context, but does not say that you are testing whether a result is sensible.",
+          "example": "Can you give the query a quick check before I run it on production?"
+        },
+        {
+          "word": "spot check",
+          "meaningVi": "kiểm tra mẫu ngẫu nhiên",
+          "partOfSpeech": "COLLOCATION",
+          "note": "You examine a few random items instead of everything; a sanity check tests whether the overall result makes sense.",
+          "example": "I did a spot check of twenty rows and the dates looked correct."
+        },
+        {
+          "word": "smoke test",
+          "meaningVi": "kiểm thử khói (kiểm tra cơ bản sau build)",
+          "partOfSpeech": "COLLOCATION",
+          "note": "A technical term for the minimum tests that show a build is basically working; a sanity check can be done by hand and on any number or idea.",
+          "example": "The smoke test failed, so we stopped the release."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "run a sanity check",
+          "meaningVi": "chạy một bước kiểm tra nhanh",
+          "example": "Before you merge, run a sanity check on the staging environment.",
+          "exampleVi": "Trước khi merge, hãy chạy một bước kiểm tra nhanh trên môi trường staging.",
+          "highlights": [
+            "run a sanity check"
+          ]
+        },
+        {
+          "phrase": "do a quick sanity check",
+          "meaningVi": "làm một bước kiểm tra nhanh",
+          "example": "Let me do a quick sanity check on these revenue figures.",
+          "exampleVi": "Để tôi làm một bước kiểm tra nhanh các con số doanh thu này.",
+          "highlights": [
+            "do a quick sanity check"
+          ]
+        },
+        {
+          "phrase": "a sanity check on",
+          "meaningVi": "kiểm tra nhanh về",
+          "example": "I'd like a sanity check on the migration plan from someone outside the team.",
+          "exampleVi": "Tôi muốn một bước kiểm tra nhanh kế hoạch migration từ một người ngoài nhóm.",
+          "highlights": [
+            "sanity check on"
+          ]
+        },
+        {
+          "phrase": "pass the sanity check",
+          "meaningVi": "qua được bước kiểm tra nhanh",
+          "example": "The build passed the sanity check, so QA could start the full regression run.",
+          "exampleVi": "Bản build qua được bước kiểm tra nhanh, nên QA có thể bắt đầu đợt kiểm thử hồi quy đầy đủ.",
+          "highlights": [
+            "passed the sanity check"
+          ]
+        },
+        {
+          "phrase": "sanity-check the numbers",
+          "meaningVi": "kiểm tra nhanh các con số",
+          "example": "She sanity-checked the numbers before they went into the board report.",
+          "exampleVi": "Cô ấy kiểm tra nhanh các con số trước khi đưa vào báo cáo cho hội đồng.",
+          "highlights": [
+            "sanity-checked the numbers"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "After a deployment",
+          "en": "I'm running a sanity check on the login and checkout flows now, and then I'll confirm the release is fine.",
+          "vi": "Tôi đang chạy kiểm tra nhanh luồng đăng nhập và thanh toán, sau đó tôi sẽ xác nhận bản release ổn.",
+          "highlights": [
+            "sanity check"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Data review",
+          "en": "The report says we processed ten times more orders than last week. We need a sanity check before we share that with anyone.",
+          "vi": "Báo cáo nói rằng chúng ta xử lý nhiều gấp mười lần đơn hàng so với tuần trước. Chúng ta cần kiểm tra lại xem có hợp lý không trước khi chia sẻ.",
+          "highlights": [
+            "sanity check"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Asking for feedback on Slack",
+          "en": "Could someone give my config a sanity check? I changed the retry limits and I want to be sure they make sense.",
+          "vi": "Ai đó xem nhanh cấu hình của mình giúp được không? Mình đã đổi giới hạn retry và muốn chắc là chúng hợp lý.",
+          "highlights": [
+            "sanity check"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a decision you made",
+          "en": "Before I bought my first apartment, I asked an older cousin for a sanity check on the contract, just to be sure I had not missed anything obvious.",
+          "vi": "Trước khi mua căn hộ đầu tiên, tôi nhờ một người anh họ lớn tuổi xem nhanh hợp đồng, chỉ để chắc là mình không bỏ sót điều gì quá rõ ràng.",
+          "highlights": [
+            "sanity check"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Science and research",
+          "en": "Researchers should run a sanity check on their data before drawing conclusions, since a simple error in a spreadsheet can lead to a misleading result.",
+          "vi": "Các nhà nghiên cứu nên kiểm tra nhanh tính hợp lý của dữ liệu trước khi rút ra kết luận, vì một lỗi đơn giản trong bảng tính có thể dẫn đến kết quả sai lệch.",
+          "highlights": [
+            "run",
+            "sanity check"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a trip",
+          "en": "I did a quick sanity check on our budget, and with the flights it comes to double what we planned.",
+          "vi": "Mình kiểm tra nhanh ngân sách, và cộng cả vé máy bay thì nó gấp đôi so với dự định.",
+          "highlights": [
+            "sanity check"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "in-depth review",
+          "meaningVi": "đánh giá chuyên sâu",
+          "note": "A thorough check, the opposite of a quick sanity check."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "sanity check",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "kiểm tra nhanh tính hợp lý"
+    },
+    {
+      "word": "sanity",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tỉnh táo, lành mạnh"
+    },
+    {
+      "word": "sane",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "tỉnh táo, hợp lý"
+    },
+    {
+      "word": "insane",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "điên rồ (nghĩa thường dùng)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "run / do / give + sanity check + on + thing",
+      "example": "Could you give this estimate a sanity check?",
+      "exampleVi": "Bạn kiểm tra nhanh bản ước tính này giúp được không?"
+    },
+    {
+      "pattern": "sanity-check + object",
+      "example": "I'll sanity-check the totals tomorrow morning.",
+      "exampleVi": "Sáng mai mình sẽ kiểm tra nhanh các tổng số."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please do a sanity check deeply for the whole system.",
+      "correct": "Please do a thorough review of the whole system.",
+      "explanationVi": "Sanity check là kiểm tra nhanh, nông; đừng dùng khi bạn muốn kiểm tra kỹ, sâu."
+    },
+    {
+      "incorrect": "I made a sanity check.",
+      "correct": "I ran a sanity check. / I did a sanity check.",
+      "explanationVi": "Động từ tự nhiên với check là run, do, perform; \"make a check\" nghe không tự nhiên."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "smoke test",
+      "explanationVi": "Smoke test là bộ kiểm thử tối thiểu, thường tự động, chạy ngay sau build để biết có đáng test tiếp không; sanity check rộng hơn về nghĩa và có thể là việc xem lại một con số hay ý tưởng bằng mắt.",
+      "example": "The smoke test passed, but I still ran a sanity check on the totals."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Common in engineering, data work and business meetings. Because \"sanity\" can be sensitive, many teams now prefer \"quick check\" or \"confidence check\" in writing, especially in official documents.",
+  "ukUsNote": "No difference between British and American English.",
+  "mnemonic": "Sanity = sự tỉnh táo: một bước dừng lại và hỏi \"chuyện này có tỉnh táo không?\" trước khi đi tiếp.",
+  "usageNotes": [
+    "Dùng khi bạn cần xác nhận nhanh rằng kết quả không vô lý, chứ không phải để chứng minh nó đúng hoàn toàn.",
+    "Có thể dùng như động từ gạch nối: to sanity-check something."
+  ],
+  "relatedWords": [
+    "smoke test",
+    "spot check",
+    "reality check",
+    "regression test",
+    "verify"
+  ],
+  "tags": [
+    "testing",
+    "verification",
+    "jargon"
+  ]
+}

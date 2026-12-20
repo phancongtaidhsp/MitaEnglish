@@ -1,0 +1,242 @@
+{
+  "headword": "best practice",
+  "lemma": "best practice",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Process",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌbest ˈpræk.tɪs/",
+    "us": "/ˌbest ˈpræk.tɪs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "BOTH",
+        "verbForms": null,
+        "plural": "best practices",
+        "prepositions": [
+          "for",
+          "in"
+        ],
+        "notesVi": "Dùng được cả dạng không đếm được (Anh-Anh hay dùng: follow best practice) lẫn đếm được số nhiều (follow best practices, rất phổ biến trong Anh-Mỹ). Đi với \"for\": best practices for API design. Cấu trúc \"It is best practice to + V\". Làm tính từ: a best-practice guide."
+      },
+      "meaningVi": "Cách làm tốt nhất được nhiều người trong ngành công nhận và đã chứng minh hiệu quả cho một loại công việc.",
+      "definitionEn": "A method or way of working that experts in a field agree is the most effective and has been shown to give good results.",
+      "senseNoteVi": "Dùng khi khuyên làm theo chuẩn nghề: viết test, đặt tên rõ ràng, không lưu mật khẩu dạng thô. \"Best practice\" không phải luật bắt buộc; đôi khi cần phá lệ có lý do. Đừng lạm dụng như lời bảo chứng cho mọi quyết định.",
+      "synonyms": [
+        {
+          "word": "standard practice",
+          "meaningVi": "thông lệ chuẩn",
+          "partOfSpeech": "NOUN",
+          "note": "What most people normally do. It may be common without being the best; best practice implies the best-proven way.",
+          "example": "Code review is standard practice in most teams."
+        },
+        {
+          "word": "recommended approach",
+          "meaningVi": "cách làm được khuyến nghị",
+          "partOfSpeech": "NOUN",
+          "note": "Plain wording used in documentation and advice, with no idea of industry agreement.",
+          "example": "The recommended approach is to store secrets in a vault."
+        },
+        {
+          "word": "industry standard",
+          "meaningVi": "chuẩn ngành",
+          "partOfSpeech": "NOUN",
+          "note": "Something formally or widely adopted across a sector, often a tool or specification, not just a way of working.",
+          "example": "HTTPS is the industry standard for web traffic."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "follow best practice",
+          "meaningVi": "làm theo thông lệ tốt nhất",
+          "example": "The new hires are encouraged to follow best practice when writing tests.",
+          "exampleVi": "Các bạn mới được khuyến khích làm theo thông lệ tốt nhất khi viết test.",
+          "highlights": [
+            "follow best practice"
+          ]
+        },
+        {
+          "phrase": "industry best practices",
+          "meaningVi": "thông lệ tốt nhất của ngành",
+          "example": "Our security review is based on industry best practices.",
+          "exampleVi": "Đợt rà soát bảo mật của chúng tôi dựa trên các thông lệ tốt nhất của ngành.",
+          "highlights": [
+            "industry best practices"
+          ]
+        },
+        {
+          "phrase": "it is best practice to",
+          "meaningVi": "thông lệ tốt nhất là",
+          "example": "It is best practice to rotate API keys every ninety days.",
+          "exampleVi": "Thông lệ tốt nhất là đổi API key mỗi chín mươi ngày.",
+          "highlights": [
+            "It is best practice to"
+          ]
+        },
+        {
+          "phrase": "best practices for",
+          "meaningVi": "các thông lệ tốt nhất cho",
+          "example": "The wiki has a page on best practices for writing database migrations.",
+          "exampleVi": "Wiki có một trang về các thông lệ tốt nhất để viết migration database.",
+          "highlights": [
+            "best practices for"
+          ]
+        },
+        {
+          "phrase": "establish best practices",
+          "meaningVi": "thiết lập thông lệ tốt",
+          "example": "As the team grew, we had to establish best practices for code review.",
+          "exampleVi": "Khi đội lớn lên, chúng tôi phải thiết lập các thông lệ tốt cho việc review code.",
+          "highlights": [
+            "establish best practices"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Hard-coding the password in the config file goes against best practice; let's read it from an environment variable.",
+          "vi": "Việc ghi cứng mật khẩu trong file config đi ngược thông lệ tốt nhất; hãy đọc nó từ biến môi trường.",
+          "highlights": [
+            "best practice"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team meeting",
+          "en": "Can we write down our best practices for on-call handovers so new people don't have to guess?",
+          "vi": "Chúng ta ghi lại các thông lệ tốt cho việc bàn giao on-call được không, để người mới khỏi phải đoán?",
+          "highlights": [
+            "best practices"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "I know best practice says to split this service, but with a three-person team it would cost more than it saves.",
+          "vi": "Tôi biết thông lệ tốt nhất là tách service này, nhưng với đội ba người thì nó tốn hơn là lợi.",
+          "highlights": [
+            "best practice"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Health",
+          "en": "The best practice for staying healthy, I think, is sleeping enough and doing some exercise a few times a week.",
+          "vi": "Theo tôi, cách tốt nhất để giữ sức khỏe là ngủ đủ và tập thể dục vài lần mỗi tuần.",
+          "highlights": [
+            "best practice"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education and training",
+          "en": "Schools should share best practices so that effective teaching methods can spread beyond a few successful classrooms.",
+          "vi": "Các trường nên chia sẻ những thông lệ tốt nhất để các phương pháp dạy hiệu quả lan rộng ra ngoài vài lớp học thành công.",
+          "highlights": [
+            "best practices"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Photography class",
+          "en": "My teacher says it's best practice to back up your photos on two different drives.",
+          "vi": "Thầy giáo của tôi nói thông lệ tốt nhất là sao lưu ảnh lên hai ổ đĩa khác nhau.",
+          "highlights": [
+            "best practice"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "bad practice",
+          "meaningVi": "cách làm tồi",
+          "note": "A way of working that experts advise against."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "best practice",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thông lệ tốt nhất"
+    },
+    {
+      "word": "practice",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thực hành, cách làm"
+    },
+    {
+      "word": "practise",
+      "partOfSpeech": "VERB",
+      "meaningVi": "luyện tập (Anh-Anh)"
+    },
+    {
+      "word": "anti-pattern",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cách làm tưởng tốt nhưng gây hại"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "It is best practice to + V",
+      "example": "It is best practice to review changes before merging.",
+      "exampleVi": "Thông lệ tốt nhất là xem lại thay đổi trước khi merge."
+    },
+    {
+      "pattern": "in line with / follow best practice(s)",
+      "example": "The design is in line with best practice.",
+      "exampleVi": "Thiết kế này phù hợp với thông lệ tốt nhất."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This is the best practice of API design.",
+      "correct": "These are best practices for API design.",
+      "explanationVi": "Dùng for sau best practice(s) để nói lĩnh vực."
+    },
+    {
+      "incorrect": "We practice best practice.",
+      "correct": "We follow best practice.",
+      "explanationVi": "Động từ đi với best practice thường là follow/apply/adopt; không dùng practice lặp lại."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "standard practice",
+      "explanationVi": "Standard practice là việc phần đông vẫn làm; best practice là cách được cho là tốt nhất. Thông lệ phổ biến chưa chắc đã tốt nhất.",
+      "example": "Skipping tests may be standard practice here, but it is not best practice."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong công việc, tài liệu kỹ thuật, tư vấn. Một số người cho rằng bị lạm dụng, nên khi cần hãy nêu lý do cụ thể thay vì chỉ nói \"it's best practice\".",
+  "ukUsNote": "Anh-Anh hay dùng dạng không đếm được (best practice); Anh-Mỹ hay dùng số nhiều (best practices); cả hai đều đúng.",
+  "mnemonic": "Best = tốt nhất, practice = cách làm: cách làm tốt nhất mà cả nghề công nhận.",
+  "usageNotes": [
+    "Một lập luận hay: \"best practice for whom?\" vì thông lệ tốt nhất phụ thuộc bối cảnh (đội nhỏ vs. công ty lớn).",
+    "Trong lập trình thường đi với security, coding, testing, naming."
+  ],
+  "relatedWords": [
+    "convention",
+    "standard",
+    "guideline",
+    "anti-pattern",
+    "code review",
+    "checklist"
+  ],
+  "tags": [
+    "process",
+    "engineering",
+    "quality"
+  ]
+}

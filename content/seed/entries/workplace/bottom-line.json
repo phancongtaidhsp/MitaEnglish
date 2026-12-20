@@ -1,0 +1,336 @@
+{
+  "headword": "bottom line",
+  "lemma": "bottom line",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Negotiation",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈbɒt.əm ˌlaɪn/",
+    "us": "/ˈbɑː.t̬əm ˌlaɪn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Danh từ số ít, luôn có \"the\": the bottom line. Thường đứng đầu câu: The bottom line is (that) + mệnh đề. Cũng có thể dùng như tính từ trước danh từ: a bottom-line decision."
+      },
+      "meaningVi": "Điểm mấu chốt, kết luận quan trọng nhất sau khi đã cân nhắc mọi chi tiết.",
+      "definitionEn": "The most important fact or conclusion that matters after everything else has been considered.",
+      "senseNoteVi": "Dùng khi muốn đi thẳng vào ý chính, thường để chốt lại cuộc thảo luận dài hoặc trả lời ngắn gọn cho sếp/khách hàng. Cũng dùng trong đàm phán để nói điều cốt lõi mình cần.",
+      "synonyms": [
+        {
+          "word": "main point",
+          "meaningVi": "ý chính",
+          "partOfSpeech": "NOUN",
+          "note": "Neutral and clear; does not suggest that you are summing up after a long discussion.",
+          "example": "The main point of the email is that the launch has moved to May."
+        },
+        {
+          "word": "gist",
+          "meaningVi": "ý chính, đại ý",
+          "partOfSpeech": "NOUN",
+          "note": "Means the general idea only, not necessarily the decisive point. Often used with get or catch.",
+          "example": "I missed the first ten minutes, but I got the gist of the plan."
+        },
+        {
+          "word": "upshot",
+          "meaningVi": "kết quả cuối cùng",
+          "partOfSpeech": "NOUN",
+          "note": "Formal-ish; focuses on the final result of a series of events, not on a conclusion you draw.",
+          "example": "The upshot of all the delays was that we dropped two features."
+        },
+        {
+          "word": "essence",
+          "meaningVi": "bản chất, cốt lõi",
+          "partOfSpeech": "NOUN",
+          "note": "More abstract and formal; describes the core nature of something rather than a point you make to end a discussion.",
+          "example": "In essence, the proposal asks us to trade speed for stability."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "the bottom line is",
+          "meaningVi": "điểm mấu chốt là",
+          "example": "The bottom line is that we cannot ship without a security review.",
+          "exampleVi": "Điểm mấu chốt là chúng ta không thể phát hành nếu chưa qua review bảo mật.",
+          "highlights": [
+            "the bottom line is"
+          ]
+        },
+        {
+          "phrase": "what's the bottom line",
+          "meaningVi": "tóm lại là gì",
+          "example": "I have only two minutes, so what's the bottom line for the client?",
+          "exampleVi": "Tôi chỉ có hai phút, vậy tóm lại là gì đối với khách hàng?",
+          "highlights": [
+            "what's the bottom line"
+          ]
+        },
+        {
+          "phrase": "the bottom line for",
+          "meaningVi": "điểm mấu chốt đối với",
+          "example": "The bottom line for users is that their data stays in Europe.",
+          "exampleVi": "Điểm mấu chốt đối với người dùng là dữ liệu của họ vẫn nằm ở châu Âu.",
+          "highlights": [
+            "the bottom line for"
+          ]
+        },
+        {
+          "phrase": "the bottom line here",
+          "meaningVi": "điểm mấu chốt ở đây",
+          "example": "The bottom line here is trust: if we hide problems, nobody will believe our reports.",
+          "exampleVi": "Điểm mấu chốt ở đây là sự tin tưởng: nếu chúng ta che giấu vấn đề thì sẽ không ai tin báo cáo của mình.",
+          "highlights": [
+            "the bottom line here"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Salary negotiation with a manager",
+          "en": "I appreciate the new title, but the bottom line for me is a salary that matches my market value.",
+          "vi": "Tôi cảm ơn về chức danh mới, nhưng điểm mấu chốt với tôi là mức lương phải tương xứng với giá trị của tôi trên thị trường.",
+          "highlights": [
+            "bottom line"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Updating a client after a long call",
+          "en": "We went through many options, but the bottom line is that the migration will take six weeks, not four.",
+          "vi": "Chúng tôi đã xem xét nhiều phương án, nhưng điểm mấu chốt là việc migration sẽ mất sáu tuần chứ không phải bốn.",
+          "highlights": [
+            "bottom line"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack thread about a risky release",
+          "en": "Bottom line: if the load test fails again, we postpone the release.",
+          "vi": "Tóm lại: nếu load test lại thất bại thì chúng ta hoãn việc phát hành.",
+          "highlights": [
+            "Bottom line"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Choosing a career",
+          "en": "Well, you can talk about passion all day, but the bottom line is that people need a job that pays the rent.",
+          "vi": "Thì, bạn có thể nói về đam mê cả ngày, nhưng điểm mấu chốt là con người cần một công việc đủ trả tiền nhà.",
+          "highlights": [
+            "bottom line"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Danh từ số ít, thường có \"the\" và hay đi với động từ affect, boost, improve, hit: This will hit the bottom line. Cũng có thể viết có gạch nối khi làm định ngữ: bottom-line growth."
+      },
+      "meaningVi": "Lợi nhuận ròng của công ty (dòng cuối cùng trong báo cáo kết quả kinh doanh); nói rộng ra là kết quả tài chính cuối cùng.",
+      "definitionEn": "The final figure of profit or loss that a business reports after all income and costs are counted.",
+      "senseNoteVi": "Dùng trong ngữ cảnh kinh doanh và tài chính. Khi nói \"affect the bottom line\" nghĩa là ảnh hưởng đến lợi nhuận của công ty, không phải đến một điểm chính của cuộc thảo luận.",
+      "synonyms": [
+        {
+          "word": "net profit",
+          "meaningVi": "lợi nhuận ròng",
+          "partOfSpeech": "NOUN",
+          "note": "A precise accounting term for profit after tax and costs; bottom line is less technical and can also mean the loss.",
+          "example": "The company reported a net profit of two million dollars."
+        },
+        {
+          "word": "net income",
+          "meaningVi": "thu nhập ròng",
+          "partOfSpeech": "NOUN",
+          "note": "Used in financial statements; the same figure, but a formal term that you rarely use in casual speech.",
+          "example": "Net income fell after the company opened three new offices."
+        },
+        {
+          "word": "earnings",
+          "meaningVi": "thu nhập, lợi nhuận",
+          "partOfSpeech": "NOUN",
+          "note": "Usually plural and refers to profit over a period; the term is wider and less tied to one line of a report.",
+          "example": "Strong cloud sales lifted earnings in the third quarter."
+        },
+        {
+          "word": "profitability",
+          "meaningVi": "khả năng sinh lời",
+          "partOfSpeech": "NOUN",
+          "note": "Describes how profitable a business is in general, not one final figure.",
+          "example": "The new pricing plan should improve our profitability."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "affect the bottom line",
+          "meaningVi": "ảnh hưởng đến lợi nhuận",
+          "example": "Frequent outages will affect the bottom line because customers cancel their contracts.",
+          "exampleVi": "Sự cố ngừng dịch vụ thường xuyên sẽ ảnh hưởng đến lợi nhuận vì khách hàng huỷ hợp đồng.",
+          "highlights": [
+            "affect the bottom line"
+          ]
+        },
+        {
+          "phrase": "boost the bottom line",
+          "meaningVi": "tăng lợi nhuận",
+          "example": "Automating the invoices could boost the bottom line without hiring anyone.",
+          "exampleVi": "Tự động hoá việc làm hoá đơn có thể tăng lợi nhuận mà không cần tuyển thêm người.",
+          "highlights": [
+            "boost the bottom line"
+          ]
+        },
+        {
+          "phrase": "hurt the bottom line",
+          "meaningVi": "làm giảm lợi nhuận",
+          "example": "Cutting support staff may save money now, but it can hurt the bottom line later.",
+          "exampleVi": "Cắt giảm nhân viên hỗ trợ có thể tiết kiệm tiền lúc này, nhưng về sau có thể làm giảm lợi nhuận.",
+          "highlights": [
+            "hurt the bottom line"
+          ]
+        },
+        {
+          "phrase": "improve the bottom line",
+          "meaningVi": "cải thiện lợi nhuận",
+          "example": "Moving to cheaper cloud instances helped improve the bottom line this year.",
+          "exampleVi": "Việc chuyển sang các instance đám mây rẻ hơn đã giúp cải thiện lợi nhuận trong năm nay.",
+          "highlights": [
+            "improve the bottom line"
+          ]
+        },
+        {
+          "phrase": "impact on the bottom line",
+          "meaningVi": "tác động đến lợi nhuận",
+          "example": "The finance team wants to see the impact on the bottom line before approving the tool.",
+          "exampleVi": "Bộ phận tài chính muốn thấy tác động đến lợi nhuận trước khi duyệt công cụ này.",
+          "highlights": [
+            "impact on the bottom line"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Budget meeting with leadership",
+          "en": "Leadership will only approve the Kubernetes upgrade if we can show it helps the bottom line.",
+          "vi": "Ban lãnh đạo chỉ duyệt việc nâng cấp Kubernetes nếu chúng ta chứng minh được nó có lợi cho lợi nhuận của công ty.",
+          "highlights": [
+            "bottom line"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Quarterly review",
+          "en": "Every hour of downtime hits the bottom line, so reliability is a business issue, not just a technical one.",
+          "vi": "Mỗi giờ ngừng hoạt động đều ảnh hưởng đến lợi nhuận, nên độ tin cậy là vấn đề kinh doanh chứ không chỉ là vấn đề kỹ thuật.",
+          "highlights": [
+            "bottom line"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business and ethics",
+          "en": "Some firms ignore environmental damage because their only concern is the bottom line.",
+          "vi": "Một số công ty phớt lờ thiệt hại môi trường vì mối quan tâm duy nhất của họ là lợi nhuận.",
+          "highlights": [
+            "bottom line"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Running a small family shop",
+          "en": "Since my aunt started selling online, her bottom line has improved a lot.",
+          "vi": "Từ khi dì tôi bắt đầu bán hàng trực tuyến, lợi nhuận của dì đã cải thiện rất nhiều.",
+          "highlights": [
+            "bottom line"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "bottom line",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điểm mấu chốt; lợi nhuận ròng"
+    },
+    {
+      "word": "bottom-line",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "mang tính quyết định, thuộc về lợi nhuận"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "The bottom line is (that) + clause",
+      "example": "The bottom line is that we need more testers.",
+      "exampleVi": "Điểm mấu chốt là chúng ta cần thêm người kiểm thử."
+    },
+    {
+      "pattern": "affect/hit/boost + the bottom line",
+      "example": "A single data breach can hit the bottom line hard.",
+      "exampleVi": "Chỉ một vụ rò rỉ dữ liệu cũng có thể ảnh hưởng nặng đến lợi nhuận."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The bottom line of this meeting is that we agree.",
+      "correct": "The bottom line is that we agree.",
+      "explanationVi": "Sau \"the bottom line\" thường dùng \"is that + mệnh đề\" để chốt ý, không cần cấu trúc \"of this meeting\" vòng vo."
+    },
+    {
+      "incorrect": "The bottom line is about the budget.",
+      "correct": "The bottom line is the budget. / The budget is the bottom line.",
+      "explanationVi": "Không thêm \"about\" sau \"the bottom line is\"; nối thẳng bằng danh từ hoặc mệnh đề that."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "the main point",
+      "explanationVi": "Main point chỉ ý chính nói chung, nghe trung tính. Bottom line mang sắc thái chốt hạ, thường nói sau khi đã cân nhắc nhiều thứ, và còn có nghĩa lợi nhuận.",
+      "example": "The main point of the talk was clear, but the bottom line was the cost."
+    },
+    {
+      "word": "the upshot",
+      "explanationVi": "Upshot là kết quả của một chuỗi sự việc đã xảy ra; bottom line là điều quan trọng nhất cần nhớ hoặc cần quyết định, kể cả khi chưa có kết quả.",
+      "example": "The upshot was a delay; the bottom line is that we need more time."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong họp, email và báo chí kinh doanh. Hơi suồng sã khi chốt ý trong họp, nhưng vẫn phù hợp trong môi trường chuyên nghiệp.",
+  "ukUsNote": "Dùng giống nhau ở Anh và Mỹ; cách đọc khác ở chữ t (Mỹ thường đọc t̬ như d nhẹ).",
+  "mnemonic": "Liên tưởng: \"bottom line\" là dòng cuối cùng của bảng báo cáo — nơi ghi con số lãi lỗ cuối cùng, nên cũng là điều quan trọng nhất sau khi cộng trừ mọi thứ.",
+  "usageNotes": [
+    "Nói \"The bottom line is...\" khi bạn muốn nhấn mạnh phần quan trọng nhất; đừng lạm dụng vì người nghe có thể thấy bạn bỏ qua chi tiết.",
+    "Trong tài chính, bottom line là dòng cuối của báo cáo kết quả kinh doanh (lãi/lỗ ròng); top line là doanh thu."
+  ],
+  "relatedWords": [
+    "top line",
+    "net profit",
+    "key takeaway",
+    "deal-breaker"
+  ],
+  "tags": [
+    "negotiation",
+    "business",
+    "finance"
+  ]
+}

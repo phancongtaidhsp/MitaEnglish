@@ -1,0 +1,344 @@
+{
+  "headword": "capacity",
+  "lemma": "capacity",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Planning",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/kəˈpæs.ə.ti/",
+    "us": "/kəˈpæs.ə.t̬i/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "BOTH",
+        "verbForms": null,
+        "prepositions": [
+          "for",
+          "of"
+        ],
+        "notesVi": "Thường không đếm được khi nói chung (We are running out of capacity); có thể đếm được trong các nghĩa riêng (storage capacities). Hay đi với for + V-ing hoặc to + V: the capacity to handle / for handling."
+      },
+      "meaningVi": "Sức chứa, công suất tối đa mà một hệ thống, nơi chốn hoặc thiết bị có thể chứa hoặc xử lý.",
+      "definitionEn": "The largest amount that a place, container or system can hold, produce or deal with.",
+      "senseNoteVi": "Dùng cho server, ổ đĩa, tòa nhà, nhà máy, đường truyền. Thường xuất hiện trong \"capacity planning\" (lập kế hoạch công suất) và \"at capacity\" (đã đầy/đã hết công suất).",
+      "synonyms": [
+        {
+          "word": "volume",
+          "meaningVi": "khối lượng, lượng",
+          "partOfSpeech": "NOUN",
+          "note": "Means the amount that is actually handled, not the maximum limit.",
+          "example": "The volume of requests doubled during the sale."
+        },
+        {
+          "word": "limit",
+          "meaningVi": "giới hạn",
+          "partOfSpeech": "NOUN",
+          "note": "A general maximum; it does not suggest that the system is designed to hold or process that amount.",
+          "example": "We hit the limit on the number of connections."
+        },
+        {
+          "word": "size",
+          "meaningVi": "kích thước",
+          "partOfSpeech": "NOUN",
+          "note": "Describes how big something is, not what it can hold; used for storage in everyday speech.",
+          "example": "What size is the hard drive on your laptop?"
+        },
+        {
+          "word": "throughput",
+          "meaningVi": "thông lượng",
+          "partOfSpeech": "NOUN",
+          "note": "Technical; the amount processed in a time period, not the maximum amount stored.",
+          "example": "The new queue increased the throughput of the pipeline."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "at full capacity",
+          "meaningVi": "hoạt động hết công suất",
+          "example": "The data centre is already at full capacity, so we cannot add more servers.",
+          "exampleVi": "Trung tâm dữ liệu đã hoạt động hết công suất nên chúng ta không thể thêm server.",
+          "highlights": [
+            "at full capacity"
+          ]
+        },
+        {
+          "phrase": "capacity planning",
+          "meaningVi": "lập kế hoạch công suất",
+          "example": "Capacity planning helps us buy resources before traffic grows.",
+          "exampleVi": "Lập kế hoạch công suất giúp chúng ta mua tài nguyên trước khi lưu lượng tăng.",
+          "highlights": [
+            "capacity planning"
+          ]
+        },
+        {
+          "phrase": "storage capacity",
+          "meaningVi": "dung lượng lưu trữ",
+          "example": "The phone has a storage capacity of 256 gigabytes.",
+          "exampleVi": "Chiếc điện thoại có dung lượng lưu trữ 256 gigabyte.",
+          "highlights": [
+            "storage capacity"
+          ]
+        },
+        {
+          "phrase": "exceed capacity",
+          "meaningVi": "vượt quá công suất",
+          "example": "If the number of users exceeds capacity, the site becomes very slow.",
+          "exampleVi": "Nếu số người dùng vượt quá công suất, trang web sẽ trở nên rất chậm.",
+          "highlights": [
+            "exceeds capacity"
+          ]
+        },
+        {
+          "phrase": "increase capacity",
+          "meaningVi": "tăng công suất",
+          "example": "We scaled out the cluster to increase capacity before the launch.",
+          "exampleVi": "Chúng tôi mở rộng cụm máy để tăng công suất trước khi ra mắt.",
+          "highlights": [
+            "increase capacity"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "The database reached its capacity at 3 a.m., and writes began to fail.",
+          "vi": "Cơ sở dữ liệu đạt đến giới hạn công suất lúc 3 giờ sáng và các thao tác ghi bắt đầu thất bại.",
+          "highlights": [
+            "capacity"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture meeting",
+          "en": "Before Black Friday, we need to check if our capacity can handle five times the usual traffic.",
+          "vi": "Trước Black Friday, chúng ta cần kiểm tra xem công suất hiện tại có chịu được lưu lượng gấp năm lần bình thường không.",
+          "highlights": [
+            "capacity"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Urban transport",
+          "en": "Many metro systems in large cities operate at capacity during rush hour, which discourages commuters.",
+          "vi": "Nhiều hệ thống tàu điện ngầm ở các thành phố lớn hoạt động hết công suất vào giờ cao điểm, điều này khiến người đi làm nản lòng.",
+          "highlights": [
+            "capacity"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a party",
+          "en": "The restaurant has a capacity of about eighty people, so we should book early.",
+          "vi": "Nhà hàng có sức chứa khoảng tám mươi người nên chúng ta nên đặt chỗ sớm.",
+          "highlights": [
+            "capacity"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Public places",
+          "en": "Our local stadium is often at capacity on match days, so it's really hard to find a seat.",
+          "vi": "Sân vận động ở địa phương tôi thường kín chỗ vào những ngày có trận, nên rất khó tìm được chỗ ngồi.",
+          "highlights": [
+            "capacity"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "shortage",
+          "meaningVi": "sự thiếu hụt",
+          "note": "Not enough of something that is needed."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "for",
+          "to"
+        ],
+        "notesVi": "Thường không đếm được và thường đi với \"have/lack the capacity to + V\" hoặc \"have capacity for + noun\". Phủ định: We don't have the capacity."
+      },
+      "meaningVi": "Khả năng tiếp nhận thêm việc (thời gian, nhân lực) của một người hoặc một nhóm.",
+      "definitionEn": "The amount of time, energy or resources that a person or team has available to take on more work.",
+      "senseNoteVi": "Dùng khi nói về nhân sự và nguồn lực của team, thường trong họp lập kế hoạch sprint hoặc khi từ chối thêm việc. Tương tự \"bandwidth\" nhưng trang trọng và trung tính hơn; bandwidth mang giọng thân mật, kiểu tiếng lóng công sở.",
+      "synonyms": [
+        {
+          "word": "availability",
+          "meaningVi": "khả năng sẵn sàng",
+          "partOfSpeech": "NOUN",
+          "note": "Whether someone is free at a certain time, not how much extra work they can accept.",
+          "example": "I'll check the team's availability next week."
+        },
+        {
+          "word": "resources",
+          "meaningVi": "nguồn lực",
+          "partOfSpeech": "NOUN",
+          "note": "Wider term; includes money, tools and people, not just the ability to take on work.",
+          "example": "We don't have the resources to support a second product."
+        },
+        {
+          "word": "bandwidth",
+          "meaningVi": "băng thông, khả năng xử lý thêm việc",
+          "partOfSpeech": "NOUN",
+          "note": "More informal workplace slang for the same idea; capacity sounds more neutral and formal.",
+          "example": "I don't have the bandwidth to review three pull requests today."
+        },
+        {
+          "word": "headroom",
+          "meaningVi": "khoảng trống còn lại",
+          "partOfSpeech": "NOUN",
+          "note": "The extra space or room above what is already used; capacity is the total amount available.",
+          "example": "The team has little headroom for new requests this month."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "have the capacity to",
+          "meaningVi": "có khả năng, đủ nguồn lực để",
+          "example": "We don't have the capacity to take on another client right now.",
+          "exampleVi": "Hiện chúng tôi không đủ nguồn lực để nhận thêm khách hàng.",
+          "highlights": [
+            "have the capacity to"
+          ]
+        },
+        {
+          "phrase": "team capacity",
+          "meaningVi": "năng lực của team",
+          "example": "Team capacity drops in December because many people take leave.",
+          "exampleVi": "Năng lực của team giảm vào tháng Mười Hai vì nhiều người nghỉ phép.",
+          "highlights": [
+            "team capacity"
+          ]
+        },
+        {
+          "phrase": "spare capacity",
+          "meaningVi": "năng lực còn dư",
+          "example": "Do you have any spare capacity to help with the migration?",
+          "exampleVi": "Bạn có còn năng lực dư để giúp việc migration không?",
+          "highlights": [
+            "spare capacity"
+          ]
+        },
+        {
+          "phrase": "limited capacity",
+          "meaningVi": "năng lực hạn chế",
+          "example": "With limited capacity, we should pick only the most valuable tasks.",
+          "exampleVi": "Với năng lực hạn chế, chúng ta nên chỉ chọn những việc có giá trị nhất.",
+          "highlights": [
+            "limited capacity"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Two engineers are on leave, so our capacity this sprint is only about 30 story points.",
+          "vi": "Hai kỹ sư đang nghỉ phép nên năng lực của chúng ta trong sprint này chỉ khoảng 30 story point.",
+          "highlights": [
+            "capacity"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Replying to a request from another team",
+          "en": "I'd love to help, but we don't have the capacity until the next quarter.",
+          "vi": "Tôi rất muốn giúp, nhưng chúng tôi không đủ nguồn lực cho đến quý sau.",
+          "highlights": [
+            "capacity"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "capacity",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sức chứa; năng lực"
+    },
+    {
+      "word": "capacitate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "làm cho có khả năng (hiếm, trang trọng)"
+    },
+    {
+      "word": "incapacity",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự bất lực, không đủ năng lực"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "have/lack the capacity to + V",
+      "example": "The team lacks the capacity to support another platform.",
+      "exampleVi": "Nhóm không đủ năng lực để hỗ trợ thêm một nền tảng nữa."
+    },
+    {
+      "pattern": "be at/over capacity",
+      "example": "The server is over capacity during peak hours.",
+      "exampleVi": "Máy chủ bị quá tải vào giờ cao điểm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have no capacity for take more tasks.",
+      "correct": "We have no capacity to take more tasks.",
+      "explanationVi": "Sau capacity dùng to + V hoặc for + V-ing/danh từ, không dùng for + động từ nguyên mẫu."
+    },
+    {
+      "incorrect": "The hall has a capacity of 200 persons.",
+      "correct": "The hall has a capacity of 200 people.",
+      "explanationVi": "Dùng people (không dùng persons) trong văn nói và hầu hết văn viết thường ngày."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "bandwidth",
+      "explanationVi": "Bandwidth đã tồn tại trong entry riêng; ở nghĩa công sở nó thân mật hơn capacity, còn capacity dùng được cả cho máy móc và công suất kỹ thuật.",
+      "example": "I'm short on bandwidth this week; the team is short on capacity for the project."
+    },
+    {
+      "word": "ability",
+      "explanationVi": "Ability là khả năng làm được việc gì đó, còn capacity (nghĩa 2) là lượng việc có thể nhận thêm.",
+      "example": "She has the ability to lead, but no capacity to take another project."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng rộng rãi trong kỹ thuật, quản lý và đời sống. Nghĩa thứ hai (khả năng nhận thêm việc) rất thường nghe trong họp công sở quốc tế.",
+  "ukUsNote": "Dùng giống nhau ở Anh và Mỹ; âm t giữa thường được đọc thành t̬ (như d nhẹ) trong tiếng Anh Mỹ.",
+  "mnemonic": "Liên tưởng: \"capacity\" như cái cốc có vạch — đổ đến vạch là đầy (at capacity), không thể thêm nữa.",
+  "usageNotes": [
+    "\"At capacity\" nghĩa là đã đầy hoặc đã hết công suất; \"over capacity\" nghĩa là đã vượt quá mức cho phép.",
+    "Khi từ chối thêm việc, \"We don't have the capacity\" nghe lịch sự và mang tính thực tế hơn \"We're too busy\"."
+  ],
+  "relatedWords": [
+    "bandwidth",
+    "workload",
+    "scalability",
+    "resource planning"
+  ],
+  "tags": [
+    "planning",
+    "capacity",
+    "resources"
+  ]
+}

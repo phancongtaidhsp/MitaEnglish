@@ -1,0 +1,224 @@
+{
+  "headword": "critical path",
+  "lemma": "critical path",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Planning",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌkrɪt.ɪ.kəl ˈpɑːθ/",
+    "us": "/ˌkrɪt̬.ɪ.kəl ˈpæθ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "critical paths",
+        "prepositions": [
+          "on",
+          "of"
+        ],
+        "notesVi": "Danh từ đếm được, thường có mạo từ the: the critical path of the project. Giới từ \"on\": a task on the critical path. Hay gặp \"critical path analysis\" (phân tích đường găng, viết tắt CPM). Cũng dùng với nghĩa hệ thống: the critical path of a request (đường xử lý quan trọng)."
+      },
+      "meaningVi": "Đường găng: chuỗi các công việc phụ thuộc nhau dài nhất trong dự án; công việc nào trên chuỗi này chậm thì cả dự án chậm theo.",
+      "definitionEn": "The longest chain of tasks that depend on each other in a project, so a delay to any one of them delays the finish date of the whole project.",
+      "senseNoteVi": "Nếu một việc nằm trên critical path, nó không có thời gian dư (no slack). Việc nằm ngoài critical path có thể trễ một chút mà không ảnh hưởng ngày kết thúc. Trong kỹ thuật hiệu năng, \"critical path\" cũng là đường xử lý quyết định tốc độ của một request.",
+      "synonyms": [
+        {
+          "word": "dependency chain",
+          "meaningVi": "chuỗi phụ thuộc",
+          "partOfSpeech": "NOUN",
+          "note": "Engineers say this informally for tasks that wait on each other. A critical path is the longest such chain and has a clear timing meaning.",
+          "example": "The dependency chain between the three teams is what slows us down."
+        },
+        {
+          "word": "bottleneck",
+          "meaningVi": "điểm nghẽn",
+          "partOfSpeech": "NOUN",
+          "note": "The part that limits speed or capacity. A bottleneck can be on the critical path, but they are not the same thing.",
+          "example": "The review step is a bottleneck in our process."
+        }
+      ],
+      "synonymException": "Critical path là thuật ngữ rất cụ thể trong quản lý dự án; chỉ có các từ liên quan (dependency chain, bottleneck), không có từ đồng nghĩa hoàn toàn.",
+      "collocations": [
+        {
+          "phrase": "be on the critical path",
+          "meaningVi": "nằm trên đường găng",
+          "example": "The database migration is on the critical path, so any delay moves the release.",
+          "exampleVi": "Việc migration database nằm trên đường găng nên mọi sự chậm trễ đều làm dời bản phát hành.",
+          "highlights": [
+            "on the critical path"
+          ]
+        },
+        {
+          "phrase": "identify the critical path",
+          "meaningVi": "xác định đường găng",
+          "example": "The first step in planning is to identify the critical path.",
+          "exampleVi": "Bước đầu tiên khi lập kế hoạch là xác định đường găng.",
+          "highlights": [
+            "identify the critical path"
+          ]
+        },
+        {
+          "phrase": "shorten the critical path",
+          "meaningVi": "rút ngắn đường găng",
+          "example": "We shortened the critical path by testing in parallel with development.",
+          "exampleVi": "Chúng tôi rút ngắn đường găng bằng cách test song song với phát triển.",
+          "highlights": [
+            "shortened the critical path"
+          ]
+        },
+        {
+          "phrase": "critical path analysis",
+          "meaningVi": "phân tích đường găng",
+          "example": "Critical path analysis showed that the integration work, not coding, set the end date.",
+          "exampleVi": "Phân tích đường găng cho thấy việc tích hợp, chứ không phải viết code, quyết định ngày kết thúc.",
+          "highlights": [
+            "Critical path analysis"
+          ]
+        },
+        {
+          "phrase": "off the critical path",
+          "meaningVi": "ngoài đường găng",
+          "example": "Documentation is off the critical path, so it can slip by a few days.",
+          "exampleVi": "Tài liệu nằm ngoài đường găng nên có thể trễ vài ngày.",
+          "highlights": [
+            "off the critical path"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Project kickoff",
+          "en": "Let's map the dependencies and mark the critical path so we know which tasks cannot slip.",
+          "vi": "Hãy vẽ các phụ thuộc và đánh dấu đường găng để biết việc nào không được trễ.",
+          "highlights": [
+            "critical path"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance discussion",
+          "en": "The cache lookup sits on the critical path of every checkout request, so it has to be fast.",
+          "vi": "Việc tra cache nằm trên đường xử lý quan trọng của mọi request checkout nên nó phải nhanh.",
+          "highlights": [
+            "critical path"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Status update to a manager",
+          "en": "The security audit is now blocking the launch, and it's on the critical path, so I'd put two more people on it.",
+          "vi": "Đợt kiểm tra bảo mật đang chặn ngày ra mắt và nó nằm trên đường găng, nên tôi đề nghị thêm hai người vào.",
+          "highlights": [
+            "critical path"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe an event you organised",
+          "en": "For my brother's wedding, booking the venue was on the critical path, because everything else depended on that date.",
+          "vi": "Với đám cưới của anh trai tôi, đặt địa điểm nằm trên đường găng vì mọi thứ khác phụ thuộc vào ngày đó.",
+          "highlights": [
+            "critical path"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Construction and infrastructure",
+          "en": "Delays to land purchase often lie on the critical path of large transport projects, so they postpone the entire opening.",
+          "vi": "Chậm trễ trong việc mua đất thường nằm trên đường găng của các dự án giao thông lớn, nên làm lùi cả ngày khai trương.",
+          "highlights": [
+            "critical path"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Cooking a big dinner",
+          "en": "Boiling the stock is on the critical path for the whole dinner, so I started it first.",
+          "vi": "Hầm nước dùng nằm trên đường găng của cả bữa tối nên tôi bắt đầu nó đầu tiên.",
+          "highlights": [
+            "critical path"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "critical path",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đường găng"
+    },
+    {
+      "word": "critical",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "quan trọng, mang tính quyết định"
+    },
+    {
+      "word": "path",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đường đi"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be on / off the critical path",
+      "example": "Is this task on the critical path?",
+      "exampleVi": "Việc này có nằm trên đường găng không?"
+    },
+    {
+      "pattern": "the critical path of + project/request",
+      "example": "The critical path of the launch runs through legal approval.",
+      "exampleVi": "Đường găng của đợt ra mắt đi qua khâu duyệt pháp lý."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This task is in the critical path.",
+      "correct": "This task is on the critical path.",
+      "explanationVi": "Dùng giới từ on với path."
+    },
+    {
+      "incorrect": "The critical path is the most important feature.",
+      "correct": "The critical path is the longest chain of dependent tasks.",
+      "explanationVi": "Critical path nói về chuỗi công việc quyết định thời gian, không phải tính năng quan trọng nhất."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "bottleneck",
+      "explanationVi": "Bottleneck là chỗ hạn chế công suất hoặc tốc độ; critical path là chuỗi việc quyết định tổng thời gian. Cái này có thể nằm trên cái kia nhưng không đồng nhất.",
+      "example": "The review is a bottleneck, but the real critical path goes through the vendor's delivery."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ quản lý dự án chuẩn, dùng tự nhiên trong họp và báo cáo tiến độ.",
+  "ukUsNote": "Phát âm khác ở path: UK /pɑːθ/, US /pæθ/. Nghĩa giống nhau.",
+  "mnemonic": "Critical = then chốt, path = con đường: con đường then chốt mà chậm bước nào là trễ cả đoàn.",
+  "usageNotes": [
+    "Việc ngoài critical path có \"slack\" (thời gian dự phòng).",
+    "Phương pháp CPM (Critical Path Method) có từ thập niên 1950."
+  ],
+  "relatedWords": [
+    "dependency",
+    "slack",
+    "bottleneck",
+    "milestone",
+    "Gantt chart",
+    "parallelise"
+  ],
+  "tags": [
+    "planning",
+    "project management",
+    "performance"
+  ]
+}

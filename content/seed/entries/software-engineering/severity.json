@@ -1,0 +1,238 @@
+{
+  "headword": "severity",
+  "lemma": "severity",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/sɪˈver.ə.ti/",
+    "us": "/səˈver.ə.t̬i/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "severities",
+        "prepositions": ["of"],
+        "notesVi": "Thường là danh từ không đếm được: the severity of the problem. Trong quản lý sự cố cũng dùng như danh từ đếm được, nhưng số nhiều (severities) rất hiếm. Mẫu: the severity of + vấn đề; severity level / rating / one (Sev 1). Tính từ: severe (nghiêm trọng, khắc nghiệt)."
+      },
+      "meaningVi": "Mức độ nghiêm trọng: một vấn đề, sự cố, bệnh tật hay hình phạt tệ đến đâu. Trong kỹ thuật, severity là cấp độ phân loại sự cố hoặc lỗi theo tác động (ví dụ Sev 1 là nghiêm trọng nhất).",
+      "definitionEn": "How bad, serious or harmful something is; in engineering, the level given to a problem to show how much damage it causes.",
+      "senseNoteVi": "Trong sự cố, severity mô tả tác động (số người dùng bị ảnh hưởng, mất dữ liệu, mất doanh thu), còn priority nói thứ tự xử lý. Mỗi công ty tự định nghĩa thang: Sev 1 / Sev 2 / Sev 3 hoặc P1–P4. Ngoài kỹ thuật, dùng cho bệnh, tai nạn, thời tiết, tội phạm, hình phạt.",
+      "synonyms": [
+        {
+          "word": "seriousness",
+          "meaningVi": "tính nghiêm trọng",
+          "partOfSpeech": "NOUN",
+          "note": "The most common everyday word. It has the same meaning but is less technical and is not used for a formal level or rating.",
+          "example": "The doctor explained the seriousness of the injury to the family."
+        },
+        {
+          "word": "gravity",
+          "meaningVi": "mức nghiêm trọng",
+          "partOfSpeech": "NOUN",
+          "note": "Formal and often used for moral or legal matters (the gravity of a crime). It sounds heavier than severity in engineering reports.",
+          "example": "The committee understood the gravity of the security breach."
+        },
+        {
+          "word": "criticality",
+          "meaningVi": "mức độ quan trọng sống còn",
+          "partOfSpeech": "NOUN",
+          "note": "Technical: how important a system or component is to the business, even when it is working. Severity is about how bad a failure actually is.",
+          "example": "We rank services by criticality when we plan the on-call schedule."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "the severity of the problem",
+          "meaningVi": "mức độ nghiêm trọng của vấn đề",
+          "example": "We first checked the severity of the problem before deciding whether to wake up the team.",
+          "exampleVi": "Chúng tôi kiểm tra mức độ nghiêm trọng của vấn đề trước khi quyết định có đánh thức cả đội dậy hay không.",
+          "highlights": ["severity of the problem"]
+        },
+        {
+          "phrase": "severity level",
+          "meaningVi": "cấp độ nghiêm trọng",
+          "example": "Each severity level has its own response time and its own communication rules.",
+          "exampleVi": "Mỗi cấp độ nghiêm trọng có thời gian phản hồi và quy tắc truyền thông riêng.",
+          "highlights": ["severity level"]
+        },
+        {
+          "phrase": "assign a severity",
+          "meaningVi": "gán mức độ nghiêm trọng",
+          "example": "The on-call engineer must assign a severity within ten minutes of the first alert.",
+          "exampleVi": "Kỹ sư trực phải gán mức độ nghiêm trọng trong vòng mười phút kể từ cảnh báo đầu tiên.",
+          "highlights": ["assign a severity"]
+        },
+        {
+          "phrase": "a high-severity incident",
+          "meaningVi": "sự cố mức độ nghiêm trọng cao",
+          "example": "A high-severity incident always gets a written postmortem.",
+          "exampleVi": "Một sự cố mức độ nghiêm trọng cao luôn có một báo cáo postmortem bằng văn bản.",
+          "highlights": ["high-severity incident"]
+        },
+        {
+          "phrase": "downgrade the severity",
+          "meaningVi": "hạ mức độ nghiêm trọng",
+          "example": "We downgraded the severity once we confirmed that only internal tools were affected.",
+          "exampleVi": "Chúng tôi hạ mức độ nghiêm trọng khi xác nhận rằng chỉ các công cụ nội bộ bị ảnh hưởng.",
+          "highlights": ["downgraded the severity"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Declaring an incident",
+          "en": "I'm declaring this a Sev 2: payments still work, but about a fifth of the users cannot download invoices.",
+          "vi": "Tôi xác định đây là Sev 2: thanh toán vẫn hoạt động, nhưng khoảng một phần năm người dùng không tải được hóa đơn.",
+          "highlights": ["Sev 2"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Triaging bug reports",
+          "en": "The severity of this bug is low because it only affects the layout on very old browsers, but we'll fix it when we have time.",
+          "vi": "Mức độ nghiêm trọng của lỗi này thấp vì nó chỉ ảnh hưởng bố cục trên trình duyệt rất cũ, nhưng chúng ta sẽ sửa khi có thời gian.",
+          "highlights": ["severity"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem meeting",
+          "en": "We rated the incident as high severity after we learned that customer data might have been exposed.",
+          "vi": "Chúng tôi xếp sự cố ở mức độ nghiêm trọng cao sau khi biết rằng dữ liệu khách hàng có thể đã bị lộ.",
+          "highlights": ["severity"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Health and safety",
+          "en": "I think the severity of a problem should decide how fast we react, so a small cut needs a bandage, but a high fever needs a doctor right away.",
+          "vi": "Tôi nghĩ mức độ nghiêm trọng của vấn đề nên quyết định ta phản ứng nhanh đến đâu, nên vết cắt nhỏ chỉ cần băng lại, nhưng sốt cao thì cần gặp bác sĩ ngay.",
+          "highlights": ["severity"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Crime and punishment",
+          "en": "Sentences should reflect the severity of the offence, so that minor crimes are not punished as harshly as violent ones.",
+          "vi": "Bản án nên phản ánh mức độ nghiêm trọng của hành vi phạm tội, để tội nhẹ không bị trừng phạt khắt khe như tội bạo lực.",
+          "highlights": ["severity"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weather",
+          "en": "The news warned about the severity of the storm, so we stayed home and charged all our phones.",
+          "vi": "Bản tin cảnh báo về mức độ nghiêm trọng của cơn bão, nên chúng tôi ở nhà và sạc đầy mọi chiếc điện thoại.",
+          "highlights": ["severity"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "mildness",
+          "meaningVi": "sự nhẹ nhàng, nhẹ",
+          "note": "The quality of not being serious or harsh; used for illness, weather and punishment."
+        },
+        {
+          "word": "triviality",
+          "meaningVi": "sự tầm thường, không đáng kể",
+          "note": "Formal; a problem so small that it does not matter."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "severe",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nghiêm trọng, khắc nghiệt"
+    },
+    {
+      "word": "severely",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách nghiêm trọng"
+    },
+    {
+      "word": "severity",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mức độ nghiêm trọng"
+    },
+    {
+      "word": "sever",
+      "partOfSpeech": "VERB",
+      "meaningVi": "cắt đứt (từ khác gốc)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the severity of + noun",
+      "example": "The severity of the outage was clear within minutes.",
+      "exampleVi": "Mức độ nghiêm trọng của sự cố hiện rõ chỉ sau vài phút."
+    },
+    {
+      "pattern": "assign / rate + noun + as + (high / low) severity",
+      "example": "We rated the bug as low severity.",
+      "exampleVi": "Chúng tôi đánh giá lỗi này ở mức độ nghiêm trọng thấp."
+    },
+    {
+      "pattern": "Sev + number",
+      "example": "This is a Sev 1, so everyone join the call.",
+      "exampleVi": "Đây là Sev 1, nên mọi người vào cuộc họp ngay."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The severe of the bug is high.",
+      "correct": "The severity of the bug is high.",
+      "explanationVi": "Severe là tính từ; danh từ là severity."
+    },
+    {
+      "incorrect": "This incident has a high severe.",
+      "correct": "This incident has a high severity. / This is a severe incident.",
+      "explanationVi": "Sau tính từ high cần danh từ severity. Hoặc dùng tính từ severe trực tiếp với incident."
+    },
+    {
+      "incorrect": "Severity and priority are the same.",
+      "correct": "Severity is how bad the impact is; priority is how soon we fix it.",
+      "explanationVi": "Hai khái niệm khác nhau: lỗi nghiêm trọng nhưng hiếm gặp có thể có priority thấp hơn lỗi nhỏ ảnh hưởng nhiều khách hàng quan trọng."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "priority",
+      "explanationVi": "Priority là thứ tự phải xử lý (làm trước hay sau). Severity là mức độ thiệt hại hoặc tác động của vấn đề.",
+      "example": "The typo is low severity, but it has high priority because it is on the homepage of the CEO's launch."
+    },
+    {
+      "word": "urgency",
+      "explanationVi": "Urgency là mức độ cần xử lý nhanh về mặt thời gian. Severity là mức độ tồi tệ; hai thứ thường đi cùng nhưng không phải lúc nào cũng vậy.",
+      "example": "The bug has low severity, but the urgency is high because the demo starts in an hour."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard in engineering, medicine, law and the news. In incident management \"Sev 1\" and \"SEV-1\" are common spoken and written forms.",
+  "ukUsNote": "Same spelling in British and American English. US speakers flap the /t/ in the last syllable (/-ə.t̬i/).",
+  "mnemonic": "Severity đi cùng severe (nặng): severe → severity, giống như serious → seriousness. Sev 1 = nặng nhất, nhớ \"số nhỏ là việc lớn\".",
+  "usageNotes": [
+    "Cấp độ phổ biến: Sev 1 (hệ thống chính ngừng, nhiều người dùng bị ảnh hưởng) đến Sev 3/4 (vấn đề nhỏ, có cách tránh).",
+    "Có thể nâng (upgrade/raise) hoặc hạ (downgrade/lower) severity khi biết thêm thông tin.",
+    "Khi nói chuyện với khách hàng, thường dùng \"impact\" thay cho \"severity\" cho dễ hiểu."
+  ],
+  "relatedWords": [
+    "incident",
+    "priority",
+    "impact",
+    "escalate",
+    "triage",
+    "outage"
+  ],
+  "tags": [
+    "incident",
+    "triage",
+    "process"
+  ]
+}

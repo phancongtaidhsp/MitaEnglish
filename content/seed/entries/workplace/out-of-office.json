@@ -1,0 +1,248 @@
+{
+  "headword": "out of office",
+  "lemma": "out of office",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Email and messaging",
+  "subtopic": "Availability",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌaʊt əv ˈɒf.ɪs/",
+    "us": "/ˌaʊt əv ˈɑː.fɪs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "until",
+          "from"
+        ],
+        "notesVi": "Dùng như tính từ vị ngữ (I'm out of office) hoặc danh từ ghép/ tính từ đứng trước danh từ khi có gạch nối: an out-of-office reply. Viết tắt OOO; thường nói \"I'll be OOO until Monday\"."
+      },
+      "meaningVi": "Không có mặt ở nơi làm việc, vắng mặt (đi nghỉ, đi công tác, đi họp ngoài...); hoặc thư trả lời tự động báo rằng bạn đang vắng.",
+      "definitionEn": "Away from your job for a period, for example on holiday, travelling or ill, and so not able to answer messages quickly.",
+      "senseNoteVi": "Có thể chỉ trạng thái của bạn (I'm out of office) hoặc tính năng email (out-of-office reply / auto-reply). Trên lịch hoặc Slack, OOO thường cho biết không ai mong đợi bạn trả lời ngay.",
+      "synonyms": [
+        {
+          "word": "away from my desk",
+          "meaningVi": "không có ở bàn làm việc",
+          "partOfSpeech": "PHRASE",
+          "note": "Usually only for a short time, such as lunch or a meeting; out of office suggests a longer absence.",
+          "example": "I am away from my desk, but I will be back in ten minutes."
+        },
+        {
+          "word": "on leave",
+          "meaningVi": "đang nghỉ phép",
+          "partOfSpeech": "PHRASE",
+          "note": "Formal HR language for an approved absence; it says why you are absent, not just that you are.",
+          "example": "She is on leave until the end of the month."
+        },
+        {
+          "word": "off work",
+          "meaningVi": "nghỉ làm",
+          "partOfSpeech": "PHRASE",
+          "note": "Neutral and common; often used when someone is sick or has the day off.",
+          "example": "He is off work today because he has a fever."
+        },
+        {
+          "word": "unavailable",
+          "meaningVi": "không có mặt/không liên lạc được",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Broader: a person can be unavailable even in the office, for example in a meeting; out of office means not at work.",
+          "example": "The architect is unavailable until Thursday, so we cannot approve the design yet."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "set an out-of-office reply",
+          "meaningVi": "cài thư trả lời tự động khi vắng",
+          "example": "Before the holiday, remember to set an out-of-office reply with a contact for urgent matters.",
+          "exampleVi": "Trước kỳ nghỉ, nhớ cài thư trả lời tự động có người liên hệ cho việc khẩn cấp.",
+          "highlights": [
+            "out-of-office reply"
+          ]
+        },
+        {
+          "phrase": "be out of office until",
+          "meaningVi": "vắng mặt đến",
+          "example": "I will be out of office until the 15th, with limited access to email.",
+          "exampleVi": "Tôi sẽ vắng mặt đến ngày 15 và ít khi kiểm tra email.",
+          "highlights": [
+            "out of office until"
+          ]
+        },
+        {
+          "phrase": "an out-of-office message",
+          "meaningVi": "tin nhắn vắng mặt tự động",
+          "example": "Her out-of-office message said she was at a conference in Singapore.",
+          "exampleVi": "Tin nhắn vắng mặt của cô ấy cho biết cô đang dự một hội nghị ở Singapore.",
+          "highlights": [
+            "out-of-office message"
+          ]
+        },
+        {
+          "phrase": "mark yourself as out of office",
+          "meaningVi": "đặt trạng thái là vắng mặt",
+          "example": "Mark yourself as out of office in the calendar so that nobody books a meeting with you.",
+          "exampleVi": "Hãy đặt trạng thái vắng mặt trên lịch để không ai đặt họp với bạn.",
+          "highlights": [
+            "out of office"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Auto-reply",
+          "en": "I am out of office from 20 to 27 December with no access to email. For urgent matters, please contact my colleague Tam.",
+          "vi": "Tôi vắng mặt từ ngày 20 đến 27 tháng 12 và không truy cập được email. Với việc khẩn, vui lòng liên hệ đồng nghiệp của tôi là Tâm.",
+          "highlights": [
+            "out of office"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "Hung is out of office today, so I will cover his tickets and review his pull request.",
+          "vi": "Hùng hôm nay vắng mặt nên tôi sẽ nhận các ticket của anh ấy và review pull request của anh ấy.",
+          "highlights": [
+            "out of office"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack status",
+          "en": "I put myself out of office on the calendar for the Tet holiday so that nobody expects a quick reply.",
+          "vi": "Tôi đặt mình ở trạng thái vắng mặt trên lịch trong kỳ nghỉ Tết để không ai chờ tôi trả lời nhanh.",
+          "highlights": [
+            "out of office"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Holidays",
+          "en": "When I go on holiday, I turn on my out-of-office reply and try not to check email at all.",
+          "vi": "Khi đi nghỉ, tôi bật thư trả lời tự động và cố gắng không kiểm tra email chút nào.",
+          "highlights": [
+            "out-of-office reply"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work-life balance",
+          "en": "Employees who are fully out of office during their leave return to work with more energy than those who keep answering messages.",
+          "vi": "Những nhân viên thực sự không làm việc trong kỳ nghỉ sẽ quay lại làm việc với nhiều năng lượng hơn những người vẫn trả lời tin nhắn.",
+          "highlights": [
+            "out of office"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Visiting a company",
+          "en": "The receptionist told me that the manager was out of office and would return on Monday.",
+          "vi": "Lễ tân cho tôi biết quản lý đang vắng và sẽ trở lại vào thứ Hai.",
+          "highlights": [
+            "out of office"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "in the office",
+          "meaningVi": "có mặt ở văn phòng",
+          "note": "Physically at the workplace; the usual state when someone is available for quick questions."
+        },
+        {
+          "word": "back at my desk",
+          "meaningVi": "đã quay lại làm việc",
+          "note": "Said when a short absence is over."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "office",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "văn phòng"
+    },
+    {
+      "word": "out-of-office",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "vắng mặt (tự động)"
+    },
+    {
+      "word": "OOO",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "viết tắt của out of office"
+    },
+    {
+      "word": "officer",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "nhân viên, sĩ quan"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be out of office + until/from + date",
+      "example": "I am out of office until Monday.",
+      "exampleVi": "Tôi vắng mặt đến thứ Hai."
+    },
+    {
+      "pattern": "an out-of-office + reply/message/notice",
+      "example": "She sent an out-of-office reply.",
+      "exampleVi": "Cô ấy đã gửi thư trả lời vắng mặt tự động."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I am out office today.",
+      "correct": "I am out of the office today. / I am out of office today.",
+      "explanationVi": "Thiếu giới từ \"of\". Cụm đúng là out of office (hoặc out of the office)."
+    },
+    {
+      "incorrect": "I'm outside the office until Monday.",
+      "correct": "I'm out of office until Monday.",
+      "explanationVi": "\"Outside the office\" chỉ vị trí ngoài tòa nhà; để nói vắng mặt trong công việc, dùng out of office."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "out of town / on leave",
+      "explanationVi": "Out of town chỉ bạn đang ở nơi khác (có thể vẫn làm việc), còn out of office nghĩa là bạn không đi làm. On leave là nghỉ phép chính thức theo HR.",
+      "example": "I'm out of town for a conference, so I will reply slowly. / I'm out of office for two weeks."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Used in everyday business English and email systems. The abbreviation OOO is informal and common in chat or calendar entries; in a formal notice write the full phrase.",
+  "ukUsNote": "Both say out of office; British English also says \"out of the office\" and \"on annual leave\", while Americans say \"on vacation\" or \"out on PTO\".",
+  "mnemonic": "Out of office = ra khỏi văn phòng: hình dung chiếc ghế trống và tấm biển \"Tôi sẽ quay lại thứ Hai\".",
+  "usageNotes": [
+    "Trong thư tự động, nên ghi ngày quay lại và người liên hệ thay thế cho việc khẩn.",
+    "OOO trên lịch giúp đồng nghiệp ở múi giờ khác biết bạn không sẵn sàng."
+  ],
+  "relatedWords": [
+    "on leave",
+    "annual leave",
+    "auto-reply",
+    "handover",
+    "unavailable",
+    "back in the office"
+  ],
+  "tags": [
+    "email",
+    "availability",
+    "calendar"
+  ]
+}

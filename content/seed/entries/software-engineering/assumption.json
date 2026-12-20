@@ -1,0 +1,271 @@
+{
+  "headword": "assumption",
+  "lemma": "assumption",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/əˈsʌmp.ʃən/",
+    "us": "/əˈsʌmp.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "about",
+          "of",
+          "that"
+        ],
+        "notesVi": "Danh từ đếm được: an assumption, make an assumption (about), based on the assumption that + mệnh đề, on the assumption that…, challenge / question an assumption. Động từ: assume (assume that…). Chú ý chính tả: assumption có p trước tion (as-sump-tion), khác với assume."
+      },
+      "meaningVi": "Giả định: điều được coi là đúng mà chưa được kiểm chứng, làm cơ sở cho một kế hoạch, thiết kế hoặc kết luận.",
+      "definitionEn": "Something that you accept as true without checking it, and then use as a basis for a plan or decision.",
+      "senseNoteVi": "Trong thiết kế phần mềm và quản lý dự án, assumption là những điều ngầm hiểu về người dùng, dữ liệu, tải, thời gian hoặc hệ thống khác. Nhiều lỗi nghiêm trọng đến từ một giả định không đúng. Nên ghi các giả định ra tài liệu và kiểm chứng sớm.",
+      "synonyms": [
+        {
+          "word": "presumption",
+          "meaningVi": "sự cho rằng",
+          "partOfSpeech": "NOUN",
+          "note": "Based on probability or common sense, and a bit more formal. It can also mean rude confidence, which assumption does not.",
+          "example": "The presumption is that every user has a stable connection."
+        },
+        {
+          "word": "premise",
+          "meaningVi": "tiền đề",
+          "partOfSpeech": "NOUN",
+          "note": "A basic statement on which an argument depends. Used in logic and formal writing more than in daily engineering talk.",
+          "example": "The whole design rests on a false premise."
+        },
+        {
+          "word": "hypothesis",
+          "meaningVi": "giả thuyết",
+          "partOfSpeech": "NOUN",
+          "note": "Something proposed to be tested. An assumption is accepted without testing, while a hypothesis is expected to be tested.",
+          "example": "Our hypothesis is that the slowdown comes from the cache."
+        },
+        {
+          "word": "supposition",
+          "meaningVi": "điều phỏng đoán",
+          "partOfSpeech": "NOUN",
+          "note": "A formal word for something believed without proof. It is rare in technical documents.",
+          "example": "This is just a supposition; we need more data."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "make an assumption",
+          "meaningVi": "đưa ra một giả định",
+          "example": "Don't make assumptions about the data; validate it at the API boundary.",
+          "exampleVi": "Đừng đưa ra giả định về dữ liệu; hãy kiểm tra hợp lệ ở ranh giới API.",
+          "highlights": [
+            "make assumptions"
+          ]
+        },
+        {
+          "phrase": "based on the assumption that",
+          "meaningVi": "dựa trên giả định rằng",
+          "example": "The estimate is based on the assumption that the vendor delivers the API by June.",
+          "exampleVi": "Ước lượng này dựa trên giả định rằng nhà cung cấp giao API vào tháng Sáu.",
+          "highlights": [
+            "based on the assumption that"
+          ]
+        },
+        {
+          "phrase": "challenge an assumption",
+          "meaningVi": "thách thức một giả định",
+          "example": "The user interviews challenged our assumption that people prefer a mobile app.",
+          "exampleVi": "Các cuộc phỏng vấn người dùng đã thách thức giả định rằng mọi người thích ứng dụng di động.",
+          "highlights": [
+            "challenged our assumption"
+          ]
+        },
+        {
+          "phrase": "a false assumption",
+          "meaningVi": "một giả định sai",
+          "example": "Treating every name as having two parts is a false assumption.",
+          "exampleVi": "Coi mọi cái tên đều có hai phần là một giả định sai.",
+          "highlights": [
+            "a false assumption"
+          ]
+        },
+        {
+          "phrase": "a reasonable assumption",
+          "meaningVi": "một giả định hợp lý",
+          "example": "It's a reasonable assumption that traffic will double during the sale.",
+          "exampleVi": "Giả định lưu lượng sẽ tăng gấp đôi trong đợt khuyến mãi là hợp lý.",
+          "highlights": [
+            "a reasonable assumption"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Let's list our assumptions: the database is never offline, users have one account, and each order has at least one item.",
+          "vi": "Hãy liệt kê các giả định của chúng ta: database không bao giờ ngoại tuyến, mỗi người dùng có một tài khoản và mỗi đơn hàng có ít nhất một sản phẩm.",
+          "highlights": [
+            "assumptions"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging session",
+          "en": "The bug came from an assumption in the parser: it assumed that every timestamp would include a time zone.",
+          "vi": "Lỗi đến từ một giả định trong bộ phân tích: nó giả định mọi timestamp đều có múi giờ.",
+          "highlights": [
+            "assumption"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement clarification",
+          "en": "I want to confirm my assumption before coding: refunds are always issued to the original payment method, right?",
+          "vi": "Tôi muốn xác nhận giả định của mình trước khi code: tiền hoàn luôn được trả về phương thức thanh toán ban đầu, đúng không?",
+          "highlights": [
+            "assumption"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Stereotypes",
+          "en": "People often make assumptions about others based on their appearance, but those assumptions are rarely fair.",
+          "vi": "Mọi người thường đưa ra giả định về người khác dựa trên vẻ ngoài nhưng những giả định đó hiếm khi công bằng.",
+          "highlights": [
+            "make assumptions",
+            "assumptions"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – critical thinking",
+          "en": "Universities should teach students to question the assumptions behind an argument, rather than simply memorise the conclusions.",
+          "vi": "Các trường đại học nên dạy sinh viên đặt câu hỏi về những giả định phía sau một lập luận thay vì chỉ ghi nhớ kết luận.",
+          "highlights": [
+            "assumptions"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel plan",
+          "en": "I booked the tickets on the assumption that the weather would be fine, but it rained all week.",
+          "vi": "Tôi đặt vé dựa trên giả định thời tiết sẽ đẹp, nhưng trời mưa cả tuần.",
+          "highlights": [
+            "assumption"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fact",
+          "meaningVi": "sự thật",
+          "note": "Something that is known to be true."
+        },
+        {
+          "word": "evidence",
+          "meaningVi": "bằng chứng",
+          "note": "Information that shows whether something is true or not."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "assume",
+      "partOfSpeech": "VERB",
+      "meaningVi": "cho rằng, giả định"
+    },
+    {
+      "word": "assumption",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "giả định"
+    },
+    {
+      "word": "assumed",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được giả định"
+    },
+    {
+      "word": "assuming",
+      "partOfSpeech": "CONJUNCTION",
+      "meaningVi": "giả sử rằng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "on the assumption that + clause",
+      "example": "We planned on the assumption that users have broadband.",
+      "exampleVi": "Chúng tôi lập kế hoạch dựa trên giả định rằng người dùng có băng thông rộng."
+    },
+    {
+      "pattern": "an assumption about + noun",
+      "example": "That's an assumption about user behaviour, not a fact.",
+      "exampleVi": "Đó là một giả định về hành vi người dùng, không phải sự thật."
+    },
+    {
+      "pattern": "question / test / validate an assumption",
+      "example": "Let's validate this assumption with a quick experiment.",
+      "exampleVi": "Hãy kiểm chứng giả định này bằng một thử nghiệm nhanh."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "My assumption is that he is late.",
+      "correct": "My assumption is that he is late. / I assume he is late.",
+      "explanationVi": "Câu đầu đúng; hãy chú ý đừng viết \"assumption\" thiếu p (assumtion) hoặc nhầm sang assume."
+    },
+    {
+      "incorrect": "We made an assume about the traffic.",
+      "correct": "We made an assumption about the traffic.",
+      "explanationVi": "Assume là động từ; danh từ là assumption."
+    },
+    {
+      "incorrect": "This assumption is a fact.",
+      "correct": "This assumption has not been verified yet.",
+      "explanationVi": "Assumption là điều chưa kiểm chứng; nếu đã chứng minh thì gọi là fact."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "presumption",
+      "explanationVi": "Presumption trang trọng, dựa trên khả năng cao; assumption phổ biến hơn và chấp nhận mà không có bằng chứng.",
+      "example": "Under the law there is a presumption of innocence."
+    },
+    {
+      "word": "assertion",
+      "explanationVi": "Assertion là lời khẳng định (thường mạnh), không nhất thiết là điều ngầm định; assumption là điều ngầm hiểu làm nền.",
+      "example": "The assertion that the system is secure needs evidence; the assumption that we have a firewall must be tested."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; used in everyday speech, engineering, business and academic writing. Particularly useful in IELTS Writing (\"challenge the assumption that…\").",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Assume (cho là) → assumption. Nhớ câu: \"Assumption is the mother of all mistakes\" - giả định không kiểm chứng là mẹ của nhiều lỗi.",
+  "usageNotes": [
+    "Ghi giả định vào tài liệu thiết kế (Assumptions & constraints).",
+    "Câu hỏi hay: \"What assumptions are we making?\"",
+    "Giả định ngầm là nguồn lỗi phổ biến: múi giờ, độ dài tên, thứ tự sự kiện."
+  ],
+  "relatedWords": [
+    "assume",
+    "premise",
+    "hypothesis",
+    "constraint",
+    "requirement",
+    "validate"
+  ],
+  "tags": [
+    "design",
+    "requirements",
+    "critical-thinking"
+  ]
+}

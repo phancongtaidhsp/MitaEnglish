@@ -1,0 +1,249 @@
+{
+  "headword": "modular",
+  "lemma": "modular",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈmɒd.jʊ.lə/",
+    "us": "/ˈmɑː.dʒə.lɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Tính từ, so sánh bằng more/most modular. Thường đứng trước danh từ (a modular design) hoặc sau be (The code is modular). Danh từ là module, modularity; động từ gần nghĩa là modularize.",
+        "comparative": "more modular",
+        "superlative": "most modular"
+      },
+      "meaningVi": "Có tính mô-đun: được chia thành các phần độc lập, mỗi phần có thể xây dựng, thay thế hoặc sử dụng riêng rồi ghép lại với nhau.",
+      "definitionEn": "Made of separate parts that can be built, changed or replaced on their own and then put together.",
+      "senseNoteVi": "Trong phần mềm, modular code chia thành các module có trách nhiệm rõ ràng, ít phụ thuộc lẫn nhau, dễ kiểm thử và thay thế. Cũng dùng cho đồ vật (modular furniture, modular home) và chương trình học chia thành các phần.",
+      "synonyms": [
+        {
+          "word": "component-based",
+          "meaningVi": "dựa trên thành phần",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes a system built from reusable components; modular is wider and also covers non-software things.",
+          "example": "The interface is component-based, so each widget is reused on many pages."
+        },
+        {
+          "word": "composable",
+          "meaningVi": "có thể kết hợp",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stresses that small parts can be combined in many ways; a modular system may have fixed pieces that only fit one way.",
+          "example": "Small composable functions are easy to test."
+        },
+        {
+          "word": "pluggable",
+          "meaningVi": "cắm vào được",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Means parts can be added or swapped without changing the rest; narrower than modular.",
+          "example": "The storage layer is pluggable, so we can use S3 or local disk."
+        },
+        {
+          "word": "self-contained",
+          "meaningVi": "khép kín, độc lập",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes one part that does not need others; modular describes the whole system made of such parts.",
+          "example": "Each package is self-contained and has its own tests."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "modular design",
+          "meaningVi": "thiết kế mô-đun",
+          "example": "A modular design lets two teams work on different parts at the same time.",
+          "exampleVi": "Thiết kế mô-đun cho phép hai nhóm làm các phần khác nhau cùng lúc.",
+          "highlights": [
+            "modular design"
+          ]
+        },
+        {
+          "phrase": "modular architecture",
+          "meaningVi": "kiến trúc mô-đun",
+          "example": "We chose a modular architecture instead of splitting into microservices.",
+          "exampleVi": "Chúng tôi chọn kiến trúc mô-đun thay vì tách thành microservice.",
+          "highlights": [
+            "modular architecture"
+          ]
+        },
+        {
+          "phrase": "modular code",
+          "meaningVi": "code mô-đun",
+          "example": "Modular code is much easier to test than one huge function.",
+          "exampleVi": "Code mô-đun dễ kiểm thử hơn nhiều so với một hàm khổng lồ.",
+          "highlights": [
+            "modular code"
+          ]
+        },
+        {
+          "phrase": "modular approach",
+          "meaningVi": "cách tiếp cận mô-đun",
+          "example": "A modular approach lets us ship the first feature without waiting for the rest.",
+          "exampleVi": "Cách tiếp cận mô-đun cho phép chúng tôi phát hành tính năng đầu tiên mà không đợi phần còn lại.",
+          "highlights": [
+            "modular approach"
+          ]
+        },
+        {
+          "phrase": "modular monolith",
+          "meaningVi": "monolith dạng mô-đun",
+          "example": "For a small team, a modular monolith is often simpler than microservices.",
+          "exampleVi": "Với một nhóm nhỏ, modular monolith thường đơn giản hơn microservice.",
+          "highlights": [
+            "modular monolith"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This function parses, validates and saves in one go. Let's split it up so the code is more modular and each step can be tested on its own.",
+          "vi": "Hàm này vừa parse, validate và lưu trong một lần. Hãy tách nó ra để code có tính mô-đun hơn và mỗi bước được test riêng.",
+          "highlights": [
+            "modular"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "Our monolith is modular enough that we could extract the notification module into its own service in a week.",
+          "vi": "Monolith của chúng ta đủ mô-đun để có thể tách module thông báo thành dịch vụ riêng trong một tuần.",
+          "highlights": [
+            "modular"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Technical planning",
+          "en": "We should keep the new reporting feature modular so another team can replace the charts library later.",
+          "vi": "Chúng ta nên giữ tính năng báo cáo mới ở dạng mô-đun để sau này nhóm khác có thể thay thư viện biểu đồ.",
+          "highlights": [
+            "modular"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Home",
+          "en": "We bought a modular sofa because we can rearrange the pieces whenever we move the furniture around.",
+          "vi": "Chúng tôi mua một bộ sofa mô-đun vì có thể sắp xếp lại các phần mỗi khi đổi chỗ đồ đạc.",
+          "highlights": [
+            "modular"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education",
+          "en": "Universities should offer modular courses so that working adults can study one unit at a time and gain a qualification gradually.",
+          "vi": "Các trường đại học nên cung cấp khóa học theo mô-đun để người đi làm có thể học từng phần và dần dần lấy được bằng cấp.",
+          "highlights": [
+            "modular"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Hobbies",
+          "en": "My son's modular toy set lets him build a car one day and a robot the next.",
+          "vi": "Bộ đồ chơi lắp ghép của con trai tôi cho bé ráp xe hơi hôm nay và rô-bốt hôm sau.",
+          "highlights": [
+            "modular"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "monolithic",
+          "meaningVi": "nguyên khối",
+          "note": "Built as one large block that is hard to split or change in parts."
+        },
+        {
+          "word": "tightly coupled",
+          "meaningVi": "gắn kết chặt",
+          "note": "Describes parts that depend heavily on each other, so a change in one breaks the other."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "module",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mô-đun"
+    },
+    {
+      "word": "modular",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có tính mô-đun"
+    },
+    {
+      "word": "modularity",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính mô-đun"
+    },
+    {
+      "word": "modularize",
+      "partOfSpeech": "VERB",
+      "meaningVi": "mô-đun hóa"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "keep/make + something + modular",
+      "example": "Try to keep each service modular.",
+      "exampleVi": "Hãy cố giữ mỗi dịch vụ có tính mô-đun."
+    },
+    {
+      "pattern": "a modular + design/system/approach",
+      "example": "They adopted a modular system for training new staff.",
+      "exampleVi": "Họ áp dụng hệ thống mô-đun để đào tạo nhân viên mới."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This code is not modulate.",
+      "correct": "This code is not modular.",
+      "explanationVi": "Tính từ là modular; modulate là động từ khác nghĩa (điều chỉnh, điều biến)."
+    },
+    {
+      "incorrect": "We use modular for the system.",
+      "correct": "We use a modular design for the system.",
+      "explanationVi": "Modular là tính từ, cần danh từ đi sau."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "modulate",
+      "explanationVi": "Modulate = điều chỉnh âm lượng/tần số; hoàn toàn khác modular dù cùng gốc 'mod-'.",
+      "example": "The singer modulates her voice to fit the song."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Common in engineering, architecture, furniture and education contexts.",
+  "ukUsNote": "Pronounced /ˈmɒd.jʊ.lə/ in the UK and /ˈmɑː.dʒə.lɚ/ in the US.",
+  "mnemonic": "Liên tưởng: modular ≈ 'mô-đun' trong tiếng Việt: các khối Lego ghép lại thành sản phẩm, đổi một khối mà không phải đập cả công trình.",
+  "usageNotes": [
+    "Modular không đồng nghĩa với microservices: một monolith vẫn có thể modular.",
+    "Hay đi với design, architecture, code, approach, system, components."
+  ],
+  "relatedWords": [
+    "module",
+    "coupling",
+    "cohesion",
+    "monolith"
+  ],
+  "tags": [
+    "design",
+    "architecture"
+  ]
+}

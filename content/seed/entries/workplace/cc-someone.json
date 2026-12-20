@@ -1,0 +1,247 @@
+{
+  "headword": "cc someone",
+  "lemma": "cc someone",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Email and messaging",
+  "subtopic": "Email etiquette",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌsiː ˈsiː ˈsʌm.wʌn/",
+    "us": "/ˌsi ˈsi ˈsʌm.wʌn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "ccs",
+          "pastSimple": "cc'd",
+          "pastParticiple": "cc'd",
+          "presentParticiple": "cc'ing",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "on"
+        ],
+        "notesVi": "\"CC\" vừa là danh từ (put someone on cc) vừa là động từ. Dạng quá khứ thường viết cc'd hoặc cc-ed, dạng -ing là cc'ing. Cấu trúc: cc + người + (on/in + email)."
+      },
+      "meaningVi": "Gửi bản sao email cho ai đó (đưa người đó vào mục CC) để họ nắm thông tin.",
+      "definitionEn": "To send a copy of an email to a person other than the main receiver so that they can see what was said.",
+      "senseNoteVi": "Người được cc là người nhận phụ: họ cần biết nội dung nhưng thường không phải trả lời. Khác với bcc, mọi người trong thư đều thấy người được cc.",
+      "synonyms": [
+        {
+          "word": "copy in",
+          "meaningVi": "gửi bản sao cho",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very common, especially in British English; it can also be said as \"copy someone in on an email\".",
+          "example": "Please copy me in on any messages to the client."
+        },
+        {
+          "word": "loop in",
+          "meaningVi": "đưa vào luồng thông tin",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Broader than cc: you can loop someone in by email, chat or a meeting, and it often suggests they will take part.",
+          "example": "I looped Hoa in so she can follow the discussion."
+        },
+        {
+          "word": "add to the thread",
+          "meaningVi": "thêm vào chuỗi email",
+          "partOfSpeech": "PHRASE",
+          "note": "Used when you include someone in a conversation that is already going on, rather than at the start.",
+          "example": "I added Peter to the thread because he owns the billing service."
+        },
+        {
+          "word": "keep in the loop",
+          "meaningVi": "giữ cho ai nắm thông tin",
+          "partOfSpeech": "IDIOM",
+          "note": "Refers to the result (the person stays informed) and does not mention the email field at all.",
+          "example": "We keep the product owner in the loop with a weekly summary."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "cc my manager",
+          "meaningVi": "cc cho quản lý của tôi",
+          "example": "I always cc my manager on emails that involve a change in the project scope.",
+          "exampleVi": "Tôi luôn cc quản lý của mình trong những email liên quan đến thay đổi phạm vi dự án.",
+          "highlights": [
+            "cc my manager"
+          ]
+        },
+        {
+          "phrase": "cc the whole team",
+          "meaningVi": "cc cho cả nhóm",
+          "example": "Do not cc the whole team on a private question.",
+          "exampleVi": "Đừng cc cả nhóm vào một câu hỏi riêng tư.",
+          "highlights": [
+            "cc the whole team"
+          ]
+        },
+        {
+          "phrase": "cc someone on an email",
+          "meaningVi": "cc ai đó vào một email",
+          "example": "Could you cc me on the email you send to the vendor?",
+          "exampleVi": "Bạn có thể cc tôi vào email bạn gửi cho nhà cung cấp không?",
+          "highlights": [
+            "cc me on the email"
+          ]
+        },
+        {
+          "phrase": "be cc'd on",
+          "meaningVi": "được cc vào",
+          "example": "I was cc'd on a long thread, but it did not concern my team.",
+          "exampleVi": "Tôi được cc vào một chuỗi email dài, nhưng nó không liên quan đến nhóm tôi.",
+          "highlights": [
+            "cc'd on"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a client",
+          "en": "I have cc'd our project manager, Linh, so she can confirm the new delivery date with you.",
+          "vi": "Tôi đã cc chị Linh, quản lý dự án của chúng tôi, để chị ấy xác nhận ngày giao hàng mới với bên anh/chị.",
+          "highlights": [
+            "cc'd"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Escalating a request",
+          "en": "Please cc your team lead when you reply, since this request needs his approval.",
+          "vi": "Vui lòng cc trưởng nhóm của bạn khi trả lời, vì yêu cầu này cần được anh ấy phê duyệt.",
+          "highlights": [
+            "cc"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Reply-all etiquette",
+          "en": "Next time, cc only the people who need to act on this, not the whole department.",
+          "vi": "Lần sau hãy chỉ cc những người cần xử lý việc này, đừng cc cả phòng.",
+          "highlights": [
+            "cc"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you sent an important message",
+          "en": "I wrote an email to my landlord about a broken pipe, and I cc'd my roommate so that she knew exactly what I had said.",
+          "vi": "Tôi viết email cho chủ nhà về một đường ống bị vỡ, và tôi cc cho bạn cùng phòng để cô ấy biết chính xác tôi đã nói gì.",
+          "highlights": [
+            "cc'd"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Communication in business",
+          "en": "Copying a supervisor on correspondence, or cc-ing in business jargon, can improve transparency but may also overload managers with irrelevant messages.",
+          "vi": "Việc gửi bản sao thư cho cấp trên, hay còn gọi là cc theo cách nói công sở, có thể tăng tính minh bạch nhưng cũng có thể làm các quản lý quá tải bởi những thư không liên quan.",
+          "highlights": [
+            "cc-ing"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "University",
+          "en": "I cc'd my professor when I sent my group's slides to the teaching assistant.",
+          "vi": "Tôi đã cc giáo sư khi gửi slide của nhóm cho trợ giảng.",
+          "highlights": [
+            "cc'd"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "bcc someone",
+          "meaningVi": "gửi bản sao ẩn",
+          "note": "The other recipients cannot see the bcc address; the opposite of cc, where everyone sees the list."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "cc",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gửi bản sao (email)"
+    },
+    {
+      "word": "cc",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mục CC, bản sao"
+    },
+    {
+      "word": "bcc",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gửi bản sao ẩn danh"
+    },
+    {
+      "word": "carbon copy",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bản sao (nghĩa gốc)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "cc + person + (on + email)",
+      "example": "Please cc Huy on this email.",
+      "exampleVi": "Vui lòng cc Huy vào email này."
+    },
+    {
+      "pattern": "be cc'd on + email",
+      "example": "I was cc'd on the invoice thread.",
+      "exampleVi": "Tôi được cc vào chuỗi email về hóa đơn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please cc to me.",
+      "correct": "Please cc me.",
+      "explanationVi": "CC là ngoại động từ: đi thẳng với tân ngữ, không dùng \"to\". Có thể nói \"send a copy to me\" hoặc \"cc me\"."
+    },
+    {
+      "incorrect": "I cc you the file.",
+      "correct": "I am sending you the file. / I have cc'd you on the email.",
+      "explanationVi": "CC dùng để thêm người vào email, không phải để gửi một tệp cho ai."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "bcc",
+      "explanationVi": "Bcc (blind carbon copy) là gửi bản sao mà người nhận chính và người được cc không thấy địa chỉ đó. Cc là công khai với mọi người trong thư.",
+      "example": "Use bcc when you email a long list of customers, so that nobody sees the other addresses."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard business English for email. Use it carefully: cc-ing a manager on a difficult exchange can feel like going over someone's head, so many people say \"I have cc'd X for visibility\" to explain why.",
+  "ukUsNote": "Same use in both varieties. The older British phrase \"copy someone in\" is a little more common in the UK, while Americans often say \"cc\" or \"loop in\".",
+  "mnemonic": "CC = Carbon Copy: ngày xưa người ta dùng giấy than để lấy bản sao thứ hai. Giờ \"giấy than\" là một dòng nhỏ dưới ô To.",
+  "usageNotes": [
+    "Đưa người chỉ cần biết thông tin vào cc, người cần hành động nên nằm ở To.",
+    "Tránh cc cấp trên chỉ để gây áp lực; cc vì lý do minh bạch và nói rõ lý do đó."
+  ],
+  "relatedWords": [
+    "bcc",
+    "reply all",
+    "loop in",
+    "copy in",
+    "forward",
+    "recipient"
+  ],
+  "tags": [
+    "email",
+    "etiquette"
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "headword": "threshold",
+  "lemma": "threshold",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Monitoring",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈθreʃ.həʊld/",
+    "us": "/ˈθreʃ.hoʊld/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "thresholds",
+        "prepositions": [
+          "of",
+          "for",
+          "above",
+          "below"
+        ],
+        "notesVi": "Danh từ đếm được: a threshold, two thresholds. Mẫu: a threshold of 80%, the threshold for + điều gì. Giới từ với vị trí: above / below / over / under the threshold."
+      },
+      "meaningVi": "Ngưỡng: mức hay giới hạn mà khi vượt qua (hoặc xuống dưới) thì có điều gì đó bắt đầu xảy ra, ví dụ một cảnh báo kích hoạt.",
+      "definitionEn": "A particular level or limit that, when it is reached or crossed, causes something to happen or to change.",
+      "senseNoteVi": "Trong giám sát hệ thống: alert threshold (ngưỡng cảnh báo) như CPU 90% hoặc tỉ lệ lỗi 5%. Cũng dùng trong đời sống: pain threshold (ngưỡng chịu đau), tax threshold (ngưỡng chịu thuế). Nghĩa đen \"ngưỡng cửa\" ít gặp hơn.",
+      "synonyms": [
+        {
+          "word": "limit",
+          "meaningVi": "giới hạn",
+          "partOfSpeech": "NOUN",
+          "note": "A fixed maximum you should not go beyond. A threshold is a trigger point: crossing it causes an action, and it can be a minimum as well as a maximum.",
+          "example": "The upload limit is 20 MB per file."
+        },
+        {
+          "word": "cut-off",
+          "meaningVi": "mức giới hạn, điểm chốt",
+          "partOfSpeech": "NOUN",
+          "note": "The point at which something stops or is no longer accepted. Often used for dates and scores; less common for monitoring.",
+          "example": "The cut-off for the scholarship is a score of 7.0."
+        },
+        {
+          "word": "ceiling",
+          "meaningVi": "mức trần",
+          "partOfSpeech": "NOUN",
+          "note": "Only the upper limit. A threshold can be a lower or upper level; ceiling cannot be a minimum.",
+          "example": "The government put a ceiling on rent increases."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "set a threshold",
+          "meaningVi": "đặt ngưỡng",
+          "example": "We need to set a threshold that is strict enough to catch problems but not so strict that it wakes people up every night.",
+          "exampleVi": "Chúng ta cần đặt một ngưỡng đủ chặt để bắt được sự cố nhưng không chặt đến mức đánh thức mọi người mỗi đêm.",
+          "highlights": [
+            "set a threshold"
+          ]
+        },
+        {
+          "phrase": "exceed the threshold",
+          "meaningVi": "vượt ngưỡng",
+          "example": "Once the error rate exceeds the threshold, the circuit breaker opens.",
+          "exampleVi": "Khi tỉ lệ lỗi vượt ngưỡng, circuit breaker sẽ mở.",
+          "highlights": [
+            "exceeds the threshold"
+          ]
+        },
+        {
+          "phrase": "alert threshold",
+          "meaningVi": "ngưỡng cảnh báo",
+          "example": "The alert threshold for disk usage is eighty-five percent.",
+          "exampleVi": "Ngưỡng cảnh báo cho dung lượng ổ đĩa là tám mươi lăm phần trăm.",
+          "highlights": [
+            "alert threshold"
+          ]
+        },
+        {
+          "phrase": "pain threshold",
+          "meaningVi": "ngưỡng chịu đau",
+          "example": "My pain threshold is low, so I hate injections.",
+          "exampleVi": "Ngưỡng chịu đau của tôi thấp nên tôi ghét tiêm.",
+          "highlights": [
+            "pain threshold"
+          ]
+        },
+        {
+          "phrase": "below the threshold",
+          "meaningVi": "dưới ngưỡng",
+          "example": "Response times stayed below the threshold throughout the load test.",
+          "exampleVi": "Thời gian phản hồi luôn dưới ngưỡng trong suốt bài kiểm thử tải.",
+          "highlights": [
+            "below the threshold"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Setting up alerts",
+          "en": "We set the alert threshold at five percent errors over five minutes, otherwise the on-call gets paged for every blip.",
+          "vi": "Chúng tôi đặt ngưỡng cảnh báo ở mức năm phần trăm lỗi trong năm phút, nếu không người trực sẽ bị gọi vì mọi biến động nhỏ.",
+          "highlights": [
+            "threshold"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "The retry threshold is hardcoded here; let's move it into the config so we can tune it without a deploy.",
+          "vi": "Ngưỡng retry đang bị hardcode ở đây; hãy chuyển nó vào config để chỉnh mà không cần deploy.",
+          "highlights": [
+            "threshold"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Capacity review",
+          "en": "Disk usage crossed the eighty percent threshold at 3 a.m., and the warning went to the wrong channel.",
+          "vi": "Dung lượng ổ đĩa vượt ngưỡng tám mươi phần trăm lúc 3 giờ sáng, và cảnh báo đã gửi nhầm kênh.",
+          "highlights": [
+            "threshold"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Health",
+          "en": "I have a very low pain threshold, so I really hate going to the dentist.",
+          "vi": "Ngưỡng chịu đau của tôi rất thấp nên tôi thực sự ghét đi nha sĩ.",
+          "highlights": [
+            "threshold"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education and admissions",
+          "en": "Universities that raise the grade threshold for admission may improve average results, but they risk excluding talented students from poorer backgrounds.",
+          "vi": "Các trường đại học nâng ngưỡng điểm đầu vào có thể cải thiện kết quả trung bình, nhưng có nguy cơ loại bỏ những sinh viên tài năng từ gia đình nghèo hơn.",
+          "highlights": [
+            "threshold"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone battery",
+          "en": "My phone starts nagging me when the battery drops below the twenty percent threshold.",
+          "vi": "Điện thoại bắt đầu nhắc tôi khi pin xuống dưới ngưỡng hai mươi phần trăm.",
+          "highlights": [
+            "threshold"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "threshold",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "ngưỡng"
+    },
+    {
+      "word": "thresholds",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "các ngưỡng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a threshold of + number",
+      "example": "We use a threshold of 300 ms for slow requests.",
+      "exampleVi": "Chúng tôi dùng ngưỡng 300 ms để xác định request chậm."
+    },
+    {
+      "pattern": "cross / reach / exceed + the threshold",
+      "example": "The queue length crossed the threshold twice last week.",
+      "exampleVi": "Độ dài hàng đợi đã vượt ngưỡng hai lần tuần trước."
+    },
+    {
+      "pattern": "threshold for + noun",
+      "example": "The threshold for paying the tax is quite high.",
+      "exampleVi": "Ngưỡng phải nộp thuế khá cao."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The CPU is over than the threshold.",
+      "correct": "The CPU is over the threshold. / The CPU is above the threshold.",
+      "explanationVi": "Không dùng \"over than\". Dùng over/above/exceeds + the threshold."
+    },
+    {
+      "incorrect": "The alert reaches when it passes the threshold.",
+      "correct": "The alert fires when it passes the threshold.",
+      "explanationVi": "Alert fires / triggers (kích hoạt), không dùng \"reaches\" cho cảnh báo."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "limit",
+      "explanationVi": "Limit là giới hạn tối đa không được vượt quá. Threshold là mức kích hoạt: vượt qua sẽ có hành động, có thể là mức tối thiểu hoặc tối đa.",
+      "example": "The limit is 100 requests per minute; the alert threshold is 80."
+    },
+    {
+      "word": "baseline",
+      "explanationVi": "Baseline là mức chuẩn đã đo để so sánh. Threshold là mức dùng để quyết định hành động, thường được tính từ baseline.",
+      "example": "We set the threshold at twice the baseline."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được trong mọi ngữ cảnh: kỹ thuật, y tế, tài chính, đời sống.",
+  "ukUsNote": "Cách viết giống nhau. Phát âm: Anh /ˈθreʃ.həʊld/, Mỹ /ˈθreʃ.hoʊld/ (thường đọc nhanh thành /ˈθreʃ.oʊld/).",
+  "mnemonic": "Thresh-old: ngưỡng cửa mà bạn phải bước qua (hold the door). Bước qua ngưỡng nghĩa là có chuyện xảy ra.",
+  "usageNotes": [
+    "Phát âm /ˈθreʃ.hoʊld/: có âm \"h\" nhẹ, không đọc \"thres-sờ-hôl\".",
+    "Cụm \"on the threshold of\" nghĩa là sắp bắt đầu điều gì mới (on the threshold of a breakthrough).",
+    "Nghĩa gốc: ngưỡng cửa ra vào (the threshold of a house)."
+  ],
+  "relatedWords": [
+    "limit",
+    "cut-off",
+    "alert",
+    "baseline",
+    "trigger",
+    "tolerance"
+  ],
+  "tags": [
+    "monitoring",
+    "alerts",
+    "metrics"
+  ]
+}

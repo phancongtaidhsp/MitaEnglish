@@ -1,0 +1,385 @@
+{
+  "headword": "ping",
+  "lemma": "ping",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Email and messaging",
+  "subtopic": "Contacting people",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/pɪŋ/",
+    "us": "/pɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "pings",
+          "pastSimple": "pinged",
+          "pastParticiple": "pinged",
+          "presentParticiple": "pinging",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "about",
+          "for",
+          "on"
+        ],
+        "notesVi": "Ngoại động từ (ping someone) và có thể nói ping someone about/for/on something. Thường dùng không trang trọng trong chat công sở."
+      },
+      "meaningVi": "Nhắn tin nhanh cho ai đó, nhắc hoặc nhờ ai đó phản hồi.",
+      "definitionEn": "To send someone a short message, usually in a chat app, to get their attention or a quick answer.",
+      "senseNoteVi": "Nghĩa thân mật, phổ biến ở công ty công nghệ: ping me nghĩa là nhắn cho tôi qua Slack/Teams. Thường nhẹ nhàng hơn email và không trang trọng.",
+      "synonyms": [
+        {
+          "word": "message",
+          "meaningVi": "nhắn tin",
+          "partOfSpeech": "VERB",
+          "note": "The neutral general word; ping adds the idea of a quick, informal nudge.",
+          "example": "Message me if the build fails again."
+        },
+        {
+          "word": "nudge",
+          "meaningVi": "nhắc nhẹ",
+          "partOfSpeech": "VERB",
+          "note": "Suggests a gentle reminder to someone who has not replied yet.",
+          "example": "I nudged the reviewer because the pull request had been waiting for two days."
+        },
+        {
+          "word": "get in touch with",
+          "meaningVi": "liên hệ",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "More formal and works for any channel, including phone calls and email.",
+          "example": "Please get in touch with the support team if the issue continues."
+        },
+        {
+          "word": "reach out to",
+          "meaningVi": "liên lạc với",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Sounds more polite and professional; it is often used for first contact or when asking for help.",
+          "example": "I reached out to the vendor about the licence."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "ping me",
+          "meaningVi": "nhắn tôi",
+          "example": "Ping me if you need a second pair of eyes on the migration.",
+          "exampleVi": "Nhắn tôi nếu bạn cần thêm một người xem giúp bản migration.",
+          "highlights": [
+            "Ping me"
+          ]
+        },
+        {
+          "phrase": "ping someone on Slack",
+          "meaningVi": "nhắn ai đó qua Slack",
+          "example": "I pinged her on Slack, but she was already offline.",
+          "exampleVi": "Tôi đã nhắn cô ấy qua Slack nhưng cô ấy đã offline.",
+          "highlights": [
+            "pinged her on Slack"
+          ]
+        },
+        {
+          "phrase": "ping someone for an update",
+          "meaningVi": "nhắn hỏi ai đó để cập nhật tình hình",
+          "example": "I will ping the designer for an update tomorrow morning.",
+          "exampleVi": "Sáng mai tôi sẽ nhắn hỏi nhà thiết kế về tình hình mới nhất.",
+          "highlights": [
+            "ping the designer for an update"
+          ]
+        },
+        {
+          "phrase": "ping me when",
+          "meaningVi": "nhắn tôi khi",
+          "example": "Ping me when the deployment is finished.",
+          "exampleVi": "Nhắn tôi khi việc triển khai hoàn tất.",
+          "highlights": [
+            "Ping me when"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack",
+          "en": "Could you ping Duc and ask him to approve my pull request? I do not have his attention today.",
+          "vi": "Bạn nhắn Đức giúp tôi để anh ấy duyệt pull request của tôi được không? Hôm nay tôi chưa gặp được anh ấy.",
+          "highlights": [
+            "ping"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Working with a distributed team",
+          "en": "I will ping you as soon as I have finished the review, so you can merge it before the US team wakes up.",
+          "vi": "Tôi sẽ nhắn bạn ngay khi review xong để bạn merge trước khi nhóm bên Mỹ thức dậy.",
+          "highlights": [
+            "ping"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Follow-up on a delay",
+          "en": "I pinged the customer's technical contact twice, and we are still waiting for the API keys.",
+          "vi": "Tôi đã nhắn đầu mối kỹ thuật của khách hai lần và chúng tôi vẫn đang chờ API key.",
+          "highlights": [
+            "pinged"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Communication",
+          "en": "These days my friends and I ping each other all the time, because a quick message is easier than a phone call.",
+          "vi": "Dạo này tôi và bạn bè nhắn nhau suốt, vì một tin nhắn nhanh dễ hơn một cuộc gọi.",
+          "highlights": [
+            "ping"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel plans",
+          "en": "Ping me when your flight lands, and I will wait for you at the exit.",
+          "vi": "Nhắn tôi khi máy bay của bạn hạ cánh, tôi sẽ đợi bạn ở cửa ra.",
+          "highlights": [
+            "Ping"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "ignore",
+          "meaningVi": "phớt lờ",
+          "note": "To give no attention to a message when someone tries to contact you."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "pings",
+          "pastSimple": "pinged",
+          "pastParticiple": "pinged",
+          "presentParticiple": "pinging",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "from",
+          "to"
+        ],
+        "notesVi": "Dùng như ngoại động từ (ping a server) hoặc nội động từ (the server doesn't ping). Danh từ: a ping (gói tin kiểm tra, độ trễ tính bằng ms)."
+      },
+      "meaningVi": "Gửi gói tin để kiểm tra xem một máy chủ, thiết bị hay địa chỉ có phản hồi và đo độ trễ mạng.",
+      "definitionEn": "To send a very small signal over a network to a computer or website to check whether it can be reached and how fast it answers.",
+      "senseNoteVi": "Nghĩa kỹ thuật liên quan đến lệnh ping trong mạng máy tính. Kết quả thường nói về thời gian phản hồi (ping time, latency) tính bằng mili giây.",
+      "synonyms": [
+        {
+          "word": "test the connection",
+          "meaningVi": "kiểm tra kết nối",
+          "partOfSpeech": "PHRASE",
+          "note": "A plain description of what a network check does; it does not suggest a specific tool.",
+          "example": "Please test the connection before you restart the service."
+        },
+        {
+          "word": "poll",
+          "meaningVi": "thăm dò định kỳ",
+          "partOfSpeech": "VERB",
+          "note": "Means asking a system repeatedly for its state; a ping is a single basic check, not necessarily repeated.",
+          "example": "The client polls the endpoint every five seconds."
+        },
+        {
+          "word": "check availability",
+          "meaningVi": "kiểm tra khả năng truy cập",
+          "partOfSpeech": "PHRASE",
+          "note": "A more general way to say you want to know whether a system is up.",
+          "example": "The script checks availability of each endpoint every minute."
+        },
+        {
+          "word": "probe",
+          "meaningVi": "dò kiểm tra",
+          "partOfSpeech": "VERB",
+          "note": "Suggests a deeper test of what a system will answer; formal in technical or security contexts.",
+          "example": "The scanner probes each port to see which services are open."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "ping a server",
+          "meaningVi": "ping máy chủ",
+          "example": "I tried to ping the server, but it timed out.",
+          "exampleVi": "Tôi thử ping máy chủ nhưng bị quá thời gian chờ.",
+          "highlights": [
+            "ping the server"
+          ]
+        },
+        {
+          "phrase": "a high ping",
+          "meaningVi": "độ trễ cao",
+          "example": "The game was unplayable because I had a high ping from the hotel Wi-Fi.",
+          "exampleVi": "Trò chơi không thể chơi được vì Wi-Fi khách sạn khiến độ trễ rất cao.",
+          "highlights": [
+            "high ping"
+          ]
+        },
+        {
+          "phrase": "ping time",
+          "meaningVi": "thời gian ping",
+          "example": "The average ping time between Da Nang and Singapore is around 40 milliseconds.",
+          "exampleVi": "Thời gian ping trung bình giữa Đà Nẵng và Singapore khoảng 40 mili giây.",
+          "highlights": [
+            "ping time"
+          ]
+        },
+        {
+          "phrase": "ping an address",
+          "meaningVi": "ping một địa chỉ",
+          "example": "You can ping an address from the terminal to see if the host responds.",
+          "exampleVi": "Bạn có thể ping một địa chỉ từ terminal để xem máy chủ có phản hồi hay không.",
+          "highlights": [
+            "ping an address"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging a network problem",
+          "en": "I can ping the database host from my laptop, so the problem must be in the application's connection pool.",
+          "vi": "Tôi ping được máy chủ cơ sở dữ liệu từ laptop của mình, nên vấn đề chắc nằm ở connection pool của ứng dụng.",
+          "highlights": [
+            "ping"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel",
+          "en": "Can someone ping the load balancer from inside the cluster? I want to rule out a DNS issue.",
+          "vi": "Có ai ping load balancer từ bên trong cluster được không? Tôi muốn loại trừ khả năng lỗi DNS.",
+          "highlights": [
+            "ping"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Review of a monitoring tool",
+          "en": "The health check pings each service every thirty seconds and raises an alert when two checks in a row fail.",
+          "vi": "Health check ping từng dịch vụ mỗi ba mươi giây và phát cảnh báo khi hai lần kiểm tra liên tiếp thất bại.",
+          "highlights": [
+            "pings"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and daily life",
+          "en": "Online services depend on fast, stable connections, and even a small increase in ping time can ruin the experience of a live video call.",
+          "vi": "Các dịch vụ trực tuyến phụ thuộc vào kết nối nhanh và ổn định, và chỉ cần thời gian ping tăng nhẹ cũng có thể làm hỏng trải nghiệm một cuộc gọi video trực tiếp.",
+          "highlights": [
+            "ping time"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Gaming",
+          "en": "My friend kept lagging in the match, and I pinged his IP address to see if the connection was the cause.",
+          "vi": "Bạn tôi cứ bị giật trong trận đấu, và tôi đã ping địa chỉ IP của cậu ấy để xem có phải do kết nối không.",
+          "highlights": [
+            "pinged"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "be unreachable",
+          "meaningVi": "không truy cập được",
+          "note": "Describes a host that does not answer a ping or any other request."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "ping",
+      "partOfSpeech": "VERB",
+      "meaningVi": "nhắn tin / gửi gói tin kiểm tra"
+    },
+    {
+      "word": "ping",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tin nhắn nhanh; độ trễ mạng"
+    },
+    {
+      "word": "pinging",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "hành động ping"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "ping + person + on/about/for + noun",
+      "example": "I'll ping you on Slack about the release notes.",
+      "exampleVi": "Tôi sẽ nhắn bạn trên Slack về ghi chú phát hành."
+    },
+    {
+      "pattern": "ping + server/host/IP",
+      "example": "Try pinging the host first.",
+      "exampleVi": "Hãy thử ping máy chủ trước."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I ping to you.",
+      "correct": "I'll ping you.",
+      "explanationVi": "Ping là ngoại động từ nên không dùng \"to\" sau nó."
+    },
+    {
+      "incorrect": "Please ping to the server.",
+      "correct": "Please ping the server.",
+      "explanationVi": "Khi nói về mạng, ping trực tiếp đi với đối tượng, không cần \"to\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "buzz / poke",
+      "explanationVi": "Buzz hoặc poke cũng có nghĩa gần như \"nhắn nhanh\" nhưng ít phổ biến hơn trong công sở hiện đại; ping còn có nghĩa kỹ thuật về mạng mà hai từ kia không có.",
+      "example": "Ping me on Slack. / I will buzz you when it is ready."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Very common in tech companies for chat messages and in networking for the ping command. For clients, emails or formal contexts, use \"contact\", \"reach out\" or \"message\" instead.",
+  "ukUsNote": "Same in both varieties. In British English \"give someone a ring\" or \"drop someone a line\" are other informal ways to contact someone.",
+  "mnemonic": "Ping là âm thanh \"ting!\" của tin nhắn đến: bạn gửi một tiếng ting và chờ tiếng ting đáp lại.",
+  "usageNotes": [
+    "Trong đội quốc tế, ping nhẹ nhàng hơn là gọi điện đột ngột vì người nhận tự quyết định khi nào trả lời.",
+    "Tránh ping người khác ngoài giờ làm việc của họ nếu việc đó không khẩn cấp."
+  ],
+  "relatedWords": [
+    "message",
+    "nudge",
+    "reach out",
+    "latency",
+    "ICMP",
+    "heads-up"
+  ],
+  "tags": [
+    "chat",
+    "slack",
+    "networking"
+  ]
+}

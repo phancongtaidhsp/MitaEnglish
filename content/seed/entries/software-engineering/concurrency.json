@@ -1,0 +1,252 @@
+{
+  "headword": "concurrency",
+  "lemma": "concurrency",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Concurrency",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/kənˈkʌr.ən.si/",
+    "us": "/kənˈkɝ.ən.si/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "between"
+        ],
+        "notesVi": "Danh từ không đếm được: handle concurrency, a high level of concurrency. Mẫu: concurrency control, concurrency issues. Tính từ: concurrent; trạng từ: concurrently. Động từ tương ứng hay dùng: run concurrently."
+      },
+      "meaningVi": "Khả năng của hệ thống xử lý nhiều việc trong cùng khoảng thời gian, các việc này có thể xen kẽ hoặc chạy chồng lên nhau.",
+      "definitionEn": "The ability of a system to deal with several tasks during the same period of time, with the tasks overlapping or taking turns.",
+      "senseNoteVi": "Concurrency là cách chương trình hoặc dịch vụ cấu trúc để nhiều việc cùng tiến triển (nhiều request, nhiều luồng). Đây là nguồn gốc của các lỗi như race condition và deadlock, nên thường gặp trong review: \"Have we thought about concurrency here?\". Cần phân biệt với parallelism (chạy thật sự cùng lúc trên nhiều lõi).",
+      "synonyms": [
+        {
+          "word": "parallelism",
+          "meaningVi": "tính song song",
+          "partOfSpeech": "NOUN",
+          "note": "Hẹp hơn: nhiều việc thật sự chạy cùng lúc trên nhiều lõi; concurrency có thể chỉ là xen kẽ trên một lõi.",
+          "example": "Parallelism needs several CPU cores, while concurrency does not."
+        },
+        {
+          "word": "multithreading",
+          "meaningVi": "đa luồng",
+          "partOfSpeech": "NOUN",
+          "note": "Là một kỹ thuật để đạt concurrency bằng nhiều thread; concurrency còn có các cách khác như async hay event loop.",
+          "example": "Multithreading made the image processor faster."
+        },
+        {
+          "word": "simultaneity",
+          "meaningVi": "sự đồng thời",
+          "partOfSpeech": "NOUN",
+          "note": "Từ chung, trang trọng; không mang nghĩa kỹ thuật về cách hệ thống được thiết kế.",
+          "example": "The simultaneity of the two events confused the investigators."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "handle concurrency",
+          "meaningVi": "xử lý đồng thời",
+          "example": "The service has to handle concurrency correctly during flash sales.",
+          "exampleVi": "Service phải xử lý đồng thời chính xác trong các đợt flash sale.",
+          "highlights": [
+            "handle concurrency"
+          ]
+        },
+        {
+          "phrase": "concurrency control",
+          "meaningVi": "kiểm soát đồng thời",
+          "example": "Databases use concurrency control to keep transactions from interfering.",
+          "exampleVi": "Cơ sở dữ liệu dùng kiểm soát đồng thời để các transaction không can thiệp nhau.",
+          "highlights": [
+            "concurrency control"
+          ]
+        },
+        {
+          "phrase": "concurrency issues",
+          "meaningVi": "các vấn đề về đồng thời",
+          "example": "We saw concurrency issues as soon as traffic doubled.",
+          "exampleVi": "Chúng tôi thấy các vấn đề về đồng thời ngay khi lưu lượng tăng gấp đôi.",
+          "highlights": [
+            "concurrency issues"
+          ]
+        },
+        {
+          "phrase": "a high level of concurrency",
+          "meaningVi": "mức đồng thời cao",
+          "example": "The API must support a high level of concurrency.",
+          "exampleVi": "API phải hỗ trợ mức đồng thời cao.",
+          "highlights": [
+            "high level of concurrency"
+          ]
+        },
+        {
+          "phrase": "concurrency model",
+          "meaningVi": "mô hình đồng thời",
+          "example": "Go's concurrency model is based on goroutines and channels.",
+          "exampleVi": "Mô hình đồng thời của Go dựa trên goroutine và channel.",
+          "highlights": [
+            "concurrency model"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Before we add the cache, let's talk about concurrency: what happens when two workers update the same key?",
+          "vi": "Trước khi thêm cache, hãy bàn về đồng thời: chuyện gì xảy ra khi hai worker cập nhật cùng một key?",
+          "highlights": [
+            "concurrency"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Load testing",
+          "en": "Our load test showed the database pool falls over at about 200 concurrency, so we need to tune it.",
+          "vi": "Bài load test cho thấy connection pool của database sập ở khoảng 200 request đồng thời nên chúng ta cần tinh chỉnh.",
+          "highlights": [
+            "concurrency"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I'm not convinced this counter is safe; we have no concurrency control around the increment.",
+          "vi": "Mình chưa tin bộ đếm này an toàn; chúng ta không có kiểm soát đồng thời quanh phép tăng.",
+          "highlights": [
+            "concurrency"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "In my job I deal with concurrency a lot, because thousands of users can use our app at exactly the same moment.",
+          "vi": "Trong công việc, tôi xử lý khá nhiều chuyện đồng thời, vì hàng nghìn người dùng có thể dùng ứng dụng đúng cùng một lúc.",
+          "highlights": [
+            "concurrency"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – modern computing",
+          "en": "As online services grow, engineers must pay more attention to concurrency, since errors that appear only under heavy use can affect millions of people.",
+          "vi": "Khi các dịch vụ trực tuyến phát triển, kỹ sư phải chú ý hơn đến tính đồng thời, vì lỗi chỉ xuất hiện khi tải nặng có thể ảnh hưởng đến hàng triệu người.",
+          "highlights": [
+            "concurrency"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Cooking",
+          "en": "Cooking dinner needs a bit of concurrency: the rice cooks while you chop vegetables.",
+          "vi": "Nấu bữa tối cần chút đồng thời: cơm chín trong lúc bạn thái rau.",
+          "highlights": [
+            "concurrency"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "sequential execution",
+          "meaningVi": "thực thi tuần tự",
+          "note": "Các việc chạy lần lượt, việc sau chờ việc trước."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "concurrent",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đồng thời"
+    },
+    {
+      "word": "concurrently",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách đồng thời"
+    },
+    {
+      "word": "concurrency control",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "kiểm soát đồng thời"
+    },
+    {
+      "word": "concur",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đồng ý (nghĩa khác)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "concurrency + noun",
+      "example": "Concurrency bugs are hard to reproduce.",
+      "exampleVi": "Lỗi đồng thời rất khó tái hiện."
+    },
+    {
+      "pattern": "run X concurrently",
+      "example": "The jobs run concurrently.",
+      "exampleVi": "Các job chạy đồng thời."
+    },
+    {
+      "pattern": "concurrency of N",
+      "example": "We support a concurrency of 500 users.",
+      "exampleVi": "Chúng tôi hỗ trợ 500 người dùng đồng thời."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "A concurrency is a problem.",
+      "correct": "Concurrency is a problem.",
+      "explanationVi": "Concurrency không đếm được nên không dùng a."
+    },
+    {
+      "incorrect": "The two tasks are concurrency.",
+      "correct": "The two tasks are concurrent.",
+      "explanationVi": "Tính từ cần concurrent, không dùng danh từ."
+    },
+    {
+      "incorrect": "Concurrency means the same as parallelism.",
+      "correct": "Concurrency and parallelism are related but different.",
+      "explanationVi": "Concurrency là cách tổ chức xử lý nhiều việc; parallelism là thực sự chạy cùng lúc."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "parallelism",
+      "explanationVi": "Concurrency là cấu trúc để nhiều việc cùng tiến triển (có thể xen kẽ trên một lõi); parallelism là nhiều việc thật sự chạy cùng lúc trên nhiều lõi.",
+      "example": "A single-core machine can have concurrency but not parallelism."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật phổ biến trong phần mềm và cơ sở dữ liệu; ít dùng ngoài lĩnh vực này, trừ nghĩa chung là sự xảy ra đồng thời.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; chỉ khác âm /r/ ở cuối âm tiết thứ hai.",
+  "mnemonic": "Con- = cùng; current = dòng chảy. Concurrency = nhiều dòng chảy cùng lúc.",
+  "usageNotes": [
+    "Hay đi cùng race condition, lock, thread, deadlock.",
+    "Trong phỏng vấn thường hỏi \"How do you handle concurrency?\".",
+    "Có thể nói về concurrency của người dùng (users) hoặc của request."
+  ],
+  "relatedWords": [
+    "parallelism",
+    "thread",
+    "lock",
+    "race condition",
+    "deadlock",
+    "synchronization"
+  ],
+  "tags": [
+    "concurrency",
+    "programming",
+    "performance"
+  ]
+}

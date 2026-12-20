@@ -1,0 +1,251 @@
+{
+  "headword": "slip",
+  "lemma": "slip",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Scope and deadlines",
+  "subtopic": "Delays",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/slɪp/",
+    "us": "/slɪp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "slips",
+          "pastSimple": "slipped",
+          "pastParticiple": "slipped",
+          "presentParticiple": "slipping",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to",
+          "by",
+          "into"
+        ],
+        "notesVi": "Nội động từ khi nói về lịch, ngày giao, hạn chót: The release slipped to May. Gấp đôi phụ âm p: slipped, slipping. Chủ ngữ thường là date, deadline, schedule, release, launch."
+      },
+      "meaningVi": "Bị trễ, bị trượt (tiến độ, ngày giao): một mốc thời gian bị lùi muộn hơn kế hoạch, thường là ngoài ý muốn.",
+      "definitionEn": "To happen later than planned, usually because of problems, when talking about a date, deadline or schedule.",
+      "senseNoteVi": "Dùng trong báo cáo tiến độ để nói ngày giao bị lùi. Nghe nhẹ nhàng và \"tự nhiên\" hơn fail; hàm ý không ai cố ý làm trễ. Thường nói slip to + mốc mới hoặc slip by + khoảng thời gian.",
+      "synonyms": [
+        {
+          "word": "be delayed",
+          "meaningVi": "bị trì hoãn",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and formal; it names the result (late) without suggesting a gradual drift as slip does.",
+          "example": "The release was delayed because the vendor library had a critical bug."
+        },
+        {
+          "word": "fall behind",
+          "meaningVi": "tụt lại phía sau",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "The subject is usually the team or the project, not the date: we fell behind, not the date fell behind.",
+          "example": "We fell behind in the second sprint when two engineers got sick."
+        },
+        {
+          "word": "run late",
+          "meaningVi": "bị trễ",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal; it can describe people and meetings as well as projects.",
+          "example": "The migration is running late, so the cutover will happen next Tuesday."
+        },
+        {
+          "word": "be pushed back",
+          "meaningVi": "bị dời lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Often used when a person decides to move the date; slip suggests it moved without a clear decision.",
+          "example": "The demo has been pushed back to Thursday at the client's request."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "the deadline slips",
+          "meaningVi": "hạn chót bị trượt",
+          "example": "If the deadline slips again, we will have to report it to the steering committee.",
+          "exampleVi": "Nếu hạn chót lại bị trượt, chúng ta sẽ phải báo cáo lên ban chỉ đạo.",
+          "highlights": [
+            "deadline slips"
+          ]
+        },
+        {
+          "phrase": "slip by a week",
+          "meaningVi": "trễ một tuần",
+          "example": "The launch slipped by a week after we found a bug in the payment flow.",
+          "exampleVi": "Đợt ra mắt trễ một tuần sau khi chúng tôi phát hiện lỗi trong luồng thanh toán.",
+          "highlights": [
+            "slipped by a week"
+          ]
+        },
+        {
+          "phrase": "slip to next month",
+          "meaningVi": "bị lùi sang tháng sau",
+          "example": "The migration may slip to next month if the vendor doesn't reply.",
+          "exampleVi": "Việc di chuyển hệ thống có thể bị lùi sang tháng sau nếu nhà cung cấp không phản hồi.",
+          "highlights": [
+            "slip to next month"
+          ]
+        },
+        {
+          "phrase": "let the schedule slip",
+          "meaningVi": "để tiến độ bị trượt",
+          "example": "We can't let the schedule slip any further because the client has a trade show on the 20th.",
+          "exampleVi": "Chúng ta không thể để tiến độ trượt thêm nữa vì khách hàng có hội chợ vào ngày 20.",
+          "highlights": [
+            "let the schedule slip"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily stand-up",
+          "en": "The API integration is slipping because the partner still hasn't sent us the credentials, so we may miss Friday.",
+          "vi": "Việc tích hợp API đang bị trễ vì đối tác vẫn chưa gửi thông tin xác thực, nên có thể chúng ta sẽ lỡ hạn thứ Sáu.",
+          "highlights": [
+            "slipping"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Status report to a manager",
+          "en": "I wanted to flag early that the beta date might slip by a few days; I'll confirm after tomorrow's load test.",
+          "vi": "Tôi muốn báo sớm rằng ngày ra bản beta có thể trễ vài ngày; tôi sẽ xác nhận sau bài kiểm thử tải ngày mai.",
+          "highlights": [
+            "slip"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "Looking back, the schedule slipped mostly because we underestimated the data migration, not because of the new feature.",
+          "vi": "Nhìn lại, tiến độ bị trượt chủ yếu vì chúng ta đánh giá thấp việc di chuyển dữ liệu chứ không phải vì tính năng mới.",
+          "highlights": [
+            "slipped"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a project you worked on",
+          "en": "At one point the schedule started to slip, so we had to cut a couple of minor features to finish on time.",
+          "vi": "Có lúc tiến độ bắt đầu bị trượt, nên chúng tôi phải cắt vài tính năng nhỏ để hoàn thành đúng hạn.",
+          "highlights": [
+            "slip"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Public infrastructure",
+          "en": "Large construction projects often slip behind schedule when governments underestimate costs or change plans halfway through.",
+          "vi": "Các dự án xây dựng lớn thường bị chậm tiến độ khi chính phủ đánh giá thấp chi phí hoặc thay đổi kế hoạch giữa chừng.",
+          "highlights": [
+            "slip"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home renovation",
+          "en": "The kitchen was supposed to be ready in March, but the date keeps slipping.",
+          "vi": "Bếp lẽ ra xong từ tháng Ba, nhưng ngày hoàn thành cứ bị lùi mãi.",
+          "highlights": [
+            "slipping"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "be ahead of schedule",
+          "meaningVi": "vượt tiến độ",
+          "note": "To be earlier than planned."
+        },
+        {
+          "word": "stay on track",
+          "meaningVi": "đi đúng tiến độ",
+          "note": "To keep following the plan."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "slip",
+      "partOfSpeech": "VERB",
+      "meaningVi": "bị trượt, trễ"
+    },
+    {
+      "word": "slip",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự trượt; sơ suất nhỏ"
+    },
+    {
+      "word": "slippage",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự trễ tiến độ"
+    },
+    {
+      "word": "slippery",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "trơn"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "The + date/deadline/release + slips (to + new date)",
+      "example": "The release slipped to the following sprint.",
+      "exampleVi": "Bản phát hành bị lùi sang sprint sau."
+    },
+    {
+      "pattern": "There is a risk of slippage",
+      "example": "There is a risk of slippage on the data migration.",
+      "exampleVi": "Có nguy cơ trễ tiến độ ở phần di chuyển dữ liệu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We slipped the deadline.",
+      "correct": "The deadline slipped. / We missed the deadline.",
+      "explanationVi": "Trong nghĩa này slip thường là nội động từ: ngày bị trượt. Nếu muốn nói người làm trễ, dùng miss the deadline."
+    },
+    {
+      "incorrect": "The release slipped for one week.",
+      "correct": "The release slipped by one week.",
+      "explanationVi": "Dùng by để chỉ mức độ trễ, không dùng for."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "slip vs slide",
+      "explanationVi": "Slide là trượt êm theo một bề mặt; slip nhấn vào mất thăng bằng hoặc lùi dần ngoài ý muốn, nên dùng với lịch trình.",
+      "example": "The date slid a bit, but it didn't slip into next quarter."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Rất phổ biến trong quản lý dự án và báo cáo tiến độ. Hơi nhẹ nhàng, tránh đổ lỗi cho ai.",
+  "ukUsNote": "Không có khác biệt đáng kể giữa Anh và Mỹ.",
+  "mnemonic": "Hình dung ngày giao hàng đứng trên vỏ chuối: nó \"slip\" (trượt) khỏi ngày bạn đã định.",
+  "usageNotes": [
+    "Khi báo trễ, nên nói luôn mức trễ và lý do: \"It may slip by two days because ...\".",
+    "Danh từ slippage hay dùng trong báo cáo chính thức; trong hội thoại thường dùng động từ slip."
+  ],
+  "relatedWords": [
+    "delay",
+    "behind schedule",
+    "on track",
+    "milestone"
+  ],
+  "tags": [
+    "deadline",
+    "reporting"
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "headword": "deadlock",
+  "lemma": "deadlock",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Concurrency",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈded.lɒk/",
+    "us": "/ˈdɛd.lɑːk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "between",
+          "in"
+        ],
+        "notesVi": "Danh từ đếm được: a deadlock, deadlocks. Cũng là động từ: the threads deadlocked, a deadlocked process. Mẫu: a deadlock between A and B, break the deadlock. Nghĩa bóng: bế tắc trong đàm phán hoặc họp.",
+        "plural": "deadlocks"
+      },
+      "meaningVi": "Tình huống hai hay nhiều bên không thể tiếp tục vì mỗi bên đều đang chờ bên kia làm việc trước, nên không ai tiến lên được.",
+      "definitionEn": "A situation in which two or more processes or people cannot continue because each one is waiting for another to act first.",
+      "senseNoteVi": "Trong phần mềm, deadlock xảy ra khi hai transaction hay thread mỗi bên giữ một lock và chờ lock của bên kia: chương trình đứng im, không báo lỗi rõ ràng. Cách nhận biết: request treo mãi, database báo deadlock detected. Nghĩa bóng được dùng trong đàm phán, họp và chính trị. Khác race condition: ở đó chương trình vẫn chạy nhưng kết quả sai.",
+      "synonyms": [
+        {
+          "word": "stalemate",
+          "meaningVi": "thế bí",
+          "partOfSpeech": "NOUN",
+          "note": "Rộng hơn và trang trọng; nghĩa gốc từ cờ vua. Dùng cho tranh luận, chiến tranh, đàm phán, không dùng cho lock.",
+          "example": "The talks ended in stalemate after three days."
+        },
+        {
+          "word": "impasse",
+          "meaningVi": "ngõ cụt",
+          "partOfSpeech": "NOUN",
+          "note": "Trang trọng; chỉ tình thế không thể tiến lên vì bất đồng, thường dùng trong đàm phán. Không mang nghĩa kỹ thuật về lock.",
+          "example": "The two departments reached an impasse over the budget."
+        },
+        {
+          "word": "standoff",
+          "meaningVi": "tình trạng giằng co",
+          "partOfSpeech": "NOUN",
+          "note": "Giằng co căng thẳng giữa hai bên đều không chịu lùi; mang sắc thái đối đầu hơn.",
+          "example": "There was a standoff between the two teams about who owns the service."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "cause a deadlock",
+          "meaningVi": "gây ra deadlock",
+          "example": "Taking the locks in different orders can cause a deadlock.",
+          "exampleVi": "Lấy các lock theo thứ tự khác nhau có thể gây ra deadlock.",
+          "highlights": [
+            "cause a deadlock"
+          ]
+        },
+        {
+          "phrase": "run into a deadlock",
+          "meaningVi": "gặp phải deadlock",
+          "example": "We ran into a deadlock when two migrations updated the same tables.",
+          "exampleVi": "Chúng tôi gặp deadlock khi hai migration cùng cập nhật những bảng giống nhau.",
+          "highlights": [
+            "ran into a deadlock"
+          ]
+        },
+        {
+          "phrase": "break the deadlock",
+          "meaningVi": "phá thế bế tắc",
+          "example": "The architect broke the deadlock by suggesting a pilot project.",
+          "exampleVi": "Kiến trúc sư phá thế bế tắc bằng cách đề xuất một dự án thí điểm.",
+          "highlights": [
+            "broke the deadlock"
+          ]
+        },
+        {
+          "phrase": "a deadlock between",
+          "meaningVi": "deadlock giữa",
+          "example": "There is a deadlock between the two background jobs.",
+          "exampleVi": "Có một deadlock giữa hai job nền.",
+          "highlights": [
+            "deadlock between"
+          ]
+        },
+        {
+          "phrase": "avoid deadlocks",
+          "meaningVi": "tránh deadlock",
+          "example": "Always acquire locks in the same order to avoid deadlocks.",
+          "exampleVi": "Luôn lấy lock theo cùng một thứ tự để tránh deadlock.",
+          "highlights": [
+            "avoid deadlocks"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "The service froze because two transactions were waiting on each other's rows: a classic deadlock.",
+          "vi": "Service bị đứng vì hai transaction chờ các dòng của nhau: một deadlock kinh điển.",
+          "highlights": [
+            "deadlock"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging session",
+          "en": "The thread dump shows both workers blocked, so I think we have a deadlock rather than a slow query.",
+          "vi": "Thread dump cho thấy cả hai worker đều bị chặn, nên mình nghĩ đây là deadlock chứ không phải truy vấn chậm.",
+          "highlights": [
+            "deadlock"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Product and engineering are in a deadlock about the deadline, so let's ask the manager to decide.",
+          "vi": "Product và engineering đang bế tắc về hạn chót, nên hãy nhờ quản lý quyết định.",
+          "highlights": [
+            "deadlock"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Disagreements",
+          "en": "When two people refuse to change their minds, the conversation ends in a deadlock unless someone offers a compromise.",
+          "vi": "Khi hai người đều không chịu đổi ý, cuộc trò chuyện rơi vào bế tắc trừ khi ai đó đưa ra một thỏa hiệp.",
+          "highlights": [
+            "deadlock"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Politics – negotiation",
+          "en": "A prolonged deadlock between governments can be broken by neutral mediators who help both sides save face.",
+          "vi": "Một thế bế tắc kéo dài giữa các chính phủ có thể được phá bởi các bên hòa giải trung lập giúp cả hai bên giữ thể diện.",
+          "highlights": [
+            "deadlock"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Traffic",
+          "en": "Four cars arrived at the junction at once, and each waited for another to move, so there was a deadlock.",
+          "vi": "Bốn chiếc xe đến ngã tư cùng lúc và mỗi xe chờ xe khác đi trước, thế là bị tắc cứng.",
+          "highlights": [
+            "deadlock"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "progress",
+          "meaningVi": "sự tiến triển",
+          "note": "Công việc tiếp tục tiến lên."
+        },
+        {
+          "word": "breakthrough",
+          "meaningVi": "bước đột phá",
+          "note": "Điều gì đó giải quyết được bế tắc."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "deadlocked",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị bế tắc"
+    },
+    {
+      "word": "deadlock",
+      "partOfSpeech": "VERB",
+      "meaningVi": "rơi vào deadlock"
+    },
+    {
+      "word": "livelock",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tình trạng chạy nhưng không tiến"
+    },
+    {
+      "word": "lock",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khóa"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a deadlock between A and B",
+      "example": "There is a deadlock between the two services.",
+      "exampleVi": "Có một deadlock giữa hai service."
+    },
+    {
+      "pattern": "break / resolve the deadlock",
+      "example": "The timeout resolved the deadlock.",
+      "exampleVi": "Timeout đã giải quyết deadlock."
+    },
+    {
+      "pattern": "be deadlocked over sth",
+      "example": "The committee is deadlocked over the plan.",
+      "exampleVi": "Ủy ban đang bế tắc về kế hoạch."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The program is in dead lock.",
+      "correct": "The program is in deadlock.",
+      "explanationVi": "Viết liền thành một từ deadlock."
+    },
+    {
+      "incorrect": "A deadlock makes wrong results.",
+      "correct": "A deadlock freezes the program; it doesn't produce wrong results.",
+      "explanationVi": "Deadlock làm chương trình đứng; kết quả sai là đặc điểm của race condition."
+    },
+    {
+      "incorrect": "We deadlocked the database.",
+      "correct": "The database deadlocked. / Two queries deadlocked.",
+      "explanationVi": "Nghĩa gốc là nội động từ: chính các luồng bị deadlock, không phải bạn \"deadlock\" nó."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "race condition",
+      "explanationVi": "Deadlock: các bên chờ nhau nên dừng hẳn. Race condition: các bên chạy nhưng kết quả sai vì thứ tự không kiểm soát.",
+      "example": "A deadlock stops the program, but a race condition lets it run with the wrong result."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng cả trong kỹ thuật (lock, thread) và đời thường/chính trị (negotiations). Nghĩa bóng hơi trang trọng trong báo chí.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; chỉ khác nguyên âm /ɒ/ và /ɑː/ ở âm tiết thứ hai.",
+  "mnemonic": "Dead = chết; lock = khóa. Deadlock = khóa chết, không ai mở được.",
+  "usageNotes": [
+    "Bốn điều kiện kinh điển của deadlock: giữ-và-chờ, loại trừ lẫn nhau, không thể giành lại, chờ vòng tròn.",
+    "Cách tránh: lấy lock theo thứ tự cố định, đặt timeout, giảm phạm vi lock.",
+    "Database thường tự phát hiện deadlock và hủy một transaction."
+  ],
+  "relatedWords": [
+    "lock",
+    "race condition",
+    "livelock",
+    "timeout",
+    "stalemate",
+    "impasse"
+  ],
+  "tags": [
+    "concurrency",
+    "debugging",
+    "negotiation"
+  ]
+}

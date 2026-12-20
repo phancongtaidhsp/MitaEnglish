@@ -1,0 +1,239 @@
+{
+  "headword": "pros and cons",
+  "lemma": "pros and cons",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Planning",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌprəʊz ən ˈkɒnz/",
+    "us": "/ˌproʊz ən ˈkɑːnz/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Cụm cố định, luôn theo thứ tự pros trước, cons sau, và thường ở số nhiều: the pros and cons. Theo sau thường là of + danh từ/V-ing: the pros and cons of remote work."
+      },
+      "meaningVi": "Ưu và nhược điểm; những mặt tốt và mặt xấu của một lựa chọn.",
+      "definitionEn": "The good points and the bad points of a plan, choice or situation, considered together.",
+      "senseNoteVi": "Dùng khi bạn cân nhắc một quyết định hoặc so sánh các phương án. Tự nhiên và thân mật hơn \"advantages and disadvantages\", dùng được cả trong họp, email và IELTS Speaking.",
+      "synonyms": [
+        {
+          "word": "advantages and disadvantages",
+          "meaningVi": "lợi thế và bất lợi",
+          "partOfSpeech": "PHRASE",
+          "note": "More formal and common in academic writing, such as IELTS essays.",
+          "example": "The essay discusses the advantages and disadvantages of online learning."
+        },
+        {
+          "word": "upsides and downsides",
+          "meaningVi": "mặt tích cực và tiêu cực",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal and natural in speech; downside is also used alone.",
+          "example": "There are upsides and downsides to working for a startup."
+        },
+        {
+          "word": "benefits and drawbacks",
+          "meaningVi": "lợi ích và hạn chế",
+          "partOfSpeech": "PHRASE",
+          "note": "Neutral to formal; drawbacks suggests problems that you can accept or reduce.",
+          "example": "Let's list the benefits and drawbacks of the new tool."
+        },
+        {
+          "word": "trade-offs",
+          "meaningVi": "sự đánh đổi",
+          "partOfSpeech": "NOUN",
+          "note": "Focuses on what you must give up to gain something; not simply a list of good and bad points.",
+          "example": "Every architecture involves trade-offs between speed and consistency."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "weigh the pros and cons",
+          "meaningVi": "cân nhắc ưu nhược điểm",
+          "example": "Before switching providers, we weighed the pros and cons very carefully.",
+          "exampleVi": "Trước khi đổi nhà cung cấp, chúng tôi đã cân nhắc ưu nhược điểm rất kỹ.",
+          "highlights": [
+            "weighed the pros and cons"
+          ]
+        },
+        {
+          "phrase": "consider the pros and cons",
+          "meaningVi": "xem xét ưu nhược điểm",
+          "example": "You should consider the pros and cons before accepting a job abroad.",
+          "exampleVi": "Bạn nên xem xét ưu nhược điểm trước khi nhận một công việc ở nước ngoài.",
+          "highlights": [
+            "consider the pros and cons"
+          ]
+        },
+        {
+          "phrase": "list the pros and cons",
+          "meaningVi": "liệt kê ưu nhược điểm",
+          "example": "I always list the pros and cons on paper when I make a big decision.",
+          "exampleVi": "Tôi luôn liệt kê ưu nhược điểm ra giấy khi đưa ra một quyết định lớn.",
+          "highlights": [
+            "list the pros and cons"
+          ]
+        },
+        {
+          "phrase": "discuss the pros and cons",
+          "meaningVi": "thảo luận về ưu nhược điểm",
+          "example": "The team met to discuss the pros and cons of rewriting the service in Rust.",
+          "exampleVi": "Cả team họp để thảo luận về ưu nhược điểm của việc viết lại service bằng Rust.",
+          "highlights": [
+            "discuss the pros and cons"
+          ]
+        },
+        {
+          "phrase": "the pros and cons of",
+          "meaningVi": "ưu nhược điểm của",
+          "example": "What are the pros and cons of using a managed database?",
+          "exampleVi": "Ưu nhược điểm của việc dùng cơ sở dữ liệu được quản lý là gì?",
+          "highlights": [
+            "the pros and cons of"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Technical decision meeting",
+          "en": "Could you write up the pros and cons of Kafka versus RabbitMQ before Thursday's meeting?",
+          "vi": "Bạn có thể viết ra ưu nhược điểm của Kafka so với RabbitMQ trước cuộc họp thứ Năm không?",
+          "highlights": [
+            "pros and cons"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review comment",
+          "en": "This document explains the solution, but it does not show the pros and cons of the other options.",
+          "vi": "Tài liệu này giải thích giải pháp, nhưng không nêu ưu nhược điểm của các phương án khác.",
+          "highlights": [
+            "pros and cons"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager about a career move",
+          "en": "I'm still weighing the pros and cons of moving to the platform team.",
+          "vi": "Em vẫn đang cân nhắc ưu nhược điểm của việc chuyển sang team platform.",
+          "highlights": [
+            "pros and cons"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Living in a big city",
+          "en": "Living in a big city has pros and cons: you get more jobs, but life can be noisy and expensive.",
+          "vi": "Sống ở thành phố lớn có cả ưu và nhược điểm: có nhiều việc làm hơn, nhưng cuộc sống có thể ồn ào và đắt đỏ.",
+          "highlights": [
+            "pros and cons"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology in education",
+          "en": "This essay will examine the pros and cons of allowing students to use smartphones in class.",
+          "vi": "Bài luận này sẽ xem xét ưu nhược điểm của việc cho phép học sinh dùng điện thoại thông minh trong lớp.",
+          "highlights": [
+            "pros and cons"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Buying a car",
+          "en": "We spent a weekend comparing the pros and cons of electric and petrol motorbikes.",
+          "vi": "Chúng tôi dành cả cuối tuần để so sánh ưu nhược điểm của xe máy điện và xe máy xăng.",
+          "highlights": [
+            "pros and cons"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "pro",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điểm có lợi, ưu điểm"
+    },
+    {
+      "word": "con",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điểm bất lợi, nhược điểm"
+    },
+    {
+      "word": "pro and con",
+      "partOfSpeech": "PHRASE",
+      "meaningVi": "ưu và nhược (dạng số ít, ít dùng)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "weigh (up) the pros and cons (of + noun/V-ing)",
+      "example": "They weighed up the pros and cons of moving offices.",
+      "exampleVi": "Họ cân nhắc ưu nhược điểm của việc chuyển văn phòng."
+    },
+    {
+      "pattern": "There are pros and cons to + noun/V-ing",
+      "example": "There are pros and cons to hiring contractors.",
+      "exampleVi": "Việc thuê nhà thầu ngoài có cả ưu lẫn nhược điểm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "the cons and pros",
+      "correct": "the pros and cons",
+      "explanationVi": "Trong cụm cố định này, pros luôn đứng trước cons; đảo thứ tự nghe không tự nhiên."
+    },
+    {
+      "incorrect": "the pros and cons about the plan",
+      "correct": "the pros and cons of the plan",
+      "explanationVi": "Dùng giới từ of (hoặc to), không dùng about."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "trade-off",
+      "explanationVi": "Pros and cons là danh sách điểm tốt/xấu của một lựa chọn; trade-off là điều bạn phải từ bỏ để có được điều khác.",
+      "example": "Speed has a trade-off: the pros and cons list shows what we lose in testing."
+    },
+    {
+      "word": "pros and cons list",
+      "explanationVi": "Đây là cách dùng đúng khi muốn nói danh sách; khác với pros and cons như một khái niệm chung.",
+      "example": "I made a pros and cons list before choosing a university."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thân mật đến trung tính, rất tự nhiên trong họp, email và nói chuyện. Trong bài viết học thuật IELTS Task 2, advantages and disadvantages thường được ưu tiên.",
+  "ukUsNote": "Dùng giống nhau ở Anh và Mỹ; chỉ khác âm /əʊ/ và /oʊ/, và /ɒ/ và /ɑː/ trong cons.",
+  "mnemonic": "Liên tưởng: pro = ủng hộ, đứng về phía (như tiền tố \"pro-\"), con = chống lại (từ \"contra\"). Hai cột trên giấy: ủng hộ và chống đối.",
+  "usageNotes": [
+    "Có thể dùng như danh từ đếm được: There are many pros and cons. Với nghĩa một mặt tốt: one pro, one con.",
+    "Mẹo IELTS Speaking: nêu cả hai mặt (pros and cons) giúp câu trả lời cân bằng và dài hơn tự nhiên."
+  ],
+  "relatedWords": [
+    "advantages and disadvantages",
+    "trade-off",
+    "upside",
+    "downside"
+  ],
+  "tags": [
+    "planning",
+    "decision",
+    "ielts"
+  ]
+}

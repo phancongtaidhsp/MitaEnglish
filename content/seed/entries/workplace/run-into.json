@@ -1,0 +1,363 @@
+{
+  "headword": "run into",
+  "lemma": "run into",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stand-ups and updates",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈrʌn ˌɪn.tuː/",
+    "us": "/ˈrʌn ˌɪn.tuː/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "runs into",
+          "pastSimple": "ran into",
+          "pastParticiple": "run into",
+          "presentParticiple": "running into",
+          "irregular": true
+        },
+        "prepositions": [
+          "into"
+        ],
+        "notesVi": "Ngoại động từ không tách: run into + danh từ (run into problems). Run bất quy tắc: run - ran - run. Đại từ đứng sau: run into them."
+      },
+      "meaningVi": "Gặp phải (vấn đề, khó khăn, rắc rối) trong lúc đang làm việc gì.",
+      "definitionEn": "To start to experience a difficulty or problem, especially an unexpected one.",
+      "senseNoteVi": "Thường đi với danh từ chỉ khó khăn: problems, trouble, difficulties, issues. Dùng nhiều trong stand-up để báo tiến độ: \"I ran into a problem with...\".",
+      "synonyms": [
+        {
+          "word": "encounter",
+          "meaningVi": "gặp phải",
+          "partOfSpeech": "VERB",
+          "note": "More formal and used in writing; run into feels more spoken and suggests the problem was a surprise.",
+          "example": "Users may encounter errors during the upgrade."
+        },
+        {
+          "word": "face",
+          "meaningVi": "đối mặt với",
+          "partOfSpeech": "VERB",
+          "note": "Suggests you must deal with the problem; it does not always mean the problem was unexpected.",
+          "example": "The team faces serious delays this month."
+        },
+        {
+          "word": "come up against",
+          "meaningVi": "đụng phải",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Stronger; usually an obstacle or opposition that blocks you, not a small issue.",
+          "example": "We came up against strict regulations in that market."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "run into problems",
+          "meaningVi": "gặp vấn đề",
+          "example": "We ran into problems when we upgraded the database version.",
+          "exampleVi": "Chúng tôi gặp vấn đề khi nâng cấp phiên bản cơ sở dữ liệu.",
+          "highlights": [
+            "ran into problems"
+          ]
+        },
+        {
+          "phrase": "run into trouble",
+          "meaningVi": "gặp rắc rối",
+          "example": "The startup ran into trouble after its biggest client left.",
+          "exampleVi": "Công ty khởi nghiệp gặp rắc rối sau khi khách hàng lớn nhất rời đi.",
+          "highlights": [
+            "ran into trouble"
+          ]
+        },
+        {
+          "phrase": "run into difficulties",
+          "meaningVi": "gặp khó khăn",
+          "example": "The team ran into difficulties with the cloud permissions.",
+          "exampleVi": "Nhóm gặp khó khăn với các quyền trên cloud.",
+          "highlights": [
+            "ran into difficulties"
+          ]
+        },
+        {
+          "phrase": "run into an issue",
+          "meaningVi": "gặp một sự cố/vấn đề",
+          "example": "I ran into an issue while installing the new library.",
+          "exampleVi": "Tôi gặp một vấn đề khi cài thư viện mới.",
+          "highlights": [
+            "ran into an issue"
+          ]
+        },
+        {
+          "phrase": "run into a bug",
+          "meaningVi": "gặp một lỗi",
+          "example": "Hoa ran into a bug that only appears on Safari.",
+          "exampleVi": "Hoa gặp một lỗi chỉ xuất hiện trên Safari.",
+          "highlights": [
+            "ran into a bug"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily stand-up",
+          "en": "Yesterday I ran into a few issues with the Docker build, so the feature is not ready for review yet.",
+          "vi": "Hôm qua tôi gặp một vài vấn đề với bản build Docker, nên tính năng chưa sẵn sàng để review.",
+          "highlights": [
+            "ran into"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to the team lead",
+          "en": "I'm running into permission errors on the staging cluster. Could someone with admin access check?",
+          "vi": "Tôi đang gặp lỗi quyền truy cập trên cluster staging. Ai có quyền admin xem giúp tôi được không?",
+          "highlights": [
+            "running into"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project update",
+          "en": "If we run into any problems with the vendor, I will escalate them to you right away.",
+          "vi": "Nếu chúng ta gặp bất kỳ vấn đề nào với nhà cung cấp, tôi sẽ báo lên cho bạn ngay.",
+          "highlights": [
+            "run into"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe something difficult you did",
+          "en": "When I was learning to ride a motorbike, I ran into a lot of difficulties at first, especially on busy roads.",
+          "vi": "Khi tập đi xe máy, ban đầu tôi gặp rất nhiều khó khăn, nhất là trên những con đường đông đúc.",
+          "highlights": [
+            "ran into"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business and start-ups",
+          "en": "Small businesses often run into financial problems in their first two years, which is why advice and support are important.",
+          "vi": "Các doanh nghiệp nhỏ thường gặp khó khăn tài chính trong hai năm đầu, đó là lý do lời khuyên và hỗ trợ rất quan trọng.",
+          "highlights": [
+            "run into"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "avoid",
+          "meaningVi": "tránh được",
+          "note": "To stay away from a problem so it does not happen."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "runs into",
+          "pastSimple": "ran into",
+          "pastParticiple": "run into",
+          "presentParticiple": "running into",
+          "irregular": true
+        },
+        "prepositions": [
+          "into"
+        ],
+        "notesVi": "Ngoại động từ không tách: run into someone. Nghĩa này gần với bump into; thường dùng thì quá khứ để kể chuyện: I ran into my old teacher."
+      },
+      "meaningVi": "Tình cờ gặp ai đó mà không hẹn trước.",
+      "definitionEn": "To meet someone by chance when you did not plan to see them.",
+      "senseNoteVi": "Dùng trong giao tiếp hằng ngày khi gặp bạn cũ, đồng nghiệp ngoài đường hoặc ở sự kiện. Không dùng cho cuộc hẹn đã lên lịch.",
+      "synonyms": [
+        {
+          "word": "bump into",
+          "meaningVi": "tình cờ gặp",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Almost the same, especially common in British English; slightly more casual and light.",
+          "example": "I bumped into Nam at the coffee shop."
+        },
+        {
+          "word": "come across",
+          "meaningVi": "tình cờ gặp",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used for finding people or things by chance; with people it sounds a little less personal.",
+          "example": "I came across an old classmate on the train."
+        },
+        {
+          "word": "meet by chance",
+          "meaningVi": "gặp tình cờ",
+          "partOfSpeech": "PHRASE",
+          "note": "A plain, neutral description; it can also be used in formal writing, unlike the phrasal verb.",
+          "example": "They met by chance at a conference in Singapore."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "run into an old friend",
+          "meaningVi": "tình cờ gặp một người bạn cũ",
+          "example": "I ran into an old friend at the airport.",
+          "exampleVi": "Tôi tình cờ gặp một người bạn cũ ở sân bay.",
+          "highlights": [
+            "ran into an old friend"
+          ]
+        },
+        {
+          "phrase": "run into a colleague",
+          "meaningVi": "tình cờ gặp một đồng nghiệp",
+          "example": "She ran into a colleague from her first job at the conference.",
+          "exampleVi": "Cô ấy tình cờ gặp một đồng nghiệp từ công việc đầu tiên tại hội nghị.",
+          "highlights": [
+            "ran into a colleague"
+          ]
+        },
+        {
+          "phrase": "run into someone by chance",
+          "meaningVi": "tình cờ gặp ai",
+          "example": "I ran into my former manager by chance in the elevator.",
+          "exampleVi": "Tôi tình cờ gặp sếp cũ trong thang máy.",
+          "highlights": [
+            "ran into my former manager by chance"
+          ]
+        },
+        {
+          "phrase": "run into someone unexpectedly",
+          "meaningVi": "bất ngờ gặp ai",
+          "example": "He ran into his professor unexpectedly at a night market.",
+          "exampleVi": "Anh ấy bất ngờ gặp thầy giáo ở một khu chợ đêm.",
+          "highlights": [
+            "ran into his professor unexpectedly"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Small talk at a conference",
+          "en": "I ran into one of our customers at the airport, and we ended up discussing the new dashboard for an hour.",
+          "vi": "Tôi tình cờ gặp một khách hàng của chúng tôi ở sân bay, và chúng tôi đã bàn về dashboard mới suốt một giờ.",
+          "highlights": [
+            "ran into"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Chat with a teammate",
+          "en": "You will never guess who I ran into at the office café today: our former tech lead.",
+          "vi": "Bạn sẽ không đoán được hôm nay tôi tình cờ gặp ai ở quán cà phê của công ty: trưởng nhóm kỹ thuật cũ của chúng ta.",
+          "highlights": [
+            "ran into"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Friends",
+          "en": "I often run into my old classmates when I go to the market near my parents' house, and we always stop to chat.",
+          "vi": "Tôi thường tình cờ gặp bạn học cũ khi đi chợ gần nhà bố mẹ, và chúng tôi luôn dừng lại trò chuyện.",
+          "highlights": [
+            "run into"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "I was walking along the beach in Da Nang when I ran into my neighbour, who was on holiday too.",
+          "vi": "Tôi đang đi dọc bãi biển Đà Nẵng thì tình cờ gặp hàng xóm của mình, người cũng đang đi nghỉ.",
+          "highlights": [
+            "ran into"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "arrange to meet",
+          "meaningVi": "hẹn gặp",
+          "note": "To plan a meeting in advance."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "run",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chạy"
+    },
+    {
+      "word": "run-in",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cuộc cãi vã, đụng độ (informal)"
+    },
+    {
+      "word": "run into",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "gặp phải; tình cờ gặp"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "run into + problems/trouble/difficulties",
+      "example": "We ran into delays at the customs office.",
+      "exampleVi": "Chúng tôi gặp chậm trễ ở cơ quan hải quan."
+    },
+    {
+      "pattern": "run into + someone (+ at/in + place)",
+      "example": "I ran into Khanh at the gym.",
+      "exampleVi": "Tôi tình cờ gặp Khánh ở phòng tập."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I ran into to my old teacher.",
+      "correct": "I ran into my old teacher.",
+      "explanationVi": "Run into đã có into; không thêm to. Tân ngữ đi ngay sau."
+    },
+    {
+      "incorrect": "We ran out of problems with the server.",
+      "correct": "We ran into problems with the server.",
+      "explanationVi": "Run out of = hết (cạn); run into = gặp phải. Đừng nhầm hai cụm này."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "run out of",
+      "explanationVi": "Run out of nghĩa là hết, cạn (thời gian, tiền, bộ nhớ); run into nghĩa là gặp phải hoặc tình cờ gặp.",
+      "example": "We ran out of time, and then we ran into a bug."
+    },
+    {
+      "word": "run over",
+      "explanationVi": "Run over nghĩa là cán qua ai/cái gì bằng xe, hoặc xem lướt nhanh; không phải gặp tình cờ.",
+      "example": "Let's run over the agenda before the call."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Common in spoken and written English at work and in daily life. For problems, \"encounter\" is the more formal choice.",
+  "ukUsNote": "Both senses are used in British and American English; for meeting by chance, British speakers often prefer \"bump into\".",
+  "mnemonic": "Liên tưởng: đang \"chạy\" (run) mà đụng \"vào\" (into) một thứ bất ngờ — một khó khăn hoặc một người quen.",
+  "usageNotes": [
+    "Run into còn có nghĩa va chạm vật lý (xe chạy đâm vào cột), nhưng ở nơi làm việc hai nghĩa trên phổ biến hơn.",
+    "Khi nói về vấn đề, thường đi với thì quá khứ hoặc tiếp diễn trong stand-up: \"I ran into...\", \"I'm running into...\"."
+  ],
+  "relatedWords": [
+    "bump into",
+    "come across",
+    "encounter",
+    "run out of"
+  ],
+  "tags": [
+    "problems",
+    "everyday"
+  ]
+}

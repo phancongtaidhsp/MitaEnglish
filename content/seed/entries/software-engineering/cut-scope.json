@@ -1,0 +1,229 @@
+{
+  "headword": "cut scope",
+  "lemma": "cut scope",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Planning",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌkʌt ˈskəʊp/",
+    "us": "/ˌkʌt ˈskoʊp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "cuts",
+          "pastSimple": "cut",
+          "pastParticiple": "cut",
+          "presentParticiple": "cutting",
+          "irregular": true
+        },
+        "plural": null,
+        "prepositions": [
+          "to",
+          "from"
+        ],
+        "notesVi": "Cụm động từ + danh từ: cut scope (không có mạo từ), hoặc cut the scope of a project. Cut là động từ bất quy tắc (cut – cut – cut). Hay đi với \"to\" + mục đích: cut scope to hit the deadline; \"cut X from the release\" = bỏ X khỏi bản phát hành."
+      },
+      "meaningVi": "Thu hẹp phạm vi dự án: bỏ bớt tính năng hoặc đầu việc đã định, để hoàn thành đúng hạn hoặc trong ngân sách.",
+      "definitionEn": "To remove some planned features or tasks from a project so that the rest can be finished on time or within budget.",
+      "senseNoteVi": "Là cách quản lý dự án cổ điển khi thời gian hoặc nhân lực không đủ: giữ chất lượng và deadline, giảm phạm vi. Câu nói quen thuộc: \"cut scope, not quality\". Trái nghĩa với scope creep (phạm vi phình ra) và với expand the scope.",
+      "synonyms": [
+        {
+          "word": "descope",
+          "meaningVi": "giảm phạm vi",
+          "partOfSpeech": "VERB",
+          "note": "The most common formal alternative in project work; usually used with a feature (descope the reporting module).",
+          "example": "We descoped the reporting module to meet the launch date."
+        },
+        {
+          "word": "trim the scope",
+          "meaningVi": "tỉa bớt phạm vi",
+          "partOfSpeech": "VERB",
+          "note": "Suggests a small, careful reduction rather than a big cut.",
+          "example": "Let's trim the scope a little so the beta can ship next week."
+        },
+        {
+          "word": "narrow the scope",
+          "meaningVi": "thu hẹp phạm vi",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on making the goal smaller or more focused, not only on dropping items.",
+          "example": "We narrowed the scope to the three most requested features."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "cut scope to meet the deadline",
+          "meaningVi": "cắt phạm vi để kịp hạn",
+          "example": "If we need to cut scope to meet the deadline, I'd drop the export feature first.",
+          "exampleVi": "Nếu phải cắt phạm vi để kịp hạn, tôi sẽ bỏ tính năng export đầu tiên.",
+          "highlights": [
+            "cut scope to meet the deadline"
+          ]
+        },
+        {
+          "phrase": "be forced to cut scope",
+          "meaningVi": "buộc phải cắt phạm vi",
+          "example": "The team was forced to cut scope after two engineers left.",
+          "exampleVi": "Đội buộc phải cắt phạm vi sau khi hai kỹ sư nghỉ việc.",
+          "highlights": [
+            "forced to cut scope"
+          ]
+        },
+        {
+          "phrase": "cut scope, not quality",
+          "meaningVi": "cắt phạm vi, không cắt chất lượng",
+          "example": "My rule is simple: cut scope, not quality.",
+          "exampleVi": "Nguyên tắc của tôi đơn giản: cắt phạm vi, không cắt chất lượng.",
+          "highlights": [
+            "cut scope, not quality"
+          ]
+        },
+        {
+          "phrase": "cut X from the scope",
+          "meaningVi": "bỏ X khỏi phạm vi",
+          "example": "We cut the admin dashboard from the scope of version one.",
+          "exampleVi": "Chúng tôi bỏ dashboard quản trị khỏi phạm vi của phiên bản một.",
+          "highlights": [
+            "cut the admin dashboard from the scope"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "We have eight stories and capacity for five, so we need to cut scope rather than work through the weekend.",
+          "vi": "Chúng ta có tám story nhưng chỉ đủ sức làm năm, nên phải cắt phạm vi chứ không làm xuyên cuối tuần.",
+          "highlights": [
+            "cut scope"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a stakeholder",
+          "en": "If the date can't move, the only option is to cut scope; which of these three features matters least to your customers?",
+          "vi": "Nếu ngày không thể dời thì cách duy nhất là cắt phạm vi; trong ba tính năng này cái nào ít quan trọng nhất với khách hàng của anh?",
+          "highlights": [
+            "cut scope"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a project you managed",
+          "en": "We ran out of time for our graduation project, so we cut scope and focused on the one feature that really mattered.",
+          "vi": "Chúng tôi hết thời gian làm đồ án tốt nghiệp nên đã cắt phạm vi và tập trung vào một tính năng thật sự quan trọng.",
+          "highlights": [
+            "cut scope"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business and project management",
+          "en": "When resources are limited, managers who cut scope early are usually more successful than those who push teams to deliver everything.",
+          "vi": "Khi nguồn lực có hạn, những quản lý cắt phạm vi sớm thường thành công hơn những người ép đội giao hết mọi thứ.",
+          "highlights": [
+            "cut scope"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a trip",
+          "en": "We only had three days in Hue, so we had to cut scope and skip the far-away tombs.",
+          "vi": "Chúng tôi chỉ có ba ngày ở Huế nên phải cắt bớt lịch trình và bỏ qua các lăng ở xa.",
+          "highlights": [
+            "cut scope"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "expand the scope",
+          "meaningVi": "mở rộng phạm vi",
+          "note": "To add more features or tasks to a project."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "cut scope",
+      "partOfSpeech": "COLLOCATION",
+      "meaningVi": "cắt giảm phạm vi"
+    },
+    {
+      "word": "descope",
+      "partOfSpeech": "VERB",
+      "meaningVi": "giảm phạm vi"
+    },
+    {
+      "word": "scope",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phạm vi"
+    },
+    {
+      "word": "scope creep",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phạm vi phình ra ngoài kế hoạch"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "cut scope + to + V",
+      "example": "We cut scope to protect the launch date.",
+      "exampleVi": "Chúng tôi cắt phạm vi để bảo vệ ngày ra mắt."
+    },
+    {
+      "pattern": "cut + feature + from + the release",
+      "example": "Let's cut the sharing feature from this release.",
+      "exampleVi": "Hãy bỏ tính năng chia sẻ khỏi bản phát hành này."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We cut the scopes of the project.",
+      "correct": "We cut the scope of the project. / We cut scope.",
+      "explanationVi": "Scope trong nghĩa này là danh từ không đếm được, không thêm s."
+    },
+    {
+      "incorrect": "We should cut off scope.",
+      "correct": "We should cut scope.",
+      "explanationVi": "Không dùng \"cut off\" (cắt đứt) trong cụm này."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "scope creep",
+      "explanationVi": "Scope creep là phạm vi bị phình ra dần ngoài kế hoạch; cut scope là chủ động thu hẹp phạm vi. Hai điều ngược nhau.",
+      "example": "Scope creep delayed us, so we had to cut scope to catch up."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Cụm chuẩn trong quản lý dự án và đội phần mềm; dùng tự nhiên trong họp và email.",
+  "ukUsNote": "Không khác biệt giữa Anh và Mỹ; phát âm scope: UK /skəʊp/, US /skoʊp/.",
+  "mnemonic": "Cut = cắt, scope = phạm vi: lấy kéo cắt bớt khung dự án cho vừa thời gian.",
+  "usageNotes": [
+    "Thường nói cùng bộ ba: time, cost, scope; khi thiếu thời gian thì cắt scope.",
+    "\"Cut corners\" là làm ẩu, hoàn toàn khác với cut scope."
+  ],
+  "relatedWords": [
+    "scope creep",
+    "descope",
+    "deadline",
+    "prioritise",
+    "MVP",
+    "trade-off"
+  ],
+  "tags": [
+    "planning",
+    "project management"
+  ]
+}

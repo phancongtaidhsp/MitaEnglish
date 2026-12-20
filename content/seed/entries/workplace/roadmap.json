@@ -1,0 +1,226 @@
+{
+  "headword": "roadmap",
+  "lemma": "roadmap",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Planning",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈrəʊd.mæp/",
+    "us": "/ˈroʊd.mæp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "for",
+          "to"
+        ],
+        "notesVi": "Danh từ đếm được: a roadmap / the roadmap / roadmaps. Hay đi với for hoặc to: a roadmap for the next year; a roadmap to success. Cũng viết road map (hai từ), nhưng roadmap phổ biến hơn trong công việc."
+      },
+      "meaningVi": "Lộ trình, kế hoạch tổng thể theo thời gian cho thấy cần làm gì để đạt mục tiêu.",
+      "definitionEn": "A plan that shows the main steps and the order in which a team or company will do things to reach a goal.",
+      "senseNoteVi": "Trong công ty phần mềm, \"product roadmap\" là kế hoạch các tính năng sẽ ra mắt theo thời gian; \"technical roadmap\" là kế hoạch về kiến trúc, nợ kỹ thuật. Mang tính định hướng, thường ít chi tiết hơn một kế hoạch triển khai cụ thể.",
+      "synonyms": [
+        {
+          "word": "plan",
+          "meaningVi": "kế hoạch",
+          "partOfSpeech": "NOUN",
+          "note": "A general word; a roadmap is longer-term and shows the order of major steps over time.",
+          "example": "Here is the plan for tomorrow's deployment."
+        },
+        {
+          "word": "blueprint",
+          "meaningVi": "bản thiết kế, kế hoạch chi tiết",
+          "partOfSpeech": "NOUN",
+          "note": "Suggests a detailed design to follow exactly; a roadmap is a flexible direction.",
+          "example": "The report is a blueprint for a more secure platform."
+        },
+        {
+          "word": "strategy",
+          "meaningVi": "chiến lược",
+          "partOfSpeech": "NOUN",
+          "note": "The overall approach and reasons; a roadmap is more about steps and timing.",
+          "example": "Our strategy is to focus on enterprise customers first."
+        },
+        {
+          "word": "timeline",
+          "meaningVi": "tiến trình, lịch thời gian",
+          "partOfSpeech": "NOUN",
+          "note": "Focuses on dates and the order of events, not on goals and priorities.",
+          "example": "The timeline shows the beta in June and the launch in September."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "product roadmap",
+          "meaningVi": "lộ trình sản phẩm",
+          "example": "The product roadmap shows that dark mode will arrive next quarter.",
+          "exampleVi": "Lộ trình sản phẩm cho thấy chế độ nền tối sẽ ra mắt vào quý sau.",
+          "highlights": [
+            "product roadmap"
+          ]
+        },
+        {
+          "phrase": "technical roadmap",
+          "meaningVi": "lộ trình kỹ thuật",
+          "example": "The technical roadmap includes moving from a monolith to microservices.",
+          "exampleVi": "Lộ trình kỹ thuật bao gồm việc chuyển từ monolith sang microservices.",
+          "highlights": [
+            "technical roadmap"
+          ]
+        },
+        {
+          "phrase": "on the roadmap",
+          "meaningVi": "nằm trong lộ trình",
+          "example": "Offline mode is on the roadmap, but we cannot promise a date yet.",
+          "exampleVi": "Chế độ offline nằm trong lộ trình, nhưng chúng tôi chưa thể hứa ngày cụ thể.",
+          "highlights": [
+            "on the roadmap"
+          ]
+        },
+        {
+          "phrase": "follow the roadmap",
+          "meaningVi": "đi theo lộ trình",
+          "example": "If we follow the roadmap, we will finish the new payment flow by autumn.",
+          "exampleVi": "Nếu đi theo lộ trình, chúng ta sẽ hoàn thành luồng thanh toán mới vào mùa thu.",
+          "highlights": [
+            "follow the roadmap"
+          ]
+        },
+        {
+          "phrase": "roadmap for",
+          "meaningVi": "lộ trình cho",
+          "example": "She drew up a roadmap for improving the onboarding process.",
+          "exampleVi": "Cô ấy lập một lộ trình để cải thiện quy trình hướng dẫn nhân viên mới.",
+          "highlights": [
+            "roadmap for"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Quarterly planning meeting",
+          "en": "Our roadmap for this quarter focuses on performance, so new features will have to wait.",
+          "vi": "Lộ trình quý này tập trung vào hiệu năng nên các tính năng mới sẽ phải chờ.",
+          "highlights": [
+            "roadmap"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Replying to a customer request",
+          "en": "Thanks for the suggestion. I've added it to our roadmap for review next month.",
+          "vi": "Cảm ơn đề xuất của bạn. Tôi đã thêm nó vào lộ trình của chúng tôi để xem xét vào tháng sau.",
+          "highlights": [
+            "roadmap"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Career conversation with a manager",
+          "en": "Could we create a roadmap for my growth from senior engineer to tech lead?",
+          "vi": "Chúng ta có thể lập một lộ trình phát triển của em từ senior engineer lên tech lead không?",
+          "highlights": [
+            "roadmap"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a goal you have",
+          "en": "I've drawn up a roadmap with small steps, like practising speaking for twenty minutes every day.",
+          "vi": "Tôi đã vạch ra một lộ trình với những bước nhỏ, như luyện nói hai mươi phút mỗi ngày.",
+          "highlights": [
+            "roadmap"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government and environment",
+          "en": "Governments should publish a clear roadmap for reducing carbon emissions so that businesses can plan ahead.",
+          "vi": "Chính phủ nên công bố một lộ trình rõ ràng để giảm khí thải carbon để doanh nghiệp có thể lên kế hoạch trước.",
+          "highlights": [
+            "roadmap"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "roadmap",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lộ trình"
+    },
+    {
+      "word": "roadmapping",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc lập lộ trình"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a roadmap for/to + noun",
+      "example": "The company published a roadmap for its new platform.",
+      "exampleVi": "Công ty đã công bố lộ trình cho nền tảng mới."
+    },
+    {
+      "pattern": "be on/off the roadmap",
+      "example": "Search improvements are off the roadmap this year.",
+      "exampleVi": "Việc cải thiện tìm kiếm không nằm trong lộ trình năm nay."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We made a roadmap of the project.",
+      "correct": "We made a roadmap for the project.",
+      "explanationVi": "Roadmap thường đi với for (kế hoạch cho cái gì sẽ làm), không dùng of."
+    },
+    {
+      "incorrect": "The roadmap is a promise.",
+      "correct": "The roadmap is a plan, not a promise.",
+      "explanationVi": "Roadmap là định hướng có thể thay đổi, nên trong họp với khách hàng dùng \"we plan to\" thay vì cam kết cứng."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "schedule",
+      "explanationVi": "Schedule là lịch chi tiết có giờ ngày cụ thể; roadmap là định hướng dài hạn, ít chi tiết hơn.",
+      "example": "The schedule says Friday, but the roadmap only says this quarter."
+    },
+    {
+      "word": "backlog",
+      "explanationVi": "Backlog là danh sách việc cần làm chưa sắp thứ tự cụ thể; roadmap là lộ trình các mục tiêu lớn theo thời gian.",
+      "example": "The backlog has two hundred tickets, but only five appear on the roadmap."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ phổ biến trong quản lý sản phẩm, kỹ thuật và kinh doanh. Cũng dùng nghĩa bóng trong đời thường: a roadmap to success.",
+  "ukUsNote": "Viết liền roadmap hoặc road map đều gặp; Anh Mỹ giống nhau, chỉ khác nguyên âm /əʊ/ (Anh) và /oʊ/ (Mỹ).",
+  "mnemonic": "Liên tưởng: road (đường) + map (bản đồ) = bản đồ chỉ đường cho dự án đi từ điểm bắt đầu đến đích.",
+  "usageNotes": [
+    "Roadmap thường không phải cam kết cứng; nhiều công ty ghi chú \"subject to change\" (có thể thay đổi).",
+    "\"Roadmap\" cũng dùng cho cá nhân: a career roadmap, a learning roadmap."
+  ],
+  "relatedWords": [
+    "backlog",
+    "milestone",
+    "strategy",
+    "timeline"
+  ],
+  "tags": [
+    "planning",
+    "product",
+    "roadmap"
+  ]
+}

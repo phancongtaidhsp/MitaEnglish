@@ -1,0 +1,247 @@
+{
+  "headword": "resilience",
+  "lemma": "resilience",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "Recovering from problems",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/rɪˈzɪl.i.əns/",
+    "us": "/rɪˈzɪl.jəns/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "",
+        "prepositions": [
+          "to",
+          "of",
+          "against"
+        ],
+        "notesVi": "Danh từ không đếm được: resilience of the system, resilience to failure. Tính từ: resilient. Cũng dùng cho người (emotional resilience) và nền kinh tế. Cụm: build / improve resilience, resilience testing."
+      },
+      "meaningVi": "Khả năng phục hồi, tính bền bỉ: khả năng của hệ thống chịu được sự cố hoặc tải bất thường rồi trở lại hoạt động bình thường nhanh chóng.",
+      "definitionEn": "The ability of a system to deal with problems or heavy demand and return to normal quickly.",
+      "senseNoteVi": "Trong kỹ thuật phần mềm, resilience là cả chịu đựng lẫn hồi phục: chịu lỗi, giảm cấp có kiểm soát, tự phục hồi. Rộng hơn fault tolerance (chỉ nhấn mạnh tiếp tục chạy khi có lỗi). Thường kiểm tra bằng chaos engineering. Lưu ý: \"resilient\" (tính từ) cũng có trong mục từ IELTS với nghĩa kiên cường của con người.",
+      "synonyms": [
+        {
+          "word": "robustness",
+          "meaningVi": "tính vững chắc",
+          "partOfSpeech": "NOUN",
+          "note": "Strength against errors and bad input; it says less about recovering after something breaks.",
+          "example": "The robustness of the API was tested with unusual requests."
+        },
+        {
+          "word": "fault tolerance",
+          "meaningVi": "khả năng chịu lỗi",
+          "partOfSpeech": "NOUN",
+          "note": "Narrower: continuing to work while parts fail. Resilience also includes recovering afterwards.",
+          "example": "Fault tolerance keeps the checkout running if one server fails."
+        },
+        {
+          "word": "durability",
+          "meaningVi": "độ bền",
+          "partOfSpeech": "NOUN",
+          "note": "Lasting a long time without damage, or data not being lost; it is not about recovering.",
+          "example": "The durability of the storage service is very high."
+        },
+        {
+          "word": "recoverability",
+          "meaningVi": "khả năng phục hồi",
+          "partOfSpeech": "NOUN",
+          "note": "Technical; how easily a system can return to a working state after a failure.",
+          "example": "Recoverability depends on how often we back up the data."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "build resilience",
+          "meaningVi": "xây dựng khả năng phục hồi",
+          "example": "The team built resilience into the pipeline by adding retries and dead-letter queues.",
+          "exampleVi": "Nhóm xây dựng khả năng phục hồi vào pipeline bằng cách thêm retry và hàng đợi dead-letter.",
+          "highlights": [
+            "built resilience"
+          ]
+        },
+        {
+          "phrase": "improve resilience",
+          "meaningVi": "cải thiện khả năng phục hồi",
+          "example": "Running in two regions would improve our resilience.",
+          "exampleVi": "Chạy trên hai vùng sẽ cải thiện khả năng phục hồi của chúng ta.",
+          "highlights": [
+            "improve our resilience"
+          ]
+        },
+        {
+          "phrase": "resilience to failure",
+          "meaningVi": "khả năng phục hồi trước sự cố",
+          "example": "The new design shows better resilience to network failure.",
+          "exampleVi": "Thiết kế mới cho thấy khả năng phục hồi trước sự cố mạng tốt hơn.",
+          "highlights": [
+            "resilience to network failure"
+          ]
+        },
+        {
+          "phrase": "resilience testing",
+          "meaningVi": "kiểm thử khả năng phục hồi",
+          "example": "Resilience testing found that our queue loses messages under heavy load.",
+          "exampleVi": "Kiểm thử khả năng phục hồi phát hiện hàng đợi của chúng ta mất tin nhắn khi tải nặng.",
+          "highlights": [
+            "Resilience testing"
+          ]
+        },
+        {
+          "phrase": "operational resilience",
+          "meaningVi": "khả năng phục hồi vận hành",
+          "example": "Regulators now ask banks to prove their operational resilience.",
+          "exampleVi": "Các cơ quan quản lý nay yêu cầu ngân hàng chứng minh khả năng phục hồi vận hành.",
+          "highlights": [
+            "operational resilience"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Quarterly planning",
+          "en": "Customers care less about features this quarter and more about resilience after last month's outage.",
+          "vi": "Quý này khách hàng ít quan tâm tính năng mà quan tâm khả năng phục hồi hơn sau sự cố tháng trước.",
+          "highlights": [
+            "resilience"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Chaos engineering review",
+          "en": "The game day gave us real data on resilience: the service recovered in four minutes after we killed the primary.",
+          "vi": "Buổi game day cho chúng tôi dữ liệu thật về khả năng phục hồi: dịch vụ hồi phục sau bốn phút khi chúng tôi tắt bản chính.",
+          "highlights": [
+            "resilience"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review comment",
+          "en": "Adding a timeout and a retry here would improve the resilience of this client against slow upstream services.",
+          "vi": "Thêm timeout và retry ở đây sẽ cải thiện khả năng phục hồi của client trước các dịch vụ thượng nguồn chậm.",
+          "highlights": [
+            "resilience"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Cities and natural disasters",
+          "en": "I think the resilience of a city depends on how fast it can restore power and water after a typhoon.",
+          "vi": "Tôi nghĩ khả năng phục hồi của một thành phố phụ thuộc vào việc nó khôi phục điện và nước nhanh thế nào sau bão.",
+          "highlights": [
+            "resilience"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Climate change and infrastructure",
+          "en": "Investment in flood defences will strengthen the resilience of coastal cities to rising sea levels.",
+          "vi": "Đầu tư vào các công trình chống lũ sẽ tăng cường khả năng phục hồi của các thành phố ven biển trước mực nước biển dâng.",
+          "highlights": [
+            "resilience"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fragility",
+          "meaningVi": "tính mong manh",
+          "note": "The tendency to break easily when something goes wrong."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "resilience",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khả năng phục hồi"
+    },
+    {
+      "word": "resilient",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có khả năng phục hồi, kiên cường"
+    },
+    {
+      "word": "resiliently",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách bền bỉ"
+    },
+    {
+      "word": "resile",
+      "partOfSpeech": "VERB",
+      "meaningVi": "(hiếm, trang trọng) rút lui khỏi"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "resilience + to + noun",
+      "example": "The system has strong resilience to traffic spikes.",
+      "exampleVi": "Hệ thống có khả năng phục hồi mạnh trước các đợt tăng lưu lượng."
+    },
+    {
+      "pattern": "build / design + for + resilience",
+      "example": "We design every service for resilience.",
+      "exampleVi": "Chúng tôi thiết kế mọi dịch vụ hướng tới khả năng phục hồi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "the resilience of 99.9%",
+      "correct": "the availability of 99.9%",
+      "explanationVi": "Resilience là khả năng, không phải con số phần trăm; phần trăm thời gian hoạt động là availability."
+    },
+    {
+      "incorrect": "a resilience system",
+      "correct": "a resilient system",
+      "explanationVi": "Khi làm tính từ, dùng resilient."
+    },
+    {
+      "incorrect": "The team showed resilient.",
+      "correct": "The team showed resilience.",
+      "explanationVi": "Sau show là danh từ resilience, không phải tính từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "fault tolerance",
+      "explanationVi": "Fault tolerance: chạy tiếp trong lúc có lỗi. Resilience: chịu được và phục hồi sau sự cố, rộng hơn.",
+      "example": "Fault tolerance keeps requests working; resilience also covers how fast we recover."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong SRE, kiến trúc hệ thống, quản trị rủi ro và cả tâm lý học; trong mục từ này nhấn mạnh nghĩa hệ thống.",
+  "ukUsNote": "Same in British and American English; the IPA second syllable /ˈzɪl/ is the same in both.",
+  "mnemonic": "Re (trở lại) + silient (nhảy, bật): vật bị nén xong bật trở lại hình dạng cũ như lò xo.",
+  "usageNotes": [
+    "Nghĩa hệ thống khác nghĩa \"kiên cường\" của con người, nhưng gốc ý giống nhau: phục hồi sau khó khăn.",
+    "Resilience được đo bằng thời gian phục hồi (time to recover).",
+    "Hay đi với build, improve, test."
+  ],
+  "relatedWords": [
+    "fault tolerance",
+    "chaos engineering",
+    "self-healing",
+    "redundancy",
+    "disaster recovery"
+  ],
+  "tags": [
+    "reliability",
+    "sre",
+    "architecture"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "headword": "granularity",
+  "lemma": "granularity",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌɡræn.jəˈlær.ə.ti/",
+    "us": "/ˌɡræn.jəˈler.ə.t̬i/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Danh từ không đếm được: the granularity of the tasks, a high level of granularity. Tính từ liên quan là granular (chi tiết, mịn); các cụm fine-grained / coarse-grained. Lưu ý: 'fine granularity' nghĩa là các phần nhỏ, chi tiết."
+      },
+      "meaningVi": "Độ chi tiết, độ mịn: mức độ một thứ được chia nhỏ thành các phần; càng mịn thì các phần càng nhỏ và nhiều.",
+      "definitionEn": "How small the separate parts of something are, or how much detail is shown or controlled.",
+      "senseNoteVi": "Granularity mịn (fine) = nhiều phần nhỏ, kiểm soát chi tiết; thô (coarse) = ít phần lớn. Dùng khi nói về kích thước task/ticket, số lượng microservice, quyền truy cập, độ chi tiết của dữ liệu hoặc log. Không có nghĩa tốt hay xấu: mịn hơn cho linh hoạt nhưng tốn công quản lý.",
+      "synonyms": [
+        {
+          "word": "resolution",
+          "meaningVi": "độ phân giải, độ chi tiết",
+          "partOfSpeech": "NOUN",
+          "note": "Used for how much detail data or images contain; granularity is wider and can also describe the size of tasks or services.",
+          "example": "The sensor data has a resolution of one second."
+        },
+        {
+          "word": "specificity",
+          "meaningVi": "tính cụ thể",
+          "partOfSpeech": "NOUN",
+          "note": "How exact or detailed a statement is; it does not describe how something is divided into parts.",
+          "example": "The ticket lacked specificity about the expected result."
+        },
+        {
+          "word": "level of detail",
+          "meaningVi": "mức độ chi tiết",
+          "partOfSpeech": "NOUN",
+          "note": "A plain, everyday phrase for the same idea; granularity sounds more technical and implies parts of a certain size.",
+          "example": "Choose the level of detail you want in the report."
+        },
+        {
+          "word": "scale",
+          "meaningVi": "quy mô, cỡ",
+          "partOfSpeech": "NOUN",
+          "note": "Describes overall size, not how finely something is divided into parts.",
+          "example": "We changed the scale of the map to show more streets."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "fine granularity",
+          "meaningVi": "độ chi tiết cao (mịn)",
+          "example": "Fine granularity in permissions lets us give each team only the access it needs.",
+          "exampleVi": "Độ mịn cao trong phân quyền cho phép chúng tôi chỉ cấp cho mỗi nhóm quyền họ cần.",
+          "highlights": [
+            "fine granularity"
+          ]
+        },
+        {
+          "phrase": "coarse granularity",
+          "meaningVi": "độ chi tiết thấp (thô)",
+          "example": "The old logs have coarse granularity, so we can't see individual requests.",
+          "exampleVi": "Log cũ có độ chi tiết thấp nên chúng tôi không thấy được từng request.",
+          "highlights": [
+            "coarse granularity"
+          ]
+        },
+        {
+          "phrase": "level of granularity",
+          "meaningVi": "mức độ chi tiết",
+          "example": "What level of granularity do we need for these dashboards?",
+          "exampleVi": "Chúng ta cần mức độ chi tiết nào cho các dashboard này?",
+          "highlights": [
+            "level of granularity"
+          ]
+        },
+        {
+          "phrase": "granularity of control",
+          "meaningVi": "độ chi tiết của việc kiểm soát",
+          "example": "Feature flags give us more granularity of control over who sees a release.",
+          "exampleVi": "Feature flag cho chúng tôi kiểm soát chi tiết hơn việc ai được thấy bản phát hành.",
+          "highlights": [
+            "granularity of control"
+          ]
+        },
+        {
+          "phrase": "greater granularity",
+          "meaningVi": "độ chi tiết lớn hơn",
+          "example": "Splitting the epic gave us greater granularity when tracking progress.",
+          "exampleVi": "Việc tách epic giúp chúng tôi theo dõi tiến độ chi tiết hơn.",
+          "highlights": [
+            "greater granularity"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "These stories are too big. Let's break them down so the granularity lets us finish each one in two or three days.",
+          "vi": "Các story này quá lớn. Hãy chia nhỏ để độ chi tiết cho phép làm xong mỗi cái trong hai ba ngày.",
+          "highlights": [
+            "granularity"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "The question is the right granularity for our services: one service per table is too fine, one service for everything is too coarse.",
+          "vi": "Vấn đề là độ chi tiết phù hợp cho các dịch vụ: mỗi bảng một dịch vụ thì quá mịn, một dịch vụ cho tất cả thì quá thô.",
+          "highlights": [
+            "granularity"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security review",
+          "en": "Our access policy has the wrong granularity: everyone in the data team can read every table, even the payment ones.",
+          "vi": "Chính sách truy cập của chúng ta có độ chi tiết chưa đúng: ai trong nhóm dữ liệu cũng đọc được mọi bảng, kể cả bảng thanh toán.",
+          "highlights": [
+            "granularity"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a plan you made",
+          "en": "When I planned my trip to Japan, I broke every day into small steps, and that level of granularity saved me from stress.",
+          "vi": "Khi lập kế hoạch đi Nhật, tôi chia mỗi ngày thành các bước nhỏ, và độ chi tiết đó giúp tôi bớt căng thẳng.",
+          "highlights": [
+            "granularity"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Urban planning",
+          "en": "City councils that collect traffic data with greater granularity, street by street, can design bus routes far more efficiently.",
+          "vi": "Chính quyền thành phố thu thập dữ liệu giao thông chi tiết hơn, từng con phố, có thể thiết kế tuyến xe buýt hiệu quả hơn nhiều.",
+          "highlights": [
+            "granularity"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Money",
+          "en": "My budget spreadsheet has the right granularity: I track groceries and eating out separately, but not every single coffee.",
+          "vi": "Bảng tính ngân sách của tôi có độ chi tiết vừa phải: tôi theo dõi riêng đồ ăn và ăn ngoài, nhưng không ghi từng ly cà phê.",
+          "highlights": [
+            "granularity"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "granular",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chi tiết, có độ mịn cao"
+    },
+    {
+      "word": "granularity",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "độ chi tiết, độ mịn"
+    },
+    {
+      "word": "grain",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "hạt; thớ"
+    },
+    {
+      "word": "fine-grained",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chi tiết, mịn"
+    },
+    {
+      "word": "coarse-grained",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thô, ít chi tiết"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the granularity of + something",
+      "example": "The granularity of our metrics is too coarse.",
+      "exampleVi": "Độ chi tiết của các số liệu của chúng ta quá thô."
+    },
+    {
+      "pattern": "at a fine/coarse level of granularity",
+      "example": "We can monitor usage at a fine level of granularity.",
+      "exampleVi": "Chúng ta có thể theo dõi mức sử dụng ở độ chi tiết rất mịn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The granularity is too high, so it's simple.",
+      "correct": "The granularity is too coarse, so it's simple.",
+      "explanationVi": "Dễ nhầm 'high/low granularity'. Nên dùng fine (mịn, chi tiết) và coarse (thô) để rõ nghĩa."
+    },
+    {
+      "incorrect": "We need more granular of control.",
+      "correct": "We need more granular control. / We need more granularity of control.",
+      "explanationVi": "Granular là tính từ đứng trước danh từ; granularity là danh từ đi với of."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "granular",
+      "explanationVi": "Granular (adj.) = chi tiết, dạng hạt; granularity (n.) = độ chi tiết.",
+      "example": "We need a more granular permission model; the current granularity is too coarse."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Technical and analytical vocabulary used in engineering, data and project management; rare in casual chat.",
+  "ukUsNote": "Same spelling in both; stress is on the third syllable, with US /ler/ and UK /lær/.",
+  "mnemonic": "Liên tưởng: granularity có gốc 'grain' = hạt. Hạt cát nhỏ = granularity mịn, sỏi to = granularity thô.",
+  "usageNotes": [
+    "Granularity mịn không tự động là tốt: quá mịn làm khó quản lý, quá thô làm mất khả năng kiểm soát.",
+    "Hay đi với tính từ fine, coarse, appropriate, right, sufficient."
+  ],
+  "relatedWords": [
+    "granular",
+    "fine-grained",
+    "coarse-grained",
+    "scope"
+  ],
+  "tags": [
+    "design",
+    "planning"
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "headword": "subtle bug",
+  "lemma": "subtle bug",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌsʌt.əl ˈbʌɡ/",
+    "us": "/ˌsʌt̬.əl ˈbʌɡ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Cụm tính từ + danh từ, đếm được: a subtle bug, subtle bugs. \"Subtle\" đọc /ˈsʌt.əl/, chữ b không đọc (subtle ≠ sub-tul). So sánh: subtler / the subtlest hoặc more / most subtle. Hay đi với động từ: introduce, track down, cause, hide, spot."
+      },
+      "meaningVi": "Lỗi tinh vi: một lỗi phần mềm khó nhận ra vì triệu chứng nhỏ, hiếm khi xảy ra hoặc nguyên nhân ẩn sâu trong những chi tiết dễ bỏ sót.",
+      "definitionEn": "A software error that is hard to notice or understand because its signs are slight, rare or hidden in small details.",
+      "senseNoteVi": "Thường dùng khi giải thích vì sao một lỗi tồn tại lâu mà không ai thấy hoặc vì sao test không bắt được. Hay gặp trong code review và postmortem. Lỗi tinh vi thường liên quan đến race condition, múi giờ, làm tròn số, encoding, thứ tự thực thi.",
+      "synonyms": [
+        {
+          "word": "elusive bug",
+          "meaningVi": "lỗi khó nắm bắt",
+          "partOfSpeech": "NOUN",
+          "note": "Stresses that the bug is hard to catch or reproduce. A subtle bug may be easy to reproduce but hard to see or understand.",
+          "example": "The elusive bug disappeared every time we turned on logging."
+        },
+        {
+          "word": "insidious bug",
+          "meaningVi": "lỗi âm thầm gây hại",
+          "partOfSpeech": "NOUN",
+          "note": "Emphasizes harm that grows unnoticed. Subtle only says it is hard to notice, not that it is dangerous.",
+          "example": "An insidious bug corrupted a few records every night."
+        },
+        {
+          "word": "hidden bug",
+          "meaningVi": "lỗi tiềm ẩn",
+          "partOfSpeech": "NOUN",
+          "note": "Simpler and less technical: a bug nobody has found yet. It does not describe how small the symptoms are.",
+          "example": "A hidden bug was waiting in the date-handling code."
+        },
+        {
+          "word": "nasty bug",
+          "meaningVi": "lỗi khó chịu",
+          "partOfSpeech": "NOUN",
+          "note": "Informal and emotional: hard or painful to fix. A nasty bug can be obvious; a subtle one is not.",
+          "example": "We found a nasty bug just before the demo."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "track down a subtle bug",
+          "meaningVi": "truy ra một lỗi tinh vi",
+          "example": "It took two of us three days to track down a subtle bug in the retry logic.",
+          "exampleVi": "Hai chúng tôi mất ba ngày để truy ra một lỗi tinh vi trong logic thử lại.",
+          "highlights": [
+            "track down a subtle bug"
+          ]
+        },
+        {
+          "phrase": "introduce a subtle bug",
+          "meaningVi": "vô tình gây ra một lỗi tinh vi",
+          "example": "The refactor introduced a subtle bug that only affected leap years.",
+          "exampleVi": "Đợt refactor đã gây ra một lỗi tinh vi chỉ ảnh hưởng đến năm nhuận.",
+          "highlights": [
+            "introduced a subtle bug"
+          ]
+        },
+        {
+          "phrase": "a subtle bug in",
+          "meaningVi": "một lỗi tinh vi ở",
+          "example": "There's a subtle bug in the way we compare timestamps across time zones.",
+          "exampleVi": "Có một lỗi tinh vi ở cách chúng ta so sánh timestamp giữa các múi giờ.",
+          "highlights": [
+            "a subtle bug in"
+          ]
+        },
+        {
+          "phrase": "cause a subtle bug",
+          "meaningVi": "gây ra lỗi tinh vi",
+          "example": "Floating-point rounding can cause subtle bugs in financial reports.",
+          "exampleVi": "Việc làm tròn số thực có thể gây ra các lỗi tinh vi trong báo cáo tài chính.",
+          "highlights": [
+            "cause subtle bugs"
+          ]
+        },
+        {
+          "phrase": "hide a subtle bug",
+          "meaningVi": "che giấu lỗi tinh vi",
+          "example": "The green test suite hid a subtle bug that only appeared with real production data.",
+          "exampleVi": "Bộ test xanh đã che giấu một lỗi tinh vi chỉ xuất hiện với dữ liệu production thật.",
+          "highlights": [
+            "hid a subtle bug"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Nice catch! That off-by-one in the pagination logic is exactly the kind of subtle bug that reviewers usually miss.",
+          "vi": "Phát hiện hay đấy! Lỗi lệch một đơn vị trong logic phân trang đúng là kiểu lỗi tinh vi mà người review thường bỏ sót.",
+          "highlights": [
+            "subtle bug"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem",
+          "en": "The root cause was a subtle bug: the job read the cached configuration before the new one finished loading.",
+          "vi": "Nguyên nhân gốc là một lỗi tinh vi: job đọc cấu hình trong cache trước khi cấu hình mới tải xong.",
+          "highlights": [
+            "subtle bug"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "We shipped quickly, but a subtle bug in the discount calculation went unnoticed for two sprints.",
+          "vi": "Chúng tôi phát hành nhanh nhưng một lỗi tinh vi trong cách tính chiết khấu đã không bị phát hiện suốt hai sprint.",
+          "highlights": [
+            "subtle bug"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology problems",
+          "en": "The worst computer problems aren't the big crashes; they're the subtle bugs that quietly give you the wrong answers.",
+          "vi": "Những vấn đề máy tính tệ nhất không phải là các vụ sập lớn mà là những lỗi tinh vi lặng lẽ đưa ra đáp án sai.",
+          "highlights": [
+            "subtle bugs"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – software reliability",
+          "en": "Even rigorous testing cannot guarantee that a subtle bug will not survive into the final product, which is why critical systems need independent review.",
+          "vi": "Ngay cả kiểm thử nghiêm ngặt cũng không đảm bảo rằng một lỗi tinh vi sẽ không lọt vào sản phẩm cuối, đó là lý do các hệ thống quan trọng cần được xem xét độc lập.",
+          "highlights": [
+            "subtle bug"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "obvious bug",
+          "meaningVi": "lỗi hiển nhiên",
+          "note": "A mistake that is easy to see, for example a crash on startup."
+        },
+        {
+          "word": "glaring bug",
+          "meaningVi": "lỗi rành rành",
+          "note": "An error so clear that everybody should have noticed it."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "subtle",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "tinh vi, khó nhận thấy"
+    },
+    {
+      "word": "subtlety",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tinh vi"
+    },
+    {
+      "word": "subtly",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách tinh tế"
+    },
+    {
+      "word": "bug",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lỗi phần mềm"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a subtle bug + in / with + noun",
+      "example": "There's a subtle bug with how we parse dates.",
+      "exampleVi": "Có một lỗi tinh vi trong cách chúng ta phân tích ngày tháng."
+    },
+    {
+      "pattern": "the bug is subtle: + clause",
+      "example": "The bug is subtle: it only happens after midnight UTC.",
+      "exampleVi": "Lỗi này tinh vi: nó chỉ xảy ra sau nửa đêm UTC."
+    },
+    {
+      "pattern": "subtle bugs + that + verb",
+      "example": "Subtle bugs that appear only in production are the hardest to fix.",
+      "exampleVi": "Những lỗi tinh vi chỉ xuất hiện ở production là khó sửa nhất."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "It's a subtle bug, because it crashes the whole app.",
+      "correct": "It's a nasty bug because it crashes the whole app; a subtle one has small symptoms.",
+      "explanationVi": "Subtle là khó nhận thấy, không phải nghiêm trọng; crash toàn bộ app thì rõ ràng chứ không tinh vi."
+    },
+    {
+      "incorrect": "It was a subtil bug.",
+      "correct": "It was a subtle bug.",
+      "explanationVi": "Chính tả: subtle (chữ b câm, đuôi -tle)."
+    },
+    {
+      "incorrect": "We found subtle bug yesterday.",
+      "correct": "We found a subtle bug yesterday.",
+      "explanationVi": "Bug là danh từ đếm được, cần mạo từ a hoặc số nhiều."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "serious bug",
+      "explanationVi": "Serious/critical nói về mức độ nghiêm trọng; subtle nói về độ khó nhận ra. Một lỗi tinh vi có thể rất nghiêm trọng hoặc nhẹ.",
+      "example": "The subtle bug was serious because it changed customers' totals by a few cents."
+    },
+    {
+      "word": "subtle (daily)",
+      "explanationVi": "Ngoài tech, subtle còn mô tả sự khác biệt nhỏ như màu sắc, mùi vị, hương vị; không chỉ dùng cho lỗi.",
+      "example": "The salad has a subtle lemon flavour."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral technical collocation; common in code reviews, blog posts and postmortems. \"Subtle\" itself is also used in formal writing about differences and influences.",
+  "ukUsNote": "Same in British and American English; American speakers often flap the t in \"subtle\".",
+  "mnemonic": "Subtle (b câm) = sub-tle, nhẹ nhàng như tiếng lách tách. Subtle bug là lỗi lách tách nhỏ, dễ bỏ qua nhưng làm hỏng kết quả.",
+  "usageNotes": [
+    "Ví dụ tinh vi điển hình: race condition, off-by-one, timezone, rounding, null handling.",
+    "Test xanh không có nghĩa là không có subtle bug.",
+    "Khi mô tả: \"The bug is subtle because...\" rồi giải thích lý do."
+  ],
+  "relatedWords": [
+    "race condition",
+    "off-by-one error",
+    "edge case",
+    "root cause",
+    "regression",
+    "flaky test"
+  ],
+  "tags": [
+    "debugging",
+    "quality",
+    "code-review"
+  ]
+}

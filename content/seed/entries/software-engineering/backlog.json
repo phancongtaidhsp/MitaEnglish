@@ -1,0 +1,343 @@
+{
+  "headword": "backlog",
+  "lemma": "backlog",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Planning",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈbæk.lɒɡ/",
+    "us": "/ˈbæk.lɑːɡ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "backlogs",
+        "prepositions": [
+          "of",
+          "for"
+        ],
+        "notesVi": "Danh từ đếm được, thường đi với \"of\": a backlog of bug reports. Ở dạng chung có thể dùng như danh từ không đếm được: We have a huge backlog. Viết liền một từ."
+      },
+      "meaningVi": "Đống việc tồn đọng: lượng công việc hoặc yêu cầu đã đến nhưng chưa được xử lý, ngày càng dồn lại.",
+      "definitionEn": "An amount of work or tasks that should have been done already but is still waiting to be dealt with.",
+      "senseNoteVi": "Dùng cho bug, ticket hỗ trợ, đơn hàng, email, hồ sơ. Thường mang sắc thái tiêu cực: backlog lớn = đội đang quá tải. Collocation hay gặp: clear the backlog, build up a backlog.",
+      "synonyms": [
+        {
+          "word": "pile-up",
+          "meaningVi": "sự chất đống",
+          "partOfSpeech": "NOUN",
+          "note": "Informal and visual; used for tasks or traffic that gather quickly. Backlog sounds more formal and organised.",
+          "example": "There was a pile-up of unanswered emails after the holiday."
+        },
+        {
+          "word": "accumulation",
+          "meaningVi": "sự tích tụ",
+          "partOfSpeech": "NOUN",
+          "note": "Formal, neutral; the process of things gathering over time, without the idea that they are late.",
+          "example": "The accumulation of old tickets made the board hard to read."
+        },
+        {
+          "word": "build-up",
+          "meaningVi": "sự dồn lại",
+          "partOfSpeech": "NOUN",
+          "note": "Close in meaning; describes growth over time, but does not always mean unfinished work (a build-up of tension).",
+          "example": "A build-up of orders slowed the warehouse down."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a backlog of",
+          "meaningVi": "một đống ... tồn đọng",
+          "example": "We inherited a backlog of two hundred unresolved bug reports.",
+          "exampleVi": "Chúng tôi thừa hưởng một đống hai trăm báo cáo lỗi chưa giải quyết.",
+          "highlights": [
+            "a backlog of"
+          ]
+        },
+        {
+          "phrase": "clear the backlog",
+          "meaningVi": "xử lý hết đống tồn",
+          "example": "The team spent a whole sprint trying to clear the backlog of support tickets.",
+          "exampleVi": "Đội đã dành cả một sprint để xử lý hết đống ticket hỗ trợ tồn đọng.",
+          "highlights": [
+            "clear the backlog"
+          ]
+        },
+        {
+          "phrase": "build up a backlog",
+          "meaningVi": "để việc dồn lại",
+          "example": "If we ignore the dependency updates now, we will build up a backlog that is painful later.",
+          "exampleVi": "Nếu bây giờ bỏ qua việc cập nhật dependency, ta sẽ dồn một đống việc đau đầu về sau.",
+          "highlights": [
+            "build up a backlog"
+          ]
+        },
+        {
+          "phrase": "a growing backlog",
+          "meaningVi": "đống việc ngày một lớn",
+          "example": "A growing backlog of failed jobs showed that the workers were too slow.",
+          "exampleVi": "Đống job lỗi ngày một lớn cho thấy các worker quá chậm.",
+          "highlights": [
+            "A growing backlog"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Operations stand-up",
+          "en": "The support backlog doubled after the release, so two of us will answer tickets until it's under control.",
+          "vi": "Đống ticket hỗ trợ tồn đọng tăng gấp đôi sau bản phát hành, nên hai người trong chúng ta sẽ trả lời ticket cho đến khi kiểm soát được.",
+          "highlights": [
+            "backlog"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Monitoring a message queue",
+          "en": "The consumer is down and there is already a backlog of about forty thousand messages.",
+          "vi": "Consumer đang chết và đã có đống khoảng bốn mươi nghìn message tồn đọng.",
+          "highlights": [
+            "backlog"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Back from holiday",
+          "en": "After two weeks away, I have a huge backlog of emails to read.",
+          "vi": "Sau hai tuần đi vắng, tôi có cả đống email tồn đọng cần đọc.",
+          "highlights": [
+            "backlog"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "backlogs",
+        "prepositions": [
+          "in",
+          "on",
+          "to"
+        ],
+        "notesVi": "Trong Agile: the product backlog / sprint backlog; add something to the backlog; an item in the backlog. Thường có mạo từ the vì mỗi đội thường có một backlog."
+      },
+      "meaningVi": "Backlog (Agile): danh sách có thứ tự ưu tiên của mọi việc cần làm cho sản phẩm hoặc cho sprint hiện tại, như tính năng, bug và việc kỹ thuật.",
+      "definitionEn": "In agile work, an ordered list of everything the team may need to do on a product, such as features, bugs and improvements.",
+      "senseNoteVi": "Khác nghĩa đống việc tồn đọng: ở đây không mang nghĩa tiêu cực. Product owner sắp xếp thứ tự, việc quan trọng nhất ở trên cùng. Product backlog = toàn bộ danh sách; sprint backlog = phần đã chọn cho sprint này.",
+      "synonyms": [
+        {
+          "word": "to-do list",
+          "meaningVi": "danh sách việc cần làm",
+          "partOfSpeech": "NOUN",
+          "note": "Everyday word for any list of tasks. A backlog is shared, ordered by priority and kept up to date by the team.",
+          "example": "My to-do list for today has five items."
+        },
+        {
+          "word": "task list",
+          "meaningVi": "danh sách công việc",
+          "partOfSpeech": "NOUN",
+          "note": "Neutral and general; it does not suggest priority order or an agile process.",
+          "example": "The task list for the release is on the wall."
+        },
+        {
+          "word": "work queue",
+          "meaningVi": "hàng đợi công việc",
+          "partOfSpeech": "NOUN",
+          "note": "Suggests items handled strictly in order; a backlog is regularly re-ordered by priority.",
+          "example": "Requests go into the work queue and are handled one by one."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "groom / refine the backlog",
+          "meaningVi": "rà soát, làm mịn backlog",
+          "example": "We refine the backlog every Wednesday so stories are ready for planning.",
+          "exampleVi": "Chúng tôi rà soát backlog mỗi thứ Tư để các story sẵn sàng cho buổi planning.",
+          "highlights": [
+            "refine the backlog"
+          ]
+        },
+        {
+          "phrase": "add to the backlog",
+          "meaningVi": "thêm vào backlog",
+          "example": "I'll add this idea to the backlog, but we can't promise a date.",
+          "exampleVi": "Tôi sẽ thêm ý tưởng này vào backlog nhưng chưa thể hứa ngày nào.",
+          "highlights": [
+            "add this idea to the backlog"
+          ]
+        },
+        {
+          "phrase": "the product backlog",
+          "meaningVi": "product backlog",
+          "example": "The product owner owns the product backlog and decides its order.",
+          "exampleVi": "Product owner sở hữu product backlog và quyết định thứ tự của nó.",
+          "highlights": [
+            "the product backlog"
+          ]
+        },
+        {
+          "phrase": "top of the backlog",
+          "meaningVi": "đầu backlog",
+          "example": "Security fixes should always sit at the top of the backlog.",
+          "exampleVi": "Các bản vá bảo mật luôn nên nằm ở đầu backlog.",
+          "highlights": [
+            "top of the backlog"
+          ]
+        },
+        {
+          "phrase": "sprint backlog",
+          "meaningVi": "sprint backlog",
+          "example": "Nothing new enters the sprint backlog once the sprint has started.",
+          "exampleVi": "Không có gì mới được vào sprint backlog khi sprint đã bắt đầu.",
+          "highlights": [
+            "sprint backlog"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Let's pull the top five items from the backlog and see what fits in this sprint.",
+          "vi": "Hãy lấy năm hạng mục đầu tiên trong backlog và xem cái nào vừa với sprint này.",
+          "highlights": [
+            "backlog"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a stakeholder",
+          "en": "Dark mode is in the backlog, but it ranks below the payment fixes, so I can't give you a date.",
+          "vi": "Dark mode đang ở trong backlog nhưng xếp dưới các bản sửa thanh toán, nên tôi chưa thể cho anh ngày cụ thể.",
+          "highlights": [
+            "backlog"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a team you worked in",
+          "en": "Our product owner kept an ordered backlog, so we always knew what to work on next.",
+          "vi": "Product owner của chúng tôi giữ một backlog có thứ tự nên ai cũng biết việc tiếp theo là gì.",
+          "highlights": [
+            "backlog"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business and management",
+          "en": "Keeping a prioritised backlog allows organisations to respond quickly when customer needs change.",
+          "vi": "Duy trì một backlog được ưu tiên cho phép các tổ chức phản ứng nhanh khi nhu cầu khách hàng thay đổi.",
+          "highlights": [
+            "backlog"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a home project",
+          "en": "I keep a little backlog in my notes app: fix the shelf, repaint the door, clean the garage.",
+          "vi": "Tôi giữ một backlog nhỏ trong app ghi chú: sửa cái kệ, sơn lại cánh cửa, dọn ga-ra.",
+          "highlights": [
+            "backlog"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "backlog",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc tồn đọng; danh sách việc ưu tiên"
+    },
+    {
+      "word": "product backlog",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "backlog của sản phẩm"
+    },
+    {
+      "word": "sprint backlog",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "backlog của sprint"
+    },
+    {
+      "word": "backlogged",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị tồn đọng (a backlogged queue)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a backlog of + plural noun",
+      "example": "There is a backlog of pull requests waiting for review.",
+      "exampleVi": "Có một đống pull request đang chờ review."
+    },
+    {
+      "pattern": "move / pull + item + from/into the backlog",
+      "example": "We moved the refactoring task back into the backlog.",
+      "exampleVi": "Chúng tôi đưa việc refactor trở lại backlog."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have many backlogs of bugs.",
+      "correct": "We have a large backlog of bugs.",
+      "explanationVi": "Khi nói chung về đống việc tồn, dùng một backlog lớn (a large backlog), không dùng \"many backlogs\"."
+    },
+    {
+      "incorrect": "Add it to the backlog list.",
+      "correct": "Add it to the backlog.",
+      "explanationVi": "Backlog tự nó đã là một danh sách; không cần thêm \"list\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "roadmap",
+      "explanationVi": "Roadmap là kế hoạch dài hạn theo mục tiêu và mốc thời gian; backlog là danh sách việc chi tiết, có thứ tự để làm.",
+      "example": "The roadmap shows the quarter's goals; the backlog holds the stories that deliver them."
+    },
+    {
+      "word": "queue",
+      "explanationVi": "Queue xử lý lần lượt theo thứ tự vào; backlog agile được sắp xếp lại theo ưu tiên.",
+      "example": "Tickets sit in a queue, but the product owner re-orders the backlog."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được ở mọi ngữ cảnh công việc. Nghĩa Agile bắt buộc biết với kỹ sư làm việc trong đội Scrum.",
+  "ukUsNote": "Phát âm khác nhẹ: UK /ˈbæk.lɒɡ/, US /ˈbæk.lɑːɡ/; nghĩa như nhau.",
+  "mnemonic": "Back (phía sau) + log (khúc gỗ/bản ghi): việc bị đẩy ra sau, xếp thành đống chờ.",
+  "usageNotes": [
+    "Backlog refinement (trước đây gọi là grooming) là buổi làm rõ và ước lượng các story.",
+    "\"Backlog\" nghĩa tồn đọng cũng dùng cho đơn hàng, hồ sơ, vụ án."
+  ],
+  "relatedWords": [
+    "sprint",
+    "user story",
+    "prioritise",
+    "roadmap",
+    "ticket",
+    "queue"
+  ],
+  "tags": [
+    "agile",
+    "planning",
+    "process"
+  ]
+}

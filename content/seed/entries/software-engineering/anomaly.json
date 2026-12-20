@@ -1,0 +1,250 @@
+{
+  "headword": "anomaly",
+  "lemma": "anomaly",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Monitoring",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/əˈnɒm.ə.li/",
+    "us": "/əˈnɑː.mə.li/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "anomalies",
+        "prepositions": [
+          "in",
+          "of",
+          "between"
+        ],
+        "notesVi": "Danh từ đếm được: an anomaly, two anomalies. Mẫu: an anomaly in the data / in the logs. Tính từ: anomalous /əˈnɒm.ə.ləs/."
+      },
+      "meaningVi": "Điểm bất thường: điều gì đó khác với mức bình thường hay mẫu đã dự đoán, thường cần được điều tra.",
+      "definitionEn": "Something that is different from what is normal or expected, especially a result or pattern in data that does not fit.",
+      "senseNoteVi": "Trong kỹ thuật: anomaly detection (phát hiện bất thường) trong log, traffic, giao dịch. Anomaly chưa chắc là lỗi: có thể là sự cố, tấn công, hoặc chỉ là một sự kiện lạ nhưng vô hại. Khác error (lỗi đã xác định).",
+      "synonyms": [
+        {
+          "word": "irregularity",
+          "meaningVi": "sự bất thường",
+          "partOfSpeech": "NOUN",
+          "note": "Slightly formal; something that breaks a regular pattern, often used in accounting and audits. Usually points to a process problem.",
+          "example": "The auditors found several irregularities in the invoices."
+        },
+        {
+          "word": "oddity",
+          "meaningVi": "điều kỳ lạ",
+          "partOfSpeech": "NOUN",
+          "note": "Informal and mild: just something strange, not necessarily a problem.",
+          "example": "One oddity in the logs was a request sent at exactly midnight every day."
+        },
+        {
+          "word": "deviation",
+          "meaningVi": "sự lệch khỏi chuẩn",
+          "partOfSpeech": "NOUN",
+          "note": "A measurable difference from a standard or average; common in statistics. It describes the gap, not the strange item itself.",
+          "example": "A deviation of ten percent from the forecast is acceptable."
+        },
+        {
+          "word": "aberration",
+          "meaningVi": "sự khác thường, sai lệch",
+          "partOfSpeech": "NOUN",
+          "note": "Formal and stronger: a departure from what is normal or right, often a one-off. Less technical than anomaly.",
+          "example": "The poor result was an aberration; the team usually scores much higher."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "anomaly detection",
+          "meaningVi": "phát hiện bất thường",
+          "example": "Anomaly detection watches payment traffic and warns the fraud team about strange patterns.",
+          "exampleVi": "Hệ thống phát hiện bất thường theo dõi lưu lượng thanh toán và cảnh báo đội chống gian lận về các mẫu lạ.",
+          "highlights": [
+            "Anomaly detection"
+          ]
+        },
+        {
+          "phrase": "detect an anomaly",
+          "meaningVi": "phát hiện một điểm bất thường",
+          "example": "The model can detect an anomaly within a minute of it appearing.",
+          "exampleVi": "Mô hình có thể phát hiện một điểm bất thường trong vòng một phút sau khi nó xuất hiện.",
+          "highlights": [
+            "detect an anomaly"
+          ]
+        },
+        {
+          "phrase": "a statistical anomaly",
+          "meaningVi": "một bất thường thống kê",
+          "example": "The spike turned out to be a statistical anomaly and not a real trend.",
+          "exampleVi": "Cú tăng vọt hóa ra chỉ là một bất thường thống kê chứ không phải xu hướng thật.",
+          "highlights": [
+            "a statistical anomaly"
+          ]
+        },
+        {
+          "phrase": "investigate an anomaly",
+          "meaningVi": "điều tra một bất thường",
+          "example": "Someone needs to investigate the anomaly before the monthly report goes out.",
+          "exampleVi": "Cần có người điều tra bất thường này trước khi báo cáo tháng được gửi đi.",
+          "highlights": [
+            "investigate the anomaly"
+          ]
+        },
+        {
+          "phrase": "flag an anomaly",
+          "meaningVi": "đánh dấu một bất thường",
+          "example": "The script flags any anomaly larger than three standard deviations.",
+          "exampleVi": "Đoạn script đánh dấu mọi bất thường lớn hơn ba độ lệch chuẩn.",
+          "highlights": [
+            "flags any anomaly"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Dashboard review",
+          "en": "The dashboard flagged an anomaly: sign-ups from one country tripled in an hour.",
+          "vi": "Dashboard đánh dấu một bất thường: lượng đăng ký từ một quốc gia tăng gấp ba chỉ trong một giờ.",
+          "highlights": [
+            "anomaly"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security meeting",
+          "en": "Our model detects anomalies in login behaviour and sends the security team an alert.",
+          "vi": "Mô hình của chúng tôi phát hiện các bất thường trong hành vi đăng nhập và gửi cảnh báo cho đội bảo mật.",
+          "highlights": [
+            "anomalies"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging session",
+          "en": "I found one anomaly in the logs: the same user ID appears with two different timezones, and I can't explain it yet.",
+          "vi": "Tôi tìm thấy một điểm bất thường trong log: cùng một user ID xuất hiện với hai múi giờ khác nhau, và tôi chưa giải thích được.",
+          "highlights": [
+            "anomaly"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe something that surprised you",
+          "en": "When I checked my electricity bill, there was one huge anomaly in July, and it turned out the air-conditioner had been running all week.",
+          "vi": "Khi kiểm tra hóa đơn tiền điện, tôi thấy một điểm bất thường rất lớn ở tháng Bảy, và hóa ra máy lạnh đã chạy cả tuần.",
+          "highlights": [
+            "anomaly"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Science and research",
+          "en": "Researchers should not discard an anomaly in their data without investigating it, because unexpected results have often led to major discoveries.",
+          "vi": "Các nhà nghiên cứu không nên bỏ qua một điểm bất thường trong dữ liệu mà không điều tra, vì những kết quả bất ngờ thường dẫn tới các khám phá lớn.",
+          "highlights": [
+            "anomaly"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Commuting",
+          "en": "The bus was on time today, which is quite an anomaly.",
+          "vi": "Hôm nay xe buýt đến đúng giờ, đúng là một chuyện bất thường.",
+          "highlights": [
+            "anomaly"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "anomaly",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điểm bất thường"
+    },
+    {
+      "word": "anomalous",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bất thường"
+    },
+    {
+      "word": "anomalously",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách bất thường"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "an anomaly in + data / logs / results",
+      "example": "There is an anomaly in last night's batch results.",
+      "exampleVi": "Có một điểm bất thường trong kết quả batch đêm qua."
+    },
+    {
+      "pattern": "anomaly + detection / report / score",
+      "example": "The anomaly score of this request is very high.",
+      "exampleVi": "Điểm bất thường của request này rất cao."
+    },
+    {
+      "pattern": "be an anomaly",
+      "example": "This slow response is an anomaly; the others are fine.",
+      "exampleVi": "Phản hồi chậm này là bất thường; các phản hồi khác đều ổn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "There are many anomaly in the data.",
+      "correct": "There are many anomalies in the data.",
+      "explanationVi": "Anomaly là danh từ đếm được; số nhiều là anomalies (y → ies)."
+    },
+    {
+      "incorrect": "The anomaly is a bug, so we should fix it immediately.",
+      "correct": "The anomaly may be a bug, so we should investigate it first.",
+      "explanationVi": "Anomaly chỉ là điều bất thường, chưa chắc là lỗi; cần điều tra trước khi kết luận."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "outlier",
+      "explanationVi": "Outlier = một điểm dữ liệu nằm xa phần còn lại (khái niệm thống kê). Anomaly = điều bất thường đáng chú ý, thường cần điều tra như một sự cố hoặc gian lận.",
+      "example": "The statistician removed one outlier; the engineer investigated one anomaly."
+    },
+    {
+      "word": "error",
+      "explanationVi": "Error = lỗi đã xác định (sai về kết quả hay xử lý). Anomaly = hành vi lạ chưa rõ có phải lỗi hay không.",
+      "example": "The anomaly in the traffic was not an error; it was a marketing campaign."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thông dụng trong dữ liệu, khoa học, tài chính, an ninh mạng. Trong hội thoại thường ngày người ta hay nói \"something odd / weird\".",
+  "ukUsNote": "Cách viết giống nhau. Phát âm: Anh /əˈnɒm.ə.li/, Mỹ /əˈnɑː.mə.li/.",
+  "mnemonic": "A-nom-a-ly nghe giống \"a normal\" bị đảo: \"a-NOM-aly\" = không bình thường (an- = không + nomos = quy luật).",
+  "usageNotes": [
+    "Nhấn âm thứ hai: a-NOM-a-ly.",
+    "Từ gốc Hy Lạp: an- (không) + homalos (đều, bằng phẳng).",
+    "\"Anomaly detection\" là nhóm kỹ thuật học máy hay dùng để tìm giao dịch gian lận hoặc lưu lượng tấn công."
+  ],
+  "relatedWords": [
+    "outlier",
+    "spike",
+    "irregularity",
+    "deviation",
+    "alert",
+    "fraud detection"
+  ],
+  "tags": [
+    "monitoring",
+    "data",
+    "security"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "headword": "leaky abstraction",
+  "lemma": "leaky abstraction",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌliː.ki æbˈstræk.ʃən/",
+    "us": "/ˌliː.ki æbˈstræk.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "over"
+        ],
+        "notesVi": "Cụm danh từ đếm được: a leaky abstraction, many leaky abstractions. Tính từ leaky (bị rò rỉ) đứng trước danh từ. Động từ đi cùng: the abstraction leaks / details leak through. Cụm nổi tiếng: the Law of Leaky Abstractions."
+      },
+      "meaningVi": "Lớp trừu tượng bị rò rỉ: lớp được thiết kế để che chi tiết bên trong nhưng đôi khi để lộ chúng ra, buộc người dùng vẫn phải hiểu cách nó hoạt động.",
+      "definitionEn": "A simple layer meant to hide how something works, but which sometimes shows the hidden details and causes surprises.",
+      "senseNoteVi": "Cụm thuật ngữ do Joel Spolsky phổ biến (The Law of Leaky Abstractions, 2002): mọi lớp trừu tượng không tầm thường đều ít nhiều rò rỉ. Ví dụ ORM che SQL nhưng khi chậm bạn vẫn phải xem câu truy vấn thật. Khác với 'abstraction' nói chung: đây là khi lớp che bị hở và lộ chi tiết.",
+      "synonyms": [],
+      "synonymException": "Leaky abstraction is a specific technical term with no exact one-word synonym. Words such as 'failed abstraction' or 'bad abstraction' are looser and do not carry the idea that the hidden details leak through.",
+      "collocations": [
+        {
+          "phrase": "law of leaky abstractions",
+          "meaningVi": "định luật về lớp trừu tượng rò rỉ",
+          "example": "The law of leaky abstractions says every convenient layer will eventually surprise you.",
+          "exampleVi": "Định luật về lớp trừu tượng rò rỉ nói rằng mọi lớp tiện lợi cuối cùng đều sẽ làm bạn bất ngờ.",
+          "highlights": [
+            "law of leaky abstractions"
+          ]
+        },
+        {
+          "phrase": "an abstraction leaks",
+          "meaningVi": "lớp trừu tượng bị rò rỉ",
+          "example": "An abstraction leaks the moment performance matters more than convenience.",
+          "exampleVi": "Một lớp trừu tượng bắt đầu rò rỉ ngay khi hiệu năng quan trọng hơn sự tiện lợi.",
+          "highlights": [
+            "abstraction leaks"
+          ]
+        },
+        {
+          "phrase": "implementation details leak",
+          "meaningVi": "chi tiết cài đặt bị lộ ra",
+          "example": "When implementation details leak through the API, callers start depending on them.",
+          "exampleVi": "Khi chi tiết cài đặt lộ ra qua API, người gọi bắt đầu phụ thuộc vào chúng.",
+          "highlights": [
+            "details leak"
+          ]
+        },
+        {
+          "phrase": "leaky abstraction over",
+          "meaningVi": "lớp trừu tượng rò rỉ bên trên",
+          "example": "The wrapper is a leaky abstraction over the network, since timeouts still show up as exceptions.",
+          "exampleVi": "Lớp bọc này là một lớp trừu tượng rò rỉ trên mạng, vì timeout vẫn xuất hiện dưới dạng exception.",
+          "highlights": [
+            "leaky abstraction over"
+          ]
+        },
+        {
+          "phrase": "leak through",
+          "meaningVi": "lộ ra qua",
+          "example": "Database error codes leak through our service layer.",
+          "exampleVi": "Mã lỗi của cơ sở dữ liệu lộ ra qua lớp dịch vụ của chúng tôi.",
+          "highlights": [
+            "leak through"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This repository claims to hide the database, but callers have to pass SQL column names, so it's a leaky abstraction.",
+          "vi": "Repository này tuyên bố che cơ sở dữ liệu, nhưng người gọi phải truyền tên cột SQL, nên đây là một lớp trừu tượng rò rỉ.",
+          "highlights": [
+            "leaky abstraction"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance debugging",
+          "en": "The ORM is a leaky abstraction: it looks like a simple list, yet it ran one query per row and slowed the page down.",
+          "vi": "ORM là một lớp trừu tượng rò rỉ: nhìn như một danh sách đơn giản nhưng thực ra chạy một truy vấn cho mỗi dòng và làm trang chậm đi.",
+          "highlights": [
+            "leaky abstraction"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "Mounting a network drive like a local folder is a leaky abstraction, because a dropped connection suddenly breaks code that never expected failures.",
+          "vi": "Gắn ổ đĩa mạng như một thư mục cục bộ là lớp trừu tượng rò rỉ, vì mất kết nối bất ngờ làm hỏng code vốn không lường trước lỗi.",
+          "highlights": [
+            "leaky abstraction"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe something that did not work as expected",
+          "en": "My phone plan says 'unlimited data', but it slows down after a certain amount, which is like a leaky abstraction: the simple promise hides a rule that suddenly appears.",
+          "vi": "Gói cước điện thoại của tôi ghi 'dữ liệu không giới hạn', nhưng bị chậm sau một mức nhất định, giống như lớp trừu tượng rò rỉ: lời hứa đơn giản che một quy tắc bỗng lộ ra.",
+          "highlights": [
+            "leaky abstraction"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and society",
+          "en": "GPS navigation can become a leaky abstraction for drivers: it hides the map until the signal drops, and then people discover they cannot read one.",
+          "vi": "Định vị GPS có thể trở thành lớp trừu tượng rò rỉ với người lái xe: nó che bản đồ cho đến khi mất tín hiệu, rồi người ta phát hiện mình không đọc được bản đồ.",
+          "highlights": [
+            "leaky abstraction"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Online shopping",
+          "en": "'Free delivery' turned out to be a leaky abstraction: at checkout a handling fee appeared that the banner never mentioned.",
+          "vi": "'Giao hàng miễn phí' hóa ra là lớp trừu tượng rò rỉ: đến lúc thanh toán mới hiện phí xử lý mà banner không hề nhắc.",
+          "highlights": [
+            "leaky abstraction"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "leak",
+      "partOfSpeech": "VERB",
+      "meaningVi": "rò rỉ, để lộ ra"
+    },
+    {
+      "word": "leak",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự rò rỉ; lỗ rò"
+    },
+    {
+      "word": "leaky",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị rò rỉ, hở"
+    },
+    {
+      "word": "abstraction",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự trừu tượng hóa"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X is a leaky abstraction over Y",
+      "example": "The SDK is a leaky abstraction over the REST API.",
+      "exampleVi": "SDK là lớp trừu tượng rò rỉ trên REST API."
+    },
+    {
+      "pattern": "details leak through + the abstraction/layer",
+      "example": "Connection errors leak through the wrapper.",
+      "exampleVi": "Lỗi kết nối lộ ra qua lớp bọc."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This is a leak abstraction.",
+      "correct": "This is a leaky abstraction.",
+      "explanationVi": "Phải dùng tính từ leaky (có đuôi -y), không dùng danh từ leak để bổ nghĩa."
+    },
+    {
+      "incorrect": "A leaky abstraction is an abstraction that has a bug.",
+      "correct": "A leaky abstraction is a layer that cannot fully hide how things really work.",
+      "explanationVi": "Leaky abstraction không nhất thiết do lỗi code mà do bản chất việc che giấu không bao giờ hoàn hảo."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "memory leak",
+      "explanationVi": "Memory leak = bộ nhớ bị chiếm mà không giải phóng; leaky abstraction = lớp che lộ chi tiết. Hai khái niệm không liên quan.",
+      "example": "A memory leak crashed the server, while a leaky abstraction made the code harder to understand."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Technical term used in design discussions, blogs and code review; the figurative use in general conversation is playful and informal.",
+  "ukUsNote": "No difference between British and American English.",
+  "mnemonic": "Hình dung: một cái xô (lớp che) bị thủng, chi tiết bên trong rỉ ra ngoài dù bạn cố che.",
+  "usageNotes": [
+    "Nên nói rõ lớp trừu tượng nào rò rỉ và chi tiết nào bị lộ (SQL, mạng, bộ nhớ...).",
+    "Không có nghĩa lớp trừu tượng vô dụng; chỉ nhắc rằng bạn vẫn nên hiểu thứ bên dưới."
+  ],
+  "relatedWords": [
+    "abstraction",
+    "implementation detail",
+    "encapsulation",
+    "under the hood"
+  ],
+  "tags": [
+    "design",
+    "architecture"
+  ]
+}

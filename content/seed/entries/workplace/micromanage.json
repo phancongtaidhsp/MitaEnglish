@@ -1,0 +1,255 @@
+{
+  "headword": "micromanage",
+  "lemma": "micromanage",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Leadership and mentoring",
+  "subtopic": "Management styles",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌmaɪ.krəʊˈmæn.ɪdʒ/",
+    "us": "/ˌmaɪ.kroʊˈmæn.ɪdʒ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "micromanages",
+          "pastSimple": "micromanaged",
+          "pastParticiple": "micromanaged",
+          "presentParticiple": "micromanaging",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Dùng có hoặc không có tân ngữ: He micromanages everything. / He tends to micromanage. Dạng danh động từ thường gặp: stop micromanaging, a micromanaging boss."
+      },
+      "meaningVi": "Quản lý quá chi li: kiểm soát và can thiệp vào từng chi tiết nhỏ của công việc người khác, thay vì để họ tự làm.",
+      "definitionEn": "To control every small part of other people's work so closely that they have little freedom to decide anything.",
+      "senseNoteVi": "Mang nghĩa tiêu cực, thường nói về sếp hoặc trưởng nhóm. Ví dụ: kiểm tra từng dòng code, yêu cầu báo cáo mỗi giờ, sửa cả những quyết định nhỏ.",
+      "synonyms": [
+        {
+          "word": "control",
+          "meaningVi": "kiểm soát",
+          "partOfSpeech": "VERB",
+          "note": "Much more general; it can be good or bad and does not suggest focus on tiny details.",
+          "example": "He controls the budget, but he lets each team decide how to spend it."
+        },
+        {
+          "word": "hover over",
+          "meaningVi": "lởn vởn quanh ai",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and physical: someone standing near you and watching your work. Micromanage also covers remote control by messages.",
+          "example": "My old boss used to hover over my desk during every deployment."
+        },
+        {
+          "word": "breathe down someone's neck",
+          "meaningVi": "theo sát ai đến ngạt thở",
+          "partOfSpeech": "IDIOM",
+          "note": "Informal idiom with a strong feeling of pressure; very close in meaning.",
+          "example": "I can't think when the client breathes down my neck every hour."
+        },
+        {
+          "word": "oversupervise",
+          "meaningVi": "giám sát quá mức",
+          "partOfSpeech": "VERB",
+          "note": "Rare and neutral; says only that supervision is too much, without the feeling of control that micromanage has.",
+          "example": "Experienced engineers need little guidance, and oversupervising them wastes time."
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "tend to micromanage",
+          "meaningVi": "có xu hướng quản lý chi li",
+          "example": "New team leads often tend to micromanage because they are afraid of mistakes.",
+          "exampleVi": "Các trưởng nhóm mới thường có xu hướng quản lý chi li vì sợ sai sót.",
+          "highlights": [
+            "tend to micromanage"
+          ]
+        },
+        {
+          "phrase": "stop micromanaging",
+          "meaningVi": "thôi quản lý chi li",
+          "example": "Once I stopped micromanaging, the team delivered faster.",
+          "exampleVi": "Khi tôi thôi quản lý chi li, nhóm giao hàng nhanh hơn.",
+          "highlights": [
+            "stopped micromanaging"
+          ]
+        },
+        {
+          "phrase": "a micromanaging boss",
+          "meaningVi": "một ông sếp quản lý chi li",
+          "example": "Working for a micromanaging boss drained my energy.",
+          "exampleVi": "Làm việc cho một ông sếp quản lý chi li khiến tôi kiệt sức.",
+          "highlights": [
+            "a micromanaging boss"
+          ]
+        },
+        {
+          "phrase": "micromanage the team",
+          "meaningVi": "quản lý chi li cả nhóm",
+          "example": "Please don't micromanage the team; they know what to do.",
+          "exampleVi": "Xin đừng quản lý chi li cả nhóm; họ biết mình cần làm gì.",
+          "highlights": [
+            "micromanage the team"
+          ]
+        },
+        {
+          "phrase": "accused of micromanaging",
+          "meaningVi": "bị cáo buộc quản lý chi li",
+          "example": "She was accused of micromanaging after asking for hourly updates.",
+          "exampleVi": "Cô ấy bị cho là quản lý chi li sau khi yêu cầu cập nhật hàng giờ.",
+          "highlights": [
+            "accused of micromanaging"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Feedback from a team member",
+          "en": "I feel you micromanage the pull requests; could you leave small style choices to the author?",
+          "vi": "Em cảm thấy anh quản lý chi li các pull request; anh có thể để những lựa chọn nhỏ về style cho người viết không?",
+          "highlights": [
+            "micromanage"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Manager reflection",
+          "en": "I realised I was micromanaging when I started asking for a screenshot of every finished task.",
+          "vi": "Tôi nhận ra mình đang quản lý chi li khi bắt đầu đòi ảnh chụp màn hình cho mỗi việc hoàn thành.",
+          "highlights": [
+            "micromanaging"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Skip-level meeting",
+          "en": "Several engineers said the previous manager micromanaged them, which is why they stopped sharing ideas.",
+          "vi": "Nhiều kỹ sư nói người quản lý trước đã kiểm soát họ quá chi li, đó là lý do họ ngừng chia sẻ ý tưởng.",
+          "highlights": [
+            "micromanaged"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Leadership",
+          "en": "In my opinion good leaders shouldn't micromanage, because people work better when they feel trusted.",
+          "vi": "Theo tôi, lãnh đạo giỏi không nên quản lý chi li, vì mọi người làm việc tốt hơn khi cảm thấy được tin tưởng.",
+          "highlights": [
+            "micromanage"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work and management",
+          "en": "Managers who micromanage their staff often reduce creativity and increase stress in the workplace.",
+          "vi": "Những nhà quản lý kiểm soát nhân viên quá chi li thường làm giảm sự sáng tạo và tăng căng thẳng nơi làm việc.",
+          "highlights": [
+            "micromanage"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family trip",
+          "en": "My sister tried to micromanage our travel plans, down to the minute, and nobody enjoyed it.",
+          "vi": "Chị tôi cố quản lý chi li kế hoạch du lịch đến từng phút và không ai thấy vui.",
+          "highlights": [
+            "micromanage"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "delegate",
+          "meaningVi": "uỷ quyền",
+          "note": "To give someone a task and the freedom to do it their own way."
+        },
+        {
+          "word": "trust",
+          "meaningVi": "tin tưởng",
+          "note": "To believe people will do the work well without constant checks."
+        }
+      ],
+      "synonymException": null,
+      "collocationException": null
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "micromanage",
+      "partOfSpeech": "VERB",
+      "meaningVi": "quản lý chi li"
+    },
+    {
+      "word": "micromanagement",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự quản lý chi li"
+    },
+    {
+      "word": "micromanager",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người quản lý chi li"
+    },
+    {
+      "word": "manage",
+      "partOfSpeech": "VERB",
+      "meaningVi": "quản lý"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "micromanage + someone / something",
+      "example": "He micromanages every release note.",
+      "exampleVi": "Anh ấy kiểm soát chi li từng ghi chú phát hành."
+    },
+    {
+      "pattern": "be accused of / known for + micromanaging",
+      "example": "She is known for micromanaging junior staff.",
+      "exampleVi": "Cô ấy nổi tiếng vì quản lý nhân viên mới quá chi li."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "He is very micromanagement.",
+      "correct": "He is a micromanager. / He micromanages.",
+      "explanationVi": "Micromanagement là danh từ, không phải tính từ; dùng micromanager (người) hoặc động từ micromanage."
+    },
+    {
+      "incorrect": "She micromanaged about our work.",
+      "correct": "She micromanaged our work.",
+      "explanationVi": "Micromanage không cần giới từ about."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "supervise",
+      "explanationVi": "Supervise = giám sát công việc một cách bình thường và cần thiết, không mang nghĩa xấu. Micromanage = giám sát quá mức, can thiệp vào chi tiết nhỏ.",
+      "example": "A mentor should supervise a new hire, but not micromanage every commit."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Thường dùng trong văn nói và email nội bộ; trong văn bản trang trọng hơn có thể dùng \"excessive supervision\" hoặc \"overly controlling management style\".",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; phát âm /ˌmaɪkrəʊ-/ ở Anh, /ˌmaɪkroʊ-/ ở Mỹ.",
+  "mnemonic": "Micro (rất nhỏ) + manage (quản lý): quản lý đến cả những chi tiết nhỏ xíu, như đứng soi kính hiển vi vào công việc của người khác.",
+  "usageNotes": [
+    "Hầu hết dùng để phàn nàn hoặc phê bình; hiếm khi dùng như lời khen.",
+    "Ngược lại là có quyền tự chủ: autonomy, self-managing."
+  ],
+  "relatedWords": [
+    "delegate",
+    "autonomy",
+    "trust",
+    "control freak",
+    "hands-off"
+  ],
+  "tags": [
+    "leadership",
+    "management"
+  ]
+}

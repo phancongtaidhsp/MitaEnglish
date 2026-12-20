@@ -1,0 +1,233 @@
+{
+  "headword": "memory leak",
+  "lemma": "memory leak",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈmem.ər.i ˌliːk/",
+    "us": "/ˈmem.ɚ.i ˌliːk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "memory leaks",
+        "prepositions": [
+          "in",
+          "of"
+        ],
+        "notesVi": "Danh từ ghép đếm được: a memory leak, memory leaks. Phải có mạo từ: There is a memory leak in the cache. Động từ đi kèm: cause, fix, find, track down, introduce a memory leak. Tính từ/nói tắt: leaky, leaking memory."
+      },
+      "meaningVi": "Rò rỉ bộ nhớ: lỗi khiến chương trình chiếm ngày càng nhiều bộ nhớ vì không giải phóng vùng nhớ không dùng nữa, dẫn tới chậm dần hoặc bị crash.",
+      "definitionEn": "A programming error in which a program keeps using more and more of the computer's memory because it never frees the parts it no longer needs.",
+      "senseNoteVi": "Dấu hiệu: bộ nhớ tăng đều theo thời gian, restart thì hết rồi lại tăng; container bị OOMKilled. Hay gặp ở service chạy lâu (daemon, server), ứng dụng di động, trình duyệt. Tìm bằng heap snapshot / profiler. Cũng dùng nghĩa bóng: a brain drain / a leak of talent (ít gặp).",
+      "synonyms": [
+        {
+          "word": "resource leak",
+          "meaningVi": "rò rỉ tài nguyên",
+          "partOfSpeech": "NOUN",
+          "note": "Broader: includes file handles, connections and threads, not only memory. A memory leak is one kind of resource leak.",
+          "example": "The resource leak left thousands of database connections open."
+        }
+      ],
+      "synonymException": "No exact single-word synonym exists. \"Resource leak\" is broader (it also covers connections and file handles), and informal phrases such as \"memory bloat\" describe growth that is not necessarily a bug.",
+      "collocations": [
+        {
+          "phrase": "cause a memory leak",
+          "meaningVi": "gây rò rỉ bộ nhớ",
+          "example": "Forgetting to remove an event listener can cause a memory leak.",
+          "exampleVi": "Quên gỡ một event listener có thể gây rò rỉ bộ nhớ.",
+          "highlights": [
+            "cause a memory leak"
+          ]
+        },
+        {
+          "phrase": "fix a memory leak",
+          "meaningVi": "sửa lỗi rò rỉ bộ nhớ",
+          "example": "It took us two days to fix a memory leak in the image resizer.",
+          "exampleVi": "Chúng tôi mất hai ngày để sửa lỗi rò rỉ bộ nhớ trong bộ resize ảnh.",
+          "highlights": [
+            "fix a memory leak"
+          ]
+        },
+        {
+          "phrase": "track down a memory leak",
+          "meaningVi": "lần ra một lỗi rò rỉ bộ nhớ",
+          "example": "Heap snapshots helped me track down a memory leak in the WebSocket handler.",
+          "exampleVi": "Các heap snapshot giúp tôi lần ra lỗi rò rỉ bộ nhớ trong handler WebSocket.",
+          "highlights": [
+            "track down a memory leak"
+          ]
+        },
+        {
+          "phrase": "a slow memory leak",
+          "meaningVi": "một vụ rò rỉ bộ nhớ chậm",
+          "example": "A slow memory leak is the hardest kind to notice because nothing breaks for days.",
+          "exampleVi": "Rò rỉ bộ nhớ chậm là loại khó nhận ra nhất vì suốt nhiều ngày không có gì hỏng.",
+          "highlights": [
+            "slow memory leak"
+          ]
+        },
+        {
+          "phrase": "a memory leak in",
+          "meaningVi": "rò rỉ bộ nhớ trong",
+          "example": "There is a memory leak in the notification worker.",
+          "exampleVi": "Có một lỗi rò rỉ bộ nhớ trong worker thông báo.",
+          "highlights": [
+            "memory leak in"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging in production",
+          "en": "The pod restarts every six hours with OOMKilled, which smells like a memory leak.",
+          "vi": "Pod khởi động lại mỗi sáu tiếng với OOMKilled, nghe có mùi rò rỉ bộ nhớ.",
+          "highlights": [
+            "memory leak"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code investigation",
+          "en": "I took two heap snapshots an hour apart, and the growing list of event listeners is clearly the memory leak.",
+          "vi": "Tôi chụp hai heap snapshot cách nhau một giờ, và danh sách event listener ngày càng dài rõ ràng là nguyên nhân gây rò rỉ bộ nhớ.",
+          "highlights": [
+            "memory leak"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "We shipped a hotfix, but it is only a workaround; the memory leak is still in the cache layer.",
+          "vi": "Chúng tôi đã phát hành hotfix, nhưng chỉ là giải pháp tạm; lỗi rò rỉ bộ nhớ vẫn nằm ở tầng cache.",
+          "highlights": [
+            "memory leak"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Mobile phones",
+          "en": "My old phone got slower every day, and a friend said an app with a memory leak was probably using up all the RAM.",
+          "vi": "Điện thoại cũ của tôi chậm đi mỗi ngày, và một người bạn nói có lẽ một ứng dụng bị rò rỉ bộ nhớ đã dùng hết RAM.",
+          "highlights": [
+            "memory leak"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and reliability",
+          "en": "Even a small defect such as a memory leak can make software that runs for months crash at the worst possible moment, which is why long-running systems need thorough testing.",
+          "vi": "Ngay cả một lỗi nhỏ như rò rỉ bộ nhớ cũng có thể khiến phần mềm chạy suốt nhiều tháng bị sập vào thời điểm tệ nhất, vì vậy các hệ thống chạy lâu cần được kiểm thử kỹ.",
+          "highlights": [
+            "memory leak"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Video editing at home",
+          "en": "My laptop fan roars after a few hours of editing, so this video editor probably has a memory leak.",
+          "vi": "Quạt laptop kêu ầm ầm sau vài giờ chỉnh sửa, nên chắc phần mềm dựng video này bị rò rỉ bộ nhớ.",
+          "highlights": [
+            "memory leak"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "memory leak",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "rò rỉ bộ nhớ"
+    },
+    {
+      "word": "leak",
+      "partOfSpeech": "VERB",
+      "meaningVi": "rò rỉ (the app leaks memory)"
+    },
+    {
+      "word": "leaky",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "hay bị rò rỉ"
+    },
+    {
+      "word": "leakage",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự rò rỉ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "have / introduce / fix a memory leak",
+      "example": "The last release introduced a memory leak.",
+      "exampleVi": "Bản phát hành vừa rồi đã đưa vào một lỗi rò rỉ bộ nhớ."
+    },
+    {
+      "pattern": "a memory leak in + component",
+      "example": "There's a memory leak in the logging library.",
+      "exampleVi": "Có lỗi rò rỉ bộ nhớ trong thư viện logging."
+    },
+    {
+      "pattern": "leak + memory (verb)",
+      "example": "The worker leaks memory whenever a job fails.",
+      "exampleVi": "Worker bị rò rỉ bộ nhớ mỗi khi một job thất bại."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Our app has memory leak.",
+      "correct": "Our app has a memory leak.",
+      "explanationVi": "Memory leak là danh từ đếm được nên cần mạo từ (a memory leak) hoặc dùng số nhiều (memory leaks)."
+    },
+    {
+      "incorrect": "The server is slow because of a memory overflow.",
+      "correct": "The server is slow because of a memory leak.",
+      "explanationVi": "Overflow (tràn) khác leak (rò rỉ). Leak = chiếm dần mà không trả lại; overflow = ghi vượt quá vùng nhớ cho phép."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "buffer overflow",
+      "explanationVi": "Buffer overflow = ghi dữ liệu vượt quá vùng nhớ cấp phát (lỗi bảo mật nghiêm trọng). Memory leak = quên giải phóng bộ nhớ, tăng dần theo thời gian.",
+      "example": "A buffer overflow can be exploited; a memory leak mostly makes the system slow and unstable."
+    },
+    {
+      "word": "out of memory (OOM)",
+      "explanationVi": "OOM là kết quả: hệ thống hết bộ nhớ. Memory leak là một nguyên nhân phổ biến dẫn tới OOM.",
+      "example": "The memory leak finally caused an OOM error after three days."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật, nhưng người dùng phổ thông cũng hay nghe khi nói về điện thoại, trình duyệt chậm.",
+  "ukUsNote": "Cách viết và nghĩa giống nhau ở Anh và Mỹ; chỉ khác phát âm (Mỹ có âm r: /ˈmem.ɚ.i/).",
+  "mnemonic": "Leak = rò rỉ như vòi nước nhỏ giọt: bộ nhớ chảy đi từng giọt, tới khi cạn hết.",
+  "usageNotes": [
+    "Dấu hiệu điển hình: bộ nhớ tăng đều, restart thì hết rồi lại tăng.",
+    "Ngôn ngữ có garbage collector (JavaScript, Java, Python) vẫn có thể bị memory leak khi giữ tham chiếu không cần thiết.",
+    "Công cụ tìm: heap snapshot, profiler, valgrind (C/C++)."
+  ],
+  "relatedWords": [
+    "OOM",
+    "garbage collector",
+    "heap",
+    "profiler",
+    "resource leak",
+    "crash"
+  ],
+  "tags": [
+    "performance",
+    "debugging",
+    "memory"
+  ]
+}

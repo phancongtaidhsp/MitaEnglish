@@ -1,0 +1,247 @@
+{
+  "headword": "brittle",
+  "lemma": "brittle",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Testing",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈbrɪt.əl/",
+    "us": "/ˈbrɪt̬.əl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [
+          "to",
+          "under"
+        ],
+        "notesVi": "Tính từ, dùng trước danh từ (brittle tests) hoặc sau be (the tests are brittle). So sánh: more brittle / most brittle. Danh từ: brittleness. Hay đi với to + thay đổi (brittle to change) hoặc under + áp lực.",
+        "comparative": "more brittle",
+        "superlative": "most brittle"
+      },
+      "meaningVi": "Giòn, dễ vỡ; trong phần mềm: mong manh, dễ hỏng chỉ vì một thay đổi nhỏ (test, code hoặc thiết kế).",
+      "definitionEn": "Hard but likely to break easily, or, for software and plans, likely to fail when even a small change is made.",
+      "senseNoteVi": "Nghĩa gốc: vật cứng nhưng dễ gãy (xương, thủy tinh, kẹo). Nghĩa chuyển trong lập trình: test hoặc code bị phụ thuộc quá chặt vào chi tiết triển khai nên đổi một chút là hỏng. Khác flaky: flaky là lúc qua lúc hỏng dù không đổi gì; brittle là hỏng khi có thay đổi.",
+      "synonyms": [
+        {
+          "word": "fragile",
+          "meaningVi": "mong manh",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "The most common near-synonym; fragile also covers things that need careful handling (a fragile parcel), while brittle suggests hardness that cracks suddenly.",
+          "example": "The integration is fragile: it stops working whenever the supplier renames a field."
+        },
+        {
+          "word": "delicate",
+          "meaningVi": "tinh vi, dễ hỏng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Softer and often neutral; it describes something that needs gentle handling, not something that snaps because it is rigid.",
+          "example": "Releasing during peak season is a delicate operation."
+        },
+        {
+          "word": "easily broken",
+          "meaningVi": "dễ vỡ",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "The plain explanation, used in everyday speech; it is not a single word and sounds less technical.",
+          "example": "These shelves are easily broken, so please don't stand on them."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "brittle tests",
+          "meaningVi": "các test mong manh",
+          "example": "Brittle tests fail every time we rename a button, even when nothing is wrong.",
+          "exampleVi": "Các test mong manh hỏng mỗi khi chúng ta đổi tên một nút, dù không có gì sai.",
+          "highlights": [
+            "Brittle tests"
+          ]
+        },
+        {
+          "phrase": "a brittle design",
+          "meaningVi": "một thiết kế mong manh",
+          "example": "A brittle design makes each new feature feel like a gamble.",
+          "exampleVi": "Một thiết kế mong manh khiến mỗi tính năng mới giống như một canh bạc.",
+          "highlights": [
+            "brittle design"
+          ]
+        },
+        {
+          "phrase": "brittle code",
+          "meaningVi": "code mong manh",
+          "example": "Hard-coded paths made the build script brittle code that broke on any other machine.",
+          "exampleVi": "Đường dẫn gán cứng khiến script build thành code mong manh, hỏng trên mọi máy khác.",
+          "highlights": [
+            "brittle code"
+          ]
+        },
+        {
+          "phrase": "become brittle",
+          "meaningVi": "trở nên mong manh",
+          "example": "The architecture became brittle once every service depended on a shared database.",
+          "exampleVi": "Kiến trúc trở nên mong manh khi mọi service đều phụ thuộc vào một cơ sở dữ liệu chung.",
+          "highlights": [
+            "became brittle"
+          ]
+        },
+        {
+          "phrase": "brittle bones",
+          "meaningVi": "xương giòn",
+          "example": "Calcium and exercise help older people avoid brittle bones.",
+          "exampleVi": "Canxi và tập thể dục giúp người lớn tuổi tránh bị xương giòn.",
+          "highlights": [
+            "brittle bones"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "These tests are brittle: they assert on the exact HTML, so any styling change will break them. Let's test behaviour instead.",
+          "vi": "Các test này khá mong manh: chúng kiểm tra chính xác từng đoạn HTML nên đổi style là hỏng. Hãy test hành vi thay vì vậy.",
+          "highlights": [
+            "brittle"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "I worry that the pipeline is brittle, because one bad record in the input file stops the whole nightly run.",
+          "vi": "Tôi lo rằng pipeline này mong manh, vì chỉ một bản ghi lỗi trong file đầu vào cũng làm dừng cả đợt chạy ban đêm.",
+          "highlights": [
+            "brittle"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Planning meeting",
+          "en": "The current release plan is brittle; if the vendor is one day late, every date after it moves.",
+          "vi": "Kế hoạch phát hành hiện tại rất mong manh; nếu nhà cung cấp trễ một ngày thì mọi mốc sau đó đều dịch chuyển.",
+          "highlights": [
+            "brittle"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Hobbies",
+          "en": "I love making model planes, but the plastic parts are brittle, so one careless squeeze and they snap.",
+          "vi": "Mình thích làm mô hình máy bay, nhưng các bộ phận nhựa khá giòn, nên chỉ cần bóp mạnh một chút là gãy.",
+          "highlights": [
+            "brittle"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business and economics",
+          "en": "Companies that depend on a single supplier tend to have brittle supply chains, which fail quickly under unexpected pressure.",
+          "vi": "Các công ty phụ thuộc vào một nhà cung cấp duy nhất thường có chuỗi cung ứng mong manh, dễ đứt nhanh chóng khi có áp lực bất ngờ.",
+          "highlights": [
+            "brittle"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "In the kitchen",
+          "en": "Be careful with this old plate; the glaze is brittle and it chips if you look at it wrong.",
+          "vi": "Cẩn thận với cái đĩa cũ này; lớp men giòn lắm, nhìn sai một chút là mẻ.",
+          "highlights": [
+            "brittle"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "robust",
+          "meaningVi": "vững chắc",
+          "note": "Able to keep working when conditions or inputs change."
+        },
+        {
+          "word": "resilient",
+          "meaningVi": "có khả năng phục hồi",
+          "note": "Able to recover quickly after a failure."
+        },
+        {
+          "word": "flexible",
+          "meaningVi": "linh hoạt",
+          "note": "Easy to adapt without breaking."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "brittle",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "giòn, mong manh"
+    },
+    {
+      "word": "brittleness",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính giòn, sự mong manh"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be brittle to + change",
+      "example": "The parser is brittle to small changes in the log format.",
+      "exampleVi": "Bộ phân tích này mong manh trước những thay đổi nhỏ trong định dạng log."
+    },
+    {
+      "pattern": "make + something + brittle",
+      "example": "Too many mocks make the test suite brittle.",
+      "exampleVi": "Quá nhiều mock khiến bộ test trở nên mong manh."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The tests are brittle because they sometimes pass and sometimes fail.",
+      "correct": "The tests are flaky because they sometimes pass and sometimes fail.",
+      "explanationVi": "Test lúc qua lúc hỏng dù không đổi gì gọi là flaky; brittle là hỏng khi code có thay đổi nhỏ."
+    },
+    {
+      "incorrect": "The system is brittle, so it is very strong.",
+      "correct": "The system is brittle, so it is easy to break.",
+      "explanationVi": "Brittle mang nghĩa ngược với vững chắc; đừng nhầm thành \"cứng cáp\" theo nghĩa tích cực."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "flaky",
+      "explanationVi": "Flaky test cho kết quả không ổn định ngay cả khi code giữ nguyên; brittle test ổn định nhưng hỏng ngay khi có thay đổi nhỏ không liên quan đến hành vi.",
+      "example": "A flaky test fails at random, while a brittle test fails every time you move a button."
+    },
+    {
+      "word": "fragile",
+      "explanationVi": "Gần nghĩa, nhưng fragile là dễ hư hại nói chung; brittle nhấn mạnh vật cứng nhưng gãy đột ngột, hoặc thứ cứng nhắc nên không chịu được thay đổi.",
+      "example": "A fragile vase needs careful handling; a brittle test suite needs rewriting."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral. In engineering, brittle is a common critique of tests, code and architecture. It is also normal in everyday speech for bones, nails, hair and materials.",
+  "ukUsNote": "No difference between British and American English, except the flapped /t̬/ in US speech.",
+  "mnemonic": "Hình dung kẹo giòn (peanut brittle): cứng bên ngoài nhưng bẻ nhẹ là vỡ.",
+  "usageNotes": [
+    "Với test, nguyên nhân thường là kiểm tra chi tiết cài đặt thay vì hành vi, hoặc phụ thuộc vào dữ liệu và thứ tự cố định.",
+    "Cặp đối lập thường gặp: brittle vs robust / resilient."
+  ],
+  "relatedWords": [
+    "fragile",
+    "flaky",
+    "robust",
+    "resilient",
+    "coupling"
+  ],
+  "tags": [
+    "testing",
+    "code quality",
+    "adjective"
+  ]
+}

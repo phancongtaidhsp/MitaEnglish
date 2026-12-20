@@ -1,0 +1,245 @@
+{
+  "headword": "downside",
+  "lemma": "downside",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈdaʊn.saɪd/",
+    "us": "/ˈdaʊn.saɪd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "downsides",
+        "prepositions": ["to", "of"],
+        "notesVi": "Danh từ đếm được: a downside, the downsides. Giới từ: the downside of/to + việc gì hoặc the downside is that ... Cụm hay gặp: on the downside (ở mặt trái là), and the downside is... Thường đi cùng upside."
+      },
+      "meaningVi": "Mặt trái, điểm bất lợi của một lựa chọn, kế hoạch hay giải pháp, một điều khiến nó kém hấp dẫn hơn.",
+      "definitionEn": "The negative or less attractive side of a situation, plan or choice; something that makes it less good than it could be.",
+      "senseNoteVi": "Từ nói chuyện hằng ngày và cả trong họp kỹ thuật, nhẹ nhàng hơn một chút so với \"disadvantage\". Rất hay đi cặp với upside khi cân nhắc phương án: \"The upside is..., the downside is...\". Thường nói về điểm yếu có thể chấp nhận được, không phải lỗi nghiêm trọng.",
+      "synonyms": [
+        {
+          "word": "drawback",
+          "meaningVi": "điểm hạn chế",
+          "partOfSpeech": "NOUN",
+          "note": "Very close in meaning and often interchangeable. Drawback sounds a little more formal and stresses a flaw in the thing itself; downside often means a cost that comes with a good choice.",
+          "example": "One drawback of this library is that it has no support for streaming."
+        },
+        {
+          "word": "disadvantage",
+          "meaningVi": "bất lợi",
+          "partOfSpeech": "NOUN",
+          "note": "More formal and neutral; common in essays. It is the direct opposite of advantage and can also mean an unfair position, which downside cannot.",
+          "example": "Working remotely has a clear disadvantage when you need quick answers."
+        },
+        {
+          "word": "snag",
+          "meaningVi": "vướng mắc bất ngờ",
+          "partOfSpeech": "NOUN",
+          "note": "Informal; a small, unexpected problem that blocks you, not a built-in weakness of an option.",
+          "example": "We hit a snag when the test server ran out of disk space."
+        },
+        {
+          "word": "catch",
+          "meaningVi": "cái bẫy, điều kiện ẩn",
+          "partOfSpeech": "NOUN",
+          "note": "Informal; a hidden problem in something that looks too good. Use it when the negative side was not obvious at first.",
+          "example": "The offer is generous, but the catch is that you must sign for three years."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "the main downside",
+          "meaningVi": "điểm bất lợi chính",
+          "example": "The main downside of this approach is that every request needs an extra network call.",
+          "exampleVi": "Điểm bất lợi chính của cách này là mỗi request cần thêm một lần gọi qua mạng.",
+          "highlights": ["main downside"]
+        },
+        {
+          "phrase": "a potential downside",
+          "meaningVi": "một bất lợi tiềm ẩn",
+          "example": "A potential downside of caching everything is that users may see old data.",
+          "exampleVi": "Một bất lợi tiềm ẩn của việc cache mọi thứ là người dùng có thể thấy dữ liệu cũ.",
+          "highlights": ["potential downside"]
+        },
+        {
+          "phrase": "the downside of",
+          "meaningVi": "mặt trái của",
+          "example": "The downside of a fast release cycle is less time for manual testing.",
+          "exampleVi": "Mặt trái của chu kỳ phát hành nhanh là có ít thời gian hơn cho kiểm thử thủ công.",
+          "highlights": ["downside of a fast release cycle"]
+        },
+        {
+          "phrase": "on the downside",
+          "meaningVi": "ở mặt trái thì",
+          "example": "On the downside, the new framework has a much smaller community.",
+          "exampleVi": "Ở mặt trái thì framework mới có cộng đồng nhỏ hơn nhiều.",
+          "highlights": ["On the downside"]
+        },
+        {
+          "phrase": "weigh the upsides and downsides",
+          "meaningVi": "cân nhắc ưu và nhược điểm",
+          "example": "Let's weigh the upsides and downsides before we pick a database.",
+          "exampleVi": "Hãy cân nhắc ưu và nhược điểm trước khi chọn cơ sở dữ liệu.",
+          "highlights": ["downsides"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Event sourcing gives us a full history, but the downside is that queries become harder to write.",
+          "vi": "Event sourcing cho chúng ta toàn bộ lịch sử, nhưng mặt trái là các câu truy vấn trở nên khó viết hơn.",
+          "highlights": ["downside"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "The downside of splitting this story in two is that the first half delivers no visible value for the customer.",
+          "vi": "Điểm bất lợi của việc tách story này làm hai là nửa đầu không mang lại giá trị nhìn thấy được cho khách hàng.",
+          "highlights": ["downside"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager about hiring",
+          "en": "Hiring a contractor would be quick, and the only real downside is that we would lose the knowledge when the contract ends.",
+          "vi": "Thuê một contractor sẽ nhanh, và bất lợi thật sự duy nhất là chúng ta mất kiến thức khi hợp đồng kết thúc.",
+          "highlights": ["downside"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Living in a big city",
+          "en": "Big cities are exciting, but the downside is the traffic, and I lose almost an hour every day just getting to work.",
+          "vi": "Thành phố lớn rất sôi động, nhưng mặt trái là giao thông, và tôi mất gần một tiếng mỗi ngày chỉ để đi làm.",
+          "highlights": ["downside"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – online learning",
+          "en": "Although online courses offer flexibility, a major downside is that students may feel isolated and lose motivation without face-to-face contact.",
+          "vi": "Mặc dù các khóa học trực tuyến mang lại sự linh hoạt, một bất lợi lớn là học viên có thể cảm thấy cô lập và mất động lực khi không gặp mặt trực tiếp.",
+          "highlights": ["downside"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Choosing a flat",
+          "en": "The flat is cheap and bright; the only downside is that it's on the fifth floor with no lift.",
+          "vi": "Căn hộ vừa rẻ vừa sáng; điểm bất lợi duy nhất là nó ở tầng năm mà không có thang máy.",
+          "highlights": ["downside"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "upside",
+          "meaningVi": "mặt tích cực, lợi ích",
+          "note": "The good side of a choice; the natural pair of downside."
+        },
+        {
+          "word": "advantage",
+          "meaningVi": "ưu điểm",
+          "note": "More formal opposite of disadvantage; also common in essays."
+        },
+        {
+          "word": "benefit",
+          "meaningVi": "lợi ích",
+          "note": "A positive result you gain from something."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "downside",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mặt trái, bất lợi"
+    },
+    {
+      "word": "upside",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mặt tích cực"
+    },
+    {
+      "word": "downside risk",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "rủi ro thua lỗ (tài chính)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "The downside of + V-ing / noun is that + clause",
+      "example": "The downside of working alone is that nobody checks your code.",
+      "exampleVi": "Mặt trái của việc làm một mình là không ai kiểm tra code của bạn."
+    },
+    {
+      "pattern": "The downside to + noun",
+      "example": "The downside to this laptop is its short battery life.",
+      "exampleVi": "Điểm bất lợi của chiếc laptop này là thời lượng pin ngắn."
+    },
+    {
+      "pattern": "On the downside, + clause",
+      "example": "On the downside, the course is only offered in the evening.",
+      "exampleVi": "Ở mặt trái thì khóa học chỉ mở vào buổi tối."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The downside of the plan is very expensive.",
+      "correct": "The downside of the plan is that it is very expensive.",
+      "explanationVi": "Sau \"the downside ... is\" cần một mệnh đề với that (hoặc một danh từ), không thể nối trực tiếp với tính từ."
+    },
+    {
+      "incorrect": "This tool has many downside.",
+      "correct": "This tool has several downsides.",
+      "explanationVi": "Downside là danh từ đếm được, phải thêm -s khi nói số nhiều."
+    },
+    {
+      "incorrect": "The downside for this approach is cost.",
+      "correct": "The downside of / to this approach is cost.",
+      "explanationVi": "Giới từ thường đi với downside là of hoặc to, không dùng for."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "drawback",
+      "explanationVi": "Gần như đồng nghĩa. Drawback trang trọng hơn một chút và nhấn vào điểm yếu của chính thứ đó, còn downside thường là cái giá phải trả đi kèm một lựa chọn tốt. Không phải lúc nào cũng cần phân biệt kỹ.",
+      "example": "The drawback is the price; the downside is that you have to pay for a whole year upfront."
+    },
+    {
+      "word": "disadvantage",
+      "explanationVi": "Disadvantage trang trọng hơn, hay dùng trong bài luận IELTS; còn có nghĩa vị thế bất lợi so với người khác (at a disadvantage), điều mà downside không có.",
+      "example": "Students without a laptop are at a disadvantage in online classes."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and very common in speech, meetings and business writing. In formal academic writing, \"disadvantage\" or \"drawback\" is often preferred, although \"downside\" is also acceptable in IELTS Writing.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Down (xuống) + side (mặt) = mặt đi xuống của vấn đề. Ngược lại là up + side: mặt đi lên, mặt tốt.",
+  "usageNotes": [
+    "Khi giới thiệu một phương án, người bản ngữ thường nêu upside trước rồi mới tới downside để nghe cân bằng.",
+    "Không dùng downside cho một người; chỉ dùng cho tình huống, kế hoạch, sản phẩm hay lựa chọn.",
+    "Trong tài chính, downside còn chỉ khả năng giá giảm: downside risk."
+  ],
+  "relatedWords": [
+    "upside",
+    "drawback",
+    "disadvantage",
+    "trade-off",
+    "pros and cons",
+    "cost"
+  ],
+  "tags": [
+    "decision-making",
+    "design",
+    "discussion"
+  ]
+}

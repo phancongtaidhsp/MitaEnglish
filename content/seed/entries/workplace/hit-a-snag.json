@@ -1,0 +1,239 @@
+{
+  "headword": "hit a snag",
+  "lemma": "hit a snag",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stand-ups and updates",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌhɪt ə ˈsnæɡ/",
+    "us": "/ˌhɪt ə ˈsnæɡ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "hits a snag",
+          "pastSimple": "hit a snag",
+          "pastParticiple": "hit a snag",
+          "presentParticiple": "hitting a snag",
+          "irregular": true
+        },
+        "prepositions": [
+          "with",
+          "in"
+        ],
+        "notesVi": "Động từ hit bất quy tắc (hit - hit - hit; hitting). Chia theo chủ ngữ: hits a snag, hit a snag, hitting a snag. Có thể đổi a thành an + tính từ: hit an unexpected snag."
+      },
+      "meaningVi": "Gặp trục trặc, vướng mắc nhỏ bất ngờ làm công việc bị chậm hoặc phải dừng lại.",
+      "definitionEn": "To meet a small, unexpected problem that slows down or stops progress.",
+      "senseNoteVi": "Dùng trong báo cáo tiến độ để nói nhẹ nhàng về vấn đề: snag là trục trặc nhỏ, thường giải quyết được. Không dùng cho thảm họa lớn.",
+      "synonyms": [
+        {
+          "word": "hit a roadblock",
+          "meaningVi": "gặp rào cản",
+          "partOfSpeech": "IDIOM",
+          "note": "Suggests a bigger obstacle that completely stops you until you find another way.",
+          "example": "We hit a roadblock when the vendor refused to share the API key."
+        },
+        {
+          "word": "encounter a problem",
+          "meaningVi": "gặp một vấn đề",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Neutral and more formal; it does not suggest a small, annoying delay in the way snag does.",
+          "example": "The team encountered a problem with the build system."
+        },
+        {
+          "word": "hit a bump in the road",
+          "meaningVi": "gặp trở ngại nhỏ",
+          "partOfSpeech": "IDIOM",
+          "note": "Very close in meaning; slightly more positive, as if the journey will go on smoothly after it.",
+          "example": "We hit a bump in the road, but the launch is still on."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "hit a snag with",
+          "meaningVi": "gặp trục trặc với",
+          "example": "We hit a snag with the payment gateway during testing.",
+          "exampleVi": "Chúng tôi gặp trục trặc với cổng thanh toán trong lúc kiểm thử.",
+          "highlights": [
+            "hit a snag with"
+          ]
+        },
+        {
+          "phrase": "hit an unexpected snag",
+          "meaningVi": "gặp trục trặc bất ngờ",
+          "example": "The release hit an unexpected snag when the certificate expired.",
+          "exampleVi": "Bản phát hành gặp trục trặc bất ngờ khi chứng chỉ hết hạn.",
+          "highlights": [
+            "hit an unexpected snag"
+          ]
+        },
+        {
+          "phrase": "hit a minor snag",
+          "meaningVi": "gặp một trục trặc nhỏ",
+          "example": "I hit a minor snag, but I should be done by tonight.",
+          "exampleVi": "Tôi gặp một trục trặc nhỏ, nhưng chắc sẽ xong trước tối nay.",
+          "highlights": [
+            "hit a minor snag"
+          ]
+        },
+        {
+          "phrase": "hit a snag while + -ing",
+          "meaningVi": "gặp trục trặc khi đang làm gì",
+          "example": "They hit a snag while moving the data to the new server.",
+          "exampleVi": "Họ gặp trục trặc khi đang chuyển dữ liệu sang máy chủ mới.",
+          "highlights": [
+            "hit a snag while"
+          ]
+        },
+        {
+          "phrase": "a snag in the plan",
+          "meaningVi": "một trục trặc trong kế hoạch",
+          "example": "There is a snag in the plan: nobody has access to the staging server.",
+          "exampleVi": "Có một trục trặc trong kế hoạch: không ai có quyền truy cập máy chủ staging.",
+          "highlights": [
+            "snag in the plan"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Stand-up",
+          "en": "Yesterday I hit a snag with the login flow, so I will need another half day to finish.",
+          "vi": "Hôm qua tôi gặp trục trặc với luồng đăng nhập, nên tôi cần thêm nửa ngày để hoàn thành.",
+          "highlights": [
+            "hit a snag"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Update to a stakeholder",
+          "en": "We have hit a snag with the data import, but we are working on a fix and will update you at noon.",
+          "vi": "Chúng tôi gặp trục trặc với việc nhập dữ liệu, nhưng đang xử lý và sẽ cập nhật cho bạn vào buổi trưa.",
+          "highlights": [
+            "hit a snag"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack to a product manager",
+          "en": "Sorry for the delay. We hit a snag when we tested on older Android phones.",
+          "vi": "Xin lỗi vì sự chậm trễ. Chúng tôi gặp trục trặc khi kiểm thử trên các điện thoại Android đời cũ.",
+          "highlights": [
+            "hit a snag"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a trip you planned",
+          "en": "Our plan to visit Hoi An hit a snag when the bus company cancelled our booking, so we rented scooters instead.",
+          "vi": "Kế hoạch đi Hội An của chúng tôi gặp trục trặc khi công ty xe buýt hủy đặt chỗ, nên chúng tôi thuê xe máy.",
+          "highlights": [
+            "hit a snag"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Large public projects",
+          "en": "Even well-planned construction projects often hit snags, such as delays in permits or bad weather.",
+          "vi": "Ngay cả những dự án xây dựng được lên kế hoạch kỹ cũng thường gặp trục trặc, như chậm cấp phép hoặc thời tiết xấu.",
+          "highlights": [
+            "hit snags"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Cooking",
+          "en": "I was making dinner for friends when I hit a snag: I had run out of rice.",
+          "vi": "Tôi đang nấu bữa tối cho bạn bè thì gặp trục trặc: tôi đã hết gạo.",
+          "highlights": [
+            "hit a snag"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "go smoothly",
+          "meaningVi": "diễn ra suôn sẻ",
+          "note": "When nothing causes problems."
+        },
+        {
+          "word": "sail through",
+          "meaningVi": "vượt qua dễ dàng",
+          "note": "To complete something with no difficulty."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "snag",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "trục trặc, vướng mắc nhỏ"
+    },
+    {
+      "word": "snag",
+      "partOfSpeech": "VERB",
+      "meaningVi": "mắc vào, vướng vào; giành được (informal)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "hit a snag + with + something",
+      "example": "We hit a snag with the third-party library.",
+      "exampleVi": "Chúng tôi gặp trục trặc với thư viện bên thứ ba."
+    },
+    {
+      "pattern": "hit a snag + (while/when + clause)",
+      "example": "We hit a snag when the tests failed on CI.",
+      "exampleVi": "Chúng tôi gặp trục trặc khi các bài kiểm thử thất bại trên CI."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We hitted a snag yesterday.",
+      "correct": "We hit a snag yesterday.",
+      "explanationVi": "Hit là động từ bất quy tắc: quá khứ vẫn là hit."
+    },
+    {
+      "incorrect": "We have a snag to the plan.",
+      "correct": "We have hit a snag in the plan.",
+      "explanationVi": "Dùng hit a snag hoặc a snag in the plan; không dùng giới từ to."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "hit the wall",
+      "explanationVi": "Hit the wall là hết sức, kiệt sức (hoặc bế tắc hoàn toàn); hit a snag chỉ là gặp trục trặc nhỏ.",
+      "example": "By Friday the team had hit the wall, and we had hit another snag in testing."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Common in spoken English, stand-ups and informal emails. In formal reports, \"encounter a difficulty\" sounds more official.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Liên tưởng: snag là chỗ \"móc\" làm vướng áo khi đi qua — bạn đang đi tốt thì bị vướng nhẹ và phải dừng lại.",
+  "usageNotes": [
+    "Snag nhấn mạnh trục trặc nhỏ và thường tạm thời; nếu vấn đề nghiêm trọng hơn dùng hit a roadblock.",
+    "Thường đi kèm kế hoạch giải quyết để báo cáo chuyên nghiệp: \"We hit a snag, but we have a workaround.\""
+  ],
+  "relatedWords": [
+    "roadblock",
+    "setback",
+    "glitch",
+    "workaround"
+  ],
+  "tags": [
+    "progress",
+    "problems"
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "headword": "revert",
+  "lemma": "revert",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Deployment",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/rɪˈvɜːt/",
+    "us": "/rɪˈvɝːt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "reverts",
+          "pastSimple": "reverted",
+          "pastParticiple": "reverted",
+          "presentParticiple": "reverting"
+        },
+        "prepositions": [
+          "to"
+        ],
+        "notesVi": "Trong Git: revert a commit / a pull request (ngoại động từ), tạo commit mới đảo ngược thay đổi, lịch sử vẫn còn. Cũng nói revert to the previous version. Danh từ: a revert (a revert commit). Không nói \"revert back\" vì thừa nghĩa."
+      },
+      "meaningVi": "Hoàn tác (một thay đổi mã): đảo ngược một commit hoặc pull request cụ thể bằng cách tạo ra một thay đổi mới làm ngược lại, để bỏ tác động của nó mà vẫn giữ lịch sử.",
+      "definitionEn": "In version control, to undo a specific change by adding a new change that does the opposite, so the history stays.",
+      "senseNoteVi": "Phân biệt với roll back: revert thường là đảo ngược một commit/PR cụ thể (trong Git tạo commit mới), còn roll back là đưa cả hệ thống/bản deploy về phiên bản trước. Có thể nói revert the PR rồi deploy lại để đưa hệ thống về trạng thái cũ.",
+      "synonyms": [
+        {
+          "word": "undo",
+          "meaningVi": "hoàn tác",
+          "partOfSpeech": "VERB",
+          "note": "Very general; used for any action, also in editors. A Git revert is specifically a new commit that cancels an old one.",
+          "example": "I undid my last edit with Ctrl+Z."
+        },
+        {
+          "word": "back out",
+          "meaningVi": "rút lại thay đổi",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal engineering phrase for removing a change that caused trouble. It can also mean withdrawing from a plan.",
+          "example": "Let's back out the schema change and try again tomorrow."
+        },
+        {
+          "word": "roll back",
+          "meaningVi": "quay lui",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Returns a deployment or database to an older version. Revert targets one code change; roll back restores a whole earlier state.",
+          "example": "We rolled back the deployment after the alerts."
+        },
+        {
+          "word": "reverse",
+          "meaningVi": "đảo ngược",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and not technical: change something to the opposite. In Git it is not the official command name.",
+          "example": "The court reversed the decision."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "revert a commit",
+          "meaningVi": "revert một commit",
+          "example": "Revert the commit that renamed the column; it broke the nightly report.",
+          "exampleVi": "Hãy revert commit đổi tên cột; nó làm hỏng báo cáo hằng đêm.",
+          "highlights": [
+            "Revert the commit"
+          ]
+        },
+        {
+          "phrase": "revert a pull request",
+          "meaningVi": "revert một pull request",
+          "example": "We had to revert the pull request within an hour of merging it.",
+          "exampleVi": "Chúng tôi phải revert pull request trong vòng một tiếng sau khi merge.",
+          "highlights": [
+            "revert the pull request"
+          ]
+        },
+        {
+          "phrase": "revert a change",
+          "meaningVi": "hoàn tác một thay đổi",
+          "example": "Can you revert this change until the tests are fixed?",
+          "exampleVi": "Bạn hoàn tác thay đổi này đến khi sửa xong test được không?",
+          "highlights": [
+            "revert this change"
+          ]
+        },
+        {
+          "phrase": "revert to the previous version",
+          "meaningVi": "quay lại phiên bản trước",
+          "example": "If the new layout confuses users, we can revert to the previous version in minutes.",
+          "exampleVi": "Nếu bố cục mới làm người dùng bối rối, chúng ta có thể quay về phiên bản trước chỉ trong vài phút.",
+          "highlights": [
+            "revert to the previous version"
+          ]
+        },
+        {
+          "phrase": "a revert commit",
+          "meaningVi": "một commit revert",
+          "example": "A revert commit keeps the original change in the history.",
+          "exampleVi": "Một commit revert vẫn giữ thay đổi gốc trong lịch sử.",
+          "highlights": [
+            "A revert commit"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request discussion",
+          "en": "The migration is breaking staging, so I'm going to revert the PR and we can look at it properly on Monday.",
+          "vi": "Migration đang làm hỏng staging nên tôi sẽ revert PR này và chúng ta xem xét kỹ vào thứ Hai.",
+          "highlights": [
+            "revert"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Git workflow guidelines",
+          "en": "Don't rewrite shared history; use git revert so that the undo is visible to everyone.",
+          "vi": "Đừng viết lại lịch sử dùng chung; hãy dùng git revert để việc hoàn tác hiển thị với mọi người.",
+          "highlights": [
+            "revert"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message",
+          "en": "I reverted the dependency upgrade because it increased the build time from five to twenty minutes.",
+          "vi": "Tôi đã revert bản nâng cấp thư viện vì nó làm thời gian build tăng từ năm lên hai mươi phút.",
+          "highlights": [
+            "reverted"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "apply",
+          "meaningVi": "áp dụng",
+          "note": "To add a change to the codebase."
+        },
+        {
+          "word": "reapply",
+          "meaningVi": "áp dụng lại",
+          "note": "To put a reverted change back, usually after fixing it."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "reverts",
+          "pastSimple": "reverted",
+          "pastParticiple": "reverted",
+          "presentParticiple": "reverting"
+        },
+        "prepositions": [
+          "to"
+        ],
+        "notesVi": "Nội động từ + to: revert to + trạng thái/thói quen cũ (revert to type, revert to old habits, revert to the original setting). Chủ ngữ tự quay về, không có ai làm. Không nói \"revert back to\" vì thừa."
+      },
+      "meaningVi": "Quay trở lại trạng thái, thói quen hoặc cách làm trước đây, thường sau một thay đổi hoặc nỗ lực không duy trì được.",
+      "definitionEn": "To go back to an earlier state, habit or way of doing something.",
+      "senseNoteVi": "Dùng cho cả tech (cài đặt quay về mặc định, team quay về quy trình cũ) và đời sống (quay lại thói quen cũ). Chủ thể thường tự quay lại, khác với nghĩa sinh hoạt của undo.",
+      "synonyms": [
+        {
+          "word": "return",
+          "meaningVi": "quay lại",
+          "partOfSpeech": "VERB",
+          "note": "Very general; it can be used for places and times, too. Revert focuses on going back to an earlier condition.",
+          "example": "After the experiment, the app returned to normal."
+        },
+        {
+          "word": "go back",
+          "meaningVi": "quay trở lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Everyday and informal; works with places, times and habits. Revert is more formal and often implies a regression.",
+          "example": "He went back to his old routine."
+        },
+        {
+          "word": "relapse",
+          "meaningVi": "tái phát",
+          "partOfSpeech": "VERB",
+          "note": "Used for illness or bad habits, with a negative tone. Revert is neutral and can describe settings.",
+          "example": "She relapsed into her old habit of working late."
+        },
+        {
+          "word": "regress",
+          "meaningVi": "thụt lùi",
+          "partOfSpeech": "VERB",
+          "note": "Strongly negative: becoming worse than before. Revert only says go back, not necessarily worse.",
+          "example": "The project regressed to its first design."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "revert to default",
+          "meaningVi": "quay về mặc định",
+          "example": "If you enter an invalid value, the field will revert to default.",
+          "exampleVi": "Nếu bạn nhập giá trị không hợp lệ, trường đó sẽ quay về mặc định.",
+          "highlights": [
+            "revert to default"
+          ]
+        },
+        {
+          "phrase": "revert to type",
+          "meaningVi": "trở lại bản chất cũ",
+          "example": "After a month of good behaviour, the team reverted to type and skipped the code reviews.",
+          "exampleVi": "Sau một tháng làm tốt, nhóm lại quay về nếp cũ và bỏ qua việc review mã.",
+          "highlights": [
+            "reverted to type"
+          ]
+        },
+        {
+          "phrase": "revert to old habits",
+          "meaningVi": "quay lại thói quen cũ",
+          "example": "Many people revert to old habits when work becomes busy.",
+          "exampleVi": "Nhiều người quay lại thói quen cũ khi công việc bận rộn.",
+          "highlights": [
+            "revert to old habits"
+          ]
+        },
+        {
+          "phrase": "revert to the original",
+          "meaningVi": "quay về bản gốc",
+          "example": "The settings page lets you revert to the original theme.",
+          "exampleVi": "Trang cài đặt cho phép bạn quay về giao diện gốc.",
+          "highlights": [
+            "revert to the original"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Process retrospective",
+          "en": "After the deadline passed, we reverted to our old habit of merging without reviews, and the bugs came back.",
+          "vi": "Sau khi qua hạn chót, chúng tôi quay lại thói quen cũ là merge không review và lỗi lại xuất hiện.",
+          "highlights": [
+            "reverted"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Configuration support",
+          "en": "If a feature flag is deleted, the service will revert to its default behaviour rather than crash.",
+          "vi": "Nếu một feature flag bị xóa, service sẽ quay về hành vi mặc định thay vì crash.",
+          "highlights": [
+            "revert"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Habits and change",
+          "en": "Many people try to exercise every day, but they often revert to their old routine after a couple of weeks.",
+          "vi": "Nhiều người cố tập thể dục mỗi ngày nhưng thường quay lại nếp sinh hoạt cũ sau vài tuần.",
+          "highlights": [
+            "revert"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – behaviour change",
+          "en": "Without long-term incentives, consumers tend to revert to cheaper and less sustainable products once campaigns end.",
+          "vi": "Nếu không có động lực lâu dài, người tiêu dùng có xu hướng quay lại các sản phẩm rẻ hơn và kém bền vững hơn khi chiến dịch kết thúc.",
+          "highlights": [
+            "revert"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Garden",
+          "en": "After the heavy rain, the stream reverted to its natural course.",
+          "vi": "Sau trận mưa lớn, dòng suối quay về lòng chảy tự nhiên của nó.",
+          "highlights": [
+            "reverted"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "persist",
+          "meaningVi": "duy trì",
+          "note": "To keep a change over time."
+        },
+        {
+          "word": "adopt",
+          "meaningVi": "áp dụng",
+          "note": "To start using something new."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "revert",
+      "partOfSpeech": "VERB",
+      "meaningVi": "hoàn tác; quay lại"
+    },
+    {
+      "word": "reversion",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự quay lại (trạng thái cũ)"
+    },
+    {
+      "word": "reversal",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự đảo ngược"
+    },
+    {
+      "word": "reversible",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có thể đảo ngược"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "revert + a commit / PR / change",
+      "example": "Please revert the last commit on the release branch.",
+      "exampleVi": "Hãy revert commit cuối trên nhánh release."
+    },
+    {
+      "pattern": "revert + to + state / habit",
+      "example": "The system reverts to read-only mode after a failure.",
+      "exampleVi": "Hệ thống quay về chế độ chỉ đọc sau khi có lỗi."
+    },
+    {
+      "pattern": "be reverted",
+      "example": "The change was reverted twenty minutes after the merge.",
+      "exampleVi": "Thay đổi đã bị revert hai mươi phút sau khi merge."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We reverted back to the old version.",
+      "correct": "We reverted to the old version.",
+      "explanationVi": "Revert đã có nghĩa là quay lại; thêm back là thừa."
+    },
+    {
+      "incorrect": "I reverted to him an email.",
+      "correct": "I replied to him.",
+      "explanationVi": "Ở Ấn Độ \"revert\" đôi khi dùng cho \"phản hồi\", nhưng trong tiếng Anh chuẩn không dùng nghĩa này; hãy dùng reply/respond."
+    },
+    {
+      "incorrect": "Reverting a commit deletes it from history.",
+      "correct": "Reverting a commit adds a new commit that cancels it, and the history stays.",
+      "explanationVi": "Git revert không xóa lịch sử; muốn xóa lịch sử phải dùng reset/rebase (cẩn thận với nhánh dùng chung)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "roll back",
+      "explanationVi": "Roll back thường nói về cả bản deploy hoặc hệ thống; revert thường nói về một commit/PR cụ thể.",
+      "example": "I reverted the bad PR, and the pipeline rolled back the deployment."
+    },
+    {
+      "word": "reverse",
+      "explanationVi": "Reverse là đảo ngược nói chung (quyết định, xu hướng, hướng đi); revert thiên về quay về trạng thái trước đó.",
+      "example": "The firm reversed its policy; the setting reverted to default."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral. Sense 1 is technical (Git, release engineering); sense 2 is general and suitable for IELTS Writing. In some regions \"revert\" is used to mean \"reply\", which is not standard British or American usage.",
+  "ukUsNote": "Same in British and American English; the vowel in the stressed syllable is /ɜː/ in UK and /ɝ/ in US.",
+  "mnemonic": "Re- (lại) + vert (quay): revert = quay lại. Với Git: quay lại bằng cách thêm một commit mới, không xóa quá khứ.",
+  "usageNotes": [
+    "Với một PR lớn đã merge, git revert tạo commit đảo ngược; muốn đưa lại sau khi sửa thì \"revert the revert\".",
+    "Không nói \"revert back\"; chỉ cần revert.",
+    "Hay nghe trong commit message: \"Revert \\\"Add caching to search\\\"\"."
+  ],
+  "relatedWords": [
+    "roll back",
+    "undo",
+    "commit",
+    "pull request",
+    "reversal",
+    "default"
+  ],
+  "tags": [
+    "git",
+    "release",
+    "habits"
+  ]
+}

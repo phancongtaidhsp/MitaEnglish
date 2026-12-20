@@ -1,0 +1,240 @@
+{
+  "headword": "fyi",
+  "lemma": "fyi",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Email and messaging",
+  "subtopic": "Sharing information",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌef waɪ ˈaɪ/",
+    "us": "/ˌef waɪ ˈaɪ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Viết tắt của \"for your information\". Thường đứng đầu câu hoặc tin nhắn, theo sau là dấu phẩy, dấu hai chấm hoặc gạch ngang. Đọc từng chữ cái: F-Y-I. Viết hoa (FYI) hoặc thường (fyi) đều được."
+      },
+      "meaningVi": "Xin lưu ý / để bạn biết (dùng khi chia sẻ thông tin mà người nhận không cần phải làm gì).",
+      "definitionEn": "A short way to introduce information that you are passing on because it may be useful, not because you want any action.",
+      "senseNoteVi": "Dùng đầu email hoặc tin nhắn Slack khi chuyển tiếp thông tin. Nó báo cho người đọc rằng họ chỉ cần nắm thông tin, không phải trả lời. Trong lời nói, giọng điệu có thể hơi cộc nếu dùng để đính chính người khác.",
+      "synonyms": [
+        {
+          "word": "for your information",
+          "meaningVi": "để bạn biết",
+          "partOfSpeech": "PHRASE",
+          "note": "The full form of the abbreviation; it sounds more complete in a formal email, but it is rarely spoken at full length.",
+          "example": "For your information, the staging server will be restarted at noon."
+        },
+        {
+          "word": "just so you know",
+          "meaningVi": "để bạn tiện nắm",
+          "partOfSpeech": "PHRASE",
+          "note": "Spoken and friendly; it is not usually written in formal documents.",
+          "example": "Just so you know, Minh is covering the on-call shift this weekend."
+        },
+        {
+          "word": "heads-up",
+          "meaningVi": "thông báo trước",
+          "partOfSpeech": "NOUN",
+          "note": "Warns about something coming in the future, while the abbreviation can also cover past or neutral facts.",
+          "example": "Here is a quick heads-up: the API will be down for ten minutes tonight."
+        },
+        {
+          "word": "for your awareness",
+          "meaningVi": "để bạn nắm được",
+          "partOfSpeech": "PHRASE",
+          "note": "Slightly more formal and corporate; common in emails to managers or other departments.",
+          "example": "For your awareness, the vendor has changed its pricing plan."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "fyi, the meeting moved",
+          "meaningVi": "FYI, buổi họp đã dời",
+          "example": "FYI, the meeting moved to 3 p.m. because of the holiday in Japan.",
+          "exampleVi": "FYI, buổi họp đã dời sang 3 giờ chiều vì ngày lễ ở Nhật.",
+          "highlights": [
+            "FYI"
+          ]
+        },
+        {
+          "phrase": "sending this fyi",
+          "meaningVi": "gửi cái này để bạn biết",
+          "example": "I am sending this over FYI, so no reply is needed.",
+          "exampleVi": "Tôi gửi cái này để bạn nắm thôi, nên không cần trả lời.",
+          "highlights": [
+            "FYI"
+          ]
+        },
+        {
+          "phrase": "fyi only",
+          "meaningVi": "chỉ để tham khảo",
+          "example": "Please note that this document is FYI only and is still a draft.",
+          "exampleVi": "Xin lưu ý tài liệu này chỉ để tham khảo và vẫn còn là bản nháp.",
+          "highlights": [
+            "FYI only"
+          ]
+        },
+        {
+          "phrase": "forward something fyi",
+          "meaningVi": "chuyển tiếp để biết",
+          "example": "I forwarded the customer's complaint to Anna with an FYI note.",
+          "exampleVi": "Tôi đã chuyển tiếp lời phàn nàn của khách hàng cho Anna kèm ghi chú để cô ấy biết.",
+          "highlights": [
+            "FYI"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message",
+          "en": "FYI, the new linter rules are live on the main branch, so you may see extra warnings in your pull requests.",
+          "vi": "FYI, các quy tắc linter mới đã áp dụng trên nhánh main, nên bạn có thể thấy thêm cảnh báo trong pull request của mình.",
+          "highlights": [
+            "FYI"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Forwarding an email",
+          "en": "Forwarding the client's feedback below, FYI. We can discuss it at the next sync.",
+          "vi": "Mình chuyển tiếp phản hồi của khách hàng bên dưới để bạn biết. Chúng ta có thể bàn ở buổi sync tới.",
+          "highlights": [
+            "FYI"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a manager",
+          "en": "Quick FYI: I will be offline on Friday afternoon for a medical appointment, and Tuan has my handover notes.",
+          "vi": "Xin báo để anh/chị biết: chiều thứ Sáu tôi sẽ không online vì có hẹn khám bệnh, và Tuấn đã có ghi chú bàn giao của tôi.",
+          "highlights": [
+            "FYI"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "At work we use FYI all the time in chat, mostly to share small updates that nobody has to answer.",
+          "vi": "Ở chỗ làm chúng tôi dùng FYI suốt trong chat, chủ yếu để chia sẻ những cập nhật nhỏ mà không ai phải trả lời.",
+          "highlights": [
+            "FYI"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and communication",
+          "en": "Abbreviations such as FYI have become common in business writing because they save time in a fast-moving digital environment.",
+          "vi": "Những từ viết tắt như FYI đã trở nên phổ biến trong văn viết kinh doanh vì chúng tiết kiệm thời gian trong môi trường số có nhịp độ nhanh.",
+          "highlights": [
+            "FYI"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family group chat",
+          "en": "FYI, Grandma's birthday dinner starts at six, not seven.",
+          "vi": "FYI, bữa tối sinh nhật bà bắt đầu lúc sáu giờ chứ không phải bảy giờ.",
+          "highlights": [
+            "FYI"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "action required",
+          "meaningVi": "cần hành động",
+          "note": "A label that tells the reader they must do something, the opposite of an information-only message."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "fyi",
+      "partOfSpeech": "EXPRESSION",
+      "meaningVi": "xin lưu ý (viết tắt)"
+    },
+    {
+      "word": "information",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thông tin"
+    },
+    {
+      "word": "inform",
+      "partOfSpeech": "VERB",
+      "meaningVi": "thông báo"
+    },
+    {
+      "word": "informative",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nhiều thông tin"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "FYI, + clause",
+      "example": "FYI, the build is green again.",
+      "exampleVi": "FYI, bản build đã xanh trở lại."
+    },
+    {
+      "pattern": "noun phrase + FYI",
+      "example": "Meeting notes attached, FYI.",
+      "exampleVi": "Đính kèm ghi chú họp, để bạn biết."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will fyi you the report.",
+      "correct": "I will send you the report for your information. / I will keep you posted.",
+      "explanationVi": "FYI không phải động từ trong tiếng Anh chuẩn; hãy dùng cụm đầy đủ hoặc động từ khác như \"send\", \"let you know\"."
+    },
+    {
+      "incorrect": "FYI, you should have checked the logs.",
+      "correct": "Just a reminder: it is worth checking the logs first.",
+      "explanationVi": "FYI dùng để phê bình sẽ nghe mỉa mai hoặc thiếu lịch sự. Nên giữ FYI cho thông tin trung lập."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "FYI vs. ASAP / action required",
+      "explanationVi": "FYI chỉ cung cấp thông tin, không đòi hỏi hành động; ASAP hoặc \"action required\" yêu cầu người nhận làm gì đó ngay. Nhầm hai loại này có thể khiến người nhận bỏ qua việc quan trọng.",
+      "example": "Subject: FYI – no action needed. / Subject: Action required by Friday."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Common in email subject lines, chat and quick forwards in almost every office. In very formal letters, write \"for your information\" in full or choose \"I would like to let you know\". Be careful with tone: after a mistake, \"FYI\" can sound sharp or defensive.",
+  "ukUsNote": "Same in British and American English. Some British speakers prefer \"for info\" or \"for your information\" in writing.",
+  "mnemonic": "FYI = \"For Your Information\": nghĩ \"Phải Yên tâm Ít việc\" – tin này chỉ để biết, bạn không cần làm gì thêm.",
+  "usageNotes": [
+    "Thêm FYI vào đầu tiêu đề email khi chuyển tiếp để người nhận biết không cần phản hồi.",
+    "Khi muốn người khác làm gì đó, đừng chỉ viết FYI; hãy nói rõ yêu cầu và hạn chót."
+  ],
+  "relatedWords": [
+    "for your information",
+    "heads-up",
+    "ASAP",
+    "FWIW",
+    "action required",
+    "loop in"
+  ],
+  "tags": [
+    "email",
+    "abbreviation",
+    "slack"
+  ]
+}

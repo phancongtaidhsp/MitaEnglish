@@ -1,0 +1,366 @@
+{
+  "headword": "overhead",
+  "lemma": "overhead",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈəʊ.və.hed/",
+    "us": "/ˈoʊ.vɚ.hed/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "",
+        "prepositions": [
+          "of",
+          "on"
+        ],
+        "notesVi": "Danh từ không đếm được: some overhead, a lot of overhead, low overhead. Mẫu: the overhead of + tính năng; overhead on + hệ thống."
+      },
+      "meaningVi": "Chi phí phụ (overhead): lượng thời gian, bộ nhớ hay công việc xử lý bị tốn thêm để quản lý hoặc hỗ trợ một tác vụ, ngoài chính tác vụ đó.",
+      "definitionEn": "The extra time, memory or work that is needed to manage or support a task, in addition to the task itself.",
+      "senseNoteVi": "Trong kỹ thuật: performance overhead, network overhead, memory overhead. Thường là cái giá phải trả cho một tính năng (mã hóa, logging, container). Cũng dùng cho quy trình: process overhead (quá nhiều họp, báo cáo).",
+      "synonyms": [
+        {
+          "word": "extra cost",
+          "meaningVi": "chi phí thêm",
+          "partOfSpeech": "NOUN",
+          "note": "Plain, everyday phrase for any additional expense or effort. Overhead is the technical term for the hidden work a system does around the main task.",
+          "example": "Using a second database adds extra cost in maintenance."
+        },
+        {
+          "word": "penalty",
+          "meaningVi": "cái giá phải trả",
+          "partOfSpeech": "NOUN",
+          "note": "Stresses the negative effect, usually a loss in speed. Often paired with performance: a performance penalty.",
+          "example": "Switching to encryption came with a small performance penalty."
+        },
+        {
+          "word": "burden",
+          "meaningVi": "gánh nặng",
+          "partOfSpeech": "NOUN",
+          "note": "Emphasises how heavy the extra load feels; works for people and teams as well as machines.",
+          "example": "The extra paperwork was a burden on the whole team."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "performance overhead",
+          "meaningVi": "chi phí hiệu năng",
+          "example": "Tracing adds only a tiny performance overhead.",
+          "exampleVi": "Tracing chỉ tốn thêm một chi phí hiệu năng rất nhỏ.",
+          "highlights": [
+            "performance overhead"
+          ]
+        },
+        {
+          "phrase": "add overhead",
+          "meaningVi": "tốn thêm chi phí",
+          "example": "Every extra network hop adds overhead.",
+          "exampleVi": "Mỗi bước nhảy mạng thêm vào đều tốn thêm chi phí.",
+          "highlights": [
+            "adds overhead"
+          ]
+        },
+        {
+          "phrase": "low overhead",
+          "meaningVi": "chi phí phụ thấp",
+          "example": "Lightweight containers have much lower overhead than virtual machines.",
+          "exampleVi": "Container nhẹ có chi phí phụ thấp hơn nhiều so với máy ảo.",
+          "highlights": [
+            "lower overhead"
+          ]
+        },
+        {
+          "phrase": "operational overhead",
+          "meaningVi": "chi phí vận hành",
+          "example": "Managing twenty services brings serious operational overhead.",
+          "exampleVi": "Quản lý hai mươi service kéo theo chi phí vận hành đáng kể.",
+          "highlights": [
+            "operational overhead"
+          ]
+        },
+        {
+          "phrase": "communication overhead",
+          "meaningVi": "chi phí giao tiếp",
+          "example": "Communication overhead grows quickly when a team gets bigger.",
+          "exampleVi": "Chi phí giao tiếp tăng nhanh khi đội ngũ lớn hơn.",
+          "highlights": [
+            "Communication overhead"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Security design",
+          "en": "Encrypting every field adds measurable CPU overhead, but for payment data it is worth it.",
+          "vi": "Mã hóa mọi trường dữ liệu làm tăng chi phí CPU đo được, nhưng với dữ liệu thanh toán thì đáng.",
+          "highlights": [
+            "overhead"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Microservices discussion",
+          "en": "Microservices give us independent deploys, but the operational overhead of twenty services is real for a team of five.",
+          "vi": "Microservice giúp deploy độc lập, nhưng chi phí vận hành của hai mươi service là thật với một đội năm người.",
+          "highlights": [
+            "overhead"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Process review",
+          "en": "Daily written reports for three stakeholders are too much overhead for a two-week project.",
+          "vi": "Báo cáo bằng văn bản hằng ngày cho ba bên liên quan là quá nhiều việc phụ cho một dự án hai tuần.",
+          "highlights": [
+            "overhead"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Working",
+          "en": "In my job, too many meetings create a lot of overhead, so I end up coding late in the evening.",
+          "vi": "Trong công việc của tôi, quá nhiều cuộc họp tạo ra nhiều việc phụ, nên tôi phải viết code vào buổi tối muộn.",
+          "highlights": [
+            "overhead"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and bureaucracy",
+          "en": "Digital forms are supposed to simplify administration, but poorly designed systems can add overhead instead of removing it.",
+          "vi": "Biểu mẫu điện tử lẽ ra làm đơn giản hóa hành chính, nhưng những hệ thống thiết kế kém có thể làm tăng việc phụ thay vì giảm bớt.",
+          "highlights": [
+            "overhead"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "overheads",
+        "prepositions": [
+          "of",
+          "on"
+        ],
+        "notesVi": "Anh Anh thường dùng số nhiều: overheads (rent, electricity, admin). Anh Mỹ thường dùng số ít: overhead. Mẫu: cut/reduce overheads; high overheads; overhead costs."
+      },
+      "meaningVi": "Chi phí hoạt động chung: các khoản chi đều đặn để vận hành doanh nghiệp không gắn trực tiếp với một sản phẩm, ví dụ tiền thuê, điện, hành chính.",
+      "definitionEn": "The regular costs of running a business that are not directly part of making a product or service, such as rent, electricity and administration.",
+      "senseNoteVi": "Nghĩa kế toán/kinh doanh, khác nghĩa kỹ thuật ở trên. Overheads cao làm giá thành tăng hoặc lợi nhuận giảm. Hay gặp trong báo giá, kế hoạch kinh doanh, bài IELTS về doanh nghiệp nhỏ.",
+      "synonyms": [
+        {
+          "word": "running costs",
+          "meaningVi": "chi phí vận hành",
+          "partOfSpeech": "NOUN",
+          "note": "Very common in British English; the ongoing expenses of keeping a business, car or building working. Slightly wider than overheads.",
+          "example": "The running costs of the office are very high."
+        },
+        {
+          "word": "operating costs",
+          "meaningVi": "chi phí hoạt động",
+          "partOfSpeech": "NOUN",
+          "note": "Formal accounting phrase for expenses of day-to-day operation; may include direct costs such as materials.",
+          "example": "Operating costs rose by five percent last year."
+        },
+        {
+          "word": "outgoings",
+          "meaningVi": "khoản chi thường xuyên",
+          "partOfSpeech": "NOUN",
+          "note": "General word for regular payments, used for households as well as businesses; informal and mostly British.",
+          "example": "Our monthly outgoings are higher than our income."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "cut overheads",
+          "meaningVi": "cắt giảm chi phí chung",
+          "example": "The company cut overheads by moving to a smaller office.",
+          "exampleVi": "Công ty cắt giảm chi phí chung bằng cách chuyển sang văn phòng nhỏ hơn.",
+          "highlights": [
+            "cut overheads"
+          ]
+        },
+        {
+          "phrase": "high overheads",
+          "meaningVi": "chi phí chung cao",
+          "example": "Restaurants in the city centre struggle with high overheads.",
+          "exampleVi": "Các nhà hàng ở trung tâm thành phố chật vật vì chi phí chung cao.",
+          "highlights": [
+            "high overheads"
+          ]
+        },
+        {
+          "phrase": "overhead costs",
+          "meaningVi": "các khoản chi phí chung",
+          "example": "Overhead costs include rent, insurance and software licences.",
+          "exampleVi": "Các khoản chi phí chung gồm tiền thuê, bảo hiểm và giấy phép phần mềm.",
+          "highlights": [
+            "Overhead costs"
+          ]
+        },
+        {
+          "phrase": "cover overheads",
+          "meaningVi": "đủ trang trải chi phí chung",
+          "example": "Sales were barely enough to cover overheads in the first year.",
+          "exampleVi": "Doanh thu chỉ vừa đủ để trang trải chi phí chung trong năm đầu.",
+          "highlights": [
+            "cover overheads"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Management meeting",
+          "en": "Letting people work remotely allowed us to close a second office and cut overheads by nearly a third.",
+          "vi": "Cho phép làm việc từ xa giúp chúng ta đóng văn phòng thứ hai và cắt giảm gần một phần ba chi phí chung.",
+          "highlights": [
+            "overheads"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Client quote",
+          "en": "The quote includes overheads, so the hourly rate looks higher than a freelancer's.",
+          "vi": "Báo giá đã bao gồm chi phí chung, nên giá theo giờ trông cao hơn của một freelancer.",
+          "highlights": [
+            "overheads"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Small businesses",
+          "en": "Small shops in my city struggle because their overheads, such as rent and electricity, keep going up.",
+          "vi": "Các cửa hàng nhỏ ở thành phố tôi gặp khó khăn vì chi phí chung của họ, như tiền thuê và tiền điện, cứ tăng lên.",
+          "highlights": [
+            "overheads"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Small businesses and online shopping",
+          "en": "Online retailers can offer lower prices because they avoid the high overheads of rent and staff that shops on busy streets must pay.",
+          "vi": "Các nhà bán lẻ trực tuyến có thể đưa ra giá thấp hơn vì tránh được chi phí chung cao về tiền thuê và nhân viên mà cửa hàng ở phố đông phải trả.",
+          "highlights": [
+            "overheads"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "A cousin's coffee cart",
+          "en": "My cousin opened a coffee cart because it has much lower overhead than a shop.",
+          "vi": "Em họ tôi mở xe cà phê vì chi phí cố định thấp hơn nhiều so với một cửa hàng.",
+          "highlights": [
+            "overhead"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "overhead",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "chi phí phụ / chi phí chung"
+    },
+    {
+      "word": "overhead",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "ở phía trên đầu (overhead lights)"
+    },
+    {
+      "word": "overhead",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "trên đầu (a plane flew overhead)"
+    },
+    {
+      "word": "overheads",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "chi phí chung (Anh Anh)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the overhead of + noun",
+      "example": "The overhead of garbage collection is small here.",
+      "exampleVi": "Chi phí của việc dọn rác bộ nhớ ở đây là nhỏ."
+    },
+    {
+      "pattern": "add / reduce / avoid + overhead",
+      "example": "Caching reduces overhead on the database.",
+      "exampleVi": "Cache làm giảm tải phụ cho cơ sở dữ liệu."
+    },
+    {
+      "pattern": "overhead cost / overhead rate",
+      "example": "The overhead rate is fifteen percent of the project budget.",
+      "exampleVi": "Tỉ lệ chi phí chung là mười lăm phần trăm ngân sách dự án."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The overhead are very high.",
+      "correct": "The overhead is very high. / The overheads are very high.",
+      "explanationVi": "Kỹ thuật: overhead không đếm được (is). Kinh doanh Anh Anh: overheads (số nhiều, dùng are)."
+    },
+    {
+      "incorrect": "We need to overhead the server.",
+      "correct": "We need to reduce the overhead on the server.",
+      "explanationVi": "Overhead không dùng như động từ; dùng danh từ với reduce / add / avoid."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "headroom",
+      "explanationVi": "Overhead = phần tài nguyên tốn thêm để vận hành. Headroom = phần tài nguyên còn dư trước khi chạm giới hạn.",
+      "example": "The overhead of logging uses CPU; the headroom is what is left."
+    },
+    {
+      "word": "overload",
+      "explanationVi": "Overload = bị quá tải (vượt khả năng chịu đựng). Overhead = chi phí phụ có sẵn, chưa chắc gây quá tải.",
+      "example": "The overhead was small, but the traffic still caused an overload."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ thông dụng trong cả kỹ thuật và kinh doanh; ngoài hai nghĩa này, còn là tính từ/trạng từ \"trên đầu\".",
+  "ukUsNote": "Anh Anh thường dùng số nhiều \"overheads\" cho chi phí chung; Anh Mỹ thường dùng \"overhead\" (số ít).",
+  "mnemonic": "Over + head: những thứ \"nằm trên đầu\" mà bạn phải gánh thêm bên cạnh việc chính.",
+  "usageNotes": [
+    "Hai nghĩa thường gặp: chi phí phụ kỹ thuật và chi phí chung kinh doanh.",
+    "Nghĩa đen (tính từ/trạng từ): trên đầu, ví dụ overhead cables, overhead locker trên máy bay.",
+    "Không nhầm với overload (quá tải)."
+  ],
+  "relatedWords": [
+    "headroom",
+    "cost",
+    "performance",
+    "latency",
+    "running costs",
+    "tax"
+  ],
+  "tags": [
+    "performance",
+    "business",
+    "cost"
+  ]
+}

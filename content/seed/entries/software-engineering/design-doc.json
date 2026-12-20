@@ -1,0 +1,219 @@
+{
+  "headword": "design doc",
+  "lemma": "design doc",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/dɪˈzaɪn dɒk/",
+    "us": "/dɪˈzaɪn dɑːk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "design docs",
+        "prepositions": ["for", "on"],
+        "notesVi": "Danh từ ghép đếm được: a design doc, two design docs. \"Doc\" là dạng nói tắt của document; trong văn viết trang trọng dùng \"design document\". Mẫu: a design doc for/on + tính năng hay hệ thống. Động từ đi kèm: write, draft, review, circulate, approve a design doc."
+      },
+      "meaningVi": "Tài liệu thiết kế: văn bản kỹ sư viết trước khi làm một tính năng hoặc hệ thống lớn, nêu vấn đề, các phương án đã cân nhắc và giải pháp được chọn để mọi người góp ý trước khi bắt tay viết code.",
+      "definitionEn": "A written document in which an engineer explains how they plan to build something, including the problem, the options they considered and the solution they chose, so that others can comment before the work starts.",
+      "senseNoteVi": "Rất phổ biến ở các công ty công nghệ lớn: thay đổi đáng kể thường cần một design doc và một buổi review. Một design doc tốt không chỉ nói \"làm gì\" mà còn nói \"vì sao chọn cách này\", gồm cả non-goals, trade-off và rủi ro. Thường ngắn hơn một bản đặc tả đầy đủ (full specification).",
+      "synonyms": [
+        {
+          "word": "technical specification",
+          "meaningVi": "bản đặc tả kỹ thuật",
+          "partOfSpeech": "NOUN",
+          "note": "Often more detailed and formal, and sometimes written after decisions are made. A design doc is shorter and is meant to start a discussion.",
+          "example": "The technical specification lists every field of the new payment message."
+        },
+        {
+          "word": "RFC",
+          "meaningVi": "đề xuất xin ý kiến (request for comments)",
+          "partOfSpeech": "NOUN",
+          "note": "Used in many companies for a proposal that the whole organisation can comment on. Inside one team, people often use design doc and RFC interchangeably, but an RFC usually affects several teams.",
+          "example": "She opened an RFC to change how all services handle retries."
+        },
+        {
+          "word": "proposal",
+          "meaningVi": "bản đề xuất",
+          "partOfSpeech": "NOUN",
+          "note": "Wider in meaning: it can be a short email or a business case. A design doc is always technical and explains how something will be built.",
+          "example": "The proposal was approved after two rounds of comments."
+        },
+        {
+          "word": "architecture document",
+          "meaningVi": "tài liệu kiến trúc",
+          "partOfSpeech": "NOUN",
+          "note": "Describes how a whole system is organised and is kept up to date over time. A design doc covers one change and often becomes outdated after the work is finished.",
+          "example": "New joiners should read the architecture document before the design docs."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "write a design doc",
+          "meaningVi": "viết một design doc",
+          "example": "Before you start coding, please write a design doc and share it with the team.",
+          "exampleVi": "Trước khi bắt đầu code, hãy viết một design doc và chia sẻ với cả team.",
+          "highlights": ["write a design doc"]
+        },
+        {
+          "phrase": "review a design doc",
+          "meaningVi": "xem xét một design doc",
+          "example": "I need an hour on Friday to review the design doc for the new scheduler.",
+          "exampleVi": "Tôi cần một tiếng vào thứ Sáu để xem xét design doc cho bộ lập lịch mới.",
+          "highlights": ["review the design doc"]
+        },
+        {
+          "phrase": "circulate a design doc",
+          "meaningVi": "gửi một design doc cho mọi người đọc",
+          "example": "We circulate every design doc a week before the meeting so people can read it properly.",
+          "exampleVi": "Chúng tôi gửi mọi design doc trước buổi họp một tuần để mọi người đọc kỹ.",
+          "highlights": ["circulate every design doc"]
+        },
+        {
+          "phrase": "a design doc for",
+          "meaningVi": "design doc cho (một tính năng/hệ thống)",
+          "example": "There is already a design doc for the migration, so start by reading that.",
+          "exampleVi": "Đã có một design doc cho đợt migration rồi, nên hãy bắt đầu bằng việc đọc nó.",
+          "highlights": ["design doc for the migration"]
+        },
+        {
+          "phrase": "approve a design doc",
+          "meaningVi": "duyệt một design doc",
+          "example": "The tech lead approved the design doc once the security concerns were answered.",
+          "exampleVi": "Tech lead đã duyệt design doc sau khi các lo ngại về bảo mật được giải đáp.",
+          "highlights": ["approved the design doc"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Planning a large feature",
+          "en": "I've put together a design doc for the notification service; could you leave comments on the alternatives section by Wednesday?",
+          "vi": "Mình đã soạn một design doc cho notification service; bạn có thể để lại nhận xét ở phần các phương án thay thế trước thứ Tư được không?",
+          "highlights": ["design doc"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review meeting",
+          "en": "The design doc explains why we chose a queue over direct calls, so we don't need to debate that again today.",
+          "vi": "Design doc đã giải thích vì sao chúng ta chọn hàng đợi thay vì gọi trực tiếp, nên hôm nay không cần tranh luận lại chuyện đó.",
+          "highlights": ["design doc"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding a new teammate",
+          "en": "If you want to know why the billing module looks like this, the old design docs in our wiki tell the whole story.",
+          "vi": "Nếu bạn muốn biết vì sao module thanh toán trông như thế này, các design doc cũ trên wiki của chúng tôi kể lại toàn bộ câu chuyện.",
+          "highlights": ["design docs"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you planned something carefully",
+          "en": "Before we rebuilt our search feature, I wrote a design doc that listed three options, and that planning saved us weeks of rework.",
+          "vi": "Trước khi xây lại tính năng tìm kiếm, tôi đã viết một design doc liệt kê ba phương án, và việc lên kế hoạch đó giúp chúng tôi tránh được nhiều tuần làm lại.",
+          "highlights": ["design doc"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – planning large projects",
+          "en": "Requiring a short design doc before a large project begins allows disagreements to surface on paper, when they are cheap to resolve, rather than after months of development.",
+          "vi": "Yêu cầu một design doc ngắn trước khi một dự án lớn bắt đầu cho phép các bất đồng lộ ra trên giấy, khi còn dễ giải quyết, thay vì sau nhiều tháng phát triển.",
+          "highlights": ["design doc"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a trip",
+          "en": "My sister made a one-page design doc for our trip, with the budget, the route and two backup plans.",
+          "vi": "Chị gái tôi làm một design doc dài một trang cho chuyến đi của chúng tôi, gồm ngân sách, lộ trình và hai kế hoạch dự phòng.",
+          "highlights": ["design doc"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "design document",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "dạng đầy đủ của design doc"
+    },
+    {
+      "word": "design",
+      "partOfSpeech": "VERB",
+      "meaningVi": "thiết kế"
+    },
+    {
+      "word": "document",
+      "partOfSpeech": "VERB",
+      "meaningVi": "ghi lại thành tài liệu"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "write / review / approve + a design doc + for + sth",
+      "example": "I will write a design doc for the new cache layer.",
+      "exampleVi": "Tôi sẽ viết một design doc cho tầng cache mới."
+    },
+    {
+      "pattern": "according to the design doc",
+      "example": "According to the design doc, the job should retry three times.",
+      "exampleVi": "Theo design doc, job này nên thử lại ba lần."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I made a design doc about the feature.",
+      "correct": "I wrote a design doc for the feature.",
+      "explanationVi": "Với tài liệu dùng write (hoặc draft), không dùng make; và giới từ tự nhiên hơn là for hoặc on."
+    },
+    {
+      "incorrect": "We need a designs doc.",
+      "correct": "We need a design doc.",
+      "explanationVi": "Design ở đây là danh từ bổ nghĩa, không thêm -s: a design doc, nhưng số nhiều là design docs."
+    },
+    {
+      "incorrect": "The design doc is the same as the code comment.",
+      "correct": "The design doc explains the plan; code comments explain a small part of the code.",
+      "explanationVi": "Design doc được viết trước và nói về hướng giải quyết tổng thể, khác với comment trong code."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "specification",
+      "explanationVi": "Specification (spec) mô tả chính xác hệ thống phải làm gì và thường chi tiết, chính thức hơn. Design doc nói cách định làm và lý do, để cả team thảo luận.",
+      "example": "The spec says what the API must return; the design doc explains how we will build it."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard everyday term in software teams, written and spoken. In formal writing use \"design document\". Some teams say \"tech spec\" or \"RFC\" for similar documents.",
+  "ukUsNote": "Same in British and American English. In US usage \"doc\" is pronounced /dɑːk/, in UK /dɒk/.",
+  "mnemonic": "Design (bản thiết kế) + doc (tài liệu) = bản vẽ bằng chữ: giống bản vẽ kiến trúc sư đưa cả nhà xem trước khi xây, để sửa trên giấy còn rẻ hơn sửa khi đã xây xong.",
+  "usageNotes": [
+    "Một design doc tốt thường có: bối cảnh, mục tiêu, non-goals, phương án đã cân nhắc, giải pháp được chọn, rủi ro và kế hoạch triển khai.",
+    "Nên viết đủ ngắn để người khác thật sự đọc; nhiều team đặt giới hạn vài trang.",
+    "Nói \"Can you take a look at my design doc?\" là cách xin review rất tự nhiên."
+  ],
+  "relatedWords": [
+    "RFC",
+    "specification",
+    "architecture",
+    "trade-off",
+    "proposal",
+    "tech lead"
+  ],
+  "tags": [
+    "design",
+    "documentation",
+    "planning"
+  ]
+}

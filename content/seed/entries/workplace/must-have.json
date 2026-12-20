@@ -1,0 +1,243 @@
+{
+  "headword": "must-have",
+  "lemma": "must-have",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Planning",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈmʌst.hæv/",
+    "us": "/ˈmʌst.hæv/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Dùng như tính từ trước danh từ (a must-have feature) hoặc như danh từ đếm được (a must-have, the must-haves). Luôn viết có gạch nối. Không so sánh hơn được."
+      },
+      "meaningVi": "Bắt buộc phải có; thiết yếu, không thể thiếu.",
+      "definitionEn": "Absolutely necessary, so that a product, plan or person is not acceptable without it.",
+      "senseNoteVi": "Dùng cho yêu cầu cốt lõi, tính năng bắt buộc, điều kiện tuyển dụng. Nếu thiếu thứ này thì dự án hoặc thoả thuận coi như không thành công. Còn nghĩa khác: món đồ ai cũng muốn mua (a must-have gadget).",
+      "synonyms": [
+        {
+          "word": "essential",
+          "meaningVi": "thiết yếu",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Formal and general; describes anything absolutely necessary, not only in requirement lists.",
+          "example": "Clear communication is essential in a remote team."
+        },
+        {
+          "word": "mandatory",
+          "meaningVi": "bắt buộc",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes a rule or requirement that people must follow by law or policy.",
+          "example": "Security training is mandatory for all new employees."
+        },
+        {
+          "word": "required",
+          "meaningVi": "được yêu cầu",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Neutral and exact; used for formal conditions, such as required fields or documents.",
+          "example": "A valid passport is required to enter the country."
+        },
+        {
+          "word": "critical",
+          "meaningVi": "then chốt, quan trọng sống còn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stresses that failure would have serious results; not a normal word for a list of requirements.",
+          "example": "Data backup is critical for the business."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a must-have feature",
+          "meaningVi": "một tính năng bắt buộc",
+          "example": "Single sign-on is a must-have feature for our enterprise customers.",
+          "exampleVi": "Đăng nhập một lần là tính năng bắt buộc đối với khách hàng doanh nghiệp của chúng tôi.",
+          "highlights": [
+            "a must-have feature"
+          ]
+        },
+        {
+          "phrase": "must-have requirement",
+          "meaningVi": "yêu cầu bắt buộc",
+          "example": "Each must-have requirement needs an owner and a test.",
+          "exampleVi": "Mỗi yêu cầu bắt buộc cần có người phụ trách và một bài kiểm thử.",
+          "highlights": [
+            "must-have requirement"
+          ]
+        },
+        {
+          "phrase": "must-have skill",
+          "meaningVi": "kỹ năng bắt buộc",
+          "example": "English communication is a must-have skill for this position.",
+          "exampleVi": "Giao tiếp tiếng Anh là kỹ năng bắt buộc cho vị trí này.",
+          "highlights": [
+            "must-have skill"
+          ]
+        },
+        {
+          "phrase": "absolute must-have",
+          "meaningVi": "thứ tuyệt đối phải có",
+          "example": "Reliable Wi-Fi is an absolute must-have when I work from a café.",
+          "exampleVi": "Wi-Fi ổn định là thứ tuyệt đối phải có khi tôi làm việc ở quán cà phê.",
+          "highlights": [
+            "absolute must-have"
+          ]
+        },
+        {
+          "phrase": "must-have item",
+          "meaningVi": "món đồ không thể thiếu",
+          "example": "A power bank is a must-have item for long trips.",
+          "exampleVi": "Pin dự phòng là món đồ không thể thiếu cho những chuyến đi dài.",
+          "highlights": [
+            "must-have item"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirements workshop",
+          "en": "Let's separate the must-haves from the nice-to-haves before we estimate the work.",
+          "vi": "Hãy tách những thứ bắt buộc ra khỏi những thứ có thì tốt trước khi chúng ta ước lượng công việc.",
+          "highlights": [
+            "must-haves"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Choosing a vendor",
+          "en": "Audit logs are a must-have for us, so any tool without them is out.",
+          "vi": "Nhật ký kiểm toán là yêu cầu bắt buộc với chúng tôi, nên công cụ nào không có thì bị loại.",
+          "highlights": [
+            "must-have"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Hiring discussion",
+          "en": "For this role, five years of backend experience is a must-have, not a bonus.",
+          "vi": "Với vị trí này, năm năm kinh nghiệm backend là điều bắt buộc, không phải điểm cộng.",
+          "highlights": [
+            "must-have"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Technology",
+          "en": "My noise-cancelling headphones are a must-have when I work in a shared office.",
+          "vi": "Tai nghe chống ồn của tôi là món không thể thiếu khi tôi làm việc trong văn phòng chung.",
+          "highlights": [
+            "must-have"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Social change",
+          "en": "For many young people today, a smartphone is a must-have rather than a luxury.",
+          "vi": "Với nhiều người trẻ ngày nay, điện thoại thông minh là thứ không thể thiếu chứ không phải món xa xỉ.",
+          "highlights": [
+            "must-have"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Packing for the beach",
+          "en": "Sunscreen is a must-have for our trip to Da Nang.",
+          "vi": "Kem chống nắng là thứ phải có cho chuyến đi Đà Nẵng của chúng tôi.",
+          "highlights": [
+            "must-have"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "nice-to-have",
+          "meaningVi": "có thì tốt",
+          "note": "Useful but not necessary."
+        },
+        {
+          "word": "optional",
+          "meaningVi": "tuỳ chọn",
+          "note": "Not required."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "must-have",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bắt buộc phải có"
+    },
+    {
+      "word": "must-have",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thứ bắt buộc phải có"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a must-have + noun",
+      "example": "This is a must-have requirement for the contract.",
+      "exampleVi": "Đây là yêu cầu bắt buộc của hợp đồng."
+    },
+    {
+      "pattern": "X is a must-have for Y",
+      "example": "Encryption is a must-have for banks.",
+      "exampleVi": "Mã hoá là điều bắt buộc đối với các ngân hàng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This is a must have feature.",
+      "correct": "This is a must-have feature.",
+      "explanationVi": "Khi bổ nghĩa cho danh từ, viết must-have có gạch nối."
+    },
+    {
+      "incorrect": "Tests are must-have to us.",
+      "correct": "Tests are a must-have for us.",
+      "explanationVi": "Dùng a/the trước must-have khi là danh từ, và giới từ for (không dùng to)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "non-negotiable",
+      "explanationVi": "Must-have nói về điều cần có để sản phẩm hoặc thoả thuận thành công; non-negotiable nói về lập trường bạn sẽ không mặc cả.",
+      "example": "Encryption is a must-have, and the deadline is non-negotiable."
+    },
+    {
+      "word": "nice-to-have",
+      "explanationVi": "Hai từ ngược nghĩa: must-have là bắt buộc, nice-to-have là có thì tốt, có thể thiếu.",
+      "example": "Login is a must-have; profile photos are a nice-to-have."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong công việc, quảng cáo, báo chí. Trong văn bản học thuật trang trọng, dùng essential hoặc indispensable.",
+  "ukUsNote": "Dùng giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Liên tưởng: \"must\" = phải, \"have\" = có — thứ bạn phải có, như ví tiền và chìa khoá trước khi ra khỏi nhà.",
+  "usageNotes": [
+    "Trong MoSCoW, M là Must-have: tính năng không thể thiếu ở bản phát hành này.",
+    "Trong quảng cáo, \"must-have\" còn là món đồ thịnh hành ai cũng muốn mua (a must-have gadget)."
+  ],
+  "relatedWords": [
+    "nice-to-have",
+    "requirement",
+    "essential",
+    "priority"
+  ],
+  "tags": [
+    "planning",
+    "requirements",
+    "priority"
+  ]
+}

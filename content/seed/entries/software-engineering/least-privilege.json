@@ -1,0 +1,245 @@
+{
+  "headword": "least privilege",
+  "lemma": "least privilege",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Limiting access",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌliːst ˈprɪv.əl.ɪdʒ/",
+    "us": "/ˌliːst ˈprɪv.əl.ɪdʒ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "",
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Danh từ ghép không đếm được, thường kèm mạo từ the: the principle of least privilege (PoLP). Dạng tính từ: least-privilege access / role / policy. Mẫu: follow / apply / enforce least privilege."
+      },
+      "meaningVi": "Nguyên tắc đặc quyền tối thiểu: mỗi người, dịch vụ hoặc chương trình chỉ được cấp đúng quyền truy cập cần thiết để làm việc, không hơn.",
+      "definitionEn": "A security rule that gives each person or system only the access it needs to do its job, and nothing more.",
+      "senseNoteVi": "Ví dụ: một service chỉ đọc bucket cần quyền read, không cho write/delete. Giảm \"bán kính ảnh hưởng\" (blast radius) khi tài khoản bị chiếm. Hay đi cùng IAM, role, RBAC, just-in-time access. Viết tắt: PoLP.",
+      "synonyms": [
+        {
+          "word": "need-to-know",
+          "meaningVi": "chỉ biết khi cần",
+          "partOfSpeech": "NOUN",
+          "note": "About information access: people only see what they need. Least privilege covers actions and permissions, too.",
+          "example": "Access to the salary data is on a need-to-know basis."
+        },
+        {
+          "word": "minimal permissions",
+          "meaningVi": "quyền tối thiểu",
+          "partOfSpeech": "NOUN",
+          "note": "Plain description of the same idea, less formal than the named principle.",
+          "example": "Give the bot minimal permissions on the repository."
+        },
+        {
+          "word": "principle of minimal access",
+          "meaningVi": "nguyên tắc truy cập tối thiểu",
+          "partOfSpeech": "NOUN",
+          "note": "Rare variant of the same principle; \"least privilege\" is the standard term.",
+          "example": "The policy follows the principle of minimal access."
+        },
+        {
+          "word": "access control",
+          "meaningVi": "kiểm soát truy cập",
+          "partOfSpeech": "NOUN",
+          "note": "The wider system of deciding who can do what. Least privilege is one rule inside it.",
+          "example": "Access control is reviewed during each audit."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "the principle of least privilege",
+          "meaningVi": "nguyên tắc đặc quyền tối thiểu",
+          "example": "Our IAM policies follow the principle of least privilege.",
+          "exampleVi": "Các chính sách IAM của chúng tôi tuân theo nguyên tắc đặc quyền tối thiểu.",
+          "highlights": [
+            "principle of least privilege"
+          ]
+        },
+        {
+          "phrase": "apply least privilege",
+          "meaningVi": "áp dụng đặc quyền tối thiểu",
+          "example": "We apply least privilege to every service account in the cluster.",
+          "exampleVi": "Chúng tôi áp dụng đặc quyền tối thiểu cho mọi service account trong cluster.",
+          "highlights": [
+            "apply least privilege"
+          ]
+        },
+        {
+          "phrase": "enforce least privilege",
+          "meaningVi": "thực thi đặc quyền tối thiểu",
+          "example": "The new policy enforces least privilege by expiring unused permissions after thirty days.",
+          "exampleVi": "Chính sách mới thực thi đặc quyền tối thiểu bằng cách thu hồi quyền không dùng sau ba mươi ngày.",
+          "highlights": [
+            "enforces least privilege"
+          ]
+        },
+        {
+          "phrase": "least-privilege access",
+          "meaningVi": "quyền truy cập theo đặc quyền tối thiểu",
+          "example": "Contractors get least-privilege access to the staging environment only.",
+          "exampleVi": "Nhà thầu chỉ được cấp quyền truy cập đặc quyền tối thiểu vào môi trường staging.",
+          "highlights": [
+            "least-privilege access"
+          ]
+        },
+        {
+          "phrase": "violate least privilege",
+          "meaningVi": "vi phạm đặc quyền tối thiểu",
+          "example": "An admin role for a reporting script violates least privilege.",
+          "exampleVi": "Cấp vai trò admin cho một script báo cáo là vi phạm đặc quyền tối thiểu.",
+          "highlights": [
+            "violates least privilege"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Security review",
+          "en": "This Lambda has AdministratorAccess just to read one S3 bucket; let's cut it down to follow least privilege.",
+          "vi": "Lambda này có AdministratorAccess chỉ để đọc một bucket S3; hãy thu hẹp lại để theo đúng đặc quyền tối thiểu.",
+          "highlights": [
+            "least privilege"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding a new engineer",
+          "en": "We follow least privilege here, so you'll get read access to production logs first and request more when you need it.",
+          "vi": "Ở đây chúng tôi theo đặc quyền tối thiểu, nên bạn sẽ có quyền đọc log production trước và xin thêm khi cần.",
+          "highlights": [
+            "least privilege"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-incident action items",
+          "en": "Because the leaked key had broad permissions, the attacker reached three databases; least privilege would have limited the damage to one.",
+          "vi": "Vì khoá bị lộ có quyền rộng nên kẻ tấn công vào được ba cơ sở dữ liệu; đặc quyền tối thiểu sẽ giới hạn thiệt hại ở một.",
+          "highlights": [
+            "least privilege"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Privacy and security",
+          "en": "I believe in least privilege at work: people should only see the data they really need.",
+          "vi": "Tôi tin vào đặc quyền tối thiểu ở nơi làm việc: mọi người chỉ nên thấy dữ liệu họ thực sự cần.",
+          "highlights": [
+            "least privilege"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Cybersecurity in organisations",
+          "en": "Organisations that apply least privilege reduce the damage caused by stolen credentials or careless employees.",
+          "vi": "Các tổ chức áp dụng đặc quyền tối thiểu giảm thiệt hại do thông tin đăng nhập bị đánh cắp hoặc nhân viên bất cẩn.",
+          "highlights": [
+            "least privilege"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "excessive privilege",
+          "meaningVi": "đặc quyền quá mức",
+          "note": "Permissions much broader than what the task needs."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "privilege",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đặc quyền, quyền"
+    },
+    {
+      "word": "privileged",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có đặc quyền"
+    },
+    {
+      "word": "underprivileged",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thiệt thòi"
+    },
+    {
+      "word": "privilege escalation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "leo thang đặc quyền"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "grant + least privilege + to + user",
+      "example": "We grant least privilege to every contractor.",
+      "exampleVi": "Chúng tôi cấp đặc quyền tối thiểu cho mọi nhà thầu."
+    },
+    {
+      "pattern": "follow + the principle of least privilege",
+      "example": "Always follow the principle of least privilege.",
+      "exampleVi": "Luôn tuân theo nguyên tắc đặc quyền tối thiểu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "the principle of less privilege",
+      "correct": "the principle of least privilege",
+      "explanationVi": "Cụm cố định dùng least (mức tối thiểu), không dùng less."
+    },
+    {
+      "incorrect": "a least privileges",
+      "correct": "least privilege",
+      "explanationVi": "Danh từ không đếm được, không thêm s trong tên nguyên tắc."
+    },
+    {
+      "incorrect": "Least privilege means no privilege.",
+      "correct": "Least privilege means only the necessary privileges.",
+      "explanationVi": "Không phải là không cấp quyền nào mà là chỉ cấp quyền cần thiết."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "privilege escalation",
+      "explanationVi": "Privilege escalation là kẻ tấn công nâng quyền lên cao hơn; least privilege là biện pháp phòng ngừa để giảm hậu quả.",
+      "example": "Least privilege limits what an attacker gains from privilege escalation."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ chuẩn trong bảo mật, quản lý truy cập đám mây (IAM) và audit.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Least (ít nhất) + privilege (đặc quyền): chỉ cho quyền ít nhất đủ để làm việc, như đưa chìa khoá chỉ mở đúng một phòng.",
+  "usageNotes": [
+    "Mọi quyền nên được xem xét định kỳ (access review).",
+    "Kết hợp với just-in-time access, role-based access control.",
+    "Áp dụng cho cả người và dịch vụ."
+  ],
+  "relatedWords": [
+    "access control",
+    "IAM",
+    "blast radius",
+    "role-based access",
+    "zero trust"
+  ],
+  "tags": [
+    "security",
+    "iam",
+    "cloud"
+  ]
+}

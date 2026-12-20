@@ -1,0 +1,257 @@
+{
+  "headword": "readability",
+  "lemma": "readability",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌriː.dəˈbɪl.ə.ti/",
+    "us": "/ˌri.dəˈbɪl.ə.t̬i/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "for"
+        ],
+        "notesVi": "Danh từ không đếm được: good readability, poor readability. Mẫu: the readability of the code, for readability. Tính từ: readable (dễ đọc). Động từ: read. Không dùng \"a readability\"."
+      },
+      "meaningVi": "Mức độ mà người khác (hoặc chính bạn sau này) có thể đọc và hiểu code hoặc văn bản một cách dễ dàng.",
+      "definitionEn": "How easy it is for a person to read something and understand it quickly.",
+      "senseNoteVi": "Trong code review, readability là một tiêu chí quan trọng ngang với tính đúng đắn: code chạy đúng nhưng khó đọc vẫn bị góp ý. Thường nghe \"for readability\" khi giải thích vì sao đổi tên biến hay tách hàm. Cũng dùng cho tài liệu, email, báo cáo.",
+      "synonyms": [
+        {
+          "word": "clarity",
+          "meaningVi": "sự rõ ràng",
+          "partOfSpeech": "NOUN",
+          "note": "Rộng hơn: dùng cho ý tưởng, lời nói, thiết kế; readability nhấn mạnh việc đọc nhanh bằng mắt.",
+          "example": "The new naming scheme gave the code much more clarity."
+        },
+        {
+          "word": "legibility",
+          "meaningVi": "độ dễ nhìn rõ chữ",
+          "partOfSpeech": "NOUN",
+          "note": "Nói về việc nhìn rõ chữ (font, chữ viết tay); không nói về mức độ dễ hiểu của nội dung.",
+          "example": "The legibility of the screenshot was too low to read the error."
+        },
+        {
+          "word": "comprehensibility",
+          "meaningVi": "khả năng dễ hiểu",
+          "partOfSpeech": "NOUN",
+          "note": "Trang trọng và học thuật; ít dùng trong lời nói hằng ngày của kỹ sư.",
+          "example": "The study measured the comprehensibility of API documentation."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "improve readability",
+          "meaningVi": "cải thiện khả năng đọc",
+          "example": "These small renames improve readability without changing behaviour.",
+          "exampleVi": "Những lần đổi tên nhỏ này cải thiện khả năng đọc mà không đổi hành vi.",
+          "highlights": [
+            "improve readability"
+          ]
+        },
+        {
+          "phrase": "for readability",
+          "meaningVi": "cho dễ đọc",
+          "example": "I split the function in two for readability.",
+          "exampleVi": "Mình tách hàm làm đôi cho dễ đọc.",
+          "highlights": [
+            "for readability"
+          ]
+        },
+        {
+          "phrase": "sacrifice readability",
+          "meaningVi": "hy sinh khả năng đọc",
+          "example": "Don't sacrifice readability just to save three lines.",
+          "exampleVi": "Đừng hy sinh khả năng đọc chỉ để tiết kiệm ba dòng.",
+          "highlights": [
+            "sacrifice readability"
+          ]
+        },
+        {
+          "phrase": "readability and maintainability",
+          "meaningVi": "khả năng đọc và bảo trì",
+          "example": "We care about both readability and maintainability in this codebase.",
+          "exampleVi": "Chúng tôi coi trọng cả khả năng đọc lẫn khả năng bảo trì trong codebase này.",
+          "highlights": [
+            "readability"
+          ]
+        },
+        {
+          "phrase": "hurt readability",
+          "meaningVi": "làm giảm khả năng đọc",
+          "example": "Deeply nested callbacks hurt readability.",
+          "exampleVi": "Các callback lồng sâu làm giảm khả năng đọc.",
+          "highlights": [
+            "hurt readability"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This works, but the nested ternaries hurt readability; could we use an if statement instead?",
+          "vi": "Cái này chạy được, nhưng các toán tử ba ngôi lồng nhau làm khó đọc; mình dùng if được không?",
+          "highlights": [
+            "readability"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team conventions",
+          "en": "Our style guide puts readability above cleverness: if a teammate needs a minute to understand a line, we rewrite it.",
+          "vi": "Style guide của chúng tôi đặt khả năng đọc lên trên sự khéo léo: nếu đồng đội cần một phút để hiểu một dòng thì chúng tôi viết lại.",
+          "highlights": [
+            "readability"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Documentation review",
+          "en": "I rewrote the onboarding guide with shorter paragraphs to improve readability for new hires.",
+          "vi": "Mình viết lại tài liệu onboarding với các đoạn ngắn hơn để người mới đọc dễ hơn.",
+          "highlights": [
+            "readability"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Reading",
+          "en": "When I read online articles, I care a lot about readability, so I prefer pages with big fonts and short paragraphs.",
+          "vi": "Khi đọc bài trên mạng, tôi rất quan tâm đến độ dễ đọc, nên tôi thích những trang có chữ to và đoạn văn ngắn.",
+          "highlights": [
+            "readability"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – textbooks",
+          "en": "The readability of a textbook strongly affects whether students finish it, because dense, complicated sentences discourage them from reading further.",
+          "vi": "Độ dễ đọc của sách giáo khoa ảnh hưởng mạnh đến việc học sinh có đọc hết hay không, vì những câu dày đặc và phức tạp khiến các em nản.",
+          "highlights": [
+            "readability"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Reading a contract",
+          "en": "The readability of this phone contract is terrible; I can't tell what the fees are.",
+          "vi": "Độ dễ đọc của hợp đồng điện thoại này tệ quá; mình không hiểu các khoản phí là gì.",
+          "highlights": [
+            "readability"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "unreadability",
+          "meaningVi": "sự khó đọc",
+          "note": "Hiếm khi dùng; thường nói poor readability."
+        },
+        {
+          "word": "obscurity",
+          "meaningVi": "sự tối nghĩa",
+          "note": "Trang trọng; nói về điều khó hiểu hoặc không rõ ràng."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "readable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "dễ đọc"
+    },
+    {
+      "word": "readably",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách dễ đọc"
+    },
+    {
+      "word": "read",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đọc"
+    },
+    {
+      "word": "reader",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người đọc"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the readability of + noun",
+      "example": "The readability of the logs is poor.",
+      "exampleVi": "Log rất khó đọc."
+    },
+    {
+      "pattern": "for readability",
+      "example": "I added blank lines for readability.",
+      "exampleVi": "Mình thêm dòng trống cho dễ đọc."
+    },
+    {
+      "pattern": "make X more readable",
+      "example": "This refactor makes the module more readable.",
+      "exampleVi": "Lần refactor này làm module dễ đọc hơn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This code has a bad readable.",
+      "correct": "This code has poor readability.",
+      "explanationVi": "Readable là tính từ; danh từ là readability."
+    },
+    {
+      "incorrect": "The readability code is low.",
+      "correct": "The readability of the code is low. / The code has low readability.",
+      "explanationVi": "Dùng of để nối danh từ, không xếp hai danh từ liền như tiếng Việt."
+    },
+    {
+      "incorrect": "We need a readability.",
+      "correct": "We need better readability.",
+      "explanationVi": "Readability không đếm được nên không dùng a."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "legibility",
+      "explanationVi": "Legibility nói về việc nhìn rõ từng chữ; readability nói về việc đọc và hiểu dễ dàng.",
+      "example": "The handwriting has poor legibility, but the text itself has good readability."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong kỹ thuật phần mềm, viết văn bản và thiết kế. Trong review thường là lý do nhẹ nhàng để đề nghị sửa.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Read + able + ity: có thể đọc được. Readability = mức độ \"đọc được\" của một thứ.",
+  "usageNotes": [
+    "Thường cặp với maintainability: code dễ đọc thì dễ bảo trì.",
+    "Trong review, hay nói \"this hurts readability\" hoặc \"nit: readability\".",
+    "Công thức tính độ dễ đọc của văn bản (như Flesch) cũng gọi là readability score."
+  ],
+  "relatedWords": [
+    "maintainability",
+    "clean code",
+    "naming",
+    "refactor",
+    "nit",
+    "code style"
+  ],
+  "tags": [
+    "code review",
+    "quality",
+    "documentation"
+  ]
+}

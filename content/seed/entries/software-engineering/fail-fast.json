@@ -1,0 +1,249 @@
+{
+  "headword": "fail fast",
+  "lemma": "fail fast",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "Stopping at the first error",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌfeɪl ˈfɑːst/",
+    "us": "/ˌfeɪl ˈfæst/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "fails fast",
+          "pastSimple": "failed fast",
+          "pastParticiple": "failed fast",
+          "presentParticiple": "failing fast",
+          "irregular": false
+        },
+        "plural": "",
+        "prepositions": [],
+        "notesVi": "Cụm động từ + trạng từ: fail fast (không chia fast). Làm tính từ có gạch nối: a fail-fast approach / design. Cũng dùng như danh từ ngắn trong văn nói: \"fail fast\" philosophy. Có hai nghĩa thân quen: phần mềm báo lỗi sớm; và kinh doanh thử nghiệm nhanh để học nhanh."
+      },
+      "meaningVi": "Lỗi sớm, dừng ngay: thiết kế để khi có điều sai thì báo lỗi rõ ràng ngay lập tức, thay vì chạy tiếp với dữ liệu sai hoặc che giấu vấn đề.",
+      "definitionEn": "To stop and report an error as soon as something is wrong, instead of continuing with bad data or hiding the problem.",
+      "senseNoteVi": "Trong code: validate đầu vào ngay, throw exception khi cấu hình thiếu, từ chối khởi động nếu thiếu secret. Trong sản phẩm/kinh doanh: thử ý tưởng nhanh, rẻ để biết sớm nếu nó không hiệu quả. Không có nghĩa là \"chấp nhận thất bại bừa bãi\".",
+      "synonyms": [
+        {
+          "word": "crash early",
+          "meaningVi": "sập sớm",
+          "partOfSpeech": "VERB",
+          "note": "Informal and closer to programming; a service may crash on purpose when it finds a serious problem.",
+          "example": "We prefer to crash early rather than process corrupted data."
+        },
+        {
+          "word": "error out",
+          "meaningVi": "báo lỗi và dừng",
+          "partOfSpeech": "VERB",
+          "note": "Describes a program stopping with an error; it does not carry the design-principle meaning.",
+          "example": "The script errors out if the file is missing."
+        },
+        {
+          "word": "abort early",
+          "meaningVi": "huỷ sớm",
+          "partOfSpeech": "VERB",
+          "note": "General: stop a process before finishing. It does not imply a design philosophy.",
+          "example": "The installer aborts early when the disk is full."
+        },
+        {
+          "word": "validate eagerly",
+          "meaningVi": "kiểm tra sớm",
+          "partOfSpeech": "VERB",
+          "note": "Check input at the earliest moment; it describes one technique used to fail fast.",
+          "example": "The constructor validates eagerly so invalid objects never exist."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "fail fast on",
+          "meaningVi": "báo lỗi ngay khi gặp",
+          "example": "The service should fail fast on missing configuration.",
+          "exampleVi": "Dịch vụ nên báo lỗi ngay khi thiếu cấu hình.",
+          "highlights": [
+            "fail fast on missing configuration"
+          ]
+        },
+        {
+          "phrase": "a fail-fast approach",
+          "meaningVi": "cách tiếp cận lỗi sớm",
+          "example": "A fail-fast approach makes bugs easier to find in testing.",
+          "exampleVi": "Cách tiếp cận lỗi sớm giúp tìm bug dễ hơn khi kiểm thử.",
+          "highlights": [
+            "fail-fast approach"
+          ]
+        },
+        {
+          "phrase": "fail fast and learn",
+          "meaningVi": "thất bại nhanh để học",
+          "example": "The startup's motto is to fail fast and learn from users.",
+          "exampleVi": "Phương châm của startup là thất bại nhanh và học từ người dùng.",
+          "highlights": [
+            "fail fast and learn"
+          ]
+        },
+        {
+          "phrase": "make it fail fast",
+          "meaningVi": "làm cho nó báo lỗi sớm",
+          "example": "If a token is expired, make the request fail fast before hitting the database.",
+          "exampleVi": "Nếu token hết hạn, hãy làm cho request báo lỗi sớm trước khi chạm tới cơ sở dữ liệu.",
+          "highlights": [
+            "make the request fail fast"
+          ]
+        },
+        {
+          "phrase": "fail-fast principle",
+          "meaningVi": "nguyên tắc lỗi sớm",
+          "example": "The fail-fast principle says errors should surface at the moment they occur.",
+          "exampleVi": "Nguyên tắc lỗi sớm nói rằng lỗi nên lộ ra ngay lúc chúng xảy ra.",
+          "highlights": [
+            "fail-fast principle"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This function returns null when the user is missing and the error appears three layers later; let's fail fast and throw here.",
+          "vi": "Hàm này trả về null khi thiếu người dùng và lỗi xuất hiện ba tầng sau; hãy fail fast và ném exception ngay tại đây.",
+          "highlights": [
+            "fail fast"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Deployment discussion",
+          "en": "The app should fail fast at startup if the database URL is missing, so Kubernetes never marks a broken pod as ready.",
+          "vi": "Ứng dụng nên fail fast khi khởi động nếu thiếu URL cơ sở dữ liệu, để Kubernetes không bao giờ đánh dấu một pod hỏng là sẵn sàng.",
+          "highlights": [
+            "fail fast"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Product planning",
+          "en": "Let's run a two-week prototype and fail fast: if users don't care, we'll know before we spend a quarter on it.",
+          "vi": "Hãy chạy một bản mẫu hai tuần và thất bại nhanh: nếu người dùng không quan tâm thì ta biết trước khi tốn cả quý.",
+          "highlights": [
+            "fail fast"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Learning from mistakes",
+          "en": "In my job we try to fail fast, which means testing small ideas quickly so mistakes are cheap.",
+          "vi": "Trong công việc, chúng tôi cố gắng thất bại nhanh, nghĩa là thử các ý tưởng nhỏ thật nhanh để sai lầm rẻ.",
+          "highlights": [
+            "fail fast"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Entrepreneurship and risk",
+          "en": "Companies that fail fast can discard unsuccessful ideas early and redirect scarce resources to more promising ones.",
+          "vi": "Các công ty thất bại nhanh có thể loại bỏ ý tưởng không thành công sớm và chuyển nguồn lực khan hiếm sang ý tưởng triển vọng hơn.",
+          "highlights": [
+            "fail fast"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fail silently",
+          "meaningVi": "lỗi âm thầm",
+          "note": "To go wrong without any message, so the problem is discovered much later."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "fail",
+      "partOfSpeech": "VERB",
+      "meaningVi": "thất bại, hỏng"
+    },
+    {
+      "word": "failure",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự thất bại, sự cố"
+    },
+    {
+      "word": "fast",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "nhanh"
+    },
+    {
+      "word": "fail-fast",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "theo nguyên tắc báo lỗi sớm"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "fail fast + on + problem",
+      "example": "The loader fails fast on invalid input.",
+      "exampleVi": "Bộ nạp báo lỗi ngay khi đầu vào không hợp lệ."
+    },
+    {
+      "pattern": "should fail fast + when + clause",
+      "example": "The job should fail fast when a secret is missing.",
+      "exampleVi": "Job nên báo lỗi ngay khi thiếu secret."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "fail fastly",
+      "correct": "fail fast",
+      "explanationVi": "Fast vừa là tính từ vừa là trạng từ; không có \"fastly\"."
+    },
+    {
+      "incorrect": "Fail fast means we accept failure.",
+      "correct": "Fail fast means we detect failure early.",
+      "explanationVi": "Ý chính là phát hiện sớm, không phải chấp nhận thất bại."
+    },
+    {
+      "incorrect": "The program failed fastly.",
+      "correct": "The program failed fast.",
+      "explanationVi": "Không thêm -ly vào fast."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "fail safe",
+      "explanationVi": "Fail-safe: khi hỏng thì chuyển sang trạng thái an toàn. Fail fast: hỏng thì báo lỗi ngay để lộ vấn đề.",
+      "example": "A lift is fail-safe because it stops when power is lost; a parser that throws on bad input fails fast."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Cụm phổ biến trong lập trình, DevOps và văn hoá startup; hay xuất hiện trong phỏng vấn kỹ thuật.",
+  "ukUsNote": "Same in British and American English; the vowel in fast differs (/ɑː/ vs /æ/).",
+  "mnemonic": "Fail (hỏng) + fast (nhanh): hỏng thì hỏng sớm, đừng giấu.",
+  "usageNotes": [
+    "Nghĩa kinh doanh nhấn mạnh học nhanh; nghĩa lập trình nhấn mạnh phát hiện lỗi sớm.",
+    "Đối lập là fail silently, rất khó debug.",
+    "Thường đi kèm validation, assertion, health check."
+  ],
+  "relatedWords": [
+    "fail safe",
+    "fail silently",
+    "assertion",
+    "validation",
+    "fast feedback"
+  ],
+  "tags": [
+    "reliability",
+    "design-principle",
+    "debugging"
+  ]
+}

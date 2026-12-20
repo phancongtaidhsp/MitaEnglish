@@ -1,0 +1,250 @@
+{
+  "headword": "lock down",
+  "lemma": "lock down",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Tightening access",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌlɒk ˈdaʊn/",
+    "us": "/ˌlɑːk ˈdaʊn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "locks down",
+          "pastSimple": "locked down",
+          "pastParticiple": "locked down",
+          "presentParticiple": "locking down",
+          "irregular": false
+        },
+        "plural": "",
+        "prepositions": [],
+        "notesVi": "Cụm động từ tách được: lock down the server = lock the server down; với đại từ BẮT BUỘC tách: lock it down. Danh từ/tính từ viết liền: lockdown (a lockdown, a lockdown policy). Cũng dùng ở bị động: The account was locked down."
+      },
+      "meaningVi": "Khoá chặt, siết bảo mật: hạn chế mạnh quyền truy cập và các thao tác vào một hệ thống, tài khoản hay môi trường để bảo vệ nó.",
+      "definitionEn": "To make a system, account or place very secure by strictly limiting who can enter it or what can be done.",
+      "senseNoteVi": "Trong bảo mật: tắt cổng không cần, siết IAM, bật MFA, hạn chế SSH. Cũng dùng khi có sự cố: \"lock down the account\" để chặn kẻ tấn công. Mạnh hơn \"secure\": nhấn mạnh việc HẠN CHẾ quyền. Danh từ lockdown cũng gợi nhớ phong toả thời Covid.",
+      "synonyms": [
+        {
+          "word": "secure",
+          "meaningVi": "bảo mật",
+          "partOfSpeech": "VERB",
+          "note": "General: make safe in any way, such as updating or encrypting. Lock down stresses restricting access.",
+          "example": "We secured the database with encryption."
+        },
+        {
+          "word": "harden",
+          "meaningVi": "gia cố",
+          "partOfSpeech": "VERB",
+          "note": "Technical: make a system more resistant by removing weaknesses and unnecessary features; slower, planned work.",
+          "example": "The team hardened the servers using a security checklist."
+        },
+        {
+          "word": "restrict",
+          "meaningVi": "hạn chế",
+          "partOfSpeech": "VERB",
+          "note": "Limit something; it doesn't always mean security.",
+          "example": "Access to the finance system is restricted to the finance team."
+        },
+        {
+          "word": "seal off",
+          "meaningVi": "phong toả",
+          "partOfSpeech": "VERB",
+          "note": "Block an area physically or logically so nothing can get in or out; used for places and networks.",
+          "example": "Police sealed off the street after the incident."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "lock down access",
+          "meaningVi": "siết chặt quyền truy cập",
+          "example": "After the breach, we locked down access to the production database.",
+          "exampleVi": "Sau vụ xâm nhập, chúng tôi siết chặt quyền truy cập vào cơ sở dữ liệu production.",
+          "highlights": [
+            "locked down access"
+          ]
+        },
+        {
+          "phrase": "lock down the account",
+          "meaningVi": "khoá chặt tài khoản",
+          "example": "Lock down the account immediately and rotate its keys.",
+          "exampleVi": "Hãy khoá chặt tài khoản ngay và xoay vòng các khoá của nó.",
+          "highlights": [
+            "Lock down the account"
+          ]
+        },
+        {
+          "phrase": "lock the system down",
+          "meaningVi": "khoá hệ thống lại",
+          "example": "The admin locked the system down so only two engineers could log in.",
+          "exampleVi": "Quản trị viên siết hệ thống lại để chỉ hai kỹ sư có thể đăng nhập.",
+          "highlights": [
+            "locked the system down"
+          ]
+        },
+        {
+          "phrase": "lock down permissions",
+          "meaningVi": "siết quyền",
+          "example": "We need to lock down permissions on the shared S3 buckets.",
+          "exampleVi": "Chúng ta cần siết quyền trên các bucket S3 dùng chung.",
+          "highlights": [
+            "lock down permissions"
+          ]
+        },
+        {
+          "phrase": "lock it down",
+          "meaningVi": "khoá nó chặt lại",
+          "example": "The test environment was public; let's lock it down today.",
+          "exampleVi": "Môi trường test đang công khai; hãy khoá nó chặt lại ngay hôm nay.",
+          "highlights": [
+            "lock it down"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident response",
+          "en": "We locked down the compromised service account within ten minutes, so the attacker couldn't move further.",
+          "vi": "Chúng tôi siết chặt tài khoản dịch vụ bị xâm nhập trong mười phút nên kẻ tấn công không thể đi xa hơn.",
+          "highlights": [
+            "locked down"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security hardening plan",
+          "en": "Before the pentest, let's lock down the staging environment; it's currently open to the whole office network.",
+          "vi": "Trước bài pentest, hãy khoá chặt môi trường staging; hiện nó đang mở cho cả mạng văn phòng.",
+          "highlights": [
+            "lock down"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team lead update",
+          "en": "I'd like to lock the repository down so that only reviewers can merge to main.",
+          "vi": "Tôi muốn siết kho mã lại để chỉ người duyệt mới có thể merge vào main.",
+          "highlights": [
+            "lock",
+            "down"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Home security",
+          "en": "In big cities people tend to lock down their homes with cameras and strong doors, because crime worries them.",
+          "vi": "Ở các thành phố lớn người ta thường khoá chặt nhà bằng camera và cửa chắc chắn vì lo ngại tội phạm.",
+          "highlights": [
+            "lock down"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government response to crises",
+          "en": "In emergencies, authorities may lock down entire cities, but such measures must be temporary and proportionate.",
+          "vi": "Trong tình huống khẩn cấp, chính quyền có thể phong toả cả thành phố, nhưng các biện pháp đó phải tạm thời và tương xứng.",
+          "highlights": [
+            "lock down"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "open up",
+          "meaningVi": "mở ra",
+          "note": "To remove restrictions and allow wider access."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "lockdown",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phong toả, siết bảo mật"
+    },
+    {
+      "word": "lock",
+      "partOfSpeech": "VERB",
+      "meaningVi": "khoá"
+    },
+    {
+      "word": "locked-down",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị khoá chặt, siết chặt"
+    },
+    {
+      "word": "unlock",
+      "partOfSpeech": "VERB",
+      "meaningVi": "mở khoá"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "lock down + noun",
+      "example": "Lock down the admin console.",
+      "exampleVi": "Hãy khoá chặt bảng điều khiển quản trị."
+    },
+    {
+      "pattern": "lock + pronoun + down",
+      "example": "Lock it down before launch.",
+      "exampleVi": "Khoá nó chặt lại trước khi ra mắt."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "lock down it",
+      "correct": "lock it down",
+      "explanationVi": "Với đại từ phải đặt giữa lock và down."
+    },
+    {
+      "incorrect": "They lockdown the server.",
+      "correct": "They lock down the server.",
+      "explanationVi": "Động từ viết tách; danh từ lockdown viết liền."
+    },
+    {
+      "incorrect": "lock down to the system",
+      "correct": "lock down the system",
+      "explanationVi": "Lock down là ngoại động từ, không cần giới từ to."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "harden",
+      "explanationVi": "Harden là gia cố kỹ thuật dài hạn bằng cách loại bỏ lỗ hổng; lock down là siết quyền truy cập, thường nhanh và mạnh.",
+      "example": "We hardened the base image, then locked down SSH access."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong bảo mật, vận hành và tin tức; nghĩa phong toả thành phố dùng nhiều từ 2020.",
+  "ukUsNote": "Same in British and American English. Lockdown (noun) became widely used in both for pandemic restrictions.",
+  "mnemonic": "Lock (khoá) + down (xuống, chặt): khoá xuống thật chặt như ghim cửa.",
+  "usageNotes": [
+    "Phân biệt cụm động từ lock down và danh từ lockdown.",
+    "Có thể tách: lock the server down.",
+    "Thường dùng sau sự cố hoặc trước khi ra mắt."
+  ],
+  "relatedWords": [
+    "harden",
+    "secure",
+    "restrict",
+    "least privilege",
+    "access control"
+  ],
+  "tags": [
+    "security",
+    "operations",
+    "phrasal-verb"
+  ]
+}

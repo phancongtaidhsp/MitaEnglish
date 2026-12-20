@@ -1,0 +1,224 @@
+{
+  "headword": "point of contact",
+  "lemma": "point of contact",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stakeholder management",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌpɔɪnt əv ˈkɒn.tækt/",
+    "us": "/ˌpɔɪnt əv ˈkɑːn.tækt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Danh từ đếm được: a point of contact, my main point of contact. Hay viết tắt là POC. Thường đi với for/on + chủ đề: point of contact for the migration."
+      },
+      "meaningVi": "Người đầu mối liên hệ: người được chỉ định để người khác trao đổi với khi cần thông tin hoặc hỗ trợ.",
+      "definitionEn": "The person you speak to first when you need information or help about a particular matter.",
+      "senseNoteVi": "Dùng khi làm việc giữa các nhóm hoặc với khách hàng: mỗi bên cử một người đầu mối để tránh nhiều người cùng nhắn tin lộn xộn. Người này không nhất thiết là người quyết định.",
+      "synonyms": [
+        {
+          "word": "contact person",
+          "meaningVi": "người liên hệ",
+          "partOfSpeech": "NOUN",
+          "note": "Very common and slightly more everyday; used for a named person you can call or email.",
+          "example": "Please send me the name of your contact person at the bank."
+        },
+        {
+          "word": "go-to person",
+          "meaningVi": "người hay được nhờ đến",
+          "partOfSpeech": "NOUN",
+          "note": "Informal; the person everyone asks because they know the topic well, not always officially appointed.",
+          "example": "Linh is our go-to person for Kubernetes problems."
+        },
+        {
+          "word": "liaison",
+          "meaningVi": "người liên lạc, đầu mối phối hợp",
+          "partOfSpeech": "NOUN",
+          "note": "More formal; stresses connecting two groups, often as part of the job.",
+          "example": "She acts as the liaison between design and engineering."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "main point of contact",
+          "meaningVi": "đầu mối liên hệ chính",
+          "example": "Hanh will be your main point of contact during the onboarding period.",
+          "exampleVi": "Hạnh sẽ là đầu mối liên hệ chính của bạn trong thời gian onboarding.",
+          "highlights": [
+            "main point of contact"
+          ]
+        },
+        {
+          "phrase": "single point of contact",
+          "meaningVi": "đầu mối liên hệ duy nhất",
+          "example": "The customer asked for a single point of contact instead of five different engineers.",
+          "exampleVi": "Khách hàng yêu cầu một đầu mối liên hệ duy nhất thay vì năm kỹ sư khác nhau.",
+          "highlights": [
+            "single point of contact"
+          ]
+        },
+        {
+          "phrase": "first point of contact",
+          "meaningVi": "đầu mối liên hệ đầu tiên",
+          "example": "The service desk is the first point of contact for any access issue.",
+          "exampleVi": "Bộ phận hỗ trợ là đầu mối liên hệ đầu tiên cho mọi vấn đề về quyền truy cập.",
+          "highlights": [
+            "first point of contact"
+          ]
+        },
+        {
+          "phrase": "designate a point of contact",
+          "meaningVi": "chỉ định một đầu mối liên hệ",
+          "example": "Each team should designate a point of contact before the migration starts.",
+          "exampleVi": "Mỗi nhóm nên chỉ định một đầu mối liên hệ trước khi bắt đầu migration.",
+          "highlights": [
+            "designate a point of contact"
+          ]
+        },
+        {
+          "phrase": "point of contact for",
+          "meaningVi": "đầu mối liên hệ về việc",
+          "example": "Who is the point of contact for payment questions?",
+          "exampleVi": "Ai là đầu mối liên hệ về các câu hỏi thanh toán?",
+          "highlights": [
+            "point of contact for"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Kick-off with an overseas partner",
+          "en": "For this integration, I will be your point of contact on our side, so please send all questions to me.",
+          "vi": "Với việc tích hợp này, tôi sẽ là đầu mối liên hệ phía chúng tôi, nên hãy gửi mọi câu hỏi cho tôi.",
+          "highlights": [
+            "point of contact"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel",
+          "en": "Nobody knew who the point of contact at the payment provider was, so we lost thirty minutes during the outage.",
+          "vi": "Không ai biết đầu mối liên hệ ở nhà cung cấp thanh toán là ai, nên chúng tôi mất ba mươi phút trong lúc xảy ra sự cố.",
+          "highlights": [
+            "point of contact"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a new client",
+          "en": "Could you please tell me who will be the technical point of contact on your team?",
+          "vi": "Bạn vui lòng cho tôi biết ai sẽ là đầu mối liên hệ về kỹ thuật bên phía nhóm của bạn được không?",
+          "highlights": [
+            "point of contact"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you helped a visitor",
+          "en": "When my cousin visited Da Nang, I became her point of contact for everything, from hotels to taxis.",
+          "vi": "Khi em họ tôi đến Đà Nẵng, tôi trở thành đầu mối liên hệ của em ấy cho mọi thứ, từ khách sạn đến taxi.",
+          "highlights": [
+            "point of contact"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Disaster response",
+          "en": "During a flood, a single point of contact in each district can help residents receive information quickly and avoid confusion.",
+          "vi": "Khi có lũ, một đầu mối liên hệ duy nhất ở mỗi quận có thể giúp người dân nhận thông tin nhanh chóng và tránh nhầm lẫn.",
+          "highlights": [
+            "point of contact"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Moving house",
+          "en": "The landlord gave me his nephew's number as the point of contact for repairs.",
+          "vi": "Chủ nhà đưa cho tôi số của cháu trai ông ấy làm đầu mối liên hệ khi cần sửa chữa.",
+          "highlights": [
+            "point of contact"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "point of contact",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đầu mối liên hệ"
+    },
+    {
+      "word": "contact",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự liên lạc; người liên hệ"
+    },
+    {
+      "word": "contact",
+      "partOfSpeech": "VERB",
+      "meaningVi": "liên hệ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X is + the point of contact for + something",
+      "example": "Tuan is the point of contact for the mobile release.",
+      "exampleVi": "Tuấn là đầu mối liên hệ cho bản phát hành mobile."
+    },
+    {
+      "pattern": "act as + a point of contact (between A and B)",
+      "example": "I can act as a point of contact between the two teams.",
+      "exampleVi": "Tôi có thể làm đầu mối liên hệ giữa hai nhóm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please contact my point of contact.",
+      "correct": "Please contact my colleague Hoa, who is the point of contact.",
+      "explanationVi": "Point of contact là một người cụ thể, nên cần nói rõ là ai; câu đầu lặp ý và khó hiểu."
+    },
+    {
+      "incorrect": "He is the point of contact of the project.",
+      "correct": "He is the point of contact for the project.",
+      "explanationVi": "Dùng giới từ for (hoặc on) với point of contact, không dùng of cho lĩnh vực phụ trách."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "contact point",
+      "explanationVi": "Contact point có thể là nơi hoặc cách để liên hệ (số điện thoại, email, cổng hỗ trợ), còn point of contact thường là một người.",
+      "example": "The helpdesk email is our contact point, and Mai is our point of contact."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard in business and IT, especially in emails and project kick-offs. Often shortened to POC in writing.",
+  "ukUsNote": "Same in British and American English. Note that in US tech slang POC can also mean \"proof of concept\", so context matters.",
+  "mnemonic": "Liên tưởng: \"point\" là điểm chạm — người đầu mối là điểm duy nhất bạn chạm vào khi cần liên hệ với cả một nhóm.",
+  "usageNotes": [
+    "Thường dùng khi bắt đầu làm việc với bên ngoài: \"Who is our point of contact?\"",
+    "Có thể nói \"single point of contact (SPOC)\" khi muốn nhấn mạnh chỉ một người duy nhất."
+  ],
+  "relatedWords": [
+    "stakeholder",
+    "liaison",
+    "escalation",
+    "owner"
+  ],
+  "tags": [
+    "stakeholder",
+    "communication"
+  ]
+}

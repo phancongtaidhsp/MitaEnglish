@@ -1,0 +1,260 @@
+{
+  "headword": "hot fix",
+  "lemma": "hot fix",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Deployment",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈhɒt ˌfɪks/",
+    "us": "/ˈhɑːt ˌfɪks/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "for",
+          "to"
+        ],
+        "notesVi": "Danh từ ghép đếm được: a hot fix / hot fixes; cũng viết liền hotfix (phổ biến hơn trong tài liệu hiện đại). Giới từ: a hotfix for the login bug, a hotfix to version 2.1. Cũng được dùng như động từ (to hotfix a bug), nhưng khá thân mật. Động từ đi kèm: push, ship, deploy, apply, release a hot fix."
+      },
+      "meaningVi": "Bản sửa nóng: bản vá nhỏ, làm nhanh, phát hành ngay (thường ngoài lịch phát hành thông thường) để sửa một lỗi nghiêm trọng đang ảnh hưởng đến người dùng ở production.",
+      "definitionEn": "A small, urgent change to live software, released outside the normal schedule to fix a serious problem.",
+      "senseNoteVi": "Dùng khi sự cố không thể chờ đến bản phát hành tiếp theo. Hotfix thường đi một đường tắt: tạo nhánh từ production, sửa tối thiểu, review nhanh, deploy, rồi merge ngược về nhánh chính. Cái giá là ít kiểm thử hơn nên có rủi ro.",
+      "synonyms": [
+        {
+          "word": "patch",
+          "meaningVi": "bản vá",
+          "partOfSpeech": "NOUN",
+          "note": "General word for any small fix to software, planned or not. A hot fix is a patch that is urgent and applied to a live system.",
+          "example": "The vendor released a security patch on Tuesday."
+        },
+        {
+          "word": "quick fix",
+          "meaningVi": "cách sửa nhanh",
+          "partOfSpeech": "NOUN",
+          "note": "Stresses speed and often a lack of care, sometimes suggesting that the real cause remains. A hot fix is a formal, urgent release, though it can also be quick.",
+          "example": "It's only a quick fix; the real problem is the data model."
+        },
+        {
+          "word": "emergency fix",
+          "meaningVi": "bản sửa khẩn cấp",
+          "partOfSpeech": "NOUN",
+          "note": "Almost identical in meaning but more descriptive and less technical; typical in non-engineer conversation.",
+          "example": "The emergency fix restored the checkout within minutes."
+        },
+        {
+          "word": "workaround",
+          "meaningVi": "giải pháp tạm thời",
+          "partOfSpeech": "NOUN",
+          "note": "A way to avoid the problem without changing the broken part. A hot fix changes the code itself.",
+          "example": "Until the hot fix is ready, use the workaround in the guide."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "push a hot fix",
+          "meaningVi": "đẩy một bản sửa nóng",
+          "example": "I pushed a hot fix to production at 2 a.m. so the app would work for Japanese users in the morning.",
+          "exampleVi": "Tôi đã đẩy một bản hot fix lên production lúc 2 giờ sáng để ứng dụng chạy được cho người dùng Nhật vào buổi sáng.",
+          "highlights": [
+            "pushed a hot fix"
+          ]
+        },
+        {
+          "phrase": "deploy a hot fix",
+          "meaningVi": "triển khai bản sửa nóng",
+          "example": "We deployed a hot fix within an hour of the first customer complaint.",
+          "exampleVi": "Chúng tôi đã triển khai bản hot fix trong vòng một tiếng kể từ lời phàn nàn đầu tiên của khách.",
+          "highlights": [
+            "deployed a hot fix"
+          ]
+        },
+        {
+          "phrase": "hot fix branch",
+          "meaningVi": "nhánh hot fix",
+          "example": "Create a hot fix branch from the latest release tag, not from main.",
+          "exampleVi": "Hãy tạo nhánh hot fix từ tag phát hành mới nhất chứ không phải từ main.",
+          "highlights": [
+            "hot fix branch"
+          ]
+        },
+        {
+          "phrase": "hot fix release",
+          "meaningVi": "bản phát hành hot fix",
+          "example": "The hot fix release changed only two lines of code.",
+          "exampleVi": "Bản phát hành hot fix chỉ thay đổi hai dòng mã.",
+          "highlights": [
+            "hot fix release"
+          ]
+        },
+        {
+          "phrase": "need a hot fix",
+          "meaningVi": "cần một bản sửa nóng",
+          "example": "The payment error is so serious that we need a hot fix today.",
+          "exampleVi": "Lỗi thanh toán nghiêm trọng đến mức chúng ta cần một bản hot fix ngay hôm nay.",
+          "highlights": [
+            "need a hot fix"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident response",
+          "en": "I'll prepare a hot fix for the null pointer in the login service; can someone review it in the next ten minutes?",
+          "vi": "Tôi sẽ chuẩn bị một bản hot fix cho lỗi null pointer ở login service; ai đó review giúp trong mười phút tới được không?",
+          "highlights": [
+            "hot fix"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "This isn't worth a hot fix; it only affects the admin screen, so let's put it in Thursday's regular release.",
+          "vi": "Lỗi này không đáng làm hot fix; nó chỉ ảnh hưởng màn hình admin nên cứ đưa vào bản phát hành thường kỳ hôm thứ Năm.",
+          "highlights": [
+            "hot fix"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem",
+          "en": "The hot fix worked, but nobody merged it back to main, so the same bug returned in the next release.",
+          "vi": "Bản hot fix có tác dụng nhưng không ai merge ngược về main nên cùng lỗi đó quay lại trong bản phát hành sau.",
+          "highlights": [
+            "hot fix"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Work and stress",
+          "en": "Emergency repairs are stressful in any job, whether you push a hot fix on a Saturday night or fix a burst pipe at midnight.",
+          "vi": "Sửa chữa khẩn cấp rất căng thẳng ở bất cứ nghề nào, dù bạn đẩy một bản hot fix vào tối thứ Bảy hay sửa ống nước vỡ lúc nửa đêm.",
+          "highlights": [
+            "hot fix"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – software updates",
+          "en": "Although a hot fix can quickly protect users from a serious security flaw, rushing the update may introduce new problems that remain undetected.",
+          "vi": "Dù một bản hot fix có thể nhanh chóng bảo vệ người dùng khỏi lỗ hổng bảo mật nghiêm trọng, việc vá vội có thể tạo ra những vấn đề mới chưa được phát hiện.",
+          "highlights": [
+            "hot fix"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "scheduled release",
+          "meaningVi": "bản phát hành theo lịch",
+          "note": "A planned release shipped on the normal calendar."
+        },
+        {
+          "word": "major release",
+          "meaningVi": "bản phát hành lớn",
+          "note": "A version with many new features, not an urgent repair."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "hot fix",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bản sửa nóng"
+    },
+    {
+      "word": "hotfix",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bản sửa nóng (viết liền)"
+    },
+    {
+      "word": "hotfix",
+      "partOfSpeech": "VERB",
+      "meaningVi": "sửa nóng (thân mật)"
+    },
+    {
+      "word": "patch",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bản vá"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a hot fix for + problem",
+      "example": "We need a hot fix for the crash on login.",
+      "exampleVi": "Chúng ta cần một bản hot fix cho lỗi crash khi đăng nhập."
+    },
+    {
+      "pattern": "ship / push / release + a hot fix",
+      "example": "We shipped a hot fix before lunch.",
+      "exampleVi": "Chúng tôi đã phát hành một bản hot fix trước giờ ăn trưa."
+    },
+    {
+      "pattern": "hot fix + to + version",
+      "example": "The hot fix to version 3.2 is now available.",
+      "exampleVi": "Bản hot fix cho phiên bản 3.2 đã có."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We hot fix the bug yesterday.",
+      "correct": "We hotfixed the bug yesterday. / We shipped a hot fix yesterday.",
+      "explanationVi": "Hot fix là danh từ; nếu dùng như động từ phải viết liền hotfix và chia thì (hotfixed)."
+    },
+    {
+      "incorrect": "It was a hot fix of the bug.",
+      "correct": "It was a hot fix for the bug.",
+      "explanationVi": "Dùng giới từ for cho đối tượng được sửa."
+    },
+    {
+      "incorrect": "A hot fix is the same as a workaround.",
+      "correct": "A hot fix changes the code; a workaround avoids the problem without changing it.",
+      "explanationVi": "Hotfix sửa mã thật; workaround chỉ là cách tránh tạm thời."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "patch",
+      "explanationVi": "Patch là bản vá nói chung; hot fix là patch khẩn cấp phát hành ngay cho hệ thống đang chạy.",
+      "example": "Security patches arrive monthly, but a hot fix arrives whenever production breaks."
+    },
+    {
+      "word": "roll back",
+      "explanationVi": "Roll back là quay về bản cũ; hot fix là tiến lên bằng một bản sửa nhỏ.",
+      "example": "The team chose a hot fix instead of a rollback because the database had already changed."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral technical; the one-word spelling \"hotfix\" is now more common in documentation and tool names. Used in speaking and writing.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Hot = nóng, khẩn cấp. Fix = sửa. Hot fix = sửa khi \"cháy\" đang xảy ra, không chờ lịch.",
+  "usageNotes": [
+    "Quy trình chuẩn: nhánh từ production, sửa tối thiểu, test nhanh, deploy, merge ngược về main.",
+    "Chỉ dùng hot fix cho lỗi nghiêm trọng; lỗi nhỏ nên chờ release thường kỳ.",
+    "Viết hotfix hay hot fix đều được, hãy nhất quán trong một tài liệu."
+  ],
+  "relatedWords": [
+    "patch",
+    "workaround",
+    "rollback",
+    "incident",
+    "production",
+    "release branch"
+  ],
+  "tags": [
+    "deployment",
+    "incident",
+    "release"
+  ]
+}

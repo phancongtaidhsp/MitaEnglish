@@ -1,0 +1,229 @@
+{
+  "headword": "decision-maker",
+  "lemma": "decision-maker",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stakeholder management",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/dɪˈsɪʒ.ən ˌmeɪ.kə/",
+    "us": "/dɪˈsɪʒ.ən ˌmeɪ.kɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Danh từ đếm được, thường viết có dấu gạch nối: a decision-maker, the key decision-makers. Cũng gặp dạng \"decision maker\" (không gạch nối)."
+      },
+      "meaningVi": "Người có quyền đưa ra quyết định cuối cùng về một vấn đề (ngân sách, hướng đi sản phẩm, lựa chọn nhà cung cấp...).",
+      "definitionEn": "A person who has the power to make the final choice about something important in an organization.",
+      "senseNoteVi": "Trong làm việc với stakeholder, decision-maker khác với người chỉ có ảnh hưởng hay chỉ quan tâm: họ là người nói \"đồng ý\" hoặc \"không\". Xác định đúng người này sớm giúp tránh mất thời gian trình bày sai đối tượng.",
+      "synonyms": [
+        {
+          "word": "decision taker",
+          "meaningVi": "người ra quyết định",
+          "partOfSpeech": "NOUN",
+          "note": "Mainly British and less common; has the same meaning but sounds slightly more formal.",
+          "example": "The committee chair is the decision taker for all hiring."
+        },
+        {
+          "word": "approver",
+          "meaningVi": "người phê duyệt",
+          "partOfSpeech": "NOUN",
+          "note": "Only the person who signs off on a request or plan; a decision-maker may also choose between options.",
+          "example": "The approver for cloud spending is the finance director."
+        },
+        {
+          "word": "person in charge",
+          "meaningVi": "người phụ trách",
+          "partOfSpeech": "NOUN",
+          "note": "More general; the person in charge may manage a team without having the final say on every choice.",
+          "example": "Who is the person in charge of the vendor contract?"
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "key decision-maker",
+          "meaningVi": "người ra quyết định then chốt",
+          "example": "Our main goal in the first meeting was to meet the key decision-maker at the bank.",
+          "exampleVi": "Mục tiêu chính của chúng tôi trong buổi họp đầu tiên là gặp người ra quyết định then chốt ở ngân hàng.",
+          "highlights": [
+            "key decision-maker"
+          ]
+        },
+        {
+          "phrase": "final decision-maker",
+          "meaningVi": "người quyết định cuối cùng",
+          "example": "The product owner is the final decision-maker on scope.",
+          "exampleVi": "Product owner là người quyết định cuối cùng về phạm vi.",
+          "highlights": [
+            "final decision-maker"
+          ]
+        },
+        {
+          "phrase": "senior decision-makers",
+          "meaningVi": "những người ra quyết định cấp cao",
+          "example": "The report was written for senior decision-makers who have little time.",
+          "exampleVi": "Bản báo cáo được viết cho những người ra quyết định cấp cao vốn có rất ít thời gian.",
+          "highlights": [
+            "senior decision-makers"
+          ]
+        },
+        {
+          "phrase": "identify the decision-maker",
+          "meaningVi": "xác định người ra quyết định",
+          "example": "Ask early questions to identify the decision-maker in the customer's company.",
+          "exampleVi": "Hãy đặt câu hỏi sớm để xác định người ra quyết định trong công ty khách hàng.",
+          "highlights": [
+            "identify the decision-maker"
+          ]
+        },
+        {
+          "phrase": "involve the decision-maker",
+          "meaningVi": "đưa người ra quyết định vào cuộc",
+          "example": "We should involve the decision-maker before the design is locked.",
+          "exampleVi": "Chúng ta nên đưa người ra quyết định vào cuộc trước khi chốt thiết kế.",
+          "highlights": [
+            "involve the decision-maker"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Stakeholder meeting",
+          "en": "Before we spend a week on this proposal, can we confirm who the real decision-maker is for the budget?",
+          "vi": "Trước khi tốn một tuần cho đề xuất này, chúng ta xác nhận ai thực sự là người ra quyết định về ngân sách được không?",
+          "highlights": [
+            "decision-maker"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack with a project manager",
+          "en": "The client's engineers like our design, but the CTO is the decision-maker, so we need to present to the CTO directly.",
+          "vi": "Các kỹ sư của khách hàng thích thiết kế của chúng ta, nhưng CTO mới là người ra quyết định, nên chúng ta cần trình bày trực tiếp với CTO.",
+          "highlights": [
+            "decision-maker"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Our backlog keeps changing because we are taking requests from people who are not decision-makers.",
+          "vi": "Backlog của chúng ta liên tục thay đổi vì chúng ta nhận yêu cầu từ những người không phải là người ra quyết định.",
+          "highlights": [
+            "decision-makers"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Family and leadership",
+          "en": "In my family my mum is definitely the decision-maker when it comes to big purchases like a new fridge.",
+          "vi": "Trong gia đình tôi, mẹ chắc chắn là người quyết định khi nói đến những khoản mua lớn như một chiếc tủ lạnh mới.",
+          "highlights": [
+            "decision-maker"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government and public opinion",
+          "en": "Policies on public transport should reflect the needs of residents, not only the views of a small group of decision-makers.",
+          "vi": "Các chính sách về giao thông công cộng nên phản ánh nhu cầu của người dân, chứ không chỉ quan điểm của một nhóm nhỏ những người ra quyết định.",
+          "highlights": [
+            "decision-makers"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weekend plans",
+          "en": "My sister is the decision-maker whenever we choose a restaurant, and nobody argues.",
+          "vi": "Em gái tôi là người quyết định mỗi khi chúng tôi chọn nhà hàng, và không ai tranh cãi.",
+          "highlights": [
+            "decision-maker"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "decision",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "quyết định"
+    },
+    {
+      "word": "decide",
+      "partOfSpeech": "VERB",
+      "meaningVi": "quyết định"
+    },
+    {
+      "word": "decisive",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "quyết đoán, mang tính quyết định"
+    },
+    {
+      "word": "decision-making",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc ra quyết định"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the decision-maker for/on + something",
+      "example": "Who is the decision-maker on vendor selection?",
+      "exampleVi": "Ai là người ra quyết định về việc chọn nhà cung cấp?"
+    },
+    {
+      "pattern": "decision-maker + at/in + organization",
+      "example": "We need a decision-maker at the customer's side to approve the change.",
+      "exampleVi": "Chúng ta cần một người ra quyết định phía khách hàng để phê duyệt thay đổi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We must talk to the decision maker of this problem.",
+      "correct": "We must talk to the decision-maker for this problem.",
+      "explanationVi": "Dùng giới từ for/on (không dùng of) sau decision-maker khi nói về lĩnh vực họ quyết định."
+    },
+    {
+      "incorrect": "Every stakeholder is a decision-maker.",
+      "correct": "Not every stakeholder is a decision-maker.",
+      "explanationVi": "Stakeholder là người bị ảnh hưởng hoặc quan tâm; chỉ một số ít trong họ có quyền quyết định."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "stakeholder",
+      "explanationVi": "Stakeholder là bất kỳ ai bị ảnh hưởng hoặc có lợi ích liên quan đến dự án; decision-maker là người có quyền chốt quyết định.",
+      "example": "The support team is a stakeholder, but the director is the decision-maker."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Common in business, project management and sales. Neutral tone; works in meetings and emails.",
+  "ukUsNote": "Both spellings, decision-maker and decision maker, appear in British and American English; the hyphenated form is more common as a noun.",
+  "mnemonic": "Liên tưởng: decision + maker = \"người làm ra quyết định\" — như một thợ chốt (maker) mọi lựa chọn cuối cùng.",
+  "usageNotes": [
+    "Trong bán hàng B2B, \"reach the decision-maker\" nghĩa là tiếp cận được người có quyền duyệt chi tiêu.",
+    "Không nhầm với \"influencer\": người có ảnh hưởng nhưng không có quyền quyết định cuối cùng."
+  ],
+  "relatedWords": [
+    "stakeholder",
+    "sponsor",
+    "sign-off",
+    "buy-in"
+  ],
+  "tags": [
+    "stakeholder",
+    "meetings"
+  ]
+}

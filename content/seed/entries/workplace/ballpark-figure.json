@@ -1,0 +1,225 @@
+{
+  "headword": "ballpark figure",
+  "lemma": "ballpark figure",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Scope and deadlines",
+  "subtopic": "Rough estimates",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈbɔːl.pɑːk ˌfɪɡ.ər/",
+    "us": "/ˈbɑːl.pɑːrk ˌfɪɡ.jɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "of"
+        ],
+        "notesVi": "Danh từ đếm được: a ballpark figure, some ballpark figures. Cũng có dạng ballpark estimate; hoặc dùng ballpark như tính từ: a ballpark number, in the ballpark. Hay đi với give/get/have."
+      },
+      "meaningVi": "Con số ước chừng, con số đại khái: một số liệu gần đúng, không chính xác, đủ để hình dung quy mô.",
+      "definitionEn": "A rough number that is not exact but is close enough to give a general idea of a cost, size or amount.",
+      "senseNoteVi": "Dùng khi chưa đủ thông tin để đưa số chính xác. Thân mật hơn estimate, rất hay nghe trong họp với sếp hoặc khách hàng. Thường kèm lời rào đón: \"This is only a ballpark figure.\"",
+      "synonyms": [
+        {
+          "word": "rough estimate",
+          "meaningVi": "ước lượng sơ bộ",
+          "partOfSpeech": "NOUN",
+          "note": "Neutral and widely understood; ballpark figure is more informal and conversational.",
+          "example": "Can you give me a rough estimate of the migration cost?"
+        },
+        {
+          "word": "approximate figure",
+          "meaningVi": "con số xấp xỉ",
+          "partOfSpeech": "NOUN",
+          "note": "More formal and written; it suggests the number was calculated, not guessed.",
+          "example": "The report gives an approximate figure of 4,000 daily users."
+        },
+        {
+          "word": "educated guess",
+          "meaningVi": "phỏng đoán có cơ sở",
+          "partOfSpeech": "NOUN",
+          "note": "Stresses that the number is based on experience, but it may have no data behind it.",
+          "example": "It's an educated guess, but I think we need about three months."
+        },
+        {
+          "word": "back-of-the-envelope estimate",
+          "meaningVi": "ước tính nhanh",
+          "partOfSpeech": "NOUN",
+          "note": "Very quick and informal calculation, usually done in your head or on scrap paper.",
+          "example": "My back-of-the-envelope estimate says the storage will cost around $500 a month."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "give a ballpark figure",
+          "meaningVi": "đưa ra con số ước chừng",
+          "example": "Could you give us a ballpark figure for the integration before the meeting ends?",
+          "exampleVi": "Anh có thể đưa cho chúng tôi một con số ước chừng cho việc tích hợp trước khi họp xong không?",
+          "highlights": [
+            "give us a ballpark figure"
+          ]
+        },
+        {
+          "phrase": "a ballpark figure of",
+          "meaningVi": "con số ước chừng là",
+          "example": "The client wants a ballpark figure of the total development cost.",
+          "exampleVi": "Khách hàng muốn có con số ước chừng về tổng chi phí phát triển.",
+          "highlights": [
+            "ballpark figure of"
+          ]
+        },
+        {
+          "phrase": "a rough ballpark figure",
+          "meaningVi": "con số ước chừng sơ bộ",
+          "example": "I can only offer a rough ballpark figure until we see the full requirements.",
+          "exampleVi": "Tôi chỉ có thể đưa ra một con số ước chừng sơ bộ cho đến khi thấy đầy đủ yêu cầu.",
+          "highlights": [
+            "rough ballpark figure"
+          ]
+        },
+        {
+          "phrase": "in the ballpark",
+          "meaningVi": "trong khoảng đại khái đúng",
+          "example": "Your estimate is in the ballpark, but we should check the details.",
+          "exampleVi": "Ước lượng của bạn khoảng đúng rồi, nhưng chúng ta nên kiểm tra chi tiết.",
+          "highlights": [
+            "in the ballpark"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Meeting with a client",
+          "en": "I can't promise an exact price yet, but as a ballpark figure, a full redesign would be somewhere between 30 and 40 thousand dollars.",
+          "vi": "Tôi chưa thể hứa giá chính xác, nhưng nếu nói số ước chừng thì thiết kế lại toàn bộ sẽ nằm trong khoảng 30 đến 40 nghìn đô la.",
+          "highlights": [
+            "ballpark figure"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project kickoff",
+          "en": "Before we commit to anything, can you give me a ballpark figure for how many engineer-weeks this will take?",
+          "vi": "Trước khi cam kết bất cứ điều gì, bạn cho tôi một con số ước chừng là việc này tốn bao nhiêu tuần công của kỹ sư được không?",
+          "highlights": [
+            "ballpark figure"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "My ballpark figure is two sprints, but I'll refine it after the spike on the legacy API.",
+          "vi": "Con số ước chừng của tôi là hai sprint, nhưng tôi sẽ điều chỉnh sau khi làm spike về API cũ.",
+          "highlights": [
+            "ballpark figure"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Money and shopping",
+          "en": "If you want a ballpark figure, I'd say I spend about three million dong a month on eating out.",
+          "vi": "Nếu bạn muốn một con số ước chừng, thì tôi nói là mình chi khoảng ba triệu đồng mỗi tháng cho việc ăn ngoài.",
+          "highlights": [
+            "ballpark figure"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government spending",
+          "en": "Officials should publish at least a ballpark figure for the cost of major infrastructure projects before they are approved.",
+          "vi": "Các quan chức ít nhất nên công bố một con số ước chừng về chi phí cho các dự án hạ tầng lớn trước khi chúng được phê duyệt.",
+          "highlights": [
+            "ballpark figure"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "exact figure",
+          "meaningVi": "con số chính xác",
+          "note": "A number that is precise to the last unit."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "ballpark",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sân bóng chày; con số ước chừng"
+    },
+    {
+      "word": "ballpark",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "ước chừng"
+    },
+    {
+      "word": "ballpark estimate",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "ước lượng sơ bộ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "give + someone + a ballpark figure for + noun",
+      "example": "Please give me a ballpark figure for the support costs.",
+      "exampleVi": "Hãy cho tôi một con số ước chừng cho chi phí hỗ trợ."
+    },
+    {
+      "pattern": "as a ballpark figure, + clause",
+      "example": "As a ballpark figure, we are looking at six weeks.",
+      "exampleVi": "Nói đại khái thì chúng ta đang nhìn vào khoảng sáu tuần."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Give me a ballpark of the price.",
+      "correct": "Give me a ballpark figure for the price. / Give me a ballpark estimate.",
+      "explanationVi": "Khi là danh từ ghép nên nói đủ ballpark figure/estimate; ballpark đứng riêng chủ yếu trong in the ballpark."
+    },
+    {
+      "incorrect": "The ballpark figure is exactly 100.",
+      "correct": "The figure is exactly 100. / The ballpark figure is around 100.",
+      "explanationVi": "Ballpark nghĩa là gần đúng nên không đi với exactly."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "ballpark vs benchmark",
+      "explanationVi": "Ballpark là số ước chừng; benchmark là mốc chuẩn để so sánh hiệu năng hoặc chất lượng.",
+      "example": "The benchmark shows 200 ms, so a ballpark figure of 250 ms is realistic."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Phổ biến trong họp và email thân mật giữa đồng nghiệp; trong báo cáo trang trọng nên dùng approximate figure hoặc estimate.",
+  "ukUsNote": "Gốc từ bóng chày nên phổ biến hơn trong tiếng Anh Mỹ, nhưng người Anh cũng hiểu và dùng.",
+  "mnemonic": "Bạn ngồi đâu đó trong sân bóng (ballpark) – không biết chính xác chỗ nào nhưng biết là \"trong sân\": con số gần đúng.",
+  "usageNotes": [
+    "Nên nói rõ đó chỉ là con số ước chừng để tránh bị coi như cam kết.",
+    "Thường đi với lời rào đón: roughly, at a very high level, don't hold me to it."
+  ],
+  "relatedWords": [
+    "estimate",
+    "rough order of magnitude",
+    "educated guess",
+    "approximately"
+  ],
+  "tags": [
+    "estimation",
+    "idiom"
+  ]
+}

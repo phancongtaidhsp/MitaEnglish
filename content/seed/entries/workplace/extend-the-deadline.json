@@ -1,0 +1,245 @@
+{
+  "headword": "extend the deadline",
+  "lemma": "extend the deadline",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Scope and deadlines",
+  "subtopic": "Changing dates",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ɪkˌstend ðə ˈded.laɪn/",
+    "us": "/ɪkˌstend ðə ˈded.laɪn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "extends",
+          "pastSimple": "extended",
+          "pastParticiple": "extended",
+          "presentParticiple": "extending",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to",
+          "by"
+        ],
+        "notesVi": "Extend the deadline to + ngày mới (to Friday) hoặc by + khoảng thời gian (by two days). Dạng bị động rất thường gặp: The deadline has been extended."
+      },
+      "meaningVi": "Gia hạn, dời hạn chót: cho thêm thời gian để hoàn thành công việc so với hạn ban đầu.",
+      "definitionEn": "To give more time to finish a piece of work by moving the last date for it to a later day.",
+      "senseNoteVi": "Dùng khi hạn chót chính thức được dời muộn hơn (do người có thẩm quyền đồng ý). Khác với việc tự trễ hạn: extend là một quyết định, còn miss/slip là kết quả không mong muốn.",
+      "synonyms": [
+        {
+          "word": "push back the deadline",
+          "meaningVi": "dời hạn chót muộn hơn",
+          "partOfSpeech": "PHRASE",
+          "note": "More informal and common in speech; it can also describe moving a date later without any formal approval.",
+          "example": "The client pushed back the deadline by a week because their API wasn't ready."
+        },
+        {
+          "word": "postpone",
+          "meaningVi": "hoãn",
+          "partOfSpeech": "VERB",
+          "note": "Moves an event or task to a later time; it is used for meetings and launches as well as deadlines.",
+          "example": "We postponed the launch until the security review is finished."
+        },
+        {
+          "word": "prolong",
+          "meaningVi": "kéo dài",
+          "partOfSpeech": "VERB",
+          "note": "Makes something last longer, often something that is already going on; it is rarely used for dates.",
+          "example": "Adding new features will prolong the testing phase."
+        },
+        {
+          "word": "grant an extension",
+          "meaningVi": "cho gia hạn",
+          "partOfSpeech": "COLLOCATION",
+          "note": "More formal and written from the viewpoint of the person who gives the extra time.",
+          "example": "The project manager granted us a three-day extension to finish the migration."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "extend the deadline by a week",
+          "meaningVi": "gia hạn thêm một tuần",
+          "example": "The committee agreed to extend the deadline by a week.",
+          "exampleVi": "Hội đồng đồng ý gia hạn thêm một tuần.",
+          "highlights": [
+            "extend the deadline by a week"
+          ]
+        },
+        {
+          "phrase": "extend the deadline to Friday",
+          "meaningVi": "gia hạn đến thứ Sáu",
+          "example": "Can we extend the deadline to Friday so QA has enough time?",
+          "exampleVi": "Chúng ta có thể gia hạn đến thứ Sáu để QA có đủ thời gian không?",
+          "highlights": [
+            "extend the deadline to Friday"
+          ]
+        },
+        {
+          "phrase": "ask for the deadline to be extended",
+          "meaningVi": "xin gia hạn",
+          "example": "I'd like to ask for the deadline to be extended because the requirements changed.",
+          "exampleVi": "Tôi muốn xin gia hạn vì yêu cầu đã thay đổi.",
+          "highlights": [
+            "ask for the deadline to be extended"
+          ]
+        },
+        {
+          "phrase": "refuse to extend the deadline",
+          "meaningVi": "từ chối gia hạn",
+          "example": "The vendor refused to extend the deadline, so we had to cut some features.",
+          "exampleVi": "Nhà cung cấp từ chối gia hạn nên chúng tôi phải cắt bớt một số tính năng.",
+          "highlights": [
+            "refused to extend the deadline"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a client",
+          "en": "Could we extend the deadline for the integration testing to the end of next week? Your team's staging environment was down for three days.",
+          "vi": "Chúng ta có thể gia hạn thời hạn kiểm thử tích hợp đến cuối tuần sau được không? Môi trường staging của phía anh đã ngừng hoạt động ba ngày.",
+          "highlights": [
+            "extend the deadline"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Product agreed to extend the deadline by two days, but only if we drop the export feature from this release.",
+          "vi": "Bên product đồng ý gia hạn hai ngày, nhưng với điều kiện chúng tôi bỏ tính năng xuất dữ liệu khỏi bản phát hành này.",
+          "highlights": [
+            "extend the deadline"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "I don't think extending the deadline will help unless we also add one more engineer to the payment module.",
+          "vi": "Tôi không nghĩ việc gia hạn sẽ giúp ích nếu chúng ta không bổ sung thêm một kỹ sư cho module thanh toán.",
+          "highlights": [
+            "extending the deadline"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you were very busy",
+          "en": "In the end my teacher agreed to extend the deadline for the project, which was a huge relief for me.",
+          "vi": "Cuối cùng giáo viên đồng ý gia hạn thời hạn nộp dự án, và đó là một sự nhẹ nhõm lớn đối với tôi.",
+          "highlights": [
+            "extend the deadline"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education and stress",
+          "en": "Universities could reduce student anxiety if they were more willing to extend the deadline for assignments in cases of illness or family emergency.",
+          "vi": "Các trường đại học có thể giảm bớt lo lắng cho sinh viên nếu sẵn sàng gia hạn nộp bài khi có bệnh tật hoặc việc gia đình khẩn cấp.",
+          "highlights": [
+            "extend the deadline"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Tax and paperwork",
+          "en": "The government extended the deadline for filing tax returns, so I don't have to rush this weekend.",
+          "vi": "Chính phủ đã gia hạn thời hạn nộp tờ khai thuế nên cuối tuần này tôi không phải vội.",
+          "highlights": [
+            "extended the deadline"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "bring forward the deadline",
+          "meaningVi": "đẩy hạn chót sớm lên",
+          "note": "To move a deadline to an earlier date."
+        },
+        {
+          "word": "tighten the deadline",
+          "meaningVi": "siết hạn chót",
+          "note": "To make the time available shorter."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "extend",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gia hạn, kéo dài"
+    },
+    {
+      "word": "extension",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự gia hạn"
+    },
+    {
+      "word": "extended",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được kéo dài"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "extend the deadline + to/by",
+      "example": "We extended the deadline to Monday.",
+      "exampleVi": "Chúng tôi đã gia hạn đến thứ Hai."
+    },
+    {
+      "pattern": "The deadline has been extended + to/by ...",
+      "example": "The deadline has been extended by three days.",
+      "exampleVi": "Hạn chót đã được gia hạn thêm ba ngày."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Can you prolong the deadline?",
+      "correct": "Can you extend the deadline?",
+      "explanationVi": "Prolong không đi với deadline trong cách nói tự nhiên; dùng extend hoặc push back."
+    },
+    {
+      "incorrect": "They extended the deadline for two days.",
+      "correct": "They extended the deadline by two days.",
+      "explanationVi": "Khoảng thời gian được thêm vào đi với by; for dùng để nói một việc kéo dài trong bao lâu."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "extend vs expand",
+      "explanationVi": "Extend nói về thời gian hoặc chiều dài; expand nói về kích thước, quy mô hoặc phạm vi.",
+      "example": "We expanded the team and extended the schedule."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được cả trong email trang trọng lẫn trong hội thoại hằng ngày; trong văn nói thân mật người ta hay nói push back the deadline.",
+  "ukUsNote": "Không có khác biệt đáng kể giữa Anh và Mỹ.",
+  "mnemonic": "Extend gồm ex- (ra ngoài) + tend (kéo căng): kéo hạn chót dài ra ngoài ngày cũ.",
+  "usageNotes": [
+    "Muốn xin gia hạn lịch sự, dùng: \"Would it be possible to extend the deadline to ...?\".",
+    "Nên nêu lý do và ngày đề xuất cụ thể khi xin gia hạn."
+  ],
+  "relatedWords": [
+    "extension",
+    "push back",
+    "postpone",
+    "reschedule"
+  ],
+  "tags": [
+    "deadline",
+    "negotiation"
+  ]
+}

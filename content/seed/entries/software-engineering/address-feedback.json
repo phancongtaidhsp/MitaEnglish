@@ -1,0 +1,255 @@
+{
+  "headword": "address feedback",
+  "lemma": "address feedback",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/əˌdres ˈfiːd.bæk/",
+    "us": "/əˌdres ˈfiːd.bæk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "addresses feedback",
+          "pastSimple": "addressed feedback",
+          "pastParticiple": "addressed feedback",
+          "presentParticiple": "addressing feedback",
+          "irregular": false
+        },
+        "prepositions": [
+          "from"
+        ],
+        "notesVi": "Address là ngoại động từ (address something), không cần giới từ. Feedback không đếm được, không thêm -s: address feedback / address the feedback. Có thể thêm from + người: address feedback from reviewers. Trọng âm động từ address: /əˈdres/."
+      },
+      "meaningVi": "Xử lý các góp ý: đọc và trả lời từng nhận xét bằng cách sửa lại hoặc giải thích, thường sau khi code hoặc tài liệu được review.",
+      "definitionEn": "To deal with comments that people gave you by changing your work or by replying to them.",
+      "senseNoteVi": "Rất hay gặp trong code review: sau khi reviewer để comment, tác giả 'address the feedback' bằng cách push commit sửa hoặc trả lời nêu lý do không sửa. Khác với 'take feedback on board' (chấp nhận và ghi nhớ góp ý): address feedback chỉ việc xử lý cụ thể từng góp ý, kể cả khi bạn không đồng ý và giải thích.",
+      "synonyms": [
+        {
+          "word": "respond to",
+          "meaningVi": "phản hồi",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Only means to reply; address feedback suggests you also act on it or give a clear answer.",
+          "example": "Please respond to the reviewer's comments today."
+        },
+        {
+          "word": "act on",
+          "meaningVi": "hành động theo",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Means to do something because of advice or information; it does not include replying to the comments.",
+          "example": "We acted on the feedback and simplified the form."
+        },
+        {
+          "word": "incorporate",
+          "meaningVi": "đưa (góp ý) vào",
+          "partOfSpeech": "VERB",
+          "note": "Means to include the suggestions in your work; address also covers a reasoned decision not to change anything.",
+          "example": "She incorporated the suggestions into the new draft."
+        },
+        {
+          "word": "deal with",
+          "meaningVi": "giải quyết",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and general; it can describe any problem, not only comments from reviewers.",
+          "example": "I'll deal with the remaining comments this afternoon."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "address review comments",
+          "meaningVi": "xử lý các comment review",
+          "example": "I'll address the review comments before the end of the day.",
+          "exampleVi": "Tôi sẽ xử lý các comment review trước cuối ngày.",
+          "highlights": [
+            "address the review comments"
+          ]
+        },
+        {
+          "phrase": "address feedback from",
+          "meaningVi": "xử lý góp ý từ",
+          "example": "He addressed feedback from the security team in a follow-up commit.",
+          "exampleVi": "Anh ấy xử lý góp ý của nhóm bảo mật trong một commit tiếp theo.",
+          "highlights": [
+            "addressed feedback from"
+          ]
+        },
+        {
+          "phrase": "address all the feedback",
+          "meaningVi": "xử lý toàn bộ góp ý",
+          "example": "Make sure you address all the feedback before asking for another review.",
+          "exampleVi": "Hãy chắc rằng bạn đã xử lý toàn bộ góp ý trước khi nhờ review lần nữa.",
+          "highlights": [
+            "address all the feedback"
+          ]
+        },
+        {
+          "phrase": "address concerns",
+          "meaningVi": "giải quyết các lo ngại",
+          "example": "The design doc should address concerns about data privacy.",
+          "exampleVi": "Tài liệu thiết kế nên giải quyết các lo ngại về quyền riêng tư dữ liệu.",
+          "highlights": [
+            "address concerns"
+          ]
+        },
+        {
+          "phrase": "address feedback promptly",
+          "meaningVi": "xử lý góp ý kịp thời",
+          "example": "Authors who address feedback promptly keep pull requests small and quick to merge.",
+          "exampleVi": "Tác giả xử lý góp ý kịp thời giúp pull request nhỏ gọn và nhanh được merge.",
+          "highlights": [
+            "address feedback promptly"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request",
+          "en": "Thanks for the review! I've addressed your feedback: renamed the helper, added the missing test and left a note about the retry logic.",
+          "vi": "Cảm ơn bạn đã review! Tôi đã xử lý góp ý của bạn: đổi tên hàm phụ, thêm test còn thiếu và ghi chú về logic retry.",
+          "highlights": [
+            "addressed your feedback"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I disagree with the second comment, but I've replied with my reasons so the thread addresses the feedback without changing the API.",
+          "vi": "Tôi không đồng ý với comment thứ hai, nhưng đã trả lời nêu lý do, nên luồng thảo luận đã xử lý góp ý mà không đổi API.",
+          "highlights": [
+            "addresses the feedback"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Before we move to implementation, please address the feedback from the platform team about the retry policy.",
+          "vi": "Trước khi chuyển sang triển khai, hãy xử lý góp ý của nhóm platform về chính sách retry.",
+          "highlights": [
+            "address the feedback"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Study",
+          "en": "When my teacher marks my essays, I always try to address her feedback before I write the next one.",
+          "vi": "Khi cô giáo chấm bài luận, tôi luôn cố xử lý các góp ý của cô trước khi viết bài tiếp theo.",
+          "highlights": [
+            "address her feedback"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education",
+          "en": "Students improve faster when teachers give clear comments and learners are given time to address that feedback in a revised draft.",
+          "vi": "Học sinh tiến bộ nhanh hơn khi giáo viên nhận xét rõ ràng và người học có thời gian xử lý các góp ý đó trong bản nháp chỉnh sửa.",
+          "highlights": [
+            "address that feedback"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family",
+          "en": "My sister showed us her wedding speech, and she addressed our feedback by cutting two jokes and adding a thank-you to our parents.",
+          "vi": "Chị tôi đưa chúng tôi xem bài phát biểu đám cưới, và chị đã xử lý góp ý bằng cách cắt hai câu đùa và thêm lời cảm ơn bố mẹ.",
+          "highlights": [
+            "addressed our feedback"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "ignore feedback",
+          "meaningVi": "phớt lờ góp ý",
+          "note": "To not respond to comments or suggestions at all."
+        },
+        {
+          "word": "dismiss feedback",
+          "meaningVi": "gạt bỏ góp ý",
+          "note": "To reject comments without thinking about them."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "address",
+      "partOfSpeech": "VERB",
+      "meaningVi": "giải quyết, xử lý; phát biểu"
+    },
+    {
+      "word": "address",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "địa chỉ; bài phát biểu"
+    },
+    {
+      "word": "feedback",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phản hồi, góp ý"
+    },
+    {
+      "word": "unaddressed",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chưa được xử lý"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "address + the feedback/comments (from + someone)",
+      "example": "Please address the comments from Lan.",
+      "exampleVi": "Hãy xử lý các comment của Lan."
+    },
+    {
+      "pattern": "have/has addressed + feedback, in + commit/PR",
+      "example": "I have addressed the feedback in the latest commit.",
+      "exampleVi": "Tôi đã xử lý góp ý trong commit mới nhất."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I addressed to the feedback.",
+      "correct": "I addressed the feedback.",
+      "explanationVi": "Address là ngoại động từ, không dùng giới từ to (khác với 'address a letter to someone' có nghĩa ghi địa chỉ)."
+    },
+    {
+      "incorrect": "Please address the feedbacks.",
+      "correct": "Please address the feedback.",
+      "explanationVi": "Feedback là danh từ không đếm được, không thêm -s; dùng 'pieces of feedback' hoặc 'comments' khi cần đếm."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "take feedback on board",
+      "explanationVi": "Take feedback on board = chấp nhận và ghi nhớ góp ý để thay đổi cách làm; address feedback = xử lý cụ thể các góp ý trước mắt (sửa hoặc trả lời).",
+      "example": "She addressed every comment on the PR and took the advice about naming on board for future work."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard in code review and performance conversations; also fits written essays and polite emails.",
+  "ukUsNote": "Same in British and American English; the noun 'address' is /əˈdres/ in the UK and often /ˈæd.res/ in the US.",
+  "mnemonic": "Liên tưởng: address = 'địa chỉ' → gửi câu trả lời đến đúng 'địa chỉ' từng góp ý, không bỏ sót comment nào.",
+  "usageNotes": [
+    "Trong PR, mẫu quen thuộc: 'Addressed the feedback' hoặc 'Addressed in <commit>' khi trả lời comment.",
+    "Nếu không sửa theo, nên trả lời giải thích thay vì im lặng, như vậy vẫn là address feedback."
+  ],
+  "relatedWords": [
+    "review comments",
+    "follow-up commit",
+    "resolve a thread",
+    "take feedback on board"
+  ],
+  "tags": [
+    "code review",
+    "communication"
+  ]
+}

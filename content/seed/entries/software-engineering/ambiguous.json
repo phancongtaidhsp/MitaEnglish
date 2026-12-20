@@ -1,0 +1,255 @@
+{
+  "headword": "ambiguous",
+  "lemma": "ambiguous",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/æmˈbɪɡ.ju.əs/",
+    "us": "/æmˈbɪɡ.ju.əs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [
+          "about",
+          "in"
+        ],
+        "notesVi": "Tính từ, so sánh bằng more/most ambiguous. Giới từ hay gặp: ambiguous about something (người/văn bản chưa rõ ràng về), ambiguous in meaning. Danh từ là ambiguity, trái nghĩa là unambiguous.",
+        "comparative": "more ambiguous",
+        "superlative": "most ambiguous"
+      },
+      "meaningVi": "Mơ hồ, nhập nhằng: có thể hiểu theo hơn một cách nên không rõ nghĩa nào đúng.",
+      "definitionEn": "Having more than one possible meaning, so that it is not clear which one is intended.",
+      "senseNoteVi": "Dùng cho câu chữ, yêu cầu, tên biến, thông báo lỗi, hành vi của người. Ambiguous nghĩa là có ít nhất hai cách hiểu hợp lý; khác với 'vague' (chung chung, thiếu chi tiết). Trong code review hay nói 'this name is ambiguous' hoặc 'the requirement is ambiguous, let's clarify'.",
+      "synonyms": [
+        {
+          "word": "unclear",
+          "meaningVi": "không rõ",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "A general word for anything hard to understand; ambiguous means it can be read in more than one way.",
+          "example": "The instructions were unclear, so I asked the lead."
+        },
+        {
+          "word": "vague",
+          "meaningVi": "mơ hồ, chung chung",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Means not specific or lacking detail; a vague sentence may have only one meaning, just not a precise one.",
+          "example": "His answer was vague: 'We'll do it soon.'"
+        },
+        {
+          "word": "equivocal",
+          "meaningVi": "lập lờ, nước đôi",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Formal; often suggests the person is avoiding a clear answer on purpose.",
+          "example": "The minister gave an equivocal reply about the tax plan."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "ambiguous wording",
+          "meaningVi": "cách diễn đạt mơ hồ",
+          "example": "The ambiguous wording in the ticket led to two different implementations.",
+          "exampleVi": "Cách diễn đạt mơ hồ trong ticket dẫn đến hai cách cài đặt khác nhau.",
+          "highlights": [
+            "ambiguous wording"
+          ]
+        },
+        {
+          "phrase": "ambiguous requirements",
+          "meaningVi": "yêu cầu mơ hồ",
+          "example": "Ambiguous requirements are the most common reason for rework.",
+          "exampleVi": "Yêu cầu mơ hồ là lý do phổ biến nhất của việc làm lại.",
+          "highlights": [
+            "ambiguous requirements"
+          ]
+        },
+        {
+          "phrase": "ambiguous name",
+          "meaningVi": "cái tên nhập nhằng",
+          "example": "'data' is an ambiguous name for a variable that holds user IDs.",
+          "exampleVi": "'data' là cái tên nhập nhằng cho một biến chứa user ID.",
+          "highlights": [
+            "ambiguous name"
+          ]
+        },
+        {
+          "phrase": "ambiguous error message",
+          "meaningVi": "thông báo lỗi mơ hồ",
+          "example": "An ambiguous error message made it hard to find the real cause.",
+          "exampleVi": "Một thông báo lỗi mơ hồ khiến việc tìm nguyên nhân thật rất khó.",
+          "highlights": [
+            "ambiguous error message"
+          ]
+        },
+        {
+          "phrase": "deliberately ambiguous",
+          "meaningVi": "cố tình nhập nhằng",
+          "example": "The contract was deliberately ambiguous about who pays for maintenance.",
+          "exampleVi": "Hợp đồng cố tình nhập nhằng về việc ai trả chi phí bảo trì.",
+          "highlights": [
+            "deliberately ambiguous"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This function name is ambiguous: does 'process' mean validate, transform or save? Something like normalizeAddress would be clearer.",
+          "vi": "Tên hàm này nhập nhằng: 'process' nghĩa là validate, transform hay save? Một cái tên như normalizeAddress sẽ rõ hơn.",
+          "highlights": [
+            "ambiguous"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement clarification",
+          "en": "The story says 'users should be notified quickly', which is ambiguous. Do we mean in five seconds or within an hour?",
+          "vi": "Story ghi 'người dùng nên được thông báo nhanh chóng', rất mơ hồ. Ý là trong năm giây hay trong vòng một tiếng?",
+          "highlights": [
+            "ambiguous"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Documentation review",
+          "en": "The error says 'invalid input' for three different failures, and that ambiguity is costing support a lot of time.",
+          "vi": "Lỗi chỉ ghi 'invalid input' cho ba loại thất bại khác nhau, và sự nhập nhằng đó khiến bộ phận hỗ trợ mất rất nhiều thời gian.",
+          "highlights": [
+            "ambiguity"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Communication",
+          "en": "Texting can be ambiguous, because without a tone of voice a short reply like 'fine' can sound friendly or annoyed.",
+          "vi": "Nhắn tin có thể gây nhập nhằng, vì không có giọng nói nên một câu trả lời ngắn như 'fine' có thể nghe thân thiện hoặc khó chịu.",
+          "highlights": [
+            "ambiguous"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Law and society",
+          "en": "Laws with ambiguous wording allow different courts to reach opposite decisions, which weakens public trust in the legal system.",
+          "vi": "Luật có cách diễn đạt mơ hồ cho phép các tòa án đưa ra phán quyết trái ngược nhau, làm suy yếu niềm tin của công chúng vào hệ thống pháp luật.",
+          "highlights": [
+            "ambiguous"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "The sign was ambiguous, so we weren't sure whether the left lane led to the airport or the city centre.",
+          "vi": "Biển báo nhập nhằng nên chúng tôi không chắc làn bên trái dẫn đến sân bay hay trung tâm thành phố.",
+          "highlights": [
+            "ambiguous"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "unambiguous",
+          "meaningVi": "rõ ràng, chỉ có một nghĩa",
+          "note": "Having only one possible meaning."
+        },
+        {
+          "word": "clear",
+          "meaningVi": "rõ ràng",
+          "note": "Easy to see or understand."
+        },
+        {
+          "word": "explicit",
+          "meaningVi": "rõ ràng, nói thẳng",
+          "note": "Stated openly, with nothing left to guess."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "ambiguous",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "mơ hồ, nhập nhằng"
+    },
+    {
+      "word": "ambiguity",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự mơ hồ, nhập nhằng"
+    },
+    {
+      "word": "ambiguously",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách mơ hồ"
+    },
+    {
+      "word": "unambiguous",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "rõ ràng, không thể hiểu nhầm"
+    },
+    {
+      "word": "unambiguously",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách rõ ràng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be ambiguous about/in + something",
+      "example": "The policy is ambiguous about remote work.",
+      "exampleVi": "Chính sách còn mơ hồ về làm việc từ xa."
+    },
+    {
+      "pattern": "It is ambiguous whether + clause",
+      "example": "It is ambiguous whether the limit applies per user or per team.",
+      "exampleVi": "Chưa rõ giới hạn áp dụng theo từng người dùng hay theo từng nhóm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This requirement is ambiguity.",
+      "correct": "This requirement is ambiguous.",
+      "explanationVi": "Ambiguity là danh từ; tính từ là ambiguous."
+    },
+    {
+      "incorrect": "He gave me an ambivalent answer, so I didn't know which option was right.",
+      "correct": "He gave me an ambiguous answer, so I didn't know which option was right.",
+      "explanationVi": "Ambivalent nghĩa là có cảm xúc trái chiều; ambiguous mới là câu chữ có nhiều cách hiểu."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "ambivalent",
+      "explanationVi": "Ambivalent = lưỡng lự, có cảm xúc trái chiều về điều gì; ambiguous = có nhiều cách hiểu.",
+      "example": "I'm ambivalent about the job offer, and the contract's wording is ambiguous."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Common in professional and academic English; in casual speech people say 'unclear' or 'confusing'.",
+  "ukUsNote": "No difference in spelling or meaning.",
+  "mnemonic": "Liên tưởng: ambi- = hai phía (như ambidextrous thuận cả hai tay) → ambiguous = có hai (hoặc nhiều) hướng để hiểu.",
+  "usageNotes": [
+    "Ambiguous ≠ vague: ambiguous có nhiều cách hiểu cụ thể, vague là thiếu chi tiết.",
+    "Trong requirement clarification, nói 'This is ambiguous, could you clarify…' là cách lịch sự để nêu vấn đề."
+  ],
+  "relatedWords": [
+    "ambiguity",
+    "clarify",
+    "vague",
+    "unambiguous"
+  ],
+  "tags": [
+    "communication",
+    "requirements"
+  ]
+}
