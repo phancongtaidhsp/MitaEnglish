@@ -18,9 +18,8 @@ services:
       OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
       AI_DAILY_BUDGET_USD: ${AI_DAILY_BUDGET_USD:-1}
       AI_MONTHLY_BUDGET_USD: ${AI_MONTHLY_BUDGET_USD:-10}
-      # Accounts (see .env.example). The admin setup code is printed in `docker compose logs`.
+      # Accounts (see .env.example). Make an admin with `docker compose exec vocabflow pnpm admin:promote <email>`.
       APP_URL: ${APP_URL:-}
-      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
       TRUST_PROXY_HOPS: ${TRUST_PROXY_HOPS:-0}
       GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
       GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}

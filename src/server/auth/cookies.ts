@@ -24,9 +24,7 @@ export function clearSessionCookie(res: NextResponse): void {
 export const OAUTH_STATE_COOKIE = "vf_oauth_state";
 export const OAUTH_VERIFIER_COOKIE = "vf_oauth_verifier";
 export const OAUTH_NEXT_COOKIE = "vf_oauth_next";
-/** Setup code typed on /register before choosing Google, carried to the callback (never in a URL). */
-export const OAUTH_SETUP_COOKIE = "vf_oauth_setup";
-const OAUTH_COOKIES = [OAUTH_STATE_COOKIE, OAUTH_VERIFIER_COOKIE, OAUTH_NEXT_COOKIE, OAUTH_SETUP_COOKIE];
+const OAUTH_COOKIES = [OAUTH_STATE_COOKIE, OAUTH_VERIFIER_COOKIE, OAUTH_NEXT_COOKIE];
 const OAUTH_MAX_AGE_S = 10 * 60;
 
 function oauthCookieOptions(maxAge: number) {
@@ -35,16 +33,11 @@ function oauthCookieOptions(maxAge: number) {
 }
 
 /** Short-lived (10 minutes) cookies holding the OAuth round-trip state. */
-export function setOAuthCookies(
-  res: NextResponse,
-  values: { state: string; codeVerifier: string; next: string; setupCode?: string | null },
-): void {
+export function setOAuthCookies(res: NextResponse, values: { state: string; codeVerifier: string; next: string }): void {
   const opts = oauthCookieOptions(OAUTH_MAX_AGE_S);
   res.cookies.set(OAUTH_STATE_COOKIE, values.state, opts);
   res.cookies.set(OAUTH_VERIFIER_COOKIE, values.codeVerifier, opts);
   res.cookies.set(OAUTH_NEXT_COOKIE, values.next, opts);
-  if (values.setupCode) res.cookies.set(OAUTH_SETUP_COOKIE, values.setupCode, opts);
-  else res.cookies.set(OAUTH_SETUP_COOKIE, "", oauthCookieOptions(0));
 }
 
 export function clearOAuthCookies(res: NextResponse): void {

@@ -41,9 +41,9 @@ const sections: { title: string; body: React.ReactNode }[] = [
           session was created and last used.
         </li>
         <li>
-          <b>Sign-in protection:</b> failed sign-ins, every sign-up, wrong setup codes and every request for a password reset or
-          confirmation email, recorded as SHA-256 hashes of the email address, the network address or the account identifier (not in
-          readable form). Records older than 24 hours are removed the next time one is recorded.
+          <b>Sign-in protection:</b> failed sign-ins, every sign-up and every request for a password reset or confirmation email, recorded
+          as SHA-256 hashes of the email address, the network address or the account identifier (not in readable form). Records older than
+          24 hours are removed the next time one is recorded.
         </li>
         <li>
           <b>Email links:</b> for each confirmation or password reset link we send, a SHA-256 hash of its code, the address it was sent to
@@ -74,7 +74,7 @@ const sections: { title: string; body: React.ReactNode }[] = [
           <code>vf_session</code> keeps you signed in. It lasts 30 days and is extended while you keep using the app. It cannot be read by
           page scripts.
         </li>
-        <li>Four short-lived cookies (10 minutes) are used only while you sign in with Google.</li>
+        <li>Three short-lived cookies (10 minutes) are used only while you sign in with Google.</li>
         <li>There are no advertising or analytics cookies, and no third-party trackers.</li>
       </ul>
     ),

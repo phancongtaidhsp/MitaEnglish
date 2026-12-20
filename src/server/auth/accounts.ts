@@ -6,8 +6,6 @@ import { ensureUserDefaults } from "./defaults";
 import { isReservedEmail, normalizeEmail } from "./email";
 import type { GoogleIdentity } from "./google";
 import { hashPassword, verifyPassword } from "./password";
-import { LEGACY_OWNER_ID } from "./constants";
-import { claimLegacyOwner, verifySetupCode } from "./setup-code";
 
 export { normalizeEmail } from "./email";
 export type { GoogleIdentity } from "./google";
@@ -41,45 +39,28 @@ export const registerInputSchema = z.object({
     .max(80, "Name must be at most 80 characters.")
     .optional()
     .transform((v) => v || null),
-  // An empty or blank setup code is the same as none.
-  setupCode: z
-    .string()
-    .max(64)
-    .optional()
-    .transform((v) => v?.trim() || undefined),
 });
 
 export type RegisterInput = z.input<typeof registerInputSchema>;
 
 const duplicateEmail = () => conflict("An account with this email already exists.");
-/** A setup code was given but is wrong, already used, or not allowed for this email (ADMIN_EMAIL). */
-const invalidSetupCode = () => new AppError("INVALID_SETUP_CODE", "The setup code is not valid.", 422);
 
 /**
- * Open sign-up with email + password (spec §7.5). With the right setup code (§7.6) the account
- * claims the legacy owner instead of creating a new user; a non-empty code that does not verify
- * creates nothing and throws 422 `INVALID_SETUP_CODE`. Throws 409 for a duplicate email and a
+ * Open sign-up with email + password (spec §7.5): a normal USER account. Administrators are made on
+ * the server with `pnpm admin:promote <email>` (decision #45). Throws 409 for a duplicate email and a
  * ZodError (422) for an invalid or `.invalid` email or a password outside 10–128 characters.
  */
-export async function registerWithPassword(input: RegisterInput): Promise<{ userId: string; claimedLegacy: boolean }> {
+export async function registerWithPassword(input: RegisterInput): Promise<{ userId: string }> {
   const data = registerInputSchema.parse(input);
   // scrypt is slow: hash before taking the write lock.
   const passwordHash = await hashPassword(data.password);
   return withWriteLock(async () => {
     if (await prisma.user.findUnique({ where: { email: data.email }, select: { id: true } })) throw duplicateEmail();
-    if (data.setupCode && !(await verifySetupCode(data.setupCode, data.email))) throw invalidSetupCode();
     const now = new Date();
     return prisma.$transaction(async (tx) => {
-      if (data.setupCode) {
-        // Throwing rolls the transaction back, so a lost claim race creates nothing.
-        const claimed = await claimLegacyOwner(tx, { email: data.email, name: data.name, passwordHash, emailVerified: null }, now);
-        if (!claimed) throw invalidSetupCode();
-        await ensureUserDefaults(LEGACY_OWNER_ID, tx);
-        return { userId: LEGACY_OWNER_ID, claimedLegacy: true };
-      }
       const user = await tx.user.create({ data: { email: data.email, name: data.name, passwordHash, claimedAt: now } });
       await ensureUserDefaults(user.id, tx);
-      return { userId: user.id, claimedLegacy: false };
+      return { userId: user.id };
     });
   });
 }
@@ -110,16 +91,11 @@ function assertCanSignIn(user: { disabledAt: Date | null; claimedAt: Date | null
  *    email was never verified, its password is removed and all its sessions are revoked (blocks
  *    an account squatted by someone who registered another person's email first). A user that
  *    already has a different Google identity is refused: a second one is never attached;
- * 3. otherwise a new user is created (or, with a setup code, the legacy owner is claimed; a
- *    non-empty code that does not verify creates nothing and throws 422 `INVALID_SETUP_CODE`).
- * The setup code is ignored by rules 1 and 2 (signing in, not signing up).
+ * 3. otherwise a new USER is created.
  * Throws 403 when Google has not verified the email, the user is disabled, or (rule 2) the
  * user is linked to another Google account.
  */
-export async function signInWithGoogle(
-  id: GoogleIdentity,
-  setupCode?: string,
-): Promise<{ userId: string; created: boolean; linked: boolean; claimedLegacy: boolean }> {
+export async function signInWithGoogle(id: GoogleIdentity): Promise<{ userId: string; created: boolean; linked: boolean }> {
   if (id.emailVerified !== true) throw forbidden("GOOGLE_EMAIL_UNVERIFIED", "Your Google email address is not verified.");
   const email = normalizeEmail(id.email);
   if (isReservedEmail(email) || !z.email().safeParse(email).success) {
@@ -134,7 +110,7 @@ export async function signInWithGoogle(
     });
     if (account) {
       assertCanSignIn(account.user);
-      return { userId: account.user.id, created: false, linked: false, claimedLegacy: false };
+      return { userId: account.user.id, created: false, linked: false };
     }
 
     const existing = await prisma.user.findUnique({ where: { email } });
@@ -157,19 +133,10 @@ export async function signInWithGoogle(
         });
         if (unverified) await tx.authSession.deleteMany({ where: { userId: existing.id } });
       });
-      return { userId: existing.id, created: false, linked: true, claimedLegacy: false };
+      return { userId: existing.id, created: false, linked: true };
     }
 
-    const code = setupCode?.trim();
-    if (code && !(await verifySetupCode(code, email))) throw invalidSetupCode();
     return prisma.$transaction(async (tx) => {
-      if (code) {
-        const claimed = await claimLegacyOwner(tx, { email, name: id.name, emailVerified: now, image: id.picture }, now);
-        if (!claimed) throw invalidSetupCode();
-        await tx.oAuthAccount.create({ data: { userId: LEGACY_OWNER_ID, provider: GOOGLE, providerAccountId: id.sub } });
-        await ensureUserDefaults(LEGACY_OWNER_ID, tx);
-        return { userId: LEGACY_OWNER_ID, created: false, linked: false, claimedLegacy: true };
-      }
       const user = await tx.user.create({
         data: {
           email,
@@ -181,7 +148,7 @@ export async function signInWithGoogle(
         },
       });
       await ensureUserDefaults(user.id, tx);
-      return { userId: user.id, created: true, linked: false, claimedLegacy: false };
+      return { userId: user.id, created: true, linked: false };
     });
   });
 }

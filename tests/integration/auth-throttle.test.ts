@@ -2,10 +2,8 @@ import { NextRequest } from "next/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { POST as loginPOST } from "@/app/api/auth/login/route";
 import { POST as registerPOST } from "@/app/api/auth/register/route";
-import { POST as googlePOST } from "@/app/api/auth/google/route";
 import { PUT as passwordPUT } from "@/app/api/auth/password/route";
 import { prisma } from "@/server/db";
-import { ensureSetupCode } from "@/server/auth/setup-code";
 import { hashKey, MAX_ATTEMPT_ROWS, pruneAttempts } from "@/server/auth/throttle";
 import { authedRequest, createTestUser, resetDatabase, TEST_USER_PASSWORD } from "./helpers";
 
@@ -133,7 +131,7 @@ describe("sign-in throttling", () => {
   });
 });
 
-describe("sign-up and setup-code throttling", () => {
+describe("sign-up throttling", () => {
   it("allows 10 sign-ups per IP per hour, then refuses", async () => {
     for (let i = 0; i < 10; i++)
       expect((await register({ email: `new${i}@example.com`, password: PASSWORD }, "203.0.113.20")).status).toBe(201);
@@ -141,32 +139,6 @@ describe("sign-up and setup-code throttling", () => {
     expect(blocked.status).toBe(429);
     expect(await prisma.user.count({ where: { email: "new10@example.com" } })).toBe(0);
     expect((await register({ email: "new10@example.com", password: PASSWORD }, "203.0.113.21")).status).toBe(201);
-  });
-
-  it("refuses setup-code guesses from an IP after 5 wrong codes, even the right code", async () => {
-    await resetDatabase({ claimLegacy: false });
-    const code = await ensureSetupCode();
-    for (let i = 0; i < 5; i++) {
-      const res = await register({ email: `try${i}@example.com`, password: PASSWORD, setupCode: `WRNG-000${i}` }, "203.0.113.30");
-      expect(res.body?.error?.code).toBe("INVALID_SETUP_CODE");
-    }
-    const blocked = await register({ email: "owner@example.com", password: PASSWORD, setupCode: code! }, "203.0.113.30");
-    expect(blocked.status).toBe(429);
-    expect(await prisma.user.count({ where: { claimedAt: { not: null } } })).toBe(0);
-    // Starting Google sign-in with a setup code is refused from that IP too.
-    process.env.GOOGLE_CLIENT_ID = "cid";
-    process.env.GOOGLE_CLIENT_SECRET = "secret";
-    try {
-      const google = await call(googlePOST as Handler, request("/api/auth/google", { setupCode: code! }, "203.0.113.30"));
-      expect(google.status).toBe(429);
-      const elsewhere = await call(googlePOST as Handler, request("/api/auth/google", { setupCode: code! }, "203.0.113.32"));
-      expect(elsewhere.status).toBe(200);
-    } finally {
-      delete process.env.GOOGLE_CLIENT_ID;
-      delete process.env.GOOGLE_CLIENT_SECRET;
-    }
-    // Another IP still can claim with the right code.
-    expect((await register({ email: "owner@example.com", password: PASSWORD, setupCode: code! }, "203.0.113.31")).status).toBe(201);
   });
 });
 

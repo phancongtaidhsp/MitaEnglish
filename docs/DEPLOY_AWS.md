@@ -47,9 +47,9 @@ docker push $R/vocabflow:$TAG
 Changed files in `deploy/aws-ec2/` must be copied to `/opt/vocabflow` first. Migrations and the seed run on
 every container start; the database is SQLite on the `vocabflow-data` volume.
 
-**Admin setup code** (first admin only): printed in the app's log on every start until claimed. Read it with
-`aws ssm send-command` running `docker compose -f /opt/vocabflow/compose.yaml logs app | grep "setup code"`. Enter it on
-`https://vocab.keocaulong.com/register?setup=1`: the field is only shown there (normal sign-up never shows it).
+**Administrators** are made on the server (decision #45): sign up on `https://vocab.keocaulong.com/register`,
+then run, through `aws ssm send-command` (or a Session Manager shell),
+`docker compose -f /opt/vocabflow/compose.yaml exec -T app pnpm admin:promote <email>`.
 
 **Email:** off until SMTP settings are in Parameter Store (`SMTP_HOST=email-smtp.ap-southeast-1.amazonaws.com`,
 `SMTP_PORT=587`, `SMTP_USER`, `SMTP_PASSWORD` as SecureString, `EMAIL_FROM=VocabFlow <no-reply@vocab.keocaulong.com>`)
@@ -81,7 +81,7 @@ Browser ──HTTPS──▶ Application Load Balancer (ACM certificate, HTTP→
 | Email                      | Amazon SES with a verified domain (DKIM). New SES accounts are in the sandbox (only verified recipients) until you request production access. Create SMTP credentials in the SES console; they are IAM credentials only for sending.                                                                                                                                                 |
 | Secrets                    | AWS Secrets Manager or SSM Parameter Store (SecureString) for `DATABASE_URL`, `SMTP_PASSWORD`, `GOOGLE_CLIENT_SECRET`, `OPENAI_API_KEY`; referenced from the ECS task definition (`secrets`), never baked into the image.                                                                                                                                                            |
 | Image registry             | Amazon ECR.                                                                                                                                                                                                                                                                                                                                                                          |
-| Logs                       | The container writes JSON lines to stdout → CloudWatch Logs (`awslogs` driver). Logs never contain emails, passwords, tokens or learner content. **The admin setup code is printed there** until the admin account is claimed: limit who can read the log group.                                                                                                                     |
+| Logs                       | The container writes JSON lines to stdout → CloudWatch Logs (`awslogs` driver). Logs never contain emails, passwords, tokens or learner content.                                                                                                                                                                                                                                     |
 | Networking (cheapest sane) | ALB in public subnets; Fargate tasks in public subnets with a public IP **but** a security group that only accepts port 3000 from the ALB's security group; RDS in private subnets accepting 5432 only from the tasks' security group. Private subnets for tasks need a NAT gateway (extra cost) or VPC endpoints.                                                                   |
 
 Cost drivers, all billed while running: the RDS instance and its storage/backups, the load balancer,
@@ -99,7 +99,6 @@ hosted zone and the domain registration. Stop or delete them to stop the cost.
 | `SMTP_HOST` / `SMTP_PORT`                            | `email-smtp.<region>.amazonaws.com` / `587` (STARTTLS is required by the app).                                                                                                                 |
 | `SMTP_USER` / `SMTP_PASSWORD` (secret)               | The SES SMTP credentials.                                                                                                                                                                      |
 | `EMAIL_FROM`                                         | `VocabFlow <no-reply@your-domain>` — an address on the SES-verified domain.                                                                                                                    |
-| `ADMIN_EMAIL`                                        | Your email: only it can use the one-time admin setup code.                                                                                                                                     |
 | `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` (secret) | Optional. Add `https://vocab.your-domain/api/auth/google/callback` as an authorised redirect URI in Google Cloud.                                                                              |
 | `OPENAI_API_KEY` (secret), `OPENAI_MODEL`, budgets   | Optional; AI stays off without a key. Admin-only and granted users only.                                                                                                                       |
 | `NODE_ENV`, `PORT`                                   | Set by the image (`production`, `3000`).                                                                                                                                                       |
@@ -122,10 +121,10 @@ hosted zone and the domain registration. Stop or delete them to stop the cost.
 8. **ALB:** HTTPS listener with the ACM certificate → target group; HTTP listener → redirect to HTTPS.
    DNS: alias `vocab.your-domain` → ALB.
 9. **First start** runs `prisma migrate deploy` and the idempotent seed (shared library) by itself.
-10. **Claim admin** while the service runs **one task** (every start prints a new code and only the latest
-    works): read the setup code from the CloudWatch log, open `/register?setup=1` and sign up with `ADMIN_EMAIL` and
-    the code. If you copied your data, sign in with your existing account instead (it is already claimed). Then test: sign-up of a second account, confirmation email, password reset,
-    Google sign-in (if configured), a review session.
+10. **Make the admin:** sign up on `/register`, then run `pnpm admin:promote <email>` in a task (ECS Exec or a
+    one-off task with the same image). If you copied your data, sign in with your existing account instead.
+    Then test: sign-up of a second account, confirmation email, password reset, Google sign-in (if
+    configured), a review session.
 
 ## 4. Database TLS
 

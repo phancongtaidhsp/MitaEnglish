@@ -931,11 +931,11 @@ model EmailToken {
   @@index([expiresAt])
 }
 
-/// Failed or rate-limited authentication attempts (sign-in, sign-up, setup code, emails), used for throttling.
+/// Failed or rate-limited authentication attempts (sign-in, sign-up, emails), used for throttling.
 /// `key` is a SHA-256 of the normalized email, the client IP, or both: no raw emails or addresses are kept.
 model AuthAttempt {
   id        String   @id @default(cuid())
-  /// LOGIN_PAIR | LOGIN_EMAIL | LOGIN_IP | REGISTER_IP | SETUP_CODE_IP | RESET_EMAIL | RESET_IP | VERIFY_SEND_EMAIL
+  /// LOGIN_PAIR | LOGIN_EMAIL | LOGIN_IP | REGISTER_IP | RESET_EMAIL | RESET_IP | VERIFY_SEND_EMAIL
   kind      String
   key       String
   createdAt DateTime @default(now())

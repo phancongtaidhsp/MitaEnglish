@@ -1,11 +1,12 @@
 /**
- * Make an existing account an admin, from the server's shell (fallback when the setup code is
- * lost or the last admin was disabled):
+ * Make an existing account an admin. This is the only way to create an administrator (decision #45):
+ * the person signs up on /register, then someone with access to the server runs
  *
  *   pnpm admin:promote <email>
  *
+ * (on the AWS server: `docker compose -f /opt/vocabflow/compose.yaml exec app pnpm admin:promote <email>`).
  * Sets role ADMIN, re-enables the account and marks it claimed. Exits with code 1 when the email
- * is unknown, or when it is the unclaimed legacy owner (claim that one with the setup code).
+ * is unknown, or when it is the unclaimed legacy-owner placeholder.
  */
 import "dotenv/config";
 import { createPrismaClient } from "../src/server/db-factory";
@@ -29,8 +30,8 @@ async function main() {
     }
     if (result.status === "legacy_unclaimed") {
       console.error(
-        "This is the unclaimed legacy owner account; it cannot be promoted. Claim it instead: start the server, " +
-          "copy the setup code printed on the console, and sign up on /register with that code. Nothing was changed.",
+        "This is the placeholder account for data from before multi-user accounts; it cannot be promoted. " +
+          "Sign up on /register with your own email, then promote that account. Nothing was changed.",
       );
       process.exitCode = 1;
       return;

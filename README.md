@@ -52,51 +52,33 @@ Then create the administrator account (next section).
 
 Production mode: `pnpm build && pnpm start` (also bound to 127.0.0.1:3000).
 
-## First run: claim the administrator account
+## First run: the administrator account
 
-Every database starts with a pre-created administrator, the "legacy owner", that owns the existing learning
-data (on an upgraded database: all your words, cards and history). Nobody can sign in to it until it is
-claimed:
+Every account starts as a learner. Administrators are made on the server, never from the web
+(decision #45):
 
-1. Start the server. While the account is unclaimed, the console prints a one-time **setup code**:
+1. Sign up on `/register` with the email you want as administrator.
+2. On the server, make that account an administrator:
 
-   ```text
-   ============================================================
-     VocabFlow setup code (admin claim): ABCD-EFGH
+   ```bash
+   pnpm admin:promote you@example.com                         # local / plain Node
+   docker compose exec vocabflow pnpm admin:promote you@example.com   # Docker
    ```
 
-   The code is single-use and changes on every server start; only its hash is stored. With Docker, read it
-   with `docker compose logs vocabflow`.
+   It also re-enables a disabled account. Use the same command for every further administrator, or after
+   locking yourself out.
 
-2. Open `/register?setup=1` (the setup code field is only shown there), enter your name, email and password, and the code in **Setup code (administrators only)**.
-   (With Google configured, you can instead enter the code and press "Continue with Google".)
-3. You are signed in as the administrator and own the existing data. The setup field disappears.
-
-Anyone who signs up without the code gets a normal account with an empty learning history.
-
-The setup code only works for an email that has **no account yet**: signing up with an email that already
-exists is refused (409 "An account with this email already exists") before the code is checked, and a Google
-sign-in with an existing account signs in to that account and ignores the code. So claim the administrator
-first, with the email you intend to keep, before you or anyone else signs up. If your email already has an
-account, claim with another email, or make the existing account an administrator with
-`pnpm admin:promote <email>` (that does not move the legacy owner's learning data to it).
-
-- `ADMIN_EMAIL` (optional, in `.env`): when set, only that email can use the setup code.
-- Lost the code? Restart the server for a new one. Need another admin, or locked yourself out?
-  From a shell on the server: `pnpm admin:promote <email>` makes an existing account an administrator and
-  re-enables it (it refuses the unclaimed legacy owner: claim that one with the setup code).
-- Forgotten passwords: there is no email in phase 1. Users sign in with Google or ask an administrator, who
-  sets a temporary password on the Admin page.
+Only someone with access to the server can run it, so nobody can make themselves an administrator by
+signing up first. Forgotten passwords: with email set up, "Forgot your password?" on the sign-in page sends a
+reset link; otherwise users sign in with Google or ask an administrator for a temporary password (Admin page).
 
 ## Upgrading from the single-user version
 
-1. Stop the server.
-2. Run `pnpm db:setup`: it regenerates the Prisma client, copies the database to
-   `data/backups/pre-migrate-<time>.db`, applies the migrations (all existing data goes to the legacy owner)
-   and runs the idempotent seed.
-3. Start the server and note the setup code it prints.
-4. Claim the administrator on `/register?setup=1` with that code, using the email you intend to keep (see above).
-5. Open **Admin → AI provider & budget** once and check the settings carried over from your old AI settings.
+Databases from before multi-user accounts keep their learning data on a pre-created "legacy owner"
+placeholder. It used to be claimed with a one-time setup code, which was removed (decision #45). To keep that
+data, upgrade and claim it with a version before that change (commit `bbdc5fc`, "Open `/register?setup=1`
+with the printed code"), then update to the current version. Databases created since multi-user support need
+nothing: the placeholder stays empty and hidden.
 
 ## Google sign-in (optional)
 
@@ -129,8 +111,7 @@ session cookie is marked `Secure`. Leave it empty locally without Google: the re
 - **Sign-in limits.** 5 failed sign-ins for one email from one network address within 15 minutes block that
   email from that address ("Too many attempts. Try again in N minutes.") until the window passes; the owner can
   still sign in from their own address. Looser backstops: 50 failures per email from any addresses, and 20
-  failures per address across emails. Sign-ups are limited to 10 per address per hour and wrong setup codes to 5
-  per 15 minutes. Blocks lift on their own; someone flooding an email from many addresses can keep password
+  failures per address across emails. Sign-ups are limited to 10 per address per hour. Blocks lift on their own; someone flooding an email from many addresses can keep password
   sign-in for it blocked while the flood lasts (Google sign-in is not affected).
 - **Client address.** Behind a reverse proxy or load balancer, set `TRUST_PROXY_HOPS` (e.g. `1`) so the address the
   proxy saw is used. Without a trusted proxy the address comes from a header the client can set, so the per-address
@@ -155,8 +136,8 @@ docker compose up -d --build
 
 Open http://127.0.0.1:3000. Stop with `docker compose down` (data is kept in the `vocabflow-data`
 volume; `docker compose down -v` would delete it). Migrations and the idempotent seed run on start; when
-migrations are pending, the database is first copied to `data/backups/` in the volume. Read the setup code
-with `docker compose logs vocabflow`. `APP_URL`, `ADMIN_EMAIL`, `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`
+migrations are pending, the database is first copied to `data/backups/` in the volume. Make yourself admin with
+`docker compose exec vocabflow pnpm admin:promote <email>` after signing up. `APP_URL`, `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`
 are passed through from your `.env`. The port stays bound to `127.0.0.1`.
 
 ## AI configuration (optional)
@@ -204,8 +185,8 @@ pnpm test:e2e            # Playwright (production build, isolated DBs)
 pnpm db:validate         # seed content validation
 ```
 
-Manual testing should use the QA database: `pnpm db:setup:qa && pnpm dev:qa` (port 3001, mocked AI). Claim
-its admin with the setup code printed by `pnpm dev:qa`.
+Manual testing should use the QA database: `pnpm db:setup:qa && pnpm dev:qa` (port 3001, mocked AI). Sign up,
+then make that account admin with `DATABASE_URL=file:./data/qa.db pnpm admin:promote <email>`.
 
 Documentation: [`docs/`](docs) — architecture, database design (ER diagram), learning engine, vocabulary
 schema, AI architecture, design system, testing, decisions, progress and the verification report.

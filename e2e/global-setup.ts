@@ -7,10 +7,8 @@ import { ADMIN_NOAI_STATE, ADMIN_STATE } from "./accounts";
  * Fresh, seeded, isolated databases for every E2E run, each with a signed-in admin.
  *
  * The web servers are declared on the project (playwright.config.ts), so they start only after
- * this function returns. That ordering matters: every server start rotates the admin setup code
- * (src/instrumentation.ts). Here, with no server running yet, e2e/claim-admin.ts claims the
- * legacy owner with a fresh code and opens a session; the servers then find the owner claimed
- * and print no code. The session token is saved as a Playwright storage state per server: both
+ * this function returns. e2e/claim-admin.ts signs up the e2e admin, promotes it and opens a
+ * session. The session token is saved as a Playwright storage state per server: both
  * servers run on 127.0.0.1 and cookies ignore the port, so each needs its own file.
  */
 export default function globalSetup() {
@@ -22,8 +20,7 @@ export default function globalSetup() {
   ] as const) {
     const file = path.join(dir, name);
     for (const suffix of ["", "-journal", "-wal", "-shm"]) fs.rmSync(file + suffix, { force: true });
-    // ADMIN_EMAIL would restrict who may use the setup code; the e2e servers run without it.
-    const env = { ...process.env, DATABASE_URL: `file:${file}`, ADMIN_EMAIL: "", LOG_LEVEL: "warn" };
+    const env = { ...process.env, DATABASE_URL: `file:${file}`, LOG_LEVEL: "warn" };
     execSync("pnpm exec prisma migrate deploy", { env, stdio: "pipe" });
     execSync("pnpm exec tsx --conditions=react-server prisma/seed.ts", { env, stdio: "pipe" });
     const out = execSync("pnpm exec tsx --conditions=react-server e2e/claim-admin.ts", { env, stdio: ["ignore", "pipe", "inherit"] });

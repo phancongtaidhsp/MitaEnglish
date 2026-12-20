@@ -1,9 +1,6 @@
 "use client";
 
-import { Loader2 } from "lucide-react";
-import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { api, errorMessage } from "@/lib/client/api";
 
 /** `path` with `?next=` unless `next` is the default "/". */
 export function withNext(path: string, next: string): string {
@@ -33,42 +30,13 @@ function GoogleIcon() {
   );
 }
 
-/**
- * "Continue with Google". Without a setup code it is a plain link to `GET /api/auth/google`.
- * With one (register page, claiming the first admin account) it posts the code to
- * `POST /api/auth/google`, which keeps it in an httpOnly cookie instead of the URL, then follows
- * the returned Google URL.
- */
-export function GoogleButton({ next, setupCode, onError }: { next: string; setupCode?: string; onError?: (message: string) => void }) {
-  const [busy, setBusy] = useState(false);
-  const code = setupCode?.trim();
-  if (!code) {
-    return (
-      <Button asChild variant="outline" className="h-10 w-full">
-        <a href={withNext("/api/auth/google", next)}>
-          <GoogleIcon /> Continue with Google
-        </a>
-      </Button>
-    );
-  }
+/** "Continue with Google": a plain link to `GET /api/auth/google`, which redirects to Google. */
+export function GoogleButton({ next }: { next: string }) {
   return (
-    <Button
-      type="button"
-      variant="outline"
-      className="h-10 w-full"
-      disabled={busy}
-      onClick={async () => {
-        setBusy(true);
-        try {
-          const { url } = await api<{ url: string }>("/api/auth/google", { method: "POST", body: { next, setupCode: code } });
-          window.location.assign(url);
-        } catch (e) {
-          setBusy(false);
-          onError?.(errorMessage(e));
-        }
-      }}
-    >
-      {busy ? <Loader2 className="animate-spin" /> : <GoogleIcon />} Continue with Google
+    <Button asChild variant="outline" className="h-10 w-full">
+      <a href={withNext("/api/auth/google", next)}>
+        <GoogleIcon /> Continue with Google
+      </a>
     </Button>
   );
 }

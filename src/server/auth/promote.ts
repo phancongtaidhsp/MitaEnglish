@@ -7,13 +7,13 @@ type PromoteDb = Pick<PrismaClient, "user">;
 export type PromoteResult =
   | { status: "promoted"; user: { id: string; email: string; role: string; claimedAt: Date | null; disabledAt: Date | null } }
   | { status: "not_found" }
-  /** The legacy owner is still unclaimed: it must be claimed with the setup code, not promoted. */
+  /** The unclaimed legacy-owner placeholder: it has no sign-in, so it is never promoted. */
   | { status: "legacy_unclaimed" };
 
 /**
  * Make an existing account an admin (`pnpm admin:promote <email>`): role ADMIN, re-enabled, and
  * marked claimed if it was not. Refuses the unclaimed legacy owner (changing nothing): promoting it
- * would leave an account nobody can sign in to and stop the setup code from being issued.
+ * would leave an administrator account nobody can sign in to.
  * Takes the client as a parameter because the script runs outside Next.js (no `server-only`).
  */
 export async function promoteAdmin(db: PromoteDb, rawEmail: string, now: Date = new Date()): Promise<PromoteResult> {

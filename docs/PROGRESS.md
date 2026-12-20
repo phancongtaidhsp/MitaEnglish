@@ -1,6 +1,6 @@
 # VocabFlow — Progress
 
-_Last updated: 2026-12-20 (live at https://vocab.keocaulong.com)_
+_Last updated: 2026-12-20 (setup code removed; admins via admin:promote)_
 
 ## Current phase
 
@@ -15,6 +15,11 @@ admin account has been claimed. Design: `docs/superpowers/specs/2026-12-16-multi
 **Phase 2b: done and rolled out** (`875831b`, `7e5a171`, pushed; real database upgraded 2026-12-18, backup
 `data/backups/pre-migrate-20261218-161406.db`): email confirmation and password reset by email over SMTP. Email
 stays off on the real server until SMTP settings are added.
+
+**2026-12-20: no more setup code** (decision #45): every sign-up is a learner; administrators are made on the
+server with `pnpm admin:promote <email>` (live site: through Systems Manager). The setup-code field, its
+generation and console print, the Google setup cookie, `POST /api/auth/google`, its rate limit and
+`ADMIN_EMAIL` are gone; migration `20261220090000_remove_setup_code` (both databases) drops the stored hash.
 
 **Phase 3: done (app side, merged and pushed `fde0846`) and deployed on 2026-12-19** as one EC2 server in
 ap-southeast-1 (decision #44, `docs/DEPLOY_AWS.md` §0): t4g.small, SQLite, Caddy HTTPS, daily snapshots, no

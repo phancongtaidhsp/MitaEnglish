@@ -62,7 +62,7 @@ function toRow(u: SelectedUser): AdminUserRow {
 
 /**
  * Only claimed accounts exist for administrators: the unclaimed legacy owner (the only user with
- * `claimedAt = null`) is hidden until the operator claims it with the setup code.
+ * `claimedAt = null`) is a placeholder without sign-in and is always hidden.
  */
 const claimed = { claimedAt: { not: null } } satisfies Prisma.UserWhereInput;
 

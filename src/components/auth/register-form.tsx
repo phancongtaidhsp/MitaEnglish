@@ -12,7 +12,7 @@ import { GoogleButton, OrDivider, withNext } from "./google-button";
 const PASSWORD_MIN = 10;
 const PASSWORD_MAX = 128;
 
-type Field = "name" | "email" | "password" | "confirm" | "setupCode";
+type Field = "name" | "email" | "password" | "confirm";
 type FieldErrors = Partial<Record<Field, string>>;
 
 function FieldError({ id, message }: { id: string; message?: string }) {
@@ -24,10 +24,9 @@ function FieldError({ id, message }: { id: string; message?: string }) {
   );
 }
 
-/** Map an API error onto the form's fields (422 validation details, duplicate email, wrong setup code). */
+/** Map an API error onto the form's fields (422 validation details, duplicate email). */
 function apiFieldErrors(e: unknown): { fields: FieldErrors; general: string | null } {
   if (!(e instanceof ApiError)) return { fields: {}, general: errorMessage(e) };
-  if (e.code === "INVALID_SETUP_CODE") return { fields: { setupCode: e.message }, general: null };
   if (e.status === 409) return { fields: { email: e.message }, general: null };
   if (e.code === "VALIDATION_ERROR" && Array.isArray(e.details)) {
     const fields: FieldErrors = {};
@@ -41,16 +40,14 @@ function apiFieldErrors(e: unknown): { fields: FieldErrors; general: string | nu
 }
 
 /**
- * Open sign-up: name, email, password (twice) and Google. The setup code field (claiming the first
- * administrator account) is shown only when `showSetupCode` is set: on `/register?setup=1` while
- * that account is unclaimed. Normal sign-up never shows it.
+ * Open sign-up: name, email, password (twice) and Google. Every account starts as a learner;
+ * administrators are made on the server (`pnpm admin:promote <email>`).
  */
-export function RegisterForm({ googleEnabled, showSetupCode, next }: { googleEnabled: boolean; showSetupCode: boolean; next: string }) {
+export function RegisterForm({ googleEnabled, next }: { googleEnabled: boolean; next: string }) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [confirm, setConfirm] = useState("");
-  const [setupCode, setSetupCode] = useState("");
   const [errors, setErrors] = useState<FieldErrors>({});
   const [general, setGeneral] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -72,10 +69,9 @@ export function RegisterForm({ googleEnabled, showSetupCode, next }: { googleEna
     if (Object.keys(local).length > 0) return;
     setBusy(true);
     try {
-      const code = showSetupCode ? setupCode.trim() : "";
       await api("/api/auth/register", {
         method: "POST",
-        body: { email, password, ...(name.trim() ? { name } : {}), ...(code ? { setupCode: code } : {}) },
+        body: { email, password, ...(name.trim() ? { name } : {}) },
       });
       window.location.assign(next);
     } catch (err) {
@@ -104,7 +100,7 @@ export function RegisterForm({ googleEnabled, showSetupCode, next }: { googleEna
       )}
       {googleEnabled && (
         <>
-          <GoogleButton next={next} setupCode={showSetupCode ? setupCode : undefined} onError={setGeneral} />
+          <GoogleButton next={next} />
           <OrDivider />
         </>
       )}
@@ -164,27 +160,6 @@ export function RegisterForm({ googleEnabled, showSetupCode, next }: { googleEna
           />
           <FieldError id="register-confirm-error" message={errors.confirm} />
         </div>
-        {showSetupCode && (
-          <div className="space-y-1.5">
-            <Label htmlFor="register-setupCode">Setup code (administrators only)</Label>
-            <Input
-              id="register-setupCode"
-              autoComplete="off"
-              spellCheck={false}
-              maxLength={64}
-              value={setupCode}
-              onChange={(e) => setSetupCode(e.target.value)}
-              {...input("setupCode")}
-            />
-            {errors.setupCode ? (
-              <FieldError id="register-setupCode-error" message={errors.setupCode} />
-            ) : (
-              <p className="text-muted-foreground text-[12.5px]">
-                Printed on the server console. Leave empty unless you are setting up this server.
-              </p>
-            )}
-          </div>
-        )}
         <Button type="submit" className="h-10 w-full" disabled={busy}>
           {busy && <Loader2 className="animate-spin" />} Create account
         </Button>

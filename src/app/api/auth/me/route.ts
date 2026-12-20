@@ -1,7 +1,6 @@
 import { z } from "zod";
 import { renameUser } from "@/server/auth/accounts";
 import { googleConfigured } from "@/server/auth/google";
-import { isLegacyOwnerUnclaimed } from "@/server/auth/setup-code";
 import { toPublicUser, type MeResponse } from "@/server/auth/types";
 import { emailEnabled } from "@/server/email/config";
 import { publicRoute, readJson, route } from "@/server/http";
@@ -9,7 +8,6 @@ import { publicRoute, readJson, route } from "@/server/http";
 export const GET = publicRoute(async (_req, _params, user): Promise<MeResponse> => ({
   user: user ? toPublicUser(user) : null,
   googleEnabled: googleConfigured(),
-  setupPending: await isLegacyOwnerUnclaimed(),
   emailEnabled: emailEnabled(),
 }));
 

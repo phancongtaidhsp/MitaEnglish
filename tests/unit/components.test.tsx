@@ -48,12 +48,11 @@ describe("vocabulary UI primitives", () => {
 });
 
 describe("register form", () => {
-  it("hides the admin setup code field on normal sign-up and shows it only when asked to", () => {
-    const normal = within(render(<RegisterForm googleEnabled={false} showSetupCode={false} next="/" />).container);
-    expect(normal.queryByLabelText(/Setup code/)).toBeNull();
-    expect(normal.getByLabelText("Email")).toBeInTheDocument();
-    const setup = within(render(<RegisterForm googleEnabled={false} showSetupCode next="/" />).container);
-    expect(setup.getByLabelText(/Setup code/)).toBeInTheDocument();
+  it("asks only for name, email and passwords (no admin setup code)", () => {
+    const form = within(render(<RegisterForm googleEnabled={false} next="/" />).container);
+    expect(form.getByLabelText("Email")).toBeInTheDocument();
+    expect(form.queryByLabelText(/Setup code/)).toBeNull();
+    expect(form.queryByText(/setup code/i)).toBeNull();
     cleanup();
   });
 });

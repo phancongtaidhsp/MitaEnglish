@@ -195,7 +195,6 @@ export const MANIFEST: IsolationCase[] = [
   { route: "/api/auth/register", method: "POST", kind: "public" },
   { route: "/api/auth/me", method: "GET", kind: "public" },
   { route: "/api/auth/google", method: "GET", kind: "public" },
-  { route: "/api/auth/google", method: "POST", kind: "public" },
   { route: "/api/auth/google/callback", method: "GET", kind: "public" },
   // Public so a stale cookie can always be cleared; B signing out never touches A (checked below).
   { route: "/api/auth/logout", method: "POST", kind: "public", body: () => ({}) },
