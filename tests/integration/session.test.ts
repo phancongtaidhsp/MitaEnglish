@@ -390,6 +390,73 @@ describe("practice sources read the user's own progress", () => {
   });
 });
 
+describe("back and restart", () => {
+  let user: TestUser;
+  beforeAll(async () => {
+    await seedTestData(20);
+    user = await createTestUser();
+    await updateSettings(user.id, { dailyNewTarget: 5, newWordGroupSize: 5, dailyMinutes: 30 });
+  });
+
+  const step = async (id: string) => (await getSessionState(user.id, id)).current?.step;
+  const patch = (id: string, action: string) =>
+    sessionPatch(authedRequest(user, "PATCH", `/api/sessions/${id}`, { action }), ctx({ id }));
+
+  it("goes back from Immediate recall to New vocabulary and records the answers again", async () => {
+    const { id } = await startDailySession(user);
+    expect((await getSessionState(user.id, id)).canGoBack).toBe(false);
+    while ((await step(id)) !== "RETRIEVAL") await answerCurrent(user.id, id);
+    // Answer the first recall item (a recognition flashcard) before going back.
+    await answerCurrent(user.id, id);
+    const reviewsBefore = await prisma.reviewLog.count({ where: { userId: user.id, sessionId: id } });
+    expect((await getSessionState(user.id, id)).canGoBack).toBe(true);
+
+    const res = await patch(id, "back");
+    expect(res.status).toBe(200);
+    const state = await getSessionState(user.id, id);
+    expect(state.current?.step).toBe("NEW");
+    expect(state.steps.find((s) => s.step === "NEW")!.done).toBe(0);
+    expect(state.steps.find((s) => s.step === "RETRIEVAL")!.done).toBe(0);
+
+    // Going through again records a new review for the reopened flashcard, not the stored one.
+    while ((await step(id)) === "NEW") await answerCurrent(user.id, id);
+    await answerCurrent(user.id, id);
+    expect(await prisma.reviewLog.count({ where: { userId: user.id, sessionId: id } })).toBe(reviewsBefore + 1);
+  });
+
+  it("restarts a completed session without counting it twice", async () => {
+    const { id } = await startDailySession(user, { extra: true });
+    for (let i = 0; i < 300 && (await answerCurrent(user.id, id)); i++);
+    await sessionControl(user.id, id, { action: "finish" });
+    const key = (await prisma.dailyProgress.findFirstOrThrow({ where: { userId: user.id } })).dayKey;
+    const completed = async () =>
+      (await prisma.dailyProgress.findUniqueOrThrow({ where: { userId_dayKey: { userId: user.id, dayKey: key } } })).sessionsCompleted;
+    const before = await completed();
+    expect((await getSessionState(user.id, id)).canRestart).toBe(true);
+
+    expect((await patch(id, "restart")).status).toBe(200);
+    const state = await getSessionState(user.id, id);
+    expect(state.session.status).toBe("ACTIVE");
+    expect(state.session.doneItems).toBe(0);
+    expect(state.summary).toBeNull();
+    expect(state.steps.some((s) => s.step === "MISTAKES")).toBe(false);
+
+    for (let i = 0; i < 300 && (await answerCurrent(user.id, id)); i++);
+    await sessionControl(user.id, id, { action: "finish" });
+    expect((await prisma.learningSession.findUniqueOrThrow({ where: { id } })).status).toBe("COMPLETED");
+    expect(await completed()).toBe(before);
+  });
+
+  it("refuses Back with no earlier step and another user's session", async () => {
+    // A fresh extra session starts at its first step: nothing to go back to.
+    const { id } = await startDailySession(user, { extra: true });
+    expect((await patch(id, "back")).status).toBe(409);
+    const other = await createTestUser();
+    const res = await sessionPatch(authedRequest(other, "PATCH", `/api/sessions/${id}`, { action: "restart" }), ctx({ id }));
+    expect(res.status).toBe(404);
+  });
+});
+
 describe("large libraries", () => {
   // Prisma loads relations with `IN (…parent ids)`; with SQLite's old 999-parameter default, starting
   // any session failed once the library passed 999 entries (src/server/db-factory.ts).

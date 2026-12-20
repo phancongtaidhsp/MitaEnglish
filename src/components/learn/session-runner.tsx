@@ -1,6 +1,20 @@
 "use client";
 
-import { Check, CheckCircle2, ChevronLeft, ChevronRight, Dumbbell, Heart, Hourglass, Loader2, Pause, Play, X } from "lucide-react";
+import {
+  Check,
+  CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
+  Dumbbell,
+  Heart,
+  Hourglass,
+  Loader2,
+  Pause,
+  Play,
+  RotateCcw,
+  Undo2,
+  X,
+} from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -74,6 +88,10 @@ export interface SessionState {
   introduced: string[];
   /** Words with an extra exercise queued via "Practise more". */
   extraPractice: string[];
+  /** "Back": reopen the previous step (review blocks are passed over). */
+  canGoBack?: boolean;
+  /** "Restart": go through the whole session again from the beginning. */
+  canRestart?: boolean;
   finished: boolean;
   summary: SessionSummary | null;
 }
@@ -154,6 +172,7 @@ export function SessionRunner({ initial }: { initial: SessionState }) {
   const [confirmExit, setConfirmExit] = useState(false);
   const [canUndo, setCanUndo] = useState(false);
   const [finishing, setFinishing] = useState(false);
+  const [confirmRestart, setConfirmRestart] = useState(false);
   const id = state.session.id;
   const { elapsed, flush } = useActiveTime(id, paused || state.finished);
 
@@ -219,13 +238,57 @@ export function SessionRunner({ initial }: { initial: SessionState }) {
     await flush(next ? "pause" : "resume");
   };
 
+  const rewind = async (action: "back" | "restart") => {
+    setBusy(true);
+    try {
+      await api(`/api/sessions/${id}`, { method: "PATCH", body: { action } });
+      setCanUndo(false);
+      setPaused(false);
+      const next = await reload();
+      const step = next.steps.find((s) => s.step === next.current?.step)?.title;
+      toast.success(action === "restart" ? "Session restarted from the beginning" : step ? `Back to ${step}` : "Back to the previous step");
+    } catch (e) {
+      toast.error(errorMessage(e));
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const restartDialog = (
+    <AlertDialog open={confirmRestart} onOpenChange={setConfirmRestart}>
+      <AlertDialogContent>
+        <AlertDialogHeader>
+          <AlertDialogTitle>Restart this session?</AlertDialogTitle>
+          <AlertDialogDescription>
+            You will go through every step again from the beginning, with the same words. Reviews and answers you already gave stay in
+            your history, and your review schedule is not reset: rating a card again counts as an extra review.
+          </AlertDialogDescription>
+        </AlertDialogHeader>
+        <AlertDialogFooter>
+          <AlertDialogCancel>Cancel</AlertDialogCancel>
+          <AlertDialogAction onClick={() => void rewind("restart")}>Restart</AlertDialogAction>
+        </AlertDialogFooter>
+      </AlertDialogContent>
+    </AlertDialog>
+  );
+
   useShortcuts({ escape: () => setConfirmExit(true) });
 
   const current = state.current;
   const progress = state.session.totalItems ? state.session.doneItems / state.session.totalItems : 0;
 
   if (state.session.status === "COMPLETED" && state.summary) {
-    return <SessionSummaryView summary={state.summary} title={state.session.title} type={state.session.type} />;
+    return (
+      <>
+        <SessionSummaryView
+          summary={state.summary}
+          title={state.session.title}
+          type={state.session.type}
+          onRestart={state.canRestart ? () => setConfirmRestart(true) : undefined}
+        />
+        {restartDialog}
+      </>
+    );
   }
 
   return (
@@ -250,6 +313,26 @@ export function SessionRunner({ initial }: { initial: SessionState }) {
               </div>
             )}
           </div>
+          <Button
+            variant="ghost"
+            size="icon-sm"
+            aria-label="Back to the previous step"
+            title="Back to the previous step"
+            disabled={busy || paused || !state.canGoBack}
+            onClick={() => void rewind("back")}
+          >
+            <Undo2 />
+          </Button>
+          <Button
+            variant="ghost"
+            size="icon-sm"
+            aria-label="Restart session"
+            title="Restart from the beginning"
+            disabled={busy || !state.canRestart}
+            onClick={() => setConfirmRestart(true)}
+          >
+            <RotateCcw />
+          </Button>
           <Button variant="ghost" size="icon-sm" aria-label={paused ? "Resume" : "Pause"} onClick={togglePause}>
             {paused ? <Play /> : <Pause />}
           </Button>
@@ -410,6 +493,7 @@ export function SessionRunner({ initial }: { initial: SessionState }) {
         )}
       </main>
 
+      {restartDialog}
       <AlertDialog open={confirmExit} onOpenChange={setConfirmExit}>
         <AlertDialogContent>
           <AlertDialogHeader>

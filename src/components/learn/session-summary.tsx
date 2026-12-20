@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, CalendarClock, Clock, Layers, PartyPopper, Sparkles, Target, TriangleAlert } from "lucide-react";
+import { ArrowRight, CalendarClock, Clock, Layers, PartyPopper, RotateCcw, Sparkles, Target, TriangleAlert } from "lucide-react";
 import Link from "next/link";
 import { motion } from "motion/react";
 import { useEffect, useState } from "react";
@@ -49,7 +49,18 @@ function Confetti() {
   );
 }
 
-export function SessionSummaryView({ summary, title, type }: { summary: SessionSummary; title: string; type: string }) {
+export function SessionSummaryView({
+  summary,
+  title,
+  type,
+  onRestart,
+}: {
+  summary: SessionSummary;
+  title: string;
+  type: string;
+  /** Shown as "Restart session" when the session can be gone through again. */
+  onRestart?: () => void;
+}) {
   const prefs = usePreferences();
   const [rec, setRec] = useState<{ title: string; href: string; cta: string } | null>(null);
   useEffect(() => {
@@ -168,6 +179,11 @@ export function SessionSummaryView({ summary, title, type }: { summary: SessionS
         <Button asChild size="lg" variant="outline" className="flex-1">
           <Link href="/">Back to dashboard</Link>
         </Button>
+        {onRestart && (
+          <Button size="lg" variant="outline" className="flex-1" onClick={onRestart}>
+            <RotateCcw /> Restart session
+          </Button>
+        )}
       </div>
       {rec && <p className="text-muted-foreground mt-2 text-center text-[13px]">Recommended next: {rec.title}</p>}
     </div>

@@ -32,4 +32,11 @@ export interface SessionConfig {
   retries?: Record<string, number>;
   /** Words the learner asked to practise more ("Add to practice"): vocabularyId → appended item id. */
   extra?: Record<string, string>;
+  /**
+   * How often each item was reopened by "Restart" or "Back": itemId → count. Answering a reopened item
+   * uses a new idempotency key (`item:<id>:r<count>`), so it records a new review or attempt.
+   */
+  reopens?: Record<string, number>;
+  /** Set once the session was completed; a restarted session does not count as a second completion. */
+  completedOnce?: boolean;
 }

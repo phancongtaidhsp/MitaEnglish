@@ -1,4 +1,4 @@
-import type { LearningSessionItem, Prisma } from "@/generated/prisma/client";
+import { Prisma, type LearningSessionItem } from "@/generated/prisma/client";
 import { prisma, withWriteLock } from "@/server/db";
 import type { Actor } from "@/server/auth/types";
 import { AppError, notFound } from "@/server/errors";
@@ -23,6 +23,7 @@ import { createRng } from "@/lib/practice/random";
 import { XP_RULES } from "@/lib/gamification";
 import { addDaysToKey, dayKey, startOfDayKey } from "@/lib/time";
 import { buildCardView } from "./card-view";
+import { currentIndex, itemsToReopen, previousStepStart } from "@/lib/session/rewind";
 import { orderByLevel, remedialTypes, wordLevel } from "@/lib/practice/adaptive";
 import { SESSION_STEPS, STEP_LABELS, type ItemPayload, type SessionConfig, type SessionStep } from "./types";
 
@@ -790,6 +791,9 @@ export async function getSessionState(userId: string, id: string) {
       .filter((i) => i.kind === "INTRODUCE" && i.status === "DONE" && i.vocabularyId && !(payloadOf(i) as { revisit?: boolean }).revisit)
       .map((i) => i.vocabularyId!),
     extraPractice: Object.keys(config.extra ?? {}),
+    // "Back" (to the start of the previous step) and "Restart" (from the beginning), see rewindSession.
+    canGoBack: (session.status === "ACTIVE" || session.status === "PAUSED") && previousStepStart(session.items) !== null,
+    canRestart: session.status !== "ABANDONED" && done > 0,
     finished: !current,
     summary: session.summary ?? null,
   };
@@ -829,6 +833,12 @@ async function markItem(tx: Tx, itemId: string, status: "DONE" | "SKIPPED", resu
     where: { id: itemId },
     data: { status, completedAt: new Date(), ...(result !== undefined ? { result: result as Prisma.InputJsonValue } : {}) },
   });
+}
+
+/** Idempotency key for answering an item; a reopened item ("Restart"/"Back") gets a fresh one. */
+function itemRequestKey(itemId: string, config: Prisma.JsonValue) {
+  const n = (config as unknown as SessionConfig | null)?.reopens?.[itemId] ?? 0;
+  return n ? `item:${itemId}:r${n}` : `item:${itemId}`;
 }
 
 export async function performItemAction(
@@ -931,7 +941,7 @@ export async function performItemAction(
           cardId: card.id,
           rating: input.rating,
           // One review per session item, whatever the client sends (retries, double submits, two tabs).
-          clientRequestId: `item:${itemId}`,
+          clientRequestId: itemRequestKey(itemId, item.session.config),
           durationMs: input.durationMs,
           sessionId,
           expectedVersion: input.expectedVersion,
@@ -997,7 +1007,7 @@ export async function performItemAction(
               context: item.session.type === "WEAK" ? "WEAK" : item.session.type === "PRACTICE" ? "PRACTICE" : "SESSION",
               sessionId,
               sessionItemId: itemId,
-              clientRequestId: `item:${itemId}`,
+              clientRequestId: itemRequestKey(itemId, item.session.config),
               hintUsed: input.hintUsed,
               responseMs: input.responseMs,
               timezone: settings.timezone,
@@ -1039,7 +1049,7 @@ export async function performItemAction(
             context: item.session.type === "WEAK" ? "WEAK" : item.session.type === "PRACTICE" ? "PRACTICE" : "SESSION",
             sessionId,
             sessionItemId: itemId,
-            clientRequestId: `item:${itemId}`,
+            clientRequestId: itemRequestKey(itemId, item.session.config),
             hintUsed: input.hintUsed,
             responseMs: input.responseMs,
             gradingMethod: input.aiFeedback ? "AI" : "SELF",
@@ -1185,6 +1195,56 @@ export async function sessionControl(
   });
 }
 
+/**
+ * Move back in a session. "previous-step" reopens everything from the start of the step before the
+ * current one (review blocks are passed over); "start" reopens the whole session, drops the generated
+ * mistake-review items and reopens a completed session. Reviews and answers already given stay recorded
+ * (FSRS is not rolled back); answering a reopened item records a new review or attempt.
+ */
+export async function rewindSession(userId: string, sessionId: string, to: "start" | "previous-step") {
+  return withWriteLock(async () => {
+    const session = await prisma.learningSession.findFirst({
+      where: { id: sessionId, userId },
+      include: { items: { orderBy: { order: "asc" } } },
+    });
+    if (!session) throw notFound("Session");
+    if (session.status === "ABANDONED" || (to === "previous-step" && session.status === "COMPLETED"))
+      throw new AppError("SESSION_CLOSED", "This session has ended.", 409);
+    const config = session.config as unknown as SessionConfig;
+    const restart = to === "start";
+    const dropped = restart ? session.items.filter((i) => i.step === "MISTAKES").map((i) => i.id) : [];
+    const items = restart ? session.items.filter((i) => i.step !== "MISTAKES") : session.items;
+    let reopen: string[];
+    if (restart) reopen = itemsToReopen(items, 0, items.length);
+    else {
+      const from = previousStepStart(items);
+      if (from === null) throw new AppError("NO_PREVIOUS_STEP", "There is no earlier step to go back to.", 409);
+      reopen = itemsToReopen(items, from, currentIndex(items));
+    }
+    const reopens = { ...config.reopens };
+    for (const id of reopen) reopens[id] = (reopens[id] ?? 0) + 1;
+    const nextConfig: SessionConfig = restart
+      ? { ...config, reopens, mistakesGenerated: false, retries: {}, extra: {}, completedOnce: !!config.completedOnce || session.status === "COMPLETED" }
+      : { ...config, reopens };
+    await prisma.$transaction(async (tx) => {
+      if (dropped.length) await tx.learningSessionItem.deleteMany({ where: { sessionId, id: { in: dropped } } });
+      if (reopen.length)
+        await tx.learningSessionItem.updateMany({
+          where: { sessionId, id: { in: reopen } },
+          data: { status: "PENDING", result: Prisma.DbNull, completedAt: null },
+        });
+      await tx.learningSession.update({
+        where: { id: sessionId },
+        data: {
+          config: nextConfig as unknown as Prisma.InputJsonValue,
+          ...(restart ? { status: "ACTIVE" as const, pausedAt: null, completedAt: null, summary: Prisma.DbNull } : {}),
+        },
+      });
+    });
+    return { ok: true, reopened: reopen.length };
+  });
+}
+
 async function completeSession(userId: string, sessionId: string, now: Date) {
   const settings = await getSettings(userId);
   const summary = await buildSessionSummary(userId, sessionId, now);
@@ -1195,7 +1255,8 @@ async function completeSession(userId: string, sessionId: string, now: Date) {
     });
     const key = dayKey(now, settings.timezone);
     const session = await tx.learningSession.findFirstOrThrow({ where: { id: sessionId, userId } });
-    await bumpDailyProgress(tx, userId, key, { sessionsCompleted: 1 });
+    // A restarted session that is completed again is not a second completed session.
+    if (!(session.config as unknown as SessionConfig).completedOnce) await bumpDailyProgress(tx, userId, key, { sessionsCompleted: 1 });
     const xp = await awardXp(tx, userId, `session:${sessionId}`, XP_RULES.sessionComplete, "Session completed", now);
     let goalXp = 0;
     if (session.type === "DAILY") goalXp = await awardXp(tx, userId, `daily-goal:${key}`, XP_RULES.dailyGoal, "Daily goal", now);
