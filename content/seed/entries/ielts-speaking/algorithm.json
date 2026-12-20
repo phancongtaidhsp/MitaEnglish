@@ -1,0 +1,253 @@
+{
+  "headword": "algorithm",
+  "lemma": "algorithm",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_SPEAKING",
+  "topic": "Technology & internet",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈæl.ɡə.rɪ.ðəm/",
+    "us": "/ˈæl.ɡə.rɪ.ðəm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Đếm được: an algorithm, algorithms. Thường: an algorithm for/to + V (an algorithm for sorting). Phát âm có âm /ð/ ở âm tiết thứ ba, không đọc là \"algorit-hm\"."
+      },
+      "meaningVi": "Thuật toán; tập hợp các bước hoặc quy tắc mà máy tính dùng để giải quyết một vấn đề hay đưa ra quyết định.",
+      "definitionEn": "A set of clear steps or rules that a computer follows to solve a problem or make a decision.",
+      "senseNoteVi": "Trong đời sống, người ta hay nói \"the algorithm\" khi chỉ cách mạng xã hội hay ứng dụng chọn nội dung hiển thị cho mình. Trong IT, nghĩa chính xác là quy trình giải quyết bài toán theo các bước xác định.",
+      "synonyms": [
+        {
+          "word": "formula",
+          "meaningVi": "công thức",
+          "partOfSpeech": "NOUN",
+          "note": "Chỉ quy tắc tính toán hoặc cách làm cố định; algorithm là chuỗi bước có thể gồm cả điều kiện và vòng lặp.",
+          "example": "The teacher gave us a formula for calculating the area."
+        },
+        {
+          "word": "procedure",
+          "meaningVi": "quy trình",
+          "partOfSpeech": "NOUN",
+          "note": "Dùng cho các bước làm việc nói chung, không nhất thiết do máy tính thực hiện.",
+          "example": "Follow the safety procedure when you leave the lab."
+        },
+        {
+          "word": "method",
+          "meaningVi": "phương pháp",
+          "partOfSpeech": "NOUN",
+          "note": "Nói về cách làm nói chung, ít chặt chẽ hơn algorithm.",
+          "example": "I tried a new method for memorising vocabulary."
+        },
+        {
+          "word": "routine",
+          "meaningVi": "chuỗi thao tác lặp lại",
+          "partOfSpeech": "NOUN",
+          "note": "Trong lập trình chỉ một đoạn xử lý có thể gọi lại; hẹp hơn algorithm.",
+          "example": "The sorting routine runs every night."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "search algorithm",
+          "meaningVi": "thuật toán tìm kiếm",
+          "example": "A good search algorithm shows you the most useful results first.",
+          "exampleVi": "Một thuật toán tìm kiếm tốt sẽ cho bạn thấy kết quả hữu ích nhất trước.",
+          "highlights": [
+            "search algorithm"
+          ]
+        },
+        {
+          "phrase": "recommendation algorithm",
+          "meaningVi": "thuật toán gợi ý",
+          "example": "The recommendation algorithm keeps suggesting cooking videos to me.",
+          "exampleVi": "Thuật toán gợi ý cứ liên tục đề xuất video nấu ăn cho tôi.",
+          "highlights": [
+            "recommendation algorithm"
+          ]
+        },
+        {
+          "phrase": "develop an algorithm",
+          "meaningVi": "phát triển thuật toán",
+          "example": "Our team developed an algorithm to detect fake accounts.",
+          "exampleVi": "Nhóm của chúng tôi đã phát triển một thuật toán để phát hiện tài khoản giả.",
+          "highlights": [
+            "developed an algorithm"
+          ]
+        },
+        {
+          "phrase": "the algorithm decides",
+          "meaningVi": "thuật toán quyết định",
+          "example": "On most apps, the algorithm decides what you see first.",
+          "exampleVi": "Trên hầu hết ứng dụng, thuật toán quyết định điều bạn thấy đầu tiên.",
+          "highlights": [
+            "the algorithm decides"
+          ]
+        },
+        {
+          "phrase": "sorting algorithm",
+          "meaningVi": "thuật toán sắp xếp",
+          "example": "A faster sorting algorithm reduced the report time from minutes to seconds.",
+          "exampleVi": "Một thuật toán sắp xếp nhanh hơn đã giảm thời gian tạo báo cáo từ vài phút xuống vài giây.",
+          "highlights": [
+            "sorting algorithm"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This algorithm works, but it checks every item twice, so let's try to make it faster.",
+          "vi": "Thuật toán này chạy được, nhưng nó kiểm tra mỗi phần tử hai lần, nên hãy thử làm nó nhanh hơn.",
+          "highlights": [
+            "algorithm"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Technical interview",
+          "en": "Could you explain why you picked that algorithm instead of a simple loop?",
+          "vi": "Bạn có thể giải thích vì sao chọn thuật toán đó thay vì một vòng lặp đơn giản không?",
+          "highlights": [
+            "algorithm"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Product discussion",
+          "en": "The ranking algorithm needs to be fair to new sellers, not just popular ones.",
+          "vi": "Thuật toán xếp hạng cần công bằng với người bán mới, không chỉ người bán nổi tiếng.",
+          "highlights": [
+            "algorithm"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Social media and technology",
+          "en": "I think the algorithm shows us only what we already like, so we rarely see different opinions.",
+          "vi": "Tôi nghĩ thuật toán chỉ cho chúng ta thấy những gì mình đã thích, nên hiếm khi gặp ý kiến khác.",
+          "highlights": [
+            "algorithm"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Artificial intelligence and society",
+          "en": "Decisions made by algorithms in areas such as hiring and lending should be transparent so that people can challenge unfair outcomes.",
+          "vi": "Các quyết định do thuật toán đưa ra trong các lĩnh vực như tuyển dụng và cho vay nên minh bạch để mọi người có thể phản đối kết quả bất công.",
+          "highlights": [
+            "algorithms"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Navigation app",
+          "en": "The map's algorithm found a shorter route that avoided the traffic jam.",
+          "vi": "Thuật toán của bản đồ đã tìm ra một tuyến đường ngắn hơn, tránh được kẹt xe.",
+          "highlights": [
+            "algorithm"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "intuition",
+          "meaningVi": "trực giác",
+          "note": "Feeling that comes without clear steps or rules."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "algorithm",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thuật toán"
+    },
+    {
+      "word": "algorithmic",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thuộc về thuật toán"
+    },
+    {
+      "word": "algorithmically",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "theo thuật toán"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "an algorithm for/to + V-ing/V",
+      "example": "She wrote an algorithm for finding the shortest path.",
+      "exampleVi": "Cô ấy viết một thuật toán để tìm đường đi ngắn nhất."
+    },
+    {
+      "pattern": "be driven/controlled by an algorithm",
+      "example": "The feed is driven by an algorithm.",
+      "exampleVi": "Bảng tin được điều khiển bởi một thuật toán."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "/ˈælɡəˌrɪtm/ (đọc như algorithm-t-m)",
+      "correct": "/ˈæl.ɡə.rɪ.ðəm/",
+      "explanationVi": "Âm cuối là /ðəm/, giống \"rhythm\"; đừng đọc là /tm/."
+    },
+    {
+      "incorrect": "The algorithm are very complex.",
+      "correct": "The algorithm is very complex.",
+      "explanationVi": "Algorithm số ít thì động từ chia số ít."
+    },
+    {
+      "incorrect": "a algorithm",
+      "correct": "an algorithm",
+      "explanationVi": "Algorithm bắt đầu bằng nguyên âm nên dùng \"an\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "program",
+      "explanationVi": "Algorithm là ý tưởng (các bước giải quyết vấn đề), còn program là đoạn code cụ thể hiện thực thuật toán đó bằng một ngôn ngữ lập trình.",
+      "example": "The algorithm is the plan; the program is the code that follows it."
+    },
+    {
+      "word": "rhythm",
+      "explanationVi": "Chỉ giống nhau ở cách đọc âm cuối /ðəm/, nghĩa hoàn toàn khác (nhịp điệu).",
+      "example": "The algorithm has a strange rhythm of updates."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ kỹ thuật nhưng đã vào ngôn ngữ đời thường nhờ mạng xã hội; dùng tự nhiên trong cả nói và viết.",
+  "ukUsNote": "Cách viết và nghĩa giống nhau; phát âm gần như giống nhau.",
+  "mnemonic": "Al-go-rhythm: một \"nhịp\" (rhythm) các bước đi từng bước để đến đích.",
+  "usageNotes": [
+    "Khi nói về mạng xã hội, \"the algorithm\" thường chỉ hệ thống chọn nội dung hiển thị cho bạn.",
+    "Là danh từ đếm được: dùng a/an hoặc dạng số nhiều algorithms."
+  ],
+  "relatedWords": [
+    "data",
+    "machine learning",
+    "artificial intelligence",
+    "code",
+    "recommendation"
+  ],
+  "tags": [
+    "technology",
+    "social-media",
+    "ielts-part-3"
+  ]
+}

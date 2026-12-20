@@ -1,0 +1,254 @@
+{
+  "headword": "exchange rate",
+  "lemma": "exchange rate",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Money",
+  "priority": 4,
+  "subtopic": "Foreign currency",
+  "pronunciation": {
+    "uk": "/ɪksˈtʃeɪndʒ ˌreɪt/",
+    "us": "/ɪksˈtʃeɪndʒ ˌreɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "between",
+          "of",
+          "at",
+          "against"
+        ],
+        "notesVi": "Danh từ ghép đếm được: an exchange rate, exchange rates. Thường đi với \"between A and B\" hoặc \"of A against B\": the exchange rate between the dollar and the dong. Cũng nói \"at the exchange rate of …\"."
+      },
+      "meaningVi": "Tỷ giá hối đoái; giá trị của đồng tiền nước này khi đổi sang đồng tiền nước khác.",
+      "definitionEn": "The value of one country's money when it is changed into another country's money.",
+      "senseNoteVi": "Dùng khi đi du lịch, du học, thanh toán quốc tế, làm việc với khách hàng nước ngoài. Tỷ giá thay đổi liên tục nên hay đi với \"current\", \"fluctuate\", \"favourable\".",
+      "synonyms": [
+        {
+          "word": "rate of exchange",
+          "meaningVi": "tỷ giá",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Slightly more formal and common in banks and contracts; exactly the same meaning.",
+          "example": "The bank shows the rate of exchange on a screen at the counter."
+        },
+        {
+          "word": "FX rate",
+          "meaningVi": "tỷ giá ngoại hối",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Short form used by traders, finance teams and payment engineers; not used in everyday speech.",
+          "example": "Our billing service stores the FX rate at the time of each payment."
+        },
+        {
+          "word": "conversion rate",
+          "meaningVi": "tỷ lệ quy đổi",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Can mean the same, but it is also used in marketing for the percentage of visitors who buy something, so check the context.",
+          "example": "The conversion rate from euros to dong changed overnight."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "the current exchange rate",
+          "meaningVi": "tỷ giá hiện tại",
+          "example": "What's the current exchange rate for US dollars?",
+          "exampleVi": "Tỷ giá đô la Mỹ hiện tại là bao nhiêu?",
+          "highlights": [
+            "the current exchange rate"
+          ]
+        },
+        {
+          "phrase": "a favourable exchange rate",
+          "meaningVi": "tỷ giá có lợi",
+          "example": "Travelling in Japan was cheaper because we had a favourable exchange rate.",
+          "exampleVi": "Đi Nhật rẻ hơn vì chúng tôi có tỷ giá có lợi.",
+          "highlights": [
+            "a favourable exchange rate"
+          ]
+        },
+        {
+          "phrase": "check the exchange rate",
+          "meaningVi": "kiểm tra tỷ giá",
+          "example": "Always check the exchange rate before you pay by card abroad.",
+          "exampleVi": "Luôn kiểm tra tỷ giá trước khi quẹt thẻ ở nước ngoài.",
+          "highlights": [
+            "check the exchange rate"
+          ]
+        },
+        {
+          "phrase": "exchange rate fluctuations",
+          "meaningVi": "biến động tỷ giá",
+          "example": "Exchange rate fluctuations can reduce the profit of small exporters.",
+          "exampleVi": "Biến động tỷ giá có thể làm giảm lợi nhuận của các nhà xuất khẩu nhỏ.",
+          "highlights": [
+            "Exchange rate fluctuations"
+          ]
+        },
+        {
+          "phrase": "the exchange rate between … and …",
+          "meaningVi": "tỷ giá giữa … và …",
+          "example": "The exchange rate between the euro and the dong rose again this month.",
+          "exampleVi": "Tỷ giá giữa euro và đồng lại tăng trong tháng này.",
+          "highlights": [
+            "The exchange rate between"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Client invoicing",
+          "en": "Our invoices are in euros, so the exchange rate affects our margin every month.",
+          "vi": "Hoá đơn của chúng tôi bằng euro nên tỷ giá ảnh hưởng đến biên lợi nhuận mỗi tháng.",
+          "highlights": [
+            "exchange rate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Expense reimbursement",
+          "en": "Please use the exchange rate on the day of purchase when you submit the receipts from Singapore.",
+          "vi": "Hãy dùng tỷ giá vào ngày mua khi bạn nộp hoá đơn từ chuyến đi Singapore.",
+          "highlights": [
+            "exchange rate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Payments feature planning",
+          "en": "Before launching the checkout in Thailand, we need to decide how often to refresh the exchange rate.",
+          "vi": "Trước khi ra mắt trang thanh toán ở Thái Lan, chúng ta cần quyết định tần suất cập nhật tỷ giá.",
+          "highlights": [
+            "exchange rate"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a trip abroad",
+          "en": "We were worried about the exchange rate, so we compared a few exchange counters before changing our money.",
+          "vi": "Chúng tôi lo về tỷ giá nên đã so sánh vài quầy đổi tiền trước khi đổi.",
+          "highlights": [
+            "exchange rate"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Task 2 – Globalisation and trade",
+          "en": "A sudden change in the exchange rate can make imported goods more expensive and weaken consumer confidence.",
+          "vi": "Một thay đổi đột ngột về tỷ giá có thể làm hàng nhập khẩu đắt hơn và làm giảm niềm tin của người tiêu dùng.",
+          "highlights": [
+            "exchange rate"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At the exchange counter",
+          "en": "What's the exchange rate for dollars to dong today?",
+          "vi": "Hôm nay tỷ giá đô la sang đồng là bao nhiêu?",
+          "highlights": [
+            "exchange rate"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "exchange",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự trao đổi"
+    },
+    {
+      "word": "exchange",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đổi, trao đổi"
+    },
+    {
+      "word": "rate",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tỷ lệ, mức giá"
+    },
+    {
+      "word": "currency",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tiền tệ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the exchange rate between A and B",
+      "example": "the exchange rate between the dollar and the dong",
+      "exampleVi": "tỷ giá giữa đô la và đồng"
+    },
+    {
+      "pattern": "at an exchange rate of + number",
+      "example": "They converted the fee at an exchange rate of 25,000 dong per dollar.",
+      "exampleVi": "Họ quy đổi khoản phí theo tỷ giá 25.000 đồng mỗi đô la."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "the rate of money",
+      "correct": "the exchange rate",
+      "explanationVi": "Không nói \"rate of money\". Cụm đúng là \"exchange rate\"."
+    },
+    {
+      "incorrect": "The exchange rate is high today.",
+      "correct": "The dollar is strong today. / The exchange rate is favourable today.",
+      "explanationVi": "\"High/low\" dễ gây hiểu lầm vì không rõ đồng tiền nào. Hãy nói đồng nào mạnh/yếu hoặc tỷ giá có lợi hay không."
+    },
+    {
+      "incorrect": "exchange money rate",
+      "correct": "exchange rate",
+      "explanationVi": "Thứ tự từ cố định: exchange + rate."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "interest rate",
+      "explanationVi": "\"Interest rate\" là lãi suất khi gửi hoặc vay; \"exchange rate\" là tỷ giá giữa hai loại tiền.",
+      "example": "The bank raised its interest rate last week."
+    },
+    {
+      "word": "conversion rate",
+      "explanationVi": "\"Conversion rate\" cũng có thể là tỷ lệ khách truy cập thành khách mua trong marketing; \"exchange rate\" chỉ tiền tệ.",
+      "example": "The landing page has a conversion rate of three percent."
+    },
+    {
+      "word": "currency",
+      "explanationVi": "\"Currency\" là loại tiền (đô la, đồng); \"exchange rate\" là tỷ lệ quy đổi giữa hai loại tiền.",
+      "example": "The local currency in Thailand is the baht."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; used in everyday talk about travel and money, and in business and economics writing.",
+  "ukUsNote": "Same in both varieties; in a US context you may also hear \"foreign exchange rate\" in news reports. Spelling of \"favourable\" is British (US \"favorable\").",
+  "mnemonic": "\"Exchange\" = đổi, \"rate\" = tỷ lệ: tỷ lệ khi đổi tiền.",
+  "usageNotes": [
+    "Khi nói về hai đồng tiền, nêu cả hai: \"the dollar–dong exchange rate\".",
+    "Tỷ giá niêm yết ở ngân hàng thường có hai giá: mua vào (buy) và bán ra (sell)."
+  ],
+  "relatedWords": [
+    "currency",
+    "foreign exchange",
+    "interest rate",
+    "convert",
+    "exchange counter",
+    "cross-border payment"
+  ],
+  "tags": [
+    "money",
+    "travel",
+    "currency",
+    "finance"
+  ]
+}

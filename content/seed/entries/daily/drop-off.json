@@ -1,0 +1,526 @@
+{
+  "headword": "drop off",
+  "lemma": "drop off",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Transport",
+  "priority": 4,
+  "subtopic": "Giving lifts",
+  "pronunciation": {
+    "uk": "/ˌdrɒp ˈɒf/",
+    "us": "/ˌdrɑːp ˈɔːf/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "drops off",
+          "pastSimple": "dropped off",
+          "pastParticiple": "dropped off",
+          "presentParticiple": "dropping off",
+          "irregular": false
+        },
+        "prepositions": [
+          "at",
+          "outside"
+        ],
+        "notesVi": "Tách được: drop someone off / drop off someone. Nếu tân ngữ là đại từ thì bắt buộc tách: drop him off. Danh từ: a drop-off point (điểm trả khách). Thường đi với at + nơi chốn."
+      },
+      "meaningVi": "Thả ai đó xuống / đưa ai đó đến nơi, hoặc giao đồ rồi để lại.",
+      "definitionEn": "To take someone or something to a place, usually in a vehicle, and leave them or it there.",
+      "senseNoteVi": "Dùng khi bạn chở hoặc mang người/đồ đến nơi rồi rời đi: drop the kids off at school, drop off a parcel. Trái nghĩa: pick up (đón). Khác give a lift: drop off nhấn mạnh điểm đến.",
+      "synonyms": [
+        {
+          "word": "leave",
+          "meaningVi": "để lại",
+          "partOfSpeech": "VERB",
+          "note": "Much more general and does not mention transport.",
+          "example": "I'll leave the keys with the receptionist."
+        },
+        {
+          "word": "deliver",
+          "meaningVi": "giao hàng",
+          "partOfSpeech": "VERB",
+          "note": "Formal or commercial; for goods, not for people you take somewhere.",
+          "example": "The courier delivered the parcel this morning."
+        },
+        {
+          "word": "take",
+          "meaningVi": "đưa đến",
+          "partOfSpeech": "VERB",
+          "note": "Does not say you leave the person there; add 'to' + place.",
+          "example": "I'll take you to the airport."
+        },
+        {
+          "word": "let someone out",
+          "meaningVi": "cho ai xuống xe",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Focuses on the moment they leave the car.",
+          "example": "Could you let me out at the corner, please?"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "drop someone off at",
+          "meaningVi": "thả ai xuống ở",
+          "example": "Can you drop me off at the station?",
+          "exampleVi": "Bạn thả mình xuống ở ga được không?",
+          "highlights": [
+            "drop me off at the station"
+          ]
+        },
+        {
+          "phrase": "drop the kids off at school",
+          "meaningVi": "đưa con đến trường",
+          "example": "I drop the kids off at school before work every morning.",
+          "exampleVi": "Sáng nào mình cũng đưa con đến trường trước khi đi làm.",
+          "highlights": [
+            "drop the kids off at school"
+          ]
+        },
+        {
+          "phrase": "drop off a parcel",
+          "meaningVi": "gửi/để lại một gói hàng",
+          "example": "I need to drop off a parcel at the post office.",
+          "exampleVi": "Mình cần mang một gói hàng đến bưu điện gửi.",
+          "highlights": [
+            "drop off a parcel"
+          ]
+        },
+        {
+          "phrase": "drop-off point",
+          "meaningVi": "điểm trả khách",
+          "example": "Please wait at the drop-off point near gate 3.",
+          "exampleVi": "Vui lòng chờ ở điểm trả khách gần cổng số 3.",
+          "highlights": [
+            "drop-off point"
+          ]
+        },
+        {
+          "phrase": "drop off on the way",
+          "meaningVi": "tiện đường thả xuống",
+          "example": "I can drop you off on the way to work.",
+          "exampleVi": "Mình có thể thả bạn xuống trên đường đi làm.",
+          "highlights": [
+            "drop you off on the way"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Arranging a client visit",
+          "en": "I'll pick the client up at the hotel, and Minh can drop her off at the office on his way in.",
+          "vi": "Mình sẽ đón khách ở khách sạn, còn Minh có thể thả chị ấy ở văn phòng trên đường anh ấy đi làm.",
+          "highlights": [
+            "drop her off"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Returning equipment",
+          "en": "Could you drop off the spare laptops at IT support before you leave today?",
+          "vi": "Bạn có thể mang mấy chiếc laptop dự phòng đến bộ phận hỗ trợ IT trước khi về hôm nay không?",
+          "highlights": [
+            "drop off"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Transport",
+          "en": "My dad used to drop me off at school on his motorbike, and I still remember the smell of the morning air.",
+          "vi": "Ba mình từng đưa mình đến trường bằng xe máy, và mình vẫn nhớ mùi không khí buổi sáng.",
+          "highlights": [
+            "drop me off"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Traffic congestion near schools",
+          "en": "Many parents drop their children off right outside the gate, which causes serious congestion during rush hour.",
+          "vi": "Nhiều phụ huynh thả con ngay trước cổng, gây ùn tắc nghiêm trọng vào giờ cao điểm.",
+          "highlights": [
+            "drop",
+            "off"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Texting a friend",
+          "en": "I'm leaving now. I'll drop your book off tomorrow, okay?",
+          "vi": "Mình đi đây. Mai mình mang sách trả bạn nhé?",
+          "highlights": [
+            "drop",
+            "off"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "pick up",
+          "meaningVi": "đón",
+          "note": "To collect a person or thing from a place."
+        }
+      ],
+      "synonymException": null,
+      "collocationException": null
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "drops off",
+          "pastSimple": "dropped off",
+          "pastParticiple": "dropped off",
+          "presentParticiple": "dropping off",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Nội động từ, không có tân ngữ: He dropped off in front of the TV. Thân mật. Không dùng cho ngủ chủ động (đi ngủ = go to bed)."
+      },
+      "meaningVi": "Ngủ thiếp đi, chợp mắt (không chủ ý).",
+      "definitionEn": "To fall asleep, usually without intending to.",
+      "senseNoteVi": "Thân mật, hay dùng khi mệt hoặc đang làm việc khác: I dropped off during the film. Khác \"go to sleep\" (chủ động đi ngủ): drop off là ngủ thiếp đi bất ngờ. Cũng nói \"nod off\".",
+      "synonyms": [
+        {
+          "word": "nod off",
+          "meaningVi": "gật gù ngủ",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very close; suggests a light, short sleep while sitting.",
+          "example": "Grandpa nodded off during the news."
+        },
+        {
+          "word": "doze off",
+          "meaningVi": "ngủ gà ngủ gật",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Light sleep that happens slowly, often in the afternoon.",
+          "example": "I dozed off on the train and missed my stop."
+        },
+        {
+          "word": "fall asleep",
+          "meaningVi": "ngủ thiếp đi",
+          "partOfSpeech": "PHRASE",
+          "note": "Neutral and the safest choice in any context.",
+          "example": "He fell asleep as soon as the meeting started."
+        },
+        {
+          "word": "drift off",
+          "meaningVi": "thiếp đi dần",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Gentle and gradual, often while relaxing or reading.",
+          "example": "She drifted off while reading in bed."
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "drop off in front of the TV",
+          "meaningVi": "ngủ gục trước tivi",
+          "example": "My dad often drops off in front of the TV.",
+          "exampleVi": "Ba mình hay ngủ gục trước tivi.",
+          "highlights": [
+            "drops off in front of the TV"
+          ]
+        },
+        {
+          "phrase": "drop off during",
+          "meaningVi": "ngủ gật trong lúc",
+          "example": "I almost dropped off during the long presentation.",
+          "exampleVi": "Mình suýt ngủ gật trong bài thuyết trình dài.",
+          "highlights": [
+            "dropped off during"
+          ]
+        },
+        {
+          "phrase": "drop off at your desk",
+          "meaningVi": "ngủ gục ở bàn làm việc",
+          "example": "He dropped off at his desk after the night shift.",
+          "exampleVi": "Anh ấy ngủ gục ở bàn sau ca đêm.",
+          "highlights": [
+            "dropped off at his desk"
+          ]
+        },
+        {
+          "phrase": "drop off straight away",
+          "meaningVi": "ngủ ngay lập tức",
+          "example": "The baby dropped off straight away in the car.",
+          "exampleVi": "Em bé ngủ ngay trong xe.",
+          "highlights": [
+            "dropped off straight away"
+          ]
+        },
+        {
+          "phrase": "just dropped off",
+          "meaningVi": "vừa chợp mắt",
+          "example": "Don't wake her, she's just dropped off.",
+          "exampleVi": "Đừng đánh thức cô ấy, cô ấy vừa chợp mắt.",
+          "highlights": [
+            "just dropped off"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "After a late release",
+          "en": "I was so tired after the release night that I dropped off for ten minutes in the quiet room.",
+          "vi": "Mình mệt đến mức sau đêm release đã thiếp đi mười phút trong phòng yên tĩnh.",
+          "highlights": [
+            "dropped off"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Long online meeting",
+          "en": "Sorry, I think I dropped off for a second. Could you repeat the last point?",
+          "vi": "Xin lỗi, hình như mình thiếp đi một giây. Bạn nhắc lại ý cuối được không?",
+          "highlights": [
+            "dropped off"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Talking about the weekend",
+          "en": "I started watching a film at nine, but I dropped off halfway through.",
+          "vi": "Mình bắt đầu xem phim lúc chín giờ nhưng thiếp đi giữa chừng.",
+          "highlights": [
+            "dropped off"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "wake up",
+          "meaningVi": "thức dậy",
+          "note": "To stop sleeping."
+        }
+      ],
+      "synonymException": null,
+      "collocationException": null
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "drops off",
+          "pastSimple": "dropped off",
+          "pastParticiple": "dropped off",
+          "presentParticiple": "dropping off",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Nội động từ, chủ ngữ thường là số lượng, doanh thu, nhu cầu: Sales dropped off. Danh từ: a drop-off in demand (sự sụt giảm)."
+      },
+      "meaningVi": "Giảm xuống, sụt giảm (số lượng, nhu cầu).",
+      "definitionEn": "To become smaller in number, amount or level, especially after a period of being high.",
+      "senseNoteVi": "Thường nói về nhu cầu, doanh số, sự quan tâm: Demand dropped off after the holidays. Mức giảm thường dần dần, không đột ngột như \"plummet\". Cũng nói \"fall off\" với nghĩa gần như nhau.",
+      "synonyms": [
+        {
+          "word": "fall off",
+          "meaningVi": "giảm đi",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Almost identical; often used for gradual decline in sales or attendance.",
+          "example": "Attendance fell off after the first week."
+        },
+        {
+          "word": "decline",
+          "meaningVi": "suy giảm",
+          "partOfSpeech": "VERB",
+          "note": "More formal and suitable for writing; no particle.",
+          "example": "The number of visitors has declined steadily."
+        },
+        {
+          "word": "decrease",
+          "meaningVi": "giảm",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and formal; used in reports with figures.",
+          "example": "Prices decreased by five percent."
+        },
+        {
+          "word": "tail off",
+          "meaningVi": "giảm dần",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Emphasises a slow, steady decrease toward nothing.",
+          "example": "Traffic on the site tails off at night."
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "sales drop off",
+          "meaningVi": "doanh số giảm",
+          "example": "Online sales dropped off sharply after the promotion ended.",
+          "exampleVi": "Doanh số trực tuyến giảm mạnh sau khi khuyến mãi kết thúc.",
+          "highlights": [
+            "dropped off sharply"
+          ]
+        },
+        {
+          "phrase": "demand drops off",
+          "meaningVi": "nhu cầu giảm",
+          "example": "Demand for umbrellas drops off in the dry season.",
+          "exampleVi": "Nhu cầu mua ô giảm vào mùa khô.",
+          "highlights": [
+            "drops off"
+          ]
+        },
+        {
+          "phrase": "interest drops off",
+          "meaningVi": "sự quan tâm giảm",
+          "example": "Interest in the product dropped off once the novelty faded.",
+          "exampleVi": "Sự quan tâm đến sản phẩm giảm khi sự mới lạ qua đi.",
+          "highlights": [
+            "dropped off"
+          ]
+        },
+        {
+          "phrase": "a drop-off in",
+          "meaningVi": "sự sụt giảm về",
+          "example": "We noticed a sharp drop-off in new sign-ups last month.",
+          "exampleVi": "Chúng tôi nhận thấy lượng đăng ký mới sụt giảm mạnh tháng trước.",
+          "highlights": [
+            "drop-off in new sign-ups"
+          ]
+        },
+        {
+          "phrase": "drop off slightly",
+          "meaningVi": "giảm nhẹ",
+          "example": "Traffic usually drops off slightly on Fridays.",
+          "exampleVi": "Lưu lượng truy cập thường giảm nhẹ vào thứ Sáu.",
+          "highlights": [
+            "drops off slightly"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Reviewing product metrics",
+          "en": "User engagement dropped off after we removed the free tier, so we need to rethink the pricing.",
+          "vi": "Mức độ tương tác của người dùng giảm sau khi bỏ gói miễn phí, nên cần cân nhắc lại giá.",
+          "highlights": [
+            "dropped off"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Monthly business update",
+          "en": "Orders tend to drop off in August, so let's plan the campaign for September.",
+          "vi": "Đơn hàng thường giảm vào tháng Tám, vì vậy hãy lên kế hoạch chiến dịch cho tháng Chín.",
+          "highlights": [
+            "drop off"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Tourism and seasonal change",
+          "en": "Visitor numbers typically drop off in the rainy months, which forces small hotels to cut their staff.",
+          "vi": "Lượng khách thường giảm trong những tháng mưa, buộc các khách sạn nhỏ phải cắt giảm nhân viên.",
+          "highlights": [
+            "drop off"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "pick up",
+          "meaningVi": "tăng trở lại",
+          "note": "To improve or increase again."
+        }
+      ],
+      "synonymException": null,
+      "collocationException": null
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "drop-off",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điểm trả khách; sự sụt giảm"
+    },
+    {
+      "word": "drop",
+      "partOfSpeech": "VERB",
+      "meaningVi": "thả, rơi, giảm"
+    },
+    {
+      "word": "drop",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự giảm; giọt"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "drop + someone + off (at + place)",
+      "example": "I'll drop you off at the gate.",
+      "exampleVi": "Mình sẽ thả bạn ở cổng."
+    },
+    {
+      "pattern": "drop off (+ thing)",
+      "example": "She dropped off the documents.",
+      "exampleVi": "Cô ấy mang tài liệu đến để lại."
+    },
+    {
+      "pattern": "[sales / demand] drop off",
+      "example": "Demand dropped off in winter.",
+      "exampleVi": "Nhu cầu giảm vào mùa đông."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I'll drop off you at the airport.",
+      "correct": "I'll drop you off at the airport.",
+      "explanationVi": "Đại từ (you, him, her…) phải đứng giữa drop và off."
+    },
+    {
+      "incorrect": "He dropped off me at school.",
+      "correct": "He dropped me off at school.",
+      "explanationVi": "Tương tự: drop + đại từ + off."
+    },
+    {
+      "incorrect": "I dropped off at eleven last night, so I'm tired.",
+      "correct": "I went to bed at eleven, so I'm tired. / I dropped off during the film.",
+      "explanationVi": "\"Drop off\" là ngủ thiếp đi bất ngờ, không phải đi ngủ chủ động."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "give someone a lift",
+      "explanationVi": "\"Give someone a lift\" nhấn mạnh việc cho đi nhờ xe; \"drop someone off\" nhấn mạnh việc thả họ xuống điểm đến.",
+      "example": "He gave me a lift, then dropped me off right outside my building."
+    },
+    {
+      "word": "drop out",
+      "explanationVi": "\"Drop out\" là bỏ học/bỏ cuộc giữa chừng; \"drop off\" là thả xuống, ngủ gật hoặc giảm.",
+      "example": "He dropped out of university in his second year."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral for taking someone somewhere and for decreasing; the 'fall asleep' sense is informal.",
+  "ukUsNote": "Same meanings in both; British speakers also use \"nod off\" and \"drop off\" for sleep more often than Americans, who prefer \"doze off\".",
+  "mnemonic": "\"Drop\" = thả xuống, \"off\" = rời khỏi xe: thả ai xuống khỏi xe. Giảm xuống và ngủ thiếp đi đều là \"rơi xuống\".",
+  "usageNotes": [
+    "Ba nghĩa: thả khách/giao đồ, ngủ thiếp đi, sụt giảm.",
+    "Tách được khi có tân ngữ là người hoặc đồ vật."
+  ],
+  "relatedWords": [
+    "pick up",
+    "give someone a lift",
+    "nod off",
+    "fall off",
+    "decline",
+    "drop-off point"
+  ],
+  "tags": [
+    "transport",
+    "sleep",
+    "phrasal verb"
+  ]
+}

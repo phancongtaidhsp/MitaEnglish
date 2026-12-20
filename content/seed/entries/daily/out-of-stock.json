@@ -1,0 +1,269 @@
+{
+  "headword": "out of stock",
+  "lemma": "out of stock",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Shopping",
+  "subtopic": "Availability",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌaʊt əv ˈstɒk/",
+    "us": "/ˌaʊt əv ˈstɑːk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Dùng như tính từ/cụm giới từ sau be: The size is out of stock. Phản nghĩa: in stock. Cũng: \"run out of stock\" (hết hàng), \"back in stock\" (có hàng lại), \"stock\" là hàng tồn kho. Đừng nhầm với \"We are out of coffee\" (hết cà phê)."
+      },
+      "meaningVi": "Hết hàng (cửa hàng tạm thời không còn món đó để bán; có thể sẽ nhập thêm).",
+      "definitionEn": "Not available to buy at the moment because the shop or seller has none left.",
+      "senseNoteVi": "Nhấn mạnh sản phẩm tạm thời không có ở cửa hàng, có thể nhập lại sau (\"back in stock\"). Khác \"sold out\" (bán hết sạch, thường là sự kiện/vé/hàng giới hạn và không còn nữa). Phản nghĩa: \"in stock\" = còn hàng.",
+      "synonyms": [
+        {
+          "word": "unavailable",
+          "meaningVi": "không có sẵn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "General and formal; used for anything not obtainable, not only shop goods.",
+          "example": "That model is currently unavailable online."
+        },
+        {
+          "word": "sold out",
+          "meaningVi": "bán hết",
+          "partOfSpeech": "PHRASE",
+          "note": "Everything has been bought; stronger, often for tickets and limited items.",
+          "example": "The concert tickets are sold out."
+        },
+        {
+          "word": "out of supply",
+          "meaningVi": "hết nguồn cung",
+          "partOfSpeech": "PHRASE",
+          "note": "Business style; about suppliers and stock levels.",
+          "example": "The factory is out of supply until next month."
+        },
+        {
+          "word": "run out",
+          "meaningVi": "hết sạch",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "A process: the supply ends; the item can be anything, not only shop stock.",
+          "example": "We ran out of the blue size this morning."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "be out of stock",
+          "meaningVi": "hết hàng",
+          "example": "I wanted the black version, but it was out of stock.",
+          "exampleVi": "Tôi muốn bản màu đen nhưng nó đã hết hàng.",
+          "highlights": [
+            "out of stock"
+          ]
+        },
+        {
+          "phrase": "temporarily out of stock",
+          "meaningVi": "tạm thời hết hàng",
+          "example": "This item is temporarily out of stock, but it will be back next week.",
+          "exampleVi": "Mặt hàng này tạm thời hết hàng, nhưng tuần sau sẽ có lại.",
+          "highlights": [
+            "temporarily out of stock"
+          ]
+        },
+        {
+          "phrase": "currently out of stock",
+          "meaningVi": "hiện đang hết hàng",
+          "example": "Sorry, that size is currently out of stock.",
+          "exampleVi": "Xin lỗi, cỡ đó hiện đang hết hàng.",
+          "highlights": [
+            "currently out of stock"
+          ]
+        },
+        {
+          "phrase": "back in stock",
+          "meaningVi": "có hàng trở lại",
+          "example": "Let me know when the phone is back in stock.",
+          "exampleVi": "Báo cho tôi khi điện thoại có hàng trở lại nhé.",
+          "highlights": [
+            "back in stock"
+          ]
+        },
+        {
+          "phrase": "in stock",
+          "meaningVi": "còn hàng",
+          "example": "Do you have this in stock in a medium?",
+          "exampleVi": "Bạn còn cỡ vừa món này không?",
+          "highlights": [
+            "in stock"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Updating a client on an order",
+          "en": "Unfortunately the part we need is out of stock, so the repair will take another week.",
+          "vi": "Rất tiếc linh kiện chúng ta cần đang hết hàng, nên việc sửa sẽ mất thêm một tuần.",
+          "highlights": [
+            "out of stock"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Procurement chat",
+          "en": "Check whether the supplier has those laptops in stock; our usual model is out of stock until March.",
+          "vi": "Hãy kiểm tra xem nhà cung cấp còn những chiếc laptop đó không; mẫu quen thuộc của chúng ta hết hàng đến tháng Ba.",
+          "highlights": [
+            "in stock",
+            "out of stock"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "E-commerce project meeting",
+          "en": "The page should show a clear 'out of stock' label and let users ask to be notified when the item is back.",
+          "vi": "Trang nên hiển thị rõ nhãn 'hết hàng' và cho người dùng yêu cầu được thông báo khi hàng có lại.",
+          "highlights": [
+            "out of stock"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Shopping online",
+          "en": "If something I want is out of stock, I usually sign up for an alert and check other shops in the meantime.",
+          "vi": "Nếu món tôi muốn hết hàng, tôi thường đăng ký nhận thông báo và xem các cửa hàng khác trong lúc chờ.",
+          "highlights": [
+            "out of stock"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Global supply chains",
+          "en": "When popular products are repeatedly out of stock, customers lose trust in a retailer's ability to plan.",
+          "vi": "Khi các sản phẩm được ưa chuộng liên tục hết hàng, khách hàng mất niềm tin vào khả năng lập kế hoạch của nhà bán lẻ.",
+          "highlights": [
+            "out of stock"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At a supermarket",
+          "en": "They didn't have any oat milk. It was out of stock again.",
+          "vi": "Họ không có sữa yến mạch. Lại hết hàng nữa rồi.",
+          "highlights": [
+            "out of stock"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "in stock",
+          "meaningVi": "còn hàng",
+          "note": "Available now in the shop or warehouse."
+        },
+        {
+          "word": "available",
+          "meaningVi": "có sẵn",
+          "note": "Can be bought or used."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "stock",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "hàng tồn kho"
+    },
+    {
+      "word": "stock",
+      "partOfSpeech": "VERB",
+      "meaningVi": "dự trữ, bày bán"
+    },
+    {
+      "word": "stockroom",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "kho hàng nhỏ"
+    },
+    {
+      "word": "restock",
+      "partOfSpeech": "VERB",
+      "meaningVi": "nhập hàng lại"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be out of stock",
+      "example": "The shoes are out of stock.",
+      "exampleVi": "Đôi giày đã hết hàng."
+    },
+    {
+      "pattern": "be back in stock",
+      "example": "The jacket will be back in stock soon.",
+      "exampleVi": "Áo khoác sẽ sớm có hàng trở lại."
+    },
+    {
+      "pattern": "(shop) run out of stock",
+      "example": "The store ran out of stock of the new console.",
+      "exampleVi": "Cửa hàng đã hết hàng máy chơi game mới."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The product is out of the stock.",
+      "correct": "The product is out of stock.",
+      "explanationVi": "Không dùng mạo từ the trong cụm cố định out of stock."
+    },
+    {
+      "incorrect": "It is over stock.",
+      "correct": "It is out of stock.",
+      "explanationVi": "Hết hàng là out of stock; \"overstock\" lại là tồn kho quá nhiều."
+    },
+    {
+      "incorrect": "This shirt is run out.",
+      "correct": "This shirt is out of stock.",
+      "explanationVi": "\"Run out\" là động từ (the shirts ran out); mô tả tình trạng của sản phẩm thì dùng \"be out of stock\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "sold out",
+      "explanationVi": "\"Out of stock\": cửa hàng đang không có, có thể nhập lại. \"Sold out\": đã bán hết, thường là vé, sự kiện hay hàng giới hạn, có thể không bao giờ có lại.",
+      "example": "The T-shirt is out of stock, but the limited edition is sold out."
+    },
+    {
+      "word": "run out of",
+      "explanationVi": "\"Run out of\" nói về chính người/nơi đã dùng hết; \"out of stock\" mô tả tình trạng của sản phẩm.",
+      "example": "We ran out of coffee, and the cafe's cakes are out of stock."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral. Standard in shops, websites and business emails.",
+  "ukUsNote": "Same in both varieties; \"in stock\" is also the same.",
+  "mnemonic": "Stock = kho; \"out of\" = ra khỏi: sản phẩm đã ra khỏi kho (không còn trong kho).",
+  "usageNotes": [
+    "Hỏi: \"Is this item in stock?\"",
+    "Trên web: \"Notify me when available\".",
+    "\"Out of stock\" nhẹ hơn \"discontinued\" (ngừng sản xuất)."
+  ],
+  "relatedWords": [
+    "in stock",
+    "sold out",
+    "restock",
+    "unavailable",
+    "supplier"
+  ],
+  "tags": [
+    "shopping",
+    "retail",
+    "online"
+  ]
+}
