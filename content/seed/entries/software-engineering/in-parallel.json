@@ -1,0 +1,247 @@
+{
+  "headword": "in parallel",
+  "lemma": "in parallel",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Concurrency",
+  "subtopic": "Doing things at the same time",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ɪn ˈpær.ə.lel/",
+    "us": "/ɪn ˈper.ə.lel/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [
+          "with"
+        ],
+        "notesVi": "Cụm giới từ dùng như trạng ngữ: run tasks in parallel, work in parallel. Mẫu: in parallel with + something (song song với). Tính từ: parallel (a parallel process). Động từ: parallelise (UK) / parallelize (US). Không nói \"in parallelly\"."
+      },
+      "meaningVi": "Song song: nhiều việc hoặc tiến trình được thực hiện cùng một lúc, không chờ nhau.",
+      "definitionEn": "At the same time, so that several tasks or processes are being done together rather than one after another.",
+      "senseNoteVi": "Trong lập trình, in parallel thường chỉ việc chạy thật sự đồng thời trên nhiều lõi hoặc nhiều máy, khác với concurrency (xen kẽ, có thể chỉ một lõi). Ngoài kỹ thuật, dùng cho kế hoạch dự án: hai nhóm làm in parallel để rút ngắn thời gian. Cẩn thận: in parallel với in sequence là hai thái cực.",
+      "synonyms": [
+        {
+          "word": "simultaneously",
+          "meaningVi": "đồng thời",
+          "partOfSpeech": "ADVERB",
+          "note": "Slightly more formal and general. Simultaneously says things happen at one time; in parallel suggests independent streams running side by side.",
+          "example": "The two services update simultaneously."
+        },
+        {
+          "word": "concurrently",
+          "meaningVi": "đồng thời",
+          "partOfSpeech": "ADVERB",
+          "note": "Technical: tasks overlap in time but may be interleaved on one core. In parallel means truly running at the same moment.",
+          "example": "The server handles requests concurrently."
+        },
+        {
+          "word": "side by side",
+          "meaningVi": "cạnh nhau",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal and more visual; often used for people or teams, less for processes.",
+          "example": "The two teams worked side by side for a week."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "run in parallel",
+          "meaningVi": "chạy song song",
+          "example": "These unit tests can run in parallel because they share no state.",
+          "exampleVi": "Các unit test này có thể chạy song song vì không dùng chung trạng thái.",
+          "highlights": [
+            "run in parallel"
+          ]
+        },
+        {
+          "phrase": "work in parallel",
+          "meaningVi": "làm việc song song",
+          "example": "Frontend and backend can work in parallel once the API contract is agreed.",
+          "exampleVi": "Frontend và backend có thể làm song song khi API contract đã được thống nhất.",
+          "highlights": [
+            "work in parallel"
+          ]
+        },
+        {
+          "phrase": "process in parallel",
+          "meaningVi": "xử lý song song",
+          "example": "The pipeline splits the file and processes the chunks in parallel.",
+          "exampleVi": "Pipeline chia tệp ra và xử lý các phần song song.",
+          "highlights": [
+            "processes the chunks in parallel"
+          ]
+        },
+        {
+          "phrase": "in parallel with",
+          "meaningVi": "song song với",
+          "example": "We ran the new system in parallel with the old one for two weeks.",
+          "exampleVi": "Chúng tôi chạy hệ thống mới song song với hệ thống cũ trong hai tuần.",
+          "highlights": [
+            "in parallel with"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "If we split the epic cleanly, three people can work on it in parallel and we still finish this sprint.",
+          "vi": "Nếu chia epic gọn gàng, ba người có thể làm song song và vẫn xong trong sprint này.",
+          "highlights": [
+            "in parallel"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "CI optimisation",
+          "en": "I changed the pipeline so that linting and integration tests run in parallel, which cut the build time to eight minutes.",
+          "vi": "Tôi đổi pipeline để lint và integration test chạy song song, giúp thời gian build còn tám phút.",
+          "highlights": [
+            "run in parallel"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Migration plan",
+          "en": "During the cutover we'll keep the old database running in parallel, so we can roll back immediately.",
+          "vi": "Trong lúc chuyển đổi, chúng ta giữ cơ sở dữ liệu cũ chạy song song để có thể rollback ngay.",
+          "highlights": [
+            "in parallel"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Daily routine",
+          "en": "I often cook dinner and listen to a podcast in parallel, because I like using my time efficiently.",
+          "vi": "Tôi thường nấu bữa tối và nghe podcast cùng lúc, vì tôi thích dùng thời gian hiệu quả.",
+          "highlights": [
+            "in parallel"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and productivity",
+          "en": "Computers that perform many calculations in parallel have made it possible to analyse medical data in hours rather than weeks.",
+          "vi": "Máy tính thực hiện nhiều phép tính song song đã giúp phân tích dữ liệu y tế trong vài giờ thay vì vài tuần.",
+          "highlights": [
+            "in parallel"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Household chores",
+          "en": "While the rice cooks, I wash the vegetables, so everything finishes in parallel.",
+          "vi": "Trong lúc cơm chín, tôi rửa rau, nên mọi thứ hoàn thành cùng lúc.",
+          "highlights": [
+            "in parallel"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "in sequence",
+          "meaningVi": "tuần tự",
+          "note": "One after another."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "in parallel",
+      "partOfSpeech": "PHRASE",
+      "meaningVi": "song song"
+    },
+    {
+      "word": "parallel",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "song song"
+    },
+    {
+      "word": "parallelism",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính song song"
+    },
+    {
+      "word": "parallelise",
+      "partOfSpeech": "VERB",
+      "meaningVi": "song song hóa"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "verb + in parallel",
+      "example": "Run the checks in parallel.",
+      "exampleVi": "Chạy các kiểm tra song song."
+    },
+    {
+      "pattern": "in parallel with + noun",
+      "example": "They worked in parallel with the QA team.",
+      "exampleVi": "Họ làm song song với nhóm QA."
+    },
+    {
+      "pattern": "parallelise + task",
+      "example": "We parallelised the import job.",
+      "exampleVi": "Chúng tôi song song hóa tác vụ import."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Run the tasks in parallelly.",
+      "correct": "Run the tasks in parallel.",
+      "explanationVi": "Parallel vừa là tính từ vừa là danh từ; dùng in parallel, không có dạng in parallelly."
+    },
+    {
+      "incorrect": "The threads run parallelly.",
+      "correct": "The threads run in parallel.",
+      "explanationVi": "Không dùng parallelly; thay bằng in parallel hoặc concurrently."
+    },
+    {
+      "incorrect": "In parallel means one after another.",
+      "correct": "In parallel means at the same time.",
+      "explanationVi": "Nhầm với tuần tự; trái nghĩa là in sequence."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "concurrently",
+      "explanationVi": "Concurrently nói về việc nhiều tác vụ chồng lấp về thời gian (có thể xen kẽ trên một lõi); in parallel là chạy thật sự cùng lúc.",
+      "example": "Node.js handles requests concurrently; a multi-core job runs in parallel."
+    },
+    {
+      "word": "simultaneously",
+      "explanationVi": "Simultaneously là từ thông dụng cho \"cùng một lúc\"; in parallel thêm ý các luồng độc lập chạy cạnh nhau.",
+      "example": "Both teams edited the file simultaneously, which caused a merge conflict."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng cả trong kỹ thuật và đời thường. Trong kỹ thuật chặt chẽ, hãy phân biệt với concurrently.",
+  "ukUsNote": "British spelling parallelise, American parallelize; the phrase in parallel is the same.",
+  "mnemonic": "Parallel = hai đường ray song song: các tàu chạy cùng lúc, không phải chờ nhau.",
+  "usageNotes": [
+    "Trong CI: \"Run jobs in parallel\" là cách giảm thời gian build.",
+    "Cần chú ý race condition khi chạy in parallel mà dùng chung dữ liệu.",
+    "Trong kế hoạch: \"Let's do X and Y in parallel to save time.\""
+  ],
+  "relatedWords": [
+    "concurrently",
+    "sequentially",
+    "multithreading",
+    "race condition",
+    "pipeline"
+  ],
+  "tags": [
+    "concurrency",
+    "performance",
+    "planning"
+  ]
+}

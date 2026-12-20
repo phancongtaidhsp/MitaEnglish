@@ -1,0 +1,245 @@
+{
+  "headword": "non-blocking",
+  "lemma": "non-blocking",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Concurrency",
+  "subtopic": "Not waiting for operations to finish",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌnɒn ˈblɒk.ɪŋ/",
+    "us": "/ˌnɑːn ˈblɑː.kɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Tính từ không so sánh. Có gạch nối: a non-blocking call, non-blocking I/O. Đối lập: blocking. Không dùng để mô tả con người; dùng \"non-blocking\" cho mã, thao tác, API. Trong code review còn dùng như nhãn bình luận: \"non-blocking\" (ý kiến, không bắt buộc sửa)."
+      },
+      "meaningVi": "Không chặn: một thao tác trả về ngay mà không bắt chương trình hay luồng phải chờ nó hoàn thành.",
+      "definitionEn": "Describes an operation that returns straight away and lets the program continue doing other work while it waits for the result.",
+      "senseNoteVi": "Nghĩa kỹ thuật: non-blocking I/O, non-blocking server (Node.js, Netty). Giúp một luồng phục vụ nhiều kết nối. Nghĩa thứ hai trong code review: \"non-blocking comment\" là góp ý không cần giải quyết trước khi merge. Hai nghĩa dựa trên cùng ý \"không cản trở\".",
+      "synonyms": [
+        {
+          "word": "asynchronous",
+          "meaningVi": "bất đồng bộ",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Related but broader. Asynchronous is about the style of call and result delivery; non-blocking is about not stopping the thread while waiting.",
+          "example": "An asynchronous call may still block a thread in some designs."
+        },
+        {
+          "word": "unblocked",
+          "meaningVi": "không bị chặn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes something that is no longer stopped. Non-blocking describes a design that never stops.",
+          "example": "The queue is unblocked now that the lock is released."
+        },
+        {
+          "word": "optional",
+          "meaningVi": "không bắt buộc",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Used in the code review sense. Optional says it is not required, which is the same as a non-blocking suggestion.",
+          "example": "This naming suggestion is optional."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "non-blocking I/O",
+          "meaningVi": "I/O không chặn",
+          "example": "The server uses non-blocking I/O, so one thread can serve thousands of connections.",
+          "exampleVi": "Máy chủ dùng I/O không chặn, nên một luồng có thể phục vụ hàng nghìn kết nối.",
+          "highlights": [
+            "non-blocking I/O"
+          ]
+        },
+        {
+          "phrase": "a non-blocking call",
+          "meaningVi": "lời gọi không chặn",
+          "example": "Use a non-blocking call for the email request so the checkout page stays fast.",
+          "exampleVi": "Hãy dùng lời gọi không chặn cho yêu cầu email để trang thanh toán vẫn nhanh.",
+          "highlights": [
+            "non-blocking call"
+          ]
+        },
+        {
+          "phrase": "non-blocking comment",
+          "meaningVi": "bình luận không bắt buộc",
+          "example": "I left a non-blocking comment about variable names; feel free to merge.",
+          "exampleVi": "Tôi để lại một bình luận không bắt buộc về tên biến; bạn cứ merge nhé.",
+          "highlights": [
+            "non-blocking comment"
+          ]
+        },
+        {
+          "phrase": "a non-blocking operation",
+          "meaningVi": "thao tác không chặn",
+          "example": "Writing to the log buffer should be a non-blocking operation.",
+          "exampleVi": "Ghi vào bộ đệm log nên là một thao tác không chặn.",
+          "highlights": [
+            "non-blocking operation"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "Because the gateway is non-blocking, a slow downstream service doesn't freeze the other requests.",
+          "vi": "Vì gateway không chặn, một dịch vụ phía sau chậm sẽ không làm đóng băng các request khác.",
+          "highlights": [
+            "non-blocking"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Nit, non-blocking: this function could be shorter, but the logic is correct, so I'm approving.",
+          "vi": "Nit, không bắt buộc: hàm này có thể ngắn hơn, nhưng logic đúng nên tôi duyệt.",
+          "highlights": [
+            "non-blocking"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance investigation",
+          "en": "The slowdown was caused by a blocking file read; switching to a non-blocking version fixed it.",
+          "vi": "Sự chậm trễ do việc đọc tệp chặn luồng; chuyển sang phiên bản không chặn đã giải quyết.",
+          "highlights": [
+            "non-blocking"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology",
+          "en": "A non-blocking design is like a waiter who takes your order and goes to the next table without waiting at the kitchen.",
+          "vi": "Thiết kế không chặn giống một người phục vụ nhận món rồi qua bàn kế tiếp mà không đứng chờ ở bếp.",
+          "highlights": [
+            "non-blocking"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and efficiency",
+          "en": "Non-blocking systems allow online platforms to serve large numbers of users simultaneously without noticeable delay.",
+          "vi": "Các hệ thống không chặn cho phép nền tảng trực tuyến phục vụ lượng lớn người dùng đồng thời mà không có độ trễ đáng kể.",
+          "highlights": [
+            "Non-blocking"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Cooking",
+          "en": "I like non-blocking tasks in the kitchen: start the oven, then chop vegetables while it heats up.",
+          "vi": "Tôi thích những việc không phải chờ trong bếp: bật lò rồi thái rau trong lúc lò nóng lên.",
+          "highlights": [
+            "non-blocking"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "blocking",
+          "meaningVi": "chặn",
+          "note": "Waits until the operation finishes before continuing."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "non-blocking",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không chặn"
+    },
+    {
+      "word": "block",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chặn, làm tắc"
+    },
+    {
+      "word": "blocking",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chặn"
+    },
+    {
+      "word": "blocker",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "vật cản, vấn đề chặn tiến độ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "non-blocking + noun",
+      "example": "a non-blocking API",
+      "exampleVi": "một API không chặn"
+    },
+    {
+      "pattern": "be non-blocking",
+      "example": "The check is non-blocking.",
+      "exampleVi": "Việc kiểm tra không chặn."
+    },
+    {
+      "pattern": "make + something + non-blocking",
+      "example": "Make the write non-blocking.",
+      "exampleVi": "Làm cho thao tác ghi không chặn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The call is non blocking.",
+      "correct": "The call is non-blocking.",
+      "explanationVi": "Viết có gạch nối; không tách thành hai từ."
+    },
+    {
+      "incorrect": "A non-blocking person is easy to work with.",
+      "correct": "An easygoing person is easy to work with.",
+      "explanationVi": "Non-blocking dành cho mã, thao tác, bình luận, không nói về tính cách."
+    },
+    {
+      "incorrect": "Non-blocking means the code runs faster.",
+      "correct": "Non-blocking means the program does not wait, which may improve throughput.",
+      "explanationVi": "Non-blocking không tự động làm code nhanh hơn, nó làm hệ thống phục vụ được nhiều việc hơn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "asynchronous",
+      "explanationVi": "Asynchronous nói về cách tổ chức kết quả (gọi xong, nhận sau); non-blocking nói về việc luồng không bị dừng chờ. Nhiều khi đi cùng nhau nhưng không giống nhau.",
+      "example": "An async call with a blocking wait is asynchronous but not non-blocking."
+    },
+    {
+      "word": "non-critical",
+      "explanationVi": "Non-critical là ít quan trọng; non-blocking (trong review) là không cần giải quyết trước khi merge.",
+      "example": "This is a non-critical style issue and a non-blocking comment."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ kỹ thuật; trong code review, nhãn \"non-blocking\" hoặc \"nit\" rất quen thuộc.",
+  "ukUsNote": "Same in British and American English. Pronunciation of the first syllable differs (UK /nɒn/, US /nɑːn/).",
+  "mnemonic": "Block = chặn đường; non-blocking = không chặn đường, xe sau vẫn chạy.",
+  "usageNotes": [
+    "Node.js và Netty nổi tiếng với non-blocking I/O.",
+    "Khi review, gắn nhãn \"non-blocking\" để người viết biết có thể merge trước.",
+    "Đừng nhầm với non-block (không dùng); luôn viết non-blocking."
+  ],
+  "relatedWords": [
+    "asynchronous",
+    "blocking",
+    "event loop",
+    "nit",
+    "throughput"
+  ],
+  "tags": [
+    "concurrency",
+    "io",
+    "code-review"
+  ]
+}

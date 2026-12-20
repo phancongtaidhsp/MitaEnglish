@@ -1,0 +1,246 @@
+{
+  "headword": "thanks in advance",
+  "lemma": "thanks in advance",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Email and messaging",
+  "subtopic": "Closing a request",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌθæŋks ɪn ədˈvɑːns/",
+    "us": "/ˌθæŋks ɪn ədˈvæns/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Cụm cố định, thường đặt cuối email hoặc tin nhắn sau một yêu cầu: 'Thanks in advance.' / 'Thanks in advance for your help.' Cũng có 'thank you in advance' (trang trọng hơn)."
+      },
+      "meaningVi": "Cảm ơn trước (câu kết khi nhờ ai làm gì và tin rằng họ sẽ làm).",
+      "definitionEn": "Words you write after a request to thank someone before they have done what you asked.",
+      "senseNoteVi": "Dùng sau một yêu cầu, thường ở cuối email/Slack. Một số người thấy nó hơi áp đặt vì như coi việc đó chắc chắn sẽ được làm; với sếp hoặc người lạ, 'I'd appreciate your help' hoặc 'Many thanks' mềm hơn.",
+      "synonyms": [
+        {
+          "word": "many thanks",
+          "meaningVi": "cảm ơn nhiều",
+          "partOfSpeech": "PHRASE",
+          "note": "Used to thank someone after or before a favour; it does not assume they will say yes.",
+          "example": "Many thanks for taking a look at this."
+        },
+        {
+          "word": "I'd appreciate your help",
+          "meaningVi": "tôi sẽ rất biết ơn sự giúp đỡ của bạn",
+          "partOfSpeech": "PHRASE",
+          "note": "Softer; shows the request is a favour, not an expectation.",
+          "example": "I'd appreciate your help with the access request."
+        },
+        {
+          "word": "thank you in advance",
+          "meaningVi": "cảm ơn bạn trước",
+          "partOfSpeech": "PHRASE",
+          "note": "The fuller, more formal version of the same phrase.",
+          "example": "Thank you in advance for confirming the dates."
+        },
+        {
+          "word": "much appreciated",
+          "meaningVi": "rất cảm kích",
+          "partOfSpeech": "PHRASE",
+          "note": "Casual and warm; often ends a Slack message asking for a favour.",
+          "example": "Quick review of this PR would be much appreciated."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "thanks in advance for your help",
+          "meaningVi": "cảm ơn trước vì sự giúp đỡ của bạn",
+          "example": "Could you resend the file? Thanks in advance for your help.",
+          "exampleVi": "Bạn gửi lại tệp được không? Cảm ơn trước vì sự giúp đỡ của bạn.",
+          "highlights": [
+            "Thanks in advance for your help"
+          ]
+        },
+        {
+          "phrase": "thanks in advance for your understanding",
+          "meaningVi": "cảm ơn trước vì sự thông cảm",
+          "example": "The server will be down tonight. Thanks in advance for your understanding.",
+          "exampleVi": "Máy chủ sẽ ngừng tối nay. Cảm ơn trước vì sự thông cảm của bạn.",
+          "highlights": [
+            "Thanks in advance for your understanding"
+          ]
+        },
+        {
+          "phrase": "thanks in advance for your time",
+          "meaningVi": "cảm ơn trước vì đã dành thời gian",
+          "example": "Thanks in advance for your time; I know it's a busy week.",
+          "exampleVi": "Cảm ơn trước vì đã dành thời gian; tôi biết tuần này bận.",
+          "highlights": [
+            "Thanks in advance for your time"
+          ]
+        },
+        {
+          "phrase": "thank you in advance",
+          "meaningVi": "cảm ơn bạn trước",
+          "example": "Thank you in advance for considering my application.",
+          "exampleVi": "Cảm ơn trước vì đã xem xét hồ sơ của tôi.",
+          "highlights": [
+            "Thank you in advance"
+          ]
+        },
+        {
+          "phrase": "thanks in advance for taking a look",
+          "meaningVi": "cảm ơn trước vì đã xem qua",
+          "example": "Thanks in advance for taking a look at the draft.",
+          "exampleVi": "Cảm ơn trước vì đã xem qua bản nháp.",
+          "highlights": [
+            "Thanks in advance for taking a look"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack request to DevOps",
+          "en": "Could someone approve my access to the staging cluster today? Thanks in advance!",
+          "vi": "Có ai duyệt giúp quyền truy cập staging cluster của mình hôm nay không? Cảm ơn trước nhé!",
+          "highlights": [
+            "Thanks in advance"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a colleague in another time zone",
+          "en": "Please share the updated test plan before our Thursday call. Thanks in advance for your help.",
+          "vi": "Vui lòng chia sẻ test plan đã cập nhật trước cuộc họp thứ Năm. Cảm ơn trước vì sự giúp đỡ của bạn.",
+          "highlights": [
+            "Thanks in advance for your help"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Message to the team",
+          "en": "If you can fill in the survey by noon, I'd be grateful. Thanks in advance, everyone.",
+          "vi": "Nếu mọi người điền khảo sát trước trưa thì mình rất biết ơn. Cảm ơn trước cả nhà.",
+          "highlights": [
+            "Thanks in advance"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Politeness",
+          "en": "In English emails, I often end with 'thanks in advance' when I ask for help, because it sounds friendly and efficient.",
+          "vi": "Trong email tiếng Anh, tôi thường kết thúc bằng 'thanks in advance' khi nhờ giúp đỡ vì nghe thân thiện và gọn.",
+          "highlights": [
+            "thanks in advance"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "General Training Task 1 – Request letter",
+          "en": "I would be grateful if you could send me the brochure. Thank you in advance for your assistance.",
+          "vi": "Tôi sẽ rất biết ơn nếu quý vị gửi cho tôi tờ rơi. Cảm ơn trước vì sự hỗ trợ của quý vị.",
+          "highlights": [
+            "Thank you in advance"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Asking a neighbour",
+          "en": "Could you water my plants while I'm in Hue? Thanks in advance!",
+          "vi": "Bạn tưới cây giúp mình khi mình ở Huế nhé? Cảm ơn trước!",
+          "highlights": [
+            "Thanks in advance"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "no thanks",
+          "meaningVi": "không cần đâu, cảm ơn",
+          "note": "A polite refusal."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "advance",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tiến lên; trước (in advance)"
+    },
+    {
+      "word": "advance",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tiến lên"
+    },
+    {
+      "word": "in advance",
+      "partOfSpeech": "PHRASE",
+      "meaningVi": "trước, từ trước"
+    },
+    {
+      "word": "thank",
+      "partOfSpeech": "VERB",
+      "meaningVi": "cảm ơn"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "Request + Thanks in advance (for + noun)",
+      "example": "Please send the report. Thanks in advance for it.",
+      "exampleVi": "Vui lòng gửi báo cáo. Cảm ơn trước."
+    },
+    {
+      "pattern": "Thank you in advance for + V-ing",
+      "example": "Thank you in advance for reviewing this.",
+      "exampleVi": "Cảm ơn trước vì đã xem xét việc này."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Thanks in advance you.",
+      "correct": "Thanks in advance.",
+      "explanationVi": "Không thêm 'you' sau 'thanks in advance'. Dùng 'thank you in advance' hoặc 'thanks in advance'."
+    },
+    {
+      "incorrect": "Thanks before.",
+      "correct": "Thanks in advance.",
+      "explanationVi": "Tiếng Anh dùng 'in advance' (trước), không dùng 'before' trong câu cảm ơn trước."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "thanks a lot",
+      "explanationVi": "'Thanks a lot' cảm ơn việc đã xảy ra; 'thanks in advance' cảm ơn việc chưa xảy ra. Hai cụm khác thời điểm.",
+      "example": "Thanks a lot for fixing it."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thông dụng ở cuối email, tin nhắn. Hơi suồng sã/áp đặt với cấp trên hoặc lời nhờ lớn; có thể thay bằng 'I'd really appreciate it'.",
+  "ukUsNote": "Phổ biến ở cả Anh và Mỹ. Phát âm 'advance': UK /ədˈvɑːns/, US /ədˈvæns/.",
+  "mnemonic": "Liên tưởng: 'advance' như tiền tạm ứng — bạn 'trả trước' lời cảm ơn trước khi họ làm.",
+  "usageNotes": [
+    "Đặt ở cuối, sau yêu cầu cụ thể.",
+    "Nếu người nhận có thể từ chối, hãy dùng câu hỏi lịch sự trước: 'Could you...?'"
+  ],
+  "relatedWords": [
+    "many thanks",
+    "appreciate",
+    "kind regards",
+    "much appreciated",
+    "thank you in advance"
+  ],
+  "tags": [
+    "email",
+    "slack"
+  ]
+}

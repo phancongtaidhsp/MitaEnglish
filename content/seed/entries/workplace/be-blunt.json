@@ -1,0 +1,263 @@
+{
+  "headword": "be blunt",
+  "lemma": "be blunt",
+  "type": "PHRASE",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Giving feedback",
+  "subtopic": "Saying things very directly",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/biː ˈblʌnt/",
+    "us": "/bi ˈblʌnt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "is blunt",
+          "pastSimple": "was blunt",
+          "pastParticiple": "been blunt",
+          "presentParticiple": "being blunt",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "with",
+          "about"
+        ],
+        "notesVi": "Be + blunt (tính từ). Đi với with + người hoặc about + chủ đề: be blunt with the client, be blunt about the risks. Cũng nói \"to be blunt,\" ở đầu câu để báo trước một nhận xét thẳng thắn."
+      },
+      "meaningVi": "Nói thẳng, nói trắng ra, không vòng vo hay làm mềm lời nói, dù điều đó có thể làm người nghe khó chịu.",
+      "definitionEn": "To say what you think in a very direct way, without trying to make it sound polite or gentle.",
+      "senseNoteVi": "Có thể là lời khen (trung thực, hiệu quả) hoặc lời chê (thiếu tế nhị) tuỳ ngữ cảnh. \"To be blunt, ...\" thường dùng để mở đầu một nhận xét khó nghe.",
+      "synonyms": [
+        {
+          "word": "be frank",
+          "meaningVi": "thẳng thắn",
+          "partOfSpeech": "PHRASE",
+          "note": "Honest and open, but usually sounds friendlier and less harsh than be blunt.",
+          "example": "Let me be frank: the schedule does not look realistic."
+        },
+        {
+          "word": "be straightforward",
+          "meaningVi": "nói thẳng, rõ ràng",
+          "partOfSpeech": "PHRASE",
+          "note": "Stresses clear, honest communication with no hidden meaning; it is neutral or positive, not rude.",
+          "example": "She is always straightforward about what she needs from us."
+        },
+        {
+          "word": "speak plainly",
+          "meaningVi": "nói rõ ràng, không úp mở",
+          "partOfSpeech": "PHRASE",
+          "note": "Means using simple, clear words; it does not necessarily mean being unkind.",
+          "example": "I will speak plainly: we cannot promise that date."
+        },
+        {
+          "word": "pull no punches",
+          "meaningVi": "không nể nang, nói thẳng",
+          "partOfSpeech": "IDIOM",
+          "note": "An idiom that is stronger and more colourful; it suggests criticism that is harsh but honest.",
+          "example": "The reviewer pulled no punches about the weak test coverage."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "be blunt with someone",
+          "meaningVi": "nói thẳng với ai",
+          "example": "I had to be blunt with the vendor about the repeated delays.",
+          "exampleVi": "Tôi phải nói thẳng với nhà cung cấp về việc chậm trễ lặp đi lặp lại.",
+          "highlights": [
+            "be blunt with"
+          ]
+        },
+        {
+          "phrase": "be blunt about something",
+          "meaningVi": "nói thẳng về điều gì",
+          "example": "Our lead is always blunt about what is not working.",
+          "exampleVi": "Trưởng nhóm của chúng tôi luôn nói thẳng về những gì chưa ổn.",
+          "highlights": [
+            "blunt about"
+          ]
+        },
+        {
+          "phrase": "to be blunt",
+          "meaningVi": "nói thẳng ra là",
+          "example": "To be blunt, this design will not scale past a few thousand users.",
+          "exampleVi": "Nói thẳng ra thì thiết kế này sẽ không mở rộng được quá vài nghìn người dùng.",
+          "highlights": [
+            "To be blunt"
+          ]
+        },
+        {
+          "phrase": "brutally blunt",
+          "meaningVi": "thẳng thừng đến phũ phàng",
+          "example": "His brutally blunt comments left the intern speechless.",
+          "exampleVi": "Những nhận xét thẳng thừng đến phũ phàng của anh ấy khiến thực tập sinh cứng họng.",
+          "highlights": [
+            "brutally blunt"
+          ]
+        },
+        {
+          "phrase": "too blunt",
+          "meaningVi": "quá thẳng, thiếu tế nhị",
+          "example": "My message might have been too blunt, so I added an apology.",
+          "exampleVi": "Tin nhắn của tôi có thể hơi quá thẳng, nên tôi đã thêm lời xin lỗi.",
+          "highlights": [
+            "too blunt"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I will be blunt: this pull request is too large to review properly, so please split it.",
+          "vi": "Tôi nói thẳng nhé: pull request này quá lớn để review cho kỹ, nên bạn hãy tách nó ra.",
+          "highlights": [
+            "be blunt"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Client call",
+          "en": "Our product owner chose to be blunt with the client and said the feature could not be ready by Friday.",
+          "vi": "Product owner của chúng tôi chọn cách nói thẳng với khách hàng rằng tính năng không thể xong trước thứ Sáu.",
+          "highlights": [
+            "be blunt"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "One-on-one with a manager",
+          "en": "Can I be blunt? I think the team is burning out, and another release this month will make it worse.",
+          "vi": "Em nói thẳng được không ạ? Em nghĩ cả nhóm đang kiệt sức, và thêm một đợt release trong tháng này sẽ tệ hơn.",
+          "highlights": [
+            "be blunt"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a person who gives good advice",
+          "en": "My uncle is not afraid to be blunt, so when I wanted to quit university, he told me exactly what he thought.",
+          "vi": "Chú tôi không ngại nói thẳng, nên khi tôi muốn bỏ đại học, chú đã nói đúng những gì chú nghĩ.",
+          "highlights": [
+            "be blunt"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education",
+          "en": "Teachers who are too blunt may discourage weaker students, whereas those who give honest but kind feedback tend to motivate them.",
+          "vi": "Những giáo viên quá thẳng thừng có thể làm nản lòng học sinh yếu hơn, trong khi những người góp ý trung thực nhưng tử tế thường tạo động lực cho các em.",
+          "highlights": [
+            "too blunt"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family dinner",
+          "en": "My sister is blunt about my cooking, but at least I know she is never lying.",
+          "vi": "Chị tôi nói thẳng về món tôi nấu, nhưng ít nhất tôi biết chị không bao giờ nói dối.",
+          "highlights": [
+            "blunt about"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "be tactful",
+          "meaningVi": "khéo léo, tế nhị",
+          "note": "To choose words carefully so that you do not upset anyone."
+        },
+        {
+          "word": "beat around the bush",
+          "meaningVi": "nói vòng vo",
+          "note": "To avoid getting to the main point."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "blunt",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thẳng thừng"
+    },
+    {
+      "word": "bluntly",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách thẳng thừng"
+    },
+    {
+      "word": "bluntness",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự thẳng thừng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be blunt (with someone) about + something",
+      "example": "She was blunt with us about the budget cuts.",
+      "exampleVi": "Cô ấy đã nói thẳng với chúng tôi về việc cắt giảm ngân sách."
+    },
+    {
+      "pattern": "To be blunt, + clause",
+      "example": "To be blunt, we are not ready to launch.",
+      "exampleVi": "Nói thẳng ra thì chúng ta chưa sẵn sàng để ra mắt."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "He is very blunt person.",
+      "correct": "He is a very blunt person.",
+      "explanationVi": "Blunt là tính từ nên cần mạo từ a trước cụm danh từ \"blunt person\"; tiếng Việt không có mạo từ nên người học hay bỏ sót."
+    },
+    {
+      "incorrect": "Please be blunt to me.",
+      "correct": "Please be blunt with me.",
+      "explanationVi": "Dùng giới từ with (không phải to) sau be blunt khi nói về người nghe."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "rude",
+      "explanationVi": "Rude = thô lỗ, thiếu lịch sự. Blunt chỉ là nói thẳng; người blunt có thể có ý tốt và không cố tình xúc phạm, còn rude thì thiếu tôn trọng.",
+      "example": "Interrupting people all the time is rude, not just blunt."
+    },
+    {
+      "word": "honest",
+      "explanationVi": "Honest = trung thực, nói đúng sự thật. Honest không hàm ý khó nghe; blunt nhấn mạnh cách nói thiếu làm mềm.",
+      "example": "She gave me an honest and kind answer, not a blunt one."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Used in everyday and professional English. \"To be blunt\" and \"Let me be blunt\" are polite warnings before a hard message. Describing someone as blunt can be a mild criticism, depending on tone.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Blunt nghĩa gốc là \"cùn\" (dao cùn): lời nói không được mài sắc cho mềm, nên đập thẳng vào người nghe. Nhớ: dao cùn = nói thẳng, không cắt gọt.",
+  "usageNotes": [
+    "Trong văn hoá công sở quốc tế, đồng nghiệp Đức hay Hà Lan thường blunt hơn người Việt; đừng hiểu là họ thiếu tôn trọng.",
+    "Nên báo trước bằng \"To be blunt,\" hoặc \"Can I be blunt?\" khi phải nói điều khó nghe."
+  ],
+  "relatedWords": [
+    "frank",
+    "direct",
+    "candid",
+    "tactless",
+    "diplomatic",
+    "constructive feedback"
+  ],
+  "tags": [
+    "feedback",
+    "communication",
+    "soft skills"
+  ]
+}

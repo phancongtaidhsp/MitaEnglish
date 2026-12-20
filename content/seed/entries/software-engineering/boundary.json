@@ -1,0 +1,247 @@
+{
+  "headword": "boundary",
+  "lemma": "boundary",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "subtopic": "Where one part of a system ends",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈbaʊn.dər.i/",
+    "us": "/ˈbaʊn.dɚ.i/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "between",
+          "of",
+          "around"
+        ],
+        "notesVi": "Danh từ đếm được; số nhiều: boundaries (đổi y thành ies). Mẫu: the boundary between A and B; the boundary of a service; cross a boundary (vượt qua ranh giới). Trong kiến trúc: service boundary, module boundary, bounded context (ngữ cảnh có biên rõ ràng)."
+      },
+      "meaningVi": "Ranh giới (trong hệ thống): đường phân chia rõ ràng nơi trách nhiệm của một thành phần (module, service, nhóm) kết thúc và của thành phần khác bắt đầu.",
+      "definitionEn": "A clear line that shows where the responsibility of one part of a system ends and another begins.",
+      "senseNoteVi": "Trong kiến trúc phần mềm, ranh giới tốt giúp các phần thay đổi độc lập. Cụm quan trọng: service boundary (ranh giới giữa các microservice), module boundary, trust boundary (ranh giới tin cậy trong bảo mật) và transaction boundary (phạm vi của một giao dịch). \"Cross a boundary\" nghĩa là dữ liệu hay lời gọi đi từ phần này sang phần khác, thường qua mạng và cần kiểm tra, chuyển đổi dữ liệu.",
+      "synonyms": [
+        {
+          "word": "border",
+          "meaningVi": "đường biên",
+          "partOfSpeech": "NOUN",
+          "note": "Mostly physical or political (a border between countries). In architecture, boundary is the normal word.",
+          "example": "The two microservices share a clear border in the data model."
+        },
+        {
+          "word": "dividing line",
+          "meaningVi": "đường phân chia",
+          "partOfSpeech": "PHRASE",
+          "note": "Plain English for the idea. It is less technical and rarely used in design documents.",
+          "example": "The dividing line between billing and ordering is not obvious."
+        },
+        {
+          "word": "demarcation",
+          "meaningVi": "sự phân định ranh giới",
+          "partOfSpeech": "NOUN",
+          "note": "Formal. Used for clear separation of duties or areas, often in organisations.",
+          "example": "The demarcation between the two teams' duties was written down in the charter."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a service boundary",
+          "meaningVi": "ranh giới dịch vụ",
+          "example": "The service boundary should follow the business domain, not the database tables.",
+          "exampleVi": "Ranh giới dịch vụ nên theo miền nghiệp vụ, không phải theo các bảng cơ sở dữ liệu.",
+          "highlights": [
+            "service boundary"
+          ]
+        },
+        {
+          "phrase": "cross a boundary",
+          "meaningVi": "vượt qua ranh giới",
+          "example": "Data has to be validated whenever it crosses a boundary between services.",
+          "exampleVi": "Dữ liệu phải được kiểm tra mỗi khi nó vượt qua ranh giới giữa các dịch vụ.",
+          "highlights": [
+            "crosses a boundary"
+          ]
+        },
+        {
+          "phrase": "draw a boundary",
+          "meaningVi": "vạch ra ranh giới",
+          "example": "It is hard to draw a boundary between the user profile and the account settings.",
+          "exampleVi": "Thật khó để vạch ra ranh giới giữa hồ sơ người dùng và cài đặt tài khoản.",
+          "highlights": [
+            "draw a boundary"
+          ]
+        },
+        {
+          "phrase": "a trust boundary",
+          "meaningVi": "ranh giới tin cậy",
+          "example": "Anything coming from outside the trust boundary should be treated as untrusted input.",
+          "exampleVi": "Mọi thứ đến từ bên ngoài ranh giới tin cậy nên được coi là đầu vào không đáng tin.",
+          "highlights": [
+            "trust boundary"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "If the order service reads the inventory tables directly, we have broken the boundary between the two teams.",
+          "vi": "Nếu dịch vụ đơn hàng đọc trực tiếp các bảng tồn kho, chúng ta đã phá vỡ ranh giới giữa hai nhóm.",
+          "highlights": [
+            "boundary"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Splitting a monolith",
+          "en": "Before we split the monolith, let's agree on the boundaries so we don't create services that always change together.",
+          "vi": "Trước khi tách monolith, hãy thống nhất các ranh giới để không tạo ra những dịch vụ luôn thay đổi cùng nhau.",
+          "highlights": [
+            "boundaries"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review comment",
+          "en": "Please convert the database model into a DTO at this boundary, so internal fields don't leak into the public API.",
+          "vi": "Vui lòng chuyển model cơ sở dữ liệu thành DTO tại ranh giới này, để các trường nội bộ không bị lộ ra API công khai.",
+          "highlights": [
+            "boundary"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Work-life balance",
+          "en": "I think people need a clear boundary between work and home, otherwise they check messages at midnight and never really relax.",
+          "vi": "Tôi nghĩ mọi người cần một ranh giới rõ ràng giữa công việc và gia đình, nếu không họ kiểm tra tin nhắn lúc nửa đêm và không bao giờ thật sự thư giãn.",
+          "highlights": [
+            "boundary"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society – technology and privacy",
+          "en": "As smart devices become common in homes, the boundary between private life and corporate data collection is becoming increasingly blurred.",
+          "vi": "Khi thiết bị thông minh trở nên phổ biến trong nhà, ranh giới giữa đời sống riêng tư và việc doanh nghiệp thu thập dữ liệu ngày càng mờ nhạt.",
+          "highlights": [
+            "boundary"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Neighbours",
+          "en": "The low wall at the back of the garden marks the boundary between our house and the neighbour's.",
+          "vi": "Bức tường thấp ở sau vườn đánh dấu ranh giới giữa nhà chúng tôi và nhà hàng xóm.",
+          "highlights": [
+            "boundary"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "overlap",
+          "meaningVi": "sự chồng chéo",
+          "note": "When two things share the same area or responsibility, with no clear line between them."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "boundary",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "ranh giới"
+    },
+    {
+      "word": "boundaries",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "các ranh giới"
+    },
+    {
+      "word": "bounded",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có giới hạn, có biên"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the boundary between + A + and + B",
+      "example": "The boundary between auth and billing is clear.",
+      "exampleVi": "Ranh giới giữa auth và billing rõ ràng."
+    },
+    {
+      "pattern": "cross / respect / blur + a boundary",
+      "example": "Avoid crossing the module boundary.",
+      "exampleVi": "Tránh vượt qua ranh giới module."
+    },
+    {
+      "pattern": "service / module / trust + boundary",
+      "example": "We enforce the trust boundary at the gateway.",
+      "exampleVi": "Chúng tôi áp dụng ranh giới tin cậy tại gateway."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The boundary of A with B is unclear.",
+      "correct": "The boundary between A and B is unclear.",
+      "explanationVi": "Boundary đi với between … and …, không dùng with."
+    },
+    {
+      "incorrect": "We should respect the boundary line of each service.",
+      "correct": "We should respect the boundary of each service.",
+      "explanationVi": "Không cần thêm line sau boundary; boundary đã là một đường phân chia."
+    },
+    {
+      "incorrect": "Each module should have a boundary lines.",
+      "correct": "Each module should have a clear boundary.",
+      "explanationVi": "Boundary là danh từ đếm được; dùng với a/clear, số nhiều là boundaries."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "border",
+      "explanationVi": "Border dùng cho biên giới quốc gia hay đường viền; boundary là ranh giới chung hơn, dùng cho kiến trúc, trách nhiệm và đất đai.",
+      "example": "The border between countries is guarded, but the boundary between two services is only a contract."
+    },
+    {
+      "word": "limit",
+      "explanationVi": "Limit là mức tối đa không được vượt (rate limit); boundary là đường chia giữa hai phần.",
+      "example": "A rate limit protects the service, while a boundary tells you which team owns the endpoint."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng trong kiến trúc, quản lý, đời sống và văn viết học thuật. Phù hợp mọi ngữ cảnh từ nói chuyện đến báo cáo.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. Trong cricket, boundary là đường biên sân và cú đánh ghi 4 hay 6 điểm: nghĩa này gần như chỉ dùng ở Anh. IPA: UK /ˈbaʊn.dər.i/ (cũng gặp /ˈbaʊn.dri/), US /ˈbaʊn.dɚ.i/.",
+  "mnemonic": "Bound (giới hạn) + -ary: chỗ giới hạn của một thứ. Như hàng rào giữa hai mảnh vườn, mỗi bên tự chăm phần của mình.",
+  "usageNotes": [
+    "Khi thiết kế microservice, bàn về boundary trước khi bàn về công nghệ.",
+    "Hãy nói rõ ai sở hữu dữ liệu ở mỗi boundary.",
+    "Trong tiếng Anh thường ngày dùng được cho ranh giới cá nhân: set boundaries."
+  ],
+  "relatedWords": [
+    "bounded context",
+    "separation of concerns",
+    "coupling",
+    "cohesion",
+    "interface",
+    "ownership"
+  ],
+  "tags": [
+    "architecture",
+    "microservices",
+    "design"
+  ]
+}

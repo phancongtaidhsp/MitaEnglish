@@ -1,0 +1,251 @@
+{
+  "headword": "take stock of",
+  "lemma": "take stock of",
+  "type": "PHRASE",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Updates and status",
+  "subtopic": "Reviewing where things stand",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌteɪk ˈstɒk əv/",
+    "us": "/ˌteɪk ˈstɑːk əv/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "takes stock of",
+          "pastSimple": "took stock of",
+          "pastParticiple": "taken stock of",
+          "presentParticiple": "taking stock of",
+          "irregular": true
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Take là động từ bất quy tắc (take – took – taken). Mẫu: take stock of + tân ngữ (take stock of the situation). Cũng nói gọn là take stock (không có of) khi không nêu đối tượng: It's time to take stock. Thường dùng sau pause / stop / step back để nhấn mạnh việc dừng lại xem xét."
+      },
+      "meaningVi": "Kiểm điểm, đánh giá lại tình hình: dừng lại để xem kỹ mình đang có gì, đã làm được gì và còn lại gì, trước khi quyết định bước tiếp theo.",
+      "definitionEn": "To stop and think carefully about everything in a situation so that you can decide what to do next.",
+      "senseNoteVi": "Nghĩa gốc là kiểm kê hàng trong kho (stock = hàng tồn). Nghĩa bóng này dùng nhiều ở cuối sprint, cuối quý, cuối năm hoặc sau một biến cố. Trang trọng vừa phải, nghe chuyên nghiệp trong họp và email. Nhấn mạnh việc nhìn lại toàn cảnh, rộng hơn một cuộc kiểm tra đơn lẻ.",
+      "synonyms": [
+        {
+          "word": "assess",
+          "meaningVi": "đánh giá",
+          "partOfSpeech": "VERB",
+          "note": "More general and formal. You can assess a risk or a person; take stock of suggests a broader look at where things stand overall.",
+          "example": "Before the launch, we need to assess the current state of the test coverage."
+        },
+        {
+          "word": "review",
+          "meaningVi": "rà soát",
+          "partOfSpeech": "VERB",
+          "note": "Usually means checking something in detail against a standard or plan. Take stock of is wider and less formal.",
+          "example": "The team reviewed last quarter's results in the retrospective."
+        },
+        {
+          "word": "evaluate",
+          "meaningVi": "đánh giá, thẩm định",
+          "partOfSpeech": "VERB",
+          "note": "Stresses judging quality or value, often with criteria. Take stock of does not need criteria.",
+          "example": "We evaluated three vendors before choosing one."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "take stock of the situation",
+          "meaningVi": "đánh giá tình hình",
+          "example": "After the outage, the incident manager asked everyone to take stock of the situation before touching anything else.",
+          "exampleVi": "Sau sự cố, người điều phối yêu cầu mọi người đánh giá tình hình trước khi đụng vào bất cứ thứ gì khác.",
+          "highlights": [
+            "take stock of the situation"
+          ]
+        },
+        {
+          "phrase": "pause to take stock",
+          "meaningVi": "dừng lại để kiểm điểm",
+          "example": "It is worth pausing to take stock before we plan the next phase.",
+          "exampleVi": "Việc dừng lại kiểm điểm là đáng làm trước khi chúng ta lên kế hoạch cho giai đoạn tiếp theo.",
+          "highlights": [
+            "pausing to take stock"
+          ]
+        },
+        {
+          "phrase": "take stock of what we have",
+          "meaningVi": "xem xét những gì chúng ta đang có",
+          "example": "Let's take stock of what we have, then decide what to cut.",
+          "exampleVi": "Hãy xem xét những gì chúng ta đang có, rồi quyết định cắt gì.",
+          "highlights": [
+            "take stock of what we have"
+          ]
+        },
+        {
+          "phrase": "time to take stock",
+          "meaningVi": "đến lúc kiểm điểm",
+          "example": "The end of the year is a good time to take stock of your goals.",
+          "exampleVi": "Cuối năm là thời điểm tốt để kiểm điểm lại các mục tiêu của bạn.",
+          "highlights": [
+            "time to take stock of"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint retrospective",
+          "en": "Before we plan sprint 15, let's take stock of what actually shipped this sprint and what slipped.",
+          "vi": "Trước khi lên kế hoạch cho sprint 15, hãy kiểm điểm xem thật sự đã giao được gì trong sprint này và gì bị trễ.",
+          "highlights": [
+            "take stock of"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to stakeholders",
+          "en": "We are taking stock of the migration this week and will send a revised timeline on Friday.",
+          "vi": "Tuần này chúng tôi đang đánh giá lại việc di chuyển hệ thống và sẽ gửi lộ trình điều chỉnh vào thứ Sáu.",
+          "highlights": [
+            "taking stock of"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Quarterly planning with a manager",
+          "en": "My manager encouraged me to take stock of my skills and decide whether to go deeper into Rust or into system design.",
+          "vi": "Quản lý khuyến khích tôi đánh giá lại các kỹ năng của mình và quyết định nên đi sâu vào Rust hay thiết kế hệ thống.",
+          "highlights": [
+            "take stock of"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Setting goals",
+          "en": "I think people should take stock of their lives at least once a year, otherwise it's easy to keep doing things just out of habit.",
+          "vi": "Tôi nghĩ mọi người nên nhìn lại cuộc sống của mình ít nhất mỗi năm một lần, nếu không rất dễ cứ làm mọi việc theo thói quen.",
+          "highlights": [
+            "take stock of"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – government responsibility",
+          "en": "Before introducing new regulations, governments need to take stock of the measures already in place and judge which of them have actually reduced emissions.",
+          "vi": "Trước khi ban hành quy định mới, chính phủ cần đánh giá các biện pháp đã có và xem biện pháp nào thực sự giúp giảm khí thải.",
+          "highlights": [
+            "take stock of"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "After moving house",
+          "en": "Once the boxes were all unpacked, we sat down with a coffee and took stock of what we still needed to buy.",
+          "vi": "Sau khi dỡ hết các thùng đồ, chúng tôi ngồi xuống uống cà phê và liệt kê những gì còn cần mua.",
+          "highlights": [
+            "took stock of"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "overlook",
+          "meaningVi": "bỏ sót, không để ý",
+          "note": "To fail to notice something, the opposite of looking carefully at the whole situation."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "take stock",
+      "partOfSpeech": "PHRASE",
+      "meaningVi": "kiểm điểm, đánh giá lại"
+    },
+    {
+      "word": "stocktake",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc kiểm kê (Anh)"
+    },
+    {
+      "word": "stocktaking",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự kiểm kê, sự đánh giá lại"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "take stock of + noun",
+      "example": "The team took stock of the open bugs.",
+      "exampleVi": "Nhóm đã xem xét các lỗi còn mở."
+    },
+    {
+      "pattern": "pause / stop / step back to take stock",
+      "example": "Let's step back to take stock.",
+      "exampleVi": "Hãy lùi lại để kiểm điểm."
+    },
+    {
+      "pattern": "take stock (without of)",
+      "example": "It's time to take stock.",
+      "exampleVi": "Đã đến lúc kiểm điểm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We should take a stock of our progress.",
+      "correct": "We should take stock of our progress.",
+      "explanationVi": "Không có mạo từ a/the trước stock trong cụm này."
+    },
+    {
+      "incorrect": "Let's take stock on the project.",
+      "correct": "Let's take stock of the project.",
+      "explanationVi": "Giới từ đúng là of, không phải on."
+    },
+    {
+      "incorrect": "I took stock of my phone yesterday.",
+      "correct": "I checked my phone yesterday. / I took stock of my savings yesterday.",
+      "explanationVi": "Take stock of không dùng cho việc kiểm tra một vật đơn lẻ; nó dùng để xem xét cả tình hình hay những gì mình có."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "stock up on",
+      "explanationVi": "Stock up on là tích trữ nhiều đồ (mua dự trữ), còn take stock of là đánh giá lại tình hình.",
+      "example": "We stocked up on drinks before the party, then took stock of how much was left."
+    },
+    {
+      "word": "review",
+      "explanationVi": "Review thường là kiểm tra chi tiết một thứ cụ thể (review a pull request). Take stock of là nhìn tổng thể để quyết định bước tiếp theo.",
+      "example": "I'll review your pull request now; after that we can take stock of the whole release."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong công sở, báo chí và văn viết trang trọng vừa phải. Phù hợp họp retrospective, email tổng kết, bài luận IELTS.",
+  "ukUsNote": "Dùng giống nhau ở Anh và Mỹ. Danh từ stocktake / stocktaking phổ biến ở Anh (kiểm kê hàng); người Mỹ hay nói inventory.",
+  "mnemonic": "Stock = hàng tồn kho. Take stock = đi kiểm kho trước khi quyết định nhập thêm gì; nghĩa bóng là dừng lại xem mình còn gì và đang ở đâu.",
+  "usageNotes": [
+    "Dùng take stock of ở các mốc: cuối sprint, cuối quý, sau sự cố, trước khi đặt mục tiêu mới.",
+    "Có thể dùng take stock một mình khi đối tượng đã rõ: After the launch, we took stock.",
+    "Trong IELTS Writing, take stock of the current situation là cách nói trang trọng thay cho check what is happening."
+  ],
+  "relatedWords": [
+    "assess",
+    "review",
+    "reflect on",
+    "retrospective",
+    "step back",
+    "status update"
+  ],
+  "tags": [
+    "workplace",
+    "planning",
+    "review"
+  ]
+}

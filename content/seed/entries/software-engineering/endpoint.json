@@ -1,0 +1,242 @@
+{
+  "headword": "endpoint",
+  "lemma": "endpoint",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "API design",
+  "subtopic": "Where an API receives requests",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈend.pɔɪnt/",
+    "us": "/ˈend.pɔɪnt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "on"
+        ],
+        "notesVi": "Danh từ đếm được (an endpoint, endpoints). Viết liền một từ (endpoint), đôi khi gặp end point hoặc end-point trong văn bản cũ. Hay đi với giới từ for (an endpoint for orders) và on (the endpoint on the gateway)."
+      },
+      "meaningVi": "Endpoint (điểm cuối của API): địa chỉ cụ thể, thường là một URL kèm phương thức HTTP, nơi một dịch vụ nhận yêu cầu từ client và trả phản hồi.",
+      "definitionEn": "A specific address of a service, usually a URL, where a client sends requests to use one function or resource.",
+      "senseNoteVi": "Trong thiết kế API REST, mỗi tài nguyên thường có endpoint riêng (ví dụ /orders/{id}). Người ta hay nói \"call / hit an endpoint\" (gọi endpoint). Đừng nhầm với \"API\": API là cả giao diện; endpoint chỉ là một địa chỉ trong đó. Trong an ninh mạng, endpoint còn là thiết bị đầu cuối (laptop, điện thoại), nhưng nghĩa API là phổ biến hơn trong công việc của lập trình viên.",
+      "synonyms": [
+        {
+          "word": "route",
+          "meaningVi": "đường dẫn xử lý (route)",
+          "partOfSpeech": "NOUN",
+          "note": "Often used inside a web framework to mean the URL pattern and the code that handles it. Endpoint is the public address clients call.",
+          "example": "The framework maps each route to a controller function."
+        },
+        {
+          "word": "URL",
+          "meaningVi": "địa chỉ URL",
+          "partOfSpeech": "NOUN",
+          "note": "A URL is just the web address. An endpoint is the URL together with the method and behaviour behind it.",
+          "example": "The docs list the URL for each resource."
+        },
+        {
+          "word": "API path",
+          "meaningVi": "đường dẫn API",
+          "partOfSpeech": "PHRASE",
+          "note": "Refers only to the path part, such as /v2/users, without the host or method.",
+          "example": "The API path changed when we moved to the new gateway."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a REST endpoint",
+          "meaningVi": "một endpoint REST",
+          "example": "We exposed a REST endpoint so the mobile app can fetch a user's order history.",
+          "exampleVi": "Chúng tôi mở một endpoint REST để ứng dụng di động lấy được lịch sử đơn hàng của người dùng.",
+          "highlights": [
+            "a REST endpoint"
+          ]
+        },
+        {
+          "phrase": "call an endpoint",
+          "meaningVi": "gọi một endpoint",
+          "example": "Our service calls the partner's endpoint every five minutes to sync stock levels.",
+          "exampleVi": "Dịch vụ của chúng tôi gọi endpoint của đối tác mỗi năm phút để đồng bộ tồn kho.",
+          "highlights": [
+            "calls the partner's endpoint"
+          ]
+        },
+        {
+          "phrase": "a health-check endpoint",
+          "meaningVi": "endpoint kiểm tra tình trạng",
+          "example": "Kubernetes uses the health-check endpoint to decide whether to restart the pod.",
+          "exampleVi": "Kubernetes dùng endpoint kiểm tra tình trạng để quyết định có khởi động lại pod hay không.",
+          "highlights": [
+            "health-check endpoint"
+          ]
+        },
+        {
+          "phrase": "hit an endpoint",
+          "meaningVi": "gọi tới một endpoint",
+          "example": "If you hit this endpoint without a token, you will get a 401.",
+          "exampleVi": "Nếu bạn gọi endpoint này mà không có token, bạn sẽ nhận lỗi 401.",
+          "highlights": [
+            "hit this endpoint"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "API design review",
+          "en": "Should the search endpoint accept filters in the query string, or should we move them into the request body?",
+          "vi": "Endpoint tìm kiếm nên nhận bộ lọc ở query string, hay chúng ta nên chuyển chúng vào request body?",
+          "highlights": [
+            "endpoint"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging in Slack",
+          "en": "The new endpoint returns a 500 only when the customer has no address, so I think we're missing a null check.",
+          "vi": "Endpoint mới chỉ trả lỗi 500 khi khách hàng không có địa chỉ, nên tôi nghĩ chúng ta thiếu một bước kiểm tra null.",
+          "highlights": [
+            "endpoint"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding a new teammate",
+          "en": "All public endpoints are documented in the OpenAPI file in the repo, so start there before you ask the team.",
+          "vi": "Mọi endpoint công khai đều được mô tả trong tệp OpenAPI trong repo, nên hãy bắt đầu từ đó trước khi hỏi nhóm.",
+          "highlights": [
+            "endpoints"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "In my job I design and maintain the endpoints that mobile apps use to talk to our servers, a bit like building the doors of a building.",
+          "vi": "Trong công việc, tôi thiết kế và duy trì các endpoint mà ứng dụng di động dùng để giao tiếp với máy chủ của chúng tôi, giống như làm các cánh cửa của một tòa nhà.",
+          "highlights": [
+            "endpoints"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – data security",
+          "en": "Companies that expose public endpoints without proper authentication put the personal data of millions of users at risk.",
+          "vi": "Các công ty mở endpoint công khai mà không xác thực đúng cách đặt dữ liệu cá nhân của hàng triệu người dùng vào nguy cơ.",
+          "highlights": [
+            "endpoints"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Explaining a website",
+          "en": "When you tap the refresh button in a weather app, it sends a request to an endpoint that returns today's forecast.",
+          "vi": "Khi bạn bấm nút làm mới trong ứng dụng thời tiết, nó gửi yêu cầu tới một endpoint trả về dự báo hôm nay.",
+          "highlights": [
+            "an endpoint"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "client",
+          "meaningVi": "client (bên gọi)",
+          "note": "Not a true antonym, but the opposite side of the conversation: the client calls the endpoint, the service answers it."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "endpoint",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điểm cuối API"
+    },
+    {
+      "word": "end point",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cách viết tách rời, ít dùng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "an endpoint for + noun",
+      "example": "We need an endpoint for password reset.",
+      "exampleVi": "Chúng ta cần một endpoint cho việc đặt lại mật khẩu."
+    },
+    {
+      "pattern": "call / hit / expose + an endpoint",
+      "example": "The service exposes an endpoint for metrics.",
+      "exampleVi": "Dịch vụ mở một endpoint cho metrics."
+    },
+    {
+      "pattern": "the + resource + endpoint",
+      "example": "The orders endpoint is rate-limited.",
+      "exampleVi": "Endpoint orders bị giới hạn tần suất."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have 10 API for users.",
+      "correct": "We have 10 endpoints for users.",
+      "explanationVi": "API là cả giao diện; mỗi địa chỉ riêng lẻ là một endpoint."
+    },
+    {
+      "incorrect": "The endpoint is runing on port 80.",
+      "correct": "The service is running on port 80.",
+      "explanationVi": "Endpoint là địa chỉ, không \"chạy\"; dịch vụ phía sau nó mới chạy."
+    },
+    {
+      "incorrect": "I will request the endpoint.",
+      "correct": "I will call / hit the endpoint.",
+      "explanationVi": "Dùng call hoặc hit với endpoint; request là danh từ hoặc động từ cho thao tác gửi yêu cầu, thường không đi trực tiếp với endpoint."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "API",
+      "explanationVi": "API là toàn bộ giao diện lập trình; endpoint là một địa chỉ cụ thể trong API đó.",
+      "example": "The payments API has an endpoint for refunds and another for invoices."
+    },
+    {
+      "word": "route",
+      "explanationVi": "Route thường nói về cấu hình trong framework (code xử lý một đường dẫn); endpoint nói về địa chỉ mà client gọi từ bên ngoài.",
+      "example": "In Express you define a route, and clients see it as an endpoint."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật phổ biến trong tài liệu API, họp thiết kế và Slack giữa kỹ sư; người ngoài ngành có thể không biết, nên giải thích khi nói với khách hàng.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. Ngoài ra endpoint còn nghĩa là điểm cuối nói chung (the endpoint of a journey), ít gặp hơn trong ngữ cảnh kỹ thuật.",
+  "mnemonic": "End (cuối) + point (điểm) = điểm cuối: nơi yêu cầu của client chạm tới dịch vụ.",
+  "usageNotes": [
+    "Khi báo lỗi, nêu rõ endpoint và phương thức: POST /orders returns 500.",
+    "Nói \"expose an endpoint\" khi mở một chức năng ra cho bên khác gọi.",
+    "Trong phỏng vấn, giải thích endpoint đơn giản: the URL where a service accepts requests."
+  ],
+  "relatedWords": [
+    "API",
+    "REST",
+    "route",
+    "request",
+    "response",
+    "idempotent",
+    "authentication"
+  ],
+  "tags": [
+    "api",
+    "rest",
+    "backend"
+  ]
+}

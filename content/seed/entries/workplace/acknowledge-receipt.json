@@ -1,0 +1,201 @@
+{
+  "headword": "acknowledge receipt",
+  "lemma": "acknowledge receipt",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Email and messaging",
+  "subtopic": "Confirming that something arrived",
+  "priority": 4,
+  "pronunciation": { "uk": "/əkˈnɒl.ɪdʒ rɪˈsiːt/", "us": "/əkˈnɑː.lɪdʒ rɪˈsiːt/" },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "acknowledges receipt",
+          "pastSimple": "acknowledged receipt",
+          "pastParticiple": "acknowledged receipt",
+          "presentParticiple": "acknowledging receipt",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": ["of"],
+        "notesVi": "Cấu trúc: acknowledge receipt of + vật được nhận (acknowledge receipt of your email). Receipt ở đây là danh từ không đếm được, nghĩa là \"việc đã nhận được\", phát âm /rɪˈsiːt/ (chữ p không đọc)."
+      },
+      "meaningVi": "Xác nhận đã nhận được thứ gì đó (email, tài liệu, thanh toán, yêu cầu), thường bằng một phản hồi ngắn.",
+      "definitionEn": "To tell someone, usually in writing, that you have got what they sent you.",
+      "senseNoteVi": "Văn phong trang trọng, hay gặp trong email công việc, thư pháp lý và quy trình hành chính. Chỉ xác nhận \"đã nhận\", chưa có nghĩa là đã xử lý hay đồng ý với nội dung.",
+      "synonyms": [
+        {
+          "word": "confirm receipt",
+          "meaningVi": "xác nhận đã nhận",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Almost identical and equally formal; confirm receipt is slightly more common when a sender asks for proof that something arrived.",
+          "example": "Please confirm receipt of the signed contract by Friday."
+        },
+        {
+          "word": "let someone know you got something",
+          "meaningVi": "báo cho ai biết là đã nhận được",
+          "partOfSpeech": "PHRASE",
+          "note": "A casual, spoken way to say the same thing; not suitable for formal letters.",
+          "example": "I'll let you know once I've got the invoice."
+        },
+        {
+          "word": "reply to",
+          "meaningVi": "trả lời",
+          "partOfSpeech": "PHRASE",
+          "note": "A reply usually answers the content; acknowledging receipt only says the message arrived.",
+          "example": "She replied to my question within an hour."
+        },
+        {
+          "word": "sign for",
+          "meaningVi": "ký nhận",
+          "partOfSpeech": "PHRASE",
+          "note": "Used for physical deliveries where you write your name to prove you received them, not for emails.",
+          "example": "Someone has to sign for the new laptops when the courier arrives."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "acknowledge receipt of your email",
+          "meaningVi": "xác nhận đã nhận email của bạn",
+          "example": "I am writing to acknowledge receipt of your email dated 12 March.",
+          "exampleVi": "Tôi viết thư này để xác nhận đã nhận email của bạn đề ngày 12 tháng 3.",
+          "highlights": ["acknowledge receipt of your email"]
+        },
+        {
+          "phrase": "acknowledge receipt of the payment",
+          "meaningVi": "xác nhận đã nhận khoản thanh toán",
+          "example": "The finance team will acknowledge receipt of the payment within two working days.",
+          "exampleVi": "Bộ phận tài chính sẽ xác nhận đã nhận khoản thanh toán trong vòng hai ngày làm việc.",
+          "highlights": ["acknowledge receipt of the payment"]
+        },
+        {
+          "phrase": "promptly acknowledge receipt",
+          "meaningVi": "nhanh chóng xác nhận đã nhận",
+          "example": "Vendors are expected to promptly acknowledge receipt of every purchase order.",
+          "exampleVi": "Các nhà cung cấp được kỳ vọng sẽ nhanh chóng xác nhận đã nhận mọi đơn đặt hàng.",
+          "highlights": ["promptly acknowledge receipt"]
+        },
+        {
+          "phrase": "acknowledge receipt of your application",
+          "meaningVi": "xác nhận đã nhận hồ sơ ứng tuyển của bạn",
+          "example": "We acknowledge receipt of your application and will be in touch shortly.",
+          "exampleVi": "Chúng tôi xác nhận đã nhận hồ sơ ứng tuyển của bạn và sẽ sớm liên hệ lại.",
+          "highlights": ["acknowledge receipt of your application"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a client",
+          "en": "Thank you for sending the requirements document. I'm writing to acknowledge receipt, and we will send you our estimate by Wednesday.",
+          "vi": "Cảm ơn bạn đã gửi tài liệu yêu cầu. Tôi viết thư này để xác nhận đã nhận, và chúng tôi sẽ gửi bản ước tính cho bạn trước thứ Tư.",
+          "highlights": ["acknowledge receipt"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security vulnerability report",
+          "en": "Our security team always acknowledges receipt of a vulnerability report within 24 hours, even before they start investigating.",
+          "vi": "Đội bảo mật của chúng tôi luôn xác nhận đã nhận báo cáo lỗ hổng trong vòng 24 giờ, kể cả trước khi bắt đầu điều tra.",
+          "highlights": ["acknowledges receipt"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to a manager",
+          "en": "Could you acknowledge receipt of the budget file? I want to be sure it didn't get stuck in the spam folder.",
+          "vi": "Anh/chị có thể xác nhận đã nhận file ngân sách không? Tôi muốn chắc là nó không bị kẹt trong thư mục spam.",
+          "highlights": ["acknowledge receipt"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "In my job we deal with a lot of overseas partners, so it's important to acknowledge receipt of their emails quickly, otherwise they start to worry.",
+          "vi": "Trong công việc, chúng tôi làm việc với nhiều đối tác nước ngoài, nên việc xác nhận đã nhận email của họ nhanh chóng rất quan trọng, nếu không họ sẽ bắt đầu lo lắng.",
+          "highlights": ["acknowledge receipt"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government services and bureaucracy",
+          "en": "Public offices should be required to acknowledge receipt of every citizen's complaint, since silence erodes trust in institutions.",
+          "vi": "Các cơ quan công quyền nên bị yêu cầu xác nhận đã nhận khiếu nại của mọi công dân, vì sự im lặng làm xói mòn niềm tin vào thể chế.",
+          "highlights": ["acknowledge receipt"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Online shopping",
+          "en": "The seller didn't acknowledge receipt of my return, so I kept the tracking number just in case.",
+          "vi": "Người bán không xác nhận đã nhận hàng trả lại của tôi, nên tôi giữ lại mã vận đơn phòng khi cần.",
+          "highlights": ["acknowledge receipt"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "ignore",
+          "meaningVi": "phớt lờ, không phản hồi",
+          "note": "To deliberately give no response to a message or request."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "acknowledge", "partOfSpeech": "VERB", "meaningVi": "thừa nhận, xác nhận" },
+    { "word": "acknowledgement", "partOfSpeech": "NOUN", "meaningVi": "sự xác nhận, thư xác nhận" },
+    { "word": "receipt", "partOfSpeech": "NOUN", "meaningVi": "sự nhận; biên lai" },
+    { "word": "receive", "partOfSpeech": "VERB", "meaningVi": "nhận được" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "acknowledge receipt of + something",
+      "example": "Please acknowledge receipt of this notice by replying to this message.",
+      "exampleVi": "Vui lòng xác nhận đã nhận thông báo này bằng cách trả lời tin nhắn này."
+    },
+    {
+      "pattern": "I am writing to acknowledge receipt of ...",
+      "example": "I am writing to acknowledge receipt of your invoice number 4821.",
+      "exampleVi": "Tôi viết thư này để xác nhận đã nhận hóa đơn số 4821 của bạn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I acknowledge your email.",
+      "correct": "I acknowledge receipt of your email.",
+      "explanationVi": "Nếu chỉ muốn nói đã nhận được thì cần \"receipt of\". \"Acknowledge your email\" nghe như bạn công nhận hoặc thừa nhận nội dung email là đúng."
+    },
+    {
+      "incorrect": "Please acknowledge the receipt to my email.",
+      "correct": "Please acknowledge receipt of my email.",
+      "explanationVi": "Trong cụm này không dùng mạo từ \"the\" và giới từ đúng là \"of\", không phải \"to\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "acknowledge (a fact or mistake)",
+      "explanationVi": "Acknowledge một mình có thể nghĩa là thừa nhận sự thật hoặc lỗi lầm. Acknowledge receipt chỉ có nghĩa là báo đã nhận được, không kèm ý thừa nhận hay đồng ý.",
+      "example": "He acknowledged that the deadline was unrealistic."
+    },
+    {
+      "word": "receipt (biên lai)",
+      "explanationVi": "Receipt còn có nghĩa là biên lai mua hàng (a receipt for the laptop). Trong acknowledge receipt nó là danh từ trừu tượng: \"việc đã nhận\".",
+      "example": "Keep the receipt in case you need to return the keyboard."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Formal business and legal English. In everyday team chat people simply write \"Got it, thanks\" or \"Received, thanks\".",
+  "ukUsNote": "Same in both varieties; British English also writes acknowledgement with an e, while American English often writes acknowledgment.",
+  "mnemonic": "Receipt đọc là /rɪˈsiːt/ — nhớ \"p câm\". Hình dung bạn gửi email rồi nhận lại một \"biên lai\" nhỏ: \"đã nhận nhé\" — đó chính là acknowledge receipt.",
+  "usageNotes": [
+    "Acknowledging receipt thường là một email ngắn một hai câu; nó hứa hẹn bước tiếp theo nhưng chưa trả lời nội dung.",
+    "Trong quy trình chính thức (khiếu nại, hồ sơ, báo cáo lỗ hổng), nhiều công ty cam kết thời hạn acknowledge receipt, ví dụ trong 24 giờ hoặc 2 ngày làm việc."
+  ],
+  "relatedWords": ["confirm receipt", "auto-reply", "read receipt", "turnaround time"],
+  "tags": ["email", "formal"]
+}

@@ -1,0 +1,308 @@
+{
+  "headword": "boilerplate",
+  "lemma": "boilerplate",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "subtopic": "Repetitive code and standard text",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈbɔɪ.lə.pleɪt/",
+    "us": "/ˈbɔɪ.lɚ.pleɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "in"
+        ],
+        "notesVi": "Danh từ không đếm được: some boilerplate, a lot of boilerplate, không nói \"a boilerplate\" hay \"boilerplates\" cho nghĩa code. Có thể làm danh từ ghép/tính từ: boilerplate code, a boilerplate project."
+      },
+      "meaningVi": "Boilerplate (code lặp đi lặp lại): đoạn code phải viết lại gần như y nguyên ở nhiều nơi mà không mang thêm logic riêng, như khai báo, cấu hình, hay getter/setter.",
+      "definitionEn": "Standard pieces of code that must be written again and again in almost the same form, but add no real logic of their own.",
+      "senseNoteVi": "Thường mang ý hơi chê: boilerplate làm code dài, khó đọc phần quan trọng. Các framework, template và code generator thường được quảng cáo là \"giảm boilerplate\". Boilerplate ≠ duplicate code: boilerplate là phần khung bắt buộc của ngôn ngữ hay framework, còn duplicate code là logic bị sao chép do thiếu tổng quát hóa.",
+      "synonyms": [
+        {
+          "word": "scaffolding",
+          "meaningVi": "khung dựng sẵn",
+          "partOfSpeech": "NOUN",
+          "note": "Code or files generated to give a project its basic structure. Scaffolding is a helpful starting point, while boilerplate is the repetitive code that remains in the project.",
+          "example": "The CLI generates the scaffolding for a new service in seconds."
+        },
+        {
+          "word": "ceremony",
+          "meaningVi": "thủ tục rườm rà",
+          "partOfSpeech": "NOUN",
+          "note": "Informal tech slang for the extra steps a language or framework forces you to write. It sounds more critical than boilerplate.",
+          "example": "Setting up dependency injection in this framework involves a lot of ceremony."
+        },
+        {
+          "word": "template code",
+          "meaningVi": "code mẫu",
+          "partOfSpeech": "NOUN",
+          "note": "Code copied from a template to start something. It does not carry the negative feeling of repetition that boilerplate has.",
+          "example": "I started the endpoint from our template code and changed the names."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "boilerplate code",
+          "meaningVi": "code boilerplate",
+          "example": "Most of this file is boilerplate code, so skim it and focus on the service class.",
+          "exampleVi": "Phần lớn file này là code boilerplate, nên bạn lướt qua và tập trung vào service class.",
+          "highlights": [
+            "boilerplate code"
+          ]
+        },
+        {
+          "phrase": "reduce boilerplate",
+          "meaningVi": "giảm boilerplate",
+          "example": "Switching to records in Java helped us reduce boilerplate in our data classes.",
+          "exampleVi": "Chuyển sang dùng record trong Java giúp chúng tôi giảm boilerplate trong các data class.",
+          "highlights": [
+            "reduce boilerplate"
+          ]
+        },
+        {
+          "phrase": "a lot of boilerplate",
+          "meaningVi": "rất nhiều boilerplate",
+          "example": "Setting up the test environment takes a lot of boilerplate every time.",
+          "exampleVi": "Thiết lập môi trường test lần nào cũng tốn rất nhiều boilerplate.",
+          "highlights": [
+            "a lot of boilerplate"
+          ]
+        },
+        {
+          "phrase": "generate the boilerplate",
+          "meaningVi": "sinh ra boilerplate",
+          "example": "The tool can generate the boilerplate for each new API client.",
+          "exampleVi": "Công cụ này có thể sinh ra boilerplate cho mỗi API client mới.",
+          "highlights": [
+            "generate the boilerplate"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "The logic here is only five lines; the other forty are boilerplate, so please don't review them line by line.",
+          "vi": "Phần logic ở đây chỉ năm dòng; bốn mươi dòng còn lại là boilerplate, nên đừng review từng dòng nhé.",
+          "highlights": [
+            "boilerplate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Choosing a framework",
+          "en": "I like this library because it removes the boilerplate we used to write for every Kafka consumer.",
+          "vi": "Tôi thích thư viện này vì nó loại bỏ boilerplate mà trước đây chúng ta phải viết cho mỗi Kafka consumer.",
+          "highlights": [
+            "boilerplate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Using an AI coding assistant",
+          "en": "Let the assistant write the boilerplate, but you should write the business rules yourself and check them carefully.",
+          "vi": "Hãy để trợ lý AI viết phần boilerplate, nhưng bạn nên tự viết các quy tắc nghiệp vụ và kiểm tra thật kỹ.",
+          "highlights": [
+            "boilerplate"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in"
+        ],
+        "notesVi": "Danh từ không đếm được: standard boilerplate, boilerplate language/text. Cũng dùng làm tính từ trong văn bản: a boilerplate clause, boilerplate email."
+      },
+      "meaningVi": "Văn bản mẫu: những đoạn chữ chuẩn được dùng lại nguyên văn trong hợp đồng, thư từ, thông cáo báo chí mà không thay đổi theo từng trường hợp.",
+      "definitionEn": "Standard wording that is used again and again in contracts, letters or press releases without being changed for each case.",
+      "senseNoteVi": "Dùng với hợp đồng, điều khoản, thư trả lời tự động. Thường hàm ý người viết không bỏ tâm sức riêng, nên \"a boilerplate reply\" có thể nghe lạnh lùng. Trong hợp đồng, boilerplate clauses (điều khoản chuẩn) vẫn quan trọng và nên được đọc.",
+      "synonyms": [
+        {
+          "word": "standard wording",
+          "meaningVi": "văn bản chuẩn",
+          "partOfSpeech": "NOUN",
+          "note": "Neutral and descriptive. It does not suggest that the text is lazy or impersonal.",
+          "example": "The standard wording of the privacy notice was approved by the legal team."
+        },
+        {
+          "word": "template",
+          "meaningVi": "mẫu có sẵn",
+          "partOfSpeech": "NOUN",
+          "note": "A document with blanks to fill in. Boilerplate is the fixed part of such a document that never changes.",
+          "example": "Use the email template and fill in the customer's name."
+        },
+        {
+          "word": "stock phrase",
+          "meaningVi": "câu nói sáo rỗng",
+          "partOfSpeech": "NOUN",
+          "note": "Describes a short, overused expression, usually in speech. Boilerplate is longer written text.",
+          "example": "\"We value your feedback\" is a stock phrase in most replies."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "boilerplate language",
+          "meaningVi": "ngôn ngữ mẫu",
+          "example": "The contract was mostly boilerplate language, except for the payment terms.",
+          "exampleVi": "Hợp đồng phần lớn là ngôn ngữ mẫu, trừ các điều khoản thanh toán.",
+          "highlights": [
+            "boilerplate language"
+          ]
+        },
+        {
+          "phrase": "a boilerplate clause",
+          "meaningVi": "một điều khoản mẫu",
+          "example": "Don't skip the boilerplate clause about termination, it can matter later.",
+          "exampleVi": "Đừng bỏ qua điều khoản mẫu về chấm dứt hợp đồng, nó có thể quan trọng về sau.",
+          "highlights": [
+            "boilerplate clause"
+          ]
+        },
+        {
+          "phrase": "boilerplate text",
+          "meaningVi": "đoạn văn bản mẫu",
+          "example": "Our press releases end with the same boilerplate text about the company.",
+          "exampleVi": "Các thông cáo báo chí của chúng tôi luôn kết thúc bằng cùng một đoạn văn bản mẫu giới thiệu công ty.",
+          "highlights": [
+            "boilerplate text"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer support",
+          "en": "We got a boilerplate reply from the vendor that did not answer our question about the outage.",
+          "vi": "Chúng tôi nhận được một email trả lời mẫu từ nhà cung cấp mà không trả lời câu hỏi của chúng tôi về sự cố.",
+          "highlights": [
+            "boilerplate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Contract review",
+          "en": "Most of the vendor agreement is boilerplate, so legal only needs to check the data protection section.",
+          "vi": "Phần lớn hợp đồng với nhà cung cấp là văn bản mẫu, nên bộ phận pháp lý chỉ cần kiểm tra phần bảo vệ dữ liệu.",
+          "highlights": [
+            "boilerplate"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Study and applications",
+          "en": "When I applied for a scholarship, I deleted the boilerplate from my cover letter because it sounded like I had copied it from the internet.",
+          "vi": "Khi xin học bổng, tôi đã xóa phần văn bản mẫu trong thư xin việc vì nghe như tôi chép từ internet.",
+          "highlights": [
+            "boilerplate"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Communication – automated messages",
+          "en": "Customers often find boilerplate responses frustrating, because they suggest that the organisation has not listened to the individual problem.",
+          "vi": "Khách hàng thường thấy những phản hồi mẫu rất khó chịu, vì chúng cho thấy tổ chức đã không lắng nghe vấn đề của từng người.",
+          "highlights": [
+            "boilerplate"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "boilerplate",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "code lặp lại; văn bản mẫu"
+    },
+    {
+      "word": "boilerplated",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đầy boilerplate (không trang trọng, hiếm)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a lot of / too much boilerplate",
+      "example": "There is too much boilerplate in this module.",
+      "exampleVi": "Có quá nhiều boilerplate trong module này."
+    },
+    {
+      "pattern": "boilerplate + noun",
+      "example": "We keep the boilerplate setup in a shared template.",
+      "exampleVi": "Chúng tôi giữ phần thiết lập boilerplate trong một template dùng chung."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We removed many boilerplates.",
+      "correct": "We removed a lot of boilerplate.",
+      "explanationVi": "Boilerplate không đếm được, không thêm s và không dùng many."
+    },
+    {
+      "incorrect": "I wrote a boilerplate for the API.",
+      "correct": "I wrote a template / a starter project for the API.",
+      "explanationVi": "Nếu muốn nói \"một bộ khung\" đếm được thì dùng template; boilerplate là khối code lặp lại không đếm được."
+    },
+    {
+      "incorrect": "Boilerplate code is always bad.",
+      "correct": "Boilerplate code is often unavoidable, but too much of it hides the important logic.",
+      "explanationVi": "Boilerplate có thể là yêu cầu bắt buộc của ngôn ngữ; vấn đề là khi nó quá nhiều."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "duplicate code",
+      "explanationVi": "Boilerplate là phần khung lặp lại mà ngôn ngữ hay framework buộc phải có. Duplicate code là cùng một logic bị sao chép sang nhiều chỗ, thường có thể gom lại thành một hàm.",
+      "example": "Getters and setters are boilerplate; two copies of the same tax calculation are duplicate code."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Engineers use it casually in code reviews and chats. In legal and business writing it is a standard term for fixed clauses, with a slightly negative tone when applied to replies or letters.",
+  "ukUsNote": "Same spelling. US speakers usually pronounce the \"r\" in /ˈbɔɪ.lɚ/.",
+  "mnemonic": "Boiler (nồi hơi) + plate (tấm thép): ngày xưa các tấm thép làm nồi hơi được đóng mẫu y hệt nhau hàng loạt, giống đoạn code được chép lại y hệt.",
+  "usageNotes": [
+    "Trong code review, bạn có thể nhắc: \"This is just boilerplate, you can skim it.\"",
+    "Khi chọn công cụ, người ta hay nói \"it cuts down the boilerplate\" như một ưu điểm.",
+    "Trong email công việc, tránh gọi thư của đồng nghiệp là \"boilerplate\" vì nghe hơi chê."
+  ],
+  "relatedWords": [
+    "scaffolding",
+    "template",
+    "duplicate code",
+    "code generation",
+    "DRY",
+    "readability"
+  ],
+  "tags": [
+    "code-quality",
+    "code-review",
+    "productivity"
+  ]
+}

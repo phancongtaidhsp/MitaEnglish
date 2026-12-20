@@ -1,0 +1,243 @@
+{
+  "headword": "lead time",
+  "lemma": "lead time",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Scope and deadlines",
+  "subtopic": "Planning and estimating",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈliːd taɪm/",
+    "us": "/ˈliːd taɪm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "from"
+        ],
+        "notesVi": "Danh từ đếm được: a long/short lead time. Thường dùng với for + thứ cần chuẩn bị hoặc from + mốc bắt đầu (lead time from order to delivery)."
+      },
+      "meaningVi": "Khoảng thời gian chờ từ lúc bắt đầu một việc (đặt hàng, gửi yêu cầu) đến lúc có kết quả hoặc hoàn thành.",
+      "definitionEn": "The period between the moment you ask for something to start and the moment it is ready.",
+      "senseNoteVi": "Dùng trong lập kế hoạch, chuỗi cung ứng, mua sắm và quản lý dự án. Trong Agile/Kanban, lead time tính từ lúc yêu cầu được tạo đến khi giao xong, nên dài hơn thời gian thực sự làm việc.",
+      "synonyms": [
+        {
+          "word": "waiting period",
+          "meaningVi": "thời gian chờ",
+          "partOfSpeech": "NOUN",
+          "note": "Any period of waiting, often set by a rule or a process. Lead time is the standard business term for the wait before delivery.",
+          "example": "There is a two-week waiting period before the new laptop arrives."
+        },
+        {
+          "word": "delivery time",
+          "meaningVi": "thời gian giao hàng",
+          "partOfSpeech": "NOUN",
+          "note": "Only the time to deliver something; lead time can include approval, preparation and production as well.",
+          "example": "The delivery time for the replacement server is about ten days."
+        },
+        {
+          "word": "processing time",
+          "meaningVi": "thời gian xử lý",
+          "partOfSpeech": "NOUN",
+          "note": "The time a request spends being worked on; it does not include the time it waits in a queue.",
+          "example": "Visa processing time is longer than we expected."
+        },
+        {
+          "word": "turnaround",
+          "meaningVi": "thời gian hoàn thành",
+          "partOfSpeech": "NOUN",
+          "note": "Often the time to finish a piece of work once received (a review, a repair). Lead time starts from the request.",
+          "example": "The vendor promises a fast turnaround on support tickets."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a long lead time",
+          "meaningVi": "thời gian chờ dài",
+          "example": "Custom hardware has a long lead time, so we should order it this week.",
+          "exampleVi": "Phần cứng đặt riêng có thời gian chờ dài, nên chúng ta nên đặt trong tuần này.",
+          "highlights": [
+            "a long lead time"
+          ]
+        },
+        {
+          "phrase": "shorten the lead time",
+          "meaningVi": "rút ngắn thời gian chờ",
+          "example": "Automating the approval step helped us shorten the lead time for new accounts.",
+          "exampleVi": "Tự động hóa bước phê duyệt giúp chúng tôi rút ngắn thời gian chờ khi tạo tài khoản mới.",
+          "highlights": [
+            "shorten the lead time"
+          ]
+        },
+        {
+          "phrase": "allow enough lead time",
+          "meaningVi": "chừa đủ thời gian chuẩn bị",
+          "example": "Please allow enough lead time for the security team to review the change.",
+          "exampleVi": "Vui lòng chừa đủ thời gian để đội bảo mật xem xét thay đổi này.",
+          "highlights": [
+            "allow enough lead time"
+          ]
+        },
+        {
+          "phrase": "lead time for changes",
+          "meaningVi": "thời gian từ commit đến production",
+          "example": "Our lead time for changes dropped from five days to one after we improved the pipeline.",
+          "exampleVi": "Thời gian từ commit đến production của chúng tôi giảm từ năm ngày xuống một ngày sau khi cải thiện pipeline.",
+          "highlights": [
+            "lead time for changes"
+          ]
+        },
+        {
+          "phrase": "with short lead time",
+          "meaningVi": "với thời gian báo trước rất ngắn",
+          "example": "The client asked for a demo with very short lead time.",
+          "exampleVi": "Khách hàng yêu cầu một buổi demo với thời gian báo trước rất ngắn.",
+          "highlights": [
+            "short lead time"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "The cloud provider quoted a six-week lead time for the extra GPU capacity, so we need to decide before the next sprint.",
+          "vi": "Nhà cung cấp cloud báo thời gian chờ sáu tuần cho phần GPU bổ sung, nên chúng ta cần quyết định trước sprint tới.",
+          "highlights": [
+            "lead time"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a vendor",
+          "en": "Could you confirm the lead time for the licences, so that I can plan the rollout around it?",
+          "vi": "Anh/chị có thể xác nhận thời gian chờ cấp licence không, để tôi lên kế hoạch triển khai cho phù hợp?",
+          "highlights": [
+            "lead time"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "Most of our lead time is spent waiting for code review, not writing code.",
+          "vi": "Phần lớn thời gian chờ của chúng ta là chờ code review chứ không phải viết code.",
+          "highlights": [
+            "lead time"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe an online purchase",
+          "en": "The shop said the lead time was ten days because the camera was made to order, which felt long but acceptable.",
+          "vi": "Cửa hàng nói thời gian chờ là mười ngày vì máy ảnh được làm theo đơn đặt, nghe thì dài nhưng vẫn chấp nhận được.",
+          "highlights": [
+            "lead time"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Globalisation and trade",
+          "en": "Companies that depend on overseas suppliers must accept a longer lead time and plan their stock accordingly.",
+          "vi": "Các công ty phụ thuộc vào nhà cung cấp nước ngoài phải chấp nhận thời gian chờ dài hơn và lên kế hoạch tồn kho phù hợp.",
+          "highlights": [
+            "lead time"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shopping",
+          "en": "The tailor needs a lead time of two weeks, so I ordered my suit well before the wedding.",
+          "vi": "Thợ may cần hai tuần để hoàn thành, nên tôi đặt bộ vest từ rất sớm trước đám cưới.",
+          "highlights": [
+            "lead time"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "immediate availability",
+          "meaningVi": "có sẵn ngay",
+          "note": "Something is ready at once, with no waiting."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "lead time",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thời gian chờ"
+    },
+    {
+      "word": "lead",
+      "partOfSpeech": "VERB",
+      "meaningVi": "dẫn đầu, dẫn tới"
+    },
+    {
+      "word": "lead-time",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "(thuộc) thời gian chờ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a lead time of + period",
+      "example": "We work with a lead time of three days for urgent requests.",
+      "exampleVi": "Chúng tôi làm việc với thời gian chờ ba ngày cho các yêu cầu khẩn."
+    },
+    {
+      "pattern": "lead time for/on + thing",
+      "example": "What is the lead time on the new monitors?",
+      "exampleVi": "Màn hình mới mất bao lâu thì có hàng?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The lead time is very fast.",
+      "correct": "The lead time is very short.",
+      "explanationVi": "Lead time là khoảng thời gian nên dùng short/long, không dùng fast/slow."
+    },
+    {
+      "incorrect": "We need a lead time.",
+      "correct": "We need enough lead time.",
+      "explanationVi": "Khi nói cần thời gian chuẩn bị, thường dùng lead time không đếm được: enough/more lead time."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "turnaround time",
+      "explanationVi": "Lead time tính từ lúc đặt yêu cầu đến khi nhận kết quả, bao gồm cả thời gian chờ. Turnaround time thường chỉ thời gian xử lý xong một việc sau khi đã nhận.",
+      "example": "The lead time for the part is a month, but the turnaround time for the repair itself is two days."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Business and project-management term; also normal in spoken English at work. Not used much in casual talk.",
+  "ukUsNote": "No difference in spelling or meaning between British and American English.",
+  "mnemonic": "Lead = dẫn đầu: thời gian \"dẫn trước\" mà bạn phải báo trước khi cần một thứ gì đó.",
+  "usageNotes": [
+    "Hay đi cùng long/short, enough, extra, and tight. Lead time càng ngắn thì càng thiếu thời gian chuẩn bị.",
+    "Trong DevOps, \"lead time for changes\" là một chỉ số DORA: từ lúc commit đến lúc chạy trên production."
+  ],
+  "relatedWords": [
+    "turnaround time",
+    "deadline",
+    "buffer",
+    "backlog"
+  ],
+  "tags": [
+    "planning",
+    "delivery"
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "headword": "rubber-stamp",
+  "lemma": "rubber-stamp",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "subtopic": "Approving without checking",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌrʌb.ə ˈstæmp/",
+    "us": "/ˌrʌb.ɚ ˈstæmp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "rubber-stamps",
+          "pastSimple": "rubber-stamped",
+          "pastParticiple": "rubber-stamped",
+          "presentParticiple": "rubber-stamping",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Ngoại động từ: rubber-stamp + something (a pull request, a decision). Thường có dấu gạch nối. Cũng dùng như danh từ (a rubber stamp) và tính từ (a rubber-stamp approval). Hàm ý chê bai."
+      },
+      "meaningVi": "Duyệt cho qua cho có lệ, không xem xét kỹ (ví dụ approve pull request mà không đọc code).",
+      "definitionEn": "To approve something quickly and automatically, without checking it carefully, so that your approval means little.",
+      "senseNoteVi": "Trong code review, rubber-stamp một PR nghĩa là bấm Approve mà không đọc thật sự. Đây là lời phê bình văn hóa review kém, nên dùng cẩn thận khi nói về đồng nghiệp. Ngoài ngành phần mềm, nó cũng dùng cho hội đồng, cơ quan chỉ gật đầu cho các quyết định đã có sẵn.",
+      "synonyms": [
+        {
+          "word": "wave through",
+          "meaningVi": "cho qua",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and slightly softer. It describes letting something pass easily; rubber-stamp stresses that no real checking happened.",
+          "example": "The reviewer waved through the change because the release was late."
+        },
+        {
+          "word": "approve without scrutiny",
+          "meaningVi": "duyệt mà không kiểm tra kỹ",
+          "partOfSpeech": "PHRASE",
+          "note": "A neutral description with no criticism built in; rubber-stamp carries a clear negative tone.",
+          "example": "Please do not approve without scrutiny when the change touches billing."
+        },
+        {
+          "word": "nod through",
+          "meaningVi": "gật đầu cho qua",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Mostly British and informal. It suggests approval given casually, often in a meeting.",
+          "example": "The committee nodded through the budget in five minutes."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "rubber-stamp a pull request",
+          "meaningVi": "duyệt PR cho có lệ",
+          "example": "Nobody should rubber-stamp a pull request that changes the authentication flow.",
+          "exampleVi": "Không ai nên duyệt cho có lệ một pull request thay đổi luồng xác thực.",
+          "highlights": [
+            "rubber-stamp a pull request"
+          ]
+        },
+        {
+          "phrase": "rubber-stamp a decision",
+          "meaningVi": "gật đầu cho một quyết định",
+          "example": "The steering group just rubber-stamped a plan that the director had already chosen.",
+          "exampleVi": "Ban chỉ đạo chỉ gật đầu cho một kế hoạch mà giám đốc đã chọn từ trước.",
+          "highlights": [
+            "rubber-stamped a plan"
+          ]
+        },
+        {
+          "phrase": "a rubber-stamp approval",
+          "meaningVi": "sự phê duyệt hình thức",
+          "example": "A rubber-stamp approval from a tired reviewer is worse than no review at all.",
+          "exampleVi": "Một sự phê duyệt hình thức từ người review mệt mỏi còn tệ hơn không review.",
+          "highlights": [
+            "rubber-stamp approval"
+          ]
+        },
+        {
+          "phrase": "be accused of rubber-stamping",
+          "meaningVi": "bị cho là duyệt qua loa",
+          "example": "The team was accused of rubber-stamping changes just to hit the sprint goal.",
+          "exampleVi": "Nhóm bị cho là duyệt qua loa các thay đổi chỉ để đạt mục tiêu sprint.",
+          "highlights": [
+            "rubber-stamping"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review retrospective",
+          "en": "I realised I had rubber-stamped three pull requests this week without running any of the tests.",
+          "vi": "Tôi nhận ra tuần này mình đã duyệt cho có lệ ba pull request mà không chạy test nào.",
+          "highlights": [
+            "rubber-stamped"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team agreement",
+          "en": "Let's agree that no one rubber-stamps a large change; if it is too big to read, ask the author to split it.",
+          "vi": "Hãy thống nhất rằng không ai duyệt cho có lệ một thay đổi lớn; nếu quá lớn để đọc thì yêu cầu tác giả tách nhỏ.",
+          "highlights": [
+            "rubber-stamps"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "Our security sign-off should not become a rubber-stamp exercise just because the deadline is close.",
+          "vi": "Việc ký duyệt bảo mật của chúng ta không nên thành thủ tục hình thức chỉ vì hạn chót đã gần.",
+          "highlights": [
+            "rubber-stamp"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Responsibility at work",
+          "en": "Some managers just rubber-stamp whatever their staff suggest, and I think that is a kind of laziness rather than trust.",
+          "vi": "Một số quản lý chỉ gật đầu cho mọi thứ nhân viên đề xuất, và tôi nghĩ đó là sự lười biếng chứ không phải sự tin tưởng.",
+          "highlights": [
+            "rubber-stamp"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government and public decisions",
+          "en": "If parliaments merely rubber-stamp proposals drafted by the government, democratic oversight becomes meaningless.",
+          "vi": "Nếu quốc hội chỉ hợp thức hóa các đề xuất do chính phủ soạn thảo thì sự giám sát dân chủ trở nên vô nghĩa.",
+          "highlights": [
+            "rubber-stamp"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family budget",
+          "en": "My brother always rubber-stamps my holiday plans because he never reads the details.",
+          "vi": "Anh tôi luôn gật đầu cho kế hoạch đi nghỉ của tôi vì anh ấy không bao giờ đọc chi tiết.",
+          "highlights": [
+            "rubber-stamps"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "scrutinise",
+          "meaningVi": "xem xét kỹ",
+          "note": "Careful review that finds problems, the opposite of rubber-stamping."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "rubber-stamp",
+      "partOfSpeech": "VERB",
+      "meaningVi": "duyệt cho có lệ"
+    },
+    {
+      "word": "rubber stamp",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "con dấu cao su; sự phê duyệt hình thức"
+    },
+    {
+      "word": "rubber-stamping",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc duyệt qua loa"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "rubber-stamp + something",
+      "example": "They rubber-stamped the proposal.",
+      "exampleVi": "Họ gật đầu cho đề xuất."
+    },
+    {
+      "pattern": "be accused of rubber-stamping",
+      "example": "The board was accused of rubber-stamping the merger.",
+      "exampleVi": "Hội đồng bị cho là chỉ hợp thức hóa vụ sáp nhập."
+    },
+    {
+      "pattern": "a rubber-stamp + noun",
+      "example": "It was a rubber-stamp review.",
+      "exampleVi": "Đó là một lần review hình thức."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "He rubber-stamp my pull request.",
+      "correct": "He rubber-stamped my pull request.",
+      "explanationVi": "Rubber-stamp là động từ thường, cần chia thì (rubber-stamped)."
+    },
+    {
+      "incorrect": "The reviewer rubber-stamped on my code.",
+      "correct": "The reviewer rubber-stamped my code.",
+      "explanationVi": "Đây là ngoại động từ, không cần giới từ on."
+    },
+    {
+      "incorrect": "Please rubber-stamp my PR carefully.",
+      "correct": "Please review my PR carefully.",
+      "explanationVi": "Rubber-stamp luôn mang nghĩa xấu (duyệt không kỹ), nên không dùng khi muốn nhờ xem kỹ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "approve",
+      "explanationVi": "Approve là trung tính: chấp thuận sau khi xem xét. Rubber-stamp là approve nhưng không xem xét gì.",
+      "example": "I will approve the PR once the tests pass; I won't just rubber-stamp it."
+    },
+    {
+      "word": "sign off",
+      "explanationVi": "Sign off là xác nhận chính thức, có thể kỹ hoặc không; rubber-stamp luôn hàm ý qua loa.",
+      "example": "QA signed off after two days of testing."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Mang sắc thái phê bình. Dùng trong code review, quản trị và chính trị. Khi góp ý đồng nghiệp, nên nói về hành vi chung thay vì chỉ trích cá nhân.",
+  "ukUsNote": "Same in British and American English. Spelling with a hyphen is the most common; \"rubber stamp\" (two words) is the noun.",
+  "mnemonic": "Rubber stamp = con dấu cao su: đóng cái là xong, không cần đọc. Rubber-stamp một PR = đóng dấu Approve mà không đọc.",
+  "usageNotes": [
+    "Một PR lớn thường bị rubber-stamp vì reviewer ngại đọc; hãy giữ PR nhỏ.",
+    "Có thể dùng như phản hồi lịch sự: \"I don't want this to be a rubber-stamp review.\"",
+    "Thường đi với accuse of, risk, become: \"The review risks becoming a rubber stamp.\""
+  ],
+  "relatedWords": [
+    "approve",
+    "sign off",
+    "review fatigue",
+    "LGTM",
+    "scrutiny"
+  ],
+  "tags": [
+    "code-review",
+    "collaboration",
+    "quality"
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "headword": "versioning",
+  "lemma": "versioning",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "API design",
+  "subtopic": "Managing changes with version numbers",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈvɜː.ʃən.ɪŋ/",
+    "us": "/ˈvɝː.ʒən.ɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Danh từ không đếm được (versioning). Động từ gốc: version (to version an API – đánh phiên bản cho API); tính từ: versioned (a versioned API). Hay đứng trước danh từ khác: versioning strategy, versioning scheme."
+      },
+      "meaningVi": "Đánh phiên bản: cách đặt tên hoặc số cho từng bản của một API, phần mềm hay tài liệu để người dùng biết bản nào đang dùng và có thể chuyển bản khi muốn.",
+      "definitionEn": "The practice of giving each release of a product, API or document its own number or label, so that changes can be tracked and old releases still work.",
+      "senseNoteVi": "Trong thiết kế API, versioning giúp bạn thay đổi mà không phá vỡ client cũ. Các kiểu phổ biến: URL versioning (/v2/users), header versioning (Accept header) và semantic versioning (MAJOR.MINOR.PATCH). Đừng nhầm với version control (Git), là việc lưu lịch sử thay đổi của mã nguồn.",
+      "synonyms": [
+        {
+          "word": "version numbering",
+          "meaningVi": "đánh số phiên bản",
+          "partOfSpeech": "PHRASE",
+          "note": "Only the labels themselves (1.2.3), not the policy around keeping old versions working.",
+          "example": "Our version numbering follows the MAJOR.MINOR.PATCH pattern."
+        },
+        {
+          "word": "version control",
+          "meaningVi": "quản lý phiên bản mã nguồn",
+          "partOfSpeech": "PHRASE",
+          "note": "A related but different idea: tracking changes to files, mostly with Git. Not interchangeable with versioning an API.",
+          "example": "Version control lets us see who changed the file and when."
+        }
+      ],
+      "synonymException": "There is no single everyday synonym. Version numbering and version control are close but cover only part of the idea, so they are not fully interchangeable.",
+      "collocations": [
+        {
+          "phrase": "API versioning",
+          "meaningVi": "đánh phiên bản API",
+          "example": "API versioning lets us fix design mistakes without breaking existing mobile apps.",
+          "exampleVi": "Đánh phiên bản API cho phép chúng tôi sửa lỗi thiết kế mà không làm hỏng các ứng dụng di động hiện có.",
+          "highlights": [
+            "API versioning"
+          ]
+        },
+        {
+          "phrase": "semantic versioning",
+          "meaningVi": "đánh phiên bản ngữ nghĩa (semver)",
+          "example": "With semantic versioning, a change in the major number warns users that the update may break their code.",
+          "exampleVi": "Với đánh phiên bản ngữ nghĩa, thay đổi ở số major cảnh báo người dùng rằng bản cập nhật có thể làm hỏng mã của họ.",
+          "highlights": [
+            "semantic versioning"
+          ]
+        },
+        {
+          "phrase": "a versioning strategy",
+          "meaningVi": "chiến lược đánh phiên bản",
+          "example": "We still need a versioning strategy before we open the API to partners.",
+          "exampleVi": "Chúng ta vẫn cần một chiến lược đánh phiên bản trước khi mở API cho đối tác.",
+          "highlights": [
+            "versioning strategy"
+          ]
+        },
+        {
+          "phrase": "URL versioning",
+          "meaningVi": "đánh phiên bản qua URL",
+          "example": "URL versioning is easy to understand, but it makes every path longer.",
+          "exampleVi": "Đánh phiên bản qua URL dễ hiểu, nhưng làm mọi đường dẫn dài hơn.",
+          "highlights": [
+            "URL versioning"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "API design review",
+          "en": "Let's agree on versioning now: do we put /v1 in the path or negotiate the version with a header?",
+          "vi": "Hãy thống nhất cách đánh phiên bản ngay bây giờ: chúng ta đặt /v1 vào đường dẫn hay thương lượng phiên bản qua header?",
+          "highlights": [
+            "versioning"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "Because of our versioning rules, adding an optional field is a minor change, but removing one needs a new major version.",
+          "vi": "Theo quy tắc đánh phiên bản của chúng ta, thêm một trường tùy chọn là thay đổi minor, nhưng xóa một trường cần phiên bản major mới.",
+          "highlights": [
+            "versioning"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Partner call",
+          "en": "Good versioning means partners can upgrade on their own schedule instead of being forced to change everything this month.",
+          "vi": "Đánh phiên bản tốt nghĩa là đối tác có thể nâng cấp theo lịch của họ thay vì bị buộc đổi mọi thứ trong tháng này.",
+          "highlights": [
+            "versioning"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe something you use daily",
+          "en": "I use a note-taking app that has versioning, so if I delete something by mistake, I can go back to an earlier copy.",
+          "vi": "Tôi dùng một ứng dụng ghi chú có đánh phiên bản, nên nếu lỡ xóa gì đó, tôi có thể quay lại bản cũ.",
+          "highlights": [
+            "versioning"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – software reliability",
+          "en": "Clear versioning of public software interfaces helps businesses to update their systems gradually, which reduces the risk of unexpected failures.",
+          "vi": "Việc đánh phiên bản rõ ràng cho các giao diện phần mềm công khai giúp doanh nghiệp cập nhật hệ thống từng bước, giảm rủi ro hỏng hóc bất ngờ.",
+          "highlights": [
+            "versioning"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Working on a shared document",
+          "en": "Our school report has versioning built in, so we can open last week's draft whenever we want.",
+          "vi": "Báo cáo ở trường của chúng tôi có sẵn tính năng đánh phiên bản, nên có thể mở bản nháp tuần trước bất cứ lúc nào.",
+          "highlights": [
+            "versioning"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "unversioned",
+          "meaningVi": "không có phiên bản",
+          "note": "Describes an API or file with no version label, so any change affects all users at once."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "versioning",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc đánh phiên bản"
+    },
+    {
+      "word": "version",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phiên bản"
+    },
+    {
+      "word": "version",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đánh phiên bản"
+    },
+    {
+      "word": "versioned",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có đánh phiên bản"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "versioning + of + API",
+      "example": "The versioning of the API is explained here.",
+      "exampleVi": "Cách đánh phiên bản của API được giải thích ở đây."
+    },
+    {
+      "pattern": "API versioning + strategy / scheme",
+      "example": "We chose a header-based versioning scheme.",
+      "exampleVi": "Chúng tôi chọn cách đánh phiên bản dựa trên header."
+    },
+    {
+      "pattern": "version + an API",
+      "example": "We version every public API.",
+      "exampleVi": "Chúng tôi đánh phiên bản cho mọi API công khai."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We use a versioning to manage the API.",
+      "correct": "We use versioning to manage the API.",
+      "explanationVi": "Versioning là danh từ không đếm được, không dùng a."
+    },
+    {
+      "incorrect": "Git is a versioning tool for APIs.",
+      "correct": "Git is a version control tool; versioning an API is a separate practice.",
+      "explanationVi": "Version control lưu lịch sử mã nguồn; versioning API là gán phiên bản cho giao diện công khai."
+    },
+    {
+      "incorrect": "We need to version the v2.",
+      "correct": "We need to release version 2. / We need to version the API.",
+      "explanationVi": "Version làm động từ cần tân ngữ là API/tài liệu, không phải số phiên bản."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "version control",
+      "explanationVi": "Version control (Git) theo dõi lịch sử thay đổi của tệp. Versioning là cách gán số phiên bản cho sản phẩm hoặc API cho người dùng.",
+      "example": "Git handles our version control, while semantic versioning tells users what changed in each release."
+    },
+    {
+      "word": "deprecation",
+      "explanationVi": "Deprecation là việc đánh dấu một thứ sẽ không còn được hỗ trợ; versioning là hệ thống nhãn giúp quản lý các bản cùng tồn tại.",
+      "example": "Versioning let us keep v1 running while we marked a field as deprecated in v2."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật phổ biến trong phát triển phần mềm và quản lý API. Dùng được trong tài liệu, họp thiết kế và phỏng vấn.",
+  "ukUsNote": "Cách viết giống nhau ở Anh và Mỹ. IPA khác nhau ở nguyên âm: UK /ˈvɜː.ʃən.ɪŋ/, US /ˈvɝː.ʒən.ɪŋ/.",
+  "mnemonic": "Version (phiên bản) + -ing: hành động gắn nhãn phiên bản, như đánh số các tập của một bộ sách để biết tập nào là mới nhất.",
+  "usageNotes": [
+    "Quyết định versioning trước khi mở API ra cho bên ngoài.",
+    "Ba kiểu hay gặp: URL, header, và semantic versioning.",
+    "Chỉ tăng major khi có breaking change."
+  ],
+  "relatedWords": [
+    "breaking change",
+    "deprecate",
+    "sunset",
+    "semantic versioning",
+    "backward compatibility",
+    "release"
+  ],
+  "tags": [
+    "api",
+    "release",
+    "compatibility"
+  ]
+}

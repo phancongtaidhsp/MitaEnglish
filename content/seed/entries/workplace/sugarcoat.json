@@ -1,0 +1,200 @@
+{
+  "headword": "sugarcoat",
+  "lemma": "sugarcoat",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Giving feedback",
+  "subtopic": "Honest versus gentle",
+  "priority": 4,
+  "pronunciation": { "uk": "/ˈʃʊɡ.ə.kəʊt/", "us": "/ˈʃʊɡ.ɚ.koʊt/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "sugarcoats",
+          "pastSimple": "sugarcoated",
+          "pastParticiple": "sugarcoated",
+          "presentParticiple": "sugarcoating",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Ngoại động từ: sugarcoat + điều khó nghe (sugarcoat the truth/the news). Cũng viết sugar-coat. Thường dùng ở dạng phủ định: \"I won't sugarcoat it\"."
+      },
+      "meaningVi": "Nói giảm nói tránh, làm cho sự thật khó chịu nghe có vẻ dễ chịu hơn thực tế.",
+      "definitionEn": "To make something unpleasant seem better or less serious than it really is when you talk about it.",
+      "senseNoteVi": "Nghĩa đen là bọc đường lên viên thuốc đắng. Thường mang sắc thái hơi tiêu cực vì che giấu mức độ thật của vấn đề, và hay xuất hiện trong câu \"let me not sugarcoat it\" trước khi nói một tin xấu.",
+      "synonyms": [
+        {
+          "word": "soften",
+          "meaningVi": "làm nhẹ đi",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and often positive: you soften a message to be polite while still being honest. Sugarcoating hides how bad things are.",
+          "example": "She softened the criticism by starting with what worked well."
+        },
+        {
+          "word": "gloss over",
+          "meaningVi": "nói lướt qua, che đậy",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "To avoid dealing with a problem by treating it as unimportant; sugarcoat is about making the message sound nicer.",
+          "example": "The report glosses over the security risks in the new design."
+        },
+        {
+          "word": "downplay",
+          "meaningVi": "xem nhẹ, hạ thấp mức độ",
+          "partOfSpeech": "VERB",
+          "note": "To make something seem less important or serious than it is, often on purpose.",
+          "example": "The vendor downplayed the delays in the delivery schedule."
+        },
+        {
+          "word": "whitewash",
+          "meaningVi": "che đậy, tô hồng",
+          "partOfSpeech": "VERB",
+          "note": "Stronger and more negative: hiding faults or wrongdoing so that something looks acceptable.",
+          "example": "The company was accused of whitewashing the results of the investigation."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "sugarcoat the truth",
+          "meaningVi": "tô hồng sự thật",
+          "example": "I won't sugarcoat the truth: we are three weeks behind schedule.",
+          "exampleVi": "Tôi sẽ không nói giảm sự thật: chúng ta đang chậm tiến độ ba tuần.",
+          "highlights": ["sugarcoat the truth"]
+        },
+        {
+          "phrase": "sugarcoat the situation",
+          "meaningVi": "tô hồng tình hình",
+          "example": "There is no point in sugarcoating the situation when the whole team can see the numbers.",
+          "exampleVi": "Chẳng ích gì khi tô hồng tình hình trong lúc cả đội đều thấy các con số.",
+          "highlights": ["sugarcoating the situation"]
+        },
+        {
+          "phrase": "not sugarcoat it",
+          "meaningVi": "không nói tránh, nói thẳng",
+          "example": "Let me not sugarcoat it: the demo did not go well.",
+          "exampleVi": "Tôi xin nói thẳng: buổi demo không suôn sẻ.",
+          "highlights": ["not sugarcoat it"]
+        },
+        {
+          "phrase": "sugarcoat the news",
+          "meaningVi": "nói giảm tin xấu",
+          "example": "He tried to sugarcoat the news about the layoffs, but nobody was fooled.",
+          "exampleVi": "Anh ấy cố nói giảm tin về việc cắt giảm nhân sự, nhưng không ai bị đánh lừa.",
+          "highlights": ["sugarcoat the news"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Giving a status update to stakeholders",
+          "en": "I don't want to sugarcoat this: the migration will not be finished before the launch, and we need to talk about the options.",
+          "vi": "Tôi không muốn nói giảm điều này: việc di chuyển sẽ không xong trước ngày ra mắt, và chúng ta cần bàn các phương án.",
+          "highlights": ["sugarcoat"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "My reviewer never sugarcoats his comments, but I've learned a lot because he always explains why the code is risky.",
+          "vi": "Người review của tôi không bao giờ nói giảm nhận xét, nhưng tôi học được nhiều vì anh ấy luôn giải thích vì sao đoạn code có rủi ro.",
+          "highlights": ["sugarcoats"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "One-to-one with a junior engineer",
+          "en": "If I sugarcoated your performance now, you would be surprised by the review in six months, and that wouldn't be fair to you.",
+          "vi": "Nếu bây giờ tôi nói giảm về hiệu suất của em, em sẽ bất ngờ với kết quả đánh giá sáu tháng sau, và như vậy không công bằng với em.",
+          "highlights": ["sugarcoated"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Honesty",
+          "en": "I think good friends don't sugarcoat things; they tell you the truth, but they do it kindly.",
+          "vi": "Tôi nghĩ những người bạn tốt không nói tránh sự thật; họ nói thật, nhưng nói một cách tử tế.",
+          "highlights": ["sugarcoat"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Media and public information",
+          "en": "Governments that sugarcoat economic data may gain short-term support, but they ultimately damage public trust.",
+          "vi": "Các chính phủ tô hồng số liệu kinh tế có thể được ủng hộ ngắn hạn, nhưng cuối cùng làm tổn hại niềm tin của công chúng.",
+          "highlights": ["sugarcoat"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Talking to a friend about a restaurant",
+          "en": "To be honest, I'm not going to sugarcoat it; the food was cold and the service was slow.",
+          "vi": "Thật lòng thì tôi sẽ không nói giảm đâu; đồ ăn nguội và phục vụ chậm.",
+          "highlights": ["sugarcoat"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "be blunt",
+          "meaningVi": "nói thẳng, nói trắng ra",
+          "note": "To say exactly what you think without trying to be gentle."
+        },
+        {
+          "word": "tell it like it is",
+          "meaningVi": "nói đúng sự thật",
+          "note": "An informal idiom for describing things honestly, even when they are unpleasant."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "sugarcoat", "partOfSpeech": "VERB", "meaningVi": "nói giảm, tô hồng" },
+    { "word": "sugarcoated", "partOfSpeech": "ADJECTIVE", "meaningVi": "được tô hồng, bọc đường" },
+    { "word": "sugar", "partOfSpeech": "NOUN", "meaningVi": "đường" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "not sugarcoat + the truth / the news / it",
+      "example": "I won't sugarcoat it: the system is not ready for real traffic.",
+      "exampleVi": "Tôi sẽ không nói giảm đâu: hệ thống chưa sẵn sàng cho lưu lượng thật."
+    },
+    {
+      "pattern": "no point in / no need to + sugarcoating + noun",
+      "example": "There's no need to sugarcoat the results; the team can handle the truth.",
+      "exampleVi": "Không cần tô hồng kết quả; cả đội đủ sức đón nhận sự thật."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "He sugarcoated about the problem.",
+      "correct": "He sugarcoated the problem.",
+      "explanationVi": "Sugarcoat là ngoại động từ nên đi thẳng với tân ngữ, không dùng \"about\"."
+    },
+    {
+      "incorrect": "Please sugarcoat me when you give feedback.",
+      "correct": "Please be tactful when you give me feedback.",
+      "explanationVi": "Sugarcoat có sắc thái che giấu thực tế nên không dùng để yêu cầu người khác góp ý nhẹ nhàng. Nếu muốn nói \"nói khéo\", dùng tactful hoặc diplomatic."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "tactful",
+      "explanationVi": "Tactful = khéo léo, nói sao cho không làm ai tổn thương mà vẫn trung thực. Sugarcoat = làm sự thật nghe nhẹ hơn thực tế, nên có nguy cơ gây hiểu sai.",
+      "example": "She gave tactful feedback that was honest and still easy to hear."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Informal to neutral; very common in spoken English and in workplace talk, usually in the negative (\"I won't sugarcoat it\").",
+  "ukUsNote": "Both sugarcoat and sugar-coat are accepted; American English tends to prefer sugarcoat, British English often keeps the hyphen.",
+  "mnemonic": "Sugar (đường) + coat (lớp áo): bọc một lớp đường bên ngoài viên thuốc đắng. Viên thuốc vẫn đắng như cũ, chỉ có vẻ ngoài ngọt hơn.",
+  "usageNotes": [
+    "Người nói thường dùng \"I won't sugarcoat it\" như một lời báo trước rằng tin sắp nói khá xấu nhưng họ sẽ nói thẳng.",
+    "Phần lớn người nghe xem việc sugarcoat là thiếu trung thực khi hậu quả nghiêm trọng, nhưng ở mức độ nhỏ nó có thể là sự tế nhị."
+  ],
+  "relatedWords": ["tactful", "diplomatic", "candid", "straight talk"],
+  "tags": ["feedback", "honesty", "idiomatic"]
+}

@@ -1,0 +1,238 @@
+{
+  "headword": "self-explanatory",
+  "lemma": "self-explanatory",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "subtopic": "Clear code and clear naming",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌself ɪkˈsplæn.ə.tri/",
+    "us": "/ˌself ɪkˈsplæn.ə.tɔːr.i/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Tính từ không so sánh theo cách thông thường (rất hiếm khi nói more self-explanatory). Dùng sau be (The name is self-explanatory) hoặc trước danh từ (self-explanatory variable names). Thường viết có gạch nối. Phát âm: nhấn âm 2 của explanatory (/ɪkˈsplæn/)."
+      },
+      "meaningVi": "Tự giải thích được, quá rõ ràng: đủ dễ hiểu nên không cần ai giải thích hay viết thêm tài liệu.",
+      "definitionEn": "Clear and easy to understand by itself, so that no extra explanation is needed.",
+      "senseNoteVi": "Trong lập trình, thường dùng để nói về tên biến, tên hàm, giao diện: \"The method name is self-explanatory\" nghĩa là chỉ cần đọc tên là hiểu. Trong code review, người ta hay dùng cả hai chiều: khen (the API is self-explanatory) hoặc phản biện (a comment here isn't needed, the code is self-explanatory). Lưu ý: điều rõ ràng với bạn có thể không rõ với người mới; nếu người mới hỏi, có lẽ nó chưa self-explanatory.",
+      "synonyms": [
+        {
+          "word": "obvious",
+          "meaningVi": "hiển nhiên",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stresses that something is easy to notice or see. Self-explanatory says it does not need an explanation.",
+          "example": "The purpose of the button is obvious from its label."
+        },
+        {
+          "word": "self-evident",
+          "meaningVi": "tự nó đã rõ",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "More formal and philosophical: a fact so clear it needs no proof. Not usually used for code or interfaces.",
+          "example": "It is self-evident that tests reduce the risk of regressions."
+        },
+        {
+          "word": "self-documenting",
+          "meaningVi": "tự làm tài liệu",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Specific to code or systems that explain themselves through good names and structure. Narrower than self-explanatory.",
+          "example": "Descriptive function names make the code almost self-documenting."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "largely self-explanatory",
+          "meaningVi": "phần lớn tự giải thích được",
+          "example": "The config file is largely self-explanatory, but the retry settings need a comment.",
+          "exampleVi": "File cấu hình phần lớn tự giải thích được, nhưng các thiết lập retry cần một comment.",
+          "highlights": [
+            "largely self-explanatory"
+          ]
+        },
+        {
+          "phrase": "self-explanatory name",
+          "meaningVi": "một cái tên tự giải thích",
+          "example": "A self-explanatory name like isPaymentOverdue saves a comment.",
+          "exampleVi": "Một cái tên tự giải thích như isPaymentOverdue giúp bạn đỡ phải viết comment.",
+          "highlights": [
+            "self-explanatory name"
+          ]
+        },
+        {
+          "phrase": "fairly self-explanatory",
+          "meaningVi": "khá dễ hiểu",
+          "example": "The dashboard is fairly self-explanatory, so training can be short.",
+          "exampleVi": "Dashboard khá dễ hiểu, nên buổi đào tạo có thể ngắn.",
+          "highlights": [
+            "fairly self-explanatory"
+          ]
+        },
+        {
+          "phrase": "be self-explanatory",
+          "meaningVi": "tự giải thích được",
+          "example": "Good error messages should be self-explanatory, so users don't need to contact support.",
+          "exampleVi": "Thông báo lỗi tốt nên tự giải thích được để người dùng không cần liên hệ bộ phận hỗ trợ.",
+          "highlights": [
+            "be self-explanatory"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I removed the comment because getActiveUsers is self-explanatory, and the comment only repeated the name.",
+          "vi": "Tôi đã xóa comment vì getActiveUsers đã tự giải thích được, và comment chỉ lặp lại cái tên.",
+          "highlights": [
+            "self-explanatory"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "API design feedback",
+          "en": "The endpoint names are self-explanatory, but the error codes are not, so we should document them.",
+          "vi": "Tên các endpoint thì dễ hiểu, nhưng mã lỗi thì không, nên chúng ta cần viết tài liệu cho chúng.",
+          "highlights": [
+            "self-explanatory"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Writing a README",
+          "en": "Don't assume the setup steps are self-explanatory; a new joiner wasted two days on the Docker part last week.",
+          "vi": "Đừng cho rằng các bước cài đặt là tự hiểu được; tuần trước một bạn mới đã mất hai ngày ở phần Docker.",
+          "highlights": [
+            "self-explanatory"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Using a new gadget",
+          "en": "The remote has only three buttons, and they are so self-explanatory that I never opened the manual.",
+          "vi": "Điều khiển chỉ có ba nút, và chúng quá dễ hiểu đến nỗi tôi chưa bao giờ mở sách hướng dẫn.",
+          "highlights": [
+            "self-explanatory"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe an app you use",
+          "en": "I love this app because the menus are self-explanatory, so even my grandmother learned to use it in five minutes.",
+          "vi": "Tôi thích ứng dụng này vì các menu rất dễ hiểu, nên ngay cả bà tôi cũng học dùng nó trong năm phút.",
+          "highlights": [
+            "self-explanatory"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – user-friendly design",
+          "en": "Products with self-explanatory interfaces reduce the need for training and are therefore more accessible to older people.",
+          "vi": "Những sản phẩm có giao diện tự giải thích được làm giảm nhu cầu đào tạo và vì vậy dễ tiếp cận hơn với người lớn tuổi.",
+          "highlights": [
+            "self-explanatory"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "cryptic",
+          "meaningVi": "khó hiểu, bí ẩn",
+          "note": "Describes something with a hidden or unclear meaning, like a short variable name such as x1."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "self-explanatory",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "tự giải thích được"
+    },
+    {
+      "word": "explain",
+      "partOfSpeech": "VERB",
+      "meaningVi": "giải thích"
+    },
+    {
+      "word": "explanation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lời giải thích"
+    },
+    {
+      "word": "explanatory",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "mang tính giải thích"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be + self-explanatory",
+      "example": "The folder structure is self-explanatory.",
+      "exampleVi": "Cấu trúc thư mục tự giải thích được."
+    },
+    {
+      "pattern": "self-explanatory + noun",
+      "example": "Use self-explanatory names for your tests.",
+      "exampleVi": "Hãy dùng những cái tên tự giải thích được cho test của bạn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This code is self-explain.",
+      "correct": "This code is self-explanatory.",
+      "explanationVi": "Cần tính từ explanatory, không dùng động từ explain."
+    },
+    {
+      "incorrect": "The function name is very much more self-explanatory.",
+      "correct": "The function name is clearer / more descriptive.",
+      "explanationVi": "Self-explanatory thường không so sánh hơn; dùng clearer hoặc more descriptive."
+    },
+    {
+      "incorrect": "Self-explanatory code never needs comments.",
+      "correct": "Self-explanatory code needs fewer comments, but comments can still explain why a decision was made.",
+      "explanationVi": "Code dễ hiểu giải thích được cái gì, còn comment vẫn cần để giải thích tại sao."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "self-evident",
+      "explanationVi": "Self-evident là sự thật hiển nhiên không cần chứng minh, trang trọng hơn. Self-explanatory là điều không cần giải thích thêm, dùng cho tên, giao diện, hướng dẫn.",
+      "example": "The benefits of version control are self-evident, and the commands are mostly self-explanatory."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral in speech and writing. In engineering it appears in code reviews, documentation talks and UX feedback.",
+  "ukUsNote": "Same word; American speakers often add a full /ɔːr/ in the ending (explanatory /-tɔːr.i/), while British speakers say /-tri/.",
+  "mnemonic": "Self (tự nó) + explanatory (mang tính giải thích): tự nó giải thích chính nó, như cửa có chữ \"PUSH\" thì không cần người hướng dẫn.",
+  "usageNotes": [
+    "Khi bác bỏ comment thừa: \"The name is self-explanatory, so I'd skip the comment.\"",
+    "Khi khuyên người khác: \"Never assume something is self-explanatory to a new joiner.\"",
+    "Trong UX: nhắc rằng nút bấm và biểu tượng nên self-explanatory."
+  ],
+  "relatedWords": [
+    "self-documenting",
+    "readability",
+    "naming convention",
+    "intuitive",
+    "documentation",
+    "clear"
+  ],
+  "tags": [
+    "readability",
+    "documentation",
+    "code-review"
+  ]
+}

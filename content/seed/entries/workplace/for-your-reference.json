@@ -1,0 +1,246 @@
+{
+  "headword": "for your reference",
+  "lemma": "for your reference",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Email and messaging",
+  "subtopic": "Sharing information",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/fə jɔː ˈref.rəns/",
+    "us": "/fɚ jʊr ˈref.rəns/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Cụm cố định, thường đặt đầu hoặc cuối câu: 'For your reference, ...' / '... for your reference.' Thường đi kèm tài liệu, link, đính kèm."
+      },
+      "meaningVi": "Để bạn tham khảo (cung cấp thông tin hoặc tài liệu kèm theo, không đòi hỏi hành động ngay).",
+      "definitionEn": "Used to tell someone that you are giving them information or a document that they may find useful later.",
+      "senseNoteVi": "Dùng khi gửi tài liệu, link, số liệu, hoặc nhắc điều người nhận có thể cần. Mang nghĩa 'không bắt buộc phải xử lý ngay'. Nếu dùng sai giọng, nó có thể nghe như đang nhắc khéo; thêm lời cảm ơn hoặc giải thích để thân thiện hơn.",
+      "synonyms": [
+        {
+          "word": "for your information",
+          "meaningVi": "để bạn biết",
+          "partOfSpeech": "PHRASE",
+          "note": "Close in meaning, but it can sound sharp or defensive in writing; 'for your reference' is usually calmer.",
+          "example": "For your information, the deadline has moved to Friday."
+        },
+        {
+          "word": "as a reference",
+          "meaningVi": "để làm tài liệu tham khảo",
+          "partOfSpeech": "PHRASE",
+          "note": "Often used with a document or example that someone can follow as a model.",
+          "example": "I've shared last year's report as a reference."
+        },
+        {
+          "word": "for context",
+          "meaningVi": "để có bối cảnh",
+          "partOfSpeech": "PHRASE",
+          "note": "Stresses background needed to understand a situation, not material to look up later.",
+          "example": "For context, the client has already rejected two proposals."
+        },
+        {
+          "word": "FYI",
+          "meaningVi": "để bạn biết",
+          "partOfSpeech": "PHRASE",
+          "note": "Short and informal, used in chat; it sounds casual compared with the full phrase.",
+          "example": "FYI, the API docs are now on the wiki."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "attached for your reference",
+          "meaningVi": "đính kèm để bạn tham khảo",
+          "example": "The spec is attached for your reference.",
+          "exampleVi": "Bản đặc tả được đính kèm để bạn tham khảo.",
+          "highlights": [
+            "attached for your reference"
+          ]
+        },
+        {
+          "phrase": "for your reference, here is",
+          "meaningVi": "để bạn tham khảo, đây là",
+          "example": "For your reference, here is the link to the dashboard.",
+          "exampleVi": "Để bạn tham khảo, đây là đường link tới dashboard.",
+          "highlights": [
+            "For your reference"
+          ]
+        },
+        {
+          "phrase": "included for your reference",
+          "meaningVi": "được kèm theo để tham khảo",
+          "example": "The old config is included for your reference.",
+          "exampleVi": "Cấu hình cũ được kèm theo để bạn tham khảo.",
+          "highlights": [
+            "included for your reference"
+          ]
+        },
+        {
+          "phrase": "sharing this for your reference",
+          "meaningVi": "chia sẻ cái này để tham khảo",
+          "example": "I'm sharing this for your reference in case it helps.",
+          "exampleVi": "Mình chia sẻ cái này để bạn tham khảo, phòng khi có ích.",
+          "highlights": [
+            "sharing this for your reference"
+          ]
+        },
+        {
+          "phrase": "keep for your reference",
+          "meaningVi": "giữ lại để tham khảo",
+          "example": "Please keep this email for your reference.",
+          "exampleVi": "Vui lòng giữ email này để tham khảo.",
+          "highlights": [
+            "for your reference"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Email with an attachment",
+          "en": "The architecture diagram is attached for your reference; no action is needed from your side.",
+          "vi": "Sơ đồ kiến trúc được đính kèm để bạn tham khảo; bạn không cần làm gì thêm.",
+          "highlights": [
+            "for your reference"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message after a decision",
+          "en": "For your reference, here is the thread where we agreed on the naming convention.",
+          "vi": "Để các bạn tham khảo, đây là thread nơi chúng ta đã thống nhất quy ước đặt tên.",
+          "highlights": [
+            "For your reference"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding a new teammate",
+          "en": "I'm sending you last sprint's retro notes for your reference, so you can see how we work.",
+          "vi": "Mình gửi bạn ghi chú retro của sprint trước để tham khảo, để bạn thấy cách tụi mình làm việc.",
+          "highlights": [
+            "for your reference"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a useful website",
+          "en": "I usually save the link and send it to friends 'for your reference', in case they need it later.",
+          "vi": "Tôi thường lưu link và gửi cho bạn bè để họ tham khảo, phòng khi sau này họ cần.",
+          "highlights": [
+            "for your reference"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "General Training Task 1 – Letter",
+          "en": "I have enclosed a copy of my receipt for your reference.",
+          "vi": "Tôi gửi kèm một bản sao hóa đơn để quý vị tham khảo.",
+          "highlights": [
+            "for your reference"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Messaging a friend",
+          "en": "I took a screenshot of the timetable for your reference; it starts at 7 am.",
+          "vi": "Mình chụp màn hình thời gian biểu để bạn tham khảo; nó bắt đầu lúc 7 giờ sáng.",
+          "highlights": [
+            "for your reference"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "out of context",
+          "meaningVi": "tách khỏi bối cảnh",
+          "note": "Information that is missing background."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "refer",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tham khảo, đề cập"
+    },
+    {
+      "word": "reference",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tham khảo; tài liệu tham khảo"
+    },
+    {
+      "word": "referral",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự giới thiệu"
+    },
+    {
+      "word": "referee",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người giới thiệu"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "For your reference, + clause",
+      "example": "For your reference, the logs are in the shared folder.",
+      "exampleVi": "Để bạn tham khảo, các log nằm trong thư mục chung."
+    },
+    {
+      "pattern": "noun + (is/are) attached for your reference",
+      "example": "The invoice is attached for your reference.",
+      "exampleVi": "Hóa đơn được đính kèm để bạn tham khảo."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "For your references, see below.",
+      "correct": "For your reference, see below.",
+      "explanationVi": "Reference ở nghĩa này không đếm được trong cụm cố định, không thêm s."
+    },
+    {
+      "incorrect": "For your refer.",
+      "correct": "For your reference.",
+      "explanationVi": "Cần danh từ reference, không dùng động từ refer."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "for your information",
+      "explanationVi": "For your information có thể nghe gay gắt, còn for your reference trung tính hơn vì nhấn vào việc người nhận có thể tra cứu sau này.",
+      "example": "FYI, I did send that file last week. (slightly defensive)"
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Lịch sự và trung tính, rất phổ biến trong email công việc. Không mang tính ép buộc.",
+  "ukUsNote": "Dùng giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Liên tưởng: 'reference' là sách tra cứu; 'for your reference' = 'để bạn tra cứu khi cần'.",
+  "usageNotes": [
+    "Thường đi kèm attachment, link hoặc số liệu.",
+    "Báo rõ rằng không cần hành động ngay để tránh hiểu nhầm."
+  ],
+  "relatedWords": [
+    "FYI",
+    "attached",
+    "please find attached",
+    "as a reference",
+    "for context"
+  ],
+  "tags": [
+    "email",
+    "documents"
+  ]
+}

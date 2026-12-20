@@ -1,0 +1,259 @@
+{
+  "headword": "reassure",
+  "lemma": "reassure",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stakeholder management",
+  "subtopic": "Building confidence",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌriː.əˈʃɔː/",
+    "us": "/ˌriː.əˈʃʊr/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "reassures",
+          "pastSimple": "reassured",
+          "pastParticiple": "reassured",
+          "presentParticiple": "reassuring",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "about",
+          "that"
+        ],
+        "notesVi": "Ngoại động từ: reassure + người (+ that…/about …). Có tân ngữ là người, không nói \"reassure the plan\". Tính từ: reassuring (làm yên tâm), reassured (cảm thấy yên tâm)."
+      },
+      "meaningVi": "Trấn an, làm cho ai yên tâm hơn, bớt lo lắng.",
+      "definitionEn": "To say or do something that makes a worried person feel calmer and more confident.",
+      "senseNoteVi": "Dùng khi người nghe đang lo (khách hàng, sếp, đồng nghiệp) và bạn đưa ra thông tin hoặc hành động để họ yên tâm. Tân ngữ thường là người; điều gây lo đi sau about hoặc that.",
+      "synonyms": [
+        {
+          "word": "comfort",
+          "meaningVi": "an ủi",
+          "partOfSpeech": "VERB",
+          "note": "Used for emotional sadness or pain, not for professional worries about a plan.",
+          "example": "She comforted her friend after the bad news."
+        },
+        {
+          "word": "soothe",
+          "meaningVi": "làm dịu",
+          "partOfSpeech": "VERB",
+          "note": "Reduces strong feelings such as anger or fear; sounds gentler and less business-like.",
+          "example": "A calm voice can soothe an angry customer."
+        },
+        {
+          "word": "put someone's mind at rest",
+          "meaningVi": "làm ai yên lòng",
+          "partOfSpeech": "VERB",
+          "note": "A common, slightly more informal expression with the same meaning.",
+          "example": "The update put my mind at rest about the release."
+        },
+        {
+          "word": "calm",
+          "meaningVi": "làm bình tĩnh",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on making someone less excited or upset; does not always give a reason for confidence.",
+          "example": "The manager calmed the team before the audit."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "reassure customers",
+          "meaningVi": "trấn an khách hàng",
+          "example": "We posted a statement to reassure customers that no data was lost.",
+          "exampleVi": "Chúng tôi đăng thông báo để trấn an khách hàng rằng không có dữ liệu nào bị mất.",
+          "highlights": [
+            "reassure customers"
+          ]
+        },
+        {
+          "phrase": "reassure someone that",
+          "meaningVi": "trấn an ai rằng",
+          "example": "I wanted to reassure you that the deadline is still safe.",
+          "exampleVi": "Tôi muốn trấn an bạn rằng hạn chót vẫn an toàn.",
+          "highlights": [
+            "reassure you that"
+          ]
+        },
+        {
+          "phrase": "reassure someone about",
+          "meaningVi": "làm ai yên tâm về",
+          "example": "The demo reassured investors about the stability of the platform.",
+          "exampleVi": "Buổi demo làm các nhà đầu tư yên tâm về độ ổn định của nền tảng.",
+          "highlights": [
+            "reassured investors about"
+          ]
+        },
+        {
+          "phrase": "a reassuring message",
+          "meaningVi": "thông điệp trấn an",
+          "example": "The CEO sent a reassuring message to the whole company after the merger news.",
+          "exampleVi": "Giám đốc điều hành gửi một thông điệp trấn an tới toàn công ty sau tin sáp nhập.",
+          "highlights": [
+            "reassuring message"
+          ]
+        },
+        {
+          "phrase": "feel reassured",
+          "meaningVi": "cảm thấy yên tâm",
+          "example": "The client felt reassured after seeing the test results.",
+          "exampleVi": "Khách hàng cảm thấy yên tâm sau khi xem kết quả kiểm thử.",
+          "highlights": [
+            "felt reassured"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Client call",
+          "en": "To reassure the client, I walked them through our backup plan step by step.",
+          "vi": "Để trấn an khách hàng, tôi đã trình bày kế hoạch dự phòng của chúng tôi từng bước một.",
+          "highlights": [
+            "reassure"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message after an outage",
+          "en": "Just to reassure everyone: the payment service is stable again and we are watching it closely.",
+          "vi": "Xin báo để mọi người yên tâm: dịch vụ thanh toán đã ổn định trở lại và chúng tôi đang theo dõi sát.",
+          "highlights": [
+            "reassure"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "One-on-one with a teammate",
+          "en": "I reassured Lan that missing one sprint goal would not affect her review.",
+          "vi": "Tôi trấn an Lan rằng việc lỡ một mục tiêu sprint sẽ không ảnh hưởng đến đánh giá của cô ấy.",
+          "highlights": [
+            "reassured"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe someone who helped you",
+          "en": "When I was nervous before my first job interview, my sister reassured me by practising the questions with me.",
+          "vi": "Khi tôi lo lắng trước buổi phỏng vấn đầu tiên, chị gái đã trấn an tôi bằng cách tập các câu hỏi cùng tôi.",
+          "highlights": [
+            "reassured"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Healthcare",
+          "en": "Doctors should take time to reassure patients, because clear explanations reduce anxiety and improve recovery.",
+          "vi": "Bác sĩ nên dành thời gian trấn an bệnh nhân, vì những giải thích rõ ràng làm giảm lo âu và giúp hồi phục tốt hơn.",
+          "highlights": [
+            "reassure"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Parenting",
+          "en": "I reassured my little brother that the thunder could not hurt him.",
+          "vi": "Tôi trấn an em trai nhỏ rằng tiếng sấm không thể làm hại em.",
+          "highlights": [
+            "reassured"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "alarm",
+          "meaningVi": "làm hoảng sợ",
+          "note": "To make someone frightened or very worried."
+        },
+        {
+          "word": "unsettle",
+          "meaningVi": "làm bất an",
+          "note": "To make someone feel anxious or uneasy."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "reassure",
+      "partOfSpeech": "VERB",
+      "meaningVi": "trấn an"
+    },
+    {
+      "word": "reassurance",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự trấn an"
+    },
+    {
+      "word": "reassuring",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "làm yên tâm"
+    },
+    {
+      "word": "reassuringly",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách trấn an"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "reassure + person + that + clause",
+      "example": "She reassured the team that no one would lose their job.",
+      "exampleVi": "Cô ấy trấn an cả đội rằng sẽ không ai mất việc."
+    },
+    {
+      "pattern": "reassure + person + about + noun",
+      "example": "Please reassure him about the budget.",
+      "exampleVi": "Hãy giúp anh ấy yên tâm về ngân sách."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I want to reassure for you.",
+      "correct": "I want to reassure you.",
+      "explanationVi": "Reassure là ngoại động từ, tân ngữ là người, không dùng giới từ for."
+    },
+    {
+      "incorrect": "I reassured the deadline.",
+      "correct": "I reassured the client about the deadline.",
+      "explanationVi": "Tân ngữ của reassure là người bị lo, không phải sự việc. Dùng about/that để nêu điều lo."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "assure",
+      "explanationVi": "Assure là cam đoan với ai rằng điều gì sẽ đúng, nhưng không nhất thiết người đó đang lo. Reassure là làm người đang lo âu yên tâm trở lại.",
+      "example": "I assure you the file is safe; I hope this reassures the client."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and common in professional contexts such as customer service, management and healthcare.",
+  "ukUsNote": "Same spelling; the British ending is /ʃɔː/ and the American ending is /ʃʊr/.",
+  "mnemonic": "Re (lại) + assure (đảm bảo): đảm bảo một lần nữa để người lo lắng yên tâm trở lại.",
+  "usageNotes": [
+    "Hay gặp trong cấu trúc \"I would like to reassure you that…\" khi mở đầu thông báo sau sự cố.",
+    "Reassuring mô tả điều làm ta yên tâm; reassured mô tả người đang cảm thấy yên tâm."
+  ],
+  "relatedWords": [
+    "assure",
+    "comfort",
+    "confidence",
+    "calm"
+  ],
+  "tags": [
+    "communication",
+    "stakeholder"
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "headword": "merge conflict",
+  "lemma": "merge conflict",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "subtopic": "Branches and pull requests",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈmɜːdʒ ˌkɒn.flɪkt/",
+    "us": "/ˈmɝːdʒ ˌkɑːn.flɪkt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in",
+          "with",
+          "between"
+        ],
+        "notesVi": "Danh từ đếm được: a merge conflict, merge conflicts. Thường đi với động từ: have, get, run into, hit, resolve, fix. Cấu trúc: a merge conflict in + file, a merge conflict with + branch (main)."
+      },
+      "meaningVi": "Xung đột merge: tình huống Git không thể tự động gộp hai nhánh vì cả hai đã sửa cùng một đoạn code theo cách khác nhau, nên một người phải quyết định giữ phần nào.",
+      "definitionEn": "A problem that happens when a version control tool cannot join two sets of changes automatically because they edit the same lines in different ways.",
+      "senseNoteVi": "Rất thường gặp khi nhiều người cùng sửa một file hoặc khi nhánh sống quá lâu. Để giảm xung đột: pull/rebase từ main thường xuyên, giữ pull request nhỏ. Khi nói \"resolve\" là bạn tự mở file, chọn phần đúng rồi commit; đừng nhầm với \"revert\" (hoàn tác).",
+      "synonyms": [
+        {
+          "word": "conflict",
+          "meaningVi": "xung đột",
+          "partOfSpeech": "NOUN",
+          "note": "The short form used among developers when the meaning is clear from the context. By itself, conflict is wider and can also mean a disagreement between people.",
+          "example": "There's a conflict in package.json again, can you take a look?"
+        },
+        {
+          "word": "merge clash",
+          "meaningVi": "đụng độ khi merge",
+          "partOfSpeech": "NOUN",
+          "note": "A less common, informal British-style variation. Most teams still say merge conflict, so use it only in casual speech.",
+          "example": "We had a merge clash because we both edited the config file."
+        },
+        {
+          "word": "version conflict",
+          "meaningVi": "xung đột phiên bản",
+          "partOfSpeech": "NOUN",
+          "note": "Broader and different: it can mean incompatible library versions as well as Git changes, so it is not a safe replacement.",
+          "example": "The build failed with a version conflict between two dependencies."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "resolve a merge conflict",
+          "meaningVi": "giải quyết xung đột merge",
+          "example": "It took me an hour to resolve a merge conflict in the checkout service.",
+          "exampleVi": "Tôi mất một giờ để giải quyết xung đột merge trong checkout service.",
+          "highlights": [
+            "resolve a merge conflict"
+          ]
+        },
+        {
+          "phrase": "run into a merge conflict",
+          "meaningVi": "gặp phải xung đột merge",
+          "example": "I ran into a merge conflict when I rebased onto main this morning.",
+          "exampleVi": "Sáng nay tôi gặp xung đột merge khi rebase lên main.",
+          "highlights": [
+            "ran into a merge conflict"
+          ]
+        },
+        {
+          "phrase": "have a merge conflict",
+          "meaningVi": "bị xung đột merge",
+          "example": "Your pull request has a merge conflict, so please rebase before I review it.",
+          "exampleVi": "Pull request của bạn bị xung đột merge, nên hãy rebase trước khi tôi review nhé.",
+          "highlights": [
+            "has a merge conflict"
+          ]
+        },
+        {
+          "phrase": "avoid merge conflicts",
+          "meaningVi": "tránh xung đột merge",
+          "example": "Small pull requests and frequent rebasing help us avoid merge conflicts.",
+          "exampleVi": "Pull request nhỏ và rebase thường xuyên giúp chúng tôi tránh xung đột merge.",
+          "highlights": [
+            "avoid merge conflicts"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request comment",
+          "en": "I can't approve this yet because it has a merge conflict with main in the migration file.",
+          "vi": "Tôi chưa thể approve vì nó đang bị xung đột merge với main ở file migration.",
+          "highlights": [
+            "merge conflict"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "Yesterday I was blocked for two hours by a merge conflict after Minh refactored the same module.",
+          "vi": "Hôm qua tôi bị chặn hai giờ vì một xung đột merge sau khi Minh refactor cùng module đó.",
+          "highlights": [
+            "merge conflict"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team process discussion",
+          "en": "Our long-lived feature branches keep causing merge conflicts, so let's try trunk-based development.",
+          "vi": "Các feature branch sống lâu của chúng ta cứ gây ra xung đột merge, nên hãy thử trunk-based development.",
+          "highlights": [
+            "merge conflicts"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Working on a shared document",
+          "en": "Two of us edited the same paragraph of the trip plan and it felt like a merge conflict, so we had to decide which version to keep.",
+          "vi": "Hai chúng tôi cùng sửa một đoạn của kế hoạch chuyến đi và nó giống như một xung đột merge, nên phải quyết định giữ phiên bản nào.",
+          "highlights": [
+            "merge conflict"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Teamwork",
+          "en": "Working in a team is sometimes like a merge conflict: two people change the same thing, and you need to talk and choose the best parts of both.",
+          "vi": "Làm việc nhóm đôi khi giống một xung đột merge: hai người cùng thay đổi một thứ, và bạn cần nói chuyện rồi chọn những phần tốt nhất của cả hai.",
+          "highlights": [
+            "merge conflict"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – remote collaboration",
+          "en": "In distributed teams, a merge conflict is a useful reminder that unclear ownership of tasks leads to wasted effort and delays.",
+          "vi": "Trong các nhóm làm việc phân tán, một xung đột merge là lời nhắc hữu ích rằng việc không rõ ai phụ trách công việc sẽ dẫn đến lãng phí công sức và chậm trễ.",
+          "highlights": [
+            "merge conflict"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "merge conflict",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "xung đột merge"
+    },
+    {
+      "word": "merge",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gộp (nhánh), hợp nhất"
+    },
+    {
+      "word": "conflict",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "xung đột"
+    },
+    {
+      "word": "conflicting",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "mâu thuẫn, xung đột"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "get / have + a merge conflict + in + file",
+      "example": "I got a merge conflict in the lock file.",
+      "exampleVi": "Tôi bị xung đột merge ở file lock."
+    },
+    {
+      "pattern": "resolve / fix + the merge conflicts",
+      "example": "Please resolve the merge conflicts and push again.",
+      "exampleVi": "Hãy giải quyết các xung đột merge và push lại."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I did a merge conflict.",
+      "correct": "I had a merge conflict. / I resolved a merge conflict.",
+      "explanationVi": "Xung đột tự xảy ra với bạn; dùng have/get hoặc resolve/fix chứ không dùng do."
+    },
+    {
+      "incorrect": "I solved the merge conflict with revert.",
+      "correct": "I resolved the merge conflict by choosing the correct lines.",
+      "explanationVi": "Resolve là giải quyết bằng cách chọn/sửa nội dung; revert là hoàn tác commit, hai việc khác nhau."
+    },
+    {
+      "incorrect": "There is a conflict merge in this branch.",
+      "correct": "There is a merge conflict in this branch.",
+      "explanationVi": "Trật tự đúng là merge conflict (danh từ ghép, merge đứng trước)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "rebase conflict",
+      "explanationVi": "Xung đột xảy ra khi rebase (dời các commit của bạn lên đầu nhánh khác). Bản chất giống merge conflict nhưng giải quyết từng commit một.",
+      "example": "I got a rebase conflict on the third commit, then another merge conflict when I pulled."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Everyday workplace term among developers, used in standups, chat and pull requests. It is neutral and safe in any engineering conversation.",
+  "ukUsNote": "Same spelling in both varieties.",
+  "mnemonic": "Merge (nhập dòng xe) + conflict (va chạm): hai làn xe cùng nhập vào một làn mà không ai nhường thì phải có người quyết định ai đi trước.",
+  "usageNotes": [
+    "Nhắn trong PR: \"There's a merge conflict, could you rebase on main?\".",
+    "Trong standup: \"I'm resolving a merge conflict, I'll finish in an hour.\"",
+    "Để giảm xung đột, nói \"keep PRs small and merge often\"."
+  ],
+  "relatedWords": [
+    "pull request",
+    "rebase",
+    "branch",
+    "resolve",
+    "trunk-based development",
+    "code review"
+  ],
+  "tags": [
+    "git",
+    "version-control",
+    "collaboration"
+  ]
+}

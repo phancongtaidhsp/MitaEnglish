@@ -1,0 +1,534 @@
+{
+  "headword": "pass on",
+  "lemma": "pass on",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌpɑːs ˈɒn/",
+    "us": "/ˌpæs ˈɑːn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "passes on",
+          "pastSimple": "passed on",
+          "pastParticiple": "passed on",
+          "presentParticiple": "passing on",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to"
+        ],
+        "notesVi": "Tách được: pass on a message / pass a message on. Với đại từ bắt buộc tách: pass it on. Thường có to + người nhận: pass on the news to her."
+      },
+      "meaningVi": "Chuyển lời, truyền đạt thông tin hoặc tin nhắn cho người khác.",
+      "definitionEn": "To tell someone a message or piece of information that another person gave you.",
+      "senseNoteVi": "Dùng khi bạn là người trung gian: chuyển lời cảm ơn, lời chào, tin tức, phản hồi. Rất tự nhiên trong giao tiếp công sở và hằng ngày.",
+      "synonyms": [
+        {
+          "word": "relay",
+          "meaningVi": "chuyển tiếp (thông tin)",
+          "partOfSpeech": "VERB",
+          "note": "Slightly formal; often means repeating something exactly as heard.",
+          "example": "Please relay the client's feedback to the design team."
+        },
+        {
+          "word": "convey",
+          "meaningVi": "truyền đạt",
+          "partOfSpeech": "VERB",
+          "note": "Formal; used for ideas, feelings or thanks, not for physical things.",
+          "example": "He conveyed his thanks in a short email."
+        },
+        {
+          "word": "forward",
+          "meaningVi": "chuyển tiếp (email)",
+          "partOfSpeech": "VERB",
+          "note": "Usually for emails and messages; you send the same item to someone else.",
+          "example": "I forwarded the invoice to accounting."
+        },
+        {
+          "word": "communicate",
+          "meaningVi": "thông báo, truyền đạt",
+          "partOfSpeech": "VERB",
+          "note": "General and formal; no idea of acting as a go-between.",
+          "example": "The manager communicated the decision to the staff."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "pass on a message",
+          "meaningVi": "chuyển lời nhắn",
+          "example": "Could you pass on a message to Hoa when you see her?",
+          "exampleVi": "Bạn chuyển giúp lời nhắn cho Hoa khi gặp cô ấy được không?",
+          "highlights": [
+            "pass on a message"
+          ]
+        },
+        {
+          "phrase": "pass on the news",
+          "meaningVi": "báo tin lại",
+          "example": "I'll pass on the news to the rest of the team.",
+          "exampleVi": "Mình sẽ báo tin lại cho cả nhóm.",
+          "highlights": [
+            "pass on the news"
+          ]
+        },
+        {
+          "phrase": "pass on my thanks",
+          "meaningVi": "gửi lời cảm ơn",
+          "example": "Please pass on my thanks to everyone who helped.",
+          "exampleVi": "Xin hãy gửi lời cảm ơn của tôi đến mọi người đã giúp đỡ.",
+          "highlights": [
+            "pass on my thanks"
+          ]
+        },
+        {
+          "phrase": "pass on feedback",
+          "meaningVi": "chuyển phản hồi",
+          "example": "She passed the feedback on to the developers.",
+          "exampleVi": "Cô ấy chuyển phản hồi lại cho các nhà phát triển.",
+          "highlights": [
+            "passed the feedback on"
+          ]
+        },
+        {
+          "phrase": "pass on information",
+          "meaningVi": "chuyển thông tin",
+          "example": "Never pass on confidential information without permission.",
+          "exampleVi": "Đừng bao giờ chuyển thông tin mật khi chưa được phép.",
+          "highlights": [
+            "pass on confidential information"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a colleague",
+          "en": "Thanks for the update; I'll pass on the client's feedback to the team after lunch.",
+          "vi": "Cảm ơn vì đã cập nhật; sau bữa trưa mình sẽ chuyển phản hồi của khách hàng cho cả nhóm.",
+          "highlights": [
+            "pass on"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Handling a missed call",
+          "en": "Our manager is away this week, but I can pass your message on as soon as she checks her phone.",
+          "vi": "Quản lý của chúng tôi tuần này đi vắng, nhưng tôi có thể chuyển lời nhắn của bạn ngay khi chị xem điện thoại.",
+          "highlights": [
+            "pass",
+            "on"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Friends",
+          "en": "If I hear something important, I always pass it on to my close friends quickly, so nobody feels left out.",
+          "vi": "Nếu nghe được điều gì quan trọng, mình luôn nhanh chóng báo cho bạn thân để không ai thấy bị bỏ rơi.",
+          "highlights": [
+            "pass",
+            "on"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Media and information",
+          "en": "Social media users often pass on unverified stories without realising how quickly misinformation can spread.",
+          "vi": "Người dùng mạng xã hội thường chia sẻ lại những câu chuyện chưa được kiểm chứng mà không nhận ra thông tin sai lệch có thể lan nhanh thế nào.",
+          "highlights": [
+            "pass on"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At home",
+          "en": "If you see Dad, can you pass on the message that dinner is at seven?",
+          "vi": "Nếu con gặp bố, con nhắn lại là bữa tối lúc bảy giờ nhé?",
+          "highlights": [
+            "pass on"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "passes on",
+          "pastSimple": "passed on",
+          "pastParticiple": "passed on",
+          "presentParticiple": "passing on",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to"
+        ],
+        "notesVi": "Tách được: pass on a cold / pass a cold on. Vật chuyển đi có thể là bệnh, tri thức, truyền thống, gen hoặc chi phí: pass something on to someone."
+      },
+      "meaningVi": "Truyền lại, lây sang, hoặc chuyển cho người khác (bệnh, kiến thức, truyền thống, chi phí).",
+      "definitionEn": "To give something to another person or group so that it continues, spreads or becomes their responsibility.",
+      "senseNoteVi": "Dùng cho thứ được truyền xuống thế hệ hoặc lan sang người khác: truyền nghề, lây bệnh, chuyển chi phí cho khách hàng. Khác nghĩa 1: ở đây vật được chuyển thường không phải một lời nhắn.",
+      "synonyms": [
+        {
+          "word": "transmit",
+          "meaningVi": "truyền, lây",
+          "partOfSpeech": "VERB",
+          "note": "Formal and scientific; used for diseases, signals and genes.",
+          "example": "Mosquitoes can transmit the virus."
+        },
+        {
+          "word": "hand down",
+          "meaningVi": "truyền lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used for traditions, skills or items passed from older to younger people.",
+          "example": "The recipe was handed down by my grandmother."
+        },
+        {
+          "word": "transfer",
+          "meaningVi": "chuyển giao",
+          "partOfSpeech": "VERB",
+          "note": "Neutral or formal; used for money, rights, responsibility or ownership.",
+          "example": "The costs were transferred to the buyer."
+        },
+        {
+          "word": "spread",
+          "meaningVi": "lây lan",
+          "partOfSpeech": "VERB",
+          "note": "Used for diseases and ideas that move through many people; no idea of giving to one person.",
+          "example": "Colds spread quickly in winter."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "pass on a cold",
+          "meaningVi": "lây cảm cho người khác",
+          "example": "I stayed home so I wouldn't pass my cold on to anyone.",
+          "exampleVi": "Mình ở nhà để không lây cảm cho ai.",
+          "highlights": [
+            "pass my cold on"
+          ]
+        },
+        {
+          "phrase": "pass on knowledge",
+          "meaningVi": "truyền lại kiến thức",
+          "example": "Senior engineers should pass on their knowledge to juniors.",
+          "exampleVi": "Các kỹ sư cấp cao nên truyền lại kiến thức cho người trẻ hơn.",
+          "highlights": [
+            "pass on their knowledge"
+          ]
+        },
+        {
+          "phrase": "pass on traditions",
+          "meaningVi": "truyền lại truyền thống",
+          "example": "Families pass on traditions through food and stories.",
+          "exampleVi": "Các gia đình truyền lại truyền thống qua món ăn và câu chuyện.",
+          "highlights": [
+            "pass on traditions"
+          ]
+        },
+        {
+          "phrase": "pass on costs",
+          "meaningVi": "chuyển chi phí cho",
+          "example": "The shop passed the extra costs on to its customers.",
+          "exampleVi": "Cửa hàng chuyển chi phí phát sinh sang khách hàng.",
+          "highlights": [
+            "passed the extra costs on"
+          ]
+        },
+        {
+          "phrase": "pass on genes",
+          "meaningVi": "di truyền gen",
+          "example": "Parents pass on genes that influence height and health.",
+          "exampleVi": "Cha mẹ di truyền những gen ảnh hưởng đến chiều cao và sức khoẻ.",
+          "highlights": [
+            "pass on genes"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Knowledge sharing",
+          "en": "Before she moves to another team, Lan will pass on her knowledge of the billing system to two colleagues.",
+          "vi": "Trước khi chuyển sang nhóm khác, Lan sẽ truyền lại hiểu biết về hệ thống thanh toán cho hai đồng nghiệp.",
+          "highlights": [
+            "pass on"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pricing discussion",
+          "en": "We cannot simply pass on the rise in supplier costs to our customers without explaining the reason.",
+          "vi": "Chúng ta không thể chỉ đơn giản chuyển phần tăng chi phí của nhà cung cấp sang khách hàng mà không giải thích lý do.",
+          "highlights": [
+            "pass on"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a family tradition",
+          "en": "My grandmother taught my mum how to make our special spring rolls, and my mum has passed the recipe on to me.",
+          "vi": "Bà dạy mẹ mình làm món chả giò đặc biệt của nhà, và mẹ đã truyền công thức lại cho mình.",
+          "highlights": [
+            "passed",
+            "on"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Culture and heritage",
+          "en": "Communities should find ways to pass on their languages to younger generations before these languages disappear.",
+          "vi": "Các cộng đồng nên tìm cách truyền ngôn ngữ của mình cho thế hệ trẻ trước khi chúng biến mất.",
+          "highlights": [
+            "pass on"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Staying home sick",
+          "en": "I'm keeping my distance because I don't want to pass this flu on to you.",
+          "vi": "Mình giữ khoảng cách vì không muốn lây cúm này sang bạn.",
+          "highlights": [
+            "pass",
+            "on"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "passes on",
+          "pastSimple": "passed on",
+          "pastParticiple": "passed on",
+          "presentParticiple": "passing on",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Không tách: pass on + danh từ (pass on the offer). Đứng một mình: \"I'll pass.\" Nghĩa này không dùng với đại từ tách ở giữa. Phổ biến trong tiếng Anh Mỹ, mang tính thân mật."
+      },
+      "meaningVi": "Từ chối, bỏ qua một lời mời hoặc cơ hội (thân mật).",
+      "definitionEn": "To choose not to take something that is offered or available.",
+      "senseNoteVi": "Thân mật, lịch sự nhẹ nhàng: từ chối món ăn, lời mời, cơ hội đầu tư hoặc việc làm. Không dùng khi từ chối trang trọng bằng văn bản; khi đó dùng decline.",
+      "synonyms": [
+        {
+          "word": "decline",
+          "meaningVi": "từ chối (lịch sự)",
+          "partOfSpeech": "VERB",
+          "note": "More formal; used in letters and emails.",
+          "example": "She declined the job offer."
+        },
+        {
+          "word": "turn down",
+          "meaningVi": "từ chối",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Neutral; used for offers, jobs and requests, and it sounds firmer.",
+          "example": "He turned down a promotion."
+        },
+        {
+          "word": "skip",
+          "meaningVi": "bỏ qua",
+          "partOfSpeech": "VERB",
+          "note": "Informal; means you do not do or attend something.",
+          "example": "I'll skip the meeting today."
+        },
+        {
+          "word": "give something a miss",
+          "meaningVi": "bỏ qua (Anh)",
+          "partOfSpeech": "PHRASE",
+          "note": "British informal; means to avoid or not attend something.",
+          "example": "I'm giving the party a miss this week."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "pass on an offer",
+          "meaningVi": "từ chối lời đề nghị",
+          "example": "They passed on our offer and chose a cheaper supplier.",
+          "exampleVi": "Họ từ chối lời đề nghị của chúng tôi và chọn nhà cung cấp rẻ hơn.",
+          "highlights": [
+            "passed on our offer"
+          ]
+        },
+        {
+          "phrase": "pass on dessert",
+          "meaningVi": "không dùng món tráng miệng",
+          "example": "I'll pass on dessert, thanks; I'm full.",
+          "exampleVi": "Mình xin phép không dùng tráng miệng, cảm ơn; mình no rồi.",
+          "highlights": [
+            "pass on dessert"
+          ]
+        },
+        {
+          "phrase": "pass on an opportunity",
+          "meaningVi": "bỏ lỡ cơ hội",
+          "example": "It would be a mistake to pass on this opportunity.",
+          "exampleVi": "Bỏ lỡ cơ hội này sẽ là một sai lầm.",
+          "highlights": [
+            "pass on this opportunity"
+          ]
+        },
+        {
+          "phrase": "pass on the invitation",
+          "meaningVi": "từ chối lời mời",
+          "example": "I'm going to pass on the invitation this time.",
+          "exampleVi": "Lần này mình sẽ từ chối lời mời.",
+          "highlights": [
+            "pass on the invitation"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Responding to a vendor",
+          "en": "After comparing quotes, we decided to pass on the vendor's proposal because the support terms were unclear.",
+          "vi": "Sau khi so sánh báo giá, chúng tôi quyết định từ chối đề xuất của nhà cung cấp vì điều khoản hỗ trợ không rõ ràng.",
+          "highlights": [
+            "pass on"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team lunch",
+          "en": "I'll pass on the team dinner tonight; I have a deadline tomorrow morning.",
+          "vi": "Tối nay mình xin phép không đi ăn cùng nhóm; sáng mai mình có hạn chót.",
+          "highlights": [
+            "pass on"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Food",
+          "en": "I'm trying to eat healthily, so I usually pass on sugary drinks and order water instead.",
+          "vi": "Mình đang cố ăn uống lành mạnh, nên thường từ chối đồ uống nhiều đường và gọi nước lọc.",
+          "highlights": [
+            "pass on"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Careers",
+          "en": "Some graduates pass on well-paid jobs in order to pursue more meaningful work in education or charity.",
+          "vi": "Một số sinh viên tốt nghiệp từ chối những công việc lương cao để theo đuổi công việc ý nghĩa hơn trong giáo dục hoặc từ thiện.",
+          "highlights": [
+            "pass on"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Friends planning a weekend",
+          "en": "I think I'll pass on the cinema tonight; I just want a quiet evening at home.",
+          "vi": "Mình nghĩ tối nay mình sẽ không đi xem phim; mình chỉ muốn một buổi tối yên tĩnh ở nhà.",
+          "highlights": [
+            "pass on"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "pass",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đưa, chuyển, qua"
+    },
+    {
+      "word": "pass on",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "chuyển lời; truyền lại; từ chối"
+    },
+    {
+      "word": "passer-by",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người qua đường"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "pass + something + on (to someone)",
+      "example": "Please pass the message on to Tuan.",
+      "exampleVi": "Hãy chuyển lời nhắn cho Tuấn."
+    },
+    {
+      "pattern": "pass on + something",
+      "example": "I'll pass on the dessert.",
+      "exampleVi": "Mình xin không dùng tráng miệng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please pass on it to him.",
+      "correct": "Please pass it on to him.",
+      "explanationVi": "Đại từ (it, them) phải đứng giữa pass và on."
+    },
+    {
+      "incorrect": "I will pass on you the message.",
+      "correct": "I will pass the message on to you.",
+      "explanationVi": "Người nhận đi sau to; không đặt trực tiếp sau on."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "pass away",
+      "explanationVi": "Pass away = qua đời (cách nói nhẹ nhàng); khác hoàn toàn với pass on ở các nghĩa trên.",
+      "example": "His grandfather passed away last spring."
+    },
+    {
+      "word": "hand over",
+      "explanationVi": "Hand over = đưa tận tay hoặc bàn giao một vật; pass on thường dùng cho thông tin, thứ lan truyền hoặc lời từ chối.",
+      "example": "He handed over the keys."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Trung tính; nghĩa từ chối (pass on) thân mật và phổ biến hơn trong tiếng Anh Mỹ.",
+  "ukUsNote": "Nghĩa \"từ chối\" quen thuộc hơn ở Mỹ; người Anh hay nói give it a miss hoặc turn down.",
+  "mnemonic": "Pass (chuyền) + on (tiếp tục): chuyền tiếp thông tin cho người sau.",
+  "usageNotes": [
+    "Nghĩa 1 và 2: tách được; nghĩa 3: không tách.",
+    "Đứng riêng \"I'll pass\" cũng có nghĩa là xin từ chối."
+  ],
+  "relatedWords": [
+    "relay",
+    "hand down",
+    "turn down",
+    "pass away",
+    "forward"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "communication"
+  ]
+}

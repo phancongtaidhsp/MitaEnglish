@@ -1,0 +1,245 @@
+{
+  "headword": "atomic",
+  "lemma": "atomic",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Data",
+  "subtopic": "All-or-nothing operations",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/əˈtɒm.ɪk/",
+    "us": "/əˈtɑː.mɪk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Tính từ không so sánh trong nghĩa kỹ thuật (không nói more atomic). Danh từ: atomicity (tính nguyên tử). Trạng từ: atomically. Thường đứng trước danh từ: an atomic operation, atomic update."
+      },
+      "meaningVi": "Nguyên tử: một thao tác hoặc giao dịch được thực hiện trọn vẹn hoặc không thực hiện gì cả, không có trạng thái dở dang mà các luồng hay người dùng khác nhìn thấy.",
+      "definitionEn": "Describes an operation that happens completely or not at all, so no other process can see it half finished.",
+      "senseNoteVi": "Atomic là nền tảng của giao dịch cơ sở dữ liệu (chữ A trong ACID), counter an toàn đa luồng và commit trong Git. Một atomic operation không thể bị chen ngang. Cẩn thận: ở nghĩa vật lý, atomic liên quan đến nguyên tử (atomic energy), và trong thiết kế phần mềm \"atomic\" cũng chỉ phần nhỏ nhất không chia nhỏ hơn (atomic commit, atomic design).",
+      "synonyms": [
+        {
+          "word": "indivisible",
+          "meaningVi": "không thể chia",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "General word for something that cannot be split. Atomic adds the idea that the operation cannot be interrupted either.",
+          "example": "The task is indivisible and must be handled by one worker."
+        },
+        {
+          "word": "all-or-nothing",
+          "meaningVi": "tất cả hoặc không gì",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "A plain-English way to explain atomic. It is informal and not a precise technical label.",
+          "example": "The update is all-or-nothing: either every row changes or none does."
+        },
+        {
+          "word": "uninterruptible",
+          "meaningVi": "không thể bị ngắt",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Focuses on the lack of interruption; atomic also covers the outcome (complete or none).",
+          "example": "The interrupt handler is uninterruptible while it updates the counter."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "an atomic operation",
+          "meaningVi": "thao tác nguyên tử",
+          "example": "Incrementing the counter must be an atomic operation, or we will lose updates.",
+          "exampleVi": "Tăng bộ đếm phải là một thao tác nguyên tử, nếu không chúng ta sẽ mất các cập nhật.",
+          "highlights": [
+            "atomic operation"
+          ]
+        },
+        {
+          "phrase": "atomic update",
+          "meaningVi": "cập nhật nguyên tử",
+          "example": "We use an atomic update so two requests cannot overwrite each other.",
+          "exampleVi": "Chúng tôi dùng cập nhật nguyên tử để hai request không ghi đè lên nhau.",
+          "highlights": [
+            "atomic update"
+          ]
+        },
+        {
+          "phrase": "an atomic transaction",
+          "meaningVi": "giao dịch nguyên tử",
+          "example": "Transferring money should be an atomic transaction: both accounts change or neither does.",
+          "exampleVi": "Chuyển tiền nên là một giao dịch nguyên tử: cả hai tài khoản cùng đổi hoặc không tài khoản nào đổi.",
+          "highlights": [
+            "atomic transaction"
+          ]
+        },
+        {
+          "phrase": "atomic commit",
+          "meaningVi": "commit nguyên tử",
+          "example": "Keep each atomic commit focused on one logical change.",
+          "exampleVi": "Giữ mỗi commit nguyên tử tập trung vào một thay đổi hợp lý.",
+          "highlights": [
+            "atomic commit"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Concurrency bug",
+          "en": "The stock counter is not atomic, so two parallel orders can both read the same value and oversell the item.",
+          "vi": "Bộ đếm tồn kho không phải nguyên tử, nên hai đơn hàng song song có thể cùng đọc một giá trị và bán lố sản phẩm.",
+          "highlights": [
+            "atomic"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Please make these two writes atomic; if the second one fails, the first should be rolled back.",
+          "vi": "Hãy làm cho hai lần ghi này nguyên tử; nếu lần thứ hai lỗi thì lần đầu phải được rollback.",
+          "highlights": [
+            "atomic"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Git workflow",
+          "en": "Our team prefers atomic commits, because they make it easy to revert a single change without side effects.",
+          "vi": "Nhóm chúng tôi thích commit nguyên tử, vì chúng giúp dễ revert một thay đổi mà không có tác dụng phụ.",
+          "highlights": [
+            "atomic"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Banking and trust",
+          "en": "Banks use atomic transactions, so when I transfer money, it either fully succeeds or fully fails, which makes me feel safe.",
+          "vi": "Ngân hàng dùng giao dịch nguyên tử, nên khi tôi chuyển tiền, nó hoặc thành công hoàn toàn hoặc thất bại hoàn toàn, điều đó khiến tôi yên tâm.",
+          "highlights": [
+            "atomic"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and security",
+          "en": "For online banking to remain trustworthy, payment systems must guarantee that each transaction is atomic and never leaves accounts in an inconsistent state.",
+          "vi": "Để ngân hàng trực tuyến đáng tin cậy, hệ thống thanh toán phải bảo đảm mỗi giao dịch là nguyên tử và không để tài khoản ở trạng thái mâu thuẫn.",
+          "highlights": [
+            "atomic"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Everyday analogy",
+          "en": "Flipping a light switch is almost atomic: the light is either on or off, never half on.",
+          "vi": "Bật công tắc đèn gần như là nguyên tử: đèn hoặc bật hoặc tắt, không bao giờ bật một nửa.",
+          "highlights": [
+            "atomic"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "partial",
+          "meaningVi": "dở dang",
+          "note": "Completed only in part, leaving data inconsistent."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "atomic",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nguyên tử"
+    },
+    {
+      "word": "atomically",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách nguyên tử"
+    },
+    {
+      "word": "atomicity",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính nguyên tử"
+    },
+    {
+      "word": "atom",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "nguyên tử"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be atomic",
+      "example": "The update is atomic.",
+      "exampleVi": "Việc cập nhật là nguyên tử."
+    },
+    {
+      "pattern": "do something atomically",
+      "example": "The counter is updated atomically.",
+      "exampleVi": "Bộ đếm được cập nhật nguyên tử."
+    },
+    {
+      "pattern": "atomic + noun",
+      "example": "an atomic write",
+      "exampleVi": "một lần ghi nguyên tử"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The operation is atomical.",
+      "correct": "The operation is atomic.",
+      "explanationVi": "Tính từ đúng là atomic, không có atomical trong nghĩa kỹ thuật."
+    },
+    {
+      "incorrect": "The function is more atomic than that one.",
+      "correct": "That function is not atomic, but this one is.",
+      "explanationVi": "Atomic là đúng hoặc sai, không so sánh hơn."
+    },
+    {
+      "incorrect": "Atomic means the operation is very small.",
+      "correct": "Atomic means the operation cannot be seen half done.",
+      "explanationVi": "Atomic không nói về kích thước nhỏ mà về việc trọn vẹn hoặc không gì cả."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "idempotent",
+      "explanationVi": "Idempotent (đã có trong từ điển): làm lại nhiều lần không đổi thêm; atomic: một lần làm là trọn vẹn hoặc không.",
+      "example": "An atomic payment may still not be idempotent if a retry charges twice."
+    },
+    {
+      "word": "thread-safe",
+      "explanationVi": "Thread-safe là thuộc tính của mã chạy đúng khi nhiều luồng dùng; atomic là cơ chế cụ thể có thể giúp đạt được điều đó.",
+      "example": "Atomic counters make the code thread-safe."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ kỹ thuật trong cơ sở dữ liệu, concurrency và Git. Nghĩa vật lý \"nguyên tử\" dùng trong khoa học.",
+  "ukUsNote": "Same in British and American English; only the vowel in the second syllable differs (UK /ɒ/, US /ɑː/).",
+  "mnemonic": "Atom (Hy Lạp: a-tomos = không chia cắt được): atomic = không thể bị cắt dở, làm trọn hoặc không làm.",
+  "usageNotes": [
+    "Nhớ ACID: Atomicity, Consistency, Isolation, Durability.",
+    "Trong Git: atomic commit = một commit, một thay đổi hợp lý.",
+    "Hỏi phỏng vấn: \"Is this operation atomic? What happens if it fails halfway?\""
+  ],
+  "relatedWords": [
+    "atomicity",
+    "transaction",
+    "race condition",
+    "idempotent",
+    "rollback"
+  ],
+  "tags": [
+    "concurrency",
+    "database",
+    "reliability"
+  ]
+}

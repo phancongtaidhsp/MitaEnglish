@@ -1,0 +1,232 @@
+{
+  "headword": "key result",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Planning",
+  "subtopic": "Goals and OKRs",
+  "pronunciation": {
+    "uk": "/ˌkiː rɪˈzʌlt/",
+    "us": "/ˌkiː rɪˈzʌlt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Danh từ ghép đếm được: a key result, three key results. Viết tắt KR. Thường theo sau là số liệu đo được: \"reduce latency from 400 ms to 200 ms\"."
+      },
+      "meaningVi": "Kết quả then chốt (KR): một thước đo cụ thể, có con số, cho biết một objective đã đạt được hay chưa trong phương pháp OKR.",
+      "definitionEn": "A specific, measurable result that shows whether a team has reached a goal it set for a period of time.",
+      "senseNoteVi": "Key result phải đo được và có hạn (ví dụ \"tăng tỷ lệ giữ chân người dùng từ 30% lên 40%\"). Nó là kết quả, không phải một đầu việc như \"viết tài liệu\".",
+      "synonyms": [
+        {
+          "word": "measurable outcome",
+          "meaningVi": "kết quả đo được",
+          "partOfSpeech": "NOUN",
+          "note": "Describes any result you can measure; key result is a fixed term in the OKR method.",
+          "example": "The measurable outcome of the pilot was a ten percent drop in complaints."
+        },
+        {
+          "word": "success metric",
+          "meaningVi": "chỉ số thành công",
+          "partOfSpeech": "NOUN",
+          "note": "The number you watch to judge success; used in product work outside OKRs too.",
+          "example": "Our success metric for the new onboarding flow is the completion rate."
+        },
+        {
+          "word": "target",
+          "meaningVi": "chỉ tiêu",
+          "partOfSpeech": "NOUN",
+          "note": "A number to reach; a key result also names the thing measured and the change expected.",
+          "example": "The team met its target of ninety-five percent test coverage."
+        },
+        {
+          "word": "milestone",
+          "meaningVi": "cột mốc",
+          "partOfSpeech": "NOUN",
+          "note": "A checkpoint on the way, not a measured result of success; do not use it as a key result.",
+          "example": "Finishing the database migration was a milestone for the project."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "define key results",
+          "meaningVi": "xác định các key result",
+          "example": "We spent the first hour of planning defining key results for each objective.",
+          "exampleVi": "Chúng tôi dành một giờ đầu của buổi lập kế hoạch để xác định các key result cho từng objective.",
+          "highlights": [
+            "defining key results"
+          ]
+        },
+        {
+          "phrase": "track a key result",
+          "meaningVi": "theo dõi một key result",
+          "example": "She tracks each key result in a shared dashboard every Friday.",
+          "exampleVi": "Chị ấy theo dõi từng key result trên một dashboard dùng chung vào mỗi thứ Sáu.",
+          "highlights": [
+            "tracks each key result"
+          ]
+        },
+        {
+          "phrase": "hit a key result",
+          "meaningVi": "đạt một key result",
+          "example": "We hit two of the three key results, but missed the revenue one.",
+          "exampleVi": "Chúng tôi đạt hai trong ba key result nhưng trượt chỉ tiêu doanh thu.",
+          "highlights": [
+            "hit two of the three key results"
+          ]
+        },
+        {
+          "phrase": "a measurable key result",
+          "meaningVi": "một key result đo được",
+          "example": "Every objective needs at least one measurable key result.",
+          "exampleVi": "Mỗi objective cần ít nhất một key result đo được.",
+          "highlights": [
+            "measurable key result"
+          ]
+        },
+        {
+          "phrase": "score a key result",
+          "meaningVi": "chấm điểm một key result",
+          "example": "At the end of the quarter, we score each key result from zero to one.",
+          "exampleVi": "Cuối quý, chúng tôi chấm điểm từng key result từ 0 đến 1.",
+          "highlights": [
+            "score each key result"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "OKR planning",
+          "en": "Our first key result is to cut the average API response time from 400 ms to 200 ms by the end of the quarter.",
+          "vi": "Key result đầu tiên của chúng ta là giảm thời gian phản hồi API trung bình từ 400 ms xuống 200 ms trước cuối quý.",
+          "highlights": [
+            "key result"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Feedback from a manager",
+          "en": "This key result is really a task; try to describe the outcome you want, not the work you plan to do.",
+          "vi": "Cái này thực ra là một đầu việc; hãy mô tả kết quả bạn muốn đạt, đừng mô tả việc bạn định làm.",
+          "highlights": [
+            "key result"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Quarterly review",
+          "en": "We missed one key result because the vendor delayed the integration, so we will carry it over to next quarter.",
+          "vi": "Chúng tôi trượt một key result vì bên nhà cung cấp trễ tích hợp, nên sẽ chuyển nó sang quý sau.",
+          "highlights": [
+            "key result"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Setting goals",
+          "en": "In my team, every goal has a key result, like \"get fifty new customers\", so we can tell clearly whether we succeeded.",
+          "vi": "Ở nhóm tôi, mỗi mục tiêu đều có một key result, như \"có thêm năm mươi khách hàng mới\", nên chúng tôi biết rõ mình có thành công hay không.",
+          "highlights": [
+            "key result"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business and management",
+          "en": "Organisations that attach a measurable key result to every ambitious goal can evaluate progress more fairly.",
+          "vi": "Các tổ chức gắn một key result đo được với mỗi mục tiêu đầy tham vọng có thể đánh giá tiến độ công bằng hơn.",
+          "highlights": [
+            "key result"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Personal growth",
+          "en": "For my reading goal this year, my key result is finishing twelve books, one per month.",
+          "vi": "Với mục tiêu đọc sách năm nay, key result của tôi là đọc xong mười hai cuốn, mỗi tháng một cuốn.",
+          "highlights": [
+            "key result"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "result",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "kết quả"
+    },
+    {
+      "word": "key",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "then chốt"
+    },
+    {
+      "word": "resultant",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "kéo theo, là kết quả của"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "Key result: verb + metric + from X to Y",
+      "example": "Key result: increase weekly active users from 5,000 to 8,000.",
+      "exampleVi": "Key result: tăng người dùng hoạt động hằng tuần từ 5.000 lên 8.000."
+    },
+    {
+      "pattern": "a key result of + noun",
+      "example": "A key result of the project was a faster build pipeline.",
+      "exampleVi": "Một kết quả then chốt của dự án là pipeline build nhanh hơn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Key result: write the migration guide.",
+      "correct": "Key result: reach 90% of teams on the new platform.",
+      "explanationVi": "Viết tài liệu là một đầu việc (task). Key result phải là kết quả đo được."
+    },
+    {
+      "incorrect": "We have many key results for one objective, about twenty.",
+      "correct": "We have three key results for one objective.",
+      "explanationVi": "Mỗi objective chỉ nên có khoảng 2–5 key result để nhóm tập trung."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "key results (general meaning)",
+      "explanationVi": "Ngoài OKR, \"key results\" còn là các kết quả quan trọng nói chung (như trong báo cáo nghiên cứu). Trong OKR nó có nghĩa chuyên biệt: thước đo của một objective.",
+      "example": "The study's key results were published in a medical journal."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard term in companies using OKRs; abbreviated as KR in chat and slides.",
+  "ukUsNote": "No difference between British and American English.",
+  "mnemonic": "Key = chìa khóa: \"key result\" là kết quả mở khóa cánh cửa objective — có nó mới biết đã mở được chưa.",
+  "usageNotes": [
+    "Quy tắc nhớ: Objective = điều muốn đạt (định tính), Key Result = bằng chứng đo được rằng đã đạt.",
+    "Một key result tốt có một con số bắt đầu, con số mục tiêu và thời hạn."
+  ],
+  "relatedWords": [
+    "objective",
+    "OKR",
+    "metric",
+    "KPI"
+  ],
+  "tags": [
+    "okr",
+    "planning"
+  ],
+  "lemma": "key result",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "priority": 4
+}

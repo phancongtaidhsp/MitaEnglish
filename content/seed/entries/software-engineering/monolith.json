@@ -1,0 +1,233 @@
+{
+  "headword": "monolith",
+  "lemma": "monolith",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "subtopic": "System structure and migration",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈmɒn.ə.lɪθ/",
+    "us": "/ˈmɑː.nə.lɪθ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "into",
+          "to",
+          "from"
+        ],
+        "notesVi": "Danh từ đếm được: a monolith, the monolith, two monoliths. Tính từ: monolithic (a monolithic architecture). Thường đi với from/to/into khi nói về chuyển đổi: break the monolith into services, migrate from a monolith to microservices."
+      },
+      "meaningVi": "Monolith (kiến trúc nguyên khối): một ứng dụng được xây và triển khai như một khối duy nhất, mọi chức năng nằm trong cùng một codebase và chạy cùng nhau.",
+      "definitionEn": "A large application built and deployed as one single unit, where all the features live in the same codebase and run together.",
+      "senseNoteVi": "Là từ trái nghĩa tự nhiên của microservices trong các buổi bàn kiến trúc. Monolith không mặc định là xấu: đội nhỏ thường làm nhanh hơn với monolith; vấn đề chỉ xuất hiện khi hệ thống và đội ngũ lớn dần. Nghĩa gốc là khối đá lớn nguyên khối; trong báo chí, từ này còn chỉ tổ chức khổng lồ, đồng nhất.",
+      "synonyms": [
+        {
+          "word": "single codebase",
+          "meaningVi": "một codebase duy nhất",
+          "partOfSpeech": "PHRASE",
+          "note": "A descriptive phrase for the main property of a monolith. It is not a name for the architecture itself.",
+          "example": "At the start we kept everything in a single codebase to move quickly."
+        },
+        {
+          "word": "all-in-one application",
+          "meaningVi": "ứng dụng tất cả trong một",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal and less precise: it describes what the user gets, not how the system is built or deployed.",
+          "example": "The first version was an all-in-one application that handled orders, billing and email."
+        },
+        {
+          "word": "big ball of mud",
+          "meaningVi": "mớ hỗn độn (code rối)",
+          "partOfSpeech": "PHRASE",
+          "note": "A humorous, negative term for a system with no clear structure. A monolith can be well organised, so the two are not interchangeable.",
+          "example": "After ten years of quick fixes, the monolith had turned into a big ball of mud."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "break up the monolith",
+          "meaningVi": "chia nhỏ monolith",
+          "example": "Our goal this year is to break up the monolith, one domain at a time.",
+          "exampleVi": "Mục tiêu năm nay của chúng tôi là chia nhỏ monolith, từng domain một.",
+          "highlights": [
+            "break up the monolith"
+          ]
+        },
+        {
+          "phrase": "a modular monolith",
+          "meaningVi": "monolith dạng module hóa",
+          "example": "For a team of six, a modular monolith is probably the safest choice.",
+          "exampleVi": "Với một đội sáu người, monolith dạng module hóa có lẽ là lựa chọn an toàn nhất.",
+          "highlights": [
+            "a modular monolith"
+          ]
+        },
+        {
+          "phrase": "migrate from a monolith",
+          "meaningVi": "chuyển đổi từ monolith",
+          "example": "We are planning to migrate from a monolith to smaller services over two years.",
+          "exampleVi": "Chúng tôi đang lên kế hoạch chuyển từ monolith sang các service nhỏ hơn trong hai năm.",
+          "highlights": [
+            "migrate from a monolith"
+          ]
+        },
+        {
+          "phrase": "a legacy monolith",
+          "meaningVi": "monolith cũ (kế thừa)",
+          "example": "The mobile app still depends on a legacy monolith written in PHP.",
+          "exampleVi": "Ứng dụng di động vẫn phụ thuộc vào một monolith cũ viết bằng PHP.",
+          "highlights": [
+            "a legacy monolith"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "Before we jump to microservices, let's be honest about what hurts in the monolith: slow deployments, or slow teams?",
+          "vi": "Trước khi nhảy sang microservices, hãy thành thật xem monolith đau ở đâu: deploy chậm hay đội ngũ chậm?",
+          "highlights": [
+            "monolith"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Migration planning",
+          "en": "We'll extract the notification feature from the monolith first because it has the fewest dependencies.",
+          "vi": "Chúng ta sẽ tách tính năng thông báo ra khỏi monolith trước vì nó có ít phụ thuộc nhất.",
+          "highlights": [
+            "monolith"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding a new teammate",
+          "en": "The monolith takes twenty minutes to build locally, so run the tests for your module only.",
+          "vi": "Monolith mất hai mươi phút để build trên máy local, nên bạn chỉ chạy test cho module của mình thôi.",
+          "highlights": [
+            "monolith"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and big companies",
+          "en": "Some huge companies feel like a monolith to me: everything is controlled from one place and it's hard for new ideas to get through.",
+          "vi": "Một số công ty khổng lồ với tôi giống như một khối nguyên khối: mọi thứ do một chỗ kiểm soát và ý tưởng mới rất khó lọt qua.",
+          "highlights": [
+            "monolith"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business – large corporations and innovation",
+          "en": "Critics argue that a corporate monolith reacts too slowly to change, whereas small, independent teams can experiment quickly and learn from failure.",
+          "vi": "Những người chỉ trích cho rằng một tập đoàn nguyên khối phản ứng quá chậm với thay đổi, trong khi các đội nhỏ độc lập có thể thử nghiệm nhanh và học từ thất bại.",
+          "highlights": [
+            "monolith"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "microservices",
+          "meaningVi": "kiến trúc microservices",
+          "note": "An architecture made of many small services, each deployed on its own; the usual contrast to a monolith."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "monolith",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "monolith, khối nguyên khối"
+    },
+    {
+      "word": "monolithic",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nguyên khối"
+    },
+    {
+      "word": "monolithically",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "theo kiểu nguyên khối (hiếm)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "break + the monolith + into + services",
+      "example": "They broke the monolith into five services.",
+      "exampleVi": "Họ đã chia monolith thành năm service."
+    },
+    {
+      "pattern": "migrate from a monolith to + microservices",
+      "example": "Migrating from a monolith to microservices is expensive.",
+      "exampleVi": "Chuyển từ monolith sang microservices rất tốn kém."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Our system is monolith.",
+      "correct": "Our system is a monolith. / Our system is monolithic.",
+      "explanationVi": "Monolith là danh từ nên cần mạo từ a; muốn dùng tính từ thì dùng monolithic."
+    },
+    {
+      "incorrect": "A monolith is always bad design.",
+      "correct": "A monolith is a deployment style, and it can be well designed.",
+      "explanationVi": "Monolith mô tả cách đóng gói và triển khai, không đồng nghĩa với thiết kế tệ."
+    },
+    {
+      "incorrect": "We have three monolith services.",
+      "correct": "We have three services and one monolith.",
+      "explanationVi": "Monolith là một khối duy nhất; khó nói \"ba monolith service\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "monolithic",
+      "explanationVi": "Monolith là danh từ (một hệ thống nguyên khối), monolithic là tính từ mô tả kiến trúc hoặc cấu trúc kiểu đó.",
+      "example": "We run a monolith, and its monolithic design makes small releases hard."
+    },
+    {
+      "word": "legacy system",
+      "explanationVi": "Legacy system nhấn vào tuổi tác và công nghệ cũ; monolith nhấn vào cấu trúc một khối. Một legacy system thường là monolith nhưng một monolith mới viết thì không phải legacy.",
+      "example": "The new billing app is a monolith, but nobody would call it a legacy system."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Common engineering term in design discussions and interviews. In general English it appears in journalism for very large, uniform organisations or institutions.",
+  "ukUsNote": "Same spelling. UK /ˈmɒn.ə.lɪθ/ (first vowel like \"on\"), US /ˈmɑː.nə.lɪθ/ (first vowel like \"father\").",
+  "mnemonic": "Mono (một) + lith (đá): \"một tảng đá\" duy nhất, muốn sửa một góc phải đẽo cả khối.",
+  "usageNotes": [
+    "Câu hay gặp trong phỏng vấn thiết kế hệ thống: \"When would you choose a monolith over microservices?\".",
+    "Dùng modular monolith để nói về một monolith có ranh giới module rõ ràng, đây là lựa chọn được nhiều đội ưa chuộng.",
+    "Khi giải thích với người không chuyên, bạn có thể nói: \"one big application that is deployed all at once\"."
+  ],
+  "relatedWords": [
+    "microservices",
+    "modular",
+    "legacy code",
+    "refactor",
+    "technical debt",
+    "coupling"
+  ],
+  "tags": [
+    "architecture",
+    "microservices",
+    "migration"
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "headword": "bus factor",
+  "lemma": "bus factor",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Collaboration",
+  "subtopic": "Team risk and shared ownership",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈbʌs ˌfæk.tə/",
+    "us": "/ˈbʌs ˌfæk.tɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Danh từ ghép đếm được nhưng thường dùng ở số ít với the: the bus factor, a bus factor of one. Nói \"low/high bus factor\" hay \"a bus factor of 1\". Cũng có cách nói lịch sự hơn: lottery factor, truck factor."
+      },
+      "meaningVi": "Số lượng thành viên tối thiểu mà nếu họ cùng nghỉ đột ngột (bị xe buýt đụng) thì dự án sẽ không thể tiếp tục vì mất kiến thức then chốt.",
+      "definitionEn": "The smallest number of team members who would have to suddenly leave for a project to be in serious trouble because nobody else knows how things work.",
+      "senseNoteVi": "Đây là cách nói đùa hơi đen tối nhưng rất phổ biến trong ngành để đo rủi ro phụ thuộc vào một vài người. Bus factor = 1 nghĩa là chỉ một người nắm hệ thống. Để lịch sự hơn, nhiều nhóm nói \"lottery factor\" (nếu ai đó trúng số rồi nghỉ). Khi nói với khách hàng hoặc sếp, nên dùng cách diễn đạt trung tính như \"key-person risk\".",
+      "synonyms": [
+        {
+          "word": "truck factor",
+          "meaningVi": "hệ số xe tải",
+          "partOfSpeech": "NOUN",
+          "note": "Same meaning, used mostly in the US. Both refer to the same idea; truck factor is slightly less common.",
+          "example": "The truck factor of the billing module is one, and that worries me."
+        },
+        {
+          "word": "lottery factor",
+          "meaningVi": "hệ số trúng số",
+          "partOfSpeech": "NOUN",
+          "note": "A softer, jokier version that avoids talking about accidents. Often used in more polite or formal meetings.",
+          "example": "Our lottery factor is low because only Lan understands the deployment scripts."
+        },
+        {
+          "word": "key-person risk",
+          "meaningVi": "rủi ro phụ thuộc người chủ chốt",
+          "partOfSpeech": "NOUN",
+          "note": "A neutral business term, used by managers and in reports. It is less vivid and not specific to software.",
+          "example": "Key-person risk is high when one engineer owns the whole payment flow."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a low bus factor",
+          "meaningVi": "bus factor thấp",
+          "example": "A low bus factor means one resignation could stop the project.",
+          "exampleVi": "Bus factor thấp nghĩa là một người nghỉ việc cũng có thể làm dự án dừng lại.",
+          "highlights": [
+            "low bus factor"
+          ]
+        },
+        {
+          "phrase": "a bus factor of one",
+          "meaningVi": "bus factor bằng một",
+          "example": "The legacy exporter has a bus factor of one: only Minh can fix it.",
+          "exampleVi": "Bộ xuất dữ liệu cũ có bus factor bằng một: chỉ Minh sửa được.",
+          "highlights": [
+            "bus factor of one"
+          ]
+        },
+        {
+          "phrase": "raise the bus factor",
+          "meaningVi": "nâng bus factor",
+          "example": "Pair programming is one way to raise the bus factor of a critical service.",
+          "exampleVi": "Pair programming là một cách để nâng bus factor của một dịch vụ quan trọng.",
+          "highlights": [
+            "raise the bus factor"
+          ]
+        },
+        {
+          "phrase": "increase the bus factor",
+          "meaningVi": "tăng bus factor",
+          "example": "Writing runbooks helped us increase the bus factor on the on-call rotation.",
+          "exampleVi": "Viết runbook giúp chúng tôi tăng bus factor cho lịch trực on-call.",
+          "highlights": [
+            "increase the bus factor"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team risk review",
+          "en": "Our bus factor is one for the Kafka setup, so let's schedule a walkthrough for the whole team.",
+          "vi": "Bus factor của chúng ta là một đối với phần Kafka, nên hãy lên lịch một buổi hướng dẫn cho cả nhóm.",
+          "highlights": [
+            "bus factor"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Hiring discussion",
+          "en": "One reason for the new hire is to improve the bus factor; we cannot depend on a single senior engineer.",
+          "vi": "Một lý do để tuyển thêm người là cải thiện bus factor; chúng ta không thể phụ thuộc vào một kỹ sư senior.",
+          "highlights": [
+            "bus factor"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Open-source project",
+          "en": "The maintainers admitted that the project's bus factor was close to one, so they invited more contributors.",
+          "vi": "Những người bảo trì thừa nhận bus factor của dự án gần bằng một, nên họ mời thêm người đóng góp.",
+          "highlights": [
+            "bus factor"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Teamwork",
+          "en": "In IT we talk about the bus factor, which is basically how risky it is when only one person knows the system.",
+          "vi": "Trong ngành IT, chúng tôi nói về bus factor, về cơ bản là mức rủi ro khi chỉ một người biết hệ thống.",
+          "highlights": [
+            "bus factor"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Workplace knowledge",
+          "en": "Organisations with a low bus factor are vulnerable, because the sudden departure of one specialist can halt entire operations.",
+          "vi": "Các tổ chức có bus factor thấp rất dễ tổn thương, vì sự ra đi đột ngột của một chuyên gia có thể làm đình trệ toàn bộ hoạt động.",
+          "highlights": [
+            "low bus factor"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family restaurant",
+          "en": "My uncle's restaurant has a terrible bus factor: only he knows the recipes, so if he is ill we have to close.",
+          "vi": "Nhà hàng của chú tôi có bus factor tệ: chỉ chú biết công thức, nên khi chú ốm là phải đóng cửa.",
+          "highlights": [
+            "bus factor"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "redundancy of knowledge",
+          "meaningVi": "sự dư thừa kiến thức",
+          "note": "Several people know the same critical thing, so the team is safer."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "bus factor",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "hệ số rủi ro phụ thuộc vào ít người"
+    },
+    {
+      "word": "truck factor",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cách gọi khác của bus factor"
+    },
+    {
+      "word": "lottery factor",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cách nói nhẹ nhàng hơn"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a bus factor of + number",
+      "example": "The module has a bus factor of two.",
+      "exampleVi": "Module có bus factor là hai."
+    },
+    {
+      "pattern": "raise / improve + the bus factor",
+      "example": "We improved the bus factor with documentation.",
+      "exampleVi": "Chúng tôi cải thiện bus factor bằng tài liệu."
+    },
+    {
+      "pattern": "the bus factor + of + system",
+      "example": "What is the bus factor of this team?",
+      "exampleVi": "Bus factor của nhóm này là bao nhiêu?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Our bus factor is very high, that is bad.",
+      "correct": "Our bus factor is very low, that is bad.",
+      "explanationVi": "Bus factor càng CAO càng tốt (nhiều người cùng nắm kiến thức). Người Việt hay nhầm vì nghĩ factor = rủi ro."
+    },
+    {
+      "incorrect": "We have a big bus factor risk.",
+      "correct": "We have a low bus factor.",
+      "explanationVi": "Không nói \"bus factor risk\"; hãy nói low bus factor hoặc key-person risk."
+    },
+    {
+      "incorrect": "The bus factor is when someone gets hit by a bus.",
+      "correct": "The bus factor measures how many people could leave before the project fails.",
+      "explanationVi": "Đây là số đo, không phải tình huống."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "lottery factor",
+      "explanationVi": "Cùng nghĩa với bus factor nhưng nhẹ nhàng hơn, thay hình ảnh tai nạn bằng việc trúng số rồi nghỉ.",
+      "example": "Let's use lottery factor in the client meeting; it sounds friendlier."
+    },
+    {
+      "word": "single point of failure",
+      "explanationVi": "Single point of failure chỉ một thành phần hệ thống mà hỏng thì cả hệ thống hỏng; bus factor nói về con người nắm kiến thức.",
+      "example": "The server is a single point of failure, and Minh is the single person who can fix it."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Thuật ngữ nửa đùa trong cộng đồng kỹ sư. Với người lạ hoặc ngữ cảnh trang trọng, hãy dùng key-person risk hoặc lottery factor.",
+  "ukUsNote": "Same in British and American English. American speakers sometimes say truck factor.",
+  "mnemonic": "Bus = xe buýt: nếu \"xe buýt\" đón mất vài người thì dự án có sống nổi không? Bus factor càng cao càng an toàn.",
+  "usageNotes": [
+    "Hỏi nhanh trong retrospective: \"What is our bus factor for this service?\"",
+    "Cách nâng bus factor: tài liệu, pair programming, luân phiên on-call, review chéo.",
+    "Có thể dùng trong báo cáo: \"We identified three modules with a bus factor of one.\""
+  ],
+  "relatedWords": [
+    "truck factor",
+    "single point of failure",
+    "knowledge sharing",
+    "runbook",
+    "on-call"
+  ],
+  "tags": [
+    "collaboration",
+    "risk",
+    "teamwork"
+  ]
+}

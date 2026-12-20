@@ -1,0 +1,258 @@
+{
+  "headword": "resign",
+  "lemma": "resign",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Career conversations",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/rɪˈzaɪn/",
+    "us": "/rɪˈzaɪn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "resigns",
+          "pastSimple": "resigned",
+          "pastParticiple": "resigned",
+          "presentParticiple": "resigning",
+          "irregular": false
+        },
+        "prepositions": [
+          "from",
+          "as",
+          "over"
+        ],
+        "notesVi": "Thường là nội động từ: resign from a job/post, resign as manager, resign over a scandal. Cũng có thể có tân ngữ trực tiếp trong tiếng Anh Mỹ và văn bản trang trọng: resign the presidency. Không dùng resign trong nghĩa 'xin nghỉ phép'."
+      },
+      "meaningVi": "Chính thức thôi việc hoặc từ chức khỏi một vị trí.",
+      "definitionEn": "To officially tell your employer that you are leaving your job or a position.",
+      "senseNoteVi": "Dùng cho việc tự nguyện chủ động nghỉ việc, thường bằng văn bản. Trong tin tức, resign hay dùng cho chính trị gia, CEO, quan chức. Nếu bị buộc thôi việc thì nói be fired/dismissed/laid off, còn be forced to resign là bị ép phải từ chức.",
+      "synonyms": [
+        {
+          "word": "quit",
+          "meaningVi": "nghỉ việc",
+          "partOfSpeech": "VERB",
+          "note": "Informal and direct; can be sudden and does not suggest a formal process, while resign sounds more official.",
+          "example": "Two engineers quit last month because of burnout."
+        },
+        {
+          "word": "step down",
+          "meaningVi": "từ chức, rời vị trí",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used for leaving a senior role such as CEO or team lead, often while staying in the company or leaving on good terms.",
+          "example": "The CTO will step down at the end of the year."
+        },
+        {
+          "word": "leave",
+          "meaningVi": "rời đi",
+          "partOfSpeech": "VERB",
+          "note": "The most neutral and general word; it does not say whether it was the person's choice or a formal act.",
+          "example": "I'm leaving the company in March to study abroad."
+        },
+        {
+          "word": "tender your resignation",
+          "meaningVi": "nộp đơn từ chức",
+          "partOfSpeech": "PHRASE",
+          "note": "Very formal; the written act of offering to resign, often found in letters and news.",
+          "example": "She tendered her resignation to the board on Friday."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "resign from your post",
+          "meaningVi": "từ chức khỏi vị trí",
+          "example": "The head of security resigned from his post after the data leak.",
+          "exampleVi": "Trưởng bộ phận bảo mật đã từ chức sau vụ rò rỉ dữ liệu.",
+          "highlights": [
+            "resigned from his post"
+          ]
+        },
+        {
+          "phrase": "resign as",
+          "meaningVi": "từ chức với tư cách",
+          "example": "She resigned as team lead but stayed on as a senior developer.",
+          "exampleVi": "Cô ấy từ chức trưởng nhóm nhưng vẫn ở lại làm lập trình viên cấp cao.",
+          "highlights": [
+            "resigned as"
+          ]
+        },
+        {
+          "phrase": "resign over",
+          "meaningVi": "từ chức vì (sự việc)",
+          "example": "The director resigned over the decision to cancel the project.",
+          "exampleVi": "Giám đốc từ chức vì quyết định hủy dự án.",
+          "highlights": [
+            "resigned over"
+          ]
+        },
+        {
+          "phrase": "threaten to resign",
+          "meaningVi": "dọa từ chức",
+          "example": "Several engineers threatened to resign if the release date was not moved.",
+          "exampleVi": "Một số kỹ sư dọa từ chức nếu ngày phát hành không được dời lại.",
+          "highlights": [
+            "threatened to resign"
+          ]
+        },
+        {
+          "phrase": "resign with immediate effect",
+          "meaningVi": "từ chức có hiệu lực ngay lập tức",
+          "example": "He resigned with immediate effect, so the team had no time to plan a handover.",
+          "exampleVi": "Anh ấy từ chức có hiệu lực ngay, nên cả nhóm không có thời gian lên kế hoạch bàn giao.",
+          "highlights": [
+            "resigned with immediate effect"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Informing the manager",
+          "en": "I'm sorry to say this, but I've decided to resign, and my last day will be the end of next month.",
+          "vi": "Tôi rất tiếc phải nói điều này, nhưng tôi đã quyết định nghỉ việc, và ngày làm việc cuối cùng của tôi sẽ là cuối tháng sau.",
+          "highlights": [
+            "resign"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team announcement",
+          "en": "Khoa has resigned to join a startup, so we need to plan how to cover his services.",
+          "vi": "Khoa đã nghỉ việc để sang một startup, nên chúng ta cần lên kế hoạch ai sẽ đảm nhận các service của anh ấy.",
+          "highlights": [
+            "resigned"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Writing a resignation email",
+          "en": "Please accept this email as formal notice that I am resigning from my position as backend engineer.",
+          "vi": "Vui lòng xem email này là thông báo chính thức rằng tôi xin thôi việc ở vị trí kỹ sư backend.",
+          "highlights": [
+            "resigning"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "I'd only resign if I had another offer, because in my country a stable job is considered very important.",
+          "vi": "Tôi chỉ nghỉ việc nếu đã có một lời mời khác, vì ở nước tôi một công việc ổn định được xem là rất quan trọng.",
+          "highlights": [
+            "resign"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government and responsibility",
+          "en": "When a minister makes a serious mistake, many people believe he or she should resign rather than wait to be dismissed.",
+          "vi": "Khi một bộ trưởng mắc sai lầm nghiêm trọng, nhiều người cho rằng họ nên từ chức thay vì chờ bị sa thải.",
+          "highlights": [
+            "resign"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "News and conversation",
+          "en": "The football coach resigned last night after the team lost five matches in a row.",
+          "vi": "Huấn luyện viên đội bóng đã từ chức tối qua sau khi đội thua năm trận liên tiếp.",
+          "highlights": [
+            "resigned"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "hire",
+          "meaningVi": "tuyển dụng",
+          "note": "To employ someone."
+        },
+        {
+          "word": "stay on",
+          "meaningVi": "ở lại",
+          "note": "To remain in a job or role instead of leaving."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "resign",
+      "partOfSpeech": "VERB",
+      "meaningVi": "từ chức, thôi việc"
+    },
+    {
+      "word": "resignation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự từ chức; đơn xin thôi việc"
+    },
+    {
+      "word": "resigned",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "cam chịu (be resigned to)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "resign + from + a job/position",
+      "example": "He resigned from the committee last week.",
+      "exampleVi": "Anh ấy đã rời ủy ban vào tuần trước."
+    },
+    {
+      "pattern": "resign + as + a role",
+      "example": "She resigned as project manager.",
+      "exampleVi": "Cô ấy từ chức quản lý dự án."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I resigned my job two months ago.",
+      "correct": "I resigned from my job two months ago.",
+      "explanationVi": "Trong tiếng Anh hằng ngày, resign thường đi với from + job. Dạng resign + trực tiếp tân ngữ chỉ gặp với một số chức vụ lớn (resign the presidency)."
+    },
+    {
+      "incorrect": "I want to resign the company.",
+      "correct": "I want to resign from the company. / I want to quit the company.",
+      "explanationVi": "Phải có giới từ from sau resign khi nói rời công ty; quit thì đi thẳng với tân ngữ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "quit / hand in your notice",
+      "explanationVi": "Resign là thôi việc chính thức; quit mang tính thân mật hơn và có thể đột ngột. Hand in your notice nhấn vào hành động nộp thông báo, chưa chắc là ngày nghỉ cuối cùng.",
+      "example": "He quit on the spot, but she resigned properly and worked out her notice."
+    },
+    {
+      "word": "resign yourself to",
+      "explanationVi": "Resign yourself to là một nghĩa hoàn toàn khác: chấp nhận miễn cưỡng điều không thể thay đổi.",
+      "example": "After the third delay, we resigned ourselves to missing the launch date."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to formal; very common in news and in HR contexts. Colleagues often say quit or leave in casual conversation.",
+  "ukUsNote": "Same in British and American English; the written word is the same (resignation).",
+  "mnemonic": "Liên tưởng: re + sign — 'ký lại' tờ giấy xin nghỉ để từ bỏ vị trí.",
+  "usageNotes": [
+    "Resign luôn là hành động chính thức của người đi; công ty chấm dứt hợp đồng thì dùng dismiss, fire hoặc lay off.",
+    "Thường thêm 'to + động từ' khi nói mục đích: resign to start a business."
+  ],
+  "relatedWords": [
+    "resignation letter",
+    "notice period",
+    "step down",
+    "quit",
+    "hand over"
+  ],
+  "tags": [
+    "career",
+    "hr"
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "headword": "rehearse",
+  "lemma": "rehearse",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Presentations",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/rɪˈhɜːs/",
+    "us": "/rɪˈhɝːs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "rehearses",
+          "pastSimple": "rehearsed",
+          "pastParticiple": "rehearsed",
+          "presentParticiple": "rehearsing",
+          "irregular": false
+        },
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Vừa là ngoại động từ (rehearse a speech) vừa là nội động từ (they rehearsed for hours). Giới từ for + sự kiện: rehearse for the demo. Danh từ: rehearsal /rɪˈhɜː.səl/. Chú ý chính tả: rehearse, không phải \"rehears\"."
+      },
+      "meaningVi": "Diễn tập, tập dượt kỹ càng một bài nói, màn trình diễn hoặc kịch bản trước khi làm thật.",
+      "definitionEn": "To practise a speech, a performance or a plan several times so that you are ready for the real event.",
+      "senseNoteVi": "Nhấn mạnh tập nhiều lần và có chuẩn bị bài bản. Với bài thuyết trình, rehearse nghe nghiêm túc hơn run through. Cũng có nghĩa \"nhẩm lại trong đầu\" (rehearse what to say) và \"lặp lại một lập luận quen thuộc\" (nghĩa trang trọng).",
+      "synonyms": [
+        {
+          "word": "practise",
+          "meaningVi": "luyện tập",
+          "partOfSpeech": "VERB",
+          "note": "General word for repeating something to improve; it does not need an audience or a full performance.",
+          "example": "He practises his talk while walking to work."
+        },
+        {
+          "word": "prepare",
+          "meaningVi": "chuẩn bị",
+          "partOfSpeech": "VERB",
+          "note": "Much wider; it includes research and writing, not only repeating aloud.",
+          "example": "We prepared the slides but did not have time to rehearse."
+        },
+        {
+          "word": "run through",
+          "meaningVi": "chạy thử",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Less formal and often quicker than rehearse.",
+          "example": "Let's run through the opening one more time."
+        },
+        {
+          "word": "go over",
+          "meaningVi": "xem lại, tập lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; suggests checking details again rather than a full practice.",
+          "example": "She went over her answers before the interview."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "rehearse a presentation",
+          "meaningVi": "tập dượt bài thuyết trình",
+          "example": "I rehearsed the presentation with my mentor twice.",
+          "exampleVi": "Tôi tập dượt bài thuyết trình với người hướng dẫn hai lần.",
+          "highlights": [
+            "rehearsed the presentation"
+          ]
+        },
+        {
+          "phrase": "rehearse a speech",
+          "meaningVi": "tập bài phát biểu",
+          "example": "The best man rehearsed his speech in front of the mirror.",
+          "exampleVi": "Phù rể tập bài phát biểu trước gương.",
+          "highlights": [
+            "rehearsed his speech"
+          ]
+        },
+        {
+          "phrase": "rehearse for something",
+          "meaningVi": "tập cho một sự kiện",
+          "example": "The choir rehearses for the concert every Friday.",
+          "exampleVi": "Dàn hợp xướng tập cho buổi hòa nhạc mỗi thứ Sáu.",
+          "highlights": [
+            "rehearses for the concert"
+          ]
+        },
+        {
+          "phrase": "rehearse what to say",
+          "meaningVi": "nhẩm lại điều sẽ nói",
+          "example": "Before the call, I rehearsed what to say in case the client was upset.",
+          "exampleVi": "Trước cuộc gọi, tôi nhẩm lại điều sẽ nói phòng khi khách hàng không vui.",
+          "highlights": [
+            "rehearsed what to say"
+          ]
+        },
+        {
+          "phrase": "rehearse an argument",
+          "meaningVi": "lặp lại một lập luận",
+          "example": "The two sides simply rehearsed their old arguments at the meeting.",
+          "exampleVi": "Hai bên chỉ lặp lại các lập luận cũ trong cuộc họp.",
+          "highlights": [
+            "rehearsed their old arguments"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Preparing a conference talk",
+          "en": "I'd like to rehearse the talk with you tomorrow, so you can tell me where the explanation is unclear.",
+          "vi": "Tôi muốn tập dượt bài nói với bạn ngày mai, để bạn chỉ ra chỗ nào giải thích chưa rõ.",
+          "highlights": [
+            "rehearse"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Before a client call",
+          "en": "We rehearsed the demo twice on the staging server, but the network still failed during the call.",
+          "vi": "Chúng tôi diễn tập bản demo hai lần trên máy chủ staging, nhưng mạng vẫn hỏng trong lúc gọi.",
+          "highlights": [
+            "rehearsed"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident response",
+          "en": "Our team rehearses the disaster recovery plan every quarter, so everyone knows their role when something goes wrong.",
+          "vi": "Nhóm chúng tôi diễn tập kế hoạch khôi phục sau thảm họa mỗi quý, để mọi người biết vai trò của mình khi có sự cố.",
+          "highlights": [
+            "rehearses"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you were nervous",
+          "en": "I rehearsed my self-introduction many times because I was nervous about speaking English in front of foreign colleagues.",
+          "vi": "Tôi tập đi tập lại phần tự giới thiệu vì tôi lo khi nói tiếng Anh trước đồng nghiệp nước ngoài.",
+          "highlights": [
+            "rehearsed"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education and skills",
+          "en": "Students who rehearse their presentations in advance tend to feel less anxious and communicate their ideas more effectively.",
+          "vi": "Những sinh viên tập dượt bài thuyết trình từ trước thường ít lo lắng hơn và truyền đạt ý tưởng hiệu quả hơn.",
+          "highlights": [
+            "rehearse"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Theatre",
+          "en": "My niece rehearsed her part in the school play every evening for a month.",
+          "vi": "Cháu gái tôi tập vai của nó trong vở kịch ở trường mỗi tối trong một tháng.",
+          "highlights": [
+            "rehearsed"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "rehearse",
+      "partOfSpeech": "VERB",
+      "meaningVi": "diễn tập"
+    },
+    {
+      "word": "rehearsal",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "buổi diễn tập"
+    },
+    {
+      "word": "rehearsed",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã tập sẵn"
+    },
+    {
+      "word": "unrehearsed",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không chuẩn bị trước"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "rehearse + noun",
+      "example": "She rehearsed her lines.",
+      "exampleVi": "Cô ấy tập lời thoại."
+    },
+    {
+      "pattern": "rehearse + for + noun",
+      "example": "We rehearse for the launch.",
+      "exampleVi": "Chúng tôi tập cho buổi ra mắt."
+    },
+    {
+      "pattern": "hold a rehearsal",
+      "example": "We held a dress rehearsal.",
+      "exampleVi": "Chúng tôi tổ chức một buổi diễn tập tổng duyệt."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I rehearsal my talk.",
+      "correct": "I rehearse my talk. / I did a rehearsal.",
+      "explanationVi": "Rehearsal là danh từ; rehearse là động từ."
+    },
+    {
+      "incorrect": "We rehearsed about the demo.",
+      "correct": "We rehearsed the demo.",
+      "explanationVi": "Rehearse là ngoại động từ, không cần about."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "revise",
+      "explanationVi": "Revise (Anh) = ôn lại kiến thức; rehearse = tập diễn, tập nói. Không dùng rehearse cho việc ôn bài thi.",
+      "example": "I revised for the exam, then rehearsed my presentation."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thông dụng trong thuyết trình, âm nhạc, sân khấu; hơi trang trọng hơn practise nhưng vẫn dùng bình thường.",
+  "ukUsNote": "Dùng giống nhau ở Anh và Mỹ; phát âm: Anh /rɪˈhɜːs/, Mỹ /rɪˈhɝːs/.",
+  "mnemonic": "Mẹo nhớ: re- (lại) + hearse (nghe giống \"hers\") → lặp lại phần của cô ấy (her's) nhiều lần.",
+  "usageNotes": [
+    "Collocation tốt: a dress rehearsal (buổi tổng duyệt), rehearse in front of the mirror.",
+    "Trước bài nói quan trọng, nên rehearse với thời gian thật để biết mình nói bao lâu."
+  ],
+  "relatedWords": [
+    "practise",
+    "dress rehearsal",
+    "run through",
+    "prepare"
+  ],
+  "tags": [
+    "presentation",
+    "practice"
+  ],
+  "subtopic": "Practising before performing"
+}

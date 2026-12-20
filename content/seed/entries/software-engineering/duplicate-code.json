@@ -1,0 +1,221 @@
+{
+  "headword": "duplicate code",
+  "lemma": "duplicate code",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "subtopic": "Repetition and the DRY principle",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌdjuː.plɪ.kət ˈkəʊd/",
+    "us": "/ˌduː.plə.kət ˈkoʊd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in",
+          "across"
+        ],
+        "notesVi": "Danh từ không đếm được: some duplicate code, a lot of duplicate code. Duplicate ở đây là tính từ (đọc /ˈdjuː.plɪ.kət/); động từ duplicate đọc khác (/ˈdjuː.plɪ.keɪt/). Đồng nghĩa phổ biến: duplicated code, code duplication."
+      },
+      "meaningVi": "Code trùng lặp: cùng một đoạn logic xuất hiện ở nhiều nơi trong codebase, thường do sao chép và dán thay vì dùng chung một hàm hoặc module.",
+      "definitionEn": "The same piece of logic written in more than one place in a program, usually because someone copied and pasted it.",
+      "senseNoteVi": "Là một code smell kinh điển. Vấn đề chính: khi sửa lỗi hoặc đổi yêu cầu, bạn phải nhớ sửa ở mọi bản sao, và rất dễ sót. Liên quan đến nguyên tắc DRY (Don't Repeat Yourself). Tuy vậy, hai đoạn code giống nhau về hình thức nhưng khác về lý do tồn tại đôi khi nên giữ riêng; đừng gom lại vội.",
+      "synonyms": [
+        {
+          "word": "code duplication",
+          "meaningVi": "sự trùng lặp code",
+          "partOfSpeech": "NOUN",
+          "note": "A very close alternative, but it names the problem or the process. Duplicate code names the repeated code itself.",
+          "example": "Code duplication between the two services made every bug fix twice the work."
+        },
+        {
+          "word": "copy-pasted code",
+          "meaningVi": "code copy-paste",
+          "partOfSpeech": "NOUN",
+          "note": "Informal and a little critical: it suggests how the repetition was created, not only that it exists.",
+          "example": "Half of these controllers are copy-pasted code with different variable names."
+        },
+        {
+          "word": "redundant code",
+          "meaningVi": "code dư thừa",
+          "partOfSpeech": "NOUN",
+          "note": "Code that is not needed, which may or may not be a copy. It is wider than duplicate code.",
+          "example": "Remove the redundant code, because the same check already happens in the middleware."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "remove duplicate code",
+          "meaningVi": "loại bỏ code trùng lặp",
+          "example": "I'd like to remove duplicate code by moving the validation into one shared function.",
+          "exampleVi": "Tôi muốn loại bỏ code trùng lặp bằng cách chuyển phần validate vào một hàm dùng chung.",
+          "highlights": [
+            "remove duplicate code"
+          ]
+        },
+        {
+          "phrase": "a lot of duplicate code",
+          "meaningVi": "rất nhiều code trùng lặp",
+          "example": "There's a lot of duplicate code between the REST and GraphQL layers.",
+          "exampleVi": "Có rất nhiều code trùng lặp giữa tầng REST và tầng GraphQL.",
+          "highlights": [
+            "a lot of duplicate code"
+          ]
+        },
+        {
+          "phrase": "extract duplicate code",
+          "meaningVi": "tách code trùng lặp ra",
+          "example": "Let's extract duplicate code into a helper and add a unit test for it.",
+          "exampleVi": "Hãy tách code trùng lặp ra thành một hàm hỗ trợ và thêm unit test cho nó.",
+          "highlights": [
+            "extract duplicate code"
+          ]
+        },
+        {
+          "phrase": "detect duplicate code",
+          "meaningVi": "phát hiện code trùng lặp",
+          "example": "SonarQube can detect duplicate code across the whole repository.",
+          "exampleVi": "SonarQube có thể phát hiện code trùng lặp trong toàn bộ repository.",
+          "highlights": [
+            "detect duplicate code"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request review",
+          "en": "These two handlers contain duplicate code for parsing the date, so a bug in one will probably exist in the other.",
+          "vi": "Hai handler này có code trùng lặp để parse ngày, nên lỗi ở cái này có lẽ cũng tồn tại ở cái kia.",
+          "highlights": [
+            "duplicate code"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Tech debt planning",
+          "en": "We should clean up duplicate code in the pricing module before adding another discount type.",
+          "vi": "Chúng ta nên dọn code trùng lặp trong module pricing trước khi thêm một loại giảm giá nữa.",
+          "highlights": [
+            "duplicate code"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Mentoring a junior",
+          "en": "Copying the function is quick, but you'll create duplicate code that we have to maintain forever.",
+          "vi": "Sao chép hàm thì nhanh, nhưng em sẽ tạo ra code trùng lặp mà chúng ta phải bảo trì mãi mãi.",
+          "highlights": [
+            "duplicate code"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a skill you learned",
+          "en": "When I started coding I copied the same block everywhere, and my senior told me that duplicate code makes every change twice as hard, so I learned to write reusable functions.",
+          "vi": "Khi mới tập code, tôi copy cùng một đoạn khắp nơi, và anh senior bảo rằng code trùng lặp khiến mỗi thay đổi khó gấp đôi, nên tôi học cách viết các hàm có thể tái sử dụng.",
+          "highlights": [
+            "duplicate code"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – quality in software development",
+          "en": "Eliminating duplicate code is often cited as a key practice, because a single source of truth is easier to test and correct than several scattered copies.",
+          "vi": "Loại bỏ code trùng lặp thường được nhắc tới như một thực hành then chốt, vì một nguồn sự thật duy nhất dễ kiểm thử và sửa hơn nhiều bản sao rải rác.",
+          "highlights": [
+            "duplicate code"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "duplicate code",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "code trùng lặp"
+    },
+    {
+      "word": "duplicate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "sao chép, lặp lại"
+    },
+    {
+      "word": "duplication",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự trùng lặp"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "duplicate code + between/across + A and B",
+      "example": "We found duplicate code across five microservices.",
+      "exampleVi": "Chúng tôi tìm thấy code trùng lặp giữa năm microservice."
+    },
+    {
+      "pattern": "get rid of / remove + duplicate code",
+      "example": "Extracting a shared library helped us get rid of duplicate code.",
+      "exampleVi": "Tách ra một thư viện dùng chung giúp chúng tôi loại bỏ code trùng lặp."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "There are two duplicate codes in this class.",
+      "correct": "There is some duplicate code in this class. / There are two duplicated blocks.",
+      "explanationVi": "Code không đếm được. Muốn đếm hãy nói blocks, snippets hoặc copies."
+    },
+    {
+      "incorrect": "I will duplicate code this function.",
+      "correct": "I will duplicate this function. / I will remove the duplicate code.",
+      "explanationVi": "Duplicate là động từ (sao chép) hoặc tính từ (trùng lặp), không dùng cả hai cùng lúc theo kiểu này."
+    },
+    {
+      "incorrect": "Duplicate code is only the same text.",
+      "correct": "Duplicate code can also be code that has different names but does the same thing.",
+      "explanationVi": "Trùng lặp về logic cũng là trùng lặp, dù tên biến hay định dạng khác nhau."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "boilerplate",
+      "explanationVi": "Boilerplate là phần khung lặp lại mà ngôn ngữ hay framework bắt buộc phải viết. Duplicate code là logic bị chép ra nhiều nơi và thường nên gom lại bằng một hàm.",
+      "example": "A required constructor is boilerplate; two copies of the same tax rule are duplicate code."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard engineering vocabulary in code reviews, refactoring and quality reports. Neutral, but \"copy-pasted code\" sounds more critical.",
+  "ukUsNote": "Same in both varieties. Pronounce the adjective /ˈdjuː.plɪ.kət/ (UK) or /ˈduː.plə.kət/ (US), ending in a weak \"kət\", unlike the verb ending in \"-keɪt\".",
+  "mnemonic": "Duplicate = bản sao: hai tờ giấy photocopy; sửa một tờ mà quên tờ kia thì thông tin sẽ mâu thuẫn nhau.",
+  "usageNotes": [
+    "Câu quen thuộc khi review: \"Can we extract this duplicate code into a shared function?\".",
+    "Nhắc đến DRY (Don't Repeat Yourself) để giải thích lý do khi góp ý.",
+    "Cẩn thận với việc gom quá sớm: \"A little duplication is better than the wrong abstraction.\""
+  ],
+  "relatedWords": [
+    "DRY",
+    "refactor",
+    "code smell",
+    "abstraction",
+    "boilerplate",
+    "technical debt"
+  ],
+  "tags": [
+    "code-quality",
+    "refactoring",
+    "dry"
+  ]
+}

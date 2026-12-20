@@ -1,0 +1,256 @@
+{
+  "headword": "run over time",
+  "lemma": "run over time",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Meetings",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌrʌn ˌəʊ.və ˈtaɪm/",
+    "us": "/ˌrʌn ˌoʊ.vɚ ˈtaɪm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "runs over time",
+          "pastSimple": "ran over time",
+          "pastParticiple": "run over time",
+          "presentParticiple": "running over time",
+          "irregular": false
+        },
+        "prepositions": [
+          "by"
+        ],
+        "notesVi": "Nội động từ. Chủ ngữ thường là meeting, session, call, presentation. Thêm by + khoảng thời gian: ran over time by ten minutes. Run là động từ bất quy tắc: run – ran – run."
+      },
+      "meaningVi": "Kéo dài quá thời gian đã định (cuộc họp, buổi thuyết trình, sự kiện).",
+      "definitionEn": "To continue for longer than the planned or scheduled time.",
+      "senseNoteVi": "Chủ yếu nói về cuộc họp hoặc sự kiện có giờ kết thúc cố định. Có thể dùng cả \"run over\" ngắn gọn: \"The call ran over.\" Mang sắc thái hơi tiêu cực vì làm hỏng lịch của người khác.",
+      "synonyms": [
+        {
+          "word": "overrun",
+          "meaningVi": "kéo dài quá giờ",
+          "partOfSpeech": "VERB",
+          "note": "Single word, a bit more formal; can also be used for budgets (overrun the budget).",
+          "example": "The workshop overran by half an hour."
+        },
+        {
+          "word": "go over time",
+          "meaningVi": "quá giờ",
+          "partOfSpeech": "PHRASE",
+          "note": "Almost identical and slightly more general; used for people as well as events.",
+          "example": "Please don't go over time, because the room is booked after you."
+        },
+        {
+          "word": "drag on",
+          "meaningVi": "kéo dài lê thê",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Suggests the event feels too long and boring, not just late.",
+          "example": "The retrospective dragged on because nobody wanted to make a decision."
+        },
+        {
+          "word": "overshoot",
+          "meaningVi": "vượt quá",
+          "partOfSpeech": "VERB",
+          "note": "Usually used for a time limit or target (overshoot the slot), less common than the others for meetings.",
+          "example": "I overshot my ten-minute slot because I added extra slides."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "the meeting ran over time",
+          "meaningVi": "cuộc họp bị kéo dài quá giờ",
+          "example": "The meeting ran over time again, so I joined the next one late.",
+          "exampleVi": "Cuộc họp lại kéo dài quá giờ nên tôi vào cuộc họp tiếp theo trễ.",
+          "highlights": [
+            "ran over time"
+          ]
+        },
+        {
+          "phrase": "run over time by ten minutes",
+          "meaningVi": "quá giờ mười phút",
+          "example": "Our demo ran over time by ten minutes.",
+          "exampleVi": "Buổi demo của chúng tôi quá giờ mười phút.",
+          "highlights": [
+            "ran over time"
+          ]
+        },
+        {
+          "phrase": "keep from running over time",
+          "meaningVi": "tránh bị quá giờ",
+          "example": "A strict agenda helps us keep from running over time.",
+          "exampleVi": "Một chương trình họp chặt chẽ giúp chúng tôi tránh bị quá giờ.",
+          "highlights": [
+            "running over time"
+          ]
+        },
+        {
+          "phrase": "tend to run over time",
+          "meaningVi": "thường bị quá giờ",
+          "example": "Our Friday retrospectives tend to run over time.",
+          "exampleVi": "Các buổi retrospective thứ Sáu của chúng tôi thường bị quá giờ.",
+          "highlights": [
+            "run over time"
+          ]
+        },
+        {
+          "phrase": "risk running over time",
+          "meaningVi": "có nguy cơ quá giờ",
+          "example": "If we add another topic, we risk running over time.",
+          "exampleVi": "Nếu thêm một chủ đề nữa, chúng ta có nguy cơ bị quá giờ.",
+          "highlights": [
+            "running over time"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "The standup is supposed to take fifteen minutes, but it keeps running over time because we start debugging in the call.",
+          "vi": "Buổi standup lẽ ra chỉ mất mười lăm phút, nhưng nó cứ bị quá giờ vì chúng ta bắt đầu debug ngay trong cuộc gọi.",
+          "highlights": [
+            "running over time"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Cross-timezone call",
+          "en": "Sorry, I have to drop off, because our call with the Berlin team has run over time and my next meeting is starting.",
+          "vi": "Xin lỗi, tôi phải rời đi vì cuộc gọi với đội Berlin đã quá giờ và cuộc họp tiếp theo của tôi sắp bắt đầu.",
+          "highlights": [
+            "run over time"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Presentation",
+          "en": "I'll keep the demo short so we don't run over time and cut into the Q&A.",
+          "vi": "Tôi sẽ để buổi demo ngắn để chúng ta không quá giờ và làm mất thời gian hỏi đáp.",
+          "highlights": [
+            "run over time"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you were late",
+          "en": "Once a lecture ran over time, so I missed my bus and had to walk home in the rain.",
+          "vi": "Có lần một bài giảng kéo dài quá giờ nên tôi lỡ chuyến xe buýt và phải đi bộ về nhà dưới mưa.",
+          "highlights": [
+            "ran over time"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work and productivity",
+          "en": "Meetings that routinely run over time reduce productivity because employees lose the hours they had set aside for focused work.",
+          "vi": "Những cuộc họp thường xuyên quá giờ làm giảm năng suất vì nhân viên mất những giờ vốn dành cho công việc cần tập trung.",
+          "highlights": [
+            "run over time"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Cinema",
+          "en": "The film ran over time, so we missed the last train.",
+          "vi": "Bộ phim chiếu quá giờ nên chúng tôi lỡ chuyến tàu cuối.",
+          "highlights": [
+            "ran over time"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "finish early",
+          "meaningVi": "kết thúc sớm",
+          "note": "To end before the scheduled time."
+        },
+        {
+          "word": "wrap up on time",
+          "meaningVi": "kết thúc đúng giờ",
+          "note": "To end exactly as planned."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "run over",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "quá giờ / cán qua"
+    },
+    {
+      "word": "overrun",
+      "partOfSpeech": "VERB",
+      "meaningVi": "vượt quá"
+    },
+    {
+      "word": "overrun",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự vượt quá (thời gian, ngân sách)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "something + runs over time (by + amount)",
+      "example": "The review ran over time by twenty minutes.",
+      "exampleVi": "Buổi review quá giờ hai mươi phút."
+    },
+    {
+      "pattern": "be careful not to + run over time",
+      "example": "Be careful not to run over time during the handover.",
+      "exampleVi": "Cẩn thận đừng bị quá giờ trong buổi bàn giao."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The meeting was run over time.",
+      "correct": "The meeting ran over time.",
+      "explanationVi": "Run over time là nội động từ, không dùng bị động. Chủ ngữ tự \"chạy quá giờ\"."
+    },
+    {
+      "incorrect": "We have run out time.",
+      "correct": "We have run out of time. / We are running over time.",
+      "explanationVi": "Run out of time = hết thời gian. Run over time = vượt quá giờ đã định. Đừng thiếu \"of\" và đừng nhầm hai cụm."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "run out of time",
+      "explanationVi": "Hết thời gian còn lại (chưa kịp làm xong). Run over time là đã quá giờ kết thúc dự kiến.",
+      "example": "We ran out of time before we reached the last agenda item."
+    },
+    {
+      "word": "run over (someone)",
+      "explanationVi": "Nghĩa khác: cán qua người/vật bằng xe. Cụm \"run over\" một mình cũng có thể chỉ quá giờ, tùy ngữ cảnh.",
+      "example": "A cyclist was nearly run over outside the office."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; usable in speech, chat and email. Polite phrasing: \"I'm conscious we're running over time.\"",
+  "ukUsNote": "Both varieties use run over time; the US pronunciation has /oʊ/ and rhotic /ɚ/.",
+  "mnemonic": "Run over = chạy tràn qua vạch: thời gian như vạch đích, họp chạy vượt qua vạch giờ kết thúc.",
+  "usageNotes": [
+    "Người điều phối thường nhắc: \"We're running over time, so let's take this offline.\"",
+    "Có thể bỏ \"time\": \"The call ran over by ten minutes.\""
+  ],
+  "relatedWords": [
+    "timebox",
+    "wrap up",
+    "agenda",
+    "overrun",
+    "behind schedule"
+  ],
+  "tags": [
+    "meeting",
+    "time"
+  ]
+}

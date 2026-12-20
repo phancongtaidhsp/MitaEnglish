@@ -1,0 +1,255 @@
+{
+  "headword": "challenge an assumption",
+  "lemma": "challenge an assumption",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Disagreeing politely",
+  "subtopic": "Questioning ideas",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌtʃæl.ɪndʒ ən əˈsʌmp.ʃən/",
+    "us": "/ˌtʃæl.ɪndʒ ən əˈsʌmp.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "challenges an assumption",
+          "pastSimple": "challenged an assumption",
+          "pastParticiple": "challenged an assumption",
+          "presentParticiple": "challenging an assumption",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Động từ challenge chia theo thì: challenges / challenged / challenging. Tân ngữ là assumption(s), belief, idea. Hay nói challenge the assumption that + mệnh đề."
+      },
+      "meaningVi": "Đặt câu hỏi với một giả định, thử thách một điều mà mọi người mặc nhiên cho là đúng.",
+      "definitionEn": "To question an idea that people accept as true without checking, and show that it may be wrong.",
+      "senseNoteVi": "Thường mang nghĩa tích cực trong họp kỹ thuật, nghiên cứu và đổi mới: không phải tranh cãi với người, mà kiểm tra lại điều mọi người đang tin. Khác với 'argue with someone'.",
+      "synonyms": [
+        {
+          "word": "question an assumption",
+          "meaningVi": "đặt nghi vấn về một giả định",
+          "partOfSpeech": "VERB",
+          "note": "Slightly softer and more neutral; 'challenge' suggests you are also offering a reason or alternative.",
+          "example": "Let's question that assumption before we build anything."
+        },
+        {
+          "word": "test an assumption",
+          "meaningVi": "kiểm chứng một giả định",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on checking it with evidence, for example with an experiment, rather than just doubting it.",
+          "example": "We tested the assumption that users want more filters."
+        },
+        {
+          "word": "dispute a claim",
+          "meaningVi": "phản bác một nhận định",
+          "partOfSpeech": "VERB",
+          "note": "About a statement of fact rather than a hidden belief; more adversarial.",
+          "example": "The vendor disputed the claim that the outage was their fault."
+        },
+        {
+          "word": "overturn a belief",
+          "meaningVi": "lật ngược một niềm tin",
+          "partOfSpeech": "VERB",
+          "note": "Stronger: the old belief is actually proved wrong, not just questioned.",
+          "example": "The study overturned the belief that older adults cannot learn languages."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "challenge the assumption that",
+          "meaningVi": "thách thức giả định rằng",
+          "example": "The experiment challenged the assumption that faster always means better.",
+          "exampleVi": "Thí nghiệm này thách thức giả định rằng nhanh hơn luôn có nghĩa là tốt hơn.",
+          "highlights": [
+            "challenged the assumption that"
+          ]
+        },
+        {
+          "phrase": "challenge common assumptions",
+          "meaningVi": "thách thức những giả định phổ biến",
+          "example": "Good engineers are not afraid to challenge common assumptions.",
+          "exampleVi": "Kỹ sư giỏi không ngại thách thức những giả định phổ biến.",
+          "highlights": [
+            "challenge common assumptions"
+          ]
+        },
+        {
+          "phrase": "challenge underlying assumptions",
+          "meaningVi": "chất vấn các giả định nền tảng",
+          "example": "The review challenged the underlying assumptions in our forecast.",
+          "exampleVi": "Buổi review đã chất vấn các giả định nền tảng trong bản dự báo của chúng tôi.",
+          "highlights": [
+            "challenged the underlying assumptions"
+          ]
+        },
+        {
+          "phrase": "challenge an assumption about",
+          "meaningVi": "chất vấn một giả định về",
+          "example": "Her presentation challenged an assumption about how remote teams collaborate.",
+          "exampleVi": "Bài thuyết trình của cô ấy chất vấn một giả định về cách các nhóm làm việc từ xa cộng tác.",
+          "highlights": [
+            "challenged an assumption about"
+          ]
+        },
+        {
+          "phrase": "dare to challenge assumptions",
+          "meaningVi": "dám thách thức giả định",
+          "example": "Startups that dare to challenge assumptions often find new markets.",
+          "exampleVi": "Các startup dám thách thức giả định thường tìm ra những thị trường mới.",
+          "highlights": [
+            "dare to challenge assumptions"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Before we add another cache, I want to challenge an assumption: do we actually know the database is the bottleneck?",
+          "vi": "Trước khi thêm một cache nữa, tôi muốn đặt lại một giả định: chúng ta có thật sự biết database là điểm nghẽn không?",
+          "highlights": [
+            "challenge an assumption"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Product planning",
+          "en": "The junior designer challenged our assumption that users read the onboarding text, and the heatmap proved her right.",
+          "vi": "Bạn designer mới vào đã đặt lại giả định của chúng ta rằng người dùng đọc phần hướng dẫn, và heatmap chứng minh bạn ấy đúng.",
+          "highlights": [
+            "challenged our assumption"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a colleague",
+          "en": "I don't mean to be difficult, but I'd like to challenge the assumption that the client will approve the budget this month.",
+          "vi": "Tôi không có ý gây khó khăn, nhưng tôi muốn đặt lại giả định rằng khách hàng sẽ duyệt ngân sách trong tháng này.",
+          "highlights": [
+            "challenge the assumption"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Education",
+          "en": "I believe teachers should encourage students to challenge assumptions, not just memorise what the textbook says.",
+          "vi": "Tôi tin rằng giáo viên nên khuyến khích học sinh thách thức các giả định chứ không chỉ học thuộc sách giáo khoa.",
+          "highlights": [
+            "challenge assumptions"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Science and society",
+          "en": "Scientific progress often begins when researchers challenge an assumption that has gone unquestioned for decades.",
+          "vi": "Tiến bộ khoa học thường bắt đầu khi các nhà nghiên cứu đặt lại một giả định đã không bị nghi ngờ suốt nhiều thập kỷ.",
+          "highlights": [
+            "challenge an assumption"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel planning",
+          "en": "My sister challenged my assumption that cheap flights are always inconvenient, and she found a great direct one.",
+          "vi": "Chị tôi phản bác giả định của tôi rằng vé rẻ thì luôn bất tiện, và chị ấy tìm được một chuyến bay thẳng rất tốt.",
+          "highlights": [
+            "challenged my assumption"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "accept at face value",
+          "meaningVi": "chấp nhận một cách hiển nhiên",
+          "note": "To believe something without checking it."
+        },
+        {
+          "word": "take for granted",
+          "meaningVi": "coi là đương nhiên",
+          "note": "To assume something is true or will always be there."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "challenge",
+      "partOfSpeech": "VERB",
+      "meaningVi": "thách thức, đặt nghi vấn"
+    },
+    {
+      "word": "challenging",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đầy thử thách"
+    },
+    {
+      "word": "assume",
+      "partOfSpeech": "VERB",
+      "meaningVi": "cho rằng, giả định"
+    },
+    {
+      "word": "assumption",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "giả định"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "challenge + the/an assumption + that + clause",
+      "example": "We challenged the assumption that users prefer dark mode.",
+      "exampleVi": "Chúng tôi thách thức giả định rằng người dùng thích chế độ tối."
+    },
+    {
+      "pattern": "challenge + assumptions + about + noun",
+      "example": "Her talk challenges assumptions about older workers.",
+      "exampleVi": "Bài nói của cô ấy thách thức những giả định về người lao động lớn tuổi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to challenge to the assumption.",
+      "correct": "We need to challenge the assumption.",
+      "explanationVi": "Challenge là ngoại động từ, không cần giới từ 'to' trước tân ngữ."
+    },
+    {
+      "incorrect": "He challenged me about my assumption.",
+      "correct": "He challenged my assumption.",
+      "explanationVi": "Tân ngữ của challenge là assumption. 'Challenge someone' lại có nghĩa là thách thức ai đó (thi đấu, tranh luận)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "make an assumption",
+      "explanationVi": "Make an assumption là đưa ra một giả định, còn challenge an assumption là nghi ngờ nó. Hai cụm đối lập về hành động.",
+      "example": "Don't make an assumption without data; instead, challenge it."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong họp kỹ thuật, kinh doanh và học thuật. Mang sắc thái xây dựng, nhất là khi kèm dữ liệu hoặc câu hỏi mở.",
+  "ukUsNote": "Anh-Anh và Anh-Mỹ giống nhau.",
+  "mnemonic": "Liên tưởng: 'challenge' như thách đấu — bạn 'thách đấu' với một giả định để xem nó có đứng vững không.",
+  "usageNotes": [
+    "Dùng như một lời mở đầu lịch sự: 'I'd like to challenge one assumption here.'",
+    "Nên nêu rõ điều bạn nghi ngờ và đề xuất cách kiểm chứng."
+  ],
+  "relatedWords": [
+    "assumption",
+    "hypothesis",
+    "premise",
+    "devil's advocate",
+    "validate"
+  ],
+  "tags": [
+    "critical thinking",
+    "meetings"
+  ]
+}

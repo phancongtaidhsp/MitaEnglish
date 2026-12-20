@@ -1,0 +1,250 @@
+{
+  "headword": "give and take",
+  "lemma": "give and take",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Negotiation",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌɡɪv ən ˈteɪk/",
+    "us": "/ˌɡɪv ən ˈteɪk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "between"
+        ],
+        "notesVi": "Danh từ không đếm được, không có \"a/the\" trong nghĩa thông thường: \"a bit of give and take\", \"some give and take\". Đi với: need/involve/require/be a matter of give and take. Phát âm nhấn vào \"give\" và \"take\"."
+      },
+      "meaningVi": "Sự nhường nhịn qua lại; mỗi bên đều chịu nhượng bộ một chút để đạt thỏa thuận hoặc giữ mối quan hệ tốt.",
+      "definitionEn": "The willingness of both sides to accept some of what they want and let go of some, so they can work well together.",
+      "senseNoteVi": "Dùng khi nói về quan hệ hoặc quá trình thương lượng bền vững (đồng nghiệp, vợ chồng, đối tác), nhấn mạnh sự có đi có lại. Khác \"compromise\": compromise là một thỏa thuận cụ thể, còn give and take là thái độ qua lại liên tục.",
+      "synonyms": [
+        {
+          "word": "compromise",
+          "meaningVi": "sự thỏa hiệp",
+          "partOfSpeech": "NOUN",
+          "note": "A specific agreement in which each side gives something up; give and take is the ongoing attitude behind it.",
+          "example": "After a long talk, both teams accepted a compromise on the release date."
+        },
+        {
+          "word": "reciprocity",
+          "meaningVi": "sự có đi có lại",
+          "partOfSpeech": "NOUN",
+          "note": "Formal; the idea that favours are returned. It does not stress giving up something.",
+          "example": "A good open-source community depends on reciprocity between contributors."
+        },
+        {
+          "word": "mutual accommodation",
+          "meaningVi": "sự nhường nhịn lẫn nhau",
+          "partOfSpeech": "PHRASE",
+          "note": "Formal and a little heavy; describes the adjusting of both sides to each other.",
+          "example": "Pair programming only works with mutual accommodation between two styles."
+        },
+        {
+          "word": "flexibility",
+          "meaningVi": "sự linh hoạt",
+          "partOfSpeech": "NOUN",
+          "note": "One side being willing to adjust; it does not require the other side to adjust too.",
+          "example": "The client showed flexibility on the scope, but we had to move the date."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a bit of give and take",
+          "meaningVi": "chút nhường nhịn qua lại",
+          "example": "Any good partnership needs a bit of give and take.",
+          "exampleVi": "Bất kỳ mối quan hệ đối tác tốt nào cũng cần chút nhường nhịn qua lại.",
+          "highlights": [
+            "give and take"
+          ]
+        },
+        {
+          "phrase": "a lot of give and take",
+          "meaningVi": "nhiều sự nhường nhịn",
+          "example": "Remote collaboration involves a lot of give and take over meeting times.",
+          "exampleVi": "Làm việc từ xa đòi hỏi nhiều sự nhường nhịn về giờ họp.",
+          "highlights": [
+            "give and take"
+          ]
+        },
+        {
+          "phrase": "healthy give and take",
+          "meaningVi": "sự có đi có lại lành mạnh",
+          "example": "I like the healthy give and take in our design reviews.",
+          "exampleVi": "Tôi thích sự có đi có lại lành mạnh trong các buổi design review của chúng ta.",
+          "highlights": [
+            "give and take"
+          ]
+        },
+        {
+          "phrase": "a matter of give and take",
+          "meaningVi": "vấn đề của sự nhường nhịn",
+          "example": "Pricing is always a matter of give and take.",
+          "exampleVi": "Giá cả luôn là vấn đề của sự nhường nhịn.",
+          "highlights": [
+            "give and take"
+          ]
+        },
+        {
+          "phrase": "require give and take",
+          "meaningVi": "cần sự nhường nhịn",
+          "example": "Sharing a flat requires give and take from everyone.",
+          "exampleVi": "Ở chung nhà đòi hỏi sự nhường nhịn từ mọi người.",
+          "highlights": [
+            "give and take"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Contract negotiation",
+          "en": "We're close to a deal, but it will take some give and take on both the budget and the delivery date.",
+          "vi": "Chúng ta gần đạt được thỏa thuận, nhưng cần chút nhường nhịn cả về ngân sách lẫn ngày giao.",
+          "highlights": [
+            "give and take"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Working with product",
+          "en": "The best relationship between engineering and product is a healthy give and take: they respect our estimates and we respect their priorities.",
+          "vi": "Mối quan hệ tốt nhất giữa engineering và product là sự có đi có lại lành mạnh: họ tôn trọng ước lượng của chúng tôi và chúng tôi tôn trọng thứ tự ưu tiên của họ.",
+          "highlights": [
+            "give and take"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Code review is a bit of give and take: I'll accept your naming if you accept my test structure.",
+          "vi": "Code review là sự nhường nhịn qua lại: tôi chấp nhận cách đặt tên của bạn nếu bạn chấp nhận cấu trúc test của tôi.",
+          "highlights": [
+            "give and take"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Relationships",
+          "en": "I think every good friendship needs some give and take, because you can't always have things your own way.",
+          "vi": "Tôi nghĩ mọi tình bạn tốt đều cần chút nhường nhịn, vì bạn không thể lúc nào cũng làm theo ý mình.",
+          "highlights": [
+            "give and take"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Family and society",
+          "en": "Successful marriages are built on give and take rather than on one partner's constant sacrifice.",
+          "vi": "Những cuộc hôn nhân thành công được xây dựng trên sự nhường nhịn qua lại chứ không phải sự hy sinh liên tục của một người.",
+          "highlights": [
+            "give and take"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Housemates",
+          "en": "Living with three roommates takes a lot of give and take, especially about the bathroom schedule.",
+          "vi": "Sống chung với ba người bạn cùng phòng cần rất nhiều sự nhường nhịn, nhất là về lịch dùng phòng tắm.",
+          "highlights": [
+            "give and take"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "stubbornness",
+          "meaningVi": "sự cứng đầu",
+          "note": "Refusing to change your position at all."
+        },
+        {
+          "word": "one-sidedness",
+          "meaningVi": "sự một chiều",
+          "note": "Only one party gives or benefits."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "give",
+      "partOfSpeech": "VERB",
+      "meaningVi": "cho, nhường"
+    },
+    {
+      "word": "take",
+      "partOfSpeech": "VERB",
+      "meaningVi": "nhận"
+    },
+    {
+      "word": "give-and-take",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có đi có lại (dùng trước danh từ, hiếm)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "(some/a bit of/a lot of) give and take + (between A and B)",
+      "example": "There was a lot of give and take between design and engineering.",
+      "exampleVi": "Có rất nhiều sự nhường nhịn giữa design và engineering."
+    },
+    {
+      "pattern": "It's all about + give and take",
+      "example": "Negotiation is all about give and take.",
+      "exampleVi": "Thương lượng thực chất là chuyện nhường nhịn qua lại."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need a give and take.",
+      "correct": "We need some give and take.",
+      "explanationVi": "Đây là danh từ không đếm được nên không dùng \"a\"; dùng some / a bit of / a lot of."
+    },
+    {
+      "incorrect": "She gave and took in the meeting.",
+      "correct": "There was some give and take in the meeting.",
+      "explanationVi": "Cụm này là thành ngữ danh từ, không chia như hai động từ rời nhau."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "compromise",
+      "explanationVi": "Compromise là kết quả thỏa thuận cụ thể (đếm được); give and take là tinh thần, quá trình qua lại. Trong thương lượng, give and take dẫn tới compromise.",
+      "example": "Through give and take, we reached a compromise on the schedule."
+    },
+    {
+      "word": "give or take",
+      "explanationVi": "Give or take + số = xấp xỉ, hoàn toàn khác nghĩa.",
+      "example": "The migration took ten hours, give or take."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and friendly; common in business and everyday talk, also in writing about relationships.",
+  "ukUsNote": "Used identically in British and American English.",
+  "mnemonic": "Give and take = cho và nhận như đôi bàn tay: một tay đưa, một tay nhận, nên hai bên đều có.",
+  "usageNotes": [
+    "Thường dùng cho mối quan hệ lâu dài (đối tác, đồng nghiệp), ít dùng cho một thương vụ chỉ một lần.",
+    "Hay đi sau \"some/a little/a lot of\", hoặc trong cấu trúc \"It's all about give and take.\""
+  ],
+  "relatedWords": [
+    "compromise",
+    "meet halfway",
+    "reciprocity",
+    "flexibility",
+    "common ground"
+  ],
+  "tags": [
+    "negotiation",
+    "relationships"
+  ]
+}

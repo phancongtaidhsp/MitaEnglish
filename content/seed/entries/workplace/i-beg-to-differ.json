@@ -1,0 +1,250 @@
+{
+  "headword": "I beg to differ",
+  "lemma": "I beg to differ",
+  "type": "EXPRESSION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Disagreeing politely",
+  "subtopic": "Strong formal disagreement",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌaɪ ˌbeɡ tə ˈdɪf.ər/",
+    "us": "/ˌaɪ ˌbeɡ tə ˈdɪf.ɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "begs to differ",
+          "pastSimple": "begged to differ",
+          "pastParticiple": "begged to differ",
+          "presentParticiple": "begging to differ",
+          "irregular": false
+        },
+        "prepositions": [
+          "on",
+          "about",
+          "with"
+        ],
+        "notesVi": "Cố định ở thì hiện tại: 'I beg to differ'. Có thể thêm: I beg to differ on/about + vấn đề, hoặc I beg to differ with + người. Hiếm khi dùng ở thì quá khứ."
+      },
+      "meaningVi": "Tôi xin phép không đồng ý (cách nói lịch sự nhưng khá mạnh, trang trọng).",
+      "definitionEn": "A polite but firm way of saying that you think someone else is wrong.",
+      "senseNoteVi": "Lịch sự về hình thức nhưng nghe khá cứng và có thể mang giọng phản bác mạnh, hơi cổ điển. Phù hợp khi bạn tự tin vào lập luận của mình; trong họp thân mật có thể gây căng thẳng.",
+      "synonyms": [
+        {
+          "word": "I disagree",
+          "meaningVi": "tôi không đồng ý",
+          "partOfSpeech": "PHRASE",
+          "note": "Plain and direct; neutral in tone, while 'I beg to differ' sounds more formal and a little dramatic.",
+          "example": "I disagree; the data shows the opposite trend."
+        },
+        {
+          "word": "I see it differently",
+          "meaningVi": "tôi nhìn nhận khác",
+          "partOfSpeech": "PHRASE",
+          "note": "Softer and more collaborative; it invites discussion rather than challenging the speaker.",
+          "example": "I see it differently, because the customers we interviewed liked the old layout."
+        },
+        {
+          "word": "I take a different view",
+          "meaningVi": "tôi có quan điểm khác",
+          "partOfSpeech": "PHRASE",
+          "note": "Formal and calm; often used in reports or meetings with senior people.",
+          "example": "I take a different view on whether we should rewrite the service."
+        },
+        {
+          "word": "I'm afraid I don't agree",
+          "meaningVi": "tôi e là tôi không đồng ý",
+          "partOfSpeech": "PHRASE",
+          "note": "Polite and apologetic; less forceful than 'I beg to differ'.",
+          "example": "I'm afraid I don't agree that the release can wait."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "I beg to differ on",
+          "meaningVi": "tôi xin phép không đồng ý về",
+          "example": "I beg to differ on the timeline; two weeks is not enough for this migration.",
+          "exampleVi": "Tôi xin phép không đồng ý về lịch trình; hai tuần là không đủ cho đợt migration này.",
+          "highlights": [
+            "I beg to differ on"
+          ]
+        },
+        {
+          "phrase": "I'm afraid I beg to differ",
+          "meaningVi": "tôi e là tôi xin không đồng ý",
+          "example": "I'm afraid I beg to differ; the tests were passing before that change.",
+          "exampleVi": "Tôi e là tôi xin không đồng ý; các test vẫn pass trước khi có thay đổi đó.",
+          "highlights": [
+            "I'm afraid I beg to differ"
+          ]
+        },
+        {
+          "phrase": "I must beg to differ",
+          "meaningVi": "tôi buộc phải không đồng ý",
+          "example": "With respect, I must beg to differ, as the contract clearly states otherwise.",
+          "exampleVi": "Xin phép, tôi buộc phải không đồng ý, vì hợp đồng ghi rõ điều ngược lại.",
+          "highlights": [
+            "I must beg to differ"
+          ]
+        },
+        {
+          "phrase": "beg to differ with",
+          "meaningVi": "không đồng ý với (ai)",
+          "example": "I would beg to differ with the claim that remote work hurts creativity.",
+          "exampleVi": "Tôi xin phép không đồng ý với nhận định rằng làm việc từ xa làm giảm sự sáng tạo.",
+          "highlights": [
+            "beg to differ with"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture meeting",
+          "en": "You say the monolith is easier to maintain, but I beg to differ; our deployments have become much slower.",
+          "vi": "Anh nói monolith dễ bảo trì hơn, nhưng tôi xin phép không đồng ý; việc deploy của chúng ta chậm đi nhiều.",
+          "highlights": [
+            "beg to differ"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Client call",
+          "en": "With respect, I beg to differ. Our logs show that the request never reached our servers.",
+          "vi": "Xin phép, tôi không đồng ý. Log của chúng tôi cho thấy request chưa bao giờ đến server của chúng tôi.",
+          "highlights": [
+            "beg to differ"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack thread with a senior director",
+          "en": "I beg to differ on one point: the budget covers only three of the five regions.",
+          "vi": "Tôi xin phép không đồng ý ở một điểm: ngân sách chỉ đủ cho ba trong năm khu vực.",
+          "highlights": [
+            "beg to differ"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and society",
+          "en": "Some people say children spend too much time on tablets, but I beg to differ, as many apps actually help them learn faster.",
+          "vi": "Một số người nói trẻ em dùng máy tính bảng quá nhiều, nhưng tôi không đồng ý, vì nhiều ứng dụng thực sự giúp các em học nhanh hơn.",
+          "highlights": [
+            "beg to differ"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education",
+          "en": "Critics argue that exams measure only memory, but I beg to differ, since well-designed tests also assess reasoning.",
+          "vi": "Các nhà phê bình cho rằng bài thi chỉ đo trí nhớ, nhưng tôi không đồng ý, vì những bài kiểm tra được thiết kế tốt còn đánh giá cả khả năng lập luận.",
+          "highlights": [
+            "beg to differ"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Chatting with a friend",
+          "en": "You think the old café was better? I beg to differ; the new one has much better coffee.",
+          "vi": "Bạn nghĩ quán cà phê cũ ngon hơn à? Tôi không đồng ý đâu; quán mới có cà phê ngon hơn nhiều.",
+          "highlights": [
+            "beg to differ"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "I couldn't agree more",
+          "meaningVi": "tôi hoàn toàn đồng ý",
+          "note": "Shows strong agreement."
+        },
+        {
+          "word": "I'm with you on that",
+          "meaningVi": "tôi đồng tình với bạn",
+          "note": "Informal agreement."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "beg",
+      "partOfSpeech": "VERB",
+      "meaningVi": "xin, van nài"
+    },
+    {
+      "word": "differ",
+      "partOfSpeech": "VERB",
+      "meaningVi": "khác, bất đồng"
+    },
+    {
+      "word": "difference",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự khác biệt"
+    },
+    {
+      "word": "different",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "khác"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "I beg to differ + (on/about + noun)",
+      "example": "I beg to differ on that estimate.",
+      "exampleVi": "Tôi xin phép không đồng ý với ước tính đó."
+    },
+    {
+      "pattern": "I would beg to differ + (with + person/claim)",
+      "example": "I would beg to differ with her conclusion.",
+      "exampleVi": "Tôi xin phép không đồng ý với kết luận của cô ấy."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I beg to disagree.",
+      "correct": "I beg to differ.",
+      "explanationVi": "Cụm cố định là 'beg to differ'. 'Beg to disagree' nghe sai với người bản ngữ."
+    },
+    {
+      "incorrect": "I beg your differ.",
+      "correct": "I beg to differ.",
+      "explanationVi": "Sau beg là to + động từ nguyên mẫu (differ), không phải your."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "I beg your pardon",
+      "explanationVi": "'I beg your pardon' là xin lỗi hoặc nhờ nhắc lại câu vừa nói; 'I beg to differ' là bày tỏ sự không đồng ý. Cả hai đều có 'beg' nhưng nghĩa khác hẳn.",
+      "example": "I beg your pardon? Could you say that again?"
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Trang trọng, hơi cổ điển và có thể nghe mỉa mai nếu nói với giọng gay gắt. Dùng ít trong chat; thích hợp khi phản bác công khai nhưng vẫn giữ phép lịch sự.",
+  "ukUsNote": "Dùng được ở cả Anh và Mỹ; người Anh thấy tự nhiên hơn một chút, người Mỹ có thể thấy hơi cầu kỳ.",
+  "mnemonic": "Liên tưởng: 'beg' (xin) + 'differ' (khác) = 'xin phép được khác ý' — nghe nhẹ nhàng nhưng thực chất là phản đối rõ ràng.",
+  "usageNotes": [
+    "Hay đi sau một nhận định của người khác: 'You say X, but I beg to differ.'",
+    "Nên đưa lý do hoặc dữ liệu ngay sau đó, nếu không câu nói nghe như bật lại."
+  ],
+  "relatedWords": [
+    "I disagree",
+    "with all due respect",
+    "push back",
+    "take issue with",
+    "counterargument"
+  ],
+  "tags": [
+    "disagreement",
+    "formal"
+  ]
+}

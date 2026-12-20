@@ -1,0 +1,237 @@
+{
+  "headword": "payload",
+  "lemma": "payload",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "API design",
+  "subtopic": "The data a request or message carries",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈpeɪ.ləʊd/",
+    "us": "/ˈpeɪ.loʊd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "in"
+        ],
+        "notesVi": "Danh từ đếm được (a payload, payloads). Mẫu: the payload of a request / message; a payload in JSON; payload size. Thường đứng trước danh từ khác: payload size, payload format, payload schema."
+      },
+      "meaningVi": "Payload (phần dữ liệu chính): phần nội dung thực sự mà một request, response hoặc thông điệp mang theo, không tính phần tiêu đề hay thông tin điều khiển.",
+      "definitionEn": "The main data that a request or message carries from one system to another, not counting the extra details used to send it.",
+      "senseNoteVi": "Trong HTTP, payload thường là body của request hoặc response (ví dụ chuỗi JSON). Với hàng đợi như Kafka, payload là nội dung của thông điệp. Kỹ sư hay nói \"the payload is too large\" (dữ liệu quá lớn) hoặc \"validate the payload\" (kiểm tra dữ liệu gửi lên). Trong an ninh mạng, payload còn là phần mã độc thực thi sau khi khai thác lỗ hổng; đó là nghĩa khác, ít dùng trong thiết kế API.",
+      "synonyms": [
+        {
+          "word": "request body",
+          "meaningVi": "phần thân của request",
+          "partOfSpeech": "PHRASE",
+          "note": "Specific to HTTP requests. Payload is wider: it also covers responses and queue messages.",
+          "example": "The request body must be valid JSON."
+        },
+        {
+          "word": "message body",
+          "meaningVi": "phần thân thông điệp",
+          "partOfSpeech": "PHRASE",
+          "note": "Usually used for emails and queue messages; payload is the more common term for APIs and events.",
+          "example": "Each Kafka record carries a small message body and some headers."
+        },
+        {
+          "word": "content",
+          "meaningVi": "nội dung",
+          "partOfSpeech": "NOUN",
+          "note": "A very general word. It does not make clear that you mean the data part of a message, unlike payload.",
+          "example": "The content of the notification is stored as text."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "the request payload",
+          "meaningVi": "payload của request",
+          "example": "The request payload includes the user ID and a list of product IDs.",
+          "exampleVi": "Payload của request gồm ID người dùng và danh sách ID sản phẩm.",
+          "highlights": [
+            "request payload"
+          ]
+        },
+        {
+          "phrase": "a JSON payload",
+          "meaningVi": "một payload JSON",
+          "example": "The webhook sends a JSON payload each time an order changes status.",
+          "exampleVi": "Webhook gửi một payload JSON mỗi khi đơn hàng đổi trạng thái.",
+          "highlights": [
+            "a JSON payload"
+          ]
+        },
+        {
+          "phrase": "payload size",
+          "meaningVi": "kích thước payload",
+          "example": "We reject any request when the payload size is above 1 MB.",
+          "exampleVi": "Chúng tôi từ chối mọi request khi kích thước payload lớn hơn 1 MB.",
+          "highlights": [
+            "payload size"
+          ]
+        },
+        {
+          "phrase": "validate the payload",
+          "meaningVi": "kiểm tra payload",
+          "example": "The gateway validates the payload against the schema before it reaches the service.",
+          "exampleVi": "Gateway kiểm tra payload theo schema trước khi nó tới dịch vụ.",
+          "highlights": [
+            "validates the payload"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging with a teammate",
+          "en": "The 400 error appears because the payload is missing the currency field, which the new schema marks as required.",
+          "vi": "Lỗi 400 xuất hiện vì payload thiếu trường currency, trường mà schema mới đánh dấu là bắt buộc.",
+          "highlights": [
+            "payload"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance discussion",
+          "en": "Mobile users on slow networks suffer when the payload contains every field, so let's return only what the screen needs.",
+          "vi": "Người dùng di động mạng chậm bị ảnh hưởng khi payload chứa mọi trường, nên hãy chỉ trả về những gì màn hình cần.",
+          "highlights": [
+            "payload"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Writing API documentation",
+          "en": "Add an example payload for each webhook event so partners can test their handlers without asking us.",
+          "vi": "Hãy thêm payload ví dụ cho mỗi sự kiện webhook để đối tác có thể kiểm thử handler mà không cần hỏi chúng ta.",
+          "highlights": [
+            "payload"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem you solved",
+          "en": "I once spent a whole afternoon on a bug that turned out to be a small mistake in the payload I was sending, which was a little embarrassing.",
+          "vi": "Có lần tôi mất cả buổi chiều cho một lỗi hóa ra là một sai sót nhỏ trong payload tôi gửi đi, điều đó hơi xấu hổ.",
+          "highlights": [
+            "payload"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – privacy",
+          "en": "Developers should keep the payload of every request as small as possible, since sending unnecessary personal details increases the damage if the data is ever leaked.",
+          "vi": "Lập trình viên nên giữ payload của mỗi request nhỏ nhất có thể, vì gửi những thông tin cá nhân không cần thiết làm tăng thiệt hại nếu dữ liệu bị lộ.",
+          "highlights": [
+            "payload"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Explaining to a non-technical friend",
+          "en": "Think of a parcel: the address on the box is like the header, and what's inside is the payload.",
+          "vi": "Hãy nghĩ tới một bưu kiện: địa chỉ trên hộp giống như phần header, còn thứ bên trong là payload.",
+          "highlights": [
+            "payload"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "header",
+          "meaningVi": "phần tiêu đề (header)",
+          "note": "The control information sent with a message, as opposed to the data itself."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "payload",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phần dữ liệu chính"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the payload of + request / message",
+      "example": "The payload of the event is a small JSON object.",
+      "exampleVi": "Payload của sự kiện là một đối tượng JSON nhỏ."
+    },
+    {
+      "pattern": "payload + noun",
+      "example": "The payload schema changed.",
+      "exampleVi": "Schema của payload đã thay đổi."
+    },
+    {
+      "pattern": "send / include / validate + a payload",
+      "example": "Send the payload as JSON.",
+      "exampleVi": "Gửi payload dưới dạng JSON."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The API has a big payload.",
+      "correct": "The request payload is big. / The API returns a large payload.",
+      "explanationVi": "Payload là dữ liệu của một request/response cụ thể, không phải thuộc tính của cả API."
+    },
+    {
+      "incorrect": "I send the payload to the header.",
+      "correct": "I send the payload in the body.",
+      "explanationVi": "Payload nằm trong body; header chứa thông tin điều khiển."
+    },
+    {
+      "incorrect": "The payloads is invalid.",
+      "correct": "The payload is invalid. / The payloads are invalid.",
+      "explanationVi": "Payload đếm được: số ít đi với is, số nhiều (payloads) đi với are."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "header",
+      "explanationVi": "Header là siêu dữ liệu đi kèm (loại nội dung, token); payload là nội dung dữ liệu chính.",
+      "example": "The token is in the header, and the order details are in the payload."
+    },
+    {
+      "word": "load",
+      "explanationVi": "Load nói về khối lượng công việc hoặc tải lên hệ thống, không phải dữ liệu của một request.",
+      "example": "A heavy load on the server can slow down a request with a small payload."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật hằng ngày trong họp, tài liệu API và Slack. Ngoài ngành công nghệ, payload còn nghĩa là trọng tải của tên lửa hoặc xe tải.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. IPA khác nhau ở nguyên âm thứ hai: UK /ˈpeɪ.ləʊd/, US /ˈpeɪ.loʊd/.",
+  "mnemonic": "Pay (trả) + load (tải): thứ thực sự có giá trị phải chở đi, giống hàng hóa trên xe tải, còn bao bì và giấy tờ là phần phụ.",
+  "usageNotes": [
+    "Khi báo lỗi API, dán payload đã được che dữ liệu nhạy cảm.",
+    "Giữ payload nhỏ bằng cách chỉ trả về các trường client cần.",
+    "Nói \"payload\" cho cả request, response lẫn thông điệp trong hàng đợi."
+  ],
+  "relatedWords": [
+    "request body",
+    "header",
+    "schema",
+    "JSON",
+    "webhook",
+    "serialization",
+    "endpoint"
+  ],
+  "tags": [
+    "api",
+    "http",
+    "messaging"
+  ]
+}

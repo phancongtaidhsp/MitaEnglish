@@ -1,0 +1,228 @@
+{
+  "headword": "overlap hours",
+  "lemma": "overlap hours",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Remote and cross-cultural teams",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈəʊ.və.læp ˌaʊəz/",
+    "us": "/ˈoʊ.vɚ.læp ˌaʊɚz/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Thường dùng ở số nhiều (overlap hours) vì là khoảng thời gian chung; số ít overlap hour hiếm hơn, chỉ khi nói đúng một giờ. Hay đi với the: the overlap hours between Vietnam and Germany."
+      },
+      "meaningVi": "Những giờ làm việc trùng nhau giữa các thành viên ở múi giờ khác nhau, khi cả nhóm có thể họp hoặc trao đổi trực tiếp.",
+      "definitionEn": "The hours when people in different time zones are all at work, so they can talk to each other live.",
+      "senseNoteVi": "Rất hay gặp trong nhóm làm việc từ xa: Vietnam (UTC+7) và châu Âu chỉ trùng vài giờ buổi sáng/chiều. Overlap hours thường được dùng để xếp họp, pair programming, hỏi đáp trực tiếp; việc còn lại làm không đồng bộ (asynchronous).",
+      "synonyms": [
+        {
+          "word": "common working hours",
+          "meaningVi": "giờ làm việc chung",
+          "partOfSpeech": "NOUN",
+          "note": "Plain description with the same meaning; it is longer and more general than overlap hours.",
+          "example": "We only have two common working hours with the New York team."
+        },
+        {
+          "word": "shared hours",
+          "meaningVi": "giờ chung",
+          "partOfSpeech": "NOUN",
+          "note": "Informal and short; used in chat and in speech.",
+          "example": "Let's keep our shared hours for meetings and do coding outside them."
+        },
+        {
+          "word": "core hours",
+          "meaningVi": "giờ làm cốt lõi",
+          "partOfSpeech": "NOUN",
+          "note": "Hours when everyone in a flexible company must be available; it does not need different time zones.",
+          "example": "Our core hours are from ten to three."
+        },
+        {
+          "word": "the overlap",
+          "meaningVi": "khoảng trùng",
+          "partOfSpeech": "NOUN",
+          "note": "Short spoken form, often used with the in conversation.",
+          "example": "The overlap is only 90 minutes, so we need to plan carefully."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "limited overlap hours",
+          "meaningVi": "ít giờ trùng",
+          "example": "With only limited overlap hours, we move most discussions into written updates.",
+          "exampleVi": "Vì chỉ có ít giờ trùng, chúng tôi chuyển phần lớn thảo luận sang cập nhật bằng văn bản.",
+          "highlights": [
+            "limited overlap hours"
+          ]
+        },
+        {
+          "phrase": "maximise the overlap hours",
+          "meaningVi": "tận dụng tối đa giờ trùng",
+          "example": "I shifted my schedule slightly to maximise the overlap hours with the US team.",
+          "exampleVi": "Tôi dịch lịch làm việc một chút để tận dụng tối đa giờ trùng với nhóm ở Mỹ.",
+          "highlights": [
+            "maximise the overlap hours"
+          ]
+        },
+        {
+          "phrase": "during the overlap hours",
+          "meaningVi": "trong những giờ trùng",
+          "example": "Please schedule reviews during the overlap hours, so both sides can join.",
+          "exampleVi": "Hãy xếp các buổi review vào giờ trùng để cả hai bên cùng tham gia.",
+          "highlights": [
+            "during the overlap hours"
+          ]
+        },
+        {
+          "phrase": "a few overlap hours",
+          "meaningVi": "vài giờ trùng",
+          "example": "We have a few overlap hours each morning, which is enough for a quick standup.",
+          "exampleVi": "Mỗi sáng chúng tôi có vài giờ trùng, đủ cho một buổi standup ngắn.",
+          "highlights": [
+            "a few overlap hours"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Planning with a European team",
+          "en": "Our overlap hours are from 1 pm to 5 pm Vietnam time, so let's book the design review in that window.",
+          "vi": "Giờ trùng của chúng ta là từ 1 giờ đến 5 giờ chiều theo giờ Việt Nam, nên hãy đặt buổi review thiết kế trong khung đó.",
+          "highlights": [
+            "overlap hours"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message",
+          "en": "I will be online until 10 pm to cover the overlap hours with the London team, then I will start later tomorrow.",
+          "vi": "Tôi sẽ online đến 10 giờ tối để phủ giờ trùng với nhóm London, rồi mai tôi bắt đầu muộn hơn.",
+          "highlights": [
+            "overlap hours"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Working agreement",
+          "en": "Because our overlap hours are short, we agreed to write clear pull request descriptions, so that reviewers do not need a call.",
+          "vi": "Vì giờ trùng ngắn, chúng tôi thống nhất viết mô tả pull request rõ ràng để người review không cần gọi.",
+          "highlights": [
+            "overlap hours"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Work and technology",
+          "en": "In my job we work with people in different countries, so overlap hours are very important to organise meetings.",
+          "vi": "Trong công việc, chúng tôi làm với người ở nhiều nước, nên giờ trùng rất quan trọng để sắp xếp họp.",
+          "highlights": [
+            "overlap hours"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work and employment",
+          "en": "Employees in global teams with few overlap hours often need flexible schedules, which can improve their work-life balance but also blur the boundary between work and rest.",
+          "vi": "Nhân viên trong các nhóm toàn cầu có ít giờ trùng thường cần lịch làm linh hoạt, điều này có thể cải thiện cân bằng công việc – cuộc sống nhưng cũng làm mờ ranh giới giữa làm việc và nghỉ ngơi.",
+          "highlights": [
+            "overlap hours"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family abroad",
+          "en": "My brother lives in Canada, so our overlap hours are late evening for me and early morning for him.",
+          "vi": "Anh trai tôi sống ở Canada, nên giờ chúng tôi cùng rảnh là tối muộn với tôi và sáng sớm với anh ấy.",
+          "highlights": [
+            "overlap hours"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "overlap",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự trùng nhau"
+    },
+    {
+      "word": "overlap",
+      "partOfSpeech": "VERB",
+      "meaningVi": "trùng nhau"
+    },
+    {
+      "word": "overlapping",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chồng lên nhau"
+    },
+    {
+      "word": "hours",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "giờ làm việc"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "overlap hours with + team/country",
+      "example": "We have three overlap hours with Berlin.",
+      "exampleVi": "Chúng tôi có ba giờ trùng với Berlin."
+    },
+    {
+      "pattern": "outside the overlap hours",
+      "example": "We code outside the overlap hours.",
+      "exampleVi": "Chúng tôi viết code ngoài giờ trùng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have a little overlap hour.",
+      "correct": "We have only a few overlap hours.",
+      "explanationVi": "Thường dùng số nhiều với few/limited."
+    },
+    {
+      "incorrect": "Our overlap time zone is short.",
+      "correct": "Our overlap hours are short.",
+      "explanationVi": "Time zone là múi giờ, không phải khoảng thời gian trùng nhau."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "overtime hours",
+      "explanationVi": "Overtime hours là giờ làm thêm; overlap hours là giờ trùng giữa các múi giờ, hai khái niệm hoàn toàn khác.",
+      "example": "We work overtime hours when the overlap hours are not enough."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thông dụng trong môi trường làm việc từ xa, email và chat công việc; hơi \"ngành\", ít gặp ngoài ngữ cảnh làm việc.",
+  "ukUsNote": "Dùng giống nhau ở Anh và Mỹ; maximise (Anh) / maximize (Mỹ).",
+  "mnemonic": "Liên tưởng: overlap = hai vòng tròn chồng lên nhau; phần giao nhau là giờ cả hai nhóm cùng làm việc.",
+  "usageNotes": [
+    "Thường nói rõ theo giờ địa phương hoặc UTC để tránh nhầm giờ: 1–5 pm ICT.",
+    "Giải pháp phổ biến khi giờ trùng ít: giao tiếp bất đồng bộ (async), ghi chép rõ ràng, quay video ngắn."
+  ],
+  "relatedWords": [
+    "time zone",
+    "async",
+    "core hours",
+    "stand-up"
+  ],
+  "tags": [
+    "remote",
+    "time zones"
+  ],
+  "subtopic": "Working across time zones"
+}

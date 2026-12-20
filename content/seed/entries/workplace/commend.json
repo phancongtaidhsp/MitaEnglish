@@ -1,0 +1,206 @@
+{
+  "headword": "commend",
+  "lemma": "commend",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Giving feedback",
+  "subtopic": "Praising people",
+  "priority": 4,
+  "pronunciation": { "uk": "/kəˈmend/", "us": "/kəˈmend/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "commends",
+          "pastSimple": "commended",
+          "pastParticiple": "commended",
+          "presentParticiple": "commending",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": ["for"],
+        "notesVi": "Cấu trúc: commend + người + for + điều đáng khen (commend her for her patience). Sau for dùng danh từ hoặc V-ing."
+      },
+      "meaningVi": "Khen ngợi, tuyên dương ai đó một cách trang trọng vì điều họ đã làm tốt.",
+      "definitionEn": "To say officially or formally that someone or something has done well and deserves respect.",
+      "senseNoteVi": "Trang trọng hơn \"praise\" hay \"compliment\", thường dùng trong đánh giá hiệu suất, thư khen, báo chí hoặc bài viết học thuật. Người nói thường ở vị trí cao hơn hoặc đang phát biểu công khai.",
+      "synonyms": [
+        {
+          "word": "praise",
+          "meaningVi": "khen ngợi",
+          "partOfSpeech": "VERB",
+          "note": "The most general word and the most common in speech; commend is more formal and often sounds official.",
+          "example": "The client praised the team for the clear documentation."
+        },
+        {
+          "word": "applaud",
+          "meaningVi": "tán dương, hoan nghênh",
+          "partOfSpeech": "VERB",
+          "note": "Stresses public approval of a decision or action, not only of a person's effort.",
+          "example": "Staff applauded the decision to introduce flexible working hours."
+        },
+        {
+          "word": "compliment",
+          "meaningVi": "khen",
+          "partOfSpeech": "VERB",
+          "note": "Usually a personal, friendly remark, often about someone's appearance or a small achievement; commend is more serious.",
+          "example": "My manager complimented me on the way I handled the demo."
+        },
+        {
+          "word": "congratulate",
+          "meaningVi": "chúc mừng",
+          "partOfSpeech": "VERB",
+          "note": "Used when something good has happened to someone, such as a promotion; commend focuses on the quality of what they did.",
+          "example": "We congratulated her on passing the AWS certification."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "commend someone for their efforts",
+          "meaningVi": "khen ngợi ai vì nỗ lực của họ",
+          "example": "The director commended the support team for their efforts during the outage.",
+          "exampleVi": "Giám đốc khen ngợi đội hỗ trợ vì những nỗ lực của họ trong lúc xảy ra sự cố.",
+          "highlights": ["commended", "for their efforts"]
+        },
+        {
+          "phrase": "highly commended",
+          "meaningVi": "được đánh giá rất cao, được khen ngợi nhiều",
+          "example": "Her presentation was highly commended by the judges at the hackathon.",
+          "exampleVi": "Bài thuyết trình của cô ấy được ban giám khảo hackathon đánh giá rất cao.",
+          "highlights": ["highly commended"]
+        },
+        {
+          "phrase": "commend someone on their work",
+          "meaningVi": "khen ai về công việc của họ",
+          "example": "I'd like to commend you on your work on the migration; it went very smoothly.",
+          "exampleVi": "Tôi muốn khen bạn về công việc di chuyển hệ thống; mọi thứ diễn ra rất suôn sẻ.",
+          "highlights": ["commend you on your work"]
+        },
+        {
+          "phrase": "be commended for bravery",
+          "meaningVi": "được tuyên dương vì sự dũng cảm",
+          "example": "The firefighter was commended for his bravery after rescuing two children.",
+          "exampleVi": "Người lính cứu hỏa được tuyên dương vì sự dũng cảm sau khi cứu hai đứa trẻ.",
+          "highlights": ["commended for his bravery"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "My manager commended me for taking the lead on the database upgrade, which no one else wanted to touch.",
+          "vi": "Quản lý của tôi khen ngợi tôi vì đã đứng ra dẫn dắt việc nâng cấp cơ sở dữ liệu, thứ mà không ai khác muốn đụng đến.",
+          "highlights": ["commended"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "All-hands meeting",
+          "en": "I'd like to commend the QA team for catching the payment bug before it reached customers.",
+          "vi": "Tôi muốn khen ngợi đội QA vì đã phát hiện lỗi thanh toán trước khi nó đến tay khách hàng.",
+          "highlights": ["commend"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Written feedback for a colleague",
+          "en": "In her peer review, Linh was commended for explaining complex designs in a way that everyone could follow.",
+          "vi": "Trong bản đánh giá đồng nghiệp, Linh được khen ngợi vì giải thích những thiết kế phức tạp theo cách mọi người đều theo kịp.",
+          "highlights": ["commended"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a teacher who influenced you",
+          "en": "My English teacher once commended me in front of the whole class for improving so quickly, and I've never forgotten how proud I felt.",
+          "vi": "Cô giáo tiếng Anh của tôi từng khen ngợi tôi trước cả lớp vì tiến bộ nhanh, và tôi chưa bao giờ quên cảm giác tự hào đó.",
+          "highlights": ["commended"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education and motivation",
+          "en": "Teachers who commend pupils for effort rather than innate talent tend to build more resilient learners.",
+          "vi": "Giáo viên khen ngợi học sinh vì nỗ lực thay vì tài năng bẩm sinh thường xây dựng được những người học kiên cường hơn.",
+          "highlights": ["commend"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Restaurant feedback",
+          "en": "I wrote a short note to commend the waiter, who stayed calm even when the restaurant was completely full.",
+          "vi": "Tôi viết một ghi chú ngắn để khen người phục vụ, người vẫn bình tĩnh ngay cả khi nhà hàng kín chỗ.",
+          "highlights": ["commend"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "criticize",
+          "meaningVi": "chỉ trích, phê bình",
+          "note": "To say what you think is wrong or bad about someone or something."
+        },
+        {
+          "word": "condemn",
+          "meaningVi": "lên án",
+          "note": "To express very strong disapproval, usually in public."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "commend", "partOfSpeech": "VERB", "meaningVi": "khen ngợi" },
+    { "word": "commendation", "partOfSpeech": "NOUN", "meaningVi": "lời khen, giấy khen" },
+    { "word": "commendable", "partOfSpeech": "ADJECTIVE", "meaningVi": "đáng khen" },
+    { "word": "commendably", "partOfSpeech": "ADVERB", "meaningVi": "một cách đáng khen" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "commend + someone + for + noun / V-ing",
+      "example": "The CEO commended the team for meeting the deadline.",
+      "exampleVi": "CEO khen ngợi cả đội vì đã kịp hạn chót."
+    },
+    {
+      "pattern": "be commended for + noun / V-ing",
+      "example": "The intern was commended for asking thoughtful questions.",
+      "exampleVi": "Thực tập sinh được khen vì đặt những câu hỏi sâu sắc."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "She commended me to finish the project early.",
+      "correct": "She commended me for finishing the project early.",
+      "explanationVi": "Commend đi với giới từ \"for\" + danh từ hoặc V-ing, không đi với to-infinitive."
+    },
+    {
+      "incorrect": "I commend with your idea.",
+      "correct": "I commend you for your idea. / I commend your idea.",
+      "explanationVi": "Commend là ngoại động từ, cần tân ngữ trực tiếp, không dùng \"with\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "recommend",
+      "explanationVi": "Recommend = giới thiệu, đề xuất (recommend a book). Commend = khen ngợi. Chỉ khác tiền tố re- nhưng nghĩa khác hẳn.",
+      "example": "I recommend this course to anyone who wants to learn Rust."
+    },
+    {
+      "word": "commit",
+      "explanationVi": "Commit = cam kết hoặc commit code. Hai từ có đoạn đầu giống nhau nhưng không liên quan về nghĩa.",
+      "example": "She committed her changes to the main branch."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Formal; typical of performance reviews, speeches, awards and written feedback. In casual talk people say \"praise\" or \"say well done\".",
+  "ukUsNote": "No difference in spelling or meaning between British and American English.",
+  "mnemonic": "Đọc \"commend\" /kəˈmend/ gần giống \"cơ-men\": hình dung sếp vỗ vai nói \"làm tốt lắm\" trước cả phòng — đó là một lời khen trang trọng, có tính công khai.",
+  "usageNotes": [
+    "Cụm \"highly commended\" thường dùng như một hạng giải thưởng (sau giải nhất, nhì, ba), nghĩa là đạt mức đánh giá cao.",
+    "Commend còn có nghĩa trang trọng là giao phó (commend a child to someone's care) nhưng nghĩa này hiếm; người học nên tập trung vào nghĩa khen ngợi."
+  ],
+  "relatedWords": ["commendation", "praise", "recognition", "kudos"],
+  "tags": ["feedback", "praise", "formal"]
+}

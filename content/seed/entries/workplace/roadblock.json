@@ -1,0 +1,236 @@
+{
+  "headword": "roadblock",
+  "lemma": "roadblock",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stand-ups and updates",
+  "subtopic": "Obstacles that stop progress",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈrəʊd.blɒk/",
+    "us": "/ˈroʊd.blɑːk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to",
+          "in"
+        ],
+        "notesVi": "Danh từ đếm được (a roadblock, roadblocks). Hay đi với động từ hit / run into / come up against và put up / throw up (dựng lên); remove / clear / overcome để nói về việc gỡ bỏ. Mẫu: a roadblock to something (cản trở cái gì), a roadblock in the way of something."
+      },
+      "meaningVi": "Rào cản, chướng ngại: một trở ngại lớn, thường đến từ bên ngoài (quy định, một bên khác, thiếu quyết định), khiến công việc hoặc kế hoạch bị chặn lại.",
+      "definitionEn": "Something that stands in the way and prevents a plan or piece of work from moving ahead.",
+      "senseNoteVi": "Nghĩa gốc là rào chắn trên đường. Trong công việc, roadblock nhấn mạnh một vật cản lớn \"chắn ngang\" hơn là một việc đang chờ. Khác với blocker (một việc cụ thể bạn đang chờ để tiếp tục, hay dùng ở stand-up), roadblock thường là vật cản lớn, thường do người/quy trình khác tạo ra, và hay đi với động từ hit / run into. Cả hai đều dùng tốt trong cập nhật tiến độ.",
+      "synonyms": [
+        {
+          "word": "obstacle",
+          "meaningVi": "chướng ngại",
+          "partOfSpeech": "NOUN",
+          "note": "The most general word. An obstacle can be small or large; a roadblock suggests something that really stops you.",
+          "example": "The biggest obstacle to the migration is the lack of test data."
+        },
+        {
+          "word": "hurdle",
+          "meaningVi": "rào cản cần vượt qua",
+          "partOfSpeech": "NOUN",
+          "note": "Suggests a difficulty you can clear with effort, often a step in a process. A roadblock may stop you until someone else acts.",
+          "example": "Getting the security approval was the last hurdle before launch."
+        },
+        {
+          "word": "stumbling block",
+          "meaningVi": "vật cản, trở ngại",
+          "partOfSpeech": "NOUN",
+          "note": "A particular difficulty that makes people fail or hesitate, often in talks or negotiations.",
+          "example": "The price was the main stumbling block in the contract talks."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "hit a roadblock",
+          "meaningVi": "gặp phải rào cản",
+          "example": "We hit a roadblock when the payment provider refused to extend our sandbox access.",
+          "exampleVi": "Chúng tôi gặp rào cản khi nhà cung cấp thanh toán từ chối gia hạn quyền truy cập sandbox của chúng tôi.",
+          "highlights": [
+            "hit a roadblock"
+          ]
+        },
+        {
+          "phrase": "run into a roadblock",
+          "meaningVi": "vấp phải rào cản",
+          "example": "The project ran into a roadblock after legal asked for a new data-privacy review.",
+          "exampleVi": "Dự án vấp phải rào cản sau khi bộ phận pháp lý yêu cầu một đợt rà soát quyền riêng tư dữ liệu mới.",
+          "highlights": [
+            "ran into a roadblock"
+          ]
+        },
+        {
+          "phrase": "put up roadblocks",
+          "meaningVi": "dựng lên rào cản",
+          "example": "Some managers put up roadblocks instead of helping the team find a workaround.",
+          "exampleVi": "Một số quản lý dựng lên rào cản thay vì giúp nhóm tìm cách giải quyết.",
+          "highlights": [
+            "put up roadblocks"
+          ]
+        },
+        {
+          "phrase": "remove a roadblock",
+          "meaningVi": "gỡ bỏ rào cản",
+          "example": "Can you help me remove this roadblock by getting an answer from the vendor today?",
+          "exampleVi": "Bạn có thể giúp tôi gỡ rào cản này bằng cách lấy câu trả lời từ nhà cung cấp trong hôm nay không?",
+          "highlights": [
+            "remove this roadblock"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily stand-up",
+          "en": "Yesterday I hit a roadblock with the build: the CI runners are out of disk space and only the infra team can fix that.",
+          "vi": "Hôm qua tôi gặp rào cản với bản build: các CI runner hết dung lượng đĩa và chỉ nhóm hạ tầng mới sửa được.",
+          "highlights": [
+            "roadblock"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Weekly status update",
+          "en": "The main roadblock for the Q3 release is the pending approval from the compliance team, so I have escalated it to Minh.",
+          "vi": "Rào cản chính cho bản phát hành Q3 là việc chờ nhóm tuân thủ phê duyệt, nên tôi đã báo lên anh Minh.",
+          "highlights": [
+            "roadblock"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "One-on-one with a manager",
+          "en": "If you run into any roadblocks while onboarding, tell me early and I will clear the way.",
+          "vi": "Nếu bạn gặp bất kỳ rào cản nào khi làm quen công việc, hãy nói sớm và tôi sẽ dọn đường.",
+          "highlights": [
+            "roadblocks"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you faced a difficulty",
+          "en": "When I tried to launch my own side project, I hit a roadblock because I didn't know how to register a small business, but a friend explained the process.",
+          "vi": "Khi tôi thử khởi động dự án riêng, tôi gặp rào cản vì không biết đăng ký doanh nghiệp nhỏ thế nào, nhưng một người bạn đã giải thích quy trình cho tôi.",
+          "highlights": [
+            "hit a roadblock"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – barriers to higher studies",
+          "en": "Financial barriers are often the biggest roadblock for talented students from rural areas, who may abandon their ambitions before they even apply.",
+          "vi": "Rào cản tài chính thường là chướng ngại lớn nhất với những sinh viên tài năng ở nông thôn, những người có thể từ bỏ tham vọng trước cả khi nộp hồ sơ.",
+          "highlights": [
+            "roadblock"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a trip",
+          "en": "We wanted to rent a motorbike in Hue, but the lack of an international licence was a roadblock.",
+          "vi": "Chúng tôi muốn thuê xe máy ở Huế, nhưng việc không có bằng lái quốc tế là một rào cản.",
+          "highlights": [
+            "roadblock"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "breakthrough",
+          "meaningVi": "bước đột phá",
+          "note": "A sudden important success or discovery that removes a difficulty."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "roadblock",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "rào cản, chướng ngại"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "hit / run into + a roadblock",
+      "example": "We ran into a roadblock with the DNS change.",
+      "exampleVi": "Chúng tôi gặp rào cản với thay đổi DNS."
+    },
+    {
+      "pattern": "a roadblock to + noun",
+      "example": "Legacy code is a roadblock to faster releases.",
+      "exampleVi": "Mã nguồn cũ là rào cản cho các bản phát hành nhanh hơn."
+    },
+    {
+      "pattern": "remove / clear + a roadblock",
+      "example": "The new tool cleared the roadblock.",
+      "exampleVi": "Công cụ mới đã gỡ bỏ rào cản."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We met a roadblock yesterday.",
+      "correct": "We hit a roadblock yesterday. / We ran into a roadblock yesterday.",
+      "explanationVi": "Roadblock thường đi với hit hoặc run into; met a roadblock nghe không tự nhiên."
+    },
+    {
+      "incorrect": "The roadblock of the project is the budget.",
+      "correct": "The main roadblock for the project is the budget.",
+      "explanationVi": "Dùng roadblock for/to + việc bị cản, không dùng of theo kiểu \"vật cản của dự án\"."
+    },
+    {
+      "incorrect": "The team passed the roadblock quickly.",
+      "correct": "The team got past the roadblock quickly. / The team overcame the roadblock quickly.",
+      "explanationVi": "Pass the roadblock nghe không tự nhiên; dùng get past hoặc overcome."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "blocker",
+      "explanationVi": "Blocker: một việc cụ thể đang chặn bạn tiếp tục, hay dùng trong stand-up và ticket (\"my blocker is X\"). Roadblock: vật cản lớn, thường nằm ngoài tầm tay bạn, dùng với hit / run into.",
+      "example": "Hoa's blocker is the code review; the real roadblock for the release is the missing licence."
+    },
+    {
+      "word": "setback",
+      "explanationVi": "Setback là một thất bại hay chậm trễ làm bạn lùi lại, còn roadblock là thứ chắn đường tiến lên.",
+      "example": "The outage was a setback, but the unclear requirement was the actual roadblock."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong cả văn nói và văn viết ở môi trường công sở và tin tức. Thân mật vừa phải; dùng được trong email, họp, báo cáo tiến độ.",
+  "ukUsNote": "Cách viết và nghĩa giống nhau ở Anh và Mỹ. Nghĩa đen (trạm chắn đường của cảnh sát) dùng ở cả hai; IPA khác nhau chủ yếu ở nguyên âm: UK /ˈrəʊd.blɒk/, US /ˈroʊd.blɑːk/.",
+  "mnemonic": "Road (đường) + block (chặn) = vật chặn ngang đường, giống cái barie chắn trên đường mà bạn không đi tiếp được.",
+  "usageNotes": [
+    "Ở stand-up, nếu vật cản nằm ngoài tầm của bạn, dùng roadblock và nói rõ ai có thể gỡ nó.",
+    "Cụm hay gặp: hit / run into a roadblock, put up roadblocks, remove a roadblock.",
+    "Đừng nhầm với blocker: blocker thường là việc cụ thể bạn đang chờ."
+  ],
+  "relatedWords": [
+    "blocker",
+    "obstacle",
+    "hurdle",
+    "setback",
+    "escalate",
+    "workaround"
+  ],
+  "tags": [
+    "workplace",
+    "status-update",
+    "obstacles"
+  ]
+}

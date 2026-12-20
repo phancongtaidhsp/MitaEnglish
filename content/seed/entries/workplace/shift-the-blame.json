@@ -1,0 +1,252 @@
+{
+  "headword": "shift the blame",
+  "lemma": "shift the blame",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Conflict and escalation",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌʃɪft ðə ˈbleɪm/",
+    "us": "/ˌʃɪft ðə ˈbleɪm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "shifts the blame",
+          "pastSimple": "shifted the blame",
+          "pastParticiple": "shifted the blame",
+          "presentParticiple": "shifting the blame",
+          "irregular": false
+        },
+        "prepositions": [
+          "onto",
+          "on",
+          "to",
+          "away from"
+        ],
+        "notesVi": "Thường nói shift the blame onto/on/to someone hoặc shift the blame away from yourself. Blame ở đây là danh từ không đếm được. Cũng có dạng danh từ: the shifting of blame."
+      },
+      "meaningVi": "Đổ lỗi cho người khác để tránh bị trách nhiệm cho điều sai.",
+      "definitionEn": "To say that someone else is responsible for something bad so that you do not have to take responsibility.",
+      "senseNoteVi": "Mang nghĩa tiêu cực: người nói biết hoặc có thể đã gây ra lỗi nhưng cố đẩy sang người khác. Hay đi với trong báo cáo sự cố, tranh luận chính trị, mâu thuẫn đồng nghiệp. Khác với 'assign blame' (chỉ ra ai có lỗi một cách trung lập).",
+      "synonyms": [
+        {
+          "word": "pass the buck",
+          "meaningVi": "đẩy trách nhiệm",
+          "partOfSpeech": "IDIOM",
+          "note": "Focuses on handing the responsibility to someone else; shift the blame focuses on saying the fault is theirs.",
+          "example": "Every team passed the buck, and nobody fixed the alerting."
+        },
+        {
+          "word": "deflect blame",
+          "meaningVi": "gạt bỏ lỗi sang chỗ khác",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Slightly more formal; the person turns attention away from their own mistake, even without naming another person.",
+          "example": "He tried to deflect blame by pointing to the unclear requirements."
+        },
+        {
+          "word": "scapegoat",
+          "meaningVi": "đổ vấy cho một người",
+          "partOfSpeech": "VERB",
+          "note": "Stronger: to blame one person, often unfairly, for the mistakes of a whole group.",
+          "example": "The company scapegoated a junior engineer for the outage."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "shift the blame onto",
+          "meaningVi": "đổ lỗi lên",
+          "example": "The manager tried to shift the blame onto the support team for missing the deadline.",
+          "exampleVi": "Quản lý cố đổ lỗi lên đội hỗ trợ vì trễ deadline.",
+          "highlights": [
+            "shift the blame onto"
+          ]
+        },
+        {
+          "phrase": "try to shift the blame",
+          "meaningVi": "cố đổ lỗi",
+          "example": "When the release failed, he tried to shift the blame instead of looking at the logs.",
+          "exampleVi": "Khi bản phát hành thất bại, anh ta cố đổ lỗi thay vì xem log.",
+          "highlights": [
+            "tried to shift the blame"
+          ]
+        },
+        {
+          "phrase": "shift the blame away from",
+          "meaningVi": "đẩy lỗi ra khỏi",
+          "example": "The email seemed to shift the blame away from the architects and towards the testers.",
+          "exampleVi": "Email dường như đẩy lỗi ra khỏi các kiến trúc sư và hướng sang người kiểm thử.",
+          "highlights": [
+            "shift the blame away from"
+          ]
+        },
+        {
+          "phrase": "shift the blame for",
+          "meaningVi": "đổ lỗi về việc",
+          "example": "It's easy to shift the blame for a bad estimate on the client's changing needs.",
+          "exampleVi": "Rất dễ đổ lỗi cho nhu cầu thay đổi của khách hàng về một ước tính tệ.",
+          "highlights": [
+            "shift the blame for"
+          ]
+        },
+        {
+          "phrase": "refuse to shift the blame",
+          "meaningVi": "từ chối đổ lỗi",
+          "example": "Good leaders refuse to shift the blame and take responsibility with their teams.",
+          "exampleVi": "Người lãnh đạo giỏi từ chối đổ lỗi và cùng nhóm chịu trách nhiệm.",
+          "highlights": [
+            "refuse to shift the blame"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-incident review",
+          "en": "Let's not shift the blame onto the on-call engineer; the real problem is that we had no alert for this failure.",
+          "vi": "Chúng ta đừng đổ lỗi cho kỹ sư trực; vấn đề thật sự là chúng ta không có cảnh báo cho lỗi này.",
+          "highlights": [
+            "shift the blame onto"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "I noticed that whenever something breaks, a few people shift the blame to other teams, and that stops us from improving.",
+          "vi": "Tôi nhận thấy mỗi khi có gì hỏng, một vài người lại đổ lỗi cho nhóm khác, và điều đó ngăn chúng ta cải thiện.",
+          "highlights": [
+            "shift the blame"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "One-on-one",
+          "en": "Instead of shifting the blame, tell me what you learned and what you'd do differently next time.",
+          "vi": "Thay vì đổ lỗi, hãy cho tôi biết bạn học được gì và lần sau bạn sẽ làm khác thế nào.",
+          "highlights": [
+            "shifting the blame"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Responsibility",
+          "en": "Some people shift the blame when they make a mistake because they are afraid of losing face in front of others.",
+          "vi": "Một số người đổ lỗi khi họ mắc sai lầm vì sợ mất mặt trước người khác.",
+          "highlights": [
+            "shift the blame"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Social responsibility",
+          "en": "Governments should accept responsibility for environmental damage rather than shift the blame onto individual citizens.",
+          "vi": "Chính phủ nên nhận trách nhiệm về thiệt hại môi trường thay vì đổ lỗi cho từng công dân.",
+          "highlights": [
+            "shift the blame onto"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Friends talking",
+          "en": "My cousin always shifts the blame onto the traffic when he arrives late.",
+          "vi": "Anh họ tôi lúc nào cũng đổ lỗi cho giao thông mỗi khi đến muộn.",
+          "highlights": [
+            "shifts the blame onto"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "take the blame",
+          "meaningVi": "nhận lỗi",
+          "note": "To accept responsibility for a mistake."
+        },
+        {
+          "word": "own up",
+          "meaningVi": "thú nhận",
+          "note": "To admit that you did something wrong."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "blame",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lỗi, sự đổ lỗi"
+    },
+    {
+      "word": "blame",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đổ lỗi, trách"
+    },
+    {
+      "word": "blameless",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "vô tội, không có lỗi"
+    },
+    {
+      "word": "shift",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chuyển, dịch chuyển"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "shift the blame + onto/to + someone",
+      "example": "He shifted the blame onto his colleague.",
+      "exampleVi": "Anh ta đổ lỗi cho đồng nghiệp."
+    },
+    {
+      "pattern": "shift the blame + for + problem",
+      "example": "They tried to shift the blame for the delay.",
+      "exampleVi": "Họ cố đổ lỗi về sự chậm trễ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "He changed the blame to me.",
+      "correct": "He shifted the blame onto me.",
+      "explanationVi": "Cụm cố định là shift the blame onto/to; không dùng change the blame."
+    },
+    {
+      "incorrect": "She shifted blame on me.",
+      "correct": "She shifted the blame onto me.",
+      "explanationVi": "Thông thường có mạo từ the trước blame trong cụm này; cần onto/on/to chứ không chỉ on."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "pass the buck",
+      "explanationVi": "Pass the buck nhấn vào việc đẩy việc/trách nhiệm cho người khác để khỏi phải làm. Shift the blame nhấn vào việc nói rằng người khác mới có lỗi.",
+      "example": "He passed the buck by saying it wasn't his team's problem, then shifted the blame onto QA."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Used in business, politics and everyday talk; the sense is negative.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Liên tưởng: shift = dịch chuyển, blame = lỗi — dịch chuyển cái lỗi sang người khác như chuyển một thùng hàng nặng.",
+  "usageNotes": [
+    "Thường là hành vi bị phê phán; người nói tích cực thường nói 'take responsibility' hoặc 'own it'.",
+    "Đi với try to, refuse to, avoid, instead of."
+  ],
+  "relatedWords": [
+    "pass the buck",
+    "take responsibility",
+    "scapegoat",
+    "accountability",
+    "blame culture"
+  ],
+  "tags": [
+    "conflict",
+    "blame"
+  ]
+}

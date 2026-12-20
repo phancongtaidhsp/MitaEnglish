@@ -1,0 +1,252 @@
+{
+  "headword": "drop someone a line",
+  "lemma": "drop someone a line",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Email and messaging",
+  "subtopic": "Keeping in touch",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌdrɒp ˌsʌm.wʌn ə ˈlaɪn/",
+    "us": "/ˌdrɑːp ˌsʌm.wʌn ə ˈlaɪn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "drops someone a line",
+          "pastSimple": "dropped someone a line",
+          "pastParticiple": "dropped someone a line",
+          "presentParticiple": "dropping someone a line",
+          "irregular": false
+        },
+        "prepositions": [
+          "to"
+        ],
+        "notesVi": "Thành ngữ chia ở động từ drop: drops / dropped / dropping someone a line. Cấu trúc: drop + người + a line (hoặc drop a line to + người). Có thể thêm 'a few lines'."
+      },
+      "meaningVi": "Viết vài dòng cho ai (gửi một tin nhắn hoặc email ngắn để hỏi thăm hoặc báo tin).",
+      "definitionEn": "To send someone a short, informal message by email, text or letter.",
+      "senseNoteVi": "Nghe thân thiện và không áp lực: một tin nhắn ngắn, không phải báo cáo dài. Thường dùng khi hứa giữ liên lạc hoặc nhắn tin cho người quen. Không dùng cho văn bản pháp lý hay rất trang trọng.",
+      "synonyms": [
+        {
+          "word": "send a quick message",
+          "meaningVi": "gửi một tin nhắn nhanh",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and literal; 'drop a line' adds a warm, relaxed feeling.",
+          "example": "Please send a quick message when you land."
+        },
+        {
+          "word": "shoot someone an email",
+          "meaningVi": "gửi nhanh một email",
+          "partOfSpeech": "VERB",
+          "note": "Very informal and American; it suggests speed rather than friendliness.",
+          "example": "Shoot me an email if the build fails again."
+        },
+        {
+          "word": "get in touch",
+          "meaningVi": "liên lạc",
+          "partOfSpeech": "VERB",
+          "note": "A general phrase that can be formal or informal; it does not imply the message is short.",
+          "example": "Please get in touch if you have any questions."
+        },
+        {
+          "word": "reach out",
+          "meaningVi": "liên hệ",
+          "partOfSpeech": "VERB",
+          "note": "Common in business English; it sounds more professional and is often used for first contact.",
+          "example": "I'll reach out to the vendor today."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "drop me a line",
+          "meaningVi": "nhắn cho tôi vài dòng",
+          "example": "If you have any trouble with the setup, drop me a line.",
+          "exampleVi": "Nếu bạn gặp trục trặc khi cài đặt, hãy nhắn cho tôi vài dòng.",
+          "highlights": [
+            "drop me a line"
+          ]
+        },
+        {
+          "phrase": "drop someone a line",
+          "meaningVi": "nhắn cho ai vài dòng",
+          "example": "I'll drop Hana a line to say thanks for the intro.",
+          "exampleVi": "Tôi sẽ nhắn cho Hana vài dòng để cảm ơn vì đã giới thiệu.",
+          "highlights": [
+            "drop Hana a line"
+          ]
+        },
+        {
+          "phrase": "drop a line to",
+          "meaningVi": "gửi vài dòng tới",
+          "example": "She dropped a line to her old manager after the promotion.",
+          "exampleVi": "Cô ấy gửi vài dòng cho sếp cũ sau khi được thăng chức.",
+          "highlights": [
+            "dropped a line to"
+          ]
+        },
+        {
+          "phrase": "drop me a line when",
+          "meaningVi": "nhắn tôi khi",
+          "example": "Drop me a line when you get to Hanoi.",
+          "exampleVi": "Nhắn tôi một tiếng khi bạn đến Hà Nội nhé.",
+          "highlights": [
+            "drop me a line when"
+          ]
+        },
+        {
+          "phrase": "drop them a line",
+          "meaningVi": "nhắn cho họ vài dòng",
+          "example": "Why not drop them a line and ask about the job?",
+          "exampleVi": "Sao bạn không nhắn cho họ vài dòng và hỏi về công việc?",
+          "highlights": [
+            "drop them a line"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Ending a call with a partner",
+          "en": "It was great to meet you. Drop me a line if the integration needs more detail.",
+          "vi": "Rất vui được gặp anh. Cần thêm chi tiết về phần tích hợp thì anh nhắn tôi nhé.",
+          "highlights": [
+            "Drop me a line"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Networking",
+          "en": "I met an engineer from the Berlin office, so I dropped him a line to ask about their on-call setup.",
+          "vi": "Tôi gặp một kỹ sư ở văn phòng Berlin nên nhắn cho anh ấy để hỏi về cách họ tổ chức trực on-call.",
+          "highlights": [
+            "dropped him a line"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to a teammate on leave",
+          "en": "Drop us a line when you're back, and we'll walk you through what changed.",
+          "vi": "Khi bạn quay lại thì nhắn cho tụi mình, tụi mình sẽ chỉ bạn những gì đã thay đổi.",
+          "highlights": [
+            "Drop us a line"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Friends and communication",
+          "en": "I'm not a big phone person, so I usually drop my friends a line on Zalo instead of calling them.",
+          "vi": "Tôi không thích gọi điện lắm nên thường nhắn cho bạn bè vài dòng trên Zalo thay vì gọi.",
+          "highlights": [
+            "drop my friends a line"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and communication",
+          "en": "Although people rarely write letters now, many still drop a line to relatives by instant message, which keeps family ties strong.",
+          "vi": "Dù ngày nay ít người viết thư, nhiều người vẫn nhắn vài dòng cho họ hàng qua tin nhắn tức thời, điều đó giúp gắn kết gia đình.",
+          "highlights": [
+            "drop a line"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Leaving a host",
+          "en": "Thanks for dinner! Drop me a line when you plan your next trip to Da Nang.",
+          "vi": "Cảm ơn vì bữa tối! Khi nào bạn định đi Đà Nẵng nữa thì nhắn mình nhé.",
+          "highlights": [
+            "Drop me a line"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "lose touch",
+          "meaningVi": "mất liên lạc",
+          "note": "To stop contacting someone over time."
+        },
+        {
+          "word": "go silent",
+          "meaningVi": "im bặt",
+          "note": "To stop replying or sending messages."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "line",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "dòng chữ, vài dòng"
+    },
+    {
+      "word": "drop",
+      "partOfSpeech": "VERB",
+      "meaningVi": "thả, gửi nhanh"
+    },
+    {
+      "word": "a few lines",
+      "partOfSpeech": "PHRASE",
+      "meaningVi": "vài dòng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "drop + someone + a line",
+      "example": "Drop me a line when it's done.",
+      "exampleVi": "Xong thì nhắn mình một tiếng."
+    },
+    {
+      "pattern": "drop a line + to + someone",
+      "example": "I'll drop a line to the client.",
+      "exampleVi": "Tôi sẽ nhắn vài dòng cho khách hàng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Drop me a letter.",
+      "correct": "Drop me a line.",
+      "explanationVi": "Cụm cố định là 'a line'. 'Drop me a letter' không tự nhiên."
+    },
+    {
+      "incorrect": "Please drop a line me.",
+      "correct": "Please drop me a line.",
+      "explanationVi": "Người nhận đứng ngay sau drop: drop + me + a line."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "drop by",
+      "explanationVi": "Drop by là ghé thăm trực tiếp, còn drop a line là nhắn tin hoặc viết thư. Hai cụm có chữ drop nhưng khác nghĩa hoàn toàn.",
+      "example": "Drop by my desk, or drop me a line if you're remote."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Thân mật và hơi cổ nhưng vẫn rất thông dụng, đặc biệt trong email thân thiện, thư cá nhân và lúc chào tạm biệt.",
+  "ukUsNote": "Phổ biến ở Anh lẫn Mỹ; ngày nay thường hiểu là email hoặc tin nhắn, không nhất thiết là thư giấy.",
+  "mnemonic": "Liên tưởng: 'drop a line' như thả một sợi dây câu nhỏ xuống: chỉ vài chữ ngắn để người kia có thể 'cắn câu' và trả lời.",
+  "usageNotes": [
+    "Thường dùng khi kết thúc cuộc gặp hoặc email: 'Drop me a line if...'",
+    "Không dùng cho nội dung dài hoặc báo cáo."
+  ],
+  "relatedWords": [
+    "get in touch",
+    "keep in touch",
+    "reach out",
+    "shoot someone a message",
+    "touch base"
+  ],
+  "tags": [
+    "email",
+    "friendly"
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "headword": "risk assessment",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Planning",
+  "subtopic": "Risk management",
+  "pronunciation": {
+    "uk": "/ˈrɪsk əˌses.mənt/",
+    "us": "/ˈrɪsk əˌses.mənt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "for"
+        ],
+        "notesVi": "Danh từ ghép, thường đếm được: do a risk assessment, a full risk assessment. Có thể dùng không có mạo từ khi nói chung: \"risk assessment is required\"."
+      },
+      "meaningVi": "Đánh giá rủi ro: quá trình xác định các nguy cơ có thể xảy ra, đánh giá khả năng và mức tác động của chúng để quyết định cách xử lý.",
+      "definitionEn": "A careful study of what could go wrong in a plan or activity, how likely it is and how serious it would be.",
+      "senseNoteVi": "Dùng trong quản lý dự án, an toàn lao động, bảo mật và tài chính. Kết quả thường là danh sách rủi ro (risk register) kèm kế hoạch giảm thiểu.",
+      "synonyms": [
+        {
+          "word": "risk analysis",
+          "meaningVi": "phân tích rủi ro",
+          "partOfSpeech": "NOUN",
+          "note": "Often the technical step of studying risks in detail; risk assessment also includes judging and ranking them.",
+          "example": "The bank carried out a risk analysis before launching the new loan product."
+        },
+        {
+          "word": "threat assessment",
+          "meaningVi": "đánh giá mối đe dọa",
+          "partOfSpeech": "NOUN",
+          "note": "Focuses on deliberate dangers such as attacks or fraud, mainly in security.",
+          "example": "A threat assessment showed that the login page was the weakest point."
+        },
+        {
+          "word": "risk evaluation",
+          "meaningVi": "đánh giá mức độ rủi ro",
+          "partOfSpeech": "NOUN",
+          "note": "Stresses deciding whether a known risk is acceptable; slightly narrower than risk assessment.",
+          "example": "After the risk evaluation, the board accepted the remaining small risks."
+        },
+        {
+          "word": "impact analysis",
+          "meaningVi": "phân tích tác động",
+          "partOfSpeech": "NOUN",
+          "note": "Studies what a change will affect, not how likely something is to go wrong.",
+          "example": "An impact analysis helped us see which services depend on the old API."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "carry out a risk assessment",
+          "meaningVi": "thực hiện đánh giá rủi ro",
+          "example": "Please carry out a risk assessment before we move the database to a new region.",
+          "exampleVi": "Vui lòng thực hiện đánh giá rủi ro trước khi chúng ta chuyển cơ sở dữ liệu sang vùng mới.",
+          "highlights": [
+            "carry out a risk assessment"
+          ]
+        },
+        {
+          "phrase": "conduct a risk assessment",
+          "meaningVi": "tiến hành đánh giá rủi ro",
+          "example": "The security team conducts a risk assessment for every new vendor.",
+          "exampleVi": "Đội bảo mật tiến hành đánh giá rủi ro cho mọi nhà cung cấp mới.",
+          "highlights": [
+            "conducts a risk assessment"
+          ]
+        },
+        {
+          "phrase": "a thorough risk assessment",
+          "meaningVi": "một bản đánh giá rủi ro kỹ lưỡng",
+          "example": "A thorough risk assessment saved us from a costly mistake in the contract.",
+          "exampleVi": "Một bản đánh giá rủi ro kỹ lưỡng đã giúp chúng tôi tránh một sai lầm đắt giá trong hợp đồng.",
+          "highlights": [
+            "thorough risk assessment"
+          ]
+        },
+        {
+          "phrase": "risk assessment report",
+          "meaningVi": "báo cáo đánh giá rủi ro",
+          "example": "The risk assessment report must be approved by legal before launch.",
+          "exampleVi": "Báo cáo đánh giá rủi ro phải được bộ phận pháp lý duyệt trước khi ra mắt.",
+          "highlights": [
+            "risk assessment report"
+          ]
+        },
+        {
+          "phrase": "update the risk assessment",
+          "meaningVi": "cập nhật đánh giá rủi ro",
+          "example": "We update the risk assessment whenever the scope of the project changes.",
+          "exampleVi": "Chúng tôi cập nhật đánh giá rủi ro mỗi khi phạm vi dự án thay đổi.",
+          "highlights": [
+            "update the risk assessment"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Project planning",
+          "en": "Before we commit to the August release, can we do a quick risk assessment of the payment integration?",
+          "vi": "Trước khi cam kết bản phát hành tháng Tám, chúng ta có thể làm nhanh một đánh giá rủi ro cho phần tích hợp thanh toán không?",
+          "highlights": [
+            "risk assessment"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "The risk assessment ranked data loss as the top threat, so we added a daily backup test to our plan.",
+          "vi": "Bản đánh giá rủi ro xếp mất dữ liệu là mối đe dọa hàng đầu, nên chúng tôi thêm bài kiểm tra backup hằng ngày vào kế hoạch.",
+          "highlights": [
+            "risk assessment"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to stakeholders",
+          "en": "I have attached the risk assessment for the Singapore rollout; please review the three high-priority items.",
+          "vi": "Tôi đính kèm bản đánh giá rủi ro cho đợt triển khai ở Singapore; mong anh chị xem ba hạng mục ưu tiên cao.",
+          "highlights": [
+            "risk assessment"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a trip you planned",
+          "en": "Before our hiking trip, I did a small risk assessment: I checked the weather, the route and the nearest hospital.",
+          "vi": "Trước chuyến leo núi, tôi làm một đánh giá rủi ro nhỏ: kiểm tra thời tiết, đường đi và bệnh viện gần nhất.",
+          "highlights": [
+            "risk assessment"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and safety",
+          "en": "Companies that develop autonomous vehicles should undertake a rigorous risk assessment before testing them on public roads.",
+          "vi": "Các công ty phát triển xe tự lái nên thực hiện đánh giá rủi ro nghiêm ngặt trước khi thử nghiệm trên đường công cộng.",
+          "highlights": [
+            "risk assessment"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home",
+          "en": "My parents wanted me to do a proper risk assessment before I bought a motorbike, mostly about traffic and insurance.",
+          "vi": "Bố mẹ muốn tôi đánh giá rủi ro cho cẩn thận trước khi mua xe máy, chủ yếu về giao thông và bảo hiểm.",
+          "highlights": [
+            "risk assessment"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "risk",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "rủi ro"
+    },
+    {
+      "word": "risk",
+      "partOfSpeech": "VERB",
+      "meaningVi": "liều, mạo hiểm"
+    },
+    {
+      "word": "risky",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nhiều rủi ro"
+    },
+    {
+      "word": "assess",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đánh giá"
+    },
+    {
+      "word": "assessment",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự đánh giá"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "do / carry out / conduct a risk assessment (of / for + noun)",
+      "example": "They did a risk assessment of the new office layout.",
+      "exampleVi": "Họ đã đánh giá rủi ro cho cách bố trí văn phòng mới."
+    },
+    {
+      "pattern": "a risk assessment shows / identifies + noun clause",
+      "example": "The risk assessment identifies two major weaknesses.",
+      "exampleVi": "Bản đánh giá rủi ro chỉ ra hai điểm yếu lớn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We made a risk assessment about the project.",
+      "correct": "We carried out a risk assessment of the project.",
+      "explanationVi": "Động từ tự nhiên với risk assessment là carry out, conduct, do; và đi với \"of\" (hoặc \"for\"), không dùng \"about\"."
+    },
+    {
+      "incorrect": "We did the risk assessments the project.",
+      "correct": "We did a risk assessment of the project.",
+      "explanationVi": "Cần giới từ \"of\" (hoặc \"for\") giữa risk assessment và đối tượng được đánh giá."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "risk management",
+      "explanationVi": "Risk assessment chỉ là bước nhận diện và đánh giá rủi ro; risk management bao gồm cả việc lên kế hoạch và hành động để xử lý chúng.",
+      "example": "Risk management also covers monitoring the plan after the assessment is done."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Standard in project management, safety, finance and security documents; in casual speech people say \"think about what could go wrong\".",
+  "ukUsNote": "Same in both varieties; British workplaces use it very often in health and safety contexts.",
+  "mnemonic": "Risk (rủi ro) + assessment (chấm điểm): \"chấm điểm\" từng rủi ro xem cái nào nguy hiểm nhất.",
+  "usageNotes": [
+    "Thường làm trước khi bắt đầu dự án hoặc thay đổi lớn, và cập nhật định kỳ.",
+    "Kết quả thường là risk register: mô tả, xác suất, mức tác động, cách giảm thiểu, người phụ trách."
+  ],
+  "relatedWords": [
+    "mitigate",
+    "contingency plan",
+    "risk register",
+    "threat"
+  ],
+  "tags": [
+    "risk",
+    "planning"
+  ],
+  "lemma": "risk assessment",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "priority": 4
+}

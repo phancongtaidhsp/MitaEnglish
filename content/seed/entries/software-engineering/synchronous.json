@@ -1,0 +1,245 @@
+{
+  "headword": "synchronous",
+  "lemma": "synchronous",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Concurrency",
+  "subtopic": "Waiting for each step to finish",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈsɪŋ.krə.nəs/",
+    "us": "/ˈsɪŋ.krə.nəs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Tính từ không so sánh. Trạng từ: synchronously. Danh từ: synchrony (hiếm), synchronisation (UK) / synchronization (US). Dạng rút gọn: sync (an informal word, đọc là /sɪŋk/). Đối lập: asynchronous."
+      },
+      "meaningVi": "Đồng bộ: một thao tác phải hoàn thành, rồi bước tiếp theo mới được thực hiện; bên gọi chờ kết quả trả về.",
+      "definitionEn": "Describes a way of working in which one action must finish before the next one can start, so the caller waits for the answer.",
+      "senseNoteVi": "Synchronous call: gọi hàm hoặc API và chờ phản hồi trước khi làm việc khác. Trong giao tiếp nhóm, synchronous communication là họp trực tiếp, gọi video, trả lời ngay; trái với asynchronous (email, tài liệu). Phân biệt rõ với nghĩa \"sync\" trong đồng bộ dữ liệu (làm hai nơi giống nhau).",
+      "synonyms": [
+        {
+          "word": "blocking",
+          "meaningVi": "chặn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Close in a coding context: the caller is stopped while waiting. Synchronous describes the whole calling style, blocking describes the waiting.",
+          "example": "A blocking call freezes the thread."
+        },
+        {
+          "word": "real-time",
+          "meaningVi": "thời gian thực",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stresses little delay between events. Synchronous means waiting for completion; a real-time exchange may still be asynchronous.",
+          "example": "The chat app shows messages in real time."
+        },
+        {
+          "word": "simultaneous",
+          "meaningVi": "đồng thời",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Means happening at the same moment; synchronous in computing is about ordering and waiting, not about starting together.",
+          "example": "The two events were simultaneous."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a synchronous call",
+          "meaningVi": "lời gọi đồng bộ",
+          "example": "A synchronous call to the payment provider made our checkout slow.",
+          "exampleVi": "Một lời gọi đồng bộ đến nhà cung cấp thanh toán làm trang checkout chậm.",
+          "highlights": [
+            "synchronous call"
+          ]
+        },
+        {
+          "phrase": "synchronous communication",
+          "meaningVi": "giao tiếp đồng bộ",
+          "example": "Our distributed team limits synchronous communication to two meetings a week.",
+          "exampleVi": "Nhóm phân tán của chúng tôi giới hạn giao tiếp đồng bộ ở hai cuộc họp mỗi tuần.",
+          "highlights": [
+            "synchronous communication"
+          ]
+        },
+        {
+          "phrase": "synchronous processing",
+          "meaningVi": "xử lý đồng bộ",
+          "example": "Report generation should not use synchronous processing, because it takes too long.",
+          "exampleVi": "Việc tạo báo cáo không nên dùng xử lý đồng bộ vì mất quá lâu.",
+          "highlights": [
+            "synchronous processing"
+          ]
+        },
+        {
+          "phrase": "a synchronous API",
+          "meaningVi": "API đồng bộ",
+          "example": "We replaced the synchronous API with a queue to handle traffic spikes.",
+          "exampleVi": "Chúng tôi thay API đồng bộ bằng hàng đợi để chịu được lượng truy cập đột biến.",
+          "highlights": [
+            "synchronous API"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Microservices design",
+          "en": "If the order service makes a synchronous call to the inventory service, an outage there will also stop orders.",
+          "vi": "Nếu order service gọi đồng bộ đến inventory service thì sự cố ở đó cũng sẽ làm dừng việc đặt hàng.",
+          "highlights": [
+            "synchronous"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Remote work agreement",
+          "en": "Since we work across three time zones, we prefer written updates over synchronous meetings.",
+          "vi": "Vì làm việc xuyên ba múi giờ, chúng tôi ưu tiên cập nhật bằng văn bản hơn các cuộc họp đồng bộ.",
+          "highlights": [
+            "synchronous"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging session",
+          "en": "The bug appeared because a synchronous file write was blocking the event loop during peak hours.",
+          "vi": "Lỗi xuất hiện vì thao tác ghi tệp đồng bộ đang chặn event loop vào giờ cao điểm.",
+          "highlights": [
+            "synchronous"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Online learning",
+          "en": "Synchronous classes, where everyone joins at the same time, are good for discussion, but recordings are more flexible.",
+          "vi": "Các lớp học đồng bộ, nơi mọi người cùng tham gia một lúc, tốt cho thảo luận, nhưng bản ghi thì linh hoạt hơn.",
+          "highlights": [
+            "Synchronous"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education and technology",
+          "en": "Synchronous online lessons allow immediate feedback from teachers, whereas recorded content lets students learn at their own pace.",
+          "vi": "Các bài học trực tuyến đồng bộ cho phép giáo viên phản hồi ngay, trong khi nội dung ghi sẵn cho phép học sinh học theo tốc độ riêng.",
+          "highlights": [
+            "Synchronous"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone call",
+          "en": "A phone call is synchronous: you speak and wait for the other person to answer.",
+          "vi": "Cuộc gọi điện thoại là đồng bộ: bạn nói và chờ người kia trả lời.",
+          "highlights": [
+            "synchronous"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "asynchronous",
+          "meaningVi": "bất đồng bộ",
+          "note": "The caller continues without waiting for the result."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "synchronous",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đồng bộ"
+    },
+    {
+      "word": "synchronously",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách đồng bộ"
+    },
+    {
+      "word": "synchronisation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự đồng bộ hóa (UK)"
+    },
+    {
+      "word": "sync",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đồng bộ (thân mật)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be synchronous",
+      "example": "The call is synchronous.",
+      "exampleVi": "Lời gọi là đồng bộ."
+    },
+    {
+      "pattern": "synchronous + with",
+      "example": "The clocks are synchronous with a server.",
+      "exampleVi": "Đồng hồ đồng bộ với máy chủ."
+    },
+    {
+      "pattern": "do something synchronously",
+      "example": "Run it synchronously.",
+      "exampleVi": "Chạy nó một cách đồng bộ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The two files are synchronous now.",
+      "correct": "The two files are in sync now.",
+      "explanationVi": "Với dữ liệu, dùng in sync hoặc synchronised; synchronous nói về cách gọi và chờ."
+    },
+    {
+      "incorrect": "Synchronous means at the same time.",
+      "correct": "Synchronous in computing means one step waits for the previous one.",
+      "explanationVi": "Người học dễ hiểu theo chữ \"đồng\" của tiếng Việt (cùng lúc); thực ra kỹ thuật là chờ nhau."
+    },
+    {
+      "incorrect": "The call is synchronously.",
+      "correct": "The call is synchronous.",
+      "explanationVi": "Sau be dùng tính từ synchronous, trạng từ synchronously đi với động từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "asynchronous",
+      "explanationVi": "Asynchronous (đã có trong từ điển) là lúc không chờ kết quả; synchronous là chờ cho xong. Hai khái niệm đối lập.",
+      "example": "The upload is asynchronous, but the login check is synchronous."
+    },
+    {
+      "word": "concurrent",
+      "explanationVi": "Concurrent nói về nhiều việc xảy ra chồng lấp về thời gian; synchronous nói về việc chờ nhau theo thứ tự.",
+      "example": "Two concurrent requests may both be synchronous calls."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ kỹ thuật và giáo dục; trong hội thoại hằng ngày thường nói \"in real time\" hoặc \"live\". Dạng sync là thân mật.",
+  "ukUsNote": "Same in British and American English. Noun: synchronisation (UK) / synchronization (US).",
+  "mnemonic": "Syn = cùng, chrono = thời gian: cùng nhịp thời gian, bước này xong rồi mới bước kia, giống đi theo nhịp trống.",
+  "usageNotes": [
+    "Nhiều lỗi hiệu năng đến từ synchronous call trong đường xử lý chính (hot path).",
+    "Trong làm việc từ xa: \"synchronous\" = họp trực tiếp; \"asynchronous\" = văn bản, comment.",
+    "Hỏi lịch sự: \"Does this need to be synchronous, or can we use a queue?\""
+  ],
+  "relatedWords": [
+    "asynchronous",
+    "blocking",
+    "sync",
+    "event loop",
+    "remote work"
+  ],
+  "tags": [
+    "concurrency",
+    "architecture",
+    "communication"
+  ]
+}

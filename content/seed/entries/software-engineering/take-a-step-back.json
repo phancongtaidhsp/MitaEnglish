@@ -1,0 +1,248 @@
+{
+  "headword": "take a step back",
+  "lemma": "take a step back",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Collaboration",
+  "subtopic": "Reconsidering a problem",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌteɪk ə ˌstep ˈbæk/",
+    "us": "/ˌteɪk ə ˌstep ˈbæk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "takes a step back",
+          "pastSimple": "took a step back",
+          "pastParticiple": "taken a step back",
+          "presentParticiple": "taking a step back",
+          "irregular": false
+        },
+        "prepositions": [
+          "from"
+        ],
+        "notesVi": "Dùng được ở mọi thì: take a step back, took a step back. Thường đi với from (take a step back from the details). Trong họp, hay là lời mời: Let's take a step back. Nghĩa đen (bước lùi) và nghĩa bóng đều có."
+      },
+      "meaningVi": "Tạm dừng và nhìn lại vấn đề từ xa hơn, từ góc nhìn tổng thể thay vì sa vào chi tiết hoặc cảm xúc.",
+      "definitionEn": "To stop for a moment and think about a situation from a wider view, instead of focusing only on the small details.",
+      "senseNoteVi": "Trong họp kỹ thuật, \"Let's take a step back\" thường dùng khi cuộc tranh luận quá sâu vào chi tiết và cần nhớ lại mục tiêu hoặc ràng buộc. Cũng là cách lịch sự để hạ nhiệt tranh cãi. Nghĩa đen: bước lùi một bước. Khác với \"take a step backward\" (thụt lùi trong tiến độ).",
+      "synonyms": [
+        {
+          "word": "step away",
+          "meaningVi": "tạm rời khỏi",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Stresses leaving the problem, often to rest. Take a step back is mental rather than physical.",
+          "example": "I stepped away from the bug for ten minutes and then found the cause."
+        },
+        {
+          "word": "zoom out",
+          "meaningVi": "nhìn tổng thể",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and visual; used in meetings to widen the view. Very close in meaning.",
+          "example": "Let's zoom out and ask what the user actually needs."
+        },
+        {
+          "word": "reassess",
+          "meaningVi": "đánh giá lại",
+          "partOfSpeech": "VERB",
+          "note": "Formal and more action-focused: you review your plan. Take a step back is a mental pause before reassessing.",
+          "example": "We should reassess the plan after the failed load test."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "take a step back and look at",
+          "meaningVi": "lùi lại và nhìn",
+          "example": "Let's take a step back and look at the whole architecture before we change this service.",
+          "exampleVi": "Hãy lùi lại một bước và nhìn toàn bộ kiến trúc trước khi thay đổi dịch vụ này.",
+          "highlights": [
+            "take a step back and look at"
+          ]
+        },
+        {
+          "phrase": "take a step back from",
+          "meaningVi": "tạm tách khỏi",
+          "example": "She decided to take a step back from the debugging to rest her eyes.",
+          "exampleVi": "Cô ấy quyết định tạm dừng việc debug để nghỉ mắt.",
+          "highlights": [
+            "take a step back from"
+          ]
+        },
+        {
+          "phrase": "need to take a step back",
+          "meaningVi": "cần lùi lại một bước",
+          "example": "We need to take a step back; the thread has become an argument about naming.",
+          "exampleVi": "Chúng ta cần lùi lại một bước; cuộc thảo luận đã thành tranh cãi về cách đặt tên.",
+          "highlights": [
+            "need to take a step back"
+          ]
+        },
+        {
+          "phrase": "Let's take a step back.",
+          "meaningVi": "Hãy lùi lại một chút.",
+          "example": "Let's take a step back and ask what problem we are trying to solve.",
+          "exampleVi": "Hãy lùi lại một chút và hỏi xem chúng ta đang cố giải quyết vấn đề gì.",
+          "highlights": [
+            "take a step back"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design discussion",
+          "en": "We have debated this caching option for an hour; let's take a step back and list the real requirements.",
+          "vi": "Chúng ta đã tranh luận về lựa chọn cache này cả giờ; hãy lùi lại và liệt kê các yêu cầu thực sự.",
+          "highlights": [
+            "take a step back"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "After three failed hotfixes, I took a step back and realised we were treating a symptom instead of the cause.",
+          "vi": "Sau ba lần hotfix thất bại, tôi lùi lại một bước và nhận ra chúng tôi đang chữa triệu chứng thay vì nguyên nhân.",
+          "highlights": [
+            "took a step back"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review conflict",
+          "en": "If the comments get tense, it helps to take a step back and discuss it over a quick call.",
+          "vi": "Nếu các bình luận trở nên căng thẳng, lùi lại và trao đổi qua một cuộc gọi ngắn sẽ giúp ích.",
+          "highlights": [
+            "take a step back"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a difficult decision",
+          "en": "I was close to changing jobs, but I decided to take a step back and compare what I really wanted, which saved me from a rash choice.",
+          "vi": "Tôi đã gần như đổi việc, nhưng tôi quyết định lùi lại và so sánh điều mình thật sự muốn, điều đó giúp tôi tránh một lựa chọn vội vàng.",
+          "highlights": [
+            "take a step back"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Stress and mental health",
+          "en": "In a busy society, individuals should learn to take a step back from constant demands so that they can make clearer decisions.",
+          "vi": "Trong xã hội bận rộn, mỗi người nên học cách lùi lại khỏi những yêu cầu liên tục để có thể đưa ra quyết định rõ ràng hơn.",
+          "highlights": [
+            "take a step back"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Argument with a friend",
+          "en": "We were arguing about where to eat, so I took a step back and let her choose.",
+          "vi": "Chúng tôi đang cãi nhau về chỗ ăn, nên tôi lùi lại một bước và để cô ấy chọn.",
+          "highlights": [
+            "took a step back"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "dive into the details",
+          "meaningVi": "đi sâu vào chi tiết",
+          "note": "Focus closely on small parts of a problem."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "take a step back",
+      "partOfSpeech": "EXPRESSION",
+      "meaningVi": "lùi lại một bước"
+    },
+    {
+      "word": "step back",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "lùi lại"
+    },
+    {
+      "word": "stepping back",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc lùi lại (nhìn tổng thể)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "take a step back + from + something",
+      "example": "Take a step back from the code.",
+      "exampleVi": "Hãy tạm rời khỏi đoạn code."
+    },
+    {
+      "pattern": "Let's take a step back and + verb",
+      "example": "Let's take a step back and review the goals.",
+      "exampleVi": "Hãy lùi lại và xem lại mục tiêu."
+    },
+    {
+      "pattern": "take a step back to + verb",
+      "example": "He took a step back to think.",
+      "exampleVi": "Anh ấy lùi lại để suy nghĩ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Let's take a step backward and look.",
+      "correct": "Let's take a step back and look.",
+      "explanationVi": "Step backward nghĩa là thụt lùi, tiến độ xấu đi; nghĩa nhìn lại tổng thể là take a step back."
+    },
+    {
+      "incorrect": "Let's take a steps back.",
+      "correct": "Let's take a step back.",
+      "explanationVi": "Chỉ dùng step số ít trong cụm này."
+    },
+    {
+      "incorrect": "I take a step back from the problem yesterday.",
+      "correct": "I took a step back from the problem yesterday.",
+      "explanationVi": "Động từ take chia quá khứ là took."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "step back",
+      "explanationVi": "Step back có thể là nghĩa đen (lùi một bước); take a step back thường nói về tư duy. Hai cách này khá gần nhau.",
+      "example": "She stepped back from the whiteboard to see the whole diagram."
+    },
+    {
+      "word": "take a step backward",
+      "explanationVi": "Take a step backward = thụt lùi, mất tiến độ; không phải nhìn lại cho rõ.",
+      "example": "Rewriting the old module would be a step backward."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Rất tự nhiên trong họp, email và hội thoại. Là cách mềm mỏng để yêu cầu mọi người nhìn bức tranh lớn.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Lùi một bước để thấy cả bức tranh, như đứng xa mới nhìn thấy cả bức vẽ trên tường.",
+  "usageNotes": [
+    "Dùng để đổi hướng thảo luận lịch sự: \"Can we take a step back for a second?\"",
+    "Thường đi sau when/if: \"When you're stuck, take a step back.\"",
+    "Có thể kết hợp: \"take a step back and think about the big picture.\""
+  ],
+  "relatedWords": [
+    "zoom out",
+    "big picture",
+    "reassess",
+    "step away",
+    "root cause"
+  ],
+  "tags": [
+    "collaboration",
+    "communication",
+    "problem-solving"
+  ]
+}

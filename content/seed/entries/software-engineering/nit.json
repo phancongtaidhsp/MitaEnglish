@@ -1,0 +1,237 @@
+{
+  "headword": "nit",
+  "lemma": "nit",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "subtopic": "Labels for review comments",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/nɪt/",
+    "us": "/nɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "about",
+          "on"
+        ],
+        "notesVi": "Danh từ đếm được: a nit, a few nits, two nits. Trong review thường dùng như nhãn đứng đầu bình luận: \"nit: rename this variable\". Cũng dùng như danh từ trong câu: I have a couple of nits about the naming."
+      },
+      "meaningVi": "Nit (nhận xét nhỏ khi review code): một góp ý rất nhỏ về style, tên gọi hay chính tả, không ảnh hưởng đến việc code chạy đúng và không cần sửa mới được merge.",
+      "definitionEn": "In code review, a very small comment about style, wording or naming that is not important enough to stop the change from being accepted.",
+      "senseNoteVi": "Dùng như nhãn để báo cho tác giả: \"cái này nhỏ, sửa hay không tùy bạn\". Nhờ vậy người review thể hiện rằng mình biết đây là chuyện vặt, và tác giả biết đâu là góp ý bắt buộc. Nit là danh từ chỉ góp ý nhỏ; nitpick là động từ chỉ việc soi mói chuyện nhỏ nói chung, thường hơi chê. Trong tiếng Anh thường ngày, nit cũng có thể chỉ trứng chí, nhưng nghĩa này ít gặp ở môi trường công việc.",
+      "synonyms": [
+        {
+          "word": "minor comment",
+          "meaningVi": "góp ý nhỏ",
+          "partOfSpeech": "NOUN",
+          "note": "A neutral phrase that works anywhere. Unlike the label nit, it does not tell the author the comment is optional.",
+          "example": "I only have one minor comment about the error message."
+        },
+        {
+          "word": "quibble",
+          "meaningVi": "sự bắt bẻ vặt",
+          "partOfSpeech": "NOUN",
+          "note": "A slightly negative word for a small, petty objection. A nit is helpful in tone, while a quibble can sound unfriendly.",
+          "example": "My only quibble is that the function name is a bit long."
+        },
+        {
+          "word": "optional suggestion",
+          "meaningVi": "gợi ý không bắt buộc",
+          "partOfSpeech": "NOUN",
+          "note": "Describes the status of the comment, but not its size. A nit is both small and optional.",
+          "example": "Treat this as an optional suggestion, you can merge without it."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "nit:",
+          "meaningVi": "nit: (nhãn đầu bình luận)",
+          "example": "Nit: we usually write \"timeout\" in lowercase, not \"TimeOut\".",
+          "exampleVi": "Nit: chúng ta thường viết \"timeout\" chữ thường, không phải \"TimeOut\".",
+          "highlights": [
+            "Nit"
+          ]
+        },
+        {
+          "phrase": "a minor nit",
+          "meaningVi": "một nit nhỏ",
+          "example": "Just a minor nit, but there's a typo in the comment above the loop.",
+          "exampleVi": "Chỉ là một nit nhỏ thôi, nhưng có lỗi chính tả trong comment phía trên vòng lặp.",
+          "highlights": [
+            "a minor nit"
+          ]
+        },
+        {
+          "phrase": "leave a nit",
+          "meaningVi": "để lại một nit",
+          "example": "I left a nit about the import order, but the logic looks great.",
+          "exampleVi": "Tôi để lại một nit về thứ tự import, nhưng logic nhìn rất ổn.",
+          "highlights": [
+            "left a nit"
+          ]
+        },
+        {
+          "phrase": "a couple of nits",
+          "meaningVi": "vài nit",
+          "example": "I have a couple of nits on naming, nothing blocking.",
+          "exampleVi": "Tôi có vài nit về cách đặt tên, không có gì chặn merge.",
+          "highlights": [
+            "a couple of nits"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request review",
+          "en": "Nit: this variable is called data, could we use orderItems so it's clearer?",
+          "vi": "Nit: biến này tên là data, mình dùng orderItems để rõ hơn được không?",
+          "highlights": [
+            "Nit"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Reviewing a colleague's work",
+          "en": "Great work overall! I left three nits, but none of them should block the merge.",
+          "vi": "Làm tốt lắm! Tôi để lại ba nit, nhưng không cái nào nên chặn việc merge.",
+          "highlights": [
+            "nits"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team review guidelines",
+          "en": "Please start small style comments with \"nit\" so the author knows which feedback is mandatory and which is optional.",
+          "vi": "Hãy bắt đầu các góp ý nhỏ về style bằng \"nit\" để tác giả biết góp ý nào là bắt buộc và góp ý nào tùy chọn.",
+          "highlights": [
+            "nit"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work and feedback",
+          "en": "In my team a small comment on someone's code is called a nit, and I like that word because it makes feedback feel friendly instead of harsh.",
+          "vi": "Trong nhóm tôi, một góp ý nhỏ về code của ai đó được gọi là nit, và tôi thích từ này vì nó làm phản hồi nghe thân thiện thay vì gay gắt.",
+          "highlights": [
+            "nit"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – giving constructive feedback",
+          "en": "Distinguishing serious problems from minor points, which engineers label as nits, helps colleagues focus on what really matters when they receive feedback.",
+          "vi": "Phân biệt vấn đề nghiêm trọng với những điểm nhỏ mà các kỹ sư gắn nhãn là nit giúp đồng nghiệp tập trung vào điều thật sự quan trọng khi nhận phản hồi.",
+          "highlights": [
+            "nits"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "blocker",
+          "meaningVi": "điểm chặn merge",
+          "note": "A review comment about a serious problem that must be fixed before the change can be accepted."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "nit",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "nhận xét nhỏ khi review"
+    },
+    {
+      "word": "nitpick",
+      "partOfSpeech": "VERB",
+      "meaningVi": "soi mói chuyện nhỏ nhặt"
+    },
+    {
+      "word": "nitpicky",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "hay bắt bẻ chuyện vặt"
+    },
+    {
+      "word": "nit-picking",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc soi mói chuyện nhỏ nhặt"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "nit: + suggestion",
+      "example": "Nit: add a blank line before the return.",
+      "exampleVi": "Nit: thêm một dòng trống trước return."
+    },
+    {
+      "pattern": "have / leave + a few nits + about/on + noun",
+      "example": "I have a few nits about the test names.",
+      "exampleVi": "Tôi có vài nit về tên các test."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This is a serious nit, please fix it before merge.",
+      "correct": "This is a blocker, please fix it before merge.",
+      "explanationVi": "Nit luôn là chuyện nhỏ và không bắt buộc; điểm bắt buộc phải sửa thì không gọi là nit."
+    },
+    {
+      "incorrect": "You nit too much in my pull request.",
+      "correct": "You nitpick too much in my pull request.",
+      "explanationVi": "Nit là danh từ; động từ là nitpick."
+    },
+    {
+      "incorrect": "I wrote some nit on your code.",
+      "correct": "I left a few nits on your code.",
+      "explanationVi": "Nit đếm được, cần số lượng hoặc mạo từ; động từ tự nhiên là leave."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "nitpick",
+      "explanationVi": "Nit là danh từ chỉ một góp ý nhỏ, thường trung tính và hữu ích khi review code. Nitpick là động từ (hoặc danh từ) chỉ hành động soi mói, bắt lỗi vặt nói chung, thường mang ý chê vì làm người khác khó chịu.",
+      "example": "I'll add a nit about the comment style, but I don't want to nitpick the whole file."
+    },
+    {
+      "word": "blocker",
+      "explanationVi": "Blocker là vấn đề bắt buộc phải sửa mới được merge; nit là chuyện nhỏ có thể bỏ qua.",
+      "example": "The missing null check is a blocker; the variable name is just a nit."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Slang-like jargon used in code review and sometimes in design or document review. Use it with teammates, not in formal writing without explanation.",
+  "ukUsNote": "Same in both varieties.",
+  "mnemonic": "Nit (trứng chí) là thứ cực nhỏ, phải nheo mắt mới thấy: một nit là góp ý nhỏ xíu về code, nhìn kỹ mới thấy.",
+  "usageNotes": [
+    "Bắt đầu bình luận bằng \"Nit:\" để người nhận biết ngay đây là góp ý không bắt buộc.",
+    "Một số đội dùng nhãn khác như \"optional:\", \"suggestion:\", \"blocker:\" cùng với \"nit:\".",
+    "Khi nhận nit, bạn có thể sửa nhanh hoặc đáp: \"Thanks, will fix in a follow-up.\"."
+  ],
+  "relatedWords": [
+    "nitpick",
+    "blocker",
+    "code review",
+    "suggestion",
+    "LGTM",
+    "readability"
+  ],
+  "tags": [
+    "code-review",
+    "feedback",
+    "jargon"
+  ]
+}

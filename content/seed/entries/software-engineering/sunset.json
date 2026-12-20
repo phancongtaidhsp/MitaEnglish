@@ -1,0 +1,384 @@
+{
+  "headword": "sunset",
+  "lemma": "sunset",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "API design",
+  "subtopic": "Retiring old features and APIs",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈsʌn.set/",
+    "us": "/ˈsʌn.set/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "sunsets",
+          "pastSimple": "sunsetted",
+          "pastParticiple": "sunsetted",
+          "presentParticiple": "sunsetting",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Động từ có quy tắc (sunset – sunsetted – sunsetted). Ở nghĩa kỹ thuật, sunset thường là ngoại động từ: sunset the v1 API. Hay dùng ở thể bị động: The old API will be sunset in June (cũng có thể gặp sunsetted). Danh từ cùng nghĩa: a sunset date, a sunset policy."
+      },
+      "meaningVi": "Khai tử có kế hoạch: chủ động ngừng cung cấp một sản phẩm, tính năng hay API theo lộ trình đã công bố, thường báo trước cho người dùng để họ kịp chuyển sang cách mới.",
+      "definitionEn": "To end the life of a product, feature or service in a planned way, usually after warning the people who use it.",
+      "senseNoteVi": "Nghĩa này rất phổ biến trong quản lý API và sản phẩm. Quy trình thường là: deprecate (đánh dấu lỗi thời), thông báo, rồi sunset (tắt hẳn vào một ngày đã định, gọi là sunset date). Khác với deprecate: deprecate là cảnh báo không nên dùng nữa nhưng vẫn chạy; sunset là bước tắt thật.",
+      "synonyms": [
+        {
+          "word": "retire",
+          "meaningVi": "cho nghỉ hưu, ngừng sử dụng",
+          "partOfSpeech": "VERB",
+          "note": "A more general, neutral word. It does not always imply advance notice to users.",
+          "example": "We retired the legacy billing service after the last customer moved."
+        },
+        {
+          "word": "phase out",
+          "meaningVi": "loại bỏ dần",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Emphasises doing it gradually. Sunset focuses on the fixed end date.",
+          "example": "The company is phasing out paper invoices over two years."
+        },
+        {
+          "word": "decommission",
+          "meaningVi": "ngừng vận hành, tháo dỡ",
+          "partOfSpeech": "VERB",
+          "note": "Used for servers and systems that are taken out of service. It is about the infrastructure, not the announcement to users.",
+          "example": "Ops decommissioned the old servers last weekend."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "sunset an API",
+          "meaningVi": "khai tử một API",
+          "example": "We plan to sunset the v1 API by the end of March.",
+          "exampleVi": "Chúng tôi dự định khai tử API v1 vào cuối tháng Ba.",
+          "highlights": [
+            "sunset the v1 API"
+          ]
+        },
+        {
+          "phrase": "a sunset date",
+          "meaningVi": "ngày khai tử",
+          "example": "Every deprecation notice must include a sunset date, so partners know how long they have.",
+          "exampleVi": "Mọi thông báo ngừng hỗ trợ phải kèm ngày khai tử, để đối tác biết họ có bao lâu.",
+          "highlights": [
+            "a sunset date"
+          ]
+        },
+        {
+          "phrase": "sunset a feature",
+          "meaningVi": "khai tử một tính năng",
+          "example": "Product decided to sunset the export feature because almost nobody used it.",
+          "exampleVi": "Bộ phận sản phẩm quyết định khai tử tính năng xuất dữ liệu vì gần như không ai dùng.",
+          "highlights": [
+            "sunset the export feature"
+          ]
+        },
+        {
+          "phrase": "a sunset policy",
+          "meaningVi": "chính sách khai tử",
+          "example": "Our sunset policy gives customers six months of notice before an endpoint is turned off.",
+          "exampleVi": "Chính sách khai tử của chúng tôi cho khách hàng sáu tháng báo trước trước khi một endpoint bị tắt.",
+          "highlights": [
+            "sunset policy"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "API lifecycle meeting",
+          "en": "Once 95% of traffic is on v2, we can announce the date and sunset the old endpoints.",
+          "vi": "Khi 95% lưu lượng đã sang v2, chúng ta có thể công bố ngày và khai tử các endpoint cũ.",
+          "highlights": [
+            "sunset"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to API partners",
+          "en": "We will sunset the legacy authentication method on 30 June; please migrate to OAuth before then.",
+          "vi": "Chúng tôi sẽ khai tử phương thức xác thực cũ vào ngày 30 tháng Sáu; vui lòng chuyển sang OAuth trước đó.",
+          "highlights": [
+            "sunset"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Roadmap planning",
+          "en": "It is risky to sunset the SOAP service without checking which customers still call it, so let's look at the logs first.",
+          "vi": "Khai tử dịch vụ SOAP mà không kiểm tra khách hàng nào còn gọi nó là rủi ro, nên hãy xem log trước.",
+          "highlights": [
+            "sunset"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology changes",
+          "en": "Companies often sunset old products when new ones appear, which is annoying for people who liked the old ones.",
+          "vi": "Các công ty thường khai tử sản phẩm cũ khi sản phẩm mới ra đời, điều đó gây khó chịu cho những người thích sản phẩm cũ.",
+          "highlights": [
+            "sunset"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – obsolete devices",
+          "en": "When manufacturers sunset support for older phones, users are forced to buy new devices, which increases electronic waste.",
+          "vi": "Khi nhà sản xuất khai tử hỗ trợ cho điện thoại đời cũ, người dùng bị buộc mua thiết bị mới, làm tăng rác thải điện tử.",
+          "highlights": [
+            "sunset"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Chatting about a favourite app",
+          "en": "My favourite photo app announced it will be sunset next month, so I'm exporting all my pictures now.",
+          "vi": "Ứng dụng ảnh yêu thích của tôi thông báo sẽ bị khai tử vào tháng sau, nên giờ tôi đang xuất hết ảnh ra.",
+          "highlights": [
+            "be sunset"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "launch",
+          "meaningVi": "ra mắt",
+          "note": "The opposite stage of a product's life: starting it, not ending it."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "at",
+          "before"
+        ],
+        "notesVi": "Danh từ đếm được (a sunset, the sunset). Hay dùng với at: at sunset (lúc hoàng hôn), watch the sunset (ngắm hoàng hôn)."
+      },
+      "meaningVi": "Hoàng hôn: lúc mặt trời lặn hoặc bầu trời có màu cam đỏ khi mặt trời xuống thấp.",
+      "definitionEn": "The time in the evening when the sun goes below the horizon, or the colourful sky at that time.",
+      "senseNoteVi": "Nghĩa thông thường và quen thuộc ở trình độ B1. Từ này thường đi với at (at sunset), watch, a beautiful sunset. Nghĩa kỹ thuật \"khai tử\" xuất phát từ hình ảnh mặt trời lặn: một thứ dần kết thúc.",
+      "synonyms": [
+        {
+          "word": "sundown",
+          "meaningVi": "lúc mặt trời lặn",
+          "partOfSpeech": "NOUN",
+          "note": "Mainly American and a little informal. Sunset can also mean the colourful sky; sundown is mostly the time.",
+          "example": "Farmers there finish work at sundown."
+        },
+        {
+          "word": "dusk",
+          "meaningVi": "chạng vạng",
+          "partOfSpeech": "NOUN",
+          "note": "The period of half-light after the sun has gone down. Sunset is the moment the sun disappears.",
+          "example": "We reached the village at dusk."
+        },
+        {
+          "word": "nightfall",
+          "meaningVi": "lúc trời tối",
+          "partOfSpeech": "NOUN",
+          "note": "The moment when it becomes dark. More literary than sunset.",
+          "example": "We hoped to reach the hotel before nightfall."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "watch the sunset",
+          "meaningVi": "ngắm hoàng hôn",
+          "example": "We climbed to the rooftop of the hotel to watch the sunset over the Han River.",
+          "exampleVi": "Chúng tôi lên sân thượng khách sạn để ngắm hoàng hôn trên sông Hàn.",
+          "highlights": [
+            "watch the sunset"
+          ]
+        },
+        {
+          "phrase": "at sunset",
+          "meaningVi": "lúc hoàng hôn",
+          "example": "The team lunch ended late, and we left the beach at sunset.",
+          "exampleVi": "Bữa trưa của nhóm kết thúc muộn, và chúng tôi rời bãi biển lúc hoàng hôn.",
+          "highlights": [
+            "at sunset"
+          ]
+        },
+        {
+          "phrase": "a beautiful sunset",
+          "meaningVi": "một cảnh hoàng hôn đẹp",
+          "example": "We had a beautiful sunset on the last evening of the trip.",
+          "exampleVi": "Chúng tôi có một hoàng hôn đẹp vào buổi tối cuối của chuyến đi.",
+          "highlights": [
+            "a beautiful sunset"
+          ]
+        },
+        {
+          "phrase": "before sunset",
+          "meaningVi": "trước khi mặt trời lặn",
+          "example": "Please finish the outdoor photo shoot before sunset, while the light is still good.",
+          "exampleVi": "Hãy chụp xong buổi ảnh ngoài trời trước khi mặt trời lặn, khi ánh sáng còn đẹp.",
+          "highlights": [
+            "before sunset"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Company trip planning",
+          "en": "Our offsite hike should end before sunset, because the path down is not safe in the dark.",
+          "vi": "Buổi leo núi offsite của chúng ta nên kết thúc trước hoàng hôn, vì đường xuống không an toàn trong bóng tối.",
+          "highlights": [
+            "sunset"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team-building event",
+          "en": "After the workshop, the whole team went out to the beach to watch the sunset together.",
+          "vi": "Sau buổi workshop, cả nhóm ra bãi biển để cùng ngắm hoàng hôn.",
+          "highlights": [
+            "the sunset"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a place you like",
+          "en": "My favourite spot in Da Nang is the beach near My Khe at sunset, when the sky turns orange and the air is cool.",
+          "vi": "Chỗ tôi thích nhất ở Đà Nẵng là bãi biển gần Mỹ Khê lúc hoàng hôn, khi bầu trời chuyển màu cam và không khí mát mẻ.",
+          "highlights": [
+            "sunset"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Tourism – natural attractions",
+          "en": "Coastal destinations attract visitors not only for their beaches but also for natural spectacles such as the sunset over the sea.",
+          "vi": "Các điểm đến ven biển thu hút du khách không chỉ vì bãi biển mà còn vì những cảnh thiên nhiên như hoàng hôn trên biển.",
+          "highlights": [
+            "sunset"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Evening walk",
+          "en": "The sunset was so beautiful that everyone on the bridge stopped to take photos.",
+          "vi": "Hoàng hôn đẹp đến mức mọi người trên cầu đều dừng lại chụp ảnh.",
+          "highlights": [
+            "sunset"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "sunrise",
+          "meaningVi": "bình minh",
+          "note": "The time in the morning when the sun first appears."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "sunset",
+      "partOfSpeech": "VERB",
+      "meaningVi": "khai tử có kế hoạch"
+    },
+    {
+      "word": "sunset",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "hoàng hôn; ngày khai tử"
+    },
+    {
+      "word": "sunsetting",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc khai tử"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "sunset + product / feature / API",
+      "example": "We will sunset the v1 API.",
+      "exampleVi": "Chúng tôi sẽ khai tử API v1."
+    },
+    {
+      "pattern": "be sunset + on + date",
+      "example": "The beta will be sunset on 1 March.",
+      "exampleVi": "Bản beta sẽ bị khai tử vào ngày 1 tháng Ba."
+    },
+    {
+      "pattern": "at sunset",
+      "example": "We left at sunset.",
+      "exampleVi": "Chúng tôi đi lúc hoàng hôn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We will sunset on the old API in June.",
+      "correct": "We will sunset the old API in June.",
+      "explanationVi": "Sunset ở nghĩa kỹ thuật là ngoại động từ, không thêm on."
+    },
+    {
+      "incorrect": "The sunset of the v1 API is deprecated.",
+      "correct": "The v1 API is deprecated, and its sunset date is in June.",
+      "explanationVi": "Deprecated (lỗi thời) và sunset (khai tử) là hai bước khác nhau; sunset là ngày tắt hẳn."
+    },
+    {
+      "incorrect": "We took photos in the sunset.",
+      "correct": "We took photos at sunset.",
+      "explanationVi": "Thời điểm hoàng hôn dùng at sunset, không dùng in the sunset."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "deprecate",
+      "explanationVi": "Deprecate: cảnh báo không nên dùng nữa nhưng vẫn hoạt động. Sunset: tắt hẳn vào ngày đã định. Thường deprecate trước, sunset sau.",
+      "example": "The field was deprecated in January and sunset in October."
+    },
+    {
+      "word": "dusk",
+      "explanationVi": "Dusk là khoảng chạng vạng sau khi mặt trời lặn; sunset là lúc mặt trời lặn.",
+      "example": "We arrived at dusk, a little after the sunset."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Nghĩa khai tử rất phổ biến trong quản lý sản phẩm, API và hạ tầng; nghĩa hoàng hôn dùng trong đời sống hằng ngày. Cả hai trung tính.",
+  "ukUsNote": "Người Mỹ cũng dùng sundown; sunset được hiểu chung ở cả hai. Quá khứ của động từ kỹ thuật: sunsetted (hay gặp), đôi khi chỉ viết sunset.",
+  "mnemonic": "Mặt trời lặn dần rồi tắt: một sản phẩm cũng \"lặn\" dần theo lộ trình và có một ngày nhất định cho hồi kết.",
+  "usageNotes": [
+    "Khi khai tử API: deprecate, thông báo, theo dõi traffic, rồi sunset vào ngày đã hẹn.",
+    "Luôn nêu sunset date cụ thể trong thông báo.",
+    "Dùng sunset thay cho cụm dài như discontinue support in a planned way."
+  ],
+  "relatedWords": [
+    "deprecate",
+    "phase out",
+    "end of life",
+    "migration",
+    "breaking change",
+    "versioning"
+  ],
+  "tags": [
+    "api",
+    "product",
+    "lifecycle"
+  ]
+}

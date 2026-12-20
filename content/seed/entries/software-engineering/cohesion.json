@@ -1,0 +1,247 @@
+{
+  "headword": "cohesion",
+  "lemma": "cohesion",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "subtopic": "How well the parts of a module fit together",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/kəʊˈhiː.ʒən/",
+    "us": "/koʊˈhiː.ʒən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "within",
+          "of",
+          "between"
+        ],
+        "notesVi": "Danh từ không đếm được (cohesion). Trong thiết kế phần mềm hay dùng với high / low: high cohesion, low cohesion. Tính từ: cohesive (a cohesive module). Mẫu: the cohesion of a module; cohesion within a class."
+      },
+      "meaningVi": "Tính liên kết chặt (độ kết dính): mức độ các phần bên trong một module, lớp hay dịch vụ cùng phục vụ một mục đích rõ ràng và thuộc về nhau.",
+      "definitionEn": "The degree to which the parts inside one module or class all work towards the same clear purpose.",
+      "senseNoteVi": "Một nguyên tắc thiết kế cổ điển: nên có high cohesion (trong một module, mọi thứ liên quan chặt chẽ) và low coupling (giữa các module, ít phụ thuộc nhau). Module có cohesion thấp thường là \"đống hỗn tạp\" (utils, helpers) làm nhiều việc không liên quan, khó hiểu và khó sửa. Đừng nhầm cohesion (bên trong module) với coupling (giữa các module).",
+      "synonyms": [
+        {
+          "word": "cohesiveness",
+          "meaningVi": "tính gắn kết",
+          "partOfSpeech": "NOUN",
+          "note": "A slightly longer word with almost the same meaning. Cohesion is more common in design talk.",
+          "example": "The cohesiveness of the class improved after we removed the unrelated methods."
+        },
+        {
+          "word": "focus",
+          "meaningVi": "sự tập trung vào một mục đích",
+          "partOfSpeech": "NOUN",
+          "note": "Plain English for the same idea: a module with a single focus has high cohesion. Focus is not a formal measure.",
+          "example": "The module has a clear focus: it only deals with payments."
+        },
+        {
+          "word": "unity",
+          "meaningVi": "sự thống nhất",
+          "partOfSpeech": "NOUN",
+          "note": "A general word for parts forming a whole. It is not used as a standard design term.",
+          "example": "The unity of the package makes it easy to explain."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "high cohesion",
+          "meaningVi": "độ kết dính cao",
+          "example": "We aim for high cohesion, so each class has one clear reason to change.",
+          "exampleVi": "Chúng tôi hướng tới độ kết dính cao, để mỗi lớp chỉ có một lý do rõ ràng để thay đổi.",
+          "highlights": [
+            "high cohesion"
+          ]
+        },
+        {
+          "phrase": "low cohesion",
+          "meaningVi": "độ kết dính thấp",
+          "example": "The utils folder has low cohesion because it mixes date helpers, API calls and string tools.",
+          "exampleVi": "Thư mục utils có độ kết dính thấp vì nó trộn lẫn hàm xử lý ngày, gọi API và công cụ chuỗi.",
+          "highlights": [
+            "low cohesion"
+          ]
+        },
+        {
+          "phrase": "improve cohesion",
+          "meaningVi": "cải thiện độ kết dính",
+          "example": "Splitting the class improved cohesion without changing any behaviour.",
+          "exampleVi": "Việc tách lớp cải thiện độ kết dính mà không thay đổi hành vi nào.",
+          "highlights": [
+            "improved cohesion"
+          ]
+        },
+        {
+          "phrase": "cohesion within a module",
+          "meaningVi": "độ kết dính bên trong module",
+          "example": "The goal is strong cohesion within a module and weak links between modules.",
+          "exampleVi": "Mục tiêu là độ kết dính mạnh bên trong một module và liên kết yếu giữa các module.",
+          "highlights": [
+            "cohesion within a module"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This service handles invoices, emails and user profiles, so its cohesion is low and every release touches it.",
+          "vi": "Dịch vụ này xử lý hóa đơn, email và hồ sơ người dùng, nên độ kết dính của nó thấp và bản phát hành nào cũng đụng đến nó.",
+          "highlights": [
+            "cohesion"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Refactoring planning",
+          "en": "If we group everything related to pricing into one module, we get higher cohesion and easier tests.",
+          "vi": "Nếu gom mọi thứ liên quan đến giá vào một module, chúng ta có độ kết dính cao hơn và kiểm thử dễ hơn.",
+          "highlights": [
+            "cohesion"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Mentoring a junior engineer",
+          "en": "When you can't name a class without using the word 'and', it's usually a sign of poor cohesion.",
+          "vi": "Khi bạn không thể đặt tên một lớp mà không dùng chữ 'and', đó thường là dấu hiệu độ kết dính kém.",
+          "highlights": [
+            "cohesion"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Teamwork",
+          "en": "In my experience, a team with good cohesion is not the one that agrees on everything, but the one that trusts each other enough to disagree.",
+          "vi": "Theo kinh nghiệm của tôi, một nhóm có sự gắn kết tốt không phải nhóm đồng ý mọi thứ, mà là nhóm tin nhau đủ để bất đồng ý kiến.",
+          "highlights": [
+            "cohesion"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society – multicultural communities",
+          "en": "Shared public spaces and local events can strengthen social cohesion in neighbourhoods where residents come from very different backgrounds.",
+          "vi": "Không gian công cộng chung và các sự kiện địa phương có thể tăng cường sự gắn kết xã hội ở những khu dân cư có người từ nhiều hoàn cảnh rất khác nhau.",
+          "highlights": [
+            "cohesion"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Sports team",
+          "en": "Our badminton group had no cohesion at first, but after a few weekends of playing doubles together, we started to understand each other's style.",
+          "vi": "Nhóm cầu lông của chúng tôi lúc đầu không có sự gắn kết, nhưng sau vài cuối tuần chơi đôi cùng nhau, chúng tôi bắt đầu hiểu phong cách của nhau.",
+          "highlights": [
+            "cohesion"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fragmentation",
+          "meaningVi": "sự rời rạc, phân mảnh",
+          "note": "When parts are split apart and do not work together as a whole."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "cohesion",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "độ kết dính, sự gắn kết"
+    },
+    {
+      "word": "cohesive",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "gắn kết, có tính liên kết chặt"
+    },
+    {
+      "word": "cohere",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gắn kết, ăn khớp"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "high / low + cohesion",
+      "example": "The module has high cohesion.",
+      "exampleVi": "Module có độ kết dính cao."
+    },
+    {
+      "pattern": "cohesion + within / of + module",
+      "example": "Cohesion within a class matters.",
+      "exampleVi": "Độ kết dính trong một lớp rất quan trọng."
+    },
+    {
+      "pattern": "social / team + cohesion",
+      "example": "Social cohesion is a policy goal.",
+      "exampleVi": "Sự gắn kết xã hội là mục tiêu chính sách."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The module has a cohesion.",
+      "correct": "The module has high cohesion.",
+      "explanationVi": "Cohesion không đếm được, không dùng a; thường kèm high/low."
+    },
+    {
+      "incorrect": "These classes have low cohesion between them.",
+      "correct": "These classes have low cohesion internally, or they are tightly coupled to each other.",
+      "explanationVi": "Cohesion đo bên trong một module; giữa các module là coupling."
+    },
+    {
+      "incorrect": "The team has a good cohesive.",
+      "correct": "The team has good cohesion. / The team is cohesive.",
+      "explanationVi": "Cohesive là tính từ; danh từ là cohesion."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "coupling",
+      "explanationVi": "Coupling: mức độ phụ thuộc giữa các module (muốn thấp). Cohesion: mức độ các phần bên trong một module thuộc về nhau (muốn cao).",
+      "example": "The design has high cohesion inside each module and low coupling between them."
+    },
+    {
+      "word": "consistency",
+      "explanationVi": "Consistency là sự nhất quán (cùng quy ước, cùng hành vi); cohesion là các phần cùng phục vụ một mục đích.",
+      "example": "The code style is consistent, but the class still lacks cohesion."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ thiết kế phần mềm dùng trong họp kiến trúc, đánh giá code, phỏng vấn; cũng dùng trong văn viết học thuật (social cohesion, group cohesion).",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. IPA: UK /kəʊˈhiː.ʒən/, US /koʊˈhiː.ʒən/. Co- nhấn nhẹ, nhấn âm hai (hee).",
+  "mnemonic": "Co- (cùng nhau) + hesion (dính, như adhesive): các phần dính vào nhau. Hãy nhớ: keo dính bên trong một module.",
+  "usageNotes": [
+    "Cặp thuật ngữ cần nhớ: high cohesion, low coupling.",
+    "Khi một lớp khó đặt tên, có thể nó thiếu cohesion.",
+    "Trong IELTS, social cohesion là cụm tốt cho chủ đề xã hội."
+  ],
+  "relatedWords": [
+    "coupling",
+    "modular",
+    "separation of concerns",
+    "single responsibility",
+    "refactoring",
+    "boundary"
+  ],
+  "tags": [
+    "architecture",
+    "design",
+    "code-quality"
+  ]
+}

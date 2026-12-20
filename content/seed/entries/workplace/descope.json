@@ -1,0 +1,241 @@
+{
+  "headword": "descope",
+  "lemma": "descope",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Scope and deadlines",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌdiːˈskəʊp/",
+    "us": "/ˌdiːˈskoʊp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "descopes",
+          "pastSimple": "descoped",
+          "pastParticiple": "descoped",
+          "presentParticiple": "descoping",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Ngoại động từ có quy tắc: descope a feature / the project. Cũng viết de-scope. Mang tính thuật ngữ công việc, nhất là quản lý dự án và phần mềm; trái nghĩa cơ bản với add to the scope."
+      },
+      "meaningVi": "Giảm phạm vi, bỏ bớt hạng mục hoặc tính năng khỏi một dự án để kịp thời hạn hoặc ngân sách.",
+      "definitionEn": "To remove some planned work from a project so that it can be finished with less time, money or effort.",
+      "senseNoteVi": "Dùng khi cần cắt bớt để giữ deadline: descope the reporting feature. Hàm ý bỏ hoặc hoãn một phần, không phải hủy cả dự án. Thường nói với PM, khách hàng; nên giải thích lý do để tránh bị hiểu là làm cẩu thả.",
+      "synonyms": [
+        {
+          "word": "cut",
+          "meaningVi": "cắt bỏ",
+          "partOfSpeech": "VERB",
+          "note": "Very common and direct; it can sound harsher and is not limited to project scope.",
+          "example": "We cut the export feature to save two weeks."
+        },
+        {
+          "word": "drop",
+          "meaningVi": "bỏ",
+          "partOfSpeech": "VERB",
+          "note": "Informal; usually means stopping something completely rather than reducing it.",
+          "example": "The team dropped the mobile version for now."
+        },
+        {
+          "word": "scale back",
+          "meaningVi": "thu hẹp",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Suggests making something smaller rather than removing a whole item.",
+          "example": "They scaled back the launch to a small group of users."
+        },
+        {
+          "word": "postpone",
+          "meaningVi": "hoãn",
+          "partOfSpeech": "VERB",
+          "note": "Means moving it to a later time; descope may be temporary or permanent.",
+          "example": "We postponed the redesign until next quarter."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "descope a feature",
+          "meaningVi": "bỏ bớt một tính năng",
+          "example": "If the deadline cannot move, we will have to descope a feature.",
+          "exampleVi": "Nếu hạn chót không thể dời, chúng ta sẽ phải bỏ bớt một tính năng.",
+          "highlights": [
+            "descope a feature"
+          ]
+        },
+        {
+          "phrase": "descope the project",
+          "meaningVi": "giảm phạm vi dự án",
+          "example": "The client agreed to descope the project after seeing the new estimate.",
+          "exampleVi": "Khách hàng đồng ý giảm phạm vi dự án sau khi xem ước tính mới.",
+          "highlights": [
+            "descope the project"
+          ]
+        },
+        {
+          "phrase": "descope to meet the deadline",
+          "meaningVi": "giảm phạm vi để kịp hạn",
+          "example": "We decided to descope to meet the deadline instead of working weekends.",
+          "exampleVi": "Chúng tôi quyết định giảm phạm vi để kịp hạn thay vì làm cuối tuần.",
+          "highlights": [
+            "descope to meet the deadline"
+          ]
+        },
+        {
+          "phrase": "be descoped",
+          "meaningVi": "bị cắt khỏi phạm vi",
+          "example": "The reporting module was descoped from the first release.",
+          "exampleVi": "Mô-đun báo cáo bị cắt khỏi bản phát hành đầu tiên.",
+          "highlights": [
+            "was descoped"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "We are behind schedule, so I suggest we descope the notification settings and ship the core flow first.",
+          "vi": "Chúng ta đang trễ tiến độ, nên tôi đề xuất bỏ bớt phần cài đặt thông báo và phát hành luồng chính trước.",
+          "highlights": [
+            "descope"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a client",
+          "en": "To keep the launch date, we propose to descope two low-priority reports and deliver them in a later phase.",
+          "vi": "Để giữ ngày ra mắt, chúng tôi đề xuất giảm phạm vi hai báo cáo ưu tiên thấp và giao chúng ở giai đoạn sau.",
+          "highlights": [
+            "descope"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Discussion with a manager",
+          "en": "Before we descope anything, can we agree which features are really essential for the first users?",
+          "vi": "Trước khi cắt bất cứ thứ gì, chúng ta thống nhất xem tính năng nào thực sự cần thiết cho người dùng đầu tiên nhé?",
+          "highlights": [
+            "descope"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Work and planning",
+          "en": "When a project is late, managers sometimes descope it, which means they remove some features to finish on time.",
+          "vi": "Khi một dự án bị trễ, quản lý đôi khi giảm phạm vi, nghĩa là bỏ bớt vài tính năng để xong đúng hạn.",
+          "highlights": [
+            "descope"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government projects",
+          "en": "Rather than cancelling a large infrastructure project, authorities may choose to descope it, delivering the most essential parts first.",
+          "vi": "Thay vì hủy một dự án hạ tầng lớn, chính quyền có thể chọn giảm phạm vi, ưu tiên hoàn thành các phần thiết yếu nhất.",
+          "highlights": [
+            "descope"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home",
+          "en": "We wanted to rebuild the kitchen, but our budget was tight, so we descoped the plan to just new cabinets.",
+          "vi": "Chúng tôi muốn làm lại cả bếp, nhưng ngân sách eo hẹp nên đã thu nhỏ kế hoạch chỉ còn tủ mới.",
+          "highlights": [
+            "descoped"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "expand the scope",
+          "meaningVi": "mở rộng phạm vi",
+          "note": "Add more features or tasks to a project."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "descope",
+      "partOfSpeech": "VERB",
+      "meaningVi": "giảm phạm vi"
+    },
+    {
+      "word": "scope",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phạm vi"
+    },
+    {
+      "word": "descoping",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc giảm phạm vi"
+    },
+    {
+      "word": "scope creep",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phạm vi phình dần"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "descope + feature/item",
+      "example": "descope the search filters",
+      "exampleVi": "bỏ bớt bộ lọc tìm kiếm"
+    },
+    {
+      "pattern": "descope + from + release",
+      "example": "descope it from the first release",
+      "exampleVi": "cắt nó khỏi bản phát hành đầu"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We descoped about the date.",
+      "correct": "We descoped to keep the date.",
+      "explanationVi": "Descope là ngoại động từ; dùng to + V để nêu mục đích."
+    },
+    {
+      "incorrect": "The project is descoped completely.",
+      "correct": "The project was cancelled. / The project was descoped.",
+      "explanationVi": "Descope chỉ là giảm phạm vi, không hủy hoàn toàn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "scope creep",
+      "explanationVi": "Scope creep là phạm vi bị phình ra ngoài kế hoạch; descope là hành động thu hẹp lại, thường để đối phó với scope creep.",
+      "example": "To handle scope creep, the team decided to descope two features."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ trong công việc dự án và phần mềm; thông dụng trong họp, email nội bộ, ít gặp trong văn học thuật. Cũng có dạng de-scope.",
+  "ukUsNote": "Dùng giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Liên tưởng: de- (bỏ) + scope (phạm vi) = bỏ bớt phần phạm vi.",
+  "usageNotes": [
+    "Hay đi cùng deadline, budget, MVP, first release.",
+    "Dùng cẩn thận với khách hàng: nên nói rõ lý do và lợi ích (đảm bảo chất lượng)."
+  ],
+  "relatedWords": [
+    "scope",
+    "MVP",
+    "trade-off",
+    "cut"
+  ],
+  "tags": [
+    "scope",
+    "deadline",
+    "project management"
+  ],
+  "subtopic": "Reducing what will be delivered"
+}

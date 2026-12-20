@@ -1,0 +1,253 @@
+{
+  "headword": "nitpick",
+  "lemma": "nitpick",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "subtopic": "Fussy criticism",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈnɪt.pɪk/",
+    "us": "/ˈnɪt.pɪk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "nitpicks",
+          "pastSimple": "nitpicked",
+          "pastParticiple": "nitpicked",
+          "presentParticiple": "nitpicking",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "about",
+          "over",
+          "at"
+        ],
+        "notesVi": "Thường là nội động từ: nitpick about/over small things. Cũng có thể có tân ngữ trực tiếp (nitpick the wording). Viết liền nitpick hoặc có gạch nối nit-pick đều được; danh từ nit-picking (hoặc nitpicking) chỉ hành động này. Tính từ: nitpicky."
+      },
+      "meaningVi": "Soi mói, bắt bẻ chuyện vặt: tập trung chỉ trích những lỗi nhỏ, không quan trọng, thường làm người khác khó chịu.",
+      "definitionEn": "To find small, unimportant faults in something and keep criticising them, often in a way that annoys other people.",
+      "senseNoteVi": "Mang sắc thái tiêu cực hoặc xin lỗi trước: \"I don't want to nitpick, but…\" là cách lịch sự để mở lời trước khi nêu chuyện nhỏ. Dùng trong mọi ngữ cảnh (họp, email, gia đình), không chỉ code review. Không nên dùng khi muốn đưa góp ý nhỏ một cách thân thiện; trong code review hãy dùng nhãn nit.",
+      "synonyms": [
+        {
+          "word": "quibble",
+          "meaningVi": "cãi vặt, bắt bẻ",
+          "partOfSpeech": "VERB",
+          "note": "Often about small objections in an argument. It focuses on disagreeing, while nitpick focuses on finding tiny faults.",
+          "example": "Let's not quibble over a few extra minutes in the schedule."
+        },
+        {
+          "word": "pick holes",
+          "meaningVi": "bới lông tìm vết",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Idiomatic: to look for weak points in an idea or plan. Not always about small details, and often followed by in.",
+          "example": "Critics tried to pick holes in the proposal, but the numbers were solid."
+        },
+        {
+          "word": "split hairs",
+          "meaningVi": "chẻ sợi tóc làm tư",
+          "partOfSpeech": "IDIOM",
+          "note": "Means arguing about very fine differences that do not matter. It is about distinctions, not mistakes.",
+          "example": "Whether we call it a bug or a defect is just splitting hairs."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "don't want to nitpick",
+          "meaningVi": "không muốn soi mói",
+          "example": "I don't want to nitpick, but the date format is inconsistent in the error messages.",
+          "exampleVi": "Tôi không muốn soi mói, nhưng định dạng ngày trong các thông báo lỗi không nhất quán.",
+          "highlights": [
+            "don't want to nitpick"
+          ]
+        },
+        {
+          "phrase": "nitpick over",
+          "meaningVi": "soi mói về",
+          "example": "We wasted half the meeting nitpicking over button colours.",
+          "exampleVi": "Chúng tôi đã phí nửa cuộc họp để soi mói về màu nút bấm.",
+          "highlights": [
+            "nitpicking over"
+          ]
+        },
+        {
+          "phrase": "stop nitpicking",
+          "meaningVi": "đừng soi mói nữa",
+          "example": "Please stop nitpicking and focus on whether the feature solves the user's problem.",
+          "exampleVi": "Làm ơn đừng soi mói nữa và tập trung vào việc tính năng có giải quyết vấn đề của người dùng không.",
+          "highlights": [
+            "stop nitpicking"
+          ]
+        },
+        {
+          "phrase": "tend to nitpick",
+          "meaningVi": "hay có xu hướng soi mói",
+          "example": "Some reviewers tend to nitpick, which slows down the whole team.",
+          "exampleVi": "Một số reviewer hay có xu hướng soi mói, làm cả nhóm chậm lại.",
+          "highlights": [
+            "tend to nitpick"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I know I'm nitpicking, but two spaces versus four spaces will cause a noisy diff later.",
+          "vi": "Tôi biết mình đang soi mói, nhưng hai dấu cách hay bốn dấu cách sẽ gây ra một bản diff lộn xộn về sau.",
+          "highlights": [
+            "nitpicking"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Review process retrospective",
+          "en": "Our reviews are too slow because some of us nitpick about formatting that the linter could fix automatically.",
+          "vi": "Các buổi review của chúng ta quá chậm vì một số người hay soi mói về định dạng mà linter có thể tự sửa.",
+          "highlights": [
+            "nitpick"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Giving feedback to a manager",
+          "en": "I'm not trying to nitpick your slides, but the chart on page four has the wrong year on the axis.",
+          "vi": "Tôi không có ý soi mói các slide của anh, nhưng biểu đồ ở trang bốn ghi sai năm trên trục.",
+          "highlights": [
+            "nitpick"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family dinner",
+          "en": "My brother always nitpicks about how I cut the vegetables, even though it all tastes the same.",
+          "vi": "Anh trai tôi lúc nào cũng soi mói cách tôi thái rau, dù vị vẫn y như nhau.",
+          "highlights": [
+            "nitpicks"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a person who is very careful",
+          "en": "My old teacher used to nitpick every tiny mistake in our essays, which annoyed me then, but now I realise it improved my writing.",
+          "vi": "Cô giáo cũ của tôi từng soi mói mọi lỗi nhỏ trong bài luận, lúc đó tôi thấy phiền, nhưng giờ tôi nhận ra nó giúp tôi viết tốt hơn.",
+          "highlights": [
+            "nitpick"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – feedback on students' work",
+          "en": "Teachers who nitpick over minor spelling errors may discourage students, whereas feedback on ideas and structure is more likely to build confidence.",
+          "vi": "Giáo viên soi mói những lỗi chính tả nhỏ có thể làm học sinh nản lòng, trong khi phản hồi về ý tưởng và cấu trúc dễ xây dựng sự tự tin hơn.",
+          "highlights": [
+            "nitpick"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "overlook",
+          "meaningVi": "bỏ qua, lơ đi",
+          "note": "To fail to notice, or choose not to mention, a small fault."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "nitpick",
+      "partOfSpeech": "VERB",
+      "meaningVi": "soi mói chuyện vặt"
+    },
+    {
+      "word": "nitpick",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "một lời bắt bẻ vặt (đếm được)"
+    },
+    {
+      "word": "nitpicking",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự soi mói"
+    },
+    {
+      "word": "nitpicky",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "hay soi mói"
+    },
+    {
+      "word": "nitpicker",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người hay soi mói"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "I don't want to nitpick, but + point",
+      "example": "I don't want to nitpick, but we should check the units.",
+      "exampleVi": "Tôi không muốn soi mói, nhưng chúng ta nên kiểm tra lại đơn vị."
+    },
+    {
+      "pattern": "nitpick + about/over + something",
+      "example": "They nitpicked over every comma in the contract.",
+      "exampleVi": "Họ soi mói từng dấu phẩy trong hợp đồng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will nitpick your code with some suggestions.",
+      "correct": "I will leave a few nits on your code.",
+      "explanationVi": "Nitpick mang ý tiêu cực; nếu chỉ muốn góp ý nhỏ thân thiện, hãy dùng nit hoặc minor comments."
+    },
+    {
+      "incorrect": "He nitpicks on the small mistakes.",
+      "correct": "He nitpicks about the small mistakes. / He nitpicks over small mistakes.",
+      "explanationVi": "Giới từ thường dùng: about, over (đôi khi at); tránh on."
+    },
+    {
+      "incorrect": "You are a nitpick.",
+      "correct": "You are a nitpicker. / You are being nitpicky.",
+      "explanationVi": "Chỉ người là nitpicker; nitpick là động từ hoặc một lời bắt bẻ cụ thể."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "nit",
+      "explanationVi": "Nit là danh từ chỉ một góp ý nhỏ, thường trung tính và có ích trong review code. Nitpick là soi mói chuyện nhỏ nói chung, thường hơi chê và dùng được ở mọi ngữ cảnh.",
+      "example": "A single nit is helpful, but constant nitpicking about style is tiring."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Informal, spoken and written in workplace chats and reviews. The phrase \"I don't want to nitpick, but…\" is a polite softener that is fine in meetings.",
+  "ukUsNote": "Same word in both varieties; both spellings (nitpick, nit-pick) occur.",
+  "mnemonic": "Nit (trứng chí, rất nhỏ) + pick (nhặt): ngồi nhặt từng quả trứng chí, tức là mất công đi tìm những lỗi li ti.",
+  "usageNotes": [
+    "Dùng \"I don't want to nitpick, but…\" để mở lời trước khi nói một chi tiết nhỏ.",
+    "Nếu ai nói \"Stop nitpicking\", nghĩa là bạn đang làm họ mệt vì chuyện vặt.",
+    "Trong review, để nitpick đúng cách, dùng nhãn nit: và để linter lo phần định dạng."
+  ],
+  "relatedWords": [
+    "nit",
+    "quibble",
+    "pedantic",
+    "fussy",
+    "split hairs",
+    "constructive feedback"
+  ],
+  "tags": [
+    "feedback",
+    "code-review",
+    "communication"
+  ]
+}

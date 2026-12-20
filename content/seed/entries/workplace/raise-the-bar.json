@@ -1,0 +1,196 @@
+{
+  "headword": "raise the bar",
+  "lemma": "raise the bar",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Leadership and mentoring",
+  "subtopic": "Setting higher standards",
+  "priority": 4,
+  "pronunciation": { "uk": "/ˌreɪz ðə ˈbɑː/", "us": "/ˌreɪz ðə ˈbɑːr/" },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "raises",
+          "pastSimple": "raised",
+          "pastParticiple": "raised",
+          "presentParticiple": "raising",
+          "irregular": false
+        },
+        "prepositions": ["for"],
+        "notesVi": "Cụm cố định, chia động từ raise (raise – raised – raised). Thường đi với \"for\" + người hưởng lợi/đối tượng bị yêu cầu cao hơn: raise the bar for new hires. Nghĩa đen là nâng thanh xà lên cao hơn khi nhảy cao."
+      },
+      "meaningVi": "Nâng tiêu chuẩn, đặt ra yêu cầu hoặc mức chất lượng cao hơn so với trước đây.",
+      "definitionEn": "To set a higher standard of quality or performance that others then have to reach.",
+      "senseNoteVi": "Hình ảnh lấy từ môn nhảy cao: thanh xà được nâng lên thì ai cũng phải nhảy cao hơn. Dùng khi một người, một sản phẩm hay một đội làm tốt đến mức tiêu chuẩn chung phải tăng theo. Mang nghĩa tích cực, thường gặp trong đánh giá nhân sự, tuyển dụng và so sánh sản phẩm.",
+      "synonyms": [
+        {
+          "word": "set a new standard",
+          "meaningVi": "đặt ra chuẩn mực mới",
+          "partOfSpeech": "PHRASE",
+          "note": "Slightly more formal and neutral; the idiom adds the picture of everyone else having to stretch higher.",
+          "example": "The new API set a new standard for clear error messages."
+        },
+        {
+          "word": "up the ante",
+          "meaningVi": "nâng mức cược, đẩy cuộc chơi lên",
+          "partOfSpeech": "IDIOM",
+          "note": "Stresses higher risk or higher stakes, not necessarily higher quality, so it is not always interchangeable.",
+          "example": "The rival company upped the ante by cutting its prices in half."
+        },
+        {
+          "word": "improve standards",
+          "meaningVi": "cải thiện tiêu chuẩn",
+          "partOfSpeech": "PHRASE",
+          "note": "A plain, literal phrase for making the general level better; it does not suggest one example forcing others to follow.",
+          "example": "Mandatory reviews have improved standards across all our services."
+        },
+        {
+          "word": "step up",
+          "meaningVi": "nỗ lực hơn, nâng mình lên",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Describes people making more effort; raise the bar describes the level of expectation itself.",
+          "example": "After the audit, every team had to step up its testing."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "raise the bar for",
+          "meaningVi": "nâng tiêu chuẩn cho (ai/cái gì)",
+          "example": "Her first release raised the bar for everyone who joined the team after her.",
+          "exampleVi": "Bản phát hành đầu tiên của cô ấy đã nâng tiêu chuẩn cho tất cả những ai gia nhập đội sau đó.",
+          "highlights": ["raised the bar for"]
+        },
+        {
+          "phrase": "raise the bar on quality",
+          "meaningVi": "nâng chuẩn chất lượng",
+          "example": "The new manager wants to raise the bar on quality before the next launch.",
+          "exampleVi": "Quản lý mới muốn nâng chuẩn chất lượng trước đợt ra mắt tiếp theo.",
+          "highlights": ["raise the bar on quality"]
+        },
+        {
+          "phrase": "raise the bar significantly",
+          "meaningVi": "nâng tiêu chuẩn lên đáng kể",
+          "example": "Competitors have raised the bar significantly with free same-day delivery.",
+          "exampleVi": "Các đối thủ đã nâng tiêu chuẩn lên đáng kể bằng dịch vụ giao hàng trong ngày miễn phí.",
+          "highlights": ["raised the bar significantly"]
+        },
+        {
+          "phrase": "continue to raise the bar",
+          "meaningVi": "tiếp tục nâng tiêu chuẩn",
+          "example": "Great teams continue to raise the bar even after they hit their targets.",
+          "exampleVi": "Những đội xuất sắc tiếp tục nâng tiêu chuẩn ngay cả sau khi đã đạt mục tiêu.",
+          "highlights": ["continue to raise the bar"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Hiring discussion",
+          "en": "If we want stronger candidates, we have to raise the bar in the technical interview.",
+          "vi": "Nếu muốn ứng viên giỏi hơn, chúng ta phải nâng tiêu chuẩn ở vòng phỏng vấn kỹ thuật.",
+          "highlights": ["raise the bar"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "Minh's habit of writing design documents before coding raised the bar for the whole squad.",
+          "vi": "Thói quen viết tài liệu thiết kế trước khi code của Minh đã nâng tiêu chuẩn cho cả nhóm.",
+          "highlights": ["raised the bar"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Mentoring a junior engineer",
+          "en": "I will raise the bar for your next pull request, because I think you are ready for harder feedback.",
+          "vi": "Tôi sẽ nâng yêu cầu cho pull request tiếp theo của bạn, vì tôi nghĩ bạn đã sẵn sàng nhận góp ý khó hơn.",
+          "highlights": ["raise the bar"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a teacher who influenced you",
+          "en": "My English teacher was so demanding that she really raised the bar for the whole class.",
+          "vi": "Cô giáo tiếng Anh của tôi khắt khe đến mức đã thực sự nâng tiêu chuẩn của cả lớp.",
+          "highlights": ["raised the bar"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education and universities",
+          "en": "Introducing stricter entry exams may raise the bar for applicants, but it can also exclude talented students from poorer families.",
+          "vi": "Áp dụng kỳ thi đầu vào nghiêm ngặt hơn có thể nâng tiêu chuẩn đối với thí sinh, nhưng cũng có thể loại những học sinh tài năng từ gia đình nghèo.",
+          "highlights": ["raise the bar"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Restaurants",
+          "en": "That new ramen place has really raised the bar for every other restaurant on our street.",
+          "vi": "Quán ramen mới đó thực sự đã nâng chuẩn cho mọi nhà hàng khác trên con phố của chúng tôi.",
+          "highlights": ["raised the bar"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "lower the bar",
+          "meaningVi": "hạ thấp tiêu chuẩn",
+          "note": "To accept a lower level of quality or performance."
+        },
+        {
+          "word": "lower standards",
+          "meaningVi": "hạ tiêu chuẩn",
+          "note": "A literal, neutral way to say the same thing."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "raise", "partOfSpeech": "VERB", "meaningVi": "nâng lên" },
+    { "word": "bar", "partOfSpeech": "NOUN", "meaningVi": "thanh xà; mức chuẩn" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "raise the bar (for + someone/something)",
+      "example": "Their onboarding programme raised the bar for the industry.",
+      "exampleVi": "Chương trình hướng dẫn nhân viên mới của họ đã nâng chuẩn cho cả ngành."
+    },
+    {
+      "pattern": "raise the bar on/in + area",
+      "example": "We raised the bar on security after the audit.",
+      "exampleVi": "Chúng tôi đã nâng chuẩn về bảo mật sau đợt kiểm toán."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We should rise the bar for new hires.",
+      "correct": "We should raise the bar for new hires.",
+      "explanationVi": "Cần động từ ngoại động \"raise\" (nâng cái gì đó lên). \"Rise\" là nội động từ, không có tân ngữ."
+    },
+    {
+      "incorrect": "The company raised the bars for its suppliers.",
+      "correct": "The company raised the bar for its suppliers.",
+      "explanationVi": "Thành ngữ cố định luôn dùng \"the bar\" số ít, kể cả khi nói về nhiều đối tượng."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "raise the stakes",
+      "explanationVi": "Raise the stakes = làm cho rủi ro hay hậu quả của một tình huống lớn hơn, còn raise the bar = nâng chuẩn chất lượng/thành tích mà người khác phải đạt.",
+      "example": "The sudden deadline raised the stakes for the whole project."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Common in business, management and sports commentary; fine in both spoken and written English, though in formal essays \"set a higher standard\" is also safe.",
+  "ukUsNote": "Used in the same way in British and American English; the final r in \"bar\" is pronounced in the US.",
+  "mnemonic": "Hình dung vận động viên nhảy cao: thanh xà được nâng lên một nấc thì ai cũng phải cố hơn — \"raise the bar\" là nâng tiêu chuẩn cho tất cả.",
+  "usageNotes": [
+    "Thường nói về chất lượng, kỳ vọng hoặc tiêu chuẩn tuyển dụng; chủ ngữ có thể là người, sản phẩm hoặc một quyết định.",
+    "Trong CV hay phỏng vấn, người ta hay nói rằng mình \"raised the bar\" khi cải thiện quy trình khiến cả đội làm tốt hơn."
+  ],
+  "relatedWords": ["set the bar", "high standards", "benchmark", "lower the bar"],
+  "tags": ["leadership", "standards"]
+}

@@ -1,0 +1,251 @@
+{
+  "headword": "opt in",
+  "lemma": "opt in",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "API design",
+  "subtopic": "Choosing to take part",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌɒpt ˈɪn/",
+    "us": "/ˌɑːpt ˈɪn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "opts in",
+          "pastSimple": "opted in",
+          "pastParticiple": "opted in",
+          "presentParticiple": "opting in",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to"
+        ],
+        "notesVi": "Nội động từ, thường đi với to: opt in to a programme / to receiving emails. Danh từ và tính từ viết có gạch nối: an opt-in (sự đồng ý tham gia), an opt-in feature. Tính từ đối lập: opt-out. Có thể dùng bị động: Users are not opted in by default."
+      },
+      "meaningVi": "Chọn tham gia: chủ động đồng ý hoặc bật một tính năng, một chương trình hay việc nhận thông tin, thay vì bị tự động đưa vào.",
+      "definitionEn": "To choose, by an active decision, to take part in something or to switch on a feature.",
+      "senseNoteVi": "Trong sản phẩm và API, opt in nghĩa là người dùng (hoặc client) phải chủ động bật tính năng. Ví dụ: tính năng beta mà chỉ ai gửi header đặc biệt mới nhận được; hoặc đồng ý nhận email marketing (theo quy định bảo vệ dữ liệu như GDPR thì đồng ý phải là opt-in rõ ràng). Opt in tôn trọng quyền riêng tư hơn opt out, nơi bạn mặc định được đưa vào và phải chủ động rút ra.",
+      "synonyms": [
+        {
+          "word": "sign up",
+          "meaningVi": "đăng ký",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "More general. You sign up for a service or a course; opt in stresses a choice to switch on something that is off by default.",
+          "example": "I signed up for the beta program last week."
+        },
+        {
+          "word": "enrol",
+          "meaningVi": "ghi danh",
+          "partOfSpeech": "VERB",
+          "note": "More formal and used for courses and schemes. Opt in often has a privacy or default-setting flavour.",
+          "example": "Employees can enrol in the pension scheme online."
+        },
+        {
+          "word": "subscribe",
+          "meaningVi": "đăng ký nhận",
+          "partOfSpeech": "VERB",
+          "note": "Mainly for regular content such as newsletters or notifications. Opt in is broader.",
+          "example": "Customers can subscribe to the weekly update."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "opt in to a programme",
+          "meaningVi": "chọn tham gia một chương trình",
+          "example": "Early adopters can opt in to the beta programme from the settings page.",
+          "exampleVi": "Người dùng sớm có thể chọn tham gia chương trình beta từ trang cài đặt.",
+          "highlights": [
+            "opt in to the beta programme"
+          ]
+        },
+        {
+          "phrase": "opt in to receive emails",
+          "meaningVi": "đồng ý nhận email",
+          "example": "Users must opt in to receive marketing emails; we cannot add them by default.",
+          "exampleVi": "Người dùng phải đồng ý nhận email tiếp thị; chúng tôi không thể tự thêm họ.",
+          "highlights": [
+            "opt in to receive marketing emails"
+          ]
+        },
+        {
+          "phrase": "an opt-in feature",
+          "meaningVi": "một tính năng chọn tham gia",
+          "example": "Dark mode is an opt-in feature, so existing users won't see any change.",
+          "exampleVi": "Chế độ tối là một tính năng chọn tham gia, nên người dùng hiện tại sẽ không thấy thay đổi gì.",
+          "highlights": [
+            "opt-in feature"
+          ]
+        },
+        {
+          "phrase": "explicitly opt in",
+          "meaningVi": "chủ động đồng ý rõ ràng",
+          "example": "Customers have to explicitly opt in before we can store their location history.",
+          "exampleVi": "Khách hàng phải đồng ý rõ ràng trước khi chúng tôi có thể lưu lịch sử vị trí của họ.",
+          "highlights": [
+            "explicitly opt in"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "API design review",
+          "en": "Let's make the new response format opt-in with a header, so existing clients keep working while partners can opt in when they are ready.",
+          "vi": "Hãy để định dạng phản hồi mới là tùy chọn qua một header, để các client hiện có vẫn chạy trong khi đối tác có thể chọn dùng khi sẵn sàng.",
+          "highlights": [
+            "opt in"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Product planning",
+          "en": "Legal says analytics tracking must be off until the user opts in, so the default value has to be false.",
+          "vi": "Bộ phận pháp lý nói việc theo dõi phân tích phải tắt cho đến khi người dùng đồng ý, nên giá trị mặc định phải là false.",
+          "highlights": [
+            "opts in"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team announcement",
+          "en": "Anyone who wants to try the new on-call rotation can opt in by adding their name to the sheet before Friday.",
+          "vi": "Ai muốn thử lịch trực mới đều có thể đăng ký tham gia bằng cách thêm tên vào bảng trước thứ Sáu.",
+          "highlights": [
+            "opt in"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Phone and apps",
+          "en": "I always check whether an app asks me to opt in to notifications, because I don't like being disturbed every five minutes.",
+          "vi": "Tôi luôn kiểm tra xem ứng dụng có yêu cầu tôi đồng ý nhận thông báo không, vì tôi không thích bị làm phiền mỗi năm phút.",
+          "highlights": [
+            "opt in"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – online privacy",
+          "en": "Governments should require companies to let users opt in to data collection, rather than assuming consent from silence.",
+          "vi": "Chính phủ nên yêu cầu các công ty cho phép người dùng chủ động đồng ý thu thập dữ liệu, thay vì mặc định coi sự im lặng là chấp thuận.",
+          "highlights": [
+            "opt in"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Joining a local club",
+          "en": "The badminton club asked members to opt in to the group chat, so I joined as soon as I got the link.",
+          "vi": "Câu lạc bộ cầu lông yêu cầu thành viên đồng ý tham gia nhóm chat, nên tôi tham gia ngay khi có đường link.",
+          "highlights": [
+            "opt in"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "opt out",
+          "meaningVi": "chọn không tham gia, rút lui",
+          "note": "To choose to leave something you were included in by default."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "opt in",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "chọn tham gia"
+    },
+    {
+      "word": "opt-in",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự chọn tham gia"
+    },
+    {
+      "word": "opt-in",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "theo hình thức chọn tham gia"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "opt in + to + noun",
+      "example": "Users can opt in to the beta.",
+      "exampleVi": "Người dùng có thể chọn tham gia bản beta."
+    },
+    {
+      "pattern": "opt in + to + V-ing",
+      "example": "Customers opt in to receiving offers.",
+      "exampleVi": "Khách hàng đồng ý nhận ưu đãi."
+    },
+    {
+      "pattern": "be opted in (passive)",
+      "example": "No one is opted in by default.",
+      "exampleVi": "Mặc định không ai bị đưa vào."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please opt in the newsletter.",
+      "correct": "Please opt in to the newsletter.",
+      "explanationVi": "Opt in là nội động từ, cần giới từ to trước đối tượng."
+    },
+    {
+      "incorrect": "They opted me in without asking.",
+      "correct": "They signed me up without asking. / I was opted in without asking.",
+      "explanationVi": "Dạng chủ động opt someone in ít tự nhiên; thường dùng bị động hoặc sign someone up."
+    },
+    {
+      "incorrect": "This is an opt in feature.",
+      "correct": "This is an opt-in feature.",
+      "explanationVi": "Khi dùng như tính từ trước danh từ, viết có gạch nối: opt-in; phrasal verb viết rời: opt in."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "opt out",
+      "explanationVi": "Opt out: bạn được đưa vào mặc định và phải chủ động rút ra. Opt in: bạn mặc định không tham gia và phải chủ động đồng ý.",
+      "example": "Marketing emails should be opt-in, not opt-out."
+    },
+    {
+      "word": "opt for",
+      "explanationVi": "Opt for = chọn một lựa chọn trong nhiều (opt for the cheaper plan), không nói về việc tham gia hay bật tính năng.",
+      "example": "I opted for the window seat, and then opted in to the airline's newsletter."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng nhiều trong sản phẩm số, quyền riêng tư, nhân sự và tin tức. Phù hợp văn nói lẫn văn viết trang trọng vừa phải.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; IPA khác ở nguyên âm đầu: UK /ˌɒpt ˈɪn/, US /ˌɑːpt ˈɪn/. Danh từ opt-in và tính từ opt-in viết có gạch nối ở cả hai.",
+  "mnemonic": "Opt (chọn) + in (vào): bạn tự bước vào. Nhớ: in = tôi chủ động bước vào, out = tôi chủ động bước ra.",
+  "usageNotes": [
+    "Với dữ liệu cá nhân, thiết kế opt-in là mặc định an toàn hơn.",
+    "Trong API, tính năng thử nghiệm nên là opt-in qua header hoặc flag.",
+    "Nói rõ ai opt in và bằng cách nào."
+  ],
+  "relatedWords": [
+    "opt out",
+    "opt for",
+    "consent",
+    "default",
+    "feature flag",
+    "beta"
+  ],
+  "tags": [
+    "product",
+    "privacy",
+    "api"
+  ]
+}

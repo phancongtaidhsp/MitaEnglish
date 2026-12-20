@@ -1,0 +1,240 @@
+{
+  "headword": "pair programming",
+  "lemma": "pair programming",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Collaboration",
+  "subtopic": "Working together on code",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈpeə ˌprəʊ.ɡræm.ɪŋ/",
+    "us": "/ˈper ˌproʊ.ɡræm.ɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Danh từ ghép không đếm được. Động từ: pair up, pair with someone; \"to pair\" cũng được dùng như động từ không chính thức (Let's pair on this). Người tham gia: the driver (gõ code) và the navigator (quan sát, góp ý)."
+      },
+      "meaningVi": "Kỹ thuật làm việc theo cặp: hai lập trình viên cùng làm trên một máy hoặc cùng một đoạn code, người gõ, người xem và góp ý, thường đổi vai.",
+      "definitionEn": "A way of working in which two developers write code together at one computer, one typing while the other reviews and suggests ideas.",
+      "senseNoteVi": "Pair programming (trong Extreme Programming) giúp bắt lỗi sớm, truyền kiến thức và onboarding. Hiện nay thường làm từ xa qua chia sẻ màn hình hoặc công cụ như VS Code Live Share. Có kiểu ping-pong pairing (một người viết test, người kia viết code làm test qua). Nhiều đồng nghiệp dùng ngắn gọn: \"Do you want to pair on this?\".",
+      "synonyms": [
+        {
+          "word": "pairing",
+          "meaningVi": "làm việc theo cặp",
+          "partOfSpeech": "NOUN",
+          "note": "Short and very common in conversation. Both mean the same practice; pairing can also be used as a verb phrase (pair on).",
+          "example": "We do pairing every Wednesday to share knowledge."
+        },
+        {
+          "word": "mob programming",
+          "meaningVi": "lập trình theo nhóm",
+          "partOfSpeech": "NOUN",
+          "note": "Related but different: the whole team works on one task on one computer. Pair programming has only two people.",
+          "example": "For the tricky migration we tried mob programming instead."
+        },
+        {
+          "word": "collaborative coding",
+          "meaningVi": "code cộng tác",
+          "partOfSpeech": "NOUN",
+          "note": "A wider description that can include remote editing tools. It does not imply the driver and navigator roles.",
+          "example": "Collaborative coding tools made remote reviews easier."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "do pair programming",
+          "meaningVi": "làm pair programming",
+          "example": "We do pair programming whenever a ticket touches the payment logic.",
+          "exampleVi": "Chúng tôi làm pair programming mỗi khi ticket đụng vào logic thanh toán.",
+          "highlights": [
+            "do pair programming"
+          ]
+        },
+        {
+          "phrase": "a pair programming session",
+          "meaningVi": "buổi pair programming",
+          "example": "Yesterday's pair programming session helped me understand the retry logic.",
+          "exampleVi": "Buổi pair programming hôm qua giúp tôi hiểu logic thử lại.",
+          "highlights": [
+            "pair programming session"
+          ]
+        },
+        {
+          "phrase": "remote pair programming",
+          "meaningVi": "pair programming từ xa",
+          "example": "Remote pair programming works well if both people can share the screen and hear each other clearly.",
+          "exampleVi": "Pair programming từ xa hoạt động tốt nếu cả hai có thể chia sẻ màn hình và nghe rõ nhau.",
+          "highlights": [
+            "remote pair programming"
+          ]
+        },
+        {
+          "phrase": "try pair programming",
+          "meaningVi": "thử pair programming",
+          "example": "Let's try pair programming for the next sprint and see whether the bug count drops.",
+          "exampleVi": "Hãy thử pair programming cho sprint tới và xem số lỗi có giảm không.",
+          "highlights": [
+            "try pair programming"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "I'm stuck on the Redis timeout; can anyone join me for some pair programming after lunch?",
+          "vi": "Tôi bị kẹt ở vụ timeout của Redis; có ai tham gia pair programming với tôi sau bữa trưa không?",
+          "highlights": [
+            "pair programming"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding a new joiner",
+          "en": "We use pair programming in the first two weeks so new engineers learn our conventions without reading everything alone.",
+          "vi": "Chúng tôi dùng pair programming trong hai tuần đầu để kỹ sư mới học quy ước của nhóm mà không phải tự đọc hết một mình.",
+          "highlights": [
+            "pair programming"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Process discussion",
+          "en": "Some people think pair programming wastes time, but it often saves us a long code review later.",
+          "vi": "Một số người nghĩ pair programming lãng phí thời gian, nhưng nó thường giúp chúng tôi tiết kiệm một buổi code review dài sau đó.",
+          "highlights": [
+            "pair programming"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a skill you learned",
+          "en": "I learned Rust mostly through pair programming with a colleague who was patient and explained every error message.",
+          "vi": "Tôi học Rust chủ yếu qua pair programming với một đồng nghiệp kiên nhẫn và giải thích mọi thông báo lỗi.",
+          "highlights": [
+            "pair programming"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and teamwork",
+          "en": "Practices such as pair programming show that two minds working side by side can reduce mistakes more effectively than one person checking alone.",
+          "vi": "Các thực hành như pair programming cho thấy hai bộ óc làm việc cạnh nhau có thể giảm lỗi hiệu quả hơn một người tự kiểm tra.",
+          "highlights": [
+            "pair programming"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Studying together",
+          "en": "We did a kind of pair programming for my niece's school project, with me typing and her telling me what to build.",
+          "vi": "Chúng tôi làm kiểu pair programming cho dự án ở trường của cháu gái tôi, tôi gõ còn con bé bảo tôi cần xây gì.",
+          "highlights": [
+            "pair programming"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "solo programming",
+          "meaningVi": "lập trình một mình",
+          "note": "Working alone on code without a partner."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "pair programming",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lập trình theo cặp"
+    },
+    {
+      "word": "pair up",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "ghép cặp"
+    },
+    {
+      "word": "pair",
+      "partOfSpeech": "VERB",
+      "meaningVi": "làm việc theo cặp (thân mật)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "pair programming on + task",
+      "example": "We did pair programming on the bug.",
+      "exampleVi": "Chúng tôi làm pair programming trên lỗi đó."
+    },
+    {
+      "pattern": "pair with + someone",
+      "example": "I paired with Hoa on the API.",
+      "exampleVi": "Tôi làm theo cặp với Hoa trên API."
+    },
+    {
+      "pattern": "Do you want to pair on + noun?",
+      "example": "Do you want to pair on the migration?",
+      "exampleVi": "Bạn có muốn làm cặp với mình về migration không?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We pair programming every day.",
+      "correct": "We do pair programming every day.",
+      "explanationVi": "Pair programming là danh từ, cần động từ như do hoặc use."
+    },
+    {
+      "incorrect": "I did a pair programming with Nam.",
+      "correct": "I did some pair programming with Nam.",
+      "explanationVi": "Danh từ không đếm được, không dùng a."
+    },
+    {
+      "incorrect": "He is my pair programming.",
+      "correct": "He is my pair programming partner.",
+      "explanationVi": "Cần danh từ partner chỉ người."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "code review",
+      "explanationVi": "Code review là người khác đọc code sau khi viết xong; pair programming là cùng viết và xem xét ngay trong lúc viết.",
+      "example": "We skipped the review because the code was written during pair programming."
+    },
+    {
+      "word": "mob programming",
+      "explanationVi": "Mob programming có cả nhóm trên một máy; pair programming chỉ hai người.",
+      "example": "We used mob programming for the incident, but pair programming for the bug."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ chuẩn trong Agile/XP; dùng được trong mọi tình huống kỹ thuật. Dạng rút gọn pairing rất thân mật.",
+  "ukUsNote": "Same in British and American English. Spelling of programming is the same; British \"programme\" does not apply to computer programs.",
+  "mnemonic": "Pair = cặp, programming = lập trình: hai người một cặp, một người \"lái\" (driver), một người \"dẫn đường\" (navigator).",
+  "usageNotes": [
+    "Vai trò: driver gõ phím, navigator nghĩ về hướng đi và phát hiện lỗi; nên đổi vai sau 20–30 phút.",
+    "Rủ làm cùng: \"Want to pair on this?\" là câu thân thiện và tự nhiên.",
+    "Từ xa: bật chia sẻ màn hình hoặc Live Share, đồng ý ai điều khiển trước."
+  ],
+  "relatedWords": [
+    "mob programming",
+    "driver",
+    "navigator",
+    "code review",
+    "onboarding"
+  ],
+  "tags": [
+    "collaboration",
+    "agile",
+    "teamwork"
+  ]
+}

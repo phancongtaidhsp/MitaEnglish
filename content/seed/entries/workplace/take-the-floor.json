@@ -1,0 +1,196 @@
+{
+  "headword": "take the floor",
+  "lemma": "take the floor",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Meetings",
+  "subtopic": "Speaking turns",
+  "priority": 3,
+  "pronunciation": { "uk": "/ˌteɪk ðə ˈflɔː/", "us": "/ˌteɪk ðə ˈflɔːr/" },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "takes",
+          "pastSimple": "took",
+          "pastParticiple": "taken",
+          "presentParticiple": "taking",
+          "irregular": true
+        },
+        "prepositions": [],
+        "notesVi": "Cụm cố định, chia động từ take (take – took – taken). Dùng như nội động từ, không có tân ngữ: She took the floor. Cũng có dạng \"have the floor\" (đang có quyền phát biểu) và \"give someone the floor\" (nhường lời)."
+      },
+      "meaningVi": "Đứng lên phát biểu, bắt đầu nói trong một cuộc họp, hội nghị hoặc buổi thảo luận chính thức.",
+      "definitionEn": "To stand up or begin to speak formally to a group, usually when it is your turn.",
+      "senseNoteVi": "Dùng trong bối cảnh khá trang trọng: hội nghị, họp cổ đông, họp toàn công ty. Nhấn mạnh việc nhận lượt nói trước đám đông, không dùng cho trò chuyện thông thường. Trong ngữ cảnh khiêu vũ, cụm này còn có nghĩa là bước ra sàn nhảy.",
+      "synonyms": [
+        {
+          "word": "speak up",
+          "meaningVi": "lên tiếng, phát biểu",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Casual and about being willing to speak or being heard; it does not suggest a formal turn.",
+          "example": "If you disagree with the plan, please speak up now."
+        },
+        {
+          "word": "address the meeting",
+          "meaningVi": "phát biểu trước cuộc họp",
+          "partOfSpeech": "PHRASE",
+          "note": "More formal and usually describes a prepared speech to the whole room.",
+          "example": "The CEO addressed the meeting for ten minutes before the Q&A."
+        },
+        {
+          "word": "come forward",
+          "meaningVi": "bước lên, đứng ra",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Moving or volunteering to take part; it may be to speak, but also to offer information or help.",
+          "example": "Two engineers came forward to present their ideas."
+        },
+        {
+          "word": "start speaking",
+          "meaningVi": "bắt đầu nói",
+          "partOfSpeech": "PHRASE",
+          "note": "A plain, neutral description with no sense of a formal turn or an audience.",
+          "example": "The moderator waited until everyone was seated and then started speaking."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "take the floor to speak",
+          "meaningVi": "đứng lên phát biểu",
+          "example": "At the annual meeting, the founder took the floor to speak about the company's next five years.",
+          "exampleVi": "Tại cuộc họp thường niên, người sáng lập đứng lên phát biểu về năm năm tới của công ty.",
+          "highlights": ["took the floor to speak"]
+        },
+        {
+          "phrase": "take the floor next",
+          "meaningVi": "là người phát biểu tiếp theo",
+          "example": "Our head of product will take the floor next.",
+          "exampleVi": "Trưởng bộ phận sản phẩm của chúng tôi sẽ phát biểu tiếp theo.",
+          "highlights": ["take the floor next"]
+        },
+        {
+          "phrase": "give someone the floor",
+          "meaningVi": "nhường lời cho ai",
+          "example": "I'd like to give the floor to Lan, who has been investigating the outage.",
+          "exampleVi": "Tôi xin nhường lời cho Lan, người đã điều tra sự cố ngừng hoạt động.",
+          "highlights": ["give the floor to Lan"]
+        },
+        {
+          "phrase": "take the floor and",
+          "meaningVi": "đứng lên và (làm gì)",
+          "example": "She took the floor and calmly explained why the migration had to wait.",
+          "exampleVi": "Cô ấy đứng lên và bình tĩnh giải thích vì sao việc di chuyển dữ liệu phải hoãn lại.",
+          "highlights": ["took the floor"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "All-hands meeting",
+          "en": "After the CTO finished his slides, a senior developer took the floor to ask about the hiring freeze.",
+          "vi": "Sau khi CTO trình bày xong, một lập trình viên cấp cao đứng lên hỏi về việc đóng băng tuyển dụng.",
+          "highlights": ["took the floor"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "Once the questions were over, Hana took the floor and walked everyone through her proposal.",
+          "vi": "Khi phần hỏi đáp kết thúc, Hana lên phát biểu và trình bày đề xuất của mình cho mọi người.",
+          "highlights": ["took the floor"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Chairing a meeting",
+          "en": "Thank you, everyone. I will now give the floor to Duc, who will present the incident report.",
+          "vi": "Cảm ơn mọi người. Bây giờ tôi xin nhường lời cho Đức, người sẽ trình bày báo cáo sự cố.",
+          "highlights": ["give the floor"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you spoke in public",
+          "en": "At my cousin's wedding I was so nervous when I had to take the floor and give a toast in front of about two hundred guests.",
+          "vi": "Ở đám cưới của anh họ, tôi rất hồi hộp khi phải đứng lên nâng ly chúc mừng trước khoảng hai trăm khách mời.",
+          "highlights": ["take the floor"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Politics and public debate",
+          "en": "When a minister takes the floor in parliament, citizens expect the speech to reflect the interests of the whole country rather than a single party.",
+          "vi": "Khi một bộ trưởng phát biểu tại quốc hội, người dân kỳ vọng bài phát biểu phản ánh lợi ích của cả đất nước chứ không chỉ một đảng.",
+          "highlights": ["takes the floor"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family dinner",
+          "en": "My grandfather always takes the floor at Tet dinners and tells the same funny story about his first bicycle.",
+          "vi": "Ông tôi luôn là người lên tiếng trong bữa cơm Tết và kể lại câu chuyện vui về chiếc xe đạp đầu tiên của ông.",
+          "highlights": ["takes the floor"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "yield the floor",
+          "meaningVi": "nhường lời",
+          "note": "Formal; to stop speaking so that someone else can have a turn."
+        },
+        {
+          "word": "remain silent",
+          "meaningVi": "giữ im lặng",
+          "note": "A plain description of not speaking at all."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "floor", "partOfSpeech": "NOUN", "meaningVi": "sàn; quyền phát biểu" },
+    { "word": "floor speaker", "partOfSpeech": "NOUN", "meaningVi": "người phát biểu từ phía khán phòng" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "take the floor (+ to + verb)",
+      "example": "She took the floor to thank the volunteers.",
+      "exampleVi": "Cô ấy đứng lên để cảm ơn các tình nguyện viên."
+    },
+    {
+      "pattern": "give / hand the floor to + person",
+      "example": "The chair handed the floor to the finance director.",
+      "exampleVi": "Chủ tọa trao lời cho giám đốc tài chính."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "He took the floor a presentation.",
+      "correct": "He took the floor to give a presentation.",
+      "explanationVi": "\"Take the floor\" là cụm nội động từ, không có tân ngữ. Muốn nói nội dung phát biểu, dùng \"to + động từ\" hoặc câu riêng."
+    },
+    {
+      "incorrect": "Please take the ground and share your opinion.",
+      "correct": "Please take the floor and share your opinion.",
+      "explanationVi": "Thành ngữ cố định dùng \"floor\" (sàn, nơi dành cho người phát biểu), không thay bằng \"ground\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "hit the ground running",
+      "explanationVi": "Hit the ground running = bắt tay vào việc ngay với tốc độ cao, hoàn toàn khác nghĩa với \"take the floor\" (nhận lượt phát biểu).",
+      "example": "The new engineers hit the ground running in their first week."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Suits formal meetings, conferences and debates. In a casual team chat people just say \"I'd like to say something\" or \"let me jump in\".",
+  "ukUsNote": "Used in both varieties. In British English \"have the floor\" is common in parliament and committees; in American English \"yield the floor\" is typical in legislatures.",
+  "mnemonic": "Sàn (floor) là nơi dành cho người đang nói — ai bước ra giữa sàn là người cầm lượt phát biểu, như \"lên sàn\" nói chuyện.",
+  "usageNotes": [
+    "Người chủ trì hay dùng \"I'll give the floor to...\" để mời người khác nói.",
+    "Không dùng khi chỉ trả lời một câu hỏi nhanh; cụm này gợi ra một lượt phát biểu có chủ ý."
+  ],
+  "relatedWords": ["have the floor", "open the floor", "chair a meeting", "speaker"],
+  "tags": ["meeting", "speaking"]
+}

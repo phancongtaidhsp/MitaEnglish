@@ -1,0 +1,235 @@
+{
+  "headword": "naming convention",
+  "lemma": "naming convention",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "subtopic": "Consistent names in code",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈneɪ.mɪŋ kənˌven.ʃən/",
+    "us": "/ˈneɪ.mɪŋ kənˌven.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "of"
+        ],
+        "notesVi": "Danh từ đếm được: a naming convention, our naming conventions. Thường đi với for + thứ được đặt tên (a naming convention for branches/variables) và các động từ follow, break, agree on, define."
+      },
+      "meaningVi": "Quy ước đặt tên: tập hợp quy tắc thống nhất về cách đặt tên biến, hàm, class, file hay nhánh, ví dụ camelCase, snake_case, hoặc tiền tố cho tên nhánh.",
+      "definitionEn": "An agreed set of rules for how names of things in code, such as variables, files and branches, should be written.",
+      "senseNoteVi": "Giúp mọi người đọc code nhanh hơn vì nhìn tên là đoán được vai trò. Quy ước phụ thuộc ngôn ngữ và đội: Python dùng snake_case, JavaScript/TypeScript dùng camelCase cho biến và PascalCase cho class. Điều quan trọng nhất là nhất quán; tranh cãi chuyện đúng/sai ít có giá trị bằng việc cả đội cùng tuân theo.",
+      "synonyms": [
+        {
+          "word": "naming rules",
+          "meaningVi": "quy tắc đặt tên",
+          "partOfSpeech": "NOUN",
+          "note": "Plainer and more informal. It suggests strict rules, while a convention is something a team agrees on and may allow exceptions.",
+          "example": "Our naming rules say that every boolean starts with is or has."
+        },
+        {
+          "word": "naming standard",
+          "meaningVi": "chuẩn đặt tên",
+          "partOfSpeech": "NOUN",
+          "note": "Sounds more official, often written in a company document. A convention can be unwritten, a standard is usually documented.",
+          "example": "The company naming standard is described in the engineering handbook."
+        },
+        {
+          "word": "naming scheme",
+          "meaningVi": "sơ đồ/cách đặt tên",
+          "partOfSpeech": "NOUN",
+          "note": "Focuses on the pattern of names (for example, prefix plus region). It is used for systems like servers or resources more than for code style.",
+          "example": "We use a naming scheme with the environment and region in every server name."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "follow the naming convention",
+          "meaningVi": "tuân theo quy ước đặt tên",
+          "example": "Please follow the naming convention and start branch names with feature or bugfix.",
+          "exampleVi": "Làm ơn tuân theo quy ước đặt tên và bắt đầu tên nhánh bằng feature hoặc bugfix.",
+          "highlights": [
+            "follow the naming convention"
+          ]
+        },
+        {
+          "phrase": "agree on a naming convention",
+          "meaningVi": "thống nhất một quy ước đặt tên",
+          "example": "In the first week, the team agreed on a naming convention for API fields.",
+          "exampleVi": "Trong tuần đầu tiên, nhóm đã thống nhất một quy ước đặt tên cho các trường API.",
+          "highlights": [
+            "agreed on a naming convention"
+          ]
+        },
+        {
+          "phrase": "break the naming convention",
+          "meaningVi": "vi phạm quy ước đặt tên",
+          "example": "This method breaks the naming convention, because getters should not change state.",
+          "exampleVi": "Method này vi phạm quy ước đặt tên, vì getter không nên thay đổi trạng thái.",
+          "highlights": [
+            "breaks the naming convention"
+          ]
+        },
+        {
+          "phrase": "a consistent naming convention",
+          "meaningVi": "một quy ước đặt tên nhất quán",
+          "example": "A consistent naming convention makes the database much easier to query.",
+          "exampleVi": "Một quy ước đặt tên nhất quán làm cơ sở dữ liệu dễ truy vấn hơn nhiều.",
+          "highlights": [
+            "a consistent naming convention"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Our naming convention uses snake_case for database columns, so please rename userId to user_id.",
+          "vi": "Quy ước đặt tên của chúng ta dùng snake_case cho cột cơ sở dữ liệu, nên hãy đổi userId thành user_id.",
+          "highlights": [
+            "naming convention"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team kickoff",
+          "en": "Let's agree on a naming convention for Kafka topics now, because renaming them later will be painful.",
+          "vi": "Hãy thống nhất quy ước đặt tên cho các Kafka topic ngay bây giờ, vì đổi tên sau này sẽ rất đau đầu.",
+          "highlights": [
+            "naming convention"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding documentation",
+          "en": "New joiners should read the naming conventions first; they explain why every service ends with -svc.",
+          "vi": "Người mới nên đọc các quy ước đặt tên trước; chúng giải thích vì sao mọi service đều kết thúc bằng -svc.",
+          "highlights": [
+            "naming conventions"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Organising photos",
+          "en": "I use a simple naming convention for my photos, with the date first and the place after it, so I can find them quickly.",
+          "vi": "Tôi dùng một quy ước đặt tên đơn giản cho ảnh, ghi ngày trước rồi đến địa điểm, để tìm nhanh hơn.",
+          "highlights": [
+            "naming convention"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work and organisation",
+          "en": "At work we have a naming convention for files and folders, and I think it saves everybody a lot of time.",
+          "vi": "Ở chỗ làm chúng tôi có quy ước đặt tên cho file và thư mục, và tôi nghĩ nó giúp mọi người tiết kiệm rất nhiều thời gian.",
+          "highlights": [
+            "naming convention"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Workplace – standard procedures",
+          "en": "Adopting a clear naming convention may seem trivial, yet it reduces confusion in large teams and makes it easier for new staff to find information.",
+          "vi": "Áp dụng một quy ước đặt tên rõ ràng có vẻ nhỏ nhặt, nhưng nó giảm sự nhầm lẫn trong các nhóm lớn và giúp nhân viên mới dễ tìm thông tin hơn.",
+          "highlights": [
+            "naming convention"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "naming convention",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "quy ước đặt tên"
+    },
+    {
+      "word": "name",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đặt tên"
+    },
+    {
+      "word": "convention",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "quy ước"
+    },
+    {
+      "word": "conventional",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "theo quy ước, thông thường"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a naming convention + for + noun",
+      "example": "We need a naming convention for feature flags.",
+      "exampleVi": "Chúng ta cần một quy ước đặt tên cho các feature flag."
+    },
+    {
+      "pattern": "follow / violate + the naming convention",
+      "example": "Several new files violate the naming convention.",
+      "exampleVi": "Vài file mới vi phạm quy ước đặt tên."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please follow the naming rule of team.",
+      "correct": "Please follow the team's naming convention.",
+      "explanationVi": "Dùng sở hữu cách the team's, và cụm chuẩn là naming convention."
+    },
+    {
+      "incorrect": "We have naming convention for variables.",
+      "correct": "We have a naming convention for variables.",
+      "explanationVi": "Danh từ đếm được số ít phải có mạo từ a/the."
+    },
+    {
+      "incorrect": "A naming convention is a law that you can never break.",
+      "correct": "A naming convention is a team agreement, and exceptions are possible when there is a good reason.",
+      "explanationVi": "Quy ước là thỏa thuận của nhóm, linh hoạt hơn quy luật bắt buộc."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "coding standard",
+      "explanationVi": "Coding standard rộng hơn: gồm cả cách đặt tên, định dạng, cấu trúc file, xử lý lỗi. Naming convention chỉ là một phần trong đó.",
+      "example": "Our coding standard has a section on formatting and another on the naming convention."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral professional term. You will hear it in code reviews, onboarding docs, API design and database design, and in office settings for files and folders.",
+  "ukUsNote": "Same spelling and meaning in both varieties.",
+  "mnemonic": "Convention = \"hội ước\": cả nhóm cùng ký một thỏa thuận ngầm về cách gọi tên, như cả lớp quy ước cách xưng hô.",
+  "usageNotes": [
+    "Khi góp ý: \"This doesn't match our naming convention\" nghe nhẹ nhàng và khách quan.",
+    "Nói rõ loại convention: camelCase, PascalCase, snake_case, kebab-case.",
+    "Ghi quy ước vào tài liệu của đội để tránh tranh cãi lặp lại."
+  ],
+  "relatedWords": [
+    "coding standard",
+    "readability",
+    "camelCase",
+    "snake_case",
+    "linter",
+    "style guide"
+  ],
+  "tags": [
+    "code-style",
+    "consistency",
+    "code-review"
+  ]
+}

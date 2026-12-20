@@ -1,0 +1,244 @@
+{
+  "headword": "knowledge sharing",
+  "lemma": "knowledge sharing",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Collaboration",
+  "subtopic": "Spreading what the team knows",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈnɒl.ɪdʒ ˌʃeə.rɪŋ/",
+    "us": "/ˈnɑː.lɪdʒ ˌʃer.ɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "between",
+          "across",
+          "within"
+        ],
+        "notesVi": "Danh từ ghép không đếm được. Mẫu: knowledge sharing between teams, knowledge sharing across the company. Dạng tính từ trước danh từ: a knowledge-sharing session (có gạch nối). Động từ: share knowledge."
+      },
+      "meaningVi": "Việc chia sẻ kiến thức, kinh nghiệm và hiểu biết giữa các thành viên trong nhóm hoặc tổ chức.",
+      "definitionEn": "The activity of telling other people what you know, so that the whole team can use that information and experience.",
+      "senseNoteVi": "Trong công ty công nghệ, knowledge sharing thể hiện qua tech talk, tài liệu, buổi demo, brown-bag session, code review. Nhiều nơi xem đây là yếu tố trong đánh giá lên senior. Khi nói \"promote a culture of knowledge sharing\" là cách nói rất phổ biến trong CV và phỏng vấn.",
+      "synonyms": [
+        {
+          "word": "information sharing",
+          "meaningVi": "chia sẻ thông tin",
+          "partOfSpeech": "NOUN",
+          "note": "About passing on facts and updates. Knowledge sharing includes know-how, experience and skills, not only facts.",
+          "example": "Information sharing between the departments improved after the weekly sync."
+        },
+        {
+          "word": "knowledge transfer",
+          "meaningVi": "chuyển giao kiến thức",
+          "partOfSpeech": "NOUN",
+          "note": "A one-way handover, often when someone leaves a role. Knowledge sharing is ongoing and goes both ways.",
+          "example": "The departing engineer spent two weeks on knowledge transfer."
+        },
+        {
+          "word": "mentoring",
+          "meaningVi": "kèm cặp",
+          "partOfSpeech": "NOUN",
+          "note": "A relationship between an experienced and a less experienced person. It is one form of knowledge sharing, not a synonym.",
+          "example": "Mentoring helped the new hires learn the codebase faster."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a culture of knowledge sharing",
+          "meaningVi": "văn hóa chia sẻ kiến thức",
+          "example": "Our company encourages a culture of knowledge sharing with weekly tech talks.",
+          "exampleVi": "Công ty chúng tôi khuyến khích văn hóa chia sẻ kiến thức với các buổi tech talk hàng tuần.",
+          "highlights": [
+            "culture of knowledge sharing"
+          ]
+        },
+        {
+          "phrase": "encourage knowledge sharing",
+          "meaningVi": "khuyến khích chia sẻ kiến thức",
+          "example": "Pairing and open design docs encourage knowledge sharing.",
+          "exampleVi": "Làm việc theo cặp và design doc mở khuyến khích chia sẻ kiến thức.",
+          "highlights": [
+            "encourage knowledge sharing"
+          ]
+        },
+        {
+          "phrase": "a knowledge-sharing session",
+          "meaningVi": "buổi chia sẻ kiến thức",
+          "example": "Tomorrow there is a knowledge-sharing session on our observability stack.",
+          "exampleVi": "Ngày mai có một buổi chia sẻ kiến thức về hệ thống observability của chúng ta.",
+          "highlights": [
+            "knowledge-sharing session"
+          ]
+        },
+        {
+          "phrase": "knowledge sharing across teams",
+          "meaningVi": "chia sẻ kiến thức giữa các nhóm",
+          "example": "Better knowledge sharing across teams would stop us solving the same problem twice.",
+          "exampleVi": "Chia sẻ kiến thức tốt hơn giữa các nhóm sẽ giúp chúng ta không giải một vấn đề hai lần.",
+          "highlights": [
+            "knowledge sharing across teams"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint retrospective",
+          "en": "We agreed to hold a short knowledge sharing slot every Friday, so incident lessons do not stay with one person.",
+          "vi": "Chúng tôi thống nhất tổ chức một khung chia sẻ kiến thức ngắn mỗi thứ Sáu, để bài học từ sự cố không chỉ nằm ở một người.",
+          "highlights": [
+            "knowledge sharing"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "My manager praised my knowledge sharing, especially the guide I wrote on debugging memory leaks in Node.js.",
+          "vi": "Quản lý khen việc chia sẻ kiến thức của tôi, đặc biệt là hướng dẫn tôi viết về debug rò rỉ bộ nhớ trong Node.js.",
+          "highlights": [
+            "knowledge sharing"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding planning",
+          "en": "Good knowledge sharing in the first month saves new colleagues from asking the same questions repeatedly.",
+          "vi": "Chia sẻ kiến thức tốt trong tháng đầu giúp đồng nghiệp mới khỏi phải hỏi đi hỏi lại cùng một câu.",
+          "highlights": [
+            "knowledge sharing"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Learning from others",
+          "en": "In my team, knowledge sharing is a habit; we explain new tools to each other during lunch, and that has helped me a lot.",
+          "vi": "Trong nhóm tôi, chia sẻ kiến thức là thói quen; chúng tôi giải thích công cụ mới cho nhau trong bữa trưa, và điều đó giúp tôi rất nhiều.",
+          "highlights": [
+            "knowledge sharing"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education and the workplace",
+          "en": "Employers who promote knowledge sharing between senior and junior staff tend to develop talent faster and retain it longer.",
+          "vi": "Các nhà tuyển dụng thúc đẩy chia sẻ kiến thức giữa nhân viên cấp cao và cấp dưới thường phát triển nhân tài nhanh hơn và giữ chân lâu hơn.",
+          "highlights": [
+            "knowledge sharing"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Badminton club",
+          "en": "Our badminton club has a lot of knowledge sharing; the stronger players teach footwork to beginners after each game.",
+          "vi": "Câu lạc bộ cầu lông của chúng tôi chia sẻ kiến thức rất nhiều; người chơi giỏi hơn dạy bước chân cho người mới sau mỗi trận.",
+          "highlights": [
+            "knowledge sharing"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "knowledge hoarding",
+          "meaningVi": "giữ kiến thức cho riêng mình",
+          "note": "Keeping information to yourself so others depend on you."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "knowledge sharing",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "chia sẻ kiến thức"
+    },
+    {
+      "word": "share knowledge",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chia sẻ kiến thức"
+    },
+    {
+      "word": "knowledge",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "kiến thức, hiểu biết"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "knowledge sharing + between / across + groups",
+      "example": "Knowledge sharing across squads is weak.",
+      "exampleVi": "Việc chia sẻ kiến thức giữa các squad còn yếu."
+    },
+    {
+      "pattern": "promote / foster + knowledge sharing",
+      "example": "We want to foster knowledge sharing.",
+      "exampleVi": "Chúng tôi muốn thúc đẩy chia sẻ kiến thức."
+    },
+    {
+      "pattern": "a knowledge-sharing + noun",
+      "example": "It was a knowledge-sharing meeting.",
+      "exampleVi": "Đó là một cuộc họp chia sẻ kiến thức."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need more knowledges sharing.",
+      "correct": "We need more knowledge sharing.",
+      "explanationVi": "Knowledge là danh từ không đếm được, không thêm s."
+    },
+    {
+      "incorrect": "Knowledge sharing is very important for share information.",
+      "correct": "Knowledge sharing is important for spreading information.",
+      "explanationVi": "Sau for dùng danh động từ (spreading), không dùng động từ nguyên mẫu share."
+    },
+    {
+      "incorrect": "The knowledge sharing session is a-day long.",
+      "correct": "The knowledge-sharing session is a day long.",
+      "explanationVi": "Cần gạch nối khi đứng trước danh từ và dùng a day, không dùng a-day."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "knowledge transfer",
+      "explanationVi": "Transfer là một chiều, thường khi bàn giao công việc; sharing là liên tục, hai chiều.",
+      "example": "Before leaving, she did a knowledge transfer; the team now has regular knowledge sharing sessions."
+    },
+    {
+      "word": "training",
+      "explanationVi": "Training là dạy có chủ đích theo chương trình; knowledge sharing nhẹ nhàng, ngang hàng hơn.",
+      "example": "The training covered Kubernetes basics, while the knowledge sharing was an informal talk on our own incidents."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được trong cả email, buổi họp, CV và IELTS. Hơi chung chung nên nên cụ thể hóa bằng ví dụ (tech talk, tài liệu, buổi demo).",
+  "ukUsNote": "Same in British and American English; only the pronunciation of knowledge differs slightly (UK /ˈnɒl.ɪdʒ/, US /ˈnɑː.lɪdʒ/).",
+  "mnemonic": "Knowledge = kiến thức, share = chia ra như chia bánh: chia kiến thức thì không mất mà còn nhân lên.",
+  "usageNotes": [
+    "Trên CV: \"Promoted knowledge sharing by organising monthly tech talks.\"",
+    "Nhiều công ty đo knowledge sharing qua số bài viết nội bộ, buổi demo và mentoring.",
+    "Nhắc kiểu lịch sự khi yêu cầu: \"Could you document this for knowledge sharing?\""
+  ],
+  "relatedWords": [
+    "knowledge transfer",
+    "tech talk",
+    "documentation",
+    "mentoring",
+    "onboarding"
+  ],
+  "tags": [
+    "collaboration",
+    "teamwork",
+    "learning"
+  ]
+}

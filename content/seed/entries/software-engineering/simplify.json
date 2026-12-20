@@ -1,0 +1,257 @@
+{
+  "headword": "simplify",
+  "lemma": "simplify",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "subtopic": "Reducing complexity",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈsɪm.plɪ.faɪ/",
+    "us": "/ˈsɪm.plə.faɪ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "simplifies",
+          "pastSimple": "simplified",
+          "pastParticiple": "simplified",
+          "presentParticiple": "simplifying",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "by",
+          "into"
+        ],
+        "notesVi": "Ngoại động từ: simplify + tân ngữ (simplify the logic). Thường đi với by + V-ing (simplify the code by removing a branch). Đổi y thành ies/ied: simplifies, simplified. Danh từ: simplification; tính từ: simple, simplistic (nghĩa chê: đơn giản hóa quá mức)."
+      },
+      "meaningVi": "Đơn giản hóa: làm cho một thứ ít phức tạp, dễ hiểu và dễ làm hơn, thường bằng cách bỏ bớt những phần không cần thiết.",
+      "definitionEn": "To make something less complicated, so that it is easier to understand, use or do.",
+      "senseNoteVi": "Trong phát triển phần mềm, simplify xuất hiện rất nhiều trong review và thiết kế: simplify a function, a query, a deployment, an architecture. Đơn giản hóa tốt là giữ nguyên hành vi nhưng giảm số phần chuyển động. Cần phân biệt với simplistic (tính từ chê): một giải pháp \"simplistic\" bỏ qua những điểm quan trọng. Nghĩa chung (đơn giản hóa quy trình, ngôn ngữ, cuộc sống) cũng rất thường gặp.",
+      "synonyms": [
+        {
+          "word": "streamline",
+          "meaningVi": "tinh gọn",
+          "partOfSpeech": "VERB",
+          "note": "Usually for processes and workflows: remove steps and waste to make them faster. Simplify is wider and can apply to ideas or code.",
+          "example": "We streamlined the release process by automating the approval step."
+        },
+        {
+          "word": "clarify",
+          "meaningVi": "làm rõ",
+          "partOfSpeech": "VERB",
+          "note": "Means to make something clearer to understand, often an explanation or requirement, without necessarily reducing how complex the thing itself is.",
+          "example": "Could you clarify what the client means by real-time?"
+        },
+        {
+          "word": "clean up",
+          "meaningVi": "dọn dẹp",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal. Removes mess or leftovers; simplify means reducing complexity, which clean up may or may not achieve.",
+          "example": "I cleaned up the tests, but the logic is still complicated."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "simplify the logic",
+          "meaningVi": "đơn giản hóa logic",
+          "example": "We can simplify the logic by moving the checks into a guard clause.",
+          "exampleVi": "Chúng ta có thể đơn giản hóa logic bằng cách chuyển các bước kiểm tra vào một guard clause.",
+          "highlights": [
+            "simplify the logic"
+          ]
+        },
+        {
+          "phrase": "simplify the architecture",
+          "meaningVi": "đơn giản hóa kiến trúc",
+          "example": "Merging the two services would simplify the architecture a lot.",
+          "exampleVi": "Gộp hai service lại sẽ đơn giản hóa kiến trúc rất nhiều.",
+          "highlights": [
+            "simplify the architecture"
+          ]
+        },
+        {
+          "phrase": "simplify the process",
+          "meaningVi": "đơn giản hóa quy trình",
+          "example": "A single sign-on page will simplify the process of logging in.",
+          "exampleVi": "Một trang đăng nhập một lần sẽ đơn giản hóa quy trình đăng nhập.",
+          "highlights": [
+            "simplify the process"
+          ]
+        },
+        {
+          "phrase": "greatly simplify",
+          "meaningVi": "đơn giản hóa đáng kể",
+          "example": "Using a managed database will greatly simplify our operations.",
+          "exampleVi": "Dùng cơ sở dữ liệu được quản lý sẽ đơn giản hóa đáng kể hoạt động vận hành của chúng ta.",
+          "highlights": [
+            "greatly simplify"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This nested if is hard to follow; could we simplify it with an early return?",
+          "vi": "Cái if lồng nhau này khó theo dõi; chúng ta đơn giản hóa nó bằng một early return được không?",
+          "highlights": [
+            "simplify"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture meeting",
+          "en": "Dropping the message queue would simplify our setup, and traffic is low enough that we won't miss it.",
+          "vi": "Bỏ message queue sẽ đơn giản hóa hệ thống của chúng ta, và lưu lượng đủ thấp nên sẽ không thiếu nó.",
+          "highlights": [
+            "simplify"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a non-technical client",
+          "en": "Let me simplify this for you: the new version simply makes the page load twice as fast.",
+          "vi": "Để tôi nói đơn giản cho anh: phiên bản mới chỉ đơn giản là làm trang tải nhanh gấp đôi.",
+          "highlights": [
+            "simplify"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Moving house",
+          "en": "After the move, I got rid of half my clothes to simplify my morning routine.",
+          "vi": "Sau khi chuyển nhà, tôi bỏ đi một nửa quần áo để đơn giản hóa thói quen buổi sáng.",
+          "highlights": [
+            "simplify"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and daily life",
+          "en": "I think mobile payments have simplified life in Vietnam, because I can pay for coffee or a taxi with just a QR code.",
+          "vi": "Tôi nghĩ thanh toán di động đã đơn giản hóa cuộc sống ở Việt Nam, vì tôi có thể trả tiền cà phê hay taxi chỉ bằng mã QR.",
+          "highlights": [
+            "simplified"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government – public services",
+          "en": "Governments should simplify administrative procedures online, since complicated forms discourage citizens from using public services.",
+          "vi": "Chính phủ nên đơn giản hóa các thủ tục hành chính trực tuyến, vì những biểu mẫu phức tạp làm người dân ngại sử dụng dịch vụ công.",
+          "highlights": [
+            "simplify"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "complicate",
+          "meaningVi": "làm phức tạp",
+          "note": "To make something harder to understand or do, for example by adding unnecessary features."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "simplify",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đơn giản hóa"
+    },
+    {
+      "word": "simple",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đơn giản"
+    },
+    {
+      "word": "simplicity",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự đơn giản"
+    },
+    {
+      "word": "simplification",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự đơn giản hóa"
+    },
+    {
+      "word": "simplistic",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "quá đơn giản, hời hợt"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "simplify + something + by + V-ing",
+      "example": "We simplified the pipeline by removing two stages.",
+      "exampleVi": "Chúng tôi đơn giản hóa pipeline bằng cách bỏ hai giai đoạn."
+    },
+    {
+      "pattern": "simplify + something + for + someone",
+      "example": "The new UI simplifies setup for beginners.",
+      "exampleVi": "Giao diện mới đơn giản hóa việc cài đặt cho người mới bắt đầu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to simple the code.",
+      "correct": "We need to simplify the code.",
+      "explanationVi": "Simple là tính từ; động từ là simplify."
+    },
+    {
+      "incorrect": "She simplifyed the design.",
+      "correct": "She simplified the design.",
+      "explanationVi": "Đổi y thành i rồi thêm ed: simplified."
+    },
+    {
+      "incorrect": "Your solution is too simplified.",
+      "correct": "Your solution is too simplistic.",
+      "explanationVi": "Muốn nói \"đơn giản hóa quá mức\" theo nghĩa chê, dùng simplistic."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "simplistic",
+      "explanationVi": "Simplify là động từ trung tính hoặc tích cực. Simplistic là tính từ mang nghĩa chê: cách nhìn quá đơn giản, bỏ sót điểm quan trọng.",
+      "example": "Simplify the design, but avoid a simplistic view of security."
+    },
+    {
+      "word": "streamline",
+      "explanationVi": "Streamline thường dùng cho quy trình (bỏ bước thừa để nhanh hơn). Simplify dùng được cho cả code, khái niệm, giao diện.",
+      "example": "We simplified the code and streamlined the deployment process."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "General English verb, safe in any context. Very common in engineering and business writing.",
+  "ukUsNote": "Same spelling in both varieties; the unstressed vowel in US /ˈsɪm.plə.faɪ/ is often reduced.",
+  "mnemonic": "Simpl(e) + -ify (làm cho thành): \"làm cho trở nên simple\" - bớt đồ trên bàn để chỉ giữ thứ cần thiết.",
+  "usageNotes": [
+    "Trong review: \"Can we simplify this?\" là lời đề nghị lịch sự, đừng quên nói cách nào.",
+    "Khi trình bày với người không chuyên: \"To simplify, …\" (nói cho đơn giản thì…).",
+    "Trong phỏng vấn thiết kế: \"I'd simplify the design first, then optimise if needed.\"."
+  ],
+  "relatedWords": [
+    "refactor",
+    "streamline",
+    "readability",
+    "complexity",
+    "abstraction",
+    "KISS"
+  ],
+  "tags": [
+    "code-quality",
+    "design",
+    "complexity"
+  ]
+}

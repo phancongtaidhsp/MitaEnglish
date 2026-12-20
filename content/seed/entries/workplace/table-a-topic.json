@@ -1,0 +1,285 @@
+{
+  "headword": "table a topic",
+  "lemma": "table a topic",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Meetings",
+  "subtopic": "Agenda management",
+  "priority": 3,
+  "pronunciation": { "uk": "/ˌteɪbl ə ˈtɒpɪk/", "us": "/ˌteɪbl ə ˈtɑːpɪk/" },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "tables",
+          "pastSimple": "tabled",
+          "pastParticiple": "tabled",
+          "presentParticiple": "tabling",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Ngoại động từ \"table\" + tân ngữ như topic, motion, proposal, item. Thường ở dạng bị động: The proposal was tabled. Nghĩa này chủ yếu dùng ở Anh."
+      },
+      "meaningVi": "Đưa một vấn đề, đề xuất lên bàn họp để thảo luận (nghĩa phổ biến trong tiếng Anh Anh).",
+      "definitionEn": "To formally put forward an idea or issue so that a meeting can discuss it.",
+      "senseNoteVi": "Trong tiếng Anh Anh, \"table\" = đưa ra để bàn ngay. Trong tiếng Anh Mỹ nghĩa lại ngược lại (xem nghĩa 2), nên trong môi trường quốc tế hãy nói rõ \"put it on the agenda\" hoặc \"raise\" để tránh hiểu nhầm.",
+      "synonyms": [
+        {
+          "word": "propose",
+          "meaningVi": "đề xuất",
+          "partOfSpeech": "VERB",
+          "note": "Suggests a plan or idea for people to accept; table a topic is about putting an item on the agenda for discussion.",
+          "example": "She proposed moving the release to Thursday."
+        },
+        {
+          "word": "put forward",
+          "meaningVi": "đưa ra, nêu ra",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "A neutral and common alternative; unlike the British meaning of table, it works clearly in both UK and US English.",
+          "example": "Several teams put forward different options for the new design."
+        },
+        {
+          "word": "raise",
+          "meaningVi": "nêu ra",
+          "partOfSpeech": "VERB",
+          "note": "Less formal; often used for concerns or questions rather than formal proposals.",
+          "example": "Can I raise a point about the on-call schedule?"
+        },
+        {
+          "word": "submit",
+          "meaningVi": "đệ trình",
+          "partOfSpeech": "VERB",
+          "note": "Formal and usually written, for example sending a proposal to a committee.",
+          "example": "They submitted a motion to change the voting rules."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "table a motion",
+          "meaningVi": "đưa kiến nghị ra thảo luận",
+          "example": "The union tabled a motion calling for shorter working hours.",
+          "exampleVi": "Công đoàn đưa ra kiến nghị đòi rút ngắn giờ làm việc.",
+          "highlights": ["tabled a motion"]
+        },
+        {
+          "phrase": "table a proposal",
+          "meaningVi": "đưa đề xuất ra bàn họp",
+          "example": "Mai tabled a proposal to review all vendor contracts every year.",
+          "exampleVi": "Mai đưa ra đề xuất rà soát tất cả hợp đồng nhà cung cấp hằng năm.",
+          "highlights": ["tabled a proposal"]
+        },
+        {
+          "phrase": "table an amendment",
+          "meaningVi": "đưa ra bản sửa đổi",
+          "example": "A board member tabled an amendment to the budget.",
+          "exampleVi": "Một thành viên hội đồng quản trị đưa ra bản sửa đổi cho ngân sách.",
+          "highlights": ["tabled an amendment"]
+        },
+        {
+          "phrase": "table a topic for discussion",
+          "meaningVi": "đưa vấn đề ra thảo luận",
+          "example": "I would like to table the topic of remote work for discussion at the next meeting.",
+          "exampleVi": "Tôi muốn đưa chủ đề làm việc từ xa ra thảo luận trong cuộc họp tới.",
+          "highlights": ["table the topic of remote work for discussion"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team meeting with a UK colleague",
+          "en": "Before we close, I would like to table a topic: how we handle weekend on-call.",
+          "vi": "Trước khi kết thúc, tôi muốn đưa ra một chủ đề: cách chúng ta xử lý trực on-call cuối tuần.",
+          "highlights": ["table a topic"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Steering committee",
+          "en": "The product owner tabled the question of dropping the legacy API at this morning's committee meeting.",
+          "vi": "Product owner đã đưa câu hỏi về việc bỏ API cũ ra bàn trong cuộc họp ủy ban sáng nay.",
+          "highlights": ["tabled"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Meetings and decision making",
+          "en": "In my company, anybody can table a topic for the weekly meeting if they send it to the organiser the day before.",
+          "vi": "Ở công ty tôi, ai cũng có thể đưa một chủ đề ra cuộc họp hằng tuần nếu gửi cho người tổ chức vào ngày hôm trước.",
+          "highlights": ["table a topic"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government and policy",
+          "en": "Opposition parties often table motions that force the government to defend its policies in public.",
+          "vi": "Các đảng đối lập thường đưa ra kiến nghị buộc chính phủ phải bảo vệ chính sách của mình trước công chúng.",
+          "highlights": ["table motions"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "withdraw",
+          "meaningVi": "rút lại",
+          "note": "To take back a proposal that you have already put forward."
+        },
+        {
+          "word": "dismiss",
+          "meaningVi": "bác bỏ, gạt đi",
+          "note": "To refuse to consider an idea."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "tables",
+          "pastSimple": "tabled",
+          "pastParticiple": "tabled",
+          "presentParticiple": "tabling",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Cùng dạng ngữ pháp với nghĩa 1, nhưng ở Mỹ cụm này hay đi với \"until\" hoặc \"for now\": table it until next week."
+      },
+      "meaningVi": "Hoãn một vấn đề lại, tạm gác để bàn sau (nghĩa phổ biến trong tiếng Anh Mỹ).",
+      "definitionEn": "To decide to leave an issue for now and deal with it at a later time.",
+      "senseNoteVi": "Đây là nghĩa trái ngược với tiếng Anh Anh. Với đồng nghiệp người Mỹ, \"let's table this\" nghĩa là \"để dịp khác\". Nếu muốn rõ nghĩa, dùng \"postpone\" hoặc \"put it on hold\".",
+      "synonyms": [
+        {
+          "word": "postpone",
+          "meaningVi": "hoãn lại",
+          "partOfSpeech": "VERB",
+          "note": "Moves something to a definite later time; the American use of table can also be open-ended.",
+          "example": "We postponed the discussion until the next sprint."
+        },
+        {
+          "word": "shelve",
+          "meaningVi": "gác lại",
+          "partOfSpeech": "VERB",
+          "note": "Suggests the idea may never come back; table can mean a temporary pause.",
+          "example": "The team shelved the plan to rewrite the billing module."
+        },
+        {
+          "word": "put on hold",
+          "meaningVi": "tạm dừng, để đó",
+          "partOfSpeech": "PHRASE",
+          "note": "Neutral and clear in all varieties of English.",
+          "example": "The migration was put on hold until we hire another engineer."
+        },
+        {
+          "word": "defer",
+          "meaningVi": "trì hoãn",
+          "partOfSpeech": "VERB",
+          "note": "Formal; often used for decisions or payments.",
+          "example": "They deferred the decision to the next quarter."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "table the discussion",
+          "meaningVi": "hoãn cuộc thảo luận",
+          "example": "Since the data was missing, we tabled the discussion for now.",
+          "exampleVi": "Vì thiếu dữ liệu, chúng tôi tạm hoãn cuộc thảo luận.",
+          "highlights": ["tabled the discussion"]
+        },
+        {
+          "phrase": "table it for now",
+          "meaningVi": "tạm gác vấn đề này",
+          "example": "That is a good point, but let's table it for now and finish the demo first.",
+          "exampleVi": "Ý đó hay đấy, nhưng hãy tạm gác nó lại và làm xong phần demo trước.",
+          "highlights": ["table it for now"]
+        },
+        {
+          "phrase": "table the issue until",
+          "meaningVi": "hoãn vấn đề đến khi",
+          "example": "The board tabled the issue until the audit results arrived.",
+          "exampleVi": "Hội đồng hoãn vấn đề đến khi có kết quả kiểm toán.",
+          "highlights": ["tabled the issue until"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Call with US colleagues",
+          "en": "We are running out of time, so let's table the naming debate and come back to it on Friday.",
+          "vi": "Chúng ta sắp hết giờ, nên hãy hoãn cuộc tranh luận về cách đặt tên và quay lại vào thứ Sáu.",
+          "highlights": ["table the naming debate"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "The manager tabled the idea of switching databases because nobody had time to evaluate it this sprint.",
+          "vi": "Quản lý đã gác ý tưởng đổi cơ sở dữ liệu vì không ai có thời gian đánh giá nó trong sprint này.",
+          "highlights": ["tabled"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "take up",
+          "meaningVi": "xem xét lại, bàn tiếp",
+          "note": "To start discussing something that was left for later."
+        },
+        {
+          "word": "revisit",
+          "meaningVi": "xem lại",
+          "note": "To return to a topic that was discussed or postponed before."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "table", "partOfSpeech": "VERB", "meaningVi": "đưa ra bàn / hoãn lại" },
+    { "word": "table", "partOfSpeech": "NOUN", "meaningVi": "cái bàn; bảng" },
+    { "word": "tabling", "partOfSpeech": "NOUN", "meaningVi": "việc đưa ra (kiến nghị)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "table + motion / proposal / topic / issue",
+      "example": "She tabled a proposal to extend the trial period.",
+      "exampleVi": "Cô ấy đưa ra đề xuất kéo dài thời gian dùng thử."
+    },
+    {
+      "pattern": "table + something + until + time (US)",
+      "example": "Let's table the budget talk until Monday.",
+      "exampleVi": "Hãy hoãn buổi bàn ngân sách đến thứ Hai."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Let's table about this topic.",
+      "correct": "Let's table this topic.",
+      "explanationVi": "\"Table\" là ngoại động từ, đi thẳng với tân ngữ, không cần giới từ \"about\"."
+    },
+    {
+      "incorrect": "I table the topic, so we will never discuss it again.",
+      "correct": "I tabled the topic for now, and we will return to it later.",
+      "explanationVi": "Dù nghĩa Mỹ là \"hoãn\", cụm này thường chỉ là tạm gác, không phải bỏ hẳn. Nếu muốn bỏ hẳn, dùng \"drop\" hoặc \"scrap\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "put on the table",
+      "explanationVi": "Put something on the table = đưa ra đề nghị hay lựa chọn để mọi người cân nhắc, gần với nghĩa Anh của \"table\"; không mang nghĩa hoãn lại như nghĩa Mỹ.",
+      "example": "The company put a generous offer on the table."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Typical of formal meetings, committees and parliaments. In everyday speech, people use \"bring up\", \"raise\" or \"put off\" instead.",
+  "ukUsNote": "The two meanings are opposite. In British English, to table something means to put it forward for discussion now. In American English it usually means to postpone it. When working with an international team, clarify with \"put it on the agenda\" or \"postpone it\".",
+  "mnemonic": "Anh: đặt lên bàn (table) để cùng bàn. Mỹ: đặt lên bàn rồi để đó, chưa động tới. Cùng hình ảnh \"cái bàn\", hai cách hiểu ngược nhau.",
+  "usageNotes": [
+    "Với nghĩa Anh, thường đi với motion, proposal, amendment, bill, question.",
+    "Nếu nghe \"table it\" từ người Mỹ và người Anh trong cùng cuộc họp, hãy hỏi lại để chắc chắn mọi người hiểu cùng một nghĩa."
+  ],
+  "relatedWords": ["put on the agenda", "bring up", "postpone", "motion"],
+  "tags": ["meeting", "agenda", "uk-us"]
+}

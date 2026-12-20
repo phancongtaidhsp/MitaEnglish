@@ -1,0 +1,349 @@
+{
+  "headword": "encapsulate",
+  "lemma": "encapsulate",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "subtopic": "Information hiding and clean boundaries",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ɪnˈkæp.sjʊ.leɪt/",
+    "us": "/ɪnˈkæp.sə.leɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "encapsulates",
+          "pastSimple": "encapsulated",
+          "pastParticiple": "encapsulated",
+          "presentParticiple": "encapsulating",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in",
+          "within"
+        ],
+        "notesVi": "Ngoại động từ: encapsulate + cái được đóng gói (encapsulate the logic), thường kèm in/within + nơi chứa (in a class). Dạng bị động rất hay gặp: The state is encapsulated in the store. Danh từ: encapsulation."
+      },
+      "meaningVi": "Đóng gói (encapsulate): gom dữ liệu và các hàm xử lý dữ liệu đó vào một đơn vị như class hay module, đồng thời che giấu chi tiết bên trong, chỉ để lộ phần giao tiếp cần thiết.",
+      "definitionEn": "To keep data and the code that works on it together in one unit, and to hide the inner details from the rest of the program.",
+      "senseNoteVi": "Một trong bốn trụ cột của lập trình hướng đối tượng. Mục đích là để code bên ngoài không phụ thuộc vào cách bên trong làm việc, nên bạn đổi phần bên trong mà không làm hỏng chỗ khác. Đừng nhầm với \"abstract\": encapsulate là che giấu chi tiết, còn abstract là đưa ra một khái niệm đơn giản hơn.",
+      "synonyms": [
+        {
+          "word": "wrap",
+          "meaningVi": "bọc lại",
+          "partOfSpeech": "VERB",
+          "note": "Informal and visual: put a layer around something. Wrapping does not always mean hiding details or guarding data, so it is weaker than encapsulate.",
+          "example": "We wrapped the legacy SOAP client in a small adapter so nobody calls it directly."
+        },
+        {
+          "word": "hide",
+          "meaningVi": "che giấu",
+          "partOfSpeech": "VERB",
+          "note": "Describes only the hiding part. Encapsulate also implies grouping data with the behaviour that uses it.",
+          "example": "A good interface hides the storage details from the caller."
+        },
+        {
+          "word": "isolate",
+          "meaningVi": "cô lập",
+          "partOfSpeech": "VERB",
+          "note": "Stresses separating one part from the rest to limit side effects, not necessarily bundling data with methods.",
+          "example": "The team isolated the third-party code behind one package to limit the damage of future upgrades."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "encapsulate business logic",
+          "meaningVi": "đóng gói logic nghiệp vụ",
+          "example": "The domain layer should encapsulate business logic and know nothing about HTTP.",
+          "exampleVi": "Tầng domain nên đóng gói logic nghiệp vụ và không biết gì về HTTP.",
+          "highlights": [
+            "encapsulate business logic"
+          ]
+        },
+        {
+          "phrase": "encapsulate implementation details",
+          "meaningVi": "đóng gói các chi tiết triển khai",
+          "example": "A well-designed class encapsulates implementation details, so callers rely only on its public methods.",
+          "exampleVi": "Một class được thiết kế tốt đóng gói các chi tiết triển khai, nên bên gọi chỉ dựa vào các method public.",
+          "highlights": [
+            "encapsulates implementation details"
+          ]
+        },
+        {
+          "phrase": "encapsulate state",
+          "meaningVi": "đóng gói trạng thái",
+          "example": "Hooks let a component encapsulate state without a class.",
+          "exampleVi": "Hook cho phép một component đóng gói trạng thái mà không cần class.",
+          "highlights": [
+            "encapsulate state"
+          ]
+        },
+        {
+          "phrase": "encapsulate complexity",
+          "meaningVi": "đóng gói sự phức tạp",
+          "example": "The SDK encapsulates the complexity of retries and authentication.",
+          "exampleVi": "SDK đóng gói sự phức tạp của việc thử lại và xác thực.",
+          "highlights": [
+            "encapsulates the complexity"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I'd encapsulate the discount rules in a single class, so the checkout service doesn't need to know how they work.",
+          "vi": "Tôi sẽ đóng gói các quy tắc giảm giá trong một class duy nhất, để checkout service không cần biết chúng hoạt động thế nào.",
+          "highlights": [
+            "encapsulate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "The payment module encapsulates every call to the bank's API, which means we can switch providers without touching the rest of the code.",
+          "vi": "Module thanh toán đóng gói mọi lời gọi tới API của ngân hàng, nghĩa là chúng ta có thể đổi nhà cung cấp mà không động vào phần code còn lại.",
+          "highlights": [
+            "encapsulates"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request comment",
+          "en": "Please don't reach into the cart's internal list from outside; we encapsulated it for a reason.",
+          "vi": "Làm ơn đừng chọc vào danh sách nội bộ của giỏ hàng từ bên ngoài; chúng tôi đã đóng gói nó là có lý do.",
+          "highlights": [
+            "encapsulated"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Everyday analogy",
+          "en": "A TV remote encapsulates the electronics inside: you press a button and never see the circuit board.",
+          "vi": "Điều khiển TV đóng gói phần điện tử bên trong: bạn bấm một nút và không bao giờ thấy bo mạch.",
+          "highlights": [
+            "encapsulates"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "expose",
+          "meaningVi": "để lộ ra",
+          "note": "To make internal details visible or directly usable from outside, for example by making fields public."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "encapsulates",
+          "pastSimple": "encapsulated",
+          "pastParticiple": "encapsulated",
+          "presentParticiple": "encapsulating",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in"
+        ],
+        "notesVi": "Ngoại động từ: encapsulate + ý chính (encapsulate the idea). Nghĩa chung này phổ biến trong báo chí và văn viết học thuật; chủ ngữ thường là một câu nói, hình ảnh hay sự kiện."
+      },
+      "meaningVi": "Tóm gọn, gói gọn: thể hiện ý chính hoặc tinh thần của một điều gì đó trong một dạng ngắn gọn, rõ ràng.",
+      "definitionEn": "To show the main idea or typical quality of something clearly in a short or small form.",
+      "senseNoteVi": "Mang sắc thái trang trọng, hợp với văn viết và bài thuyết trình. Thường theo sau là the essence/the spirit/the idea of. Chủ ngữ là thứ \"cô đọng\" được ý: một câu, một bức ảnh, một số liệu.",
+      "synonyms": [
+        {
+          "word": "sum up",
+          "meaningVi": "tóm tắt lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "More common in speech and neutral in tone. It only means to summarise, while encapsulate suggests capturing the very essence.",
+          "example": "Let me sum up the proposal in two sentences."
+        },
+        {
+          "word": "capture",
+          "meaningVi": "nắm bắt, thể hiện được",
+          "partOfSpeech": "VERB",
+          "note": "Slightly more general and informal; it can refer to feelings or atmosphere as well as ideas.",
+          "example": "The photo captures the mood of the old town at dawn."
+        },
+        {
+          "word": "embody",
+          "meaningVi": "hiện thân của",
+          "partOfSpeech": "VERB",
+          "note": "Used when a person or thing is a perfect example of a quality, not just a short description of it.",
+          "example": "She embodies the calm, patient attitude we want in a mentor."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "encapsulate the essence of",
+          "meaningVi": "gói gọn tinh túy của",
+          "example": "The README tries to encapsulate the essence of the project in one paragraph.",
+          "exampleVi": "README cố gắng gói gọn tinh túy của dự án trong một đoạn văn.",
+          "highlights": [
+            "encapsulate the essence of"
+          ]
+        },
+        {
+          "phrase": "encapsulate the spirit of",
+          "meaningVi": "thể hiện trọn tinh thần của",
+          "example": "Her speech encapsulated the spirit of the whole conference.",
+          "exampleVi": "Bài phát biểu của cô ấy thể hiện trọn tinh thần của cả hội nghị.",
+          "highlights": [
+            "encapsulated the spirit of"
+          ]
+        },
+        {
+          "phrase": "perfectly encapsulate",
+          "meaningVi": "gói gọn một cách hoàn hảo",
+          "example": "That one chart perfectly encapsulates our growth problem.",
+          "exampleVi": "Chỉ riêng biểu đồ đó đã gói gọn hoàn hảo vấn đề tăng trưởng của chúng ta.",
+          "highlights": [
+            "perfectly encapsulates"
+          ]
+        },
+        {
+          "phrase": "neatly encapsulate",
+          "meaningVi": "tóm gọn gọn gàng",
+          "example": "His email neatly encapsulated the client's three main worries.",
+          "exampleVi": "Email của anh ấy tóm gọn gọn gàng ba nỗi lo chính của khách hàng.",
+          "highlights": [
+            "neatly encapsulated"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint review presentation",
+          "en": "This slide encapsulates our whole strategy for the quarter in three bullet points.",
+          "vi": "Slide này gói gọn toàn bộ chiến lược quý của chúng ta trong ba gạch đầu dòng.",
+          "highlights": [
+            "encapsulates"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer feedback meeting",
+          "en": "One comment from the survey encapsulated the problem: users love the product but cannot find the settings.",
+          "vi": "Một bình luận trong khảo sát đã gói gọn vấn đề: người dùng thích sản phẩm nhưng không tìm thấy phần cài đặt.",
+          "highlights": [
+            "encapsulated"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a photo you like",
+          "en": "That picture encapsulates everything I love about travelling: strangers being kind, a little chaos and amazing street food.",
+          "vi": "Bức ảnh đó gói gọn mọi điều tôi yêu ở việc du lịch: người lạ tử tế, một chút hỗn loạn và đồ ăn đường phố tuyệt vời.",
+          "highlights": [
+            "encapsulates"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Culture – the role of traditional sayings",
+          "en": "A single proverb can encapsulate the values of an entire community, which is why folk sayings still deserve a place in education.",
+          "vi": "Một câu tục ngữ có thể gói gọn các giá trị của cả một cộng đồng, đó là lý do các câu nói dân gian vẫn xứng đáng có chỗ trong giáo dục.",
+          "highlights": [
+            "encapsulate"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "encapsulate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đóng gói; tóm gọn"
+    },
+    {
+      "word": "encapsulation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự đóng gói"
+    },
+    {
+      "word": "encapsulated",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được đóng gói"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "encapsulate + something + in/within + a unit",
+      "example": "We encapsulate the retry logic in a helper class.",
+      "exampleVi": "Chúng tôi đóng gói logic thử lại trong một class hỗ trợ."
+    },
+    {
+      "pattern": "be encapsulated in/by + something",
+      "example": "All database access is encapsulated by the repository layer.",
+      "exampleVi": "Mọi truy cập cơ sở dữ liệu được đóng gói bởi tầng repository."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The class encapsulation the data.",
+      "correct": "The class encapsulates the data.",
+      "explanationVi": "Encapsulation là danh từ; cần động từ encapsulates."
+    },
+    {
+      "incorrect": "We encapsulate to the module the logic.",
+      "correct": "We encapsulate the logic in the module.",
+      "explanationVi": "Encapsulate là ngoại động từ: tân ngữ đi liền sau, nơi chứa đi với in/within."
+    },
+    {
+      "incorrect": "Encapsulating means making everything private.",
+      "correct": "Encapsulating means hiding internal details behind a clear public interface.",
+      "explanationVi": "Đóng gói không phải là cái gì cũng private; vẫn phải có giao diện public rõ ràng cho bên ngoài dùng."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "abstract",
+      "explanationVi": "Abstract: làm cho khái niệm đơn giản hơn bằng cách bỏ bớt chi tiết (qua interface). Encapsulate: che giấu chi tiết bên trong một đơn vị. Hai ý tưởng liên quan nhưng không giống nhau.",
+      "example": "An interface abstracts the behaviour; a private field encapsulates the data behind it."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Technical term in object-oriented design and architecture talks. The general sense (capture the essence) sounds formal and suits presentations, essays and reports.",
+  "ukUsNote": "Same spelling in both varieties. Some Americans say /ɛnˈkæp.sə.leɪt/ with a stronger first vowel.",
+  "mnemonic": "En- (bên trong) + capsule (viên nang): nhét mọi thứ vào một \"viên nang\" kín, bên ngoài chỉ thấy lớp vỏ.",
+  "usageNotes": [
+    "Trong code review, câu hay gặp: \"Can we encapsulate this in a helper?\" (Ta gói phần này vào một hàm hỗ trợ được không?).",
+    "Khi nói về OOP, hãy gắn với information hiding và public interface để tránh dùng lẫn với abstraction.",
+    "Nghĩa chung (tóm gọn ý chính) thường gặp trong IELTS Writing band cao: \"X encapsulates the idea that…\"."
+  ],
+  "relatedWords": [
+    "abstraction",
+    "information hiding",
+    "interface",
+    "coupling",
+    "cohesion",
+    "modular"
+  ],
+  "tags": [
+    "oop",
+    "design",
+    "architecture"
+  ]
+}

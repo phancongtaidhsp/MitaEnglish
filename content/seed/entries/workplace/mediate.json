@@ -1,0 +1,252 @@
+{
+  "headword": "mediate",
+  "lemma": "mediate",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Conflict and escalation",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈmiːdieɪt/",
+    "us": "/ˈmiːdieɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "mediates",
+          "pastSimple": "mediated",
+          "pastParticiple": "mediated",
+          "presentParticiple": "mediating",
+          "irregular": false
+        },
+        "prepositions": [
+          "between",
+          "in"
+        ],
+        "notesVi": "Nội động từ: mediate between two sides / mediate in a dispute. Ngoại động từ: mediate a dispute / a settlement / talks. Người trung gian là a mediator, hoạt động là mediation."
+      },
+      "meaningVi": "Đứng giữa hai bên đang bất đồng để giúp họ đạt được thỏa thuận mà không nghiêng về bên nào.",
+      "definitionEn": "To help two people or groups who disagree to reach an agreement, without taking either side.",
+      "senseNoteVi": "Người hòa giải không tự quyết định ai đúng ai sai mà giúp hai bên tự tìm giải pháp (khác arbitrate: trọng tài ra quyết định có tính ràng buộc). Dùng trong công việc (team lead hòa giải đồng nghiệp), luật và chính trị (hòa giải đàm phán hòa bình).",
+      "synonyms": [
+        {
+          "word": "arbitrate",
+          "meaningVi": "phân xử",
+          "partOfSpeech": "VERB",
+          "note": "The arbitrator hears both sides and then makes the final decision; a mediator only helps the sides agree on their own.",
+          "example": "An independent expert arbitrated the contract dispute and both firms accepted the ruling."
+        },
+        {
+          "word": "intervene",
+          "meaningVi": "can thiệp",
+          "partOfSpeech": "VERB",
+          "note": "Broader: stepping into a situation to change its course, not necessarily neutrally and not necessarily to find agreement.",
+          "example": "The manager intervened when the review thread became personal."
+        },
+        {
+          "word": "broker",
+          "meaningVi": "môi giới (một thỏa thuận)",
+          "partOfSpeech": "VERB",
+          "note": "Used for arranging a deal or agreement between sides, often at high level, as in broker a ceasefire.",
+          "example": "The consultant brokered an agreement between the two vendors."
+        },
+        {
+          "word": "act as a go-between",
+          "meaningVi": "làm người trung gian",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal; the person passes messages between two sides who may not talk directly.",
+          "example": "I had to act as a go-between because the two leads were not speaking."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "mediate between",
+          "meaningVi": "hòa giải giữa",
+          "example": "Our scrum master often has to mediate between product and engineering.",
+          "exampleVi": "Scrum master của chúng tôi thường phải hòa giải giữa bên product và bên kỹ thuật.",
+          "highlights": [
+            "mediate between"
+          ]
+        },
+        {
+          "phrase": "mediate a dispute",
+          "meaningVi": "hòa giải một tranh chấp",
+          "example": "A neutral lawyer was called in to mediate the dispute over the licence.",
+          "exampleVi": "Một luật sư trung lập được mời đến để hòa giải tranh chấp về giấy phép.",
+          "highlights": [
+            "mediate the dispute"
+          ]
+        },
+        {
+          "phrase": "mediate in a conflict",
+          "meaningVi": "hòa giải một cuộc xung đột",
+          "example": "HR agreed to mediate in the conflict between the two senior engineers.",
+          "exampleVi": "Phòng nhân sự đồng ý hòa giải trong cuộc xung đột giữa hai kỹ sư cấp cao.",
+          "highlights": [
+            "mediate in the conflict"
+          ]
+        },
+        {
+          "phrase": "mediate peace talks",
+          "meaningVi": "làm trung gian cho đàm phán hòa bình",
+          "example": "Norway has often offered to mediate peace talks between rival groups.",
+          "exampleVi": "Na Uy thường đề nghị làm trung gian cho các cuộc đàm phán hòa bình giữa các phe đối địch.",
+          "highlights": [
+            "mediate peace talks"
+          ]
+        },
+        {
+          "phrase": "a neutral person to mediate",
+          "meaningVi": "một người trung lập để hòa giải",
+          "example": "Both teams asked for a neutral person to mediate the discussion.",
+          "exampleVi": "Cả hai nhóm đều đề nghị một người trung lập để điều phối cuộc thảo luận hòa giải.",
+          "highlights": [
+            "to mediate"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team conflict",
+          "en": "Linh and Phong disagree about the API design, so I'll sit down with them and try to mediate before the sprint starts.",
+          "vi": "Linh và Phong bất đồng về thiết kế API, nên tôi sẽ ngồi lại với hai bạn và cố hòa giải trước khi sprint bắt đầu.",
+          "highlights": [
+            "mediate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Cross-team issue",
+          "en": "As tech lead, I sometimes mediate between backend and mobile when their deadlines clash.",
+          "vi": "Là tech lead, đôi khi tôi phải hòa giải giữa backend và mobile khi các deadline của họ xung đột.",
+          "highlights": [
+            "mediate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Vendor dispute",
+          "en": "Procurement asked an external consultant to mediate the disagreement over the service-level agreement.",
+          "vi": "Phòng mua hàng nhờ một chuyên gia bên ngoài hòa giải bất đồng về thỏa thuận mức dịch vụ.",
+          "highlights": [
+            "mediate"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you helped others",
+          "en": "Two of my friends stopped talking after an argument, so I mediated by meeting each of them separately and then bringing them together.",
+          "vi": "Hai người bạn của tôi ngừng nói chuyện sau một cuộc cãi vã, nên tôi đã hòa giải bằng cách gặp riêng từng người rồi đưa họ lại với nhau.",
+          "highlights": [
+            "mediated"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "International relations",
+          "en": "Neutral countries can play a valuable role by mediating between nations that are in conflict.",
+          "vi": "Các quốc gia trung lập có thể đóng vai trò giá trị khi làm trung gian hòa giải giữa các nước đang xung đột.",
+          "highlights": [
+            "mediating"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family argument",
+          "en": "My mother always mediates when my brother and I argue about who should use the car.",
+          "vi": "Mẹ tôi luôn đứng ra hòa giải khi anh trai và tôi cãi nhau xem ai được dùng xe.",
+          "highlights": [
+            "mediates"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "provoke",
+          "meaningVi": "khiêu khích, kích động",
+          "note": "To deliberately cause an angry reaction."
+        },
+        {
+          "word": "inflame",
+          "meaningVi": "làm trầm trọng thêm",
+          "note": "To make a disagreement more angry and more intense."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "mediate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "hòa giải"
+    },
+    {
+      "word": "mediator",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người hòa giải"
+    },
+    {
+      "word": "mediation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự hòa giải"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "mediate between + A + and + B",
+      "example": "She mediated between the client and the developers.",
+      "exampleVi": "Cô ấy làm trung gian hòa giải giữa khách hàng và các lập trình viên."
+    },
+    {
+      "pattern": "mediate + a dispute/conflict/settlement",
+      "example": "The council mediated a settlement.",
+      "exampleVi": "Hội đồng đã hòa giải để đạt được một thỏa thuận."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The manager mediated to the two engineers.",
+      "correct": "The manager mediated between the two engineers.",
+      "explanationVi": "Mediate đi với between khi chỉ hai bên, không dùng to."
+    },
+    {
+      "incorrect": "The judge mediated the case and decided who was right.",
+      "correct": "The judge ruled on the case. / The mediator helped them agree.",
+      "explanationVi": "Mediate không bao gồm việc ra phán quyết; người quyết định là judge hoặc arbitrator."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "meditate",
+      "explanationVi": "Meditate /ˈmedɪteɪt/ là ngồi thiền hoặc suy ngẫm — khác hoàn toàn mediate /ˈmiːdieɪt/. Hai từ gần giống chính tả và dễ nhầm.",
+      "example": "I meditate every morning, but at work I sometimes have to mediate between colleagues."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Formal to neutral; common in management, law, diplomacy and news.",
+  "ukUsNote": "Same in British and American English; the first vowel is /iː/ in both.",
+  "mnemonic": "Liên tưởng: mediate = 'media' (ở giữa) — người đứng ở giữa hai bên.",
+  "usageNotes": [
+    "Mediate luôn đòi hỏi một bên thứ ba trung lập.",
+    "Trong công việc thường dùng cho lãnh đạo hoặc HR; đồng nghiệp thường nói 'try to sort it out'."
+  ],
+  "relatedWords": [
+    "mediator",
+    "arbitrate",
+    "go-between",
+    "neutral party",
+    "reconcile"
+  ],
+  "tags": [
+    "conflict",
+    "management"
+  ]
+}

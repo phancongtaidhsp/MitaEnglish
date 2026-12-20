@@ -1,0 +1,237 @@
+{
+  "headword": "talking point",
+  "lemma": "talking point",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Presentations",
+  "priority": 3,
+  "pronunciation": {
+    "uk": "/ˈtɔː.kɪŋ ˌpɔɪnt/",
+    "us": "/ˈtɑː.kɪŋ ˌpɔɪnt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Danh từ ghép đếm được: a talking point / several talking points. Số nhiều thường dùng ở dạng talking points khi nói về ý chính cần nhắc trong cuộc họp hoặc bài nói."
+      },
+      "meaningVi": "Một ý chính hoặc chủ đề được chuẩn bị để nói trong cuộc họp, bài thuyết trình hoặc buổi trả lời phỏng vấn; cũng có thể là vấn đề gây nhiều bàn luận.",
+      "definitionEn": "An important idea or topic that you plan to mention, or that people like to discuss.",
+      "senseNoteVi": "Nghĩa 1 (phổ biến trong công việc): ý chính chuẩn bị sẵn, thường đi thành danh sách. Nghĩa 2: chủ đề gây bàn tán (the film became a talking point). Khác agenda item ở chỗ talking point là nội dung muốn nói, không phải mục chính thức của cuộc họp.",
+      "synonyms": [
+        {
+          "word": "key point",
+          "meaningVi": "ý chính",
+          "partOfSpeech": "NOUN",
+          "note": "Neutral and general; it can describe any main idea, not only one prepared for speaking.",
+          "example": "The key point of the report is that costs have doubled."
+        },
+        {
+          "word": "discussion point",
+          "meaningVi": "điểm thảo luận",
+          "partOfSpeech": "NOUN",
+          "note": "Stresses that people will talk about it together, not just hear it.",
+          "example": "We added two discussion points to the end of the agenda."
+        },
+        {
+          "word": "highlight",
+          "meaningVi": "điểm nổi bật",
+          "partOfSpeech": "NOUN",
+          "note": "Something that stands out as the best or most interesting part, not just a topic to cover.",
+          "example": "The highlight of the demo was the new search feature."
+        },
+        {
+          "word": "agenda item",
+          "meaningVi": "mục trong chương trình họp",
+          "partOfSpeech": "NOUN",
+          "note": "A formal item listed for a meeting; a talking point is less formal and can be mentioned inside any item.",
+          "example": "The budget is the first agenda item today."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "prepare talking points",
+          "meaningVi": "chuẩn bị các ý chính",
+          "example": "I always prepare talking points before a stakeholder meeting.",
+          "exampleVi": "Tôi luôn chuẩn bị các ý chính trước một cuộc họp với các bên liên quan.",
+          "highlights": [
+            "prepare talking points"
+          ]
+        },
+        {
+          "phrase": "a key talking point",
+          "meaningVi": "một ý chính quan trọng",
+          "example": "Cost savings were a key talking point in the CFO's update.",
+          "exampleVi": "Việc tiết kiệm chi phí là một ý chính quan trọng trong bản cập nhật của giám đốc tài chính.",
+          "highlights": [
+            "a key talking point"
+          ]
+        },
+        {
+          "phrase": "a major talking point",
+          "meaningVi": "một chủ đề bàn luận lớn",
+          "example": "The new work-from-home policy became a major talking point in the office.",
+          "exampleVi": "Chính sách làm việc tại nhà mới trở thành một chủ đề bàn luận lớn trong văn phòng.",
+          "highlights": [
+            "a major talking point"
+          ]
+        },
+        {
+          "phrase": "stick to the talking points",
+          "meaningVi": "bám sát các ý đã chuẩn bị",
+          "example": "During the press interview, the spokesperson stuck to the talking points.",
+          "exampleVi": "Trong buổi phỏng vấn báo chí, người phát ngôn bám sát các ý đã chuẩn bị.",
+          "highlights": [
+            "stuck to the talking points"
+          ]
+        },
+        {
+          "phrase": "a useful talking point",
+          "meaningVi": "một chủ đề hữu ích để nói chuyện",
+          "example": "Your trip to Japan is a useful talking point for a first meeting with a client.",
+          "exampleVi": "Chuyến đi Nhật của bạn là một chủ đề hữu ích để mở chuyện trong buổi gặp khách hàng đầu tiên.",
+          "highlights": [
+            "a useful talking point"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Preparing for an interview with the manager",
+          "en": "Here are my three talking points for tomorrow's one-to-one: workload, learning goals and the team's release schedule.",
+          "vi": "Đây là ba ý chính của tôi cho buổi một-một ngày mai: khối lượng việc, mục tiêu học tập và lịch release của nhóm.",
+          "highlights": [
+            "talking points"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to a teammate",
+          "en": "Could you add a talking point about the on-call rota to the retro document?",
+          "vi": "Bạn thêm một ý về lịch trực on-call vào tài liệu retro giúp mình nhé?",
+          "highlights": [
+            "a talking point"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Presentation to a client",
+          "en": "I have listed the main talking points on one slide, so we can leave plenty of time for your questions.",
+          "vi": "Tôi đã liệt kê các ý chính trên một slide để chúng ta còn nhiều thời gian cho câu hỏi của anh chị.",
+          "highlights": [
+            "talking points"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Public discussion",
+          "en": "I think social media is a big talking point nowadays, because everyone has a different opinion about its effect on teenagers.",
+          "vi": "Tôi nghĩ mạng xã hội là một chủ đề bàn luận lớn hiện nay, vì ai cũng có ý kiến khác nhau về ảnh hưởng của nó đối với thanh thiếu niên.",
+          "highlights": [
+            "talking point"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Media and society",
+          "en": "The rise of artificial intelligence has become a major talking point among educators, who are divided about its role in classrooms.",
+          "vi": "Sự phát triển của trí tuệ nhân tạo đã trở thành một chủ đề tranh luận lớn trong giới giáo dục, những người còn chia rẽ về vai trò của nó trong lớp học.",
+          "highlights": [
+            "talking point"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Meeting new people",
+          "en": "Photography is always a good talking point when I meet someone new at a party.",
+          "vi": "Nhiếp ảnh luôn là một chủ đề hay để bắt chuyện khi tôi gặp người mới ở một bữa tiệc.",
+          "highlights": [
+            "talking point"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "talk",
+      "partOfSpeech": "VERB",
+      "meaningVi": "nói chuyện"
+    },
+    {
+      "word": "talking",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc nói chuyện"
+    },
+    {
+      "word": "point",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "ý, điểm"
+    },
+    {
+      "word": "talking-to",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lời mắng (a good talking-to)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "talking points for/on + noun",
+      "example": "Here are the talking points for the review.",
+      "exampleVi": "Đây là các ý chính cho buổi review."
+    },
+    {
+      "pattern": "be a talking point",
+      "example": "The result was a talking point.",
+      "exampleVi": "Kết quả đó là chủ đề được bàn tán."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I prepared some talking point.",
+      "correct": "I prepared some talking points.",
+      "explanationVi": "Thường dùng số nhiều khi nói về danh sách ý chính."
+    },
+    {
+      "incorrect": "We talk points before the meeting.",
+      "correct": "We prepare talking points before the meeting.",
+      "explanationVi": "Talking point là danh từ, không phải động từ; cần động từ như prepare hoặc add."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "bullet point",
+      "explanationVi": "Bullet point là dấu đầu dòng trong danh sách trên slide hoặc tài liệu; talking point là ý bạn định nói, có thể không xuất hiện trên slide.",
+      "example": "I wrote five bullet points on the slide, but I will expand each as a talking point."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong họp, truyền thông và chính trị. Trong chính trị, talking points đôi khi hàm ý những câu được soạn sẵn nên nghe hơi máy móc.",
+  "ukUsNote": "Dùng giống nhau ở Anh và Mỹ; âm talking khác nhau: Anh /ˈtɔː.kɪŋ/, Mỹ /ˈtɑː.kɪŋ/.",
+  "mnemonic": "Liên tưởng: talking (nói) + point (ý) = những ý bạn sẽ \"nói ra\" khi đứng trước mọi người.",
+  "usageNotes": [
+    "Hay đi với prepare, list, add, cover, stick to.",
+    "Một cách nói tương đương trong email: key topics hoặc main points to cover."
+  ],
+  "relatedWords": [
+    "key point",
+    "agenda",
+    "bullet point",
+    "discussion topic"
+  ],
+  "tags": [
+    "meeting",
+    "presentation"
+  ],
+  "subtopic": "Key ideas to mention"
+}

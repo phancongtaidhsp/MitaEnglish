@@ -1,0 +1,244 @@
+{
+  "headword": "deal-breaker",
+  "lemma": "deal-breaker",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Negotiation",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈdiːl ˌbreɪ.kər/",
+    "us": "/ˈdiːl ˌbreɪ.kɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "deal-breakers",
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Danh từ đếm được. Cấu trúc: X is a deal-breaker (for someone). Cũng viết liền \"dealbreaker\", đặc biệt trong tiếng Anh Mỹ."
+      },
+      "meaningVi": "Điều kiện/yếu tố khiến một bên rút lui khỏi thỏa thuận hoặc không thể chấp nhận được; điều không thể thỏa hiệp.",
+      "definitionEn": "A condition or fact that is so important that, if it is not accepted, one side will refuse to make or continue with an agreement.",
+      "senseNoteVi": "Dùng cho hợp đồng, thương lượng, tuyển dụng, cả chuyện hẹn hò hay mua nhà. Nhấn vào ngưỡng chấp nhận: nếu không đạt thì dừng hẳn, khác với \"sticking point\" là điểm vướng nhưng vẫn có thể giải quyết.",
+      "synonyms": [
+        {
+          "word": "showstopper",
+          "meaningVi": "vấn đề chặn đứng mọi thứ",
+          "partOfSpeech": "NOUN",
+          "note": "Stronger and wider: a problem that stops a whole project, not just a negotiation; in software a showstopper is a blocking bug.",
+          "example": "The security flaw is a showstopper for the release."
+        },
+        {
+          "word": "sticking point",
+          "meaningVi": "điểm vướng mắc",
+          "partOfSpeech": "NOUN",
+          "note": "A point that causes disagreement and slows talks, but may still be solved; a deal-breaker ends the deal.",
+          "example": "Data ownership remained the main sticking point in the contract talks."
+        },
+        {
+          "word": "make-or-break factor",
+          "meaningVi": "yếu tố quyết định thành bại",
+          "partOfSpeech": "NOUN",
+          "note": "Decides success or failure, but is not always about someone refusing a deal.",
+          "example": "Reliable support is a make-or-break factor for this vendor."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a deal-breaker for",
+          "meaningVi": "điều khiến ai từ chối",
+          "example": "Poor communication is a deal-breaker for me when I choose a team.",
+          "exampleVi": "Giao tiếp kém là điều khiến tôi từ chối khi chọn một đội.",
+          "highlights": [
+            "a deal-breaker for"
+          ]
+        },
+        {
+          "phrase": "a major deal-breaker",
+          "meaningVi": "yếu tố loại trừ lớn",
+          "example": "A long commute can be a major deal-breaker for candidates.",
+          "exampleVi": "Quãng đường đi làm xa có thể là yếu tố loại trừ lớn đối với ứng viên.",
+          "highlights": [
+            "a major deal-breaker"
+          ]
+        },
+        {
+          "phrase": "an absolute deal-breaker",
+          "meaningVi": "điều tuyệt đối không chấp nhận",
+          "example": "No overtime pay is an absolute deal-breaker.",
+          "exampleVi": "Không trả tiền làm thêm giờ là điều tuyệt đối không chấp nhận được.",
+          "highlights": [
+            "an absolute deal-breaker"
+          ]
+        },
+        {
+          "phrase": "turn out to be a deal-breaker",
+          "meaningVi": "hóa ra là yếu tố loại trừ",
+          "example": "The missing audit trail turned out to be a deal-breaker for the bank.",
+          "exampleVi": "Việc thiếu nhật ký kiểm toán hóa ra là yếu tố khiến ngân hàng từ chối.",
+          "highlights": [
+            "turned out to be a deal-breaker"
+          ]
+        },
+        {
+          "phrase": "not necessarily a deal-breaker",
+          "meaningVi": "chưa chắc đã là điều loại trừ",
+          "example": "A higher price is not necessarily a deal-breaker if the quality is good.",
+          "exampleVi": "Giá cao hơn chưa chắc đã là điều loại trừ nếu chất lượng tốt.",
+          "highlights": [
+            "not necessarily a deal-breaker"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Job offer negotiation",
+          "en": "Fully on-site work would be a deal-breaker for me, as I've been working remotely for three years.",
+          "vi": "Làm hoàn toàn tại văn phòng sẽ là điều khiến tôi từ chối, vì tôi đã làm việc từ xa ba năm.",
+          "highlights": [
+            "deal-breaker"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer contract",
+          "en": "The customer says data must stay in Vietnam, and that's a deal-breaker, so we need a local region.",
+          "vi": "Khách hàng nói dữ liệu phải ở trong nước, và đó là điều kiện bắt buộc, nên chúng ta cần một region ở Việt Nam.",
+          "highlights": [
+            "deal-breaker"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Vendor selection",
+          "en": "The lack of a rollback option isn't just inconvenient, it's a deal-breaker for our deployment process.",
+          "vi": "Việc thiếu tùy chọn rollback không chỉ bất tiện, nó là yếu tố loại trừ đối với quy trình deploy của chúng ta.",
+          "highlights": [
+            "deal-breaker"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Housing",
+          "en": "For me, a noisy neighbourhood is a deal-breaker when I look for a flat, because I need quiet to sleep.",
+          "vi": "Với tôi, khu phố ồn ào là điều khiến tôi bỏ qua khi tìm nhà, vì tôi cần yên tĩnh để ngủ.",
+          "highlights": [
+            "deal-breaker"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Employment",
+          "en": "Rigid working hours are increasingly seen as a deal-breaker by young professionals choosing between job offers.",
+          "vi": "Giờ làm việc cứng nhắc ngày càng bị các chuyên gia trẻ coi là điều loại trừ khi chọn giữa các lời mời làm việc.",
+          "highlights": [
+            "deal-breaker"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Buying a house",
+          "en": "The missing parking space was a deal-breaker, so we kept looking.",
+          "vi": "Việc thiếu chỗ đỗ xe là điều khiến chúng tôi bỏ qua căn nhà đó, nên chúng tôi tiếp tục tìm.",
+          "highlights": [
+            "deal-breaker"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "minor issue",
+          "meaningVi": "vấn đề nhỏ",
+          "note": "Something that can be accepted or fixed easily."
+        },
+        {
+          "word": "selling point",
+          "meaningVi": "điểm hấp dẫn",
+          "note": "A feature that makes people want the deal."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "deal-breaker",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "yếu tố loại trừ"
+    },
+    {
+      "word": "deal",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thỏa thuận"
+    },
+    {
+      "word": "break the deal",
+      "partOfSpeech": "PHRASE",
+      "meaningVi": "phá vỡ thỏa thuận"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X is a deal-breaker (for + person)",
+      "example": "Unclear ownership is a deal-breaker for most investors.",
+      "exampleVi": "Quyền sở hữu không rõ ràng là điều khiến hầu hết nhà đầu tư từ chối."
+    },
+    {
+      "pattern": "It's a deal-breaker if + clause",
+      "example": "It's a deal-breaker if they refuse to sign an NDA.",
+      "exampleVi": "Sẽ là điều không thể chấp nhận nếu họ từ chối ký NDA."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This is a break deal.",
+      "correct": "This is a deal-breaker.",
+      "explanationVi": "Từ ghép có thứ tự deal + breaker (thứ bị phá + người/vật phá), không đảo."
+    },
+    {
+      "incorrect": "This is the deal-breaker of me.",
+      "correct": "This is a deal-breaker for me.",
+      "explanationVi": "Dùng giới từ for để chỉ người, không dùng of."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "sticking point",
+      "explanationVi": "Sticking point là điểm bất đồng làm chậm đàm phán nhưng vẫn có thể giải quyết; deal-breaker là điểm nếu không được chấp nhận thì thỏa thuận chấm dứt.",
+      "example": "Price was a sticking point, but the missing warranty was a deal-breaker."
+    },
+    {
+      "word": "non-negotiable",
+      "explanationVi": "Non-negotiable là tính từ: điều không thể thương lượng. Deal-breaker là danh từ chỉ hậu quả: vì thế sẽ bỏ thỏa thuận.",
+      "example": "Security is non-negotiable, and its absence is a deal-breaker."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and very common in business and everyday talk (jobs, housing, dating).",
+  "ukUsNote": "Both \"deal-breaker\" (hyphenated) and \"dealbreaker\" are correct; American writing often prefers the closed form.",
+  "mnemonic": "Deal-breaker = kẻ \"bẻ gãy\" thỏa thuận: chỉ cần một điều kiện này sai là cả hợp đồng đổ vỡ.",
+  "usageNotes": [
+    "Thường dùng ở thì hiện tại: \"That's a deal-breaker.\" để nói dứt khoát giới hạn của mình.",
+    "Dùng trong tuyển dụng để nêu điều kiện bắt buộc: \"Remote work is a deal-breaker for me.\""
+  ],
+  "relatedWords": [
+    "non-negotiable",
+    "sticking point",
+    "showstopper",
+    "bottom line",
+    "red line"
+  ],
+  "tags": [
+    "negotiation",
+    "contract"
+  ]
+}

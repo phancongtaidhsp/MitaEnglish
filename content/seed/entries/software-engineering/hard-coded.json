@@ -1,0 +1,232 @@
+{
+  "headword": "hard-coded",
+  "lemma": "hard-coded",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "subtopic": "Values written directly in code",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌhɑːd ˈkəʊ.dɪd/",
+    "us": "/ˌhɑːrd ˈkoʊ.dɪd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in",
+          "into"
+        ],
+        "notesVi": "Tính từ (cũng viết hardcoded hoặc hard coded). Dùng sau be (The URL is hard-coded) hoặc trước danh từ (a hard-coded value). Động từ: hard-code / hardcode, hard-coded ở dạng quá khứ phân từ: We hard-coded the key in the script. Thường đi với in/into + nơi chứa (hard-coded in the source)."
+      },
+      "meaningVi": "Hard-coded (viết cứng trong code): giá trị như URL, mật khẩu, số, đường dẫn được ghi thẳng vào mã nguồn thay vì lấy từ cấu hình, biến môi trường hoặc dữ liệu bên ngoài, nên muốn đổi phải sửa code và build lại.",
+      "definitionEn": "Describes a value that is written directly into a program's source instead of being read from settings or outside data, so changing it means editing the code.",
+      "senseNoteVi": "Gần như luôn là lời chê trong code review, đặc biệt khi là mật khẩu, API key hay URL của môi trường. Nhưng không phải lúc nào hard-coded cũng tệ: hằng số không bao giờ đổi như số ngày trong tuần thì không sao. Nghĩa bóng (hard-wired) ít dùng trong công việc; ở đây tập trung vào nghĩa kỹ thuật.",
+      "synonyms": [
+        {
+          "word": "fixed",
+          "meaningVi": "cố định",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "A general word for something that does not change. A fixed value could be stored in a config file, while hard-coded specifically means it sits inside the source code.",
+          "example": "The fee is fixed at two percent and stored in the settings table."
+        },
+        {
+          "word": "baked-in",
+          "meaningVi": "gắn chặt vào",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Informal: built into something so firmly that it is hard to change. It can also describe assumptions or behaviour, not only values.",
+          "example": "The date format is baked-in, so we can't support other regions."
+        },
+        {
+          "word": "static",
+          "meaningVi": "tĩnh, không đổi",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes something that does not change at runtime. Static data can still come from a config file, so it is not the same as hard-coded.",
+          "example": "The list of countries is static, but we load it from a JSON file."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a hard-coded value",
+          "meaningVi": "một giá trị viết cứng",
+          "example": "There's a hard-coded value of 30 seconds in the retry logic, so can we move it to config?",
+          "exampleVi": "Có một giá trị viết cứng 30 giây trong logic retry, chúng ta chuyển nó sang cấu hình được không?",
+          "highlights": [
+            "a hard-coded value"
+          ]
+        },
+        {
+          "phrase": "hard-coded credentials",
+          "meaningVi": "thông tin đăng nhập viết cứng",
+          "example": "Hard-coded credentials in the repo are a serious security risk.",
+          "exampleVi": "Thông tin đăng nhập viết cứng trong repo là một rủi ro bảo mật nghiêm trọng.",
+          "highlights": [
+            "Hard-coded credentials"
+          ]
+        },
+        {
+          "phrase": "a hard-coded URL",
+          "meaningVi": "một URL viết cứng",
+          "example": "The service failed in staging because of a hard-coded URL that pointed to production.",
+          "exampleVi": "Service bị lỗi ở staging vì một URL viết cứng trỏ tới production.",
+          "highlights": [
+            "a hard-coded URL"
+          ]
+        },
+        {
+          "phrase": "hard-coded in the source",
+          "meaningVi": "viết cứng trong mã nguồn",
+          "example": "The API key was hard-coded in the source, and someone pushed it to GitHub.",
+          "exampleVi": "API key bị viết cứng trong mã nguồn, và ai đó đã push nó lên GitHub.",
+          "highlights": [
+            "hard-coded in the source"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "The database host is hard-coded, so this won't work on any other environment; please read it from an environment variable.",
+          "vi": "Host của cơ sở dữ liệu đang bị viết cứng, nên nó sẽ không chạy ở môi trường khác; hãy đọc nó từ biến môi trường.",
+          "highlights": [
+            "hard-coded"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security review",
+          "en": "We found a hard-coded token in the test script, so rotate it immediately and move it to the secrets manager.",
+          "vi": "Chúng tôi tìm thấy một token viết cứng trong script test, nên hãy đổi nó ngay và chuyển vào secrets manager.",
+          "highlights": [
+            "hard-coded"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging session",
+          "en": "It worked on my laptop only because the file path was hard-coded to my own home directory.",
+          "vi": "Nó chạy được trên laptop của tôi chỉ vì đường dẫn file bị viết cứng vào thư mục home của tôi.",
+          "highlights": [
+            "hard-coded"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Habits and change",
+          "en": "People can be hard-coded in their habits, like software with fixed values, so changing a routine takes real effort and patience.",
+          "vi": "Con người có thể bị viết cứng trong thói quen, giống phần mềm có giá trị cố định, nên thay đổi một thói quen cần nỗ lực và kiên nhẫn thật sự.",
+          "highlights": [
+            "hard-coded"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – software security",
+          "en": "Developers who leave hard-coded passwords in their programs expose their organisations to unnecessary risk, so companies should enforce automatic scanning of every change.",
+          "vi": "Các lập trình viên để lại mật khẩu viết cứng trong chương trình khiến tổ chức của họ đối mặt với rủi ro không cần thiết, vì vậy các công ty nên bắt buộc quét tự động mọi thay đổi.",
+          "highlights": [
+            "hard-coded"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "configurable",
+          "meaningVi": "có thể cấu hình",
+          "note": "Describes a value or behaviour that can be changed through settings without editing the code."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "hard-coded",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "viết cứng trong code"
+    },
+    {
+      "word": "hard-code",
+      "partOfSpeech": "VERB",
+      "meaningVi": "viết cứng (giá trị) vào code"
+    },
+    {
+      "word": "hard-coding",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc viết cứng giá trị vào code"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be hard-coded + in/into + source/file",
+      "example": "The path is hard-coded in the script.",
+      "exampleVi": "Đường dẫn bị viết cứng trong script."
+    },
+    {
+      "pattern": "hard-code + something + into + code",
+      "example": "Never hard-code secrets into your code.",
+      "exampleVi": "Đừng bao giờ viết cứng bí mật vào code."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The password is hard coding in the file.",
+      "correct": "The password is hard-coded in the file.",
+      "explanationVi": "Cần quá khứ phân từ (hard-coded) vì mật khẩu bị viết cứng (bị động)."
+    },
+    {
+      "incorrect": "We should hard-code it with a config file.",
+      "correct": "We should move it to a config file instead of hard-coding it.",
+      "explanationVi": "Hard-code là viết cứng vào code, ngược với dùng file cấu hình; hai việc không đi cùng nhau."
+    },
+    {
+      "incorrect": "Hard-coded means the code is difficult to write.",
+      "correct": "Hard-coded means the value is fixed inside the source code.",
+      "explanationVi": "Hard ở đây là \"cứng\", không phải \"khó\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "magic number",
+      "explanationVi": "Magic number là con số xuất hiện trong code mà không có tên và ý nghĩa rõ ràng. Hard-coded là giá trị viết thẳng vào code thay vì lấy từ cấu hình. Một số có thể vừa hard-coded vừa là magic number.",
+      "example": "86400 is a magic number; we should name it SECONDS_PER_DAY, and a hard-coded URL should move to config."
+    },
+    {
+      "word": "configurable",
+      "explanationVi": "Configurable là điều ngược lại: có thể thay đổi qua cài đặt mà không sửa code.",
+      "example": "A configurable timeout is easier to tune than a hard-coded one."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard engineering term, mostly negative in code review. All spellings (hard-coded, hardcoded, hard coded) are accepted; stay consistent in one document.",
+  "ukUsNote": "Same word in both varieties; US stress shows rhotic /hɑːrd/.",
+  "mnemonic": "Hard (cứng) + coded (đã mã hóa vào code): giá trị bị \"đóng đinh\" vào mã nguồn, không xoay chuyển được nếu không sửa code.",
+  "usageNotes": [
+    "Khi phát hiện trong review: \"This looks hard-coded, can we make it configurable?\".",
+    "Secret và credential không bao giờ được hard-coded; dùng biến môi trường hoặc secrets manager.",
+    "Dạng động từ thường nói: \"Don't hard-code it.\"."
+  ],
+  "relatedWords": [
+    "configurable",
+    "magic number",
+    "environment variable",
+    "secret",
+    "technical debt",
+    "code smell"
+  ],
+  "tags": [
+    "code-quality",
+    "security",
+    "configuration"
+  ]
+}

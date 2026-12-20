@@ -1,0 +1,239 @@
+{
+  "headword": "pagination",
+  "lemma": "pagination",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "API design",
+  "subtopic": "Returning results in chunks",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌpædʒ.ɪˈneɪ.ʃən/",
+    "us": "/ˌpædʒ.ɪˈneɪ.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "of"
+        ],
+        "notesVi": "Danh từ không đếm được (pagination, không có số nhiều trong cách dùng thông thường). Động từ liên quan: paginate (paginate the results); tính từ: paginated (a paginated response). Mẫu: pagination for/of + nguồn dữ liệu (pagination for the orders list)."
+      },
+      "meaningVi": "Phân trang: cách chia một tập kết quả lớn thành nhiều phần nhỏ (trang) để client lấy từng phần một thay vì lấy hết cùng lúc.",
+      "definitionEn": "A way of splitting a large set of results into smaller parts, so that a client receives them a few at a time.",
+      "senseNoteVi": "Rất phổ biến khi thiết kế API trả danh sách và khi làm giao diện bảng dữ liệu. Hai kiểu chính: offset pagination (page=3&limit=20) và cursor-based pagination (dùng con trỏ tới mục cuối đã nhận); cursor ổn định hơn khi dữ liệu thay đổi liên tục. Không có pagination, một truy vấn trả hàng triệu dòng sẽ làm chậm hoặc làm sập dịch vụ.",
+      "synonyms": [
+        {
+          "word": "paging",
+          "meaningVi": "chia trang",
+          "partOfSpeech": "NOUN",
+          "note": "A shorter, more general word. It can also mean memory paging in an operating system, so pagination is clearer in API talk.",
+          "example": "The table supports paging, so you only see 25 rows at a time."
+        },
+        {
+          "word": "paged results",
+          "meaningVi": "kết quả theo trang",
+          "partOfSpeech": "PHRASE",
+          "note": "Describes what the client receives rather than the technique itself.",
+          "example": "The endpoint returns paged results with a link to the next batch."
+        }
+      ],
+      "synonymException": "Pagination is a precise technical term, so there is no everyday word with exactly the same meaning. Paging and paged results are the nearest ones, but paging also has other technical uses.",
+      "collocations": [
+        {
+          "phrase": "cursor-based pagination",
+          "meaningVi": "phân trang dựa trên con trỏ",
+          "example": "We switched to cursor-based pagination because offsets became slow on the large events table.",
+          "exampleVi": "Chúng tôi chuyển sang phân trang dựa trên con trỏ vì offset trở nên chậm trên bảng events lớn.",
+          "highlights": [
+            "cursor-based pagination"
+          ]
+        },
+        {
+          "phrase": "offset pagination",
+          "meaningVi": "phân trang theo offset",
+          "example": "Offset pagination is easy to build, but it can show duplicate items when new rows are added.",
+          "exampleVi": "Phân trang theo offset dễ làm, nhưng có thể hiện các mục trùng lặp khi có dòng mới được thêm vào.",
+          "highlights": [
+            "Offset pagination"
+          ]
+        },
+        {
+          "phrase": "add pagination",
+          "meaningVi": "thêm phân trang",
+          "example": "Please add pagination to the users endpoint before it goes to production.",
+          "exampleVi": "Vui lòng thêm phân trang cho endpoint users trước khi nó lên production.",
+          "highlights": [
+            "add pagination"
+          ]
+        },
+        {
+          "phrase": "a paginated response",
+          "meaningVi": "phản hồi có phân trang",
+          "example": "A paginated response should include the total count and a link to the next page.",
+          "exampleVi": "Một phản hồi có phân trang nên kèm tổng số lượng và liên kết tới trang kế tiếp.",
+          "highlights": [
+            "paginated response"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "API design review",
+          "en": "The list endpoint returns every order in one response, so we need pagination before the next release.",
+          "vi": "Endpoint danh sách trả toàn bộ đơn hàng trong một phản hồi, nên chúng ta cần phân trang trước bản phát hành tới.",
+          "highlights": [
+            "pagination"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I would use pagination with a cursor here, because users keep creating comments while the client is scrolling.",
+          "vi": "Tôi sẽ dùng phân trang với con trỏ ở đây, vì người dùng vẫn tạo bình luận trong lúc client đang cuộn.",
+          "highlights": [
+            "pagination"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Explaining a bug to a tester",
+          "en": "The missing records weren't lost; the client simply never requested the second page, so pagination was handled wrongly on the front end.",
+          "vi": "Các bản ghi bị thiếu không hề mất; client chỉ là không bao giờ yêu cầu trang thứ hai, nên phân trang bị xử lý sai ở phía front end.",
+          "highlights": [
+            "pagination"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a website you use often",
+          "en": "The online shop I use has good pagination, so I can go through hundreds of products without the page becoming slow.",
+          "vi": "Cửa hàng trực tuyến tôi hay dùng có phân trang tốt, nên tôi có thể xem hàng trăm sản phẩm mà trang không bị chậm.",
+          "highlights": [
+            "pagination"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – information overload",
+          "en": "Good interface design, such as pagination that shows information in manageable portions, can reduce the sense of overload that many users feel online.",
+          "vi": "Thiết kế giao diện tốt, chẳng hạn phân trang hiển thị thông tin theo những phần dễ quản lý, có thể giảm cảm giác quá tải mà nhiều người dùng cảm thấy khi lên mạng.",
+          "highlights": [
+            "pagination"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Reading a long article",
+          "en": "The news site splits the article using pagination, so I have to click next four times to finish it.",
+          "vi": "Trang tin chia bài viết bằng phân trang, nên tôi phải bấm tiếp theo bốn lần mới đọc xong.",
+          "highlights": [
+            "pagination"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "infinite scroll",
+          "meaningVi": "cuộn vô hạn",
+          "note": "A different design that loads more items automatically as the user scrolls, instead of separate pages."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "pagination",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phân trang"
+    },
+    {
+      "word": "paginate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "phân trang (động từ)"
+    },
+    {
+      "word": "paginated",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được phân trang"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "paginate + results / list",
+      "example": "We paginate the results by 50.",
+      "exampleVi": "Chúng tôi phân trang kết quả, 50 mục mỗi trang."
+    },
+    {
+      "pattern": "pagination + for / of + noun",
+      "example": "Pagination for the feed uses cursors.",
+      "exampleVi": "Phân trang cho feed dùng con trỏ."
+    },
+    {
+      "pattern": "a paginated + response / list",
+      "example": "The API returns a paginated list.",
+      "exampleVi": "API trả về một danh sách có phân trang."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The API has no paginate.",
+      "correct": "The API has no pagination.",
+      "explanationVi": "Paginate là động từ; danh từ là pagination."
+    },
+    {
+      "incorrect": "We should do a pagination.",
+      "correct": "We should add pagination.",
+      "explanationVi": "Pagination không đếm được nên không dùng a."
+    },
+    {
+      "incorrect": "The pagination is 20 per page, and each page is called a pagination.",
+      "correct": "The page size is 20; each chunk of results is a page.",
+      "explanationVi": "Pagination là kỹ thuật chung; từng phần kết quả gọi là page."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "pagination vs. infinite scroll",
+      "explanationVi": "Pagination chia thành các trang riêng có điều hướng; infinite scroll tải thêm tự động khi cuộn.",
+      "example": "Search results use pagination, while the social feed uses infinite scroll."
+    },
+    {
+      "word": "page size / limit",
+      "explanationVi": "Page size (limit) là số mục mỗi trang, còn pagination là cả cơ chế chia trang.",
+      "example": "Setting the page size to 100 does not remove the need for pagination."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật dùng hằng ngày trong họp thiết kế API, tài liệu và đánh giá code; người không làm kỹ thuật thường nói paging hoặc page numbers.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. Trong in ấn, pagination còn là việc đánh số trang sách, ít gặp trong công việc của kỹ sư.",
+  "mnemonic": "Page (trang) + -ation: hành động chia thành trang. Như cuốn sổ có nhiều trang thay vì một cuộn giấy dài.",
+  "usageNotes": [
+    "Hãy luôn nêu loại phân trang: offset hay cursor-based.",
+    "Phản hồi tốt kèm next cursor hoặc link tới trang tiếp theo.",
+    "Trong phỏng vấn, bạn có thể được hỏi vì sao cursor pagination ổn định hơn offset."
+  ],
+  "relatedWords": [
+    "limit",
+    "offset",
+    "cursor",
+    "infinite scroll",
+    "rate limiting",
+    "endpoint"
+  ],
+  "tags": [
+    "api",
+    "database",
+    "performance"
+  ]
+}

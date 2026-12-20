@@ -1,0 +1,228 @@
+{
+  "headword": "to put it another way",
+  "lemma": "to put it another way",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Presentations",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/tə ˌpʊt ɪt əˈnʌð.ə ˈweɪ/",
+    "us": "/tə ˌpʊt̬ ɪt əˈnʌð.ɚ ˈweɪ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Cụm nối ý, thường đứng đầu câu hoặc sau dấu phẩy, tiếp theo là một mệnh đề diễn đạt lại ý trước. Có thể nói \"Put another way, …\" (ngắn hơn, hơi trang trọng). Không dùng để thêm thông tin mới."
+      },
+      "meaningVi": "Nói theo cách khác, tức là: dùng để diễn đạt lại ý vừa nói bằng cách đơn giản hoặc rõ ràng hơn.",
+      "definitionEn": "Used before you say the same idea again in different, usually clearer, words.",
+      "senseNoteVi": "Dùng khi sợ người nghe chưa hiểu hoặc muốn nhấn ý. Giọng nhẹ nhàng, mềm hơn \"in other words\" một chút và nghe như đang giải thích thân thiện; có thể dùng để diễn đạt lại bằng ví dụ hoặc hình ảnh.",
+      "synonyms": [
+        {
+          "word": "in other words",
+          "meaningVi": "nói cách khác",
+          "partOfSpeech": "PHRASE",
+          "note": "Very close in meaning, but more common in writing; to put it another way sounds a little more personal and spoken.",
+          "example": "The service is down; in other words, customers cannot log in."
+        },
+        {
+          "word": "that is to say",
+          "meaningVi": "nghĩa là",
+          "partOfSpeech": "PHRASE",
+          "note": "Formal; introduces a more exact explanation or a definition.",
+          "example": "The deadline is flexible, that is to say, we can move it by one week."
+        },
+        {
+          "word": "put differently",
+          "meaningVi": "nói khác đi",
+          "partOfSpeech": "PHRASE",
+          "note": "Short and neutral; common in academic writing and presentations.",
+          "example": "Put differently, the cache is only useful when most requests are repeated."
+        },
+        {
+          "word": "to rephrase",
+          "meaningVi": "nói lại",
+          "partOfSpeech": "PHRASE",
+          "note": "Used when you restate your own words, often after a misunderstanding; it focuses on the wording, not on explaining a concept.",
+          "example": "To rephrase, I am asking who will own this service."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "To put it another way, …",
+          "meaningVi": "Nói theo cách khác, …",
+          "example": "To put it another way, every minute of downtime costs us customers.",
+          "exampleVi": "Nói theo cách khác, mỗi phút ngừng hoạt động khiến chúng ta mất khách.",
+          "highlights": [
+            "To put it another way"
+          ]
+        },
+        {
+          "phrase": "Or, to put it another way, …",
+          "meaningVi": "Hay nói cách khác, …",
+          "example": "The test suite is slow, or, to put it another way, it takes forty minutes to get feedback.",
+          "exampleVi": "Bộ test chạy chậm, hay nói cách khác, phải mất bốn mươi phút mới có phản hồi.",
+          "highlights": [
+            "to put it another way"
+          ]
+        },
+        {
+          "phrase": "Let me put it another way.",
+          "meaningVi": "Để tôi nói theo cách khác.",
+          "example": "I don't think I explained that clearly. Let me put it another way.",
+          "exampleVi": "Tôi nghĩ tôi giải thích chưa rõ. Để tôi nói theo cách khác.",
+          "highlights": [
+            "put it another way"
+          ]
+        },
+        {
+          "phrase": "Put another way, …",
+          "meaningVi": "Nói khác đi, …",
+          "example": "Put another way, the feature works but nobody can find it.",
+          "exampleVi": "Nói khác đi, tính năng hoạt động nhưng không ai tìm thấy nó.",
+          "highlights": [
+            "Put another way"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Explaining a technical issue to a non-technical manager",
+          "en": "The database cannot handle the current load. To put it another way, we are running out of capacity before the sale begins.",
+          "vi": "Cơ sở dữ liệu không chịu nổi tải hiện tại. Nói theo cách khác, chúng ta sắp hết năng lực trước khi đợt giảm giá bắt đầu.",
+          "highlights": [
+            "To put it another way"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Presentation to the team",
+          "en": "We reduced the build time from ten minutes to two. To put it another way, you can now make a coffee and your build will still be waiting for you.",
+          "vi": "Chúng tôi giảm thời gian build từ mười phút xuống hai phút. Nói cách khác, giờ bạn đi pha cà phê xong là build vẫn đang chờ bạn.",
+          "highlights": [
+            "To put it another way"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Video call with a colleague",
+          "en": "Sorry, I think my English was confusing. To put it another way, I need the review done before Thursday, not after.",
+          "vi": "Xin lỗi, tôi nghĩ cách nói của tôi gây khó hiểu. Nói cách khác, tôi cần review xong trước thứ Năm, không phải sau đó.",
+          "highlights": [
+            "To put it another way"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology",
+          "en": "Many people rely on their phones too much. To put it another way, they feel uncomfortable if they are away from their devices for an hour.",
+          "vi": "Nhiều người phụ thuộc điện thoại quá nhiều. Nói cách khác, họ cảm thấy khó chịu nếu rời thiết bị một tiếng.",
+          "highlights": [
+            "To put it another way"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Economy",
+          "en": "Housing costs have risen faster than wages; to put it another way, a young couple now needs a far larger share of their income to rent a modest flat.",
+          "vi": "Chi phí nhà ở tăng nhanh hơn tiền lương; nói cách khác, một cặp vợ chồng trẻ giờ cần dành phần lớn thu nhập hơn nhiều để thuê một căn hộ nhỏ.",
+          "highlights": [
+            "to put it another way"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Friends",
+          "en": "I did not enjoy the film. To put it another way, I fell asleep in the middle.",
+          "vi": "Tôi không thích bộ phim. Nói cách khác, tôi ngủ gục giữa chừng.",
+          "highlights": [
+            "To put it another way"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "put",
+      "partOfSpeech": "VERB",
+      "meaningVi": "nói, diễn đạt"
+    },
+    {
+      "word": "another way",
+      "partOfSpeech": "PHRASE",
+      "meaningVi": "cách khác"
+    },
+    {
+      "word": "rephrase",
+      "partOfSpeech": "VERB",
+      "meaningVi": "diễn đạt lại"
+    },
+    {
+      "word": "rephrasing",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự diễn đạt lại"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "To put it another way, + full clause",
+      "example": "To put it another way, we need more time.",
+      "exampleVi": "Nói cách khác, chúng ta cần thêm thời gian."
+    },
+    {
+      "pattern": "Put another way, + clause",
+      "example": "Put another way, nobody read the docs.",
+      "exampleVi": "Nói khác đi, không ai đọc tài liệu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "To put it in another way, …",
+      "correct": "To put it another way, …",
+      "explanationVi": "Không có giới từ in: put it another way."
+    },
+    {
+      "incorrect": "To put another way, …",
+      "correct": "To put it another way, … / Put another way, …",
+      "explanationVi": "Phải có it trong dạng đầy đủ; nếu bỏ it thì bỏ luôn \"to\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "in other words",
+      "explanationVi": "Cả hai đều diễn đạt lại ý; in other words trung tính, dùng nhiều trong văn viết; to put it another way nhẹ nhàng và thường dùng khi muốn đổi góc nhìn hoặc đưa ví dụ dễ hiểu hơn.",
+      "example": "The system is stable. In other words, it rarely crashes. To put it another way, you can stop worrying about restarts."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được ở cả văn nói và văn viết trung tính; rất hữu ích trong thuyết trình và họp với người không chuyên.",
+  "ukUsNote": "Dùng giống nhau ở Anh và Mỹ; Mỹ đọc put thành /pʊt̬/ (t nối).",
+  "mnemonic": "Mẹo nhớ: put it another way = đặt ý đó theo một \"con đường khác\" để người nghe dễ đi tới hiểu.",
+  "usageNotes": [
+    "Sau cụm này luôn là một câu/mệnh đề đầy đủ, không phải danh từ đơn lẻ.",
+    "Thích hợp để kiểm tra người nghe có hiểu không, vì bạn tự diễn đạt lại ý của mình."
+  ],
+  "relatedWords": [
+    "in other words",
+    "that is to say",
+    "simply put",
+    "rephrase"
+  ],
+  "tags": [
+    "discourse marker",
+    "presentation"
+  ],
+  "subtopic": "Explaining more clearly"
+}

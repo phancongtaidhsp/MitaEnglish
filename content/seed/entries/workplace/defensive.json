@@ -1,0 +1,266 @@
+{
+  "headword": "defensive",
+  "lemma": "defensive",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Giving feedback",
+  "subtopic": "Reacting to criticism",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/dɪˈfen.sɪv/",
+    "us": "/dɪˈfen.sɪv/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": "more defensive",
+        "superlative": "most defensive",
+        "prepositions": [
+          "about",
+          "of"
+        ],
+        "notesVi": "Tính từ gradable: more defensive, most defensive. Thường đi với get/become/feel defensive, và about + danh từ (defensive about my code). Danh từ: defensiveness; trạng từ: defensively."
+      },
+      "meaningVi": "Có thái độ phòng thủ: dễ cảm thấy bị chỉ trích nên vội biện hộ hoặc phản ứng gay gắt.",
+      "definitionEn": "Quick to protect yourself or your ideas because you feel that someone is criticizing you.",
+      "senseNoteVi": "Mô tả phản ứng cảm xúc khi bị góp ý hoặc nghi ngờ. Nghĩa này khác với defensive trong thể thao, quân sự hoặc lập trình (defensive programming).",
+      "synonyms": [
+        {
+          "word": "touchy",
+          "meaningVi": "dễ tự ái",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "More informal; describes someone easily offended, not only when criticized.",
+          "example": "He gets touchy whenever anyone mentions the old bugs."
+        },
+        {
+          "word": "guarded",
+          "meaningVi": "dè dặt, giữ kẽ",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes someone who is careful not to reveal feelings or information; less emotional than defensive.",
+          "example": "She was guarded during the review and answered with short phrases."
+        },
+        {
+          "word": "oversensitive",
+          "meaningVi": "quá nhạy cảm",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Says the person reacts too strongly; defensive focuses on protecting oneself from blame.",
+          "example": "Try not to be oversensitive about a few small comments."
+        },
+        {
+          "word": "resistant",
+          "meaningVi": "chống đối, không muốn thay đổi",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Means unwilling to accept change or ideas; it is less about emotion than defensive.",
+          "example": "The team was resistant to the new review process."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "get defensive",
+          "meaningVi": "trở nên phòng thủ",
+          "example": "Please do not get defensive; I am only asking about the design.",
+          "exampleVi": "Xin đừng phòng thủ; tôi chỉ đang hỏi về thiết kế thôi.",
+          "highlights": [
+            "get defensive"
+          ]
+        },
+        {
+          "phrase": "feel defensive",
+          "meaningVi": "cảm thấy muốn phòng thủ",
+          "example": "I felt defensive when the manager questioned my estimate.",
+          "exampleVi": "Tôi thấy muốn phòng thủ khi quản lý đặt câu hỏi về ước lượng của tôi.",
+          "highlights": [
+            "felt defensive"
+          ]
+        },
+        {
+          "phrase": "defensive about something",
+          "meaningVi": "phòng thủ về điều gì",
+          "example": "He is very defensive about his legacy code.",
+          "exampleVi": "Anh ấy rất phòng thủ về đoạn code cũ của mình.",
+          "highlights": [
+            "defensive about"
+          ]
+        },
+        {
+          "phrase": "a defensive tone",
+          "meaningVi": "giọng điệu phòng thủ",
+          "example": "Her reply had a defensive tone, so the discussion became tense.",
+          "exampleVi": "Câu trả lời của cô ấy có giọng phòng thủ nên cuộc thảo luận trở nên căng thẳng.",
+          "highlights": [
+            "defensive tone"
+          ]
+        },
+        {
+          "phrase": "sound defensive",
+          "meaningVi": "nghe có vẻ phòng thủ",
+          "example": "I do not want to sound defensive, but we followed the agreed process.",
+          "exampleVi": "Tôi không muốn nghe có vẻ phòng thủ, nhưng chúng tôi đã theo đúng quy trình đã thống nhất.",
+          "highlights": [
+            "sound defensive"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-incident review",
+          "en": "When the postmortem named my service, I caught myself getting defensive instead of listening.",
+          "vi": "Khi bản postmortem nhắc đến service của tôi, tôi nhận ra mình đang phòng thủ thay vì lắng nghe.",
+          "highlights": [
+            "defensive"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "Try to ask questions rather than sound defensive when your manager gives you feedback.",
+          "vi": "Hãy thử đặt câu hỏi thay vì nghe có vẻ phòng thủ khi quản lý góp ý cho bạn.",
+          "highlights": [
+            "sound defensive"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review comment",
+          "en": "I know my first reply was a bit defensive, so let me start again: thanks for catching the race condition.",
+          "vi": "Tôi biết câu trả lời đầu tiên của mình hơi phòng thủ, nên để tôi bắt đầu lại: cảm ơn bạn đã phát hiện race condition.",
+          "highlights": [
+            "defensive"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you received criticism",
+          "en": "At first I felt defensive because I had worked hard on the project, but later I realised the comments were fair.",
+          "vi": "Lúc đầu tôi cảm thấy muốn phòng thủ vì đã làm việc rất chăm chỉ cho dự án, nhưng sau đó tôi nhận ra những góp ý đó là công bằng.",
+          "highlights": [
+            "felt defensive"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work and personal development",
+          "en": "Employees who become defensive when criticized often miss valuable opportunities to improve.",
+          "vi": "Những nhân viên trở nên phòng thủ khi bị phê bình thường bỏ lỡ những cơ hội cải thiện quý giá.",
+          "highlights": [
+            "defensive"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Friends",
+          "en": "He got defensive when I joked about his driving, even though I meant nothing by it.",
+          "vi": "Anh ấy phản ứng phòng thủ khi tôi đùa về cách anh lái xe, dù tôi chẳng có ý gì.",
+          "highlights": [
+            "defensive"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "open-minded",
+          "meaningVi": "cởi mở, sẵn sàng lắng nghe",
+          "note": "Willing to consider new ideas and criticism."
+        },
+        {
+          "word": "receptive",
+          "meaningVi": "dễ tiếp thu",
+          "note": "Ready to listen to and accept suggestions."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "defend",
+      "partOfSpeech": "VERB",
+      "meaningVi": "bảo vệ, biện hộ"
+    },
+    {
+      "word": "defence / defense",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự phòng thủ"
+    },
+    {
+      "word": "defensive",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "phòng thủ"
+    },
+    {
+      "word": "defensively",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách phòng thủ"
+    },
+    {
+      "word": "defensiveness",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thái độ phòng thủ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "get/become/feel defensive (about something)",
+      "example": "Everyone gets defensive about their own work sometimes.",
+      "exampleVi": "Ai cũng đôi khi phòng thủ về công việc của chính mình."
+    },
+    {
+      "pattern": "be defensive when + clause",
+      "example": "He is defensive when people question his decisions.",
+      "exampleVi": "Anh ấy phòng thủ khi người khác đặt câu hỏi về quyết định của mình."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "She was defensive to my comment.",
+      "correct": "She was defensive about my comment.",
+      "explanationVi": "Dùng about hoặc over sau defensive, không dùng to."
+    },
+    {
+      "incorrect": "He defended when I gave feedback.",
+      "correct": "He got defensive when I gave feedback.",
+      "explanationVi": "Defend là động từ (bảo vệ, cần tân ngữ). Để nói \"trở nên phòng thủ\" dùng get/become defensive."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "defensible",
+      "explanationVi": "Defensible = có thể bào chữa/bảo vệ được bằng lý lẽ (a defensible decision). Không nói về cảm xúc như defensive.",
+      "example": "Choosing the cheaper option was a defensible decision."
+    },
+    {
+      "word": "defence / defense",
+      "explanationVi": "Danh từ chỉ sự bảo vệ. Defensive là tính từ chỉ thái độ phòng vệ cảm xúc.",
+      "example": "His defence of the plan took twenty minutes."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Common in workplace and psychology talk. Calling someone defensive is mildly negative; \"Don't get defensive\" can itself make people more defensive, so use it carefully.",
+  "ukUsNote": "Defensive is spelled the same in both varieties; the related noun is defence in British English and defense in American English.",
+  "mnemonic": "Defensive gần \"defend\" (bảo vệ): như dựng khiên lên ngay khi nghe góp ý, dù chưa chắc bị tấn công.",
+  "usageNotes": [
+    "Trong tiếng Anh công sở, \"I don't want to sound defensive, but...\" là cách mở lời lịch sự trước khi giải thích.",
+    "Defensive programming là nghĩa kỹ thuật khác: viết code để chống lại đầu vào sai."
+  ],
+  "relatedWords": [
+    "criticism",
+    "feedback",
+    "take it personally",
+    "constructive feedback",
+    "open-minded"
+  ],
+  "tags": [
+    "feedback",
+    "emotions",
+    "soft skills"
+  ]
+}

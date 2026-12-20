@@ -1,0 +1,225 @@
+{
+  "headword": "dead code",
+  "lemma": "dead code",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Code review",
+  "subtopic": "Cleaning up unused code",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌded ˈkəʊd/",
+    "us": "/ˌded ˈkoʊd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in"
+        ],
+        "notesVi": "Danh từ không đếm được: some dead code, a lot of dead code (không nói \"a dead code\" hay \"dead codes\"). Thường đi với in (dead code in this module). Cũng có thể nói \"a piece of dead code\" hoặc \"a dead branch\" cho một nhánh cụ thể."
+      },
+      "meaningVi": "Dead code (code chết): phần code vẫn còn trong dự án nhưng không bao giờ được chạy hoặc kết quả của nó không bao giờ được dùng đến.",
+      "definitionEn": "Parts of a program that are still in the source files but are never run, or whose results are never used.",
+      "senseNoteVi": "Dead code làm người đọc mất thời gian và dễ nghĩ rằng nó còn quan trọng. Nó khác với \"code đang bị comment\": comment-out code là code bị tắt thủ công, còn dead code có thể vẫn đang biên dịch bình thường. Công cụ lint, coverage hoặc compiler thường giúp phát hiện. Nên xóa hẳn, vì Git đã lưu lịch sử nếu cần lấy lại.",
+      "synonyms": [
+        {
+          "word": "unused code",
+          "meaningVi": "code không dùng",
+          "partOfSpeech": "NOUN",
+          "note": "The most neutral and common everyday phrase. It also covers code that might be used later, while dead code is code that can never run.",
+          "example": "Please remove the unused code before we merge."
+        },
+        {
+          "word": "unreachable code",
+          "meaningVi": "code không thể chạy tới",
+          "partOfSpeech": "NOUN",
+          "note": "A narrower, more exact term: code that no path through the program can ever reach, for example after a return statement.",
+          "example": "The compiler warns about unreachable code after the return."
+        },
+        {
+          "word": "obsolete code",
+          "meaningVi": "code lỗi thời",
+          "partOfSpeech": "NOUN",
+          "note": "Code that was useful once but has been replaced. It may still run, so it is not always dead.",
+          "example": "We deleted the obsolete code that handled the old payment gateway."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "remove dead code",
+          "meaningVi": "xóa code chết",
+          "example": "Every sprint we spend an hour to remove dead code from the main service.",
+          "exampleVi": "Mỗi sprint chúng tôi dành một giờ để xóa code chết khỏi service chính.",
+          "highlights": [
+            "remove dead code"
+          ]
+        },
+        {
+          "phrase": "delete dead code",
+          "meaningVi": "xóa bỏ code chết",
+          "example": "Don't comment it out, just delete dead code and rely on Git history.",
+          "exampleVi": "Đừng comment lại, hãy cứ xóa code chết và dựa vào lịch sử Git.",
+          "highlights": [
+            "delete dead code"
+          ]
+        },
+        {
+          "phrase": "find dead code",
+          "meaningVi": "tìm ra code chết",
+          "example": "This tool helps us find dead code by checking which functions are never called.",
+          "exampleVi": "Công cụ này giúp chúng tôi tìm ra code chết bằng cách kiểm tra những hàm nào không bao giờ được gọi.",
+          "highlights": [
+            "find dead code"
+          ]
+        },
+        {
+          "phrase": "full of dead code",
+          "meaningVi": "đầy code chết",
+          "example": "The legacy module is full of dead code from old experiments.",
+          "exampleVi": "Module cũ đầy code chết từ các thí nghiệm trước đây.",
+          "highlights": [
+            "full of dead code"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This feature flag was turned on two years ago, so the else branch is dead code and can go.",
+          "vi": "Feature flag này đã được bật từ hai năm trước, nên nhánh else là code chết và có thể xóa.",
+          "highlights": [
+            "dead code"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Refactoring discussion",
+          "en": "Before we split the service, let's delete the dead code, otherwise we will migrate things nobody uses.",
+          "vi": "Trước khi tách service, hãy xóa code chết, nếu không chúng ta sẽ di chuyển cả những thứ không ai dùng.",
+          "highlights": [
+            "dead code"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Reading unfamiliar code",
+          "en": "I spent an hour debugging a function before I realised it was dead code that nothing ever called.",
+          "vi": "Tôi mất một giờ debug một hàm rồi mới nhận ra đó là code chết, không có gì gọi tới nó.",
+          "highlights": [
+            "dead code"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you cleaned up something",
+          "en": "Last year I cleaned my old laptop and it felt like removing dead code: dozens of apps I never opened, and the machine ran much faster afterwards.",
+          "vi": "Năm ngoái tôi dọn laptop cũ và cảm giác giống như xóa code chết: hàng chục ứng dụng tôi chưa bao giờ mở, và máy chạy nhanh hơn hẳn sau đó.",
+          "highlights": [
+            "dead code"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – maintaining software",
+          "en": "Organisations that never delete dead code gradually create systems that are costly to understand, which raises the risk of mistakes during future changes.",
+          "vi": "Các tổ chức không bao giờ xóa code chết dần dần tạo ra những hệ thống tốn kém để hiểu, làm tăng rủi ro sai sót khi thay đổi sau này.",
+          "highlights": [
+            "dead code"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "dead code",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "code chết"
+    },
+    {
+      "word": "dead",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chết, không còn hoạt động"
+    },
+    {
+      "word": "deadness",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "trạng thái không hoạt động (hiếm, ít dùng trong kỹ thuật)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "remove / delete + dead code",
+      "example": "I removed the dead code from the helper file.",
+      "exampleVi": "Tôi đã xóa code chết khỏi file helper."
+    },
+    {
+      "pattern": "dead code + in + file/module",
+      "example": "There is a lot of dead code in the billing module.",
+      "exampleVi": "Có rất nhiều code chết trong module billing."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "There are many dead codes in this file.",
+      "correct": "There is a lot of dead code in this file.",
+      "explanationVi": "Code (mã nguồn) không đếm được; không thêm s và dùng a lot of."
+    },
+    {
+      "incorrect": "This is a dead code.",
+      "correct": "This is dead code. / This is a piece of dead code.",
+      "explanationVi": "Không đặt a trước danh từ không đếm được; muốn đếm thì dùng a piece of."
+    },
+    {
+      "incorrect": "Dead code is code with bugs.",
+      "correct": "Dead code is code that never runs, whether or not it has bugs.",
+      "explanationVi": "Dead code liên quan đến việc không được thực thi, không phải code lỗi."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "legacy code",
+      "explanationVi": "Legacy code là code cũ nhưng vẫn đang chạy và tạo giá trị. Dead code là code không bao giờ chạy hoặc không còn tác dụng. Một hệ thống legacy có thể chứa cả hai.",
+      "example": "The legacy module still works; the dead code inside it never runs."
+    },
+    {
+      "word": "commented-out code",
+      "explanationVi": "Commented-out code là code bị tắt bằng ký hiệu comment, nên không biên dịch. Dead code vẫn nằm trong chương trình nhưng không bao giờ được thực thi.",
+      "example": "Delete commented-out code and dead code, because Git keeps the history."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard engineering term used in code review, refactoring talks and static-analysis reports. It is clear and neutral, so you can use it with any teammate.",
+  "ukUsNote": "Same in both varieties. In UK English you might also hear \"redundant code\" for the same idea.",
+  "mnemonic": "Dead = chết: như tế bào chết, nó nằm đó, không làm gì nhưng vẫn chiếm chỗ và làm cơ thể (codebase) nặng nề.",
+  "usageNotes": [
+    "Trong code review, nhắn gọn: \"Is this still used, or is it dead code?\".",
+    "Dùng tool như coverage report hoặc linter để chứng minh code là dead trước khi xóa.",
+    "Hãy xóa hẳn thay vì comment lại; lịch sử Git đã đủ để khôi phục khi cần."
+  ],
+  "relatedWords": [
+    "unreachable code",
+    "legacy code",
+    "refactor",
+    "technical debt",
+    "code smell",
+    "feature flag"
+  ],
+  "tags": [
+    "code-quality",
+    "refactoring",
+    "code-review"
+  ]
+}
