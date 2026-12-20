@@ -1,0 +1,255 @@
+{
+  "headword": "overlook",
+  "lemma": "overlook",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Academic verbs and nouns",
+  "subtopic": "Failing to notice",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌəʊ.vəˈlʊk/",
+    "us": "/ˌoʊ.vɚˈlʊk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "overlooks",
+          "pastSimple": "overlooked",
+          "pastParticiple": "overlooked",
+          "presentParticiple": "overlooking",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Ngoại động từ, đi thẳng với tân ngữ (overlook a detail). Dạng bị động thường gặp: be overlooked. Lưu ý: overlook còn nghĩa \"nhìn ra, hướng ra\" (a room overlooking the sea) — đây là nghĩa khác."
+      },
+      "meaningVi": "Bỏ sót, không chú ý tới; hoặc bỏ qua, châm chước cho lỗi lầm.",
+      "definitionEn": "To fail to notice or consider something important, or to choose not to react to a mistake.",
+      "senseNoteVi": "Hai cách dùng chính: (1) vô tình bỏ sót chi tiết, yếu tố quan trọng — thường trong lập luận \"một yếu tố bị bỏ qua\"; (2) cố ý châm chước lỗi nhỏ. Khác ignore vì overlook thường không cố ý.",
+      "synonyms": [
+        {
+          "word": "miss",
+          "meaningVi": "bỏ lỡ, bỏ sót",
+          "partOfSpeech": "VERB",
+          "note": "Informal and everyday; miss can also mean to fail to catch a train or feel sad that someone is absent.",
+          "example": "I missed the error in line twelve."
+        },
+        {
+          "word": "fail to notice",
+          "meaningVi": "không nhận ra",
+          "partOfSpeech": "PHRASE",
+          "note": "A plain, neutral way to say the same thing, but it is longer than the one-word verb.",
+          "example": "Reviewers failed to notice the security hole."
+        },
+        {
+          "word": "disregard",
+          "meaningVi": "phớt lờ",
+          "partOfSpeech": "VERB",
+          "note": "Usually deliberate: you choose not to take something into account. Overlook is usually accidental.",
+          "example": "The driver disregarded the warning signs."
+        },
+        {
+          "word": "neglect",
+          "meaningVi": "bỏ bê",
+          "partOfSpeech": "VERB",
+          "note": "Suggests failing to look after something, not just failing to notice it.",
+          "example": "The city neglected its old bridges."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "overlook an important factor",
+          "meaningVi": "bỏ sót một yếu tố quan trọng",
+          "example": "Policymakers sometimes overlook an important factor: the cost of maintenance.",
+          "exampleVi": "Các nhà hoạch định chính sách đôi khi bỏ sót một yếu tố quan trọng: chi phí bảo trì.",
+          "highlights": [
+            "overlook an important factor"
+          ]
+        },
+        {
+          "phrase": "easily overlooked",
+          "meaningVi": "dễ bị bỏ qua",
+          "example": "Small details can be easily overlooked during a rushed review.",
+          "exampleVi": "Những chi tiết nhỏ có thể dễ bị bỏ qua khi review vội.",
+          "highlights": [
+            "easily overlooked"
+          ]
+        },
+        {
+          "phrase": "overlook a mistake",
+          "meaningVi": "châm chước một lỗi",
+          "example": "The teacher decided to overlook a minor spelling mistake.",
+          "exampleVi": "Giáo viên quyết định bỏ qua một lỗi chính tả nhỏ.",
+          "highlights": [
+            "overlook a minor spelling mistake"
+          ]
+        },
+        {
+          "phrase": "overlook the fact that",
+          "meaningVi": "bỏ qua thực tế rằng",
+          "example": "We cannot overlook the fact that the budget is limited.",
+          "exampleVi": "Chúng ta không thể bỏ qua thực tế là ngân sách có hạn.",
+          "highlights": [
+            "overlook the fact that"
+          ]
+        },
+        {
+          "phrase": "often overlooked",
+          "meaningVi": "thường bị bỏ quên",
+          "example": "Mental health is often overlooked in busy workplaces.",
+          "exampleVi": "Sức khỏe tinh thần thường bị bỏ quên ở những nơi làm việc bận rộn.",
+          "highlights": [
+            "often overlooked"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I overlooked a missing null check in my first review, so the bug reached the staging environment.",
+          "vi": "Tôi đã bỏ sót thiếu kiểm tra null ở lần review đầu, nên lỗi đã lọt lên staging.",
+          "highlights": [
+            "overlooked"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement clarification",
+          "en": "It is easy to overlook edge cases when the requirements are only a few lines long.",
+          "vi": "Rất dễ bỏ sót các trường hợp biên khi yêu cầu chỉ có vài dòng.",
+          "highlights": [
+            "overlook"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a mistake you made",
+          "en": "I once overlooked an important deadline because I had not checked my calendar for two days.",
+          "vi": "Có lần tôi bỏ sót một hạn chót quan trọng vì hai ngày liền không xem lịch.",
+          "highlights": [
+            "overlooked"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Economy and society",
+          "en": "Governments often overlook the hidden costs of rapid economic growth, such as pollution and long working hours.",
+          "vi": "Chính phủ thường bỏ qua những chi phí ẩn của tăng trưởng kinh tế nhanh, như ô nhiễm và giờ làm việc dài.",
+          "highlights": [
+            "overlook"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shopping",
+          "en": "I overlooked the small print and did not realise the discount only applied online.",
+          "vi": "Tôi bỏ sót dòng chữ nhỏ và không nhận ra giảm giá chỉ áp dụng trực tuyến.",
+          "highlights": [
+            "overlooked"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "notice",
+          "meaningVi": "nhận thấy",
+          "note": "To see or become aware of something."
+        },
+        {
+          "word": "scrutinise",
+          "meaningVi": "xem xét kỹ",
+          "note": "To examine closely."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "overlook",
+      "partOfSpeech": "VERB",
+      "meaningVi": "bỏ sót"
+    },
+    {
+      "word": "overlooked",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị bỏ qua"
+    },
+    {
+      "word": "look",
+      "partOfSpeech": "VERB",
+      "meaningVi": "nhìn"
+    },
+    {
+      "word": "oversight",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự sơ suất"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "overlook + noun / the fact that + clause",
+      "example": "They overlooked the fact that the tool was outdated.",
+      "exampleVi": "Họ bỏ qua việc công cụ đã lỗi thời."
+    },
+    {
+      "pattern": "be easily/often overlooked",
+      "example": "Small details are often overlooked.",
+      "exampleVi": "Những chi tiết nhỏ thường bị bỏ qua."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We overlooked about the cost.",
+      "correct": "We overlooked the cost.",
+      "explanationVi": "Overlook là ngoại động từ, không có giới từ about."
+    },
+    {
+      "incorrect": "He overlooked me on purpose.",
+      "correct": "He ignored me on purpose.",
+      "explanationVi": "Khi cố tình không đếm xỉa, dùng ignore; overlook thiên về vô ý."
+    },
+    {
+      "incorrect": "The hotel overlooks to the sea.",
+      "correct": "The hotel overlooks the sea.",
+      "explanationVi": "Nghĩa \"nhìn ra\" cũng không dùng giới từ: overlook + tân ngữ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "oversee",
+      "explanationVi": "Oversee nghĩa là giám sát, quản lý; overlook là bỏ sót hoặc nhìn ra. Hai từ dễ nhầm vì có tiền tố over-.",
+      "example": "She oversees the entire project."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to formal; common in news, essays and workplace reports. Informal alternatives: miss, let slip.",
+  "ukUsNote": "Same in British and American English; note that in a real-estate context, \"overlook\" means having a view.",
+  "mnemonic": "\"Over\" (qua đầu) + \"look\" (nhìn) → nhìn lướt qua đầu mà không thấy điều quan trọng.",
+  "usageNotes": [
+    "Dùng bị động \"is often overlooked\" để làm nổi bật một yếu tố bị lãng quên trong essay.",
+    "Nghĩa \"nhìn ra\" (overlook the sea) thường gặp trong bài đọc mô tả nơi ở, khách sạn."
+  ],
+  "relatedWords": [
+    "miss",
+    "neglect",
+    "disregard",
+    "oversight",
+    "ignore"
+  ],
+  "tags": [
+    "academic",
+    "verb",
+    "mistake"
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "headword": "hinder",
+  "lemma": "hinder",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Cause and effect",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈhɪn.də/",
+    "us": "/ˈhɪn.dɚ/"
+  },
+  "senses": [
+    {
+      "synonymException": null,
+      "collocationException": null,
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "hinders",
+          "pastSimple": "hindered",
+          "pastParticiple": "hindered",
+          "presentParticiple": "hindering",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Ngoại động từ: hinder + danh từ (hinder progress), hoặc hinder + người + from + V-ing. Không dùng hinder + to V."
+      },
+      "meaningVi": "Cản trở, làm chậm hoặc gây khó khăn cho ai hay điều gì.",
+      "definitionEn": "To make it more difficult for someone to do something or for something to happen or develop.",
+      "senseNoteVi": "Dùng cho yếu tố làm quá trình chậm lại hoặc khó khăn hơn nhưng chưa chắc ngăn hẳn. Chủ ngữ thường là lack of …, regulations, fear, poor communication. Trang trọng hơn \"get in the way\".",
+      "synonyms": [
+        {
+          "word": "hamper",
+          "meaningVi": "cản trở, gây vướng víu",
+          "partOfSpeech": "VERB",
+          "note": "Very close in meaning; often suggests that something restricts movement or efforts.",
+          "example": "Heavy snow hampered the rescue work."
+        },
+        {
+          "word": "impede",
+          "meaningVi": "gây trở ngại cho",
+          "partOfSpeech": "VERB",
+          "note": "More formal; it suggests that progress is slowed by a barrier.",
+          "example": "Poor roads impede economic development in rural areas."
+        },
+        {
+          "word": "obstruct",
+          "meaningVi": "chặn, cản trở",
+          "partOfSpeech": "VERB",
+          "note": "Stronger; often means blocking a path or action completely or deliberately.",
+          "example": "Parked cars obstructed the entrance to the hospital."
+        },
+        {
+          "word": "hold back",
+          "meaningVi": "kìm hãm",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal: it stops someone or something from making progress or showing their potential.",
+          "example": "A lack of confidence can hold back talented students."
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "hinder progress",
+          "meaningVi": "cản trở sự tiến bộ",
+          "example": "Outdated rules hinder progress in the public sector.",
+          "exampleVi": "Những quy định lỗi thời cản trở sự tiến bộ ở khu vực công.",
+          "highlights": [
+            "hinder progress"
+          ]
+        },
+        {
+          "phrase": "hinder development",
+          "meaningVi": "cản trở sự phát triển",
+          "example": "Poor infrastructure hinders economic development in remote areas.",
+          "exampleVi": "Cơ sở hạ tầng kém cản trở sự phát triển kinh tế ở các vùng xa.",
+          "highlights": [
+            "hinders economic development"
+          ]
+        },
+        {
+          "phrase": "hinder the growth of",
+          "meaningVi": "cản trở sự tăng trưởng của",
+          "example": "High taxes can hinder the growth of small businesses.",
+          "exampleVi": "Thuế cao có thể cản trở sự tăng trưởng của các doanh nghiệp nhỏ.",
+          "highlights": [
+            "hinder the growth of"
+          ]
+        },
+        {
+          "phrase": "hinder efforts",
+          "meaningVi": "cản trở nỗ lực",
+          "example": "Political disagreements have hindered efforts to reduce traffic congestion.",
+          "exampleVi": "Những bất đồng chính trị đã cản trở các nỗ lực giảm ùn tắc giao thông.",
+          "highlights": [
+            "hindered efforts"
+          ]
+        },
+        {
+          "phrase": "hinder someone from doing",
+          "meaningVi": "ngăn cản ai làm gì",
+          "example": "A lack of equipment hindered the students from completing the experiment.",
+          "exampleVi": "Việc thiếu thiết bị đã cản trở học sinh hoàn thành thí nghiệm.",
+          "highlights": [
+            "hindered the students from completing"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "Unclear requirements hindered our progress during the first two sprints.",
+          "vi": "Yêu cầu không rõ ràng đã cản trở tiến độ của chúng tôi trong hai sprint đầu.",
+          "highlights": [
+            "hindered"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Technical discussion",
+          "en": "A slow build pipeline hinders the whole team because everyone has to wait before merging.",
+          "vi": "Pipeline build chậm gây cản trở cả team vì ai cũng phải chờ trước khi merge.",
+          "highlights": [
+            "hinders"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "I don't want the legacy code to hinder us from shipping the new features on time.",
+          "vi": "Tôi không muốn code cũ cản trở chúng ta giao các tính năng mới đúng hạn.",
+          "highlights": [
+            "hinder"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Education",
+          "en": "I think a fear of making mistakes can hinder students from speaking English in class.",
+          "vi": "Tôi nghĩ nỗi sợ mắc lỗi có thể cản trở học sinh nói tiếng Anh trên lớp.",
+          "highlights": [
+            "hinder"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Economic development",
+          "en": "Corruption can seriously hinder economic growth by discouraging foreign investment.",
+          "vi": "Tham nhũng có thể cản trở nghiêm trọng tăng trưởng kinh tế bằng cách làm nản lòng đầu tư nước ngoài.",
+          "highlights": [
+            "hinder"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education",
+          "en": "Overcrowded classrooms hinder effective learning because teachers cannot give each child enough attention.",
+          "vi": "Lớp học quá đông cản trở việc học hiệu quả vì giáo viên không thể dành đủ sự chú ý cho mỗi em.",
+          "highlights": [
+            "hinder"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Gaming",
+          "en": "A laggy internet connection hindered my team during the final round of the tournament.",
+          "vi": "Kết nối mạng chậm đã gây cản trở đội của tôi ở vòng chung kết giải đấu.",
+          "highlights": [
+            "hindered"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "facilitate",
+          "meaningVi": "tạo điều kiện thuận lợi",
+          "note": "To make a process easier or more likely to happen."
+        },
+        {
+          "word": "help",
+          "meaningVi": "giúp đỡ",
+          "note": "To make it easier for someone to do something."
+        },
+        {
+          "word": "promote",
+          "meaningVi": "thúc đẩy",
+          "note": "To encourage something to happen or develop."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "hinder",
+      "partOfSpeech": "VERB",
+      "meaningVi": "cản trở"
+    },
+    {
+      "word": "hindrance",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự cản trở, vật cản"
+    },
+    {
+      "word": "hindsight",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "nhận thức sau khi sự việc đã xảy ra (từ khác nghĩa)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "A + hinder(s) + noun (progress/development/growth)",
+      "example": "Limited funding hinders scientific research.",
+      "exampleVi": "Nguồn vốn hạn chế cản trở nghiên cứu khoa học."
+    },
+    {
+      "pattern": "A + hinder(s) + someone + from + V-ing",
+      "example": "Shyness may hinder children from joining group activities.",
+      "exampleVi": "Tính nhút nhát có thể cản trở trẻ tham gia các hoạt động nhóm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Noise hinders me to concentrate.",
+      "correct": "Noise hinders me from concentrating.",
+      "explanationVi": "Hinder đi với \"from + V-ing\", không dùng \"to + V\"."
+    },
+    {
+      "incorrect": "Cost hinders about the project.",
+      "correct": "Cost hinders the project.",
+      "explanationVi": "Hinder là ngoại động từ, nối trực tiếp với tân ngữ, không có giới từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "hinder vs. hider",
+      "explanationVi": "Hinder /ˈhɪndə/ = cản trở; hider /ˈhaɪdə/ = người ẩn nấp. Chỉ khác nguyên âm nhưng nghĩa hoàn toàn khác.",
+      "example": "The hider stayed silent behind the curtain."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Trang trọng, rất phổ biến trong văn viết học thuật, báo chí và báo cáo. Khi nói thường dùng \"get in the way of\" hoặc \"slow down\".",
+  "ukUsNote": "Dùng giống nhau ở Anh và Mỹ; cách phát âm âm cuối khác nhau (/ə/ và /ɚ/).",
+  "mnemonic": "Hinder ≈ \"hind\" (phía sau): kéo ai đó về phía sau, làm họ không tiến lên được.",
+  "usageNotes": [
+    "Hay đi với progress, development, growth, efforts, communication, recovery.",
+    "Hinder làm chậm hoặc gây khó, còn prevent thì ngăn hẳn; chọn từ phù hợp mức độ."
+  ],
+  "relatedWords": [
+    "hamper",
+    "impede",
+    "obstacle",
+    "hindrance"
+  ],
+  "tags": [
+    "academic",
+    "cause-effect"
+  ]
+}

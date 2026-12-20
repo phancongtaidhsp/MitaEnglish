@@ -1,0 +1,239 @@
+{
+  "headword": "correlation",
+  "lemma": "correlation",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Cause and effect",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌkɒr.əˈleɪ.ʃən/",
+    "us": "/ˌkɔːr.əˈleɪ.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "BOTH",
+        "verbForms": null,
+        "prepositions": [
+          "between",
+          "with"
+        ],
+        "notesVi": "Thường đi với giới từ: correlation between A and B hoặc correlation of A with B. Dùng như danh từ đếm được (a strong correlation) hoặc không đếm được (there is little correlation).",
+        "plural": "correlations"
+      },
+      "meaningVi": "Mối tương quan: sự liên hệ qua lại giữa hai thứ khi cái này thay đổi thì cái kia cũng thay đổi theo.",
+      "definitionEn": "A connection between two things in which a change in one is linked to a change in the other.",
+      "senseNoteVi": "Chỉ mối liên hệ thống kê hay quan sát được, không khẳng định cái này gây ra cái kia. Rất hay dùng trong bài viết có số liệu hoặc nghiên cứu.",
+      "synonyms": [
+        {
+          "word": "link",
+          "meaningVi": "mối liên hệ",
+          "partOfSpeech": "NOUN",
+          "note": "A more general and informal word for any connection; it does not suggest that two things change together.",
+          "example": "Researchers found a link between regular sleep and better test scores."
+        },
+        {
+          "word": "association",
+          "meaningVi": "sự liên kết",
+          "partOfSpeech": "NOUN",
+          "note": "A formal word for a relationship found in data, usually weaker and less numerical than correlation.",
+          "example": "The study reports a clear association between income and life expectancy."
+        },
+        {
+          "word": "relationship",
+          "meaningVi": "mối quan hệ",
+          "partOfSpeech": "NOUN",
+          "note": "A broad word for how two things affect or relate to each other; correlation points to a pattern in numbers.",
+          "example": "The relationship between server load and response time is not linear."
+        },
+        {
+          "word": "connection",
+          "meaningVi": "mối liên hệ",
+          "partOfSpeech": "NOUN",
+          "note": "A general word that can also mean cause or personal tie; it is not about two measures moving together.",
+          "example": "Is there a connection between the update and the slowdown?"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a strong correlation",
+          "meaningVi": "tương quan mạnh",
+          "example": "The chart shows a strong correlation between advertising spending and sales.",
+          "exampleVi": "Biểu đồ cho thấy tương quan mạnh giữa chi tiêu quảng cáo và doanh số.",
+          "highlights": [
+            "a strong correlation"
+          ]
+        },
+        {
+          "phrase": "a positive correlation",
+          "meaningVi": "tương quan thuận",
+          "example": "There is a positive correlation between years of education and average income.",
+          "exampleVi": "Có tương quan thuận giữa số năm đi học và thu nhập trung bình.",
+          "highlights": [
+            "a positive correlation"
+          ]
+        },
+        {
+          "phrase": "a negative correlation",
+          "meaningVi": "tương quan nghịch",
+          "example": "Researchers found a negative correlation between screen time and sleep quality.",
+          "exampleVi": "Các nhà nghiên cứu thấy có tương quan nghịch giữa thời gian dùng màn hình và chất lượng giấc ngủ.",
+          "highlights": [
+            "a negative correlation"
+          ]
+        },
+        {
+          "phrase": "correlation between",
+          "meaningVi": "tương quan giữa",
+          "example": "We looked for a correlation between memory usage and crash reports.",
+          "exampleVi": "Chúng tôi tìm tương quan giữa mức dùng bộ nhớ và các báo cáo crash.",
+          "highlights": [
+            "correlation between"
+          ]
+        },
+        {
+          "phrase": "show a correlation",
+          "meaningVi": "cho thấy sự tương quan",
+          "example": "The data show a correlation between rainfall and traffic accidents.",
+          "exampleVi": "Dữ liệu cho thấy có sự tương quan giữa lượng mưa và tai nạn giao thông.",
+          "highlights": [
+            "show a correlation"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Analysing metrics",
+          "en": "There's a clear correlation between the number of open pull requests and our release delays.",
+          "vi": "Có tương quan rõ rệt giữa số pull request đang mở và việc phát hành bị chậm.",
+          "highlights": [
+            "correlation"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "We found a correlation between the CPU spikes and the nightly export job, but we haven't proven it's the cause yet.",
+          "vi": "Chúng tôi thấy có tương quan giữa các đợt tăng vọt CPU và job export ban đêm, nhưng chưa chứng minh được đó là nguyên nhân.",
+          "highlights": [
+            "correlation"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Data analysis",
+          "en": "Could you check whether there is any correlation between user age and feature usage?",
+          "vi": "Bạn kiểm tra giúp xem có tương quan nào giữa độ tuổi người dùng và việc dùng tính năng không?",
+          "highlights": [
+            "correlation"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Health and exercise",
+          "en": "I'd say there's a strong correlation between exercise and mental health, because people who play sports usually look more cheerful.",
+          "vi": "Tôi cho rằng có tương quan mạnh giữa tập thể dục và sức khỏe tinh thần, vì người chơi thể thao thường trông vui vẻ hơn.",
+          "highlights": [
+            "correlation"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Task 2 – Education and income",
+          "en": "Studies indicate a positive correlation between access to higher education and lifetime earnings, although other factors may also play a role.",
+          "vi": "Các nghiên cứu cho thấy tương quan thuận giữa việc tiếp cận giáo dục đại học và thu nhập trọn đời, dù các yếu tố khác cũng có thể góp phần.",
+          "highlights": [
+            "correlation"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Everyday observation",
+          "en": "I noticed a correlation between my mood and how much coffee I drink.",
+          "vi": "Tôi nhận thấy có sự tương quan giữa tâm trạng của mình và lượng cà phê tôi uống.",
+          "highlights": [
+            "correlation"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "independence",
+          "meaningVi": "sự độc lập (không liên quan)",
+          "note": "The state in which two things do not affect each other."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "correlation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tương quan"
+    },
+    {
+      "word": "correlate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tương quan, liên quan"
+    },
+    {
+      "word": "correlated",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có tương quan"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a correlation between A and B",
+      "example": "There is a correlation between diet and heart disease.",
+      "exampleVi": "Có tương quan giữa chế độ ăn và bệnh tim."
+    },
+    {
+      "pattern": "A correlates with B",
+      "example": "Higher temperatures correlate with increased ice-cream sales.",
+      "exampleVi": "Nhiệt độ cao tương quan với doanh số kem tăng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Correlation means that A causes B.",
+      "correct": "Correlation does not mean that A causes B.",
+      "explanationVi": "Tương quan chỉ là hai thứ thay đổi cùng nhau, chưa chứng tỏ quan hệ nhân quả (causation)."
+    },
+    {
+      "incorrect": "a correlation of study and success",
+      "correct": "a correlation between study and success",
+      "explanationVi": "Thường dùng \"between ... and ...\" khi nói tương quan giữa hai yếu tố."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "causation",
+      "explanationVi": "Causation là quan hệ nhân quả (A gây ra B); correlation chỉ là A và B thay đổi cùng nhau.",
+      "example": "The study showed correlation, not causation."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuộc ngôn ngữ học thuật và khoa học; trong văn nói hằng ngày người ta hay nói \"link\" hoặc \"connection\".",
+  "ukUsNote": "Cách đọc khác nhau: UK /ˌkɒr/, US /ˌkɔːr/. Chính tả giống nhau.",
+  "mnemonic": "Correlation = \"co\" (cùng) + \"relation\" (quan hệ): hai thứ có quan hệ và đi cùng nhau.",
+  "usageNotes": [
+    "Trong IELTS Writing, nên tránh viết \"A causes B\" khi dữ liệu chỉ cho thấy tương quan.",
+    "Positive = cùng tăng/giảm; negative = một tăng thì cái kia giảm."
+  ],
+  "relatedWords": [
+    "causation",
+    "coefficient",
+    "trend",
+    "link"
+  ],
+  "tags": [
+    "statistics",
+    "cause-effect"
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "headword": "causation",
+  "type": "WORD",
+  "cefr": "C2",
+  "topic": "Cause and effect",
+  "subtopic": "Explaining relationships",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/kɔːˈzeɪ.ʃən/",
+    "us": "/kɔːˈzeɪ.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "between",
+          "of"
+        ],
+        "notesVi": "Danh từ không đếm được, trang trọng. Thường dùng trong cụm causation between A and B, causation vs. correlation. Không dùng số nhiều trong văn phong thông thường."
+      },
+      "meaningVi": "Quan hệ nhân quả: việc một thứ trực tiếp gây ra thứ khác.",
+      "definitionEn": "The relationship in which one event or thing makes another event or thing happen.",
+      "senseNoteVi": "Là thuật ngữ học thuật, hay dùng trong khoa học, thống kê, luật và bài luận phân tích. Phân biệt với correlation (tương quan): hai thứ cùng xảy ra chưa chắc cái này gây ra cái kia.",
+      "synonyms": [
+        {
+          "word": "cause and effect",
+          "meaningVi": "nhân và quả",
+          "partOfSpeech": "PHRASE",
+          "note": "Everyday way of describing the link; it is two words and sounds less technical than the noun.",
+          "example": "The teacher asked us to explain the cause and effect behind the experiment."
+        },
+        {
+          "word": "causality",
+          "meaningVi": "tính nhân quả",
+          "partOfSpeech": "NOUN",
+          "note": "Almost identical and often used in philosophy and physics; causation is more common in law, medicine and social science.",
+          "example": "Philosophers have argued about the nature of causality for centuries."
+        },
+        {
+          "word": "causal link",
+          "meaningVi": "mối liên hệ nhân quả",
+          "partOfSpeech": "PHRASE",
+          "note": "A countable phrase for a specific connection; causation is the general idea.",
+          "example": "Researchers found a causal link between sleep loss and poor memory."
+        },
+        {
+          "word": "origin",
+          "meaningVi": "nguồn gốc",
+          "partOfSpeech": "NOUN",
+          "note": "Points to where something began, not to the process of one thing producing another.",
+          "example": "The origin of the fire was a faulty cable in the kitchen."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "causation and correlation",
+          "meaningVi": "quan hệ nhân quả và tương quan",
+          "example": "Students often confuse causation and correlation when they read statistics.",
+          "exampleVi": "Sinh viên thường nhầm lẫn quan hệ nhân quả và tương quan khi đọc số liệu thống kê.",
+          "highlights": [
+            "causation and correlation"
+          ]
+        },
+        {
+          "phrase": "prove causation",
+          "meaningVi": "chứng minh quan hệ nhân quả",
+          "example": "It is difficult to prove causation without a controlled experiment.",
+          "exampleVi": "Rất khó chứng minh quan hệ nhân quả nếu không có thí nghiệm có đối chứng.",
+          "highlights": [
+            "prove causation"
+          ]
+        },
+        {
+          "phrase": "establish causation",
+          "meaningVi": "xác lập quan hệ nhân quả",
+          "example": "The study failed to establish causation between screen time and anxiety.",
+          "exampleVi": "Nghiên cứu không xác lập được quan hệ nhân quả giữa thời gian dùng màn hình và chứng lo âu.",
+          "highlights": [
+            "establish causation"
+          ]
+        },
+        {
+          "phrase": "evidence of causation",
+          "meaningVi": "bằng chứng về quan hệ nhân quả",
+          "example": "There is no clear evidence of causation in these figures.",
+          "exampleVi": "Không có bằng chứng rõ ràng về quan hệ nhân quả trong những con số này.",
+          "highlights": [
+            "evidence of causation"
+          ]
+        },
+        {
+          "phrase": "a chain of causation",
+          "meaningVi": "chuỗi nhân quả",
+          "example": "The court examined the chain of causation that led to the accident.",
+          "exampleVi": "Tòa án xem xét chuỗi nhân quả dẫn tới vụ tai nạn.",
+          "highlights": [
+            "chain of causation"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "The logs show a strong correlation, but we have not proved causation between the deploy and the slowdown.",
+          "vi": "Log cho thấy tương quan mạnh, nhưng chúng ta chưa chứng minh được quan hệ nhân quả giữa lần deploy và việc chậm đi.",
+          "highlights": [
+            "causation"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Data analysis meeting",
+          "en": "Be careful with that chart: it suggests a link, not causation.",
+          "vi": "Hãy cẩn thận với biểu đồ đó: nó gợi ý một mối liên hệ chứ không chứng minh quan hệ nhân quả.",
+          "highlights": [
+            "causation"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "A/B test discussion",
+          "en": "Only a randomised test can give us real evidence of causation.",
+          "vi": "Chỉ một thử nghiệm ngẫu nhiên mới cho chúng ta bằng chứng thật sự về quan hệ nhân quả.",
+          "highlights": [
+            "causation"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Health and technology",
+          "en": "Some people say phones harm sleep, but I think it is hard to show causation, because stressed people may use their phones more.",
+          "vi": "Có người nói điện thoại hại giấc ngủ, nhưng tôi nghĩ khó chứng minh quan hệ nhân quả, vì người căng thẳng có thể dùng điện thoại nhiều hơn.",
+          "highlights": [
+            "causation"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Crime and society",
+          "en": "Although poverty and crime often occur together, this does not necessarily indicate causation.",
+          "vi": "Dù nghèo đói và tội phạm thường xảy ra cùng nhau, điều này không nhất thiết cho thấy quan hệ nhân quả.",
+          "highlights": [
+            "causation"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Chatting with friends",
+          "en": "My cousin thinks eating late causes bad dreams, but I told him that is correlation, not causation.",
+          "vi": "Anh họ tôi nghĩ ăn khuya gây ác mộng, nhưng tôi bảo đó là tương quan chứ không phải quan hệ nhân quả.",
+          "highlights": [
+            "causation"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "coincidence",
+          "meaningVi": "sự trùng hợp",
+          "note": "Two events happening together by chance, with no cause between them."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "cause",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "nguyên nhân"
+    },
+    {
+      "word": "cause",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gây ra"
+    },
+    {
+      "word": "causal",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "mang tính nhân quả"
+    },
+    {
+      "word": "causative",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "gây ra, mang tính nguyên nhân"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "causation between A and B",
+      "example": "The report found no causation between the new law and the fall in crime.",
+      "exampleVi": "Báo cáo không thấy quan hệ nhân quả giữa luật mới và việc tội phạm giảm."
+    },
+    {
+      "pattern": "correlation does not imply causation",
+      "example": "Remember that correlation does not imply causation.",
+      "exampleVi": "Hãy nhớ rằng tương quan không đồng nghĩa với quan hệ nhân quả."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "There are many causations of obesity.",
+      "correct": "There are many causes of obesity.",
+      "explanationVi": "Causation là danh từ không đếm được chỉ mối quan hệ nhân quả, không dùng để nói nguyên nhân cụ thể. Dùng cause/causes."
+    },
+    {
+      "incorrect": "The causation of the fire was a cable.",
+      "correct": "The cause of the fire was a cable.",
+      "explanationVi": "Khi nói nguyên nhân của một sự việc cụ thể, dùng cause, không dùng causation."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "correlation",
+      "explanationVi": "Correlation là hai thứ cùng thay đổi với nhau; causation là một thứ trực tiếp gây ra thứ kia. Có tương quan chưa chắc có nhân quả.",
+      "example": "Ice-cream sales and sunburn are correlated, but one does not cause the other."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ học thuật, dùng trong nghiên cứu, thống kê, luật và phân tích; trong văn nói thông thường người ta nói cause hoặc \"what caused it\".",
+  "ukUsNote": "Cách viết và phát âm giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Causation = cause + -ation: hậu tố -ation biến động từ cause thành danh từ chỉ quá trình, nên nhớ là \"quá trình nhân quả\".",
+  "usageNotes": [
+    "Cụm cố định hay gặp: correlation does not imply causation.",
+    "Dùng causation cho khái niệm chung, còn cause cho nguyên nhân cụ thể."
+  ],
+  "relatedWords": [
+    "correlation",
+    "cause",
+    "effect",
+    "consequence",
+    "causal link"
+  ],
+  "tags": [
+    "ielts",
+    "writing",
+    "statistics",
+    "science"
+  ],
+  "lemma": "causation",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING"
+}
