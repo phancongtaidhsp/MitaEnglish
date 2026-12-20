@@ -1,0 +1,338 @@
+{
+  "headword": "sort out",
+  "lemma": "sort out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌsɔːt ˈaʊt/", "us": "/ˌsɔːrt ˈaʊt/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "sorts out",
+          "pastSimple": "sorted out",
+          "pastParticiple": "sorted out",
+          "presentParticiple": "sorting out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Cụm động từ tách được: sort out a problem / sort a problem out. Đại từ đứng giữa: sort it out. Tân ngữ thường là problem, issue, mess, misunderstanding, details, arrangements. Có thể không có tân ngữ trong câu bị động hoặc câu mệnh lệnh: Things will get sorted out."
+      },
+      "meaningVi": "Giải quyết, xử lý xong (một vấn đề, sự rắc rối, hiểu lầm); thu xếp ổn thỏa.",
+      "definitionEn": "To deal with a problem or confusing situation successfully so that it is no longer a problem.",
+      "senseNoteVi": "Nghĩa phổ biến nhất, rất hay dùng trong văn nói và công việc hàng ngày. Mang cảm giác \"xử lý cho xong, cho ổn\", từ lỗi, hiểu lầm đến chuyện giấy tờ. Trong tiếng Anh Anh, \"Can you sort it out?\" = bạn lo được không. Khác với figure out (tìm ra cách) và work out: sort out nhấn mạnh việc đã xử lý và xong.",
+      "synonyms": [
+        {
+          "word": "resolve",
+          "meaningVi": "giải quyết (dứt điểm)",
+          "partOfSpeech": "VERB",
+          "note": "More formal. Common for disputes, conflicts, issues and tickets (resolve a dispute); in conversation sort out sounds more natural.",
+          "example": "The two departments resolved their disagreement in a single meeting."
+        },
+        {
+          "word": "fix",
+          "meaningVi": "sửa, khắc phục",
+          "partOfSpeech": "VERB",
+          "note": "Used when something is broken or faulty (fix a bug). Sort out is wider and also used for confusion, plans and arrangements that are not exactly broken.",
+          "example": "Can you fix the typo on the landing page before lunch?"
+        },
+        {
+          "word": "settle",
+          "meaningVi": "dàn xếp, giải quyết xong",
+          "partOfSpeech": "VERB",
+          "note": "Suggests reaching a final agreement, especially about money, disputes or arguments (settle a bill). Not used for technical faults.",
+          "example": "The landlord and the tenant settled the dispute without going to court."
+        },
+        {
+          "word": "deal with",
+          "meaningVi": "xử lý, đối phó",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Means taking action about something, but does not say the problem is finished, while sort out suggests success.",
+          "example": "I'll deal with the customer complaints this afternoon."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "sort out a problem",
+          "meaningVi": "giải quyết một vấn đề",
+          "example": "The airline promised to sort out the problem with my booking within a day.",
+          "exampleVi": "Hãng hàng không hứa sẽ giải quyết vấn đề với đặt chỗ của tôi trong vòng một ngày.",
+          "highlights": ["sort out the problem"]
+        },
+        {
+          "phrase": "sort out a misunderstanding",
+          "meaningVi": "gỡ rối một sự hiểu lầm",
+          "example": "A quick phone call was enough to sort out the misunderstanding.",
+          "exampleVi": "Một cuộc gọi nhanh là đủ để gỡ rối sự hiểu lầm.",
+          "highlights": ["sort out the misunderstanding"]
+        },
+        {
+          "phrase": "sort out the details",
+          "meaningVi": "chốt các chi tiết",
+          "example": "We agreed on the price, and the lawyers will sort out the details.",
+          "exampleVi": "Chúng tôi đã thống nhất giá, còn các luật sư sẽ chốt chi tiết.",
+          "highlights": ["sort out the details"]
+        },
+        {
+          "phrase": "sort things out",
+          "meaningVi": "giải quyết mọi việc cho ổn",
+          "example": "After the argument, the brothers sat down and sorted things out.",
+          "exampleVi": "Sau cuộc cãi vã, hai anh em ngồi xuống và giải quyết mọi chuyện.",
+          "highlights": ["sorted things out"]
+        },
+        {
+          "phrase": "get something sorted (out)",
+          "meaningVi": "xử lý xong việc gì",
+          "example": "I need to get my visa sorted out before I book any flights.",
+          "exampleVi": "Mình cần lo xong visa trước khi đặt bất cứ chuyến bay nào.",
+          "highlights": ["get my visa sorted out"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Production incident",
+          "en": "Give me ten minutes and I'll sort out the permissions issue that is blocking the deployment.",
+          "vi": "Cho mình mười phút, mình sẽ xử lý xong vấn đề phân quyền đang chặn việc deploy.",
+          "highlights": ["sort out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "We've had a few communication problems between the two teams, but I think we've sorted them out now.",
+          "vi": "Hai nhóm từng có vài vấn đề về giao tiếp, nhưng mình nghĩ giờ đã giải quyết xong rồi.",
+          "highlights": ["sorted", "out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to finance",
+          "en": "Could you sort out the invoice for the cloud credits? The vendor says it still shows as unpaid.",
+          "vi": "Bạn có thể xử lý giúp hóa đơn cho phần cloud credits không? Nhà cung cấp nói nó vẫn hiện là chưa thanh toán.",
+          "highlights": ["sort out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem you solved",
+          "en": "My flight was cancelled, so I spent two hours at the airport desk until they finally sorted out a new ticket for me.",
+          "vi": "Chuyến bay của tôi bị hủy, nên tôi ở quầy sân bay hai tiếng cho đến khi họ cuối cùng xử lý xong một vé mới cho tôi.",
+          "highlights": ["sorted out"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society – Conflict resolution",
+          "en": "Families should be encouraged to sort out their disputes through open conversation rather than by taking legal action.",
+          "vi": "Các gia đình nên được khuyến khích giải quyết tranh chấp bằng đối thoại cởi mở thay vì kiện tụng.",
+          "highlights": ["sort out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Neighbours",
+          "en": "We had a problem with the water bill, but the building manager sorted it out quickly.",
+          "vi": "Chúng tôi gặp vấn đề với hóa đơn nước, nhưng ban quản lý tòa nhà đã giải quyết nhanh chóng.",
+          "highlights": ["sorted", "out"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "make worse",
+          "meaningVi": "làm tệ hơn",
+          "note": "To make a problem more serious instead of solving it."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "sorts out",
+          "pastSimple": "sorted out",
+          "pastParticiple": "sorted out",
+          "presentParticiple": "sorting out",
+          "irregular": false
+        },
+        "prepositions": ["into"],
+        "notesVi": "Tách được: sort out the papers / sort the papers out. Đại từ đứng giữa: sort them out. Hay đi với into để chỉ nhóm: sort the files out into folders. Tân ngữ thường là cupboard, files, papers, clothes, emails, photos."
+      },
+      "meaningVi": "Sắp xếp, phân loại cho gọn gàng; dọn dẹp, chọn lọc đồ đạc, tài liệu.",
+      "definitionEn": "To put things in order by separating them into groups or by choosing which ones to keep.",
+      "senseNoteVi": "Nghĩa vật lý, cụ thể: phân loại thành nhóm, chia ra, chọn cái giữ cái bỏ. Dùng cho giấy tờ, quần áo, ảnh, email, tệp. Khác với nghĩa 1: không giải quyết vấn đề mà là làm cho ngăn nắp.",
+      "synonyms": [
+        {
+          "word": "organise",
+          "meaningVi": "sắp xếp, tổ chức",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and general: put things in a clear order or system. Sort out also suggests choosing what to keep, throw away or deal with.",
+          "example": "She organised the photos by year and place."
+        },
+        {
+          "word": "classify",
+          "meaningVi": "phân loại",
+          "partOfSpeech": "VERB",
+          "note": "More formal and exact: to put things into categories using fixed rules, as in science or data work. Sort out is much more casual.",
+          "example": "The librarians classify books by subject."
+        },
+        {
+          "word": "tidy up",
+          "meaningVi": "dọn dẹp cho gọn",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Focuses on making a place neat. Sort out also needs you to look through the things and decide about them.",
+          "example": "We tidied up the meeting room before the guests came."
+        },
+        {
+          "word": "sift through",
+          "meaningVi": "lục lọi, duyệt qua",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Means to look carefully through a large amount of things to find something or decide what is useful. It does not suggest creating groups.",
+          "example": "I sifted through hundreds of emails to find the contract."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "sort out papers / documents",
+          "meaningVi": "sắp xếp giấy tờ, tài liệu",
+          "example": "She spent Sunday afternoon sorting out the old papers in the study.",
+          "exampleVi": "Cô ấy dành chiều Chủ nhật để sắp xếp đống giấy tờ cũ trong phòng làm việc.",
+          "highlights": ["sorting out the old papers"]
+        },
+        {
+          "phrase": "sort out your wardrobe",
+          "meaningVi": "dọn tủ quần áo",
+          "example": "I'm going to sort out my wardrobe and give away what I no longer wear.",
+          "exampleVi": "Mình sẽ dọn tủ quần áo và cho đi những thứ không còn mặc nữa.",
+          "highlights": ["sort out my wardrobe"]
+        },
+        {
+          "phrase": "sort out into",
+          "meaningVi": "phân loại thành các nhóm",
+          "example": "The volunteers sorted the donations out into food, clothes and toys.",
+          "exampleVi": "Các tình nguyện viên phân loại đồ quyên góp thành thực phẩm, quần áo và đồ chơi.",
+          "highlights": ["sorted", "out into"]
+        },
+        {
+          "phrase": "sort out the good from the bad",
+          "meaningVi": "tách cái tốt khỏi cái xấu",
+          "example": "It takes time to sort out the good ideas from the bad ones in a brainstorming session.",
+          "exampleVi": "Cần thời gian để tách các ý tưởng tốt khỏi ý tưởng dở trong buổi brainstorm.",
+          "highlights": ["sort out the good ideas from the bad ones"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Shared drive cleanup",
+          "en": "On Friday afternoon we're going to sort out the shared drive and archive everything from last year.",
+          "vi": "Chiều thứ Sáu chúng ta sẽ sắp xếp lại ổ đĩa chung và lưu trữ mọi thứ của năm ngoái.",
+          "highlights": ["sort out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Backlog grooming",
+          "en": "Before planning, I'll sort the tickets out into bugs, tech debt and new features.",
+          "vi": "Trước buổi planning, mình sẽ phân loại các ticket thành bug, nợ kỹ thuật và tính năng mới.",
+          "highlights": ["sort", "out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding a new colleague",
+          "en": "I've sorted out a list of the most useful docs for you, so you don't have to read the whole wiki.",
+          "vi": "Mình đã chọn ra danh sách những tài liệu hữu ích nhất cho bạn, nên bạn không cần đọc hết wiki.",
+          "highlights": ["sorted out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Home and housework",
+          "en": "Every few months I sort out my room and take the books I never read to a charity shop.",
+          "vi": "Cứ vài tháng tôi lại dọn phòng và mang những cuốn sách chưa bao giờ đọc đến cửa hàng từ thiện.",
+          "highlights": ["sort out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Photography",
+          "en": "After the trip I had two thousand photos to sort out, so I spent the weekend choosing the best ones.",
+          "vi": "Sau chuyến đi mình có hai nghìn bức ảnh cần lọc, nên mình dành cuối tuần để chọn những bức đẹp nhất.",
+          "highlights": ["sort out"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "mess up",
+          "meaningVi": "làm lộn xộn",
+          "note": "To make something untidy or disordered."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "sort", "partOfSpeech": "NOUN", "meaningVi": "loại, kiểu" },
+    { "word": "sort", "partOfSpeech": "VERB", "meaningVi": "sắp xếp, phân loại" },
+    { "word": "sorting", "partOfSpeech": "NOUN", "meaningVi": "sự sắp xếp, phân loại" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "sort out + a problem / issue / mess",
+      "example": "Please sort out the booking error today.",
+      "exampleVi": "Hãy xử lý lỗi đặt chỗ trong hôm nay."
+    },
+    {
+      "pattern": "sort it / them out (pronoun in the middle)",
+      "example": "The two of you have to sort it out yourselves.",
+      "exampleVi": "Hai người phải tự giải quyết với nhau."
+    },
+    {
+      "pattern": "sort out + noun + into + groups",
+      "example": "Sort out the receipts into personal and company expenses.",
+      "exampleVi": "Phân loại các hóa đơn thành chi tiêu cá nhân và chi tiêu công ty."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will sort out it tomorrow.",
+      "correct": "I will sort it out tomorrow.",
+      "explanationVi": "Đại từ tân ngữ (it, them) phải nằm giữa sort và out."
+    },
+    {
+      "incorrect": "We sorted out about the schedule problem.",
+      "correct": "We sorted out the schedule problem.",
+      "explanationVi": "Sort out là ngoại động từ, theo sau là tân ngữ trực tiếp, không cần about."
+    },
+    {
+      "incorrect": "Let's sort out the files to three folders.",
+      "correct": "Let's sort out the files into three folders.",
+      "explanationVi": "Khi nói phân chia thành các nhóm/thư mục thì dùng into, không dùng to."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "figure out",
+      "explanationVi": "Figure out = tìm ra nguyên nhân/cách làm bằng suy nghĩ. Sort out = xử lý cho xong vấn đề (có khi cần hành động chứ không chỉ suy nghĩ).",
+      "example": "I figured out why the payment failed, and then I sorted it out."
+    },
+    {
+      "word": "sort of",
+      "explanationVi": "Sort of = hơi, khá là (trạng từ thân mật), không liên quan đến sort out.",
+      "example": "It's sort of working now."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to informal; very common in everyday speech and in workplace chat. In formal writing use \"resolve\" or \"settle\" for problems and \"organise\" or \"classify\" for things.",
+  "ukUsNote": "Especially common in British English. In American English, \"work out\" or \"figure out\" is often used for problems; sort out for arranging things is also understood.",
+  "mnemonic": "sort = phân loại, out = ra ngoài: \"sort out\" là lôi mọi thứ ra, phân loại cho rõ ràng, thế là hết rối → giải quyết xong, sắp xếp ngăn nắp.",
+  "usageNotes": [
+    "Nghĩa 1 (giải quyết vấn đề) dùng nhiều hơn nghĩa 2 (sắp xếp đồ đạc).",
+    "Câu \"I'll sort it out\" = Mình sẽ lo vụ đó, rất hay dùng để cam kết xử lý việc."
+  ],
+  "relatedWords": ["figure out", "work out", "resolve", "settle", "fix", "organise"],
+  "tags": ["phrasal-verb", "separable", "multi-sense", "problem-solving"]
+}

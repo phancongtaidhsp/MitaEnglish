@@ -1,0 +1,202 @@
+{
+  "headword": "map out",
+  "lemma": "map out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌmæp ˈaʊt/", "us": "/ˌmæp ˈaʊt/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "maps out",
+          "pastSimple": "mapped out",
+          "pastParticiple": "mapped out",
+          "presentParticiple": "mapping out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Cụm động từ tách được: map out a plan / map a plan out. Đại từ đứng giữa: map it out. Nhớ gấp đôi p: mapped, mapping. Tân ngữ thường là plan, strategy, route, timeline, steps, future, career."
+      },
+      "meaningVi": "Vạch ra, phác thảo chi tiết (kế hoạch, lộ trình, các bước) trước khi bắt tay vào làm.",
+      "definitionEn": "To plan something carefully and in detail, showing each stage or step that needs to be done.",
+      "senseNoteVi": "Nhấn mạnh việc nhìn toàn cảnh rồi chia thành các bước cụ thể, như vẽ bản đồ cho một hành trình. Hay dùng với kế hoạch dự án, lộ trình sản phẩm, sự nghiệp, bài viết. Khác với plan (chung chung), map out gợi hình ảnh có trình tự rõ ràng.",
+      "synonyms": [
+        {
+          "word": "outline",
+          "meaningVi": "phác thảo, nêu những nét chính",
+          "partOfSpeech": "VERB",
+          "note": "Gives only the main points, not every detail. You can outline a plan to someone in a few sentences, whereas map out suggests working through the steps in order.",
+          "example": "The architect outlined her proposal in a five-minute presentation."
+        },
+        {
+          "word": "lay out",
+          "meaningVi": "trình bày, sắp đặt rõ ràng",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Often interchangeable when you present a plan or argument clearly (lay out the steps). Lay out is also used for physical arrangement, which map out is not.",
+          "example": "The manager laid out the schedule for the next three months."
+        },
+        {
+          "word": "chart",
+          "meaningVi": "vạch ra, lập sơ đồ (lộ trình)",
+          "partOfSpeech": "VERB",
+          "note": "Slightly formal and often used for a course of action or progress (chart a course). Less common than map out in everyday speech.",
+          "example": "The committee charted a course for the company's expansion into Asia."
+        },
+        {
+          "word": "draw up",
+          "meaningVi": "soạn thảo (kế hoạch, văn bản)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Means to prepare a written document such as a plan, list or contract. It focuses on writing it down, while map out focuses on thinking through the stages.",
+          "example": "We drew up a list of risks before the launch."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "map out a plan",
+          "meaningVi": "vạch ra một kế hoạch",
+          "example": "Before the trip, we sat down and mapped out a plan for each day.",
+          "exampleVi": "Trước chuyến đi, chúng tôi ngồi xuống và vạch ra kế hoạch cho từng ngày.",
+          "highlights": ["mapped out a plan"]
+        },
+        {
+          "phrase": "map out a strategy",
+          "meaningVi": "vạch ra chiến lược",
+          "example": "The team spent the morning mapping out a strategy for the next quarter.",
+          "exampleVi": "Cả nhóm dành buổi sáng để vạch ra chiến lược cho quý tới.",
+          "highlights": ["mapping out a strategy"]
+        },
+        {
+          "phrase": "map out the next steps",
+          "meaningVi": "xác định các bước tiếp theo",
+          "example": "Let's map out the next steps before we leave the room.",
+          "exampleVi": "Hãy xác định các bước tiếp theo trước khi rời phòng họp.",
+          "highlights": ["map out the next steps"]
+        },
+        {
+          "phrase": "map out your future",
+          "meaningVi": "vạch ra tương lai của mình",
+          "example": "It is hard to map out your future when you are only seventeen.",
+          "exampleVi": "Thật khó để vạch ra tương lai của mình khi bạn mới mười bảy tuổi.",
+          "highlights": ["map out your future"]
+        },
+        {
+          "phrase": "map it out",
+          "meaningVi": "vẽ ra, phác ra chi tiết",
+          "example": "The migration looks scary, but if we map it out, it is only five small steps.",
+          "exampleVi": "Việc migrate trông đáng sợ, nhưng nếu phác ra chi tiết thì chỉ có năm bước nhỏ.",
+          "highlights": ["map it out"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Let's map out the work for the payment refactor so every story fits into one sprint.",
+          "vi": "Hãy vạch ra các đầu việc cho đợt refactor phần thanh toán để mỗi story vừa trong một sprint.",
+          "highlights": ["map out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "I'll map the data flow out on the whiteboard so everyone can see where the events travel.",
+          "vi": "Mình sẽ vẽ chi tiết luồng dữ liệu lên bảng trắng để mọi người thấy các event đi qua những đâu.",
+          "highlights": ["map", "out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "One-to-one with a manager",
+          "en": "My manager helped me map out a two-year path from senior engineer to tech lead.",
+          "vi": "Quản lý đã giúp mình vạch ra lộ trình hai năm từ kỹ sư senior lên tech lead.",
+          "highlights": ["map out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a trip you planned",
+          "en": "I mapped out the whole route before we left, so we saw every highlight of the coast without wasting time.",
+          "vi": "Tôi đã vạch ra toàn bộ lộ trình trước khi đi, nên chúng tôi xem hết mọi điểm nổi bật của vùng biển mà không phí thời gian.",
+          "highlights": ["mapped out"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – Career guidance",
+          "en": "Schools should help teenagers map out realistic career paths instead of leaving them to guess.",
+          "vi": "Nhà trường nên giúp thanh thiếu niên vạch ra con đường nghề nghiệp thực tế thay vì để các em tự đoán.",
+          "highlights": ["map out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home renovation",
+          "en": "My wife and I mapped out the kitchen layout on paper before we called the builder.",
+          "vi": "Vợ chồng tôi phác bố cục nhà bếp ra giấy trước khi gọi thợ.",
+          "highlights": ["mapped out"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "improvise",
+          "meaningVi": "ứng biến, làm tùy hứng",
+          "note": "To do something without planning it in advance."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "map", "partOfSpeech": "NOUN", "meaningVi": "bản đồ; sơ đồ" },
+    { "word": "map", "partOfSpeech": "VERB", "meaningVi": "vẽ bản đồ; ánh xạ (trong lập trình)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "map out + noun (plan / strategy / route / steps)",
+      "example": "She mapped out a clear route to promotion.",
+      "exampleVi": "Cô ấy vạch ra con đường rõ ràng để được thăng chức."
+    },
+    {
+      "pattern": "map out + how / what / where + clause",
+      "example": "We need to map out how the data will move between the services.",
+      "exampleVi": "Chúng ta cần phác ra dữ liệu sẽ di chuyển giữa các service như thế nào."
+    },
+    {
+      "pattern": "map it / them out (pronoun in the middle)",
+      "example": "The roadmap is vague, so let's map it out properly.",
+      "exampleVi": "Roadmap còn mơ hồ, vậy hãy vạch ra cho đàng hoàng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to map out it before Monday.",
+      "correct": "We need to map it out before Monday.",
+      "explanationVi": "Đại từ tân ngữ (it, them) phải nằm giữa map và out."
+    },
+    {
+      "incorrect": "She maped out the plan carefully.",
+      "correct": "She mapped out the plan carefully.",
+      "explanationVi": "Map tận cùng bằng một nguyên âm + một phụ âm nên gấp đôi p: mapped, mapping."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "map to",
+      "explanationVi": "Map to (trong lập trình) = ánh xạ một giá trị sang giá trị khác, không liên quan đến việc lập kế hoạch như map out.",
+      "example": "Each user ID maps to exactly one account."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; common in meetings, planning documents and everyday speech. Suitable for IELTS Speaking, and acceptable in Writing when the style is not too formal.",
+  "ukUsNote": "Used in the same way in British and American English.",
+  "mnemonic": "map = bản đồ, out = ra giấy: \"map out\" là vẽ cả hành trình ra bản đồ trước khi đi → vạch ra kế hoạch chi tiết.",
+  "usageNotes": [
+    "Thường dùng cho kế hoạch dài hơi hoặc nhiều bước; với việc nhỏ, dùng plan hoặc sketch out.",
+    "Có thể dùng với mệnh đề: map out what needs to be done (vạch ra những việc cần làm)."
+  ],
+  "relatedWords": ["plan out", "lay out", "outline", "sketch out", "draw up", "roadmap"],
+  "tags": ["phrasal-verb", "separable", "planning", "problem-solving"]
+}

@@ -1,0 +1,212 @@
+{
+  "headword": "work around",
+  "lemma": "work around",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌwɜːk əˈraʊnd/", "us": "/ˌwɝːk əˈraʊnd/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "works around",
+          "pastSimple": "worked around",
+          "pastParticiple": "worked around",
+          "presentParticiple": "working around",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Không tách: work around a problem (tân ngữ luôn đứng sau around). Đại từ đứng sau: work around it, work around them. Tân ngữ thường là problem, issue, limitation, restriction, bug, obstacle, constraint. Cũng có thể dùng không có tân ngữ: we'll have to work around. Danh từ: a workaround (một cách xử lý tạm)."
+      },
+      "meaningVi": "Tìm cách vượt qua, lách qua (một vấn đề, giới hạn hay trở ngại) mà không giải quyết tận gốc.",
+      "definitionEn": "To find a way of dealing with a problem or limit without removing it, so that you can still reach your goal.",
+      "senseNoteVi": "Nhấn mạnh việc đi vòng qua trở ngại thay vì sửa tận gốc. Rất phổ biến trong công nghệ: tìm workaround cho một bug chưa fix được. Khác với get around (thường là tránh luật, quy định) và solve (giải quyết tận gốc).",
+      "synonyms": [
+        {
+          "word": "get around",
+          "meaningVi": "tránh, lách qua",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very close and often interchangeable for problems and obstacles. Get around is also used for avoiding rules and laws, which can sound negative.",
+          "example": "We got around the file-size limit by splitting the upload into chunks."
+        },
+        {
+          "word": "bypass",
+          "meaningVi": "đi vòng, bỏ qua",
+          "partOfSpeech": "VERB",
+          "note": "To go around something completely so that you do not use it (bypass the cache). It can also mean to skip a rule or a person, which may sound negative.",
+          "example": "The script bypasses the login screen when testing locally."
+        },
+        {
+          "word": "circumvent",
+          "meaningVi": "lách, vượt qua (một cách khéo léo)",
+          "partOfSpeech": "VERB",
+          "note": "Formal and often negative: to avoid a rule or restriction in a clever way. Work around is neutral and common in technical English.",
+          "example": "Some companies try to circumvent the new tax rules."
+        },
+        {
+          "word": "overcome",
+          "meaningVi": "vượt qua, khắc phục",
+          "partOfSpeech": "VERB",
+          "note": "Suggests that you beat or remove the problem completely. Work around means you avoid the problem but it is still there.",
+          "example": "She overcame her fear of public speaking by joining a club."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "work around a problem",
+          "meaningVi": "lách qua một vấn đề",
+          "example": "We can't fix the vendor's bug, so we have to work around the problem for now.",
+          "exampleVi": "Chúng ta không thể sửa bug của nhà cung cấp, nên tạm thời phải lách qua vấn đề.",
+          "highlights": ["work around the problem"]
+        },
+        {
+          "phrase": "work around a limitation",
+          "meaningVi": "vượt qua một giới hạn",
+          "example": "The team worked around the API's rate limit by caching the results.",
+          "exampleVi": "Nhóm đã vượt qua giới hạn tốc độ của API bằng cách lưu cache kết quả.",
+          "highlights": ["worked around the API's rate limit"]
+        },
+        {
+          "phrase": "work around the issue",
+          "meaningVi": "xoay xở với vấn đề",
+          "example": "Until the patch is released, you can work around the issue by restarting the app.",
+          "exampleVi": "Cho đến khi bản vá được phát hành, bạn có thể xoay xở với vấn đề bằng cách khởi động lại ứng dụng.",
+          "highlights": ["work around the issue"]
+        },
+        {
+          "phrase": "work around it",
+          "meaningVi": "lách qua nó",
+          "example": "The deadline is fixed, so we'll have to work around it.",
+          "exampleVi": "Hạn chót đã cố định, nên chúng ta sẽ phải xoay xở quanh nó.",
+          "highlights": ["work around it"]
+        },
+        {
+          "phrase": "work around a schedule",
+          "meaningVi": "sắp xếp xoay quanh lịch của ai/việc gì",
+          "example": "She found a way to work around her busy timetable and still practise every day.",
+          "exampleVi": "Cô ấy tìm được cách sắp xếp quanh thời khóa biểu bận rộn để vẫn luyện tập mỗi ngày.",
+          "highlights": ["work around her busy timetable"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Third-party bug",
+          "en": "The cloud provider hasn't fixed the bug yet, so we're working around it with a retry wrapper.",
+          "vi": "Nhà cung cấp cloud chưa sửa bug, nên chúng ta đang lách qua nó bằng một retry wrapper.",
+          "highlights": ["working around"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "We can't change the database schema this quarter, so we'll work around the limitation in the application layer.",
+          "vi": "Quý này chúng ta không thể đổi schema database, nên sẽ xử lý giới hạn đó ở tầng ứng dụng.",
+          "highlights": ["work around"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request comment",
+          "en": "This is a temporary fix that works around the timeout; please add a ticket for the proper solution.",
+          "vi": "Đây là bản sửa tạm thời để lách qua lỗi timeout; vui lòng tạo ticket cho giải pháp đúng.",
+          "highlights": ["works around"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem you solved creatively",
+          "en": "My laptop broke the night before a presentation, so I worked around it by using my phone to show the slides.",
+          "vi": "Laptop của tôi hỏng vào đêm trước buổi thuyết trình, nên tôi xoay xở bằng cách dùng điện thoại để chiếu slide.",
+          "highlights": ["worked around"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – Urban transport",
+          "en": "Instead of waiting for a perfect solution, cities can work around traffic problems with flexible working hours and park-and-ride schemes.",
+          "vi": "Thay vì chờ một giải pháp hoàn hảo, các thành phố có thể xoay xở với vấn đề giao thông bằng giờ làm linh hoạt và các chương trình gửi xe rồi đi phương tiện công cộng.",
+          "highlights": ["work around"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "The bridge was closed, so we worked around it by taking the ferry and walking the last kilometre.",
+          "vi": "Cây cầu bị đóng, nên chúng tôi xoay xở bằng cách đi phà và đi bộ nốt một cây số cuối.",
+          "highlights": ["worked around"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fix",
+          "meaningVi": "sửa tận gốc",
+          "note": "To solve the real cause of a problem instead of avoiding it."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "workaround", "partOfSpeech": "NOUN", "meaningVi": "cách xử lý tạm thời, giải pháp lách" },
+    { "word": "work", "partOfSpeech": "VERB", "meaningVi": "làm việc; hoạt động" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "work around + noun (problem / limitation / issue)",
+      "example": "We worked around the memory limit by streaming the file.",
+      "exampleVi": "Chúng tôi vượt qua giới hạn bộ nhớ bằng cách stream file."
+    },
+    {
+      "pattern": "work around + noun + by + -ing",
+      "example": "You can work around the error by clearing the cache.",
+      "exampleVi": "Bạn có thể xử lý lỗi này bằng cách xóa cache."
+    },
+    {
+      "pattern": "a workaround for + problem",
+      "example": "There is a simple workaround for the login bug.",
+      "exampleVi": "Có một cách xử lý tạm đơn giản cho lỗi đăng nhập."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to work it around.",
+      "correct": "We need to work around it.",
+      "explanationVi": "Work around không tách được: tân ngữ luôn đứng sau around."
+    },
+    {
+      "incorrect": "The bug was worked around, so it is fixed.",
+      "correct": "The bug was worked around, but it is not fixed yet.",
+      "explanationVi": "Work around nghĩa là tránh vấn đề, chứ không phải sửa tận gốc."
+    },
+    {
+      "incorrect": "This is a good work-around that solves the root cause.",
+      "correct": "This is a good workaround, but it does not solve the root cause.",
+      "explanationVi": "Danh từ viết liền workaround (hoặc work-around), và workaround vốn là giải pháp tạm, không xử lý nguyên nhân gốc."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "work out",
+      "explanationVi": "Work out = tìm ra, tính ra hoặc diễn ra tốt. Work around = tìm đường vòng qua trở ngại.",
+      "example": "We couldn't work out the cause, so we worked around the failure."
+    },
+    {
+      "word": "get around",
+      "explanationVi": "Get around còn có nghĩa đi lại, lan truyền (news gets around); work around thì chỉ nói đến xử lý trở ngại.",
+      "example": "Bad news gets around fast."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; very common in technology, project management and everyday problem talk. For formal writing, \"circumvent\" or \"find an alternative approach\" can be used.",
+  "ukUsNote": "Used in the same way in British and American English. The noun is written \"workaround\" in both, sometimes \"work-around\".",
+  "mnemonic": "work = làm việc, around = vòng quanh: \"work around\" là làm việc theo đường vòng, tránh cái chướng ngại nằm giữa đường → lách qua vấn đề.",
+  "usageNotes": [
+    "Workaround là giải pháp tạm; nên ghi lại và lên kế hoạch fix tận gốc sau.",
+    "Có thể dùng với người hoặc lịch: work around someone's schedule = sắp xếp xung quanh lịch của ai."
+  ],
+  "relatedWords": ["workaround", "get around", "bypass", "circumvent", "overcome", "temporary fix"],
+  "tags": ["phrasal-verb", "inseparable", "problem-solving", "tech"]
+}

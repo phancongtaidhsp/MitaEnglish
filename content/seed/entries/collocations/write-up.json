@@ -1,0 +1,396 @@
+{
+  "headword": "write up",
+  "lemma": "write up",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication",
+  "subtopic": "Reports and records",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌraɪt ˈʌp/",
+    "us": "/ˌraɪt ˈʌp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "writes up",
+          "pastSimple": "wrote up",
+          "pastParticiple": "written up",
+          "presentParticiple": "writing up",
+          "irregular": true
+        },
+        "prepositions": [],
+        "notesVi": "Tách được: write up the report / write the report up. Đại từ đứng giữa: write it up. Danh từ write-up (có gạch nối) = bản báo cáo hoặc bài viết đã hoàn chỉnh. Write là động từ bất quy tắc: write – wrote – written."
+      },
+      "meaningVi": "Viết thành văn bản hoàn chỉnh (báo cáo, biên bản, bài viết) từ ghi chú, số liệu hoặc những gì đã làm.",
+      "definitionEn": "To write a complete, clear version of something from notes, results or information you already have.",
+      "senseNoteVi": "Thường là bước sau khi đã làm xong việc: write up the meeting notes, write up the findings, write up an incident report. Gợi ý một văn bản chính thức và chỉnh chu hơn bản ghi chú nháp.",
+      "synonyms": [
+        {
+          "word": "document",
+          "meaningVi": "ghi lại thành tài liệu",
+          "partOfSpeech": "VERB",
+          "note": "Broader; to record in writing or other form. Write up suggests turning rough notes into a finished text.",
+          "example": "Please document every change in the project wiki."
+        },
+        {
+          "word": "compile",
+          "meaningVi": "biên soạn, tổng hợp",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on collecting information from several places into one document.",
+          "example": "She compiled a report from the survey results."
+        },
+        {
+          "word": "draft",
+          "meaningVi": "soạn thảo bản nháp",
+          "partOfSpeech": "VERB",
+          "note": "Means to write a first version; write up can be the final polished version.",
+          "example": "I will draft an email and send it for approval."
+        },
+        {
+          "word": "type up",
+          "meaningVi": "gõ lại thành văn bản",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; stresses typing handwritten notes into a clean file rather than writing new content.",
+          "example": "Could you type up the handwritten minutes?"
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "write up a report",
+          "meaningVi": "viết báo cáo",
+          "example": "I need to write up a report on last week's outage.",
+          "exampleVi": "Tôi cần viết báo cáo về sự cố tuần trước.",
+          "highlights": [
+            "write up a report"
+          ]
+        },
+        {
+          "phrase": "write up the findings",
+          "meaningVi": "viết lại các kết quả tìm được",
+          "example": "The team wrote up their findings in a short paper.",
+          "exampleVi": "Nhóm đã viết các kết quả tìm được thành một bài ngắn.",
+          "highlights": [
+            "wrote up their findings"
+          ]
+        },
+        {
+          "phrase": "write up the meeting notes",
+          "meaningVi": "viết biên bản họp",
+          "example": "Could you write up the notes from the meeting by tonight?",
+          "exampleVi": "Bạn viết biên bản cuộc họp xong trước tối nay được không?",
+          "highlights": [
+            "write up the notes"
+          ]
+        },
+        {
+          "phrase": "write up the results",
+          "meaningVi": "viết kết quả",
+          "example": "After the experiment, she wrote up the results carefully.",
+          "exampleVi": "Sau thí nghiệm, cô ấy cẩn thận viết lại kết quả.",
+          "highlights": [
+            "wrote up the results"
+          ]
+        },
+        {
+          "phrase": "write it up",
+          "meaningVi": "viết nó ra thành văn bản",
+          "example": "You did great research; now you just need to write it up.",
+          "exampleVi": "Bạn nghiên cứu rất tốt; giờ chỉ cần viết nó ra thôi.",
+          "highlights": [
+            "write it up"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-incident review",
+          "en": "After we resolved the outage, I wrote up a timeline of events so that the whole team can learn from it.",
+          "vi": "Sau khi khắc phục sự cố, tôi viết lại một dòng thời gian các sự kiện để cả team rút kinh nghiệm.",
+          "highlights": [
+            "wrote up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Meeting follow-up",
+          "en": "Could someone write up the decisions from today's architecture meeting and share them on Slack?",
+          "vi": "Ai đó viết lại các quyết định trong buổi họp kiến trúc hôm nay và chia sẻ trên Slack được không?",
+          "highlights": [
+            "write up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Knowledge sharing",
+          "en": "I want to write the migration steps up as a guide before I forget the details.",
+          "vi": "Tôi muốn viết các bước di chuyển thành một bản hướng dẫn trước khi quên chi tiết.",
+          "highlights": [
+            "write",
+            "up"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a school project",
+          "en": "Our group collected data about air quality in the city, and I was responsible for writing up the results.",
+          "vi": "Nhóm chúng tôi thu thập dữ liệu về chất lượng không khí của thành phố và tôi chịu trách nhiệm viết kết quả thành báo cáo.",
+          "highlights": [
+            "writing up"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Scientific research",
+          "en": "Researchers are expected to write up their methods in enough detail for other scientists to repeat the experiment.",
+          "vi": "Các nhà nghiên cứu được kỳ vọng viết phương pháp đủ chi tiết để các nhà khoa học khác lặp lại thí nghiệm.",
+          "highlights": [
+            "write up"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Holiday",
+          "en": "On the flight home I started to write up my travel notes before the memories faded.",
+          "vi": "Trên chuyến bay về, tôi bắt đầu viết lại ghi chép du lịch trước khi kỷ niệm phai mờ.",
+          "highlights": [
+            "write up"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "scribble down",
+          "meaningVi": "ghi nhanh",
+          "note": "To write something quickly and carelessly."
+        },
+        {
+          "word": "jot down",
+          "meaningVi": "ghi vắn tắt",
+          "note": "To write a brief note quickly."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "writes up",
+          "pastSimple": "wrote up",
+          "pastParticiple": "written up",
+          "presentParticiple": "writing up",
+          "irregular": true
+        },
+        "prepositions": [],
+        "notesVi": "Cấu trúc: write somebody up (for something). Chủ yếu dùng trong tiếng Anh Mỹ ở nơi làm việc, cảnh sát hoặc trường học. Tân ngữ là người, đứng giữa write và up."
+      },
+      "meaningVi": "Lập biên bản, ghi vi phạm hay khiếu nại chính thức về ai (nhắc nhở bằng văn bản).",
+      "definitionEn": "To make an official written record that a person has broken a rule or behaved badly.",
+      "senseNoteVi": "Thường nghe trong tiếng Anh Mỹ: He got written up for being late three times. Mang sắc thái kỷ luật hoặc báo cáo vi phạm chính thức. Chỉ dùng với người, không dùng với văn bản.",
+      "synonyms": [
+        {
+          "word": "report",
+          "meaningVi": "báo cáo (vi phạm)",
+          "partOfSpeech": "VERB",
+          "note": "Neutral; to tell someone in authority about a person's behaviour. Write up means a formal written record is made.",
+          "example": "A colleague reported him to HR."
+        },
+        {
+          "word": "reprimand",
+          "meaningVi": "khiển trách",
+          "partOfSpeech": "VERB",
+          "note": "Formal; to scold someone officially, not necessarily in writing.",
+          "example": "The officer was reprimanded for ignoring the safety rules."
+        },
+        {
+          "word": "issue a warning",
+          "meaningVi": "đưa ra cảnh cáo",
+          "partOfSpeech": "PHRASE",
+          "note": "Official and formal; write up is more informal and mainly American.",
+          "example": "The school issued a warning to the students who skipped class."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "get written up",
+          "meaningVi": "bị lập biên bản",
+          "example": "He got written up for missing the safety briefing.",
+          "exampleVi": "Anh ấy bị lập biên bản vì bỏ buổi hướng dẫn an toàn.",
+          "highlights": [
+            "got written up"
+          ]
+        },
+        {
+          "phrase": "write someone up for",
+          "meaningVi": "lập biên bản ai vì",
+          "example": "The manager wrote her up for repeatedly arriving late.",
+          "exampleVi": "Quản lý đã lập biên bản cô ấy vì liên tục đi muộn.",
+          "highlights": [
+            "wrote her up for"
+          ]
+        },
+        {
+          "phrase": "be written up for a violation",
+          "meaningVi": "bị ghi nhận vi phạm",
+          "example": "Several drivers were written up for parking violations.",
+          "exampleVi": "Nhiều tài xế bị ghi nhận vi phạm đậu xe.",
+          "highlights": [
+            "written up for"
+          ]
+        },
+        {
+          "phrase": "threaten to write someone up",
+          "meaningVi": "dọa lập biên bản ai",
+          "example": "The supervisor threatened to write him up if it happened again.",
+          "exampleVi": "Người giám sát dọa sẽ lập biên bản anh ấy nếu tái diễn.",
+          "highlights": [
+            "write him up"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Informal chat",
+          "en": "If you skip the security training again, HR will have to write you up.",
+          "vi": "Nếu bạn lại bỏ buổi đào tạo bảo mật, phòng nhân sự sẽ phải lập biên bản cho bạn.",
+          "highlights": [
+            "write you up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Factory supervision",
+          "en": "The line supervisor wrote two workers up for ignoring the safety signs.",
+          "vi": "Giám sát dây chuyền đã lập biên bản hai công nhân vì phớt lờ biển an toàn.",
+          "highlights": [
+            "wrote",
+            "up"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Rules at school",
+          "en": "At my school, you got written up if you were late more than twice, and I was always careful about that.",
+          "vi": "Ở trường tôi, đi muộn quá hai lần là bị ghi vào sổ kỷ luật nên tôi luôn cẩn thận.",
+          "highlights": [
+            "got written up"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Workplace discipline",
+          "en": "Employees who are written up repeatedly for the same offence may eventually lose their jobs.",
+          "vi": "Nhân viên bị lập biên bản nhiều lần vì cùng một lỗi cuối cùng có thể mất việc.",
+          "highlights": [
+            "written up"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Traffic",
+          "en": "A police officer wrote the driver up for running a red light.",
+          "vi": "Một cảnh sát lập biên bản tài xế vì vượt đèn đỏ.",
+          "highlights": [
+            "wrote",
+            "up"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "write-up",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bài viết, báo cáo đã hoàn chỉnh; bài đánh giá"
+    },
+    {
+      "word": "writer",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người viết"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "write up + report/notes/results",
+      "example": "Write up the results by Friday.",
+      "exampleVi": "Hãy viết kết quả xong trước thứ Sáu."
+    },
+    {
+      "pattern": "write something up",
+      "example": "Let me write it up and send it to you.",
+      "exampleVi": "Để tôi viết lại và gửi cho bạn."
+    },
+    {
+      "pattern": "write somebody up (for something)",
+      "example": "They wrote him up for lying on a form.",
+      "exampleVi": "Họ lập biên bản anh ấy vì khai man trong biểu mẫu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will write up it tonight.",
+      "correct": "I will write it up tonight.",
+      "explanationVi": "Đại từ it đứng giữa write và up."
+    },
+    {
+      "incorrect": "She writed up the report yesterday.",
+      "correct": "She wrote up the report yesterday.",
+      "explanationVi": "Write là động từ bất quy tắc: write – wrote – written."
+    },
+    {
+      "incorrect": "The report was wrote up by the team.",
+      "correct": "The report was written up by the team.",
+      "explanationVi": "Bị động dùng quá khứ phân từ written."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "write down",
+      "explanationVi": "Write down = ghi lại nhanh điều gì đó; write up = viết lại thành bản hoàn chỉnh từ ghi chú.",
+      "example": "Write down the address before you forget it."
+    },
+    {
+      "word": "write off",
+      "explanationVi": "Write off = xoá nợ, coi như mất hoặc hỏng hoàn toàn; không liên quan đến việc viết báo cáo.",
+      "example": "The company wrote off the unpaid debt."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral for the \"write a report\" sense. The disciplinary sense (\"write someone up\") is informal and mainly American.",
+  "ukUsNote": "Both senses exist, but the disciplinary meaning is more common in American English. British speakers more often say \"give someone a written warning\" or \"report someone\".",
+  "mnemonic": "write (viết) + up (hoàn thiện, lên): viết cho đến khi thành bản hoàn chỉnh.",
+  "usageNotes": [
+    "Write up thường là bước cuối: sau khi nghiên cứu, họp hoặc xử lý sự cố.",
+    "Danh từ a write-up cũng chỉ bài đánh giá trên báo hoặc blog: a glowing write-up of the restaurant."
+  ],
+  "relatedWords": [
+    "report",
+    "document",
+    "draft",
+    "minutes",
+    "write-up",
+    "write down"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "separable",
+    "multi-sense",
+    "reports"
+  ]
+}

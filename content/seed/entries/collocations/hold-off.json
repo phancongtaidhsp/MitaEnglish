@@ -1,0 +1,411 @@
+{
+  "headword": "hold off",
+  "lemma": "hold off",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Work and projects",
+  "subtopic": "Delaying, resisting and waiting",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌhəʊld ˈɒf/",
+    "us": "/ˌhoʊld ˈɔːf/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "holds off",
+          "pastSimple": "held off",
+          "pastParticiple": "held off",
+          "presentParticiple": "holding off",
+          "irregular": true
+        },
+        "prepositions": [
+          "on"
+        ],
+        "notesVi": "Thường nội động từ: hold off on something, hold off doing something, hold off until. Hold là động từ bất quy tắc: hold – held – held."
+      },
+      "meaningVi": "Hoãn lại, chưa làm điều gì; chờ thêm trước khi hành động.",
+      "definitionEn": "To wait before doing something, or to delay a decision or action until later.",
+      "senseNoteVi": "Dùng khi muốn chưa mua, chưa quyết định, chưa phát hành, chưa gửi. Cấu trúc hold off on + danh từ, hold off + V-ing, hoặc hold off until + thời điểm. Hàm ý chủ động chờ, có lý do.",
+      "synonyms": [
+        {
+          "word": "wait",
+          "meaningVi": "chờ",
+          "partOfSpeech": "VERB",
+          "note": "Most general; wait does not suggest a conscious choice to delay an action.",
+          "example": "Let's wait until the numbers are confirmed."
+        },
+        {
+          "word": "postpone",
+          "meaningVi": "hoãn",
+          "partOfSpeech": "VERB",
+          "note": "More formal; used for events, meetings and decisions with a new date.",
+          "example": "The ministry postponed the vote until next month."
+        },
+        {
+          "word": "delay",
+          "meaningVi": "trì hoãn",
+          "partOfSpeech": "VERB",
+          "note": "Can sound negative (being late); hold off is a deliberate, often sensible choice.",
+          "example": "The storm delayed our flight by three hours."
+        },
+        {
+          "word": "put off",
+          "meaningVi": "hoãn lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Needs an object (put off the decision) and may suggest avoiding something unpleasant.",
+          "example": "He kept putting off the visit to the dentist."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "hold off on a decision",
+          "meaningVi": "chưa quyết định",
+          "example": "I'd hold off on a decision until we see the cost estimate.",
+          "exampleVi": "Mình sẽ chưa quyết định cho đến khi thấy bản ước tính chi phí.",
+          "highlights": [
+            "hold off on a decision"
+          ]
+        },
+        {
+          "phrase": "hold off on buying",
+          "meaningVi": "chưa mua",
+          "example": "Prices will drop after the launch, so I'm holding off on buying a new phone.",
+          "exampleVi": "Giá sẽ giảm sau khi ra mắt nên mình chưa mua điện thoại mới.",
+          "highlights": [
+            "holding off on buying"
+          ]
+        },
+        {
+          "phrase": "hold off until",
+          "meaningVi": "chờ đến khi",
+          "example": "Please hold off until the security review is finished.",
+          "exampleVi": "Vui lòng chờ đến khi việc rà soát bảo mật hoàn tất.",
+          "highlights": [
+            "hold off until"
+          ]
+        },
+        {
+          "phrase": "hold off doing something",
+          "meaningVi": "chưa làm gì",
+          "example": "We held off announcing the news until the contract was signed.",
+          "exampleVi": "Chúng tôi chưa công bố tin cho đến khi hợp đồng được ký.",
+          "highlights": [
+            "held off announcing"
+          ]
+        },
+        {
+          "phrase": "ask someone to hold off",
+          "meaningVi": "đề nghị ai chờ",
+          "example": "The lawyer asked us to hold off on sending the email.",
+          "exampleVi": "Luật sư yêu cầu chúng tôi chưa gửi email.",
+          "highlights": [
+            "hold off on sending"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Deployment",
+          "en": "Let's hold off on deploying to production until the database migration has been verified.",
+          "vi": "Hãy chưa deploy lên production cho đến khi migration cơ sở dữ liệu được kiểm chứng.",
+          "highlights": [
+            "hold off on deploying"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Hiring plan",
+          "en": "I'd hold off hiring more developers until we know whether the client will renew.",
+          "vi": "Mình sẽ chưa tuyển thêm lập trình viên cho đến khi biết khách hàng có gia hạn hay không.",
+          "highlights": [
+            "hold off hiring"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Can you hold off merging for an hour? I still want to run the performance tests.",
+          "vi": "Bạn chưa merge trong một giờ được không? Mình vẫn muốn chạy các bài kiểm tra hiệu năng.",
+          "highlights": [
+            "hold off merging"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Shopping and technology",
+          "en": "I usually hold off on buying new gadgets for a few months, because the price often goes down.",
+          "vi": "Tôi thường chưa mua thiết bị mới trong vài tháng vì giá thường giảm.",
+          "highlights": [
+            "hold off on buying"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government and economy",
+          "en": "Many young couples are holding off starting a family because housing costs keep rising in big cities.",
+          "vi": "Nhiều cặp vợ chồng trẻ chưa lập gia đình vì chi phí nhà ở ở các thành phố lớn liên tục tăng.",
+          "highlights": [
+            "holding off starting"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "A family decision",
+          "en": "We decided to hold off on repainting the house until after the rainy season.",
+          "vi": "Chúng tôi quyết định chưa sơn lại nhà cho đến sau mùa mưa.",
+          "highlights": [
+            "hold off on repainting"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "go ahead",
+          "meaningVi": "cứ tiến hành",
+          "note": "To proceed with something."
+        },
+        {
+          "word": "rush into",
+          "meaningVi": "vội vàng lao vào",
+          "note": "To start something too quickly without thinking."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "holds off",
+          "pastSimple": "held off",
+          "pastParticiple": "held off",
+          "presentParticiple": "holding off",
+          "irregular": true
+        },
+        "prepositions": [],
+        "notesVi": "Tách được: hold off the attack, hold the attack off; với đại từ phải tách: hold them off. Tân ngữ thường là đối thủ, cuộc tấn công, đợt tấn công."
+      },
+      "meaningVi": "Chống lại, ngăn không cho tiến lại gần hoặc chiến thắng; cầm cự được.",
+      "definitionEn": "To stop an opponent, a threat or an attack from getting close or winning, at least for a time.",
+      "senseNoteVi": "Dùng trong thể thao, kinh doanh, quân sự, hoặc khi bàn về đối thủ, đợt tấn công, hay một cơn bệnh. Hàm ý cầm cự, chưa chắc thắng hoàn toàn.",
+      "synonyms": [
+        {
+          "word": "fend off",
+          "meaningVi": "đẩy lùi",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very close; often used for attacks, questions or illness, and sounds a little more active.",
+          "example": "She fended off questions from the reporters."
+        },
+        {
+          "word": "keep at bay",
+          "meaningVi": "giữ ở khoảng cách",
+          "partOfSpeech": "IDIOM",
+          "note": "Idiomatic; suggests keeping something unwelcome away, often with a fixed object (keep rivals at bay).",
+          "example": "Garlic is said to keep mosquitoes at bay."
+        },
+        {
+          "word": "resist",
+          "meaningVi": "chống lại",
+          "partOfSpeech": "VERB",
+          "note": "More formal and general; can be used for temptation as well as attacks.",
+          "example": "The town resisted the invasion for months."
+        },
+        {
+          "word": "repel",
+          "meaningVi": "đẩy lùi",
+          "partOfSpeech": "VERB",
+          "note": "Formal; for an attack or a physical force that is driven back.",
+          "example": "The defenders repelled the attack."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "hold off a challenge",
+          "meaningVi": "cầm cự trước sự thách thức",
+          "example": "The champion held off a late challenge to win the title.",
+          "exampleVi": "Nhà vô địch cầm cự trước cú thách thức cuối cùng để giữ danh hiệu.",
+          "highlights": [
+            "held off a late challenge"
+          ]
+        },
+        {
+          "phrase": "hold off competitors",
+          "meaningVi": "chống lại đối thủ",
+          "example": "Our start-up has held off larger competitors for two years.",
+          "exampleVi": "Công ty khởi nghiệp của chúng tôi đã cầm cự trước các đối thủ lớn hơn suốt hai năm.",
+          "highlights": [
+            "held off larger competitors"
+          ]
+        },
+        {
+          "phrase": "hold off an attack",
+          "meaningVi": "chống đỡ cuộc tấn công",
+          "example": "The defenders held off the attack until reinforcements arrived.",
+          "exampleVi": "Quân phòng thủ chống đỡ cuộc tấn công cho đến khi viện binh đến.",
+          "highlights": [
+            "held off the attack"
+          ]
+        },
+        {
+          "phrase": "hold off a rival",
+          "meaningVi": "chặn đối thủ",
+          "example": "He held his rival off to win the race by a second.",
+          "exampleVi": "Anh ấy chặn đối thủ để thắng cuộc đua chỉ hơn một giây.",
+          "highlights": [
+            "held his rival off"
+          ]
+        },
+        {
+          "phrase": "hold off a cold",
+          "meaningVi": "đẩy lùi cơn cảm",
+          "example": "Vitamin C may help to hold off a cold, but it isn't a cure.",
+          "exampleVi": "Vitamin C có thể giúp đẩy lùi cảm lạnh nhưng không phải thuốc chữa.",
+          "highlights": [
+            "hold off a cold"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Market competition",
+          "en": "The product team held off a new rival by adding the most requested features before the quarter ended.",
+          "vi": "Đội sản phẩm đã chặn một đối thủ mới bằng cách thêm các tính năng được yêu cầu nhiều nhất trước khi hết quý.",
+          "highlights": [
+            "held off"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident response",
+          "en": "The rate limiter held off the traffic spike long enough for the autoscaler to add new instances.",
+          "vi": "Bộ giới hạn tốc độ chặn được đợt tăng đột biến lưu lượng đủ lâu để autoscaler thêm các instance mới.",
+          "highlights": [
+            "held off"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a sports match",
+          "en": "Our badminton team was behind at first, but we managed to hold off the other pair and win the final.",
+          "vi": "Đội cầu lông của chúng tôi lúc đầu bị dẫn, nhưng chúng tôi đã cầm cự được trước cặp kia và thắng chung kết.",
+          "highlights": [
+            "hold off the other pair"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business and competition",
+          "en": "Small local firms struggle to hold off the competition from multinational chains with much larger budgets.",
+          "vi": "Các công ty nhỏ ở địa phương khó chống lại sự cạnh tranh từ các chuỗi đa quốc gia có ngân sách lớn hơn nhiều.",
+          "highlights": [
+            "hold off the competition"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "In the garden",
+          "en": "We've sprayed the roses to hold off the insects until the flowers bloom.",
+          "vi": "Chúng tôi phun thuốc cho hoa hồng để ngăn côn trùng cho đến khi hoa nở.",
+          "highlights": [
+            "hold off the insects"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "give in to",
+          "meaningVi": "nhượng bộ",
+          "note": "To stop resisting something."
+        },
+        {
+          "word": "let in",
+          "meaningVi": "cho vào",
+          "note": "To allow something to enter."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "hold off on + noun",
+      "example": "Hold off on the changes.",
+      "exampleVi": "Hãy chưa thay đổi."
+    },
+    {
+      "pattern": "hold off + V-ing",
+      "example": "I held off calling him.",
+      "exampleVi": "Tôi chưa gọi cho anh ấy."
+    },
+    {
+      "pattern": "hold off + opponent / attack",
+      "example": "They held off the attack.",
+      "exampleVi": "Họ chống đỡ cuộc tấn công."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please hold off to send the email.",
+      "correct": "Please hold off sending the email.",
+      "explanationVi": "Sau hold off dùng V-ing hoặc on + danh từ, không dùng to + động từ."
+    },
+    {
+      "incorrect": "We held on the decision.",
+      "correct": "We held off on the decision.",
+      "explanationVi": "Hold on là chờ máy hoặc bám chặt; để chưa quyết định phải dùng hold off."
+    },
+    {
+      "incorrect": "He held the attack on.",
+      "correct": "He held the attack off.",
+      "explanationVi": "Nghĩa chống đỡ là hold off; on không có nghĩa này."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "hold on",
+      "explanationVi": "Hold on là chờ một chút hoặc bám giữ; hold off là chưa làm hoặc chống lại.",
+      "example": "Hold on, I'll check the schedule."
+    },
+    {
+      "word": "hold back",
+      "explanationVi": "Hold back là kiềm chế, giữ lại điều gì khỏi lộ ra hoặc không tiến lên; hold off thiên về hoãn.",
+      "example": "She held back her tears."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; in formal writing, \"postpone\" or \"delay\" is common for events.",
+  "ukUsNote": "Same in both varieties.",
+  "mnemonic": "hold (giữ) + off (tắt/xa ra): giữ việc đó ở xa, chưa cho nó xảy ra, hoặc giữ đối thủ ở xa.",
+  "usageNotes": [
+    "Thường dùng khi khuyên ai: \"I'd hold off on that.\"",
+    "Với thời tiết, \"The rain held off\" nghĩa là mưa chưa đổ xuống như đã lo."
+  ],
+  "relatedWords": [
+    "postpone",
+    "put off",
+    "delay",
+    "fend off",
+    "keep at bay",
+    "wait"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "multi-sense",
+    "delay",
+    "workplace"
+  ]
+}

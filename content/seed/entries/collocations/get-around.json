@@ -1,0 +1,357 @@
+{
+  "headword": "get around",
+  "lemma": "get around",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "subtopic": "Avoiding obstacles and moving about",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌɡet əˈraʊnd/",
+    "us": "/ˌɡet əˈraʊnd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "gets around",
+          "pastSimple": "got around",
+          "pastParticiple": "got around (UK) / gotten around (US)",
+          "presentParticiple": "getting around",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Nghĩa này dùng với tân ngữ: get around a rule / a problem / a restriction. Không tách. Get bất quy tắc: get – got – got (Anh) / gotten (Mỹ). Cũng có get round (Anh)."
+      },
+      "meaningVi": "Tìm cách vượt qua hoặc lách (một khó khăn, quy định, rào cản).",
+      "definitionEn": "To find a way of dealing with a problem or rule so that it no longer stops you, often by a clever or indirect method.",
+      "senseNoteVi": "Dùng khi gặp chướng ngại hay luật lệ và nghĩ ra cách tránh chúng. Có thể trung tính (lách khó khăn kỹ thuật) hoặc hơi tiêu cực (lách luật). Khác overcome vốn mang nghĩa chinh phục trực diện.",
+      "synonyms": [
+        {
+          "word": "work around",
+          "meaningVi": "tìm cách xử lý tạm",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Especially used in technical and practical settings: you accept the problem exists and avoid it. A workaround is the noun.",
+          "example": "We worked around the bug by caching the result."
+        },
+        {
+          "word": "bypass",
+          "meaningVi": "đi vòng, bỏ qua",
+          "partOfSpeech": "VERB",
+          "note": "Often means to skip a system or step completely; it can suggest ignoring a rule.",
+          "example": "Some users bypass the login screen with a saved token."
+        },
+        {
+          "word": "circumvent",
+          "meaningVi": "lách, né tránh",
+          "partOfSpeech": "VERB",
+          "note": "Formal; often used about rules, laws or restrictions, and may suggest cheating.",
+          "example": "The firm circumvented the regulation by moving its servers."
+        },
+        {
+          "word": "overcome",
+          "meaningVi": "vượt qua",
+          "partOfSpeech": "VERB",
+          "note": "Means to defeat a difficulty directly, not to avoid it.",
+          "example": "She overcame her fear of public speaking."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "get around a problem",
+          "meaningVi": "tìm cách xử lý vấn đề",
+          "example": "There's no easy way to get around the licence problem.",
+          "exampleVi": "Không có cách dễ dàng nào để xử lý vấn đề giấy phép.",
+          "highlights": [
+            "get around the licence problem"
+          ]
+        },
+        {
+          "phrase": "get around a rule",
+          "meaningVi": "lách một quy định",
+          "example": "Some drivers try to get around the speed limit by using apps.",
+          "exampleVi": "Một số tài xế cố lách giới hạn tốc độ bằng ứng dụng.",
+          "highlights": [
+            "get around the speed limit"
+          ]
+        },
+        {
+          "phrase": "get around a restriction",
+          "meaningVi": "lách một giới hạn",
+          "example": "Users found a way to get around the download restriction.",
+          "exampleVi": "Người dùng đã tìm ra cách lách giới hạn tải xuống.",
+          "highlights": [
+            "get around the download restriction"
+          ]
+        },
+        {
+          "phrase": "no getting around it",
+          "meaningVi": "không thể phủ nhận",
+          "example": "There's no getting around it: the migration will take longer.",
+          "exampleVi": "Không thể phủ nhận: việc migrate sẽ mất nhiều thời gian hơn.",
+          "highlights": [
+            "no getting around it"
+          ]
+        },
+        {
+          "phrase": "get around an obstacle",
+          "meaningVi": "vượt qua chướng ngại",
+          "example": "We need a plan to get around the staffing shortage.",
+          "exampleVi": "Chúng ta cần một kế hoạch để vượt qua tình trạng thiếu nhân sự.",
+          "highlights": [
+            "get around the staffing shortage"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging session",
+          "en": "We can get around the rate limit by batching the requests into groups of fifty.",
+          "vi": "Chúng ta có thể lách giới hạn tốc độ bằng cách gom request thành nhóm năm mươi.",
+          "highlights": [
+            "get around"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer escalation",
+          "en": "There is no getting around the fact that the outage cost the client a day of sales.",
+          "vi": "Không thể phủ nhận sự thật rằng sự cố đã làm khách hàng mất một ngày doanh thu.",
+          "highlights": [
+            "getting around"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Rules and technology",
+          "en": "Some students try to get around exam rules with tiny earphones, but the schools are catching up.",
+          "vi": "Một số học sinh cố lách quy định thi bằng tai nghe nhỏ xíu, nhưng các trường đang bắt kịp.",
+          "highlights": [
+            "get around"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Tax and law",
+          "en": "Wealthy individuals often hire advisers to get around tax laws, which weakens public trust.",
+          "vi": "Những người giàu thường thuê cố vấn để lách luật thuế, điều làm giảm niềm tin của công chúng.",
+          "highlights": [
+            "get around"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "gets around",
+          "pastSimple": "got around",
+          "pastParticiple": "got around (UK) / gotten around (US)",
+          "presentParticiple": "getting around",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Nội động từ: không có tân ngữ. Thường kèm trạng từ chỉ cách/nơi: get around the city easily, get around by bike. Cũng nói về người lớn tuổi hoặc ốm đau: He can still get around without a stick."
+      },
+      "meaningVi": "Đi lại, di chuyển từ nơi này đến nơi khác.",
+      "definitionEn": "To travel or move from place to place within an area.",
+      "senseNoteVi": "Rất thường dùng khi nói về phương tiện và khả năng di chuyển trong thành phố: How do you get around? Cũng nói về người dùng thân thể khỏe để đi lại. Khác hẳn nghĩa lách khó khăn ở trên, nên dựa vào có tân ngữ hay không.",
+      "synonyms": [
+        {
+          "word": "travel around",
+          "meaningVi": "đi lại khắp nơi",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used for longer trips or touring an area; get around is more everyday.",
+          "example": "We travelled around Vietnam for two weeks."
+        },
+        {
+          "word": "move about",
+          "meaningVi": "di chuyển",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Focuses on the body's ability to move, especially for people who are old or hurt.",
+          "example": "He can still move about without a stick."
+        },
+        {
+          "word": "commute",
+          "meaningVi": "đi làm hằng ngày",
+          "partOfSpeech": "VERB",
+          "note": "Only for regular travel between home and work.",
+          "example": "I commute by bus."
+        },
+        {
+          "word": "navigate",
+          "meaningVi": "xoay xở tìm đường",
+          "partOfSpeech": "VERB",
+          "note": "Suggests finding your way, especially in unfamiliar places.",
+          "example": "It's easy to navigate the old town with a map."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "get around the city",
+          "meaningVi": "đi lại trong thành phố",
+          "example": "The metro makes it easy to get around the city.",
+          "exampleVi": "Tàu điện ngầm giúp đi lại trong thành phố rất dễ.",
+          "highlights": [
+            "get around the city"
+          ]
+        },
+        {
+          "phrase": "get around by motorbike",
+          "meaningVi": "đi lại bằng xe máy",
+          "example": "Many people in Hanoi get around by motorbike.",
+          "exampleVi": "Nhiều người ở Hà Nội đi lại bằng xe máy.",
+          "highlights": [
+            "get around by motorbike"
+          ]
+        },
+        {
+          "phrase": "easy to get around",
+          "meaningVi": "dễ đi lại",
+          "example": "Da Nang is small and easy to get around.",
+          "exampleVi": "Đà Nẵng nhỏ và dễ đi lại.",
+          "highlights": [
+            "easy to get around"
+          ]
+        },
+        {
+          "phrase": "hard to get around",
+          "meaningVi": "khó đi lại",
+          "example": "Without a car, it is hard to get around the suburbs.",
+          "exampleVi": "Không có xe thì khó đi lại ở vùng ngoại ô.",
+          "highlights": [
+            "hard to get around"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Visitor information",
+          "en": "Visitors can get around the campus on the free shuttle that leaves every ten minutes.",
+          "vi": "Khách có thể đi lại trong khuôn viên bằng xe đưa đón miễn phí, cứ mười phút một chuyến.",
+          "highlights": [
+            "get around"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Remote team offsite",
+          "en": "Rent a scooter if you want to get around quickly while you're in the city for the conference.",
+          "vi": "Hãy thuê xe máy nếu bạn muốn đi lại nhanh trong lúc ở thành phố dự hội nghị.",
+          "highlights": [
+            "get around"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Hometown",
+          "en": "In my hometown, most people get around by motorbike because buses are not frequent.",
+          "vi": "Ở quê tôi, phần lớn người dân đi lại bằng xe máy vì xe buýt không thường xuyên.",
+          "highlights": [
+            "get around"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Public transport",
+          "en": "Cities with reliable metro systems make it far easier for residents to get around without private cars.",
+          "vi": "Những thành phố có hệ thống tàu điện ngầm đáng tin cậy giúp cư dân đi lại dễ dàng hơn nhiều mà không cần xe riêng.",
+          "highlights": [
+            "get around"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "get around + obstacle / rule",
+      "example": "We found a way to get around the delay.",
+      "exampleVi": "Chúng tôi tìm ra cách vượt qua sự chậm trễ."
+    },
+    {
+      "pattern": "get around + place (+ by + vehicle)",
+      "example": "You can get around the island by boat.",
+      "exampleVi": "Bạn có thể đi lại quanh đảo bằng thuyền."
+    },
+    {
+      "pattern": "get around to + V-ing (nghĩa khác)",
+      "example": "I finally got around to answering the email.",
+      "exampleVi": "Cuối cùng tôi cũng có thời gian trả lời email."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We got around from the problem.",
+      "correct": "We got around the problem.",
+      "explanationVi": "Không dùng from; tân ngữ đi thẳng sau around."
+    },
+    {
+      "incorrect": "I got around to buy a gift.",
+      "correct": "I got around to buying a gift.",
+      "explanationVi": "Get around to đi với V-ing."
+    },
+    {
+      "incorrect": "We got the problem around.",
+      "correct": "We got around the problem.",
+      "explanationVi": "Nghĩa lách khó khăn không tách: tân ngữ đứng sau around."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "get around to",
+      "explanationVi": "Get around to + V-ing = cuối cùng cũng có thời gian làm việc đã định.",
+      "example": "I finally got around to fixing the tap."
+    },
+    {
+      "word": "get round",
+      "explanationVi": "Get round là dạng tiếng Anh Anh của get around trong nghĩa lách khó khăn.",
+      "example": "We got round the problem somehow."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral. Dùng cho cả giao tiếp thường ngày và công việc; trong văn viết trang trọng, circumvent hoặc travel around có thể phù hợp hơn.",
+  "ukUsNote": "British often uses get round for the problem sense; the past participle is got (UK) and gotten (US).",
+  "mnemonic": "Get around = \"đi vòng quanh\": đi vòng qua chướng ngại, hoặc đi vòng quanh thành phố.",
+  "usageNotes": [
+    "Nghĩa lách khó khăn rất hay gặp trong kỹ thuật: get around a limitation.",
+    "Còn nghĩa thứ ba (tin tức lan truyền: word gets around) không xếp đầy đủ ở đây."
+  ],
+  "relatedWords": [
+    "work around",
+    "bypass",
+    "circumvent",
+    "overcome",
+    "travel around",
+    "get round"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "inseparable",
+    "obstacles",
+    "transport"
+  ],
+  "wordFamily": []
+}

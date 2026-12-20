@@ -1,0 +1,337 @@
+{
+  "headword": "step in",
+  "lemma": "step in",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌstep ˈɪn/", "us": "/ˌstep ˈɪn/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "steps in",
+          "pastSimple": "stepped in",
+          "pastParticiple": "stepped in",
+          "presentParticiple": "stepping in",
+          "irregular": false
+        },
+        "prepositions": ["to"],
+        "notesVi": "Nội động từ, không tách được và không có tân ngữ. Có thể thêm to + động từ nguyên mẫu (step in to help) hoặc and + động từ (step in and fix). Nhớ gấp đôi p: stepped, stepping. Để nói can thiệp vào một việc cụ thể, dùng step in to + verb hoặc step in when/before + mệnh đề."
+      },
+      "meaningVi": "Can thiệp, nhảy vào giúp (hoặc ngăn chặn) khi có vấn đề, thường là để xử lý một tình huống đang xấu đi.",
+      "definitionEn": "To become involved in a difficult situation in order to help, stop it or make it better.",
+      "senseNoteVi": "Dùng khi ai đó (quản lý, chính phủ, đồng nghiệp) vào cuộc để giải quyết hoặc ngăn một vấn đề, thường vì người ban đầu không xử lý được. Hơi khác với intervene: step in thông dụng và thân mật hơn, và hay có nghĩa tích cực (đến giúp). Khác với step up (chủ động nhận trách nhiệm).",
+      "synonyms": [
+        {
+          "word": "intervene",
+          "meaningVi": "can thiệp",
+          "partOfSpeech": "VERB",
+          "note": "More formal. It can also sound negative, as in interfering in a fight or someone else's business. Step in often sounds more helpful and less formal.",
+          "example": "The government intervened to stop the price of rice from rising further."
+        },
+        {
+          "word": "get involved",
+          "meaningVi": "tham gia vào, nhúng tay vào",
+          "partOfSpeech": "PHRASE",
+          "note": "General: to start taking part in something. It does not have to be a problem, and it does not suggest that the help is needed urgently.",
+          "example": "The CEO got involved when the negotiations stalled."
+        },
+        {
+          "word": "step up",
+          "meaningVi": "đứng ra nhận trách nhiệm",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Not the same: step up means to volunteer and take more responsibility. Step in means to join an existing situation, often to rescue it.",
+          "example": "When our lead left, Mai stepped up and ran the team."
+        },
+        {
+          "word": "intercede",
+          "meaningVi": "can thiệp giúp ai",
+          "partOfSpeech": "VERB",
+          "note": "Formal; to speak or act on behalf of someone else, often to ask for mercy or to stop a conflict. Rare in everyday speech.",
+          "example": "The headteacher interceded on behalf of the student who had been suspended."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "step in to help",
+          "meaningVi": "nhảy vào giúp",
+          "example": "When the server crashed, a senior engineer stepped in to help.",
+          "exampleVi": "Khi server bị sập, một kỹ sư cấp cao đã nhảy vào giúp.",
+          "highlights": ["stepped in to help"]
+        },
+        {
+          "phrase": "step in and take over",
+          "meaningVi": "vào cuộc và tiếp quản",
+          "example": "The manager had to step in and take over the negotiations.",
+          "exampleVi": "Quản lý phải vào cuộc và tiếp quản cuộc đàm phán.",
+          "highlights": ["step in and take over"]
+        },
+        {
+          "phrase": "step in before it's too late",
+          "meaningVi": "can thiệp trước khi quá muộn",
+          "example": "Someone should step in before the conflict gets worse.",
+          "exampleVi": "Ai đó nên can thiệp trước khi xung đột trở nên tệ hơn.",
+          "highlights": ["step in before the conflict gets worse"]
+        },
+        {
+          "phrase": "the government steps in",
+          "meaningVi": "chính phủ can thiệp",
+          "example": "The government stepped in to protect small farmers from falling prices.",
+          "exampleVi": "Chính phủ đã can thiệp để bảo vệ nông dân nhỏ khỏi giá giảm.",
+          "highlights": ["government stepped in"]
+        },
+        {
+          "phrase": "step in to stop",
+          "meaningVi": "can thiệp để ngăn",
+          "example": "The referee stepped in to stop the argument between the two players.",
+          "exampleVi": "Trọng tài đã can thiệp để ngăn cuộc tranh cãi giữa hai cầu thủ.",
+          "highlights": ["stepped in to stop"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team conflict",
+          "en": "The two developers couldn't agree on the API design, so the tech lead stepped in and made a decision.",
+          "vi": "Hai lập trình viên không thể thống nhất về thiết kế API, nên tech lead đã vào cuộc và đưa ra quyết định.",
+          "highlights": ["stepped in"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident response",
+          "en": "If the on-call engineer needs help, someone from the platform team should step in early rather than wait.",
+          "vi": "Nếu kỹ sư trực cần giúp, một người từ nhóm platform nên vào cuộc sớm thay vì chờ đợi.",
+          "highlights": ["step in"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "I'd prefer to handle the client call myself, but could you step in if it gets difficult?",
+          "vi": "Mình muốn tự xử lý cuộc gọi với khách hàng, nhưng anh có thể vào giúp nếu mọi chuyện trở nên khó khăn không?",
+          "highlights": ["step in"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you helped someone",
+          "en": "My friend was being treated unfairly by a shop assistant, so I stepped in and explained the situation politely.",
+          "vi": "Bạn tôi bị nhân viên cửa hàng đối xử không công bằng, nên tôi đã lên tiếng và giải thích tình hình một cách lịch sự.",
+          "highlights": ["stepped in"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government – Public health",
+          "en": "When private companies fail to provide affordable housing, governments should step in to prevent a serious shortage.",
+          "vi": "Khi các công ty tư nhân không cung cấp được nhà ở giá phải chăng, chính phủ nên can thiệp để ngăn tình trạng thiếu hụt nghiêm trọng.",
+          "highlights": ["step in"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family",
+          "en": "My little brother and I were arguing about the remote control until Mum stepped in.",
+          "vi": "Em trai tôi và tôi cãi nhau về cái điều khiển ti vi cho đến khi mẹ can thiệp.",
+          "highlights": ["stepped in"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "stay out of",
+          "meaningVi": "đứng ngoài, không can thiệp",
+          "note": "To avoid becoming involved in something."
+        },
+        {
+          "word": "stand by",
+          "meaningVi": "đứng nhìn, không làm gì",
+          "note": "To watch something happen without taking action."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "steps in",
+          "pastSimple": "stepped in",
+          "pastParticiple": "stepped in",
+          "presentParticiple": "stepping in",
+          "irregular": false
+        },
+        "prepositions": ["for", "as"],
+        "notesVi": "Nội động từ. Thường đi với for + người được thay thế (step in for someone) hoặc as + vai trò (step in as manager). Hay có cụm at short notice, at the last minute."
+      },
+      "meaningVi": "Thay thế, đảm nhận tạm thời vị trí hoặc công việc của người khác (thường vì họ vắng mặt đột xuất).",
+      "definitionEn": "To take someone's place or do their job for a short time because they cannot be there.",
+      "senseNoteVi": "Khác với nghĩa 1 (can thiệp vào vấn đề): nghĩa này là thay người vắng mặt, tạm thời, thường nói at short notice hoặc at the last minute. Không có ý có vấn đề giữa hai bên.",
+      "synonyms": [
+        {
+          "word": "fill in",
+          "meaningVi": "làm thay tạm thời",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very close: fill in for someone means to do their job temporarily. It is neutral, whereas step in often suggests a sudden or urgent need.",
+          "example": "Hoa filled in for the receptionist while she was at lunch."
+        },
+        {
+          "word": "stand in",
+          "meaningVi": "thay thế (tạm thời)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Almost the same: stand in for someone. Slightly more common when the replacement does a specific role at an event or a show.",
+          "example": "A young actor stood in for the lead during the rehearsal."
+        },
+        {
+          "word": "substitute for",
+          "meaningVi": "thay thế cho",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Formal and can refer to things as well as people, such as sports players. Step in is used mostly for people in work situations.",
+          "example": "Nam substituted for the injured player in the second half."
+        },
+        {
+          "word": "cover for",
+          "meaningVi": "làm thay, đỡ việc giúp",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used when you do someone's work while they are away. It can also mean hiding someone's mistake, so context matters.",
+          "example": "Can you cover for me on Friday? I have a dentist appointment."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "step in for someone",
+          "meaningVi": "thay thế ai",
+          "example": "I was asked to step in for a colleague who had fallen ill.",
+          "exampleVi": "Tôi được nhờ thay một đồng nghiệp bị ốm.",
+          "highlights": ["step in for a colleague"]
+        },
+        {
+          "phrase": "step in at the last minute",
+          "meaningVi": "vào thay vào phút chót",
+          "example": "A local singer stepped in at the last minute when the band cancelled.",
+          "exampleVi": "Một ca sĩ địa phương đã vào thay vào phút chót khi ban nhạc hủy.",
+          "highlights": ["stepped in at the last minute"]
+        },
+        {
+          "phrase": "step in at short notice",
+          "meaningVi": "thay thế ở thời điểm gấp",
+          "example": "She stepped in at short notice to lead the workshop.",
+          "exampleVi": "Cô ấy đã nhận dẫn dắt buổi workshop vào lúc rất gấp.",
+          "highlights": ["stepped in at short notice"]
+        },
+        {
+          "phrase": "step in as",
+          "meaningVi": "đảm nhận vai trò",
+          "example": "The deputy stepped in as interim director until a replacement was found.",
+          "exampleVi": "Phó giám đốc đảm nhận vai trò giám đốc lâm thời cho đến khi tìm được người thay thế.",
+          "highlights": ["stepped in as interim director"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint demo",
+          "en": "Linh is sick today, so I'll step in and run the sprint demo for her.",
+          "vi": "Hôm nay Linh bị ốm, nên mình sẽ vào thay và trình bày buổi demo sprint giúp cô ấy.",
+          "highlights": ["step in"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team lead absence",
+          "en": "While our manager is on leave, Khoa will step in as the point of contact for the client.",
+          "vi": "Trong lúc quản lý nghỉ phép, Khoa sẽ đảm nhận vai trò đầu mối liên hệ với khách hàng.",
+          "highlights": ["step in"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a team",
+          "en": "Thank you to Duc for stepping in at short notice to present the architecture proposal.",
+          "vi": "Cảm ơn Đức đã nhận trình bày đề xuất kiến trúc vào lúc rất gấp.",
+          "highlights": ["stepping in"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Sports",
+          "en": "One of our players hurt his ankle before the badminton tournament, so I stepped in for him at the last minute.",
+          "vi": "Một người trong đội bị đau mắt cá trước giải cầu lông, nên tôi vào thay cậu ấy vào phút chót.",
+          "highlights": ["stepped in"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "School",
+          "en": "The teacher was stuck in traffic, so the head of year stepped in to start the class.",
+          "vi": "Cô giáo bị kẹt xe, nên giáo viên chủ nhiệm khối vào dạy thay để bắt đầu lớp học.",
+          "highlights": ["stepped in"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "step", "partOfSpeech": "NOUN", "meaningVi": "bước đi; bước (trong quy trình)" },
+    { "word": "step", "partOfSpeech": "VERB", "meaningVi": "bước" },
+    { "word": "intervention", "partOfSpeech": "NOUN", "meaningVi": "sự can thiệp" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "step in + to + infinitive",
+      "example": "The bank stepped in to rescue the company.",
+      "exampleVi": "Ngân hàng đã vào cuộc để cứu công ty."
+    },
+    {
+      "pattern": "step in + and + verb",
+      "example": "Someone has to step in and calm everyone down.",
+      "exampleVi": "Phải có ai đó vào cuộc và làm mọi người bình tĩnh lại."
+    },
+    {
+      "pattern": "step in for + someone (+ at short notice)",
+      "example": "She stepped in for the keynote speaker at short notice.",
+      "exampleVi": "Cô ấy đã thay diễn giả chính vào lúc rất gấp."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The manager stepped in the argument.",
+      "correct": "The manager stepped in to stop the argument.",
+      "explanationVi": "Step in là nội động từ, không đặt trực tiếp một danh từ sau nó. Dùng step in to + động từ, hoặc step into (bước vào nơi chốn)."
+    },
+    {
+      "incorrect": "I stepped in instead him.",
+      "correct": "I stepped in for him.",
+      "explanationVi": "Muốn nói \"thay ai\" thì dùng step in for + người, không dùng instead."
+    },
+    {
+      "incorrect": "Our manager steps in all our tasks.",
+      "correct": "Our manager steps in on all our tasks.",
+      "explanationVi": "Muốn nói can thiệp vào việc gì thì dùng step in on / step in to + động từ, không đặt tân ngữ trực tiếp."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "step up",
+      "explanationVi": "Step up = chủ động đứng ra nhận thêm trách nhiệm. Step in = vào cuộc để giúp, ngăn chặn hoặc thay thế.",
+      "example": "When the crisis began, the CFO stepped in; the junior analysts stepped up."
+    },
+    {
+      "word": "step into",
+      "explanationVi": "Step into = bước vào (nơi chốn), hoặc nhận một vai trò mới (step into a role). Step in không có tân ngữ.",
+      "example": "She stepped into her mother's role as head of the company."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; common in speech, news and workplace English. In formal writing, \"intervene\" may be preferred.",
+  "ukUsNote": "Used in the same way in British and American English.",
+  "mnemonic": "step = bước, in = vào trong: \"step in\" là bước vào giữa một tình huống đang diễn ra → can thiệp hoặc thay thế.",
+  "usageNotes": [
+    "Nghĩa 1 (can thiệp) hay có chủ ngữ là quản lý, chính phủ, trọng tài, bố mẹ.",
+    "Nghĩa 2 (thay thế) thường đi với for + người và at short notice."
+  ],
+  "relatedWords": ["intervene", "step up", "step into", "fill in", "stand in", "cover for"],
+  "tags": ["phrasal-verb", "inseparable", "multi-sense", "problem-solving"]
+}

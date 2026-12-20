@@ -1,0 +1,338 @@
+{
+  "headword": "screen out",
+  "lemma": "screen out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌskriːn ˈaʊt/", "us": "/ˌskriːn ˈaʊt/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "screens out",
+          "pastSimple": "screened out",
+          "pastParticiple": "screened out",
+          "presentParticiple": "screening out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Cụm động từ tách được: screen out unsuitable applicants / screen unsuitable applicants out. Đại từ đứng giữa: screen them out. Dạng bị động rất hay gặp: be screened out. Thường gặp với tân ngữ: candidates, applicants, spam, risks, unsuitable people."
+      },
+      "meaningVi": "Sàng lọc loại bỏ, cho những thứ/người không đạt tiêu chuẩn bị chặn lại ngay từ đầu bằng một bước kiểm tra hay bộ lọc.",
+      "definitionEn": "To check people or things with a test or filter and stop the unsuitable ones from getting through.",
+      "senseNoteVi": "Nhấn mạnh có một \"cổng\" hoặc bước kiểm tra phía trước: những thứ không đạt sẽ bị chặn lại trước khi vào. Dùng cho hồ sơ ứng viên, thư rác, người có nguy cơ, nội dung độc hại. Khác với weed out: weed out là nhổ bỏ những thứ kém/tồi trong một nhóm đã có sẵn.",
+      "synonyms": [
+        {
+          "word": "filter out",
+          "meaningVi": "lọc bỏ",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very close; often used for data, noise and messages passing through a filter (filter out spam). Screen out is more common when people are judged or tested.",
+          "example": "The software filters out most spam before it reaches your inbox."
+        },
+        {
+          "word": "exclude",
+          "meaningVi": "loại trừ",
+          "partOfSpeech": "VERB",
+          "note": "Formal and general: to keep someone or something out for any reason. It does not suggest a test or a check, as screen out does.",
+          "example": "The study excluded patients under the age of eighteen."
+        },
+        {
+          "word": "vet",
+          "meaningVi": "kiểm tra, thẩm tra kỹ",
+          "partOfSpeech": "VERB",
+          "note": "To check a person or plan carefully for problems before approving it. Vet does not say that the unsuitable ones are removed.",
+          "example": "All volunteers are vetted before they work with children."
+        },
+        {
+          "word": "block",
+          "meaningVi": "chặn",
+          "partOfSpeech": "VERB",
+          "note": "Stops something from entering or passing, without suggesting that a test decided it. Screen out means the stopping is the result of a check.",
+          "example": "The firewall blocks traffic from unknown addresses."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "screen out candidates",
+          "meaningVi": "loại ứng viên không phù hợp",
+          "example": "A short online test helps us screen out candidates who lack basic skills.",
+          "exampleVi": "Một bài kiểm tra ngắn trực tuyến giúp chúng tôi loại những ứng viên thiếu kỹ năng cơ bản.",
+          "highlights": ["screen out candidates"]
+        },
+        {
+          "phrase": "screen out spam",
+          "meaningVi": "lọc bỏ thư rác",
+          "example": "The new email filter screens out spam with very few mistakes.",
+          "exampleVi": "Bộ lọc email mới lọc bỏ thư rác với rất ít sai sót.",
+          "highlights": ["screens out spam"]
+        },
+        {
+          "phrase": "screen out unsuitable applicants",
+          "meaningVi": "loại những đơn không phù hợp",
+          "example": "The form includes one question to screen out unsuitable applicants early.",
+          "exampleVi": "Biểu mẫu có một câu hỏi để loại sớm những đơn không phù hợp.",
+          "highlights": ["screen out unsuitable applicants"]
+        },
+        {
+          "phrase": "be screened out",
+          "meaningVi": "bị loại ở vòng sàng lọc",
+          "example": "Many good applications are screened out simply because they lack a keyword.",
+          "exampleVi": "Nhiều hồ sơ tốt bị loại ở vòng sàng lọc chỉ vì thiếu một từ khóa.",
+          "highlights": ["are screened out"]
+        },
+        {
+          "phrase": "screen out harmful content",
+          "meaningVi": "chặn nội dung có hại",
+          "example": "Parents can install software that screens out harmful content from children's tablets.",
+          "exampleVi": "Phụ huynh có thể cài phần mềm chặn nội dung có hại trên máy tính bảng của trẻ.",
+          "highlights": ["screens out harmful content"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Hiring process",
+          "en": "We added a small coding exercise to screen out applicants before we spend time on interviews.",
+          "vi": "Chúng tôi thêm một bài code nhỏ để sàng lọc loại bớt ứng viên trước khi mất thời gian phỏng vấn.",
+          "highlights": ["screen out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Reviewing a log pipeline",
+          "en": "The pipeline screens out test traffic, so the dashboards only show real customer requests.",
+          "vi": "Pipeline loại bỏ traffic thử nghiệm, nên dashboard chỉ hiển thị các request thật của khách hàng.",
+          "highlights": ["screens out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to the security team",
+          "en": "Can we add a rule to screen out sign-ups that use disposable email addresses?",
+          "vi": "Chúng ta có thể thêm một rule để chặn các lượt đăng ký dùng email dùng một lần không?",
+          "highlights": ["screen out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and communication",
+          "en": "My email program screens out junk mail automatically, which saves me a lot of time every morning.",
+          "vi": "Chương trình email của tôi tự động lọc bỏ thư rác, giúp tôi tiết kiệm rất nhiều thời gian mỗi sáng.",
+          "highlights": ["screens out"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – Recruitment",
+          "en": "Automated systems that screen out applicants by keyword may reject people who are in fact well qualified.",
+          "vi": "Các hệ thống tự động loại ứng viên theo từ khóa có thể từ chối những người thực ra rất đủ năng lực.",
+          "highlights": ["screen out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone calls",
+          "en": "My phone now screens out calls from unknown numbers, so I rarely answer scam calls.",
+          "vi": "Điện thoại của mình giờ chặn những cuộc gọi từ số lạ nên mình hiếm khi nghe cuộc gọi lừa đảo.",
+          "highlights": ["screens out"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "let through",
+          "meaningVi": "cho qua",
+          "note": "To allow something to pass a check."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "screens out",
+          "pastSimple": "screened out",
+          "pastParticiple": "screened out",
+          "presentParticiple": "screening out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Tân ngữ là vật như light, noise, glare, sun, rays. Tách được: screen out the noise / screen the noise out. Chủ ngữ thường là vật che chắn: curtains, glasses, a wall, headphones."
+      },
+      "meaningVi": "Che chắn, chặn không cho (ánh sáng, tiếng ồn, tia) lọt vào.",
+      "definitionEn": "To stop light, noise or something harmful from reaching a person or a place by putting something in the way.",
+      "senseNoteVi": "Nghĩa vật lý: có một vật che chắn. Cũng dùng nghĩa bóng: screen out distractions (không để những thứ gây xao nhãng lọt vào). Khác với nghĩa 1: không có bước kiểm tra tiêu chuẩn, chỉ là che chắn.",
+      "synonyms": [
+        {
+          "word": "block out",
+          "meaningVi": "chặn, che (ánh sáng, tiếng ồn)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very close and more common in everyday speech for noise and light (block out the sun). Block out can also mean to ignore a memory or a thought.",
+          "example": "I wear headphones to block out the noise in the open office."
+        },
+        {
+          "word": "shut out",
+          "meaningVi": "ngăn không cho lọt vào",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Stronger: to keep something out completely, sometimes also a person or an emotion. Not limited to physical barriers.",
+          "example": "Thick curtains shut out the street lights."
+        },
+        {
+          "word": "shield",
+          "meaningVi": "che chắn, bảo vệ",
+          "partOfSpeech": "VERB",
+          "note": "Used with from: shield someone or something from something harmful. It focuses on protection, not just on blocking.",
+          "example": "The tall fence shields the garden from the wind."
+        },
+        {
+          "word": "muffle",
+          "meaningVi": "làm giảm tiếng",
+          "partOfSpeech": "VERB",
+          "note": "Only for sound, and it makes the sound quieter rather than removing it, unlike screen out.",
+          "example": "The thick walls muffled the noise from the street."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "screen out noise",
+          "meaningVi": "chặn tiếng ồn",
+          "example": "These earplugs screen out most of the noise on night buses.",
+          "exampleVi": "Loại nút tai này chặn phần lớn tiếng ồn trên xe buýt đêm.",
+          "highlights": ["screen out most of the noise"]
+        },
+        {
+          "phrase": "screen out light",
+          "meaningVi": "chặn ánh sáng",
+          "example": "Blackout curtains screen out light so I can sleep during the day after a night shift.",
+          "exampleVi": "Rèm cản sáng chặn ánh sáng nên tôi có thể ngủ ban ngày sau ca đêm.",
+          "highlights": ["screen out light"]
+        },
+        {
+          "phrase": "screen out distractions",
+          "meaningVi": "chặn những thứ gây xao nhãng",
+          "example": "She turns off notifications to screen out distractions while she studies.",
+          "exampleVi": "Cô ấy tắt thông báo để chặn những thứ gây xao nhãng khi học.",
+          "highlights": ["screen out distractions"]
+        },
+        {
+          "phrase": "screen out UV rays",
+          "meaningVi": "chặn tia cực tím",
+          "example": "A good pair of sunglasses should screen out UV rays completely.",
+          "exampleVi": "Một chiếc kính râm tốt phải chặn hoàn toàn tia cực tím.",
+          "highlights": ["screen out UV rays"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Working in an open office",
+          "en": "I put on my headphones to screen out the chatter so I can concentrate on the code review.",
+          "vi": "Mình đeo tai nghe để chặn tiếng nói chuyện ồn ào, nhờ đó tập trung vào buổi code review.",
+          "highlights": ["screen out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Remote work setup",
+          "en": "A second monitor didn't help me focus, but a plain wall behind the desk screens out a lot of visual noise.",
+          "vi": "Màn hình thứ hai không giúp mình tập trung, nhưng một bức tường trơn sau bàn làm việc chặn được rất nhiều thứ gây rối mắt.",
+          "highlights": ["screens out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking about focus time",
+          "en": "During incident calls, it is important to screen out side conversations and listen only to the person leading.",
+          "vi": "Trong các cuộc gọi xử lý sự cố, điều quan trọng là phải gạt đi những cuộc trò chuyện bên lề và chỉ nghe người điều phối.",
+          "highlights": ["screen out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Study and concentration",
+          "en": "When I revise, I put on soft music to screen out the sounds from the street.",
+          "vi": "Khi ôn bài, tôi bật nhạc nhẹ để át đi tiếng ồn ngoài đường.",
+          "highlights": ["screen out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Summer",
+          "en": "We hung bamboo blinds on the balcony to screen out the afternoon sun.",
+          "vi": "Chúng tôi treo rèm tre ở ban công để chắn nắng chiều.",
+          "highlights": ["screen out"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "let in",
+          "meaningVi": "cho lọt vào",
+          "note": "To allow light, sound or air to enter."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "screen", "partOfSpeech": "NOUN", "meaningVi": "màn hình; tấm chắn" },
+    { "word": "screen", "partOfSpeech": "VERB", "meaningVi": "sàng lọc; chiếu (phim); che chắn" },
+    { "word": "screening", "partOfSpeech": "NOUN", "meaningVi": "sự sàng lọc, tầm soát; buổi chiếu phim" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "screen out + noun (candidates / spam / noise)",
+      "example": "The system screens out duplicate orders.",
+      "exampleVi": "Hệ thống loại bỏ các đơn hàng trùng lặp."
+    },
+    {
+      "pattern": "screen + noun + out",
+      "example": "The filter screens harmful emails out before staff see them.",
+      "exampleVi": "Bộ lọc chặn các email có hại trước khi nhân viên nhìn thấy chúng."
+    },
+    {
+      "pattern": "be screened out (by + a test / filter)",
+      "example": "Several applicants were screened out by the first test.",
+      "exampleVi": "Một số ứng viên bị loại ở bài kiểm tra đầu tiên."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to screen out them early.",
+      "correct": "We need to screen them out early.",
+      "explanationVi": "Đại từ tân ngữ (them, it) phải nằm giữa screen và out."
+    },
+    {
+      "incorrect": "The test screened out the candidates from the process.",
+      "correct": "The test screened out the candidates.",
+      "explanationVi": "Screen out đã mang nghĩa \"loại ra\", không cần thêm from the process."
+    },
+    {
+      "incorrect": "The curtains screen out from the sunlight.",
+      "correct": "The curtains screen out the sunlight.",
+      "explanationVi": "Screen out là ngoại động từ: theo sau là thứ bị chặn, không dùng from."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "weed out",
+      "explanationVi": "Screen out = chặn những thứ không đạt khi đi qua một bước kiểm tra (cổng vào). Weed out = nhổ bỏ những thứ kém, yếu trong một nhóm đã có sẵn.",
+      "example": "The test screens out weak applicants at the start; later, managers weed out underperformers from the team."
+    },
+    {
+      "word": "screen",
+      "explanationVi": "Screen (một mình) cũng có nghĩa kiểm tra sức khỏe, chiếu phim hoặc kiểm tra lý lịch, nên có thể chưa chắc loại bỏ ai. Screen out luôn có ý loại bỏ.",
+      "example": "Doctors screen patients for diabetes every year."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; common in HR, software, medical and research contexts. Fine for both spoken and written English.",
+  "ukUsNote": "Used in the same way in British and American English; in the US it is also common for sorting candidates in hiring.",
+  "mnemonic": "screen = màn chắn/cái sàng, out = ra ngoài: \"screen out\" là đặt một cái sàng ở cửa, thứ không đạt bị giữ lại bên ngoài.",
+  "usageNotes": [
+    "Nghĩa 1 hay dùng trong tuyển dụng và phần mềm; nghĩa 2 hay dùng khi nói về tiếng ồn, ánh sáng.",
+    "Nhớ phân biệt với screen (kiểm tra) và screen for (tầm soát một bệnh): screen for cancer."
+  ],
+  "relatedWords": ["filter out", "weed out", "vet", "block out", "shut out", "screening"],
+  "tags": ["phrasal-verb", "separable", "multi-sense", "problem-solving"]
+}

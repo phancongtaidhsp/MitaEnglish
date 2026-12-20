@@ -1,0 +1,400 @@
+{
+  "headword": "free up",
+  "lemma": "free up",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Work and projects",
+  "subtopic": "Making time, money or capacity available",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌfriː ˈʌp/",
+    "us": "/ˌfriː ˈʌp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "frees up",
+          "pastSimple": "freed up",
+          "pastParticiple": "freed up",
+          "presentParticiple": "freeing up",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Tách được: free up time, free time up; với đại từ phải tách: free it up. Tân ngữ thường là time, money, budget, staff, resources. Bị động: Time was freed up."
+      },
+      "meaningVi": "Làm cho có thời gian, tiền, nhân lực hoặc nguồn lực để dùng vào việc khác.",
+      "definitionEn": "To make time, money or people available so that they can be used for something else.",
+      "senseNoteVi": "Dùng khi nói về tự động hóa, ủy quyền, cắt giảm hoặc sắp xếp lại để có thêm thời gian hoặc ngân sách. Khác sense 2: nói về nguồn lực trừu tượng, không phải không gian vật lý hay bộ nhớ.",
+      "synonyms": [
+        {
+          "word": "release",
+          "meaningVi": "giải phóng, cấp",
+          "partOfSpeech": "VERB",
+          "note": "Often for money or people that were reserved; sounds more formal.",
+          "example": "The bank released extra funds for the project."
+        },
+        {
+          "word": "make available",
+          "meaningVi": "làm sẵn có",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and more general; does not suggest that something was previously taken up.",
+          "example": "The library made more study rooms available during exams."
+        },
+        {
+          "word": "spare",
+          "meaningVi": "dành ra",
+          "partOfSpeech": "VERB",
+          "note": "Used with time or effort given to someone, not with systems or budgets.",
+          "example": "Could you spare ten minutes to review this?"
+        },
+        {
+          "word": "set aside",
+          "meaningVi": "dành riêng",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Stresses reserving time or money for a particular use in advance.",
+          "example": "I set aside an hour each morning to study English."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "free up time",
+          "meaningVi": "có thêm thời gian",
+          "example": "Automating the report freed up time for the whole team.",
+          "exampleVi": "Việc tự động hóa báo cáo giúp cả đội có thêm thời gian.",
+          "highlights": [
+            "freed up time"
+          ]
+        },
+        {
+          "phrase": "free up budget",
+          "meaningVi": "dành ra ngân sách",
+          "example": "Cancelling the unused licences will free up budget for training.",
+          "exampleVi": "Hủy các license không dùng sẽ dành ra ngân sách cho đào tạo.",
+          "highlights": [
+            "free up budget"
+          ]
+        },
+        {
+          "phrase": "free up resources",
+          "meaningVi": "giải phóng nguồn lực",
+          "example": "We need to free up resources before we start the new project.",
+          "exampleVi": "Chúng ta cần giải phóng nguồn lực trước khi bắt đầu dự án mới.",
+          "highlights": [
+            "free up resources"
+          ]
+        },
+        {
+          "phrase": "free up your schedule",
+          "meaningVi": "dọn lịch",
+          "example": "I'll free up my schedule on Thursday so we can meet.",
+          "exampleVi": "Mình sẽ dọn lịch thứ Năm để chúng ta gặp nhau.",
+          "highlights": [
+            "free up my schedule"
+          ]
+        },
+        {
+          "phrase": "free someone up to do something",
+          "meaningVi": "giúp ai rảnh để làm việc khác",
+          "example": "The new hire freed me up to focus on design.",
+          "exampleVi": "Nhân viên mới giúp tôi rảnh để tập trung vào thiết kế.",
+          "highlights": [
+            "freed me up"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "If we drop the legacy report, we'll free up two days for the new onboarding flow.",
+          "vi": "Nếu bỏ báo cáo cũ, chúng ta sẽ có thêm hai ngày cho luồng onboarding mới.",
+          "highlights": [
+            "free up two days"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Delegation",
+          "en": "Handing code reviews to the seniors would free up the tech lead to plan the architecture.",
+          "vi": "Giao việc review code cho các bạn senior sẽ giúp tech lead rảnh để lên kiến trúc.",
+          "highlights": [
+            "free up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Budget discussion",
+          "en": "Moving to a cheaper hosting plan freed up enough money to hire a part-time tester.",
+          "vi": "Chuyển sang gói hosting rẻ hơn đã dành ra đủ tiền thuê một tester bán thời gian.",
+          "highlights": [
+            "freed up enough money"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Time management",
+          "en": "I use a rice cooker with a timer, which frees up my evenings so I can practise my English.",
+          "vi": "Tôi dùng nồi cơm có hẹn giờ, nhờ vậy buổi tối rảnh để luyện tiếng Anh.",
+          "highlights": [
+            "frees up my evenings"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and work",
+          "en": "Automation can free up employees from repetitive tasks, allowing them to concentrate on creative problem solving.",
+          "vi": "Tự động hóa có thể giải phóng nhân viên khỏi các việc lặp lại để họ tập trung vào giải quyết vấn đề sáng tạo.",
+          "highlights": [
+            "free up employees"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weekend plans",
+          "en": "Let's free up Saturday afternoon so that we can finally visit your grandparents.",
+          "vi": "Chúng ta dành chiều thứ Bảy ra để cuối cùng cũng thăm ông bà bạn nhé.",
+          "highlights": [
+            "free up Saturday afternoon"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "tie up",
+          "meaningVi": "chiếm dụng",
+          "note": "To use resources or time so that they are not available."
+        },
+        {
+          "word": "use up",
+          "meaningVi": "dùng hết",
+          "note": "To consume all of something."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "frees up",
+          "pastSimple": "freed up",
+          "pastParticiple": "freed up",
+          "presentParticiple": "freeing up",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Tách được: free up space, free memory up. Thường nói về máy tính (disk space, memory, RAM) hoặc chỗ vật lý (a seat, a room). Bị động: Space was freed up."
+      },
+      "meaningVi": "Giải phóng chỗ trống hoặc dung lượng đang bị chiếm (ổ đĩa, bộ nhớ, phòng, chỗ ngồi).",
+      "definitionEn": "To make a place, space or computer storage empty so that it can be used again.",
+      "senseNoteVi": "Dùng khi dọn dung lượng, giải phóng RAM, tắt tiến trình, hoặc trả lại phòng, bàn, phương tiện. Có thể dùng cho thiết bị đang bận: free up the line (giải phóng đường dây).",
+      "synonyms": [
+        {
+          "word": "clear",
+          "meaningVi": "dọn sạch",
+          "partOfSpeech": "VERB",
+          "note": "Simple and neutral; clear a disk or table. Does not suggest that the space can then be reused as strongly.",
+          "example": "Please clear your desk before you leave."
+        },
+        {
+          "word": "empty",
+          "meaningVi": "làm trống",
+          "partOfSpeech": "VERB",
+          "note": "More physical; means to take everything out of a container.",
+          "example": "He emptied the trash folder to save space."
+        },
+        {
+          "word": "vacate",
+          "meaningVi": "bỏ trống, rời khỏi",
+          "partOfSpeech": "VERB",
+          "note": "Formal; used when a person leaves a room, seat or property.",
+          "example": "Guests must vacate their rooms by noon."
+        },
+        {
+          "word": "release",
+          "meaningVi": "giải phóng",
+          "partOfSpeech": "VERB",
+          "note": "Common in computing for memory or locks; neutral and technical.",
+          "example": "The program failed to release memory after each request."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "free up disk space",
+          "meaningVi": "giải phóng dung lượng ổ đĩa",
+          "example": "Deleting old logs freed up disk space on the server.",
+          "exampleVi": "Xóa log cũ đã giải phóng dung lượng ổ đĩa trên server.",
+          "highlights": [
+            "freed up disk space"
+          ]
+        },
+        {
+          "phrase": "free up memory",
+          "meaningVi": "giải phóng bộ nhớ",
+          "example": "Closing the browser tabs will free up memory for the build.",
+          "exampleVi": "Đóng các tab trình duyệt sẽ giải phóng bộ nhớ cho bản build.",
+          "highlights": [
+            "free up memory"
+          ]
+        },
+        {
+          "phrase": "free up a seat",
+          "meaningVi": "nhường chỗ ngồi",
+          "example": "A student left early and freed up a seat in the front row.",
+          "exampleVi": "Một học sinh về sớm và nhường lại một chỗ ở hàng đầu.",
+          "highlights": [
+            "freed up a seat"
+          ]
+        },
+        {
+          "phrase": "free up a line",
+          "meaningVi": "giải phóng đường dây",
+          "example": "Please hang up to free up the line for emergency calls.",
+          "exampleVi": "Vui lòng gác máy để giải phóng đường dây cho các cuộc gọi khẩn cấp.",
+          "highlights": [
+            "free up the line"
+          ]
+        },
+        {
+          "phrase": "free up storage",
+          "meaningVi": "giải phóng dung lượng lưu trữ",
+          "example": "Archiving old photos freed up storage on my phone.",
+          "exampleVi": "Lưu trữ ảnh cũ đã giải phóng dung lượng trên điện thoại của tôi.",
+          "highlights": [
+            "freed up storage"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident on a server",
+          "en": "The pod kept crashing, so I deleted old images to free up some space on the node.",
+          "vi": "Pod cứ crash nên mình xóa các image cũ để giải phóng chút dung lượng trên node.",
+          "highlights": [
+            "free up some space"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance tuning",
+          "en": "Caching the results freed up memory because the service no longer built the same list twice.",
+          "vi": "Cache kết quả đã giải phóng bộ nhớ vì dịch vụ không còn dựng cùng một danh sách hai lần.",
+          "highlights": [
+            "freed up memory"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Meeting room booking",
+          "en": "Could you free up the large room by three? The client will arrive early.",
+          "vi": "Bạn trả phòng họp lớn trước ba giờ được không? Khách sẽ đến sớm.",
+          "highlights": [
+            "free up the large room"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone storage",
+          "en": "I couldn't take a photo of the sunset until I freed up some storage on my phone.",
+          "vi": "Tôi không chụp được ảnh hoàng hôn cho đến khi giải phóng bớt dung lượng điện thoại.",
+          "highlights": [
+            "freed up some storage"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fill up",
+          "meaningVi": "làm đầy",
+          "note": "To make something full."
+        },
+        {
+          "word": "take up",
+          "meaningVi": "chiếm (chỗ, thời gian)",
+          "note": "To use or occupy space or time."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "free up + time / money / space",
+      "example": "We freed up some time.",
+      "exampleVi": "Chúng tôi dành ra được chút thời gian."
+    },
+    {
+      "pattern": "free + noun + up",
+      "example": "She freed the afternoon up.",
+      "exampleVi": "Cô ấy dọn trống buổi chiều."
+    },
+    {
+      "pattern": "free up + someone + to + verb",
+      "example": "It freed us up to focus on testing.",
+      "exampleVi": "Việc đó giúp chúng tôi rảnh để tập trung kiểm thử."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to free time up for.",
+      "correct": "We need to free up time for the project.",
+      "explanationVi": "Phải có tân ngữ và giới từ for cho việc cụ thể: free up time for something."
+    },
+    {
+      "incorrect": "She freed up me.",
+      "correct": "She freed me up.",
+      "explanationVi": "Đại từ đứng giữa free và up."
+    },
+    {
+      "incorrect": "Please free the memory off.",
+      "correct": "Please free up the memory.",
+      "explanationVi": "Đúng là free up, không phải free off."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "free",
+      "explanationVi": "Free (không có up) là thả tự do hoặc miễn phí: free a prisoner; free up nhấn mạnh việc làm có sẵn để dùng.",
+      "example": "The rescuers freed the driver from the car."
+    },
+    {
+      "word": "set free",
+      "explanationVi": "Set free là thả ra cho tự do; không phải tạo thêm thời gian hay chỗ trống.",
+      "example": "They set the birds free."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; common in business and technical English.",
+  "ukUsNote": "Same in both varieties.",
+  "mnemonic": "free (trống) + up (lên): làm cho nguồn lực \"trống\" lên để dùng vào việc khác.",
+  "usageNotes": [
+    "Cụm \"free up some time\" rất hay dùng khi xin ai dành thời gian.",
+    "Trong IT, \"free up memory\" nghĩa là giải phóng bộ nhớ, không phải mua thêm."
+  ],
+  "relatedWords": [
+    "release",
+    "clear",
+    "make available",
+    "set aside",
+    "vacate",
+    "spare"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "separable",
+    "time-management",
+    "tech"
+  ]
+}

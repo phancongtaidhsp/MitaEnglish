@@ -1,0 +1,213 @@
+{
+  "headword": "track down",
+  "lemma": "track down",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌtræk ˈdaʊn/", "us": "/ˌtræk ˈdaʊn/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "tracks down",
+          "pastSimple": "tracked down",
+          "pastParticiple": "tracked down",
+          "presentParticiple": "tracking down",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Cụm động từ tách được: track down the file / track the file down. Đại từ đứng giữa: track it down. Tân ngữ thường là người hoặc vật khó tìm: a bug, a leak, a document, an old friend, a supplier, a source. Thường có thể dùng với trạng từ finally, eventually."
+      },
+      "meaningVi": "Lần ra, tìm cho ra (một người hoặc vật khó tìm) sau khi mất công lùng sục hoặc lần theo dấu vết.",
+      "definitionEn": "To find someone or something that was hard to find, by searching carefully or following clues.",
+      "senseNoteVi": "Nhấn mạnh đã tìm thấy được một đối tượng cụ thể (người, tài liệu, lỗi, nguồn) sau khi đi theo manh mối. Khác với narrow down (chỉ làm ít khả năng đi) và pin down (xác định chính xác một điều như nguyên nhân hay thời điểm): track down là tìm thấy đúng thứ đó.",
+      "synonyms": [
+        {
+          "word": "locate",
+          "meaningVi": "xác định vị trí, tìm ra",
+          "partOfSpeech": "VERB",
+          "note": "More formal and neutral; it does not suggest that the search was long or hard. Fits reports and instructions.",
+          "example": "Rescue teams located the missing hikers late on Sunday."
+        },
+        {
+          "word": "hunt down",
+          "meaningVi": "săn lùng, truy tìm",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Stronger: suggests an active, even aggressive search, often for a criminal or an animal. For a bug or a document, track down is more natural.",
+          "example": "The police are hunting down the person who stole the paintings."
+        },
+        {
+          "word": "trace",
+          "meaningVi": "truy ra, lần ra",
+          "partOfSpeech": "VERB",
+          "note": "Used when you follow a trail, a chain or a record to find a person or a source (trace a call). Close to track down, but it usually follows a clear path of evidence.",
+          "example": "The company managed to trace the missing parcel to a depot in Hanoi."
+        },
+        {
+          "word": "dig up",
+          "meaningVi": "đào bới ra, tìm ra (thông tin cũ)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; to find facts or old things that were hidden or forgotten (dig up an old email). It does not suggest following a trail to a person.",
+          "example": "I dug up the invoice from a folder I hadn't opened for years."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "track down a bug",
+          "meaningVi": "lần ra một con bug",
+          "example": "It took her three days to track down a bug that only happened on Tuesdays.",
+          "exampleVi": "Cô ấy mất ba ngày để lần ra con bug chỉ xuất hiện vào các ngày thứ Ba.",
+          "highlights": ["track down a bug"]
+        },
+        {
+          "phrase": "track down the source",
+          "meaningVi": "lần ra nguồn gốc",
+          "example": "Journalists tracked down the source of the leaked report.",
+          "exampleVi": "Các nhà báo đã lần ra nguồn của bản báo cáo bị rò rỉ.",
+          "highlights": ["tracked down the source"]
+        },
+        {
+          "phrase": "track someone down",
+          "meaningVi": "tìm cho ra ai",
+          "example": "I finally tracked my old classmate down through a mutual friend.",
+          "exampleVi": "Cuối cùng tôi cũng tìm ra người bạn học cũ thông qua một người bạn chung.",
+          "highlights": ["tracked", "down"]
+        },
+        {
+          "phrase": "track down a copy / a document",
+          "meaningVi": "tìm ra một bản sao / một tài liệu",
+          "example": "I've been trying to track down a copy of the original contract all week.",
+          "exampleVi": "Cả tuần nay tôi cố tìm cho ra một bản của hợp đồng gốc.",
+          "highlights": ["track down a copy of the original contract"]
+        },
+        {
+          "phrase": "hard to track down",
+          "meaningVi": "khó tìm ra",
+          "example": "Intermittent network errors are notoriously hard to track down.",
+          "exampleVi": "Các lỗi mạng chập chờn nổi tiếng là khó tìm ra.",
+          "highlights": ["hard to track down"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging",
+          "en": "I spent the whole afternoon tracking down a memory leak in the image-processing service.",
+          "vi": "Mình mất cả buổi chiều để lần ra một memory leak trong service xử lý ảnh.",
+          "highlights": ["tracking down"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a teammate",
+          "en": "Do you know who owns this old script? I've been trying to track the author down for days.",
+          "vi": "Bạn có biết ai là chủ của script cũ này không? Mình cố tìm tác giả của nó mấy ngày rồi.",
+          "highlights": ["track", "down"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Audit preparation",
+          "en": "Before the audit, we need to track down every API key that is still in use and who created it.",
+          "vi": "Trước đợt kiểm toán, chúng ta cần tìm ra mọi API key còn đang dùng và ai đã tạo ra chúng.",
+          "highlights": ["track down"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a person you lost touch with",
+          "en": "I tried for months to track down my old roommate, and I finally found him through a photography forum.",
+          "vi": "Tôi cố tìm người bạn cùng phòng cũ suốt nhiều tháng, và cuối cùng tìm thấy cậu ấy qua một diễn đàn nhiếp ảnh.",
+          "highlights": ["track down"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – Online privacy",
+          "en": "Modern software makes it possible for authorities to track down criminals who once could easily hide.",
+          "vi": "Phần mềm hiện đại giúp các cơ quan chức năng có thể truy tìm những tội phạm từng dễ dàng lẩn trốn.",
+          "highlights": ["track down"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "We tracked down the tiny noodle shop from the video after asking five different locals.",
+          "vi": "Chúng tôi tìm ra quán mì nhỏ trong video sau khi hỏi năm người địa phương khác nhau.",
+          "highlights": ["tracked down"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "lose track of",
+          "meaningVi": "mất dấu",
+          "note": "To no longer know where someone or something is."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "track", "partOfSpeech": "NOUN", "meaningVi": "đường mòn; dấu vết; đường ray" },
+    { "word": "track", "partOfSpeech": "VERB", "meaningVi": "theo dõi, lần theo dấu" },
+    { "word": "tracker", "partOfSpeech": "NOUN", "meaningVi": "công cụ theo dõi" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "track down + noun (person / bug / document)",
+      "example": "Please track down the author of this report.",
+      "exampleVi": "Hãy tìm cho ra tác giả của báo cáo này."
+    },
+    {
+      "pattern": "track + noun + down",
+      "example": "They tracked the stolen laptop down in less than a day.",
+      "exampleVi": "Họ tìm ra chiếc laptop bị mất trong chưa đầy một ngày."
+    },
+    {
+      "pattern": "track it / them / him down (pronoun in the middle)",
+      "example": "I'll track him down and ask him directly.",
+      "exampleVi": "Mình sẽ tìm anh ấy và hỏi thẳng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I need to track down it.",
+      "correct": "I need to track it down.",
+      "explanationVi": "Đại từ tân ngữ (it, him) phải nằm giữa track và down."
+    },
+    {
+      "incorrect": "We tracked down the reason of the bug.",
+      "correct": "We tracked down the cause of the bug.",
+      "explanationVi": "Track down hợp với người/vật cụ thể hoặc nguồn gốc; cụm đúng là the cause of. Với \"lý do\" trừu tượng, pin down hợp hơn."
+    },
+    {
+      "incorrect": "She tracked up the missing file.",
+      "correct": "She tracked down the missing file.",
+      "explanationVi": "Particle đúng là down (tìm cho ra), không phải up."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "narrow down",
+      "explanationVi": "Narrow down = giảm số khả năng. Track down = tìm thấy chính đối tượng.",
+      "example": "We narrowed the suspects down to three, and then tracked down the real culprit."
+    },
+    {
+      "word": "pin down",
+      "explanationVi": "Pin down = xác định chính xác một điều (nguyên nhân, thời điểm). Track down = tìm ra một người hoặc vật cụ thể.",
+      "example": "I couldn't pin down when the file went missing, so I tracked down the person who last used it."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; common in speech, workplace English and journalism. In very formal writing, \"locate\" or \"trace\" may be used.",
+  "ukUsNote": "Used in the same way in British and American English.",
+  "mnemonic": "track = dấu chân, down = tới nơi: \"track down\" là lần theo dấu chân cho đến khi tìm thấy con mồi → tìm ra cho bằng được.",
+  "usageNotes": [
+    "Gợi ý quá trình tìm kiếm khó khăn, mất công; nếu tìm dễ thì dùng find.",
+    "Tân ngữ là thứ cụ thể (người, tài liệu, lỗi) hơn là khái niệm trừu tượng."
+  ],
+  "relatedWords": ["locate", "trace", "hunt down", "dig up", "find", "narrow down"],
+  "tags": ["phrasal-verb", "separable", "problem-solving", "debugging"]
+}

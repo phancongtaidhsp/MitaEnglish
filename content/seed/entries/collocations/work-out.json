@@ -1,0 +1,593 @@
+{
+  "headword": "work out",
+  "lemma": "work out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "subtopic": null,
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌwɜːk ˈaʊt/",
+    "us": "/ˌwɝːk ˈaʊt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "works out",
+          "pastSimple": "worked out",
+          "pastParticiple": "worked out",
+          "presentParticiple": "working out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Cụm động từ tách được: work out the cost / work the cost out. Đại từ đứng giữa: work it out. Hay đi với từ để hỏi: work out how/what/whether + mệnh đề (trật tự câu khẳng định) hoặc work out how to + V. Cũng dùng với kế hoạch, thỏa thuận: work out a plan / a deal."
+      },
+      "meaningVi": "Tính ra, tìm ra (đáp án, chi phí, cách làm); soạn ra, thống nhất được (kế hoạch, thỏa thuận) sau khi tính toán hoặc suy nghĩ.",
+      "definitionEn": "To find an answer, an amount or a method by calculating or thinking, or to prepare a plan or agreement in detail.",
+      "senseNoteVi": "Rất hay dùng với con số (tính chi phí, thời gian) và với kế hoạch/thỏa thuận cần thương lượng chi tiết. Giống figure out nhưng thiên về tính toán và đặt ra giải pháp; trong tiếng Anh Anh còn dùng cho việc hiểu một người (I can't work him out).",
+      "synonyms": [
+        {
+          "word": "figure out",
+          "meaningVi": "tìm ra, nghĩ ra",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Almost interchangeable; more common in American English. Work out is the more natural choice for sums and plans.",
+          "example": "It took me a while to figure out how the new ticketing form was supposed to be filled in."
+        },
+        {
+          "word": "calculate",
+          "meaningVi": "tính toán",
+          "partOfSpeech": "VERB",
+          "note": "Only for numbers and amounts; it cannot be used for plans or agreements.",
+          "example": "The finance team calculated the refund to the nearest dollar."
+        },
+        {
+          "word": "solve",
+          "meaningVi": "giải quyết, giải",
+          "partOfSpeech": "VERB",
+          "note": "Takes a problem, puzzle or equation as its object; not followed by how/what clauses.",
+          "example": "Nobody has solved the parking problem around our building yet."
+        },
+        {
+          "word": "devise",
+          "meaningVi": "nghĩ ra, vạch ra (kế hoạch)",
+          "partOfSpeech": "VERB",
+          "note": "More formal; used only for inventing a plan, system or method, not for calculating.",
+          "example": "The committee devised a rota that shares night shifts fairly."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "work out the cost",
+          "meaningVi": "tính ra chi phí",
+          "example": "Could you work out the cost of upgrading all twelve laptops before Friday?",
+          "exampleVi": "Bạn tính giúp chi phí nâng cấp cả mười hai chiếc laptop trước thứ Sáu được không?",
+          "highlights": [
+            "work out the cost"
+          ]
+        },
+        {
+          "phrase": "work out how to",
+          "meaningVi": "tìm ra cách (làm gì)",
+          "example": "She worked out how to export the report in a format the client could open.",
+          "exampleVi": "Cô ấy đã tìm ra cách xuất báo cáo sang định dạng mà khách hàng mở được.",
+          "highlights": [
+            "worked out how to"
+          ]
+        },
+        {
+          "phrase": "work out a plan",
+          "meaningVi": "vạch ra kế hoạch",
+          "example": "The coach worked out a plan to rebuild the team's stamina over eight weeks.",
+          "exampleVi": "Huấn luyện viên vạch ra kế hoạch xây lại thể lực cho đội trong tám tuần.",
+          "highlights": [
+            "worked out a plan"
+          ]
+        },
+        {
+          "phrase": "work out the details",
+          "meaningVi": "chốt các chi tiết",
+          "example": "We agreed on the idea in the meeting; now we just have to work out the details.",
+          "exampleVi": "Chúng tôi đã thống nhất ý tưởng trong cuộc họp; giờ chỉ còn chốt các chi tiết.",
+          "highlights": [
+            "work out the details"
+          ]
+        },
+        {
+          "phrase": "work out a compromise",
+          "meaningVi": "tìm ra giải pháp dung hòa",
+          "example": "The landlord and the tenants finally worked out a compromise on the rent.",
+          "exampleVi": "Chủ nhà và những người thuê nhà cuối cùng đã tìm ra giải pháp dung hòa về tiền thuê.",
+          "highlights": [
+            "worked out a compromise"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Let's work out how many tickets we can realistically finish before the sprint review.",
+          "vi": "Hãy tính xem thực tế chúng ta hoàn thành được bao nhiêu ticket trước buổi sprint review.",
+          "highlights": [
+            "work out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Cloud cost review",
+          "en": "Can you work out how much the extra Kafka brokers will add to our monthly AWS bill?",
+          "vi": "Bạn tính giúp các Kafka broker bổ sung sẽ làm hóa đơn AWS hàng tháng tăng thêm bao nhiêu được không?",
+          "highlights": [
+            "work out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Cross-team coordination",
+          "en": "The two teams worked out a release schedule that avoids the holiday freeze.",
+          "vi": "Hai nhóm đã thống nhất được lịch phát hành tránh đợt đóng băng dịp lễ.",
+          "highlights": [
+            "worked out"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem you solved",
+          "en": "Our flight was cancelled at midnight, so my friends and I had to work out another way home within ten minutes.",
+          "vi": "Chuyến bay của chúng tôi bị hủy lúc nửa đêm, nên tôi và các bạn phải tìm ra một cách khác để về nhà trong vòng mười phút.",
+          "highlights": [
+            "work out"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society – Ageing population",
+          "en": "Governments should work out long-term strategies for an ageing population instead of reacting to each crisis as it appears.",
+          "vi": "Chính phủ nên vạch ra các chiến lược dài hạn cho dân số già hóa thay vì ứng phó với từng cuộc khủng hoảng khi nó xuất hiện.",
+          "highlights": [
+            "work out"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Eating out",
+          "en": "I can never work the tip out in my head, so I just use my phone.",
+          "vi": "Tôi chẳng bao giờ tính nhẩm được tiền tip, nên cứ dùng điện thoại.",
+          "highlights": [
+            "work",
+            "out"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "works out",
+          "pastSimple": "worked out",
+          "pastParticiple": "worked out",
+          "presentParticiple": "working out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Nội động từ, không có tân ngữ: things work out; it worked out. Thường đi với trạng từ well/fine/badly hoặc cụm in the end, for the best. Chủ ngữ thường là sự việc, kế hoạch, mối quan hệ (it, things, the plan)."
+      },
+      "meaningVi": "Diễn ra theo hướng tốt, thành công; rốt cuộc ổn thỏa.",
+      "definitionEn": "To happen or develop in a particular way, especially to end well.",
+      "senseNoteVi": "Dùng để nói một tình huống, kế hoạch hoặc mối quan hệ kết thúc ra sao. Không có tân ngữ. Câu an ủi quen thuộc: Don't worry, it'll all work out (Đừng lo, rồi sẽ ổn thôi).",
+      "synonyms": [
+        {
+          "word": "turn out",
+          "meaningVi": "hóa ra, kết cục là",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Neutral about good or bad; turn out well/badly. Work out leans toward a good result when used alone.",
+          "example": "The trial run turned out to be more useful than we expected."
+        },
+        {
+          "word": "pan out",
+          "meaningVi": "diễn ra, đạt kết quả",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; usually used in negatives or questions (it didn't pan out). Fits plans and ideas, not people.",
+          "example": "Her plan to open a second café didn't pan out."
+        },
+        {
+          "word": "go well",
+          "meaningVi": "diễn ra suôn sẻ",
+          "partOfSpeech": "PHRASE",
+          "note": "Always positive and tied to an event or process (the meeting went well); weaker for long-term outcomes.",
+          "example": "The first week at the new office went well."
+        },
+        {
+          "word": "succeed",
+          "meaningVi": "thành công",
+          "partOfSpeech": "VERB",
+          "note": "Stronger and more formal; says the aim was achieved, not just that things ended acceptably.",
+          "example": "The campaign succeeded in doubling our newsletter signups."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "work out well",
+          "meaningVi": "diễn ra tốt đẹp",
+          "example": "The new on-call rotation has worked out well for everyone.",
+          "exampleVi": "Lịch trực on-call mới đã diễn ra tốt đẹp với mọi người.",
+          "highlights": [
+            "worked out well"
+          ]
+        },
+        {
+          "phrase": "work out fine",
+          "meaningVi": "ổn cả",
+          "example": "Don't panic about the delay; it'll probably work out fine.",
+          "exampleVi": "Đừng hoảng vì sự chậm trễ; có lẽ rồi sẽ ổn cả thôi.",
+          "highlights": [
+            "work out fine"
+          ]
+        },
+        {
+          "phrase": "work out in the end",
+          "meaningVi": "rốt cuộc cũng ổn",
+          "example": "The move was stressful, but it all worked out in the end.",
+          "exampleVi": "Việc chuyển nhà rất căng thẳng, nhưng rốt cuộc mọi thứ đều ổn.",
+          "highlights": [
+            "worked out in the end"
+          ]
+        },
+        {
+          "phrase": "work out for the best",
+          "meaningVi": "cuối cùng lại hóa hay",
+          "example": "Missing that train worked out for the best, because the next one was nearly empty.",
+          "exampleVi": "Lỡ chuyến tàu đó lại hóa hay, vì chuyến sau gần như vắng khách.",
+          "highlights": [
+            "worked out for the best"
+          ]
+        },
+        {
+          "phrase": "not work out as planned",
+          "meaningVi": "không diễn ra như dự định",
+          "example": "The trip did not work out as planned, but we still enjoyed it.",
+          "exampleVi": "Chuyến đi không diễn ra như dự định, nhưng chúng tôi vẫn thấy vui.",
+          "highlights": [
+            "not work out as planned"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "The migration plan sounded risky, but it worked out better than anyone expected.",
+          "vi": "Kế hoạch di chuyển hệ thống nghe có vẻ rủi ro, nhưng kết quả tốt hơn mong đợi của mọi người.",
+          "highlights": [
+            "worked out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Mentoring a junior colleague",
+          "en": "Don't be discouraged by the rejected pull request; things usually work out once you learn the team's conventions.",
+          "vi": "Đừng nản vì pull request bị từ chối; mọi chuyện thường sẽ ổn khi bạn nắm được quy ước của nhóm.",
+          "highlights": [
+            "work out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Hiring a contractor",
+          "en": "We hired the designer on a three-month trial to see whether it would work out.",
+          "vi": "Chúng tôi thuê nhà thiết kế thử việc ba tháng để xem có hợp hay không.",
+          "highlights": [
+            "work out"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a decision you made",
+          "en": "I chose to study engineering in a city far from home, and luckily it worked out well in the end.",
+          "vi": "Tôi chọn học kỹ thuật ở một thành phố xa nhà, và may mắn là cuối cùng mọi chuyện rất tốt đẹp.",
+          "highlights": [
+            "worked out well"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – Retirement",
+          "en": "Early retirement may sound attractive, but it does not always work out as people expect, since many lose both their routine and their social circle.",
+          "vi": "Nghỉ hưu sớm nghe có vẻ hấp dẫn, nhưng không phải lúc nào cũng diễn ra như mong đợi, vì nhiều người mất cả nếp sinh hoạt lẫn các mối quan hệ xã hội.",
+          "highlights": [
+            "work out"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weekend plans",
+          "en": "The forecast was bad, but the weather worked out nicely and we had our picnic after all.",
+          "vi": "Dự báo thời tiết xấu, nhưng trời lại đẹp và rốt cuộc chúng tôi vẫn đi picnic được.",
+          "highlights": [
+            "worked out"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fall through",
+          "meaningVi": "đổ bể, không thành",
+          "note": "Used for plans or deals that fail before they happen."
+        },
+        {
+          "word": "go wrong",
+          "meaningVi": "trở nên tồi tệ, hỏng",
+          "note": "General word for things that fail or turn bad."
+        },
+        {
+          "word": "fail",
+          "meaningVi": "thất bại",
+          "note": "Plain and stronger; the opposite of succeeding."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "works out",
+          "pastSimple": "worked out",
+          "pastParticiple": "worked out",
+          "presentParticiple": "working out",
+          "irregular": false
+        },
+        "prepositions": [
+          "at",
+          "with"
+        ],
+        "notesVi": "Nội động từ: work out at the gym; work out with a trainer. Danh từ tương ứng là workout (một buổi tập), viết liền, trọng âm ở work: a ˈworkout. Dùng thân mật, rất phổ biến."
+      },
+      "meaningVi": "Tập thể dục, tập luyện để giữ dáng hoặc tăng sức khỏe.",
+      "definitionEn": "To do physical exercise in order to stay healthy, strong or fit.",
+      "senseNoteVi": "Nghĩa này gần như chỉ dùng cho việc tập luyện thể chất (phòng gym, chạy bộ, tập tạ). Không dùng cho việc chơi thể thao thi đấu thông thường như đá bóng với bạn.",
+      "synonyms": [
+        {
+          "word": "exercise",
+          "meaningVi": "tập thể dục",
+          "partOfSpeech": "VERB",
+          "note": "More general and neutral; works in formal writing (exercise regularly). Work out suggests a planned session.",
+          "example": "Doctors advise adults to exercise for at least thirty minutes a day."
+        },
+        {
+          "word": "train",
+          "meaningVi": "tập luyện",
+          "partOfSpeech": "VERB",
+          "note": "Suggests preparing for a competition or goal, often with a coach; work out is for general fitness.",
+          "example": "She trains six days a week for the marathon."
+        },
+        {
+          "word": "hit the gym",
+          "meaningVi": "đi tập gym",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal and specific to going to a gym.",
+          "example": "I usually hit the gym right after work."
+        },
+        {
+          "word": "keep fit",
+          "meaningVi": "giữ dáng, giữ sức khỏe",
+          "partOfSpeech": "PHRASE",
+          "note": "Describes the aim and habit rather than a single session; more common in British English.",
+          "example": "My grandfather keeps fit by swimming every morning."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "work out at the gym",
+          "meaningVi": "tập ở phòng gym",
+          "example": "Most of my teammates work out at the gym near the office.",
+          "exampleVi": "Hầu hết đồng đội của tôi tập ở phòng gym gần văn phòng.",
+          "highlights": [
+            "work out at the gym"
+          ]
+        },
+        {
+          "phrase": "work out regularly",
+          "meaningVi": "tập đều đặn",
+          "example": "People who work out regularly usually sleep better.",
+          "exampleVi": "Những người tập luyện đều đặn thường ngủ ngon hơn.",
+          "highlights": [
+            "work out regularly"
+          ]
+        },
+        {
+          "phrase": "work out three times a week",
+          "meaningVi": "tập ba lần một tuần",
+          "example": "He works out three times a week, mostly with weights.",
+          "exampleVi": "Anh ấy tập ba lần một tuần, chủ yếu là tạ.",
+          "highlights": [
+            "works out three times a week"
+          ]
+        },
+        {
+          "phrase": "work out with a trainer",
+          "meaningVi": "tập với huấn luyện viên",
+          "example": "She started working out with a trainer to fix her posture.",
+          "exampleVi": "Cô ấy bắt đầu tập với huấn luyện viên để sửa tư thế.",
+          "highlights": [
+            "working out with a trainer"
+          ]
+        },
+        {
+          "phrase": "work out hard",
+          "meaningVi": "tập nặng, tập cật lực",
+          "example": "The players work out hard during pre-season.",
+          "exampleVi": "Các cầu thủ tập rất cật lực trong giai đoạn tiền mùa giải.",
+          "highlights": [
+            "work out hard"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Lunch break chat",
+          "en": "A few of us work out at the gym across the street at lunchtime and are back at our desks by two.",
+          "vi": "Vài người trong nhóm mình tập ở phòng gym bên kia đường vào giờ nghỉ trưa và quay lại bàn làm việc lúc hai giờ.",
+          "highlights": [
+            "work out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Remote work routine",
+          "en": "Since we went hybrid, I work out for half an hour before the first standup to wake myself up.",
+          "vi": "Từ khi chuyển sang làm việc kết hợp, mình tập nửa tiếng trước buổi standup đầu tiên để tỉnh táo.",
+          "highlights": [
+            "work out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Employee benefits",
+          "en": "The company covers part of our membership, so most of us work out after hours.",
+          "vi": "Công ty chi trả một phần phí thành viên nên hầu hết chúng tôi tập sau giờ làm.",
+          "highlights": [
+            "work out"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Sport and exercise",
+          "en": "I try to work out at least three times a week, mainly running and some weights.",
+          "vi": "Tôi cố gắng tập ít nhất ba lần một tuần, chủ yếu là chạy bộ và một ít tạ.",
+          "highlights": [
+            "work out"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health – Lifestyle",
+          "en": "Adults who work out regularly are less likely to develop chronic conditions such as diabetes and heart disease.",
+          "vi": "Người trưởng thành tập luyện đều đặn ít có nguy cơ mắc các bệnh mạn tính như tiểu đường và bệnh tim.",
+          "highlights": [
+            "work out"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "After a long day",
+          "en": "I was too tired to work out after the late meeting, so I just went for a short walk.",
+          "vi": "Tôi quá mệt sau cuộc họp muộn nên không tập nổi, chỉ đi bộ một đoạn ngắn.",
+          "highlights": [
+            "work out"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "workout",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "buổi tập luyện"
+    },
+    {
+      "word": "workable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "khả thi, áp dụng được"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "work out + how / what / whether + clause",
+      "example": "We still have to work out who will cover the weekend shift.",
+      "exampleVi": "Chúng ta vẫn phải tính xem ai sẽ trực ca cuối tuần."
+    },
+    {
+      "pattern": "work out + how to + verb",
+      "example": "He worked out how to rebuild the lost spreadsheet from old emails.",
+      "exampleVi": "Anh ấy đã tìm ra cách dựng lại bảng tính bị mất từ các email cũ."
+    },
+    {
+      "pattern": "work it / them out (pronoun in the middle)",
+      "example": "These figures look strange, but I'm sure we can work them out.",
+      "exampleVi": "Những con số này trông lạ, nhưng tôi chắc chúng ta tính ra được."
+    },
+    {
+      "pattern": "things / it + work out (+ well / badly)",
+      "example": "It didn't work out between the two partners, so they closed the shop.",
+      "exampleVi": "Hai người hùn vốn không hợp nhau, nên họ đóng cửa tiệm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I worked out it yesterday.",
+      "correct": "I worked it out yesterday.",
+      "explanationVi": "Đại từ tân ngữ (it, them, him) phải nằm giữa work và out."
+    },
+    {
+      "incorrect": "Let's work out how can we finish on time.",
+      "correct": "Let's work out how we can finish on time.",
+      "explanationVi": "Sau work out là câu hỏi gián tiếp nên giữ trật tự câu khẳng định, không đảo trợ động từ."
+    },
+    {
+      "incorrect": "The plan worked out us.",
+      "correct": "The plan worked out well for us.",
+      "explanationVi": "Nghĩa thành công là nội động từ, không có tân ngữ trực tiếp; thêm for + người nếu cần."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "figure out",
+      "explanationVi": "Gần như đồng nghĩa ở nghĩa tìm ra, nhưng chỉ work out mới có nghĩa tập thể dục hay diễn ra tốt đẹp.",
+      "example": "I'm trying to figure out why the build keeps failing."
+    },
+    {
+      "word": "work on",
+      "explanationVi": "Work on = đang làm, đang xử lý một việc. Work out = tính ra hoặc giải quyết xong.",
+      "example": "She is working on a new logo for the festival."
+    },
+    {
+      "word": "find out",
+      "explanationVi": "Find out = biết được thông tin nhờ hỏi, tra cứu. Work out = tự suy luận, tính toán.",
+      "example": "I found out the meeting had been moved to Thursday."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to informal; very common in speech and everyday workplace English. In formal writing, prefer calculate, determine or devise for the first meaning, and exercise for the third.",
+  "ukUsNote": "Both varieties use all three meanings. British English also uses work someone out for understanding a person, where Americans prefer figure someone out.",
+  "mnemonic": "work = làm việc, out = ra ngoài: làm việc cật lực để kết quả ra (tính ra, thành ra, mồ hôi ra khi tập).",
+  "usageNotes": [
+    "Nghĩa 3 (tập thể dục) là nội động từ; danh từ là workout, không phải work-out trong văn bản hiện đại.",
+    "Câu \"It'll work out\" là lời trấn an rất hay dùng với đồng nghiệp hoặc bạn bè đang lo lắng."
+  ],
+  "relatedWords": [
+    "figure out",
+    "sort out",
+    "calculate",
+    "exercise",
+    "pan out",
+    "turn out"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "separable",
+    "multi-sense",
+    "problem-solving",
+    "fitness"
+  ]
+}

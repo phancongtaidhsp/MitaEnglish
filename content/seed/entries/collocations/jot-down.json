@@ -1,0 +1,197 @@
+{
+  "headword": "jot down",
+  "lemma": "jot down",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication",
+  "subtopic": "Taking quick notes",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌdʒɒt ˈdaʊn/", "us": "/ˌdʒɑːt ˈdaʊn/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "jots down",
+          "pastSimple": "jotted down",
+          "pastParticiple": "jotted down",
+          "presentParticiple": "jotting down",
+          "irregular": false
+        },
+        "prepositions": ["on", "in"],
+        "notesVi": "Tách được: jot down a number / jot a number down; khi tân ngữ là đại từ thì bắt buộc tách (jot it down). Gấp đôi phụ âm cuối: jot – jotted – jotting. Nơi ghi đi với on / in: jot it down on a napkin / in my notebook."
+      },
+      "meaningVi": "Ghi nhanh, viết vội (một ý, một con số, thông tin ngắn) để khỏi quên.",
+      "definitionEn": "To write something quickly and briefly, usually so that you do not forget it.",
+      "senseNoteVi": "Chỉ dùng cho nội dung ngắn: số điện thoại, ý tưởng, từ khóa, việc cần làm. Hàm ý viết nhanh, không trau chuốt, không phải bản ghi chép đầy đủ.",
+      "synonyms": [
+        {
+          "word": "note down",
+          "meaningVi": "ghi lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very similar and slightly more neutral; does not suggest that the writing is especially fast.",
+          "example": "Please note down your questions and we will answer them at the end."
+        },
+        {
+          "word": "write down",
+          "meaningVi": "viết ra, ghi lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "General and can be used for long, careful writing; jot down is always short and quick.",
+          "example": "Write down your name and address on this form."
+        },
+        {
+          "word": "scribble down",
+          "meaningVi": "viết nguệch ngoạc, viết vội",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Stresses untidy handwriting; jot down stresses brevity.",
+          "example": "He scribbled down the address on the back of his hand."
+        },
+        {
+          "word": "make a note of",
+          "meaningVi": "ghi chú lại",
+          "partOfSpeech": "PHRASE",
+          "note": "Slightly more formal; focuses on remembering, with the note as a reminder.",
+          "example": "Could you make a note of the next meeting date?"
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "jot down an idea",
+          "meaningVi": "ghi nhanh một ý tưởng",
+          "example": "I always jot down ideas as soon as they come to me, even in the middle of the night.",
+          "exampleVi": "Tôi luôn ghi nhanh ý tưởng ngay khi nghĩ ra, kể cả giữa đêm.",
+          "highlights": ["jot down ideas"]
+        },
+        {
+          "phrase": "jot down a few notes",
+          "meaningVi": "ghi vài dòng chú thích",
+          "example": "She jotted down a few notes before starting her presentation.",
+          "exampleVi": "Cô ấy ghi vài dòng chú thích trước khi bắt đầu bài thuyết trình.",
+          "highlights": ["jotted down a few notes"]
+        },
+        {
+          "phrase": "jot down a phone number",
+          "meaningVi": "ghi nhanh một số điện thoại",
+          "example": "He jotted down the taxi driver's phone number on a receipt.",
+          "exampleVi": "Anh ấy ghi nhanh số điện thoại của tài xế taxi lên một tờ hóa đơn.",
+          "highlights": ["jotted down the taxi driver's phone number"]
+        },
+        {
+          "phrase": "jot something down on a piece of paper",
+          "meaningVi": "ghi điều gì lên mảnh giấy",
+          "example": "Let me jot that down on a piece of paper before I forget it.",
+          "exampleVi": "Để mình ghi điều đó ra mảnh giấy trước khi quên mất.",
+          "highlights": ["jot that down on a piece of paper"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "While Lan was explaining the blocker, I jotted down two questions to ask her afterwards.",
+          "vi": "Trong lúc Lan giải thích vướng mắc, mình ghi nhanh hai câu hỏi để hỏi cô ấy sau đó.",
+          "highlights": ["jotted", "down"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement clarification call",
+          "en": "Let me jot down these three requirements, and I'll send a summary email straight after the call.",
+          "vi": "Để mình ghi nhanh ba yêu cầu này, và mình sẽ gửi email tóm tắt ngay sau cuộc gọi.",
+          "highlights": ["jot", "down"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Brainstorming session",
+          "en": "Feel free to jot your ideas down on sticky notes and put them on the board.",
+          "vi": "Cứ thoải mái ghi ý tưởng của bạn lên giấy nhớ rồi dán lên bảng.",
+          "highlights": ["jot", "down"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Notes and memory",
+          "en": "I'm not very good at remembering things, so I jot down my plans for the day in a small notebook every morning.",
+          "vi": "Tôi không giỏi nhớ nên sáng nào tôi cũng ghi nhanh kế hoạch trong ngày vào một cuốn sổ nhỏ.",
+          "highlights": ["jot down"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Study habits and memory",
+          "en": "Students who jot down key points during lectures generally retain more information than those who rely on memory alone.",
+          "vi": "Sinh viên ghi nhanh các ý chính trong giờ giảng thường ghi nhớ được nhiều thông tin hơn những bạn chỉ dựa vào trí nhớ.",
+          "highlights": ["jot down"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At a market",
+          "en": "I jotted the recipe down on a napkin while the stall owner was explaining it to me.",
+          "vi": "Mình ghi nhanh công thức lên một tờ khăn giấy trong lúc chủ quầy giải thích cho mình.",
+          "highlights": ["jotted", "down"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "jot down + noun",
+      "example": "He jotted down the main points.",
+      "exampleVi": "Anh ấy ghi nhanh các ý chính."
+    },
+    {
+      "pattern": "jot + noun + down",
+      "example": "I jotted the number down on my hand.",
+      "exampleVi": "Mình ghi số đó lên tay."
+    },
+    {
+      "pattern": "jot + pronoun + down",
+      "example": "Can I jot it down before I forget?",
+      "exampleVi": "Mình ghi nó lại trước khi quên được không?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "She jot down the number yesterday.",
+      "correct": "She jotted down the number yesterday.",
+      "explanationVi": "Jot là động từ có quy tắc: thêm -ted ở quá khứ, gấp đôi t."
+    },
+    {
+      "incorrect": "I need to jot down it.",
+      "correct": "I need to jot it down.",
+      "explanationVi": "Đại từ làm tân ngữ phải đứng giữa jot và down."
+    },
+    {
+      "incorrect": "He jotted down a long report on the project.",
+      "correct": "He wrote a long report on the project.",
+      "explanationVi": "Jot down chỉ dùng cho nội dung ngắn, ghi nhanh. Với văn bản dài, dùng write."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "take down",
+      "explanationVi": "Take down = ghi lại lời ai đó nói (take down a statement) hoặc gỡ cái gì xuống; jot down là ghi nhanh cho riêng mình.",
+      "example": "The police officer took down my statement."
+    },
+    {
+      "word": "write up",
+      "explanationVi": "Write up = viết thành bản đầy đủ từ ghi chú; jot down là ghi tạm, ngắn gọn.",
+      "example": "I'll write up the meeting notes this afternoon."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and slightly informal; very common in speech and workplace messages. In formal writing, \"record\" or \"note\" is used.",
+  "ukUsNote": "Used the same way in British and American English.",
+  "mnemonic": "jot nghe như tiếng bút chấm nhanh xuống giấy: jot – chấm nhanh vài nét, down – xuống giấy.",
+  "usageNotes": [
+    "Dùng khi bạn muốn nhấn mạnh việc ghi nhanh và ngắn gọn: \"Let me jot that down.\"",
+    "Danh từ \"jottings\" (những dòng ghi vội) cũng có trong tiếng Anh nhưng ít dùng hơn."
+  ],
+  "relatedWords": ["note down", "write down", "scribble", "take notes", "make a note of", "jotting"],
+  "tags": ["phrasal-verb", "separable", "communication", "workplace", "study"]
+}

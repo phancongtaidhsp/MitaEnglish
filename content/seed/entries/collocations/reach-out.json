@@ -1,0 +1,351 @@
+{
+  "headword": "reach out",
+  "lemma": "reach out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication",
+  "subtopic": "Contacting people; offering help",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌriːtʃ ˈaʊt/", "us": "/ˌriːtʃ ˈaʊt/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "reaches out",
+          "pastSimple": "reached out",
+          "pastParticiple": "reached out",
+          "presentParticiple": "reaching out",
+          "irregular": false
+        },
+        "prepositions": ["to", "for", "about"],
+        "notesVi": "Nội động từ. Người được liên hệ đi với to: reach out to someone. Điều cần xin đi với for: reach out for help. Chủ đề đi với about / regarding: reach out about the vacancy. Không dùng reach out someone."
+      },
+      "meaningVi": "Chủ động liên lạc với ai đó (để hỏi, xin giúp đỡ hoặc bắt đầu trao đổi).",
+      "definitionEn": "To contact someone, especially to ask for help or information or to start a conversation.",
+      "senseNoteVi": "Rất phổ biến trong email và Slack công việc: \"Feel free to reach out if you have questions.\" Giọng thân thiện, mở. Cũng dùng cho việc tìm sự giúp đỡ về tinh thần (reach out to a friend).",
+      "synonyms": [
+        {
+          "word": "contact",
+          "meaningVi": "liên hệ",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and direct; takes the person directly with no preposition (contact the support team).",
+          "example": "Please contact the support team if the problem continues."
+        },
+        {
+          "word": "get in touch with",
+          "meaningVi": "liên lạc với",
+          "partOfSpeech": "PHRASE",
+          "note": "Neutral and widely used in speech and writing; slightly more general than reach out and without the friendly, offering tone.",
+          "example": "I'll get in touch with the landlord this afternoon."
+        },
+        {
+          "word": "approach",
+          "meaningVi": "tiếp cận, đề nghị",
+          "partOfSpeech": "VERB",
+          "note": "More formal; used when you go to someone to ask for something or make an offer.",
+          "example": "He approached the bank for a small business loan."
+        },
+        {
+          "word": "turn to",
+          "meaningVi": "tìm đến (để xin giúp)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Only about seeking help or advice from someone you trust; reach out can also be for introducing yourself.",
+          "example": "She turned to her teacher when the work became too hard."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "reach out to someone",
+          "meaningVi": "liên hệ với ai đó",
+          "example": "If you're stuck, don't hesitate to reach out to a senior engineer.",
+          "exampleVi": "Nếu bạn bị kẹt, đừng ngần ngại liên hệ với một kỹ sư cấp cao.",
+          "highlights": ["reach out to a senior engineer"]
+        },
+        {
+          "phrase": "reach out for help",
+          "meaningVi": "tìm đến sự giúp đỡ",
+          "example": "People who feel lonely should reach out for help instead of suffering in silence.",
+          "exampleVi": "Những người cảm thấy cô đơn nên tìm đến sự giúp đỡ thay vì chịu đựng trong im lặng.",
+          "highlights": ["reach out for help"]
+        },
+        {
+          "phrase": "feel free to reach out",
+          "meaningVi": "cứ thoải mái liên hệ",
+          "example": "Feel free to reach out if you have any questions about the schedule.",
+          "exampleVi": "Cứ thoải mái liên hệ nếu bạn có câu hỏi nào về lịch trình.",
+          "highlights": ["Feel free to reach out"]
+        },
+        {
+          "phrase": "reach out about something",
+          "meaningVi": "liên hệ về việc gì",
+          "example": "A recruiter reached out about a job at a startup in Hanoi.",
+          "exampleVi": "Một nhà tuyển dụng đã liên hệ về một công việc ở một công ty khởi nghiệp tại Hà Nội.",
+          "highlights": ["reached out about a job"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to the team",
+          "en": "If anything in the onboarding guide is unclear, please reach out to me directly on Slack.",
+          "vi": "Nếu có điều gì trong tài liệu onboarding chưa rõ, hãy nhắn trực tiếp cho mình trên Slack.",
+          "highlights": ["reach out to me"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Cross-team dependency",
+          "en": "I'll reach out to the payments team to ask whether the API change affects our service.",
+          "vi": "Mình sẽ liên hệ team payments để hỏi xem thay đổi API có ảnh hưởng đến service của mình không.",
+          "highlights": ["reach out to"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Networking",
+          "en": "I reached out to the speaker after her talk and she offered to review my architecture diagram.",
+          "vi": "Sau bài nói của chị ấy, mình đã chủ động nhắn cho chị và chị đồng ý xem sơ đồ kiến trúc của mình.",
+          "highlights": ["reached out to"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Friends",
+          "en": "When I'm having a hard time, I usually reach out to my best friend because she always listens without judging me.",
+          "vi": "Khi gặp khó khăn, tôi thường tìm đến bạn thân vì cô ấy luôn lắng nghe mà không phán xét tôi.",
+          "highlights": ["reach out to"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Mental health support",
+          "en": "Employers should create an environment in which staff feel comfortable reaching out when they are under too much pressure.",
+          "vi": "Người sử dụng lao động nên tạo môi trường mà nhân viên thấy thoải mái tìm đến sự hỗ trợ khi chịu quá nhiều áp lực.",
+          "highlights": ["reaching out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Neighbours",
+          "en": "I reached out to my neighbours about the noise, and they apologised straight away.",
+          "vi": "Mình đã nhắn cho hàng xóm về tiếng ồn, và họ xin lỗi ngay.",
+          "highlights": ["reached out to"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "cut off",
+          "meaningVi": "cắt đứt liên lạc",
+          "partOfSpeech": "PHRASAL_VERB"
+        },
+        {
+          "word": "withdraw",
+          "meaningVi": "rút lui, thu mình",
+          "partOfSpeech": "VERB"
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "reaches out",
+          "pastSimple": "reached out",
+          "pastParticiple": "reached out",
+          "presentParticiple": "reaching out",
+          "irregular": false
+        },
+        "prepositions": ["to", "for"],
+        "notesVi": "Nội động từ. Nghĩa đen: reach out for + vật (đưa tay với lấy cái gì), reach out to + người/vật (đưa tay chạm). Có thể thêm tân ngữ là bộ phận cơ thể: reach out a hand. Nghĩa bóng với nhóm người: reach out to communities / younger users."
+      },
+      "meaningVi": "Đưa tay ra (nghĩa đen); nỗ lực tiếp cận, giúp đỡ hoặc thu hút một nhóm người (nghĩa bóng).",
+      "definitionEn": "To stretch out your hand or arm towards something, or to make an effort to help or involve a group of people.",
+      "senseNoteVi": "Nghĩa bóng hay dùng trong tổ chức, giáo dục, marketing: reach out to young people, reach out to local communities. Hàm ý chủ động đi đến với người khác thay vì chờ họ đến.",
+      "synonyms": [
+        {
+          "word": "stretch out",
+          "meaningVi": "duỗi ra, đưa tay ra",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Only for physical movement; it is not used for contacting or helping people.",
+          "example": "He stretched out his hand to greet the visitor."
+        },
+        {
+          "word": "extend",
+          "meaningVi": "đưa ra, mở rộng",
+          "partOfSpeech": "VERB",
+          "note": "Formal; extend a hand / an invitation / help. Takes an object directly.",
+          "example": "The school extended an invitation to all local families."
+        },
+        {
+          "word": "engage with",
+          "meaningVi": "tương tác, gắn kết với",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Formal; about involving people actively in something, without the idea of making the first move.",
+          "example": "The museum wants to engage with a younger audience."
+        },
+        {
+          "word": "appeal to",
+          "meaningVi": "thu hút, kêu gọi",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Focuses on attracting a group of people; reach out suggests actively going to them.",
+          "example": "The new design should appeal to teenagers."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "reach out to the community",
+          "meaningVi": "tiếp cận cộng đồng",
+          "example": "The library started a mobile bus to reach out to the community in remote villages.",
+          "exampleVi": "Thư viện bắt đầu chạy xe buýt lưu động để tiếp cận cộng đồng ở các ngôi làng xa xôi.",
+          "highlights": ["reach out to the community"]
+        },
+        {
+          "phrase": "reach out to young people",
+          "meaningVi": "tiếp cận giới trẻ",
+          "example": "Many charities use short videos to reach out to young people.",
+          "exampleVi": "Nhiều tổ chức từ thiện dùng video ngắn để tiếp cận giới trẻ.",
+          "highlights": ["reach out to young people"]
+        },
+        {
+          "phrase": "reach out a hand",
+          "meaningVi": "đưa tay ra",
+          "example": "The child reached out a hand and touched the glass.",
+          "exampleVi": "Đứa trẻ đưa tay ra và chạm vào tấm kính.",
+          "highlights": ["reached out a hand"]
+        },
+        {
+          "phrase": "reach out for something",
+          "meaningVi": "với tay lấy thứ gì",
+          "example": "In the dark, she reached out for the light switch.",
+          "exampleVi": "Trong bóng tối, cô ấy với tay tìm công tắc đèn.",
+          "highlights": ["reached out for the light switch"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Community outreach at a tech company",
+          "en": "Our company runs free coding workshops to reach out to students who cannot afford private courses.",
+          "vi": "Công ty chúng tôi tổ chức các buổi workshop lập trình miễn phí để tiếp cận những sinh viên không đủ tiền học các khóa riêng.",
+          "highlights": ["reach out to"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Marketing strategy",
+          "en": "To reach out to older customers, we need a version of the app with larger text and simpler menus.",
+          "vi": "Để tiếp cận khách hàng lớn tuổi, chúng ta cần một phiên bản ứng dụng có chữ lớn hơn và menu đơn giản hơn.",
+          "highlights": ["reach out to"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Hiring plan",
+          "en": "We should reach out to universities in the central region, not just the big ones in Hanoi and Ho Chi Minh City.",
+          "vi": "Chúng ta nên tiếp cận các trường đại học ở miền Trung, chứ không chỉ các trường lớn ở Hà Nội và TP.HCM.",
+          "highlights": ["reach out to"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Volunteering",
+          "en": "I think volunteers play an important role in reaching out to elderly people who live alone and rarely get visitors.",
+          "vi": "Tôi nghĩ tình nguyện viên có vai trò quan trọng trong việc tiếp cận người già sống một mình và hiếm khi có khách thăm.",
+          "highlights": ["reaching out to"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government and public health",
+          "en": "Health authorities must reach out to rural communities with clear information, since these groups are often the least informed about vaccination.",
+          "vi": "Cơ quan y tế phải tiếp cận các cộng đồng nông thôn bằng thông tin rõ ràng, vì những nhóm này thường ít được biết về tiêm chủng nhất.",
+          "highlights": ["reach out to"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "On a crowded bus",
+          "en": "The baby reached out for my camera strap and giggled when I let her hold it.",
+          "vi": "Em bé với tay nắm dây máy ảnh của mình và cười khúc khích khi mình để em cầm.",
+          "highlights": ["reached out for"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "ignore",
+          "meaningVi": "phớt lờ",
+          "partOfSpeech": "VERB"
+        },
+        {
+          "word": "isolate",
+          "meaningVi": "cô lập",
+          "partOfSpeech": "VERB"
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "outreach",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "hoạt động tiếp cận cộng đồng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "reach out to + person / group (for + help) (about + topic)",
+      "example": "She reached out to a mentor for advice.",
+      "exampleVi": "Cô ấy tìm đến một người cố vấn để xin lời khuyên."
+    },
+    {
+      "pattern": "Feel free to reach out (if + clause)",
+      "example": "Feel free to reach out if the link doesn't work.",
+      "exampleVi": "Cứ thoải mái liên hệ nếu đường dẫn không hoạt động."
+    },
+    {
+      "pattern": "reach out a hand / reach out for + object",
+      "example": "He reached out for the remote control.",
+      "exampleVi": "Anh ấy với tay lấy điều khiển."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will reach out you tomorrow.",
+      "correct": "I will reach out to you tomorrow.",
+      "explanationVi": "Reach out là nội động từ nên cần giới từ to trước người nhận."
+    },
+    {
+      "incorrect": "She reached out her manager for help.",
+      "correct": "She reached out to her manager for help.",
+      "explanationVi": "Thiếu \"to\" trước người được liên hệ."
+    },
+    {
+      "incorrect": "He reached out me via email.",
+      "correct": "He reached out to me via email.",
+      "explanationVi": "Không thể đặt đại từ trực tiếp sau reach out; luôn có to."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "reach",
+      "explanationVi": "Reach someone = liên lạc được với ai (đạt được kết nối: I couldn't reach him by phone). Reach out to someone = chủ động liên hệ trước.",
+      "example": "I tried to reach her all morning, but her phone was off."
+    },
+    {
+      "word": "get in touch with",
+      "explanationVi": "Get in touch with trung lập, chỉ việc liên lạc; reach out nghe thân thiện, chủ động và thường kèm lời mời hoặc xin hỗ trợ.",
+      "example": "I'll get in touch with you when I have the results."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and friendly, very common in professional email and chat. Some people find it overused in business English, so \"contact\" or \"get in touch\" can sound more direct.",
+  "ukUsNote": "Used in both varieties; the business sense is especially common in American English.",
+  "mnemonic": "reach (với tay) + out (ra ngoài): đưa tay ra ngoài vòng của mình để chạm tới người khác.",
+  "usageNotes": [
+    "Câu kết email rất phổ biến: \"Please feel free to reach out if you have any questions.\"",
+    "Trong tin nhắn đầu tiên với người lạ, \"I'm reaching out because…\" nghe lịch sự và rõ mục đích."
+  ],
+  "relatedWords": ["contact", "get in touch with", "outreach", "turn to", "approach", "engage with"],
+  "tags": ["phrasal-verb", "intransitive", "multi-sense", "communication", "workplace"]
+}

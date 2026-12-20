@@ -1,0 +1,345 @@
+{
+  "headword": "open up",
+  "lemma": "open up",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication",
+  "subtopic": "Speaking openly; creating opportunities",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌəʊpən ˈʌp/", "us": "/ˌoʊpən ˈʌp/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "opens up",
+          "pastSimple": "opened up",
+          "pastParticiple": "opened up",
+          "presentParticiple": "opening up",
+          "irregular": false
+        },
+        "prepositions": ["to", "about"],
+        "notesVi": "Nội động từ, không có tân ngữ. Người nghe đi với to: open up to a friend; chủ đề đi với about: open up about his feelings. Chủ ngữ là người."
+      },
+      "meaningVi": "Cởi mở, bắt đầu nói thật lòng về cảm xúc hoặc suy nghĩ của mình.",
+      "definitionEn": "To start talking more honestly and freely about your feelings, thoughts or problems.",
+      "senseNoteVi": "Thường nói về người vốn kín đáo hoặc ngại chia sẻ. Hay đi với trạng từ gradually, slowly, finally. Dùng nhiều khi nói về bạn bè, gia đình, tâm lý, hoặc người mới trong nhóm.",
+      "synonyms": [
+        {
+          "word": "confide in",
+          "meaningVi": "tâm sự với",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Always needs a person (confide in a friend) and suggests sharing a secret or private worry; open up does not need an object.",
+          "example": "She confided in her sister about the problems at home."
+        },
+        {
+          "word": "come out of your shell",
+          "meaningVi": "bớt nhút nhát, trở nên cởi mở",
+          "partOfSpeech": "IDIOM",
+          "note": "About a shy person becoming more confident and sociable in general, not only sharing feelings.",
+          "example": "He really came out of his shell after joining the football team."
+        },
+        {
+          "word": "speak freely",
+          "meaningVi": "nói thoải mái",
+          "partOfSpeech": "COLLOCATION",
+          "note": "About feeling safe to say anything; does not suggest a change from being closed to open.",
+          "example": "In our team, everyone can speak freely without being criticised."
+        },
+        {
+          "word": "let your guard down",
+          "meaningVi": "bỏ bớt sự đề phòng",
+          "partOfSpeech": "IDIOM",
+          "note": "Stresses stopping being careful or defensive; can also be negative (let your guard down against danger).",
+          "example": "It took months before she let her guard down around her new colleagues."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "open up to someone",
+          "meaningVi": "cởi mở với ai",
+          "example": "It took him years to open up to his parents about his worries.",
+          "exampleVi": "Anh ấy mất nhiều năm mới cởi mở với bố mẹ về những lo lắng của mình.",
+          "highlights": ["open up to his parents"]
+        },
+        {
+          "phrase": "open up about something",
+          "meaningVi": "thoải mái nói về điều gì",
+          "example": "The actor opened up about his struggle with anxiety in a recent interview.",
+          "exampleVi": "Nam diễn viên đã thẳng thắn nói về cuộc vật lộn với chứng lo âu trong một cuộc phỏng vấn gần đây.",
+          "highlights": ["opened up about his struggle with anxiety"]
+        },
+        {
+          "phrase": "slowly open up",
+          "meaningVi": "dần dần cởi mở",
+          "example": "The new student was quiet at first, but she slowly opened up after a few weeks.",
+          "exampleVi": "Cô học sinh mới lúc đầu rất trầm, nhưng sau vài tuần dần dần cởi mở hơn.",
+          "highlights": ["slowly opened up"]
+        },
+        {
+          "phrase": "find it hard to open up",
+          "meaningVi": "khó cởi mở",
+          "example": "Many men find it hard to open up when they feel stressed.",
+          "exampleVi": "Nhiều người đàn ông thấy khó cởi mở khi họ bị căng thẳng.",
+          "highlights": ["find it hard to open up"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "One-to-one with a manager",
+          "en": "In our one-to-ones, I try to ask simple questions so that people feel safe enough to open up about workload problems.",
+          "vi": "Trong các buổi one-to-one, mình cố hỏi những câu đơn giản để mọi người thấy đủ an toàn mà nói thật về vấn đề khối lượng công việc.",
+          "highlights": ["open up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "The team only started to open up after we agreed that nobody would be blamed for incidents.",
+          "vi": "Cả nhóm chỉ bắt đầu cởi mở sau khi thống nhất rằng không ai bị đổ lỗi vì sự cố.",
+          "highlights": ["open up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Mentoring a junior engineer",
+          "en": "He is shy in meetings, but he opens up when we talk about his side project one-to-one.",
+          "vi": "Bạn ấy ngại trong các buổi họp, nhưng lại cởi mở khi chúng mình nói riêng về dự án cá nhân của bạn ấy.",
+          "highlights": ["opens up"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a friend you trust",
+          "en": "I've known her for ten years, and she's the only person I can really open up to when I'm under pressure.",
+          "vi": "Tôi quen cô ấy mười năm rồi, và cô ấy là người duy nhất tôi có thể thật sự tâm sự khi chịu áp lực.",
+          "highlights": ["open up to"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Mental health and communication",
+          "en": "Young people are more likely to open up about their problems when schools provide a confidential and friendly counselling service.",
+          "vi": "Người trẻ có nhiều khả năng nói về vấn đề của mình hơn khi nhà trường có dịch vụ tư vấn kín đáo và thân thiện.",
+          "highlights": ["open up about"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "A long car journey",
+          "en": "My brother never talks about his feelings, but on that long drive he finally opened up.",
+          "vi": "Em trai mình chưa bao giờ nói về cảm xúc, nhưng trong chuyến đi dài đó cuối cùng cậu ấy cũng chịu mở lòng.",
+          "highlights": ["opened up"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "clam up",
+          "meaningVi": "im thin thít, không chịu nói",
+          "partOfSpeech": "PHRASAL_VERB"
+        },
+        {
+          "word": "bottle up",
+          "meaningVi": "dồn nén, giữ trong lòng",
+          "partOfSpeech": "PHRASAL_VERB"
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "opens up",
+          "pastSimple": "opened up",
+          "pastParticiple": "opened up",
+          "presentParticiple": "opening up",
+          "irregular": false
+        },
+        "prepositions": ["to", "for"],
+        "notesVi": "Tách được: open up new markets / open new markets up; đại từ bắt buộc tách (open it up). Chủ ngữ thường là sự kiện, công nghệ, chính sách. Đi với to / for + người hoặc nhóm được hưởng lợi: open up opportunities for young people."
+      },
+      "meaningVi": "Mở ra, tạo ra cơ hội, khả năng hoặc thị trường mới; cho phép nhiều người tiếp cận.",
+      "definitionEn": "To make new possibilities, opportunities or areas available that were not available before.",
+      "senseNoteVi": "Hay dùng trong kinh tế, giáo dục, công nghệ. Tân ngữ điển hình: opportunities, possibilities, markets, access. Nhấn việc điều gì đó mở rộng khả năng cho người khác.",
+      "synonyms": [
+        {
+          "word": "create",
+          "meaningVi": "tạo ra",
+          "partOfSpeech": "VERB",
+          "note": "General and common; open up stresses that something was blocked or limited before and is now available.",
+          "example": "The new factory created hundreds of jobs in the region."
+        },
+        {
+          "word": "unlock",
+          "meaningVi": "mở khóa, khai thác",
+          "partOfSpeech": "VERB",
+          "note": "Suggests releasing something valuable that was hidden or locked (unlock potential).",
+          "example": "Good data can unlock new ways to improve the service."
+        },
+        {
+          "word": "enable",
+          "meaningVi": "cho phép, tạo điều kiện",
+          "partOfSpeech": "VERB",
+          "note": "More formal; usually followed by an object and to + verb (enable people to learn), not by a noun like opportunities.",
+          "example": "Online courses enable people to study at their own pace."
+        },
+        {
+          "word": "pave the way for",
+          "meaningVi": "dọn đường cho",
+          "partOfSpeech": "IDIOM",
+          "note": "Suggests preparing the ground for a future development; usually followed by a change or achievement, not by general possibilities.",
+          "example": "The research paved the way for a new treatment."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "open up opportunities",
+          "meaningVi": "mở ra cơ hội",
+          "example": "Learning English can open up opportunities in almost every industry.",
+          "exampleVi": "Học tiếng Anh có thể mở ra cơ hội ở hầu hết mọi ngành.",
+          "highlights": ["open up opportunities"]
+        },
+        {
+          "phrase": "open up new markets",
+          "meaningVi": "mở ra thị trường mới",
+          "example": "The company hopes the new app will open up new markets in Southeast Asia.",
+          "exampleVi": "Công ty hy vọng ứng dụng mới sẽ mở ra những thị trường mới ở Đông Nam Á.",
+          "highlights": ["open up new markets"]
+        },
+        {
+          "phrase": "open up possibilities",
+          "meaningVi": "mở ra những khả năng",
+          "example": "Cheap flights have opened up possibilities for weekend travel that did not exist before.",
+          "exampleVi": "Vé máy bay giá rẻ đã mở ra những khả năng đi chơi cuối tuần trước đây chưa có.",
+          "highlights": ["opened up possibilities"]
+        },
+        {
+          "phrase": "open up access to",
+          "meaningVi": "mở rộng khả năng tiếp cận",
+          "example": "Free online lectures have opened up access to higher education for millions of people.",
+          "exampleVi": "Các bài giảng trực tuyến miễn phí đã mở rộng khả năng tiếp cận giáo dục đại học cho hàng triệu người.",
+          "highlights": ["opened up access to higher education"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Product strategy meeting",
+          "en": "Supporting Japanese and Korean could open up a whole new customer segment for us.",
+          "vi": "Hỗ trợ tiếng Nhật và tiếng Hàn có thể mở ra cả một nhóm khách hàng mới cho chúng ta.",
+          "highlights": ["open up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Open-sourcing an internal tool",
+          "en": "By opening up the library to outside contributors, we got bug fixes we would never have found ourselves.",
+          "vi": "Nhờ mở thư viện cho người ngoài đóng góp, chúng ta nhận được các bản sửa lỗi mà tự mình không bao giờ tìm ra.",
+          "highlights": ["opening up"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Career conversation",
+          "en": "Leading the migration project will open up more senior roles for you in the next two years.",
+          "vi": "Dẫn dắt dự án migration sẽ mở ra thêm nhiều vị trí cấp cao cho bạn trong hai năm tới.",
+          "highlights": ["open up"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a skill you learned",
+          "en": "Learning to code opened up so many job options for me that I never thought were possible.",
+          "vi": "Học lập trình đã mở ra rất nhiều lựa chọn công việc mà trước đây tôi không nghĩ là có thể.",
+          "highlights": ["opened up"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and education",
+          "en": "The internet has opened up educational opportunities for people in remote areas who could never attend a university.",
+          "vi": "Internet đã mở ra cơ hội học tập cho những người ở vùng xa vốn không thể vào đại học.",
+          "highlights": ["opened up educational opportunities"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Choosing a hobby",
+          "en": "Buying a decent camera opened up a whole new way of looking at my own city.",
+          "vi": "Mua một chiếc máy ảnh tử tế đã mở ra cả một cách nhìn mới về chính thành phố của mình.",
+          "highlights": ["opened up"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "close off",
+          "meaningVi": "đóng lại, chặn lại",
+          "partOfSpeech": "PHRASAL_VERB"
+        },
+        {
+          "word": "restrict",
+          "meaningVi": "hạn chế",
+          "partOfSpeech": "VERB"
+        }
+      ]
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "open up (to + person) (about + topic)",
+      "example": "She finally opened up to me about her fears.",
+      "exampleVi": "Cuối cùng cô ấy cũng mở lòng với mình về những nỗi sợ."
+    },
+    {
+      "pattern": "open up + opportunities / possibilities / markets (for + people)",
+      "example": "The new route opens up opportunities for local farmers.",
+      "exampleVi": "Tuyến đường mới mở ra cơ hội cho nông dân địa phương."
+    },
+    {
+      "pattern": "open + it / them + up",
+      "example": "The government wants to open the sector up to foreign investors.",
+      "exampleVi": "Chính phủ muốn mở cửa lĩnh vực này cho các nhà đầu tư nước ngoài."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "He opened up his feelings to me.",
+      "correct": "He opened up to me about his feelings.",
+      "explanationVi": "Ở nghĩa \"cởi mở\", open up không có tân ngữ trực tiếp. Dùng open up to + người, about + chủ đề."
+    },
+    {
+      "incorrect": "The course opened up me many opportunities.",
+      "correct": "The course opened up many opportunities for me.",
+      "explanationVi": "Người được hưởng lợi đi với for/to sau tân ngữ, không đặt ngay sau opened up."
+    },
+    {
+      "incorrect": "Please open up it for me.",
+      "correct": "Please open it up for me.",
+      "explanationVi": "Khi tân ngữ là đại từ, phải đứng giữa open và up."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "open",
+      "explanationVi": "Open đơn giản là mở (cửa, file); open up trong bài này là cởi mở hoặc tạo cơ hội. Open up cũng có nghĩa mở cửa tiệm (The shop opens up at eight), nhưng ít dùng hơn open.",
+      "example": "Can you open the window? It's hot in here."
+    },
+    {
+      "word": "open to",
+      "explanationVi": "Be open to = sẵn sàng đón nhận (ý kiến, thay đổi); open up to someone = tâm sự với ai đó.",
+      "example": "I'm open to new ideas about how we organise the sprint."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral. Sense 1 is conversational and used for emotions; sense 2 is common in business, news and essays.",
+  "ukUsNote": "Used the same way in British and American English.",
+  "mnemonic": "open up (mở ra, hướng lên): mở lòng cho người khác thấy; hoặc mở một cánh cửa mới cho cơ hội đi vào.",
+  "usageNotes": [
+    "Với nghĩa 1, thường dùng khi nói về người khác: \"He's finally started to open up.\"",
+    "Với nghĩa 2, rất hữu ích trong IELTS Writing: \"…opens up new opportunities for…\" thay cho \"gives\" hoặc \"provides\"."
+  ],
+  "relatedWords": ["confide in", "speak freely", "come out of your shell", "create", "unlock", "open to"],
+  "tags": ["phrasal-verb", "multi-sense", "communication", "workplace", "ielts"]
+}

@@ -1,0 +1,323 @@
+{
+  "headword": "get back to",
+  "lemma": "get back to",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication",
+  "subtopic": "Replying later; returning to a task",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌɡet ˈbæk tə/", "us": "/ˌɡet ˈbæk tə/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "gets back to",
+          "pastSimple": "got back to",
+          "pastParticiple": "got",
+          "presentParticiple": "getting back to",
+          "irregular": true
+        },
+        "prepositions": ["to", "with", "about", "on"],
+        "notesVi": "Không tách được; tân ngữ là người: get back to someone. Thông tin sẽ cung cấp đi với with / about / on: I'll get back to you with an estimate. Rất hay dùng ở thì tương lai: I'll get back to you. Tiếng Anh Mỹ thường dùng gotten cho phân từ quá khứ."
+      },
+      "meaningVi": "Liên lạc lại với ai đó sau (để trả lời, báo kết quả) khi bây giờ chưa trả lời được.",
+      "definitionEn": "To contact someone again later, usually to give them an answer or some information that you do not have yet.",
+      "senseNoteVi": "Câu cửa miệng trong công việc: \"Let me check and get back to you.\" Lịch sự, trung lập, không hứa quá cụ thể; thêm mốc thời gian sẽ chuyên nghiệp hơn (by Friday, by end of day).",
+      "synonyms": [
+        {
+          "word": "reply to",
+          "meaningVi": "trả lời",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Means answering a message; it does not suggest that the answer is delayed, as get back to does.",
+          "example": "I need to reply to three emails before the meeting."
+        },
+        {
+          "word": "call back",
+          "meaningVi": "gọi lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Only by phone. Get back to can be by email, chat or phone.",
+          "example": "Can you call me back after lunch?"
+        },
+        {
+          "word": "follow up with",
+          "meaningVi": "liên lạc tiếp để cập nhật",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Often means you start the new contact to check progress or add information; get back to usually responds to a question first.",
+          "example": "I'll follow up with the vendor about the invoice tomorrow."
+        },
+        {
+          "word": "respond to",
+          "meaningVi": "phản hồi",
+          "partOfSpeech": "VERB",
+          "note": "More formal; no idea of a later answer.",
+          "example": "The company responded to my complaint within two days."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "get back to you",
+          "meaningVi": "sẽ liên lạc lại với bạn",
+          "example": "I'm not sure about the price, but I'll get back to you tomorrow morning.",
+          "exampleVi": "Tôi chưa chắc về giá, nhưng sáng mai tôi sẽ liên lạc lại với bạn.",
+          "highlights": ["get back to you"]
+        },
+        {
+          "phrase": "get back to someone with an answer",
+          "meaningVi": "phản hồi lại ai đó với câu trả lời",
+          "example": "The hotel promised to get back to us with an answer by noon.",
+          "exampleVi": "Khách sạn hứa sẽ phản hồi cho chúng tôi trước trưa.",
+          "highlights": ["get back to us with an answer"]
+        },
+        {
+          "phrase": "get back to someone as soon as possible",
+          "meaningVi": "liên lạc lại với ai đó sớm nhất có thể",
+          "example": "Thanks for your patience; I'll get back to you as soon as possible.",
+          "exampleVi": "Cảm ơn bạn đã kiên nhẫn; tôi sẽ liên lạc lại với bạn sớm nhất có thể.",
+          "highlights": ["get back to you as soon as possible"]
+        },
+        {
+          "phrase": "get back to someone about something",
+          "meaningVi": "phản hồi ai đó về một việc",
+          "example": "Could you get back to the client about the contract today?",
+          "exampleVi": "Hôm nay bạn phản hồi khách hàng về hợp đồng được không?",
+          "highlights": ["get back to the client about the contract"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Question in a planning meeting",
+          "en": "I don't know how long the migration will take, but I'll check the logs and get back to you by end of day.",
+          "vi": "Mình chưa biết migration mất bao lâu, nhưng mình sẽ xem log và báo lại bạn trước cuối ngày.",
+          "highlights": ["get back to you"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a vendor",
+          "en": "Thank you for the quote. We will discuss it internally and get back to you with our decision next week.",
+          "vi": "Cảm ơn anh về báo giá. Chúng tôi sẽ trao đổi nội bộ và phản hồi quyết định cho anh vào tuần sau.",
+          "highlights": ["get back to you"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message from a teammate",
+          "en": "Sorry for the late reply — I was on call all night. I'll get back to you on the pull request this afternoon.",
+          "vi": "Xin lỗi vì trả lời trễ — mình trực on-call cả đêm. Chiều nay mình sẽ phản hồi bạn về pull request.",
+          "highlights": ["get back to you"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Mobile phones",
+          "en": "If I'm busy when someone calls, I usually send a short message and promise to get back to them when I'm free.",
+          "vi": "Nếu đang bận lúc có người gọi, tôi thường nhắn tin ngắn và hứa sẽ liên lạc lại khi rảnh.",
+          "highlights": ["get back to them"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Customer service and technology",
+          "en": "Customers become frustrated when companies fail to get back to them promptly, which is why automated acknowledgements are now so common.",
+          "vi": "Khách hàng trở nên bực bội khi công ty không phản hồi kịp thời, đó là lý do các thông báo xác nhận tự động ngày nay rất phổ biến.",
+          "highlights": ["get back to them"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Booking a restaurant",
+          "en": "The manager said he would get back to me once he had checked whether there was a free table on Saturday.",
+          "vi": "Quản lý nói anh ấy sẽ liên lạc lại với tôi sau khi kiểm tra xem tối thứ Bảy còn bàn trống không.",
+          "highlights": ["get back to me"]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "gets back to",
+          "pastSimple": "got back to",
+          "pastParticiple": "got",
+          "presentParticiple": "getting back to",
+          "irregular": true
+        },
+        "prepositions": ["to"],
+        "notesVi": "Theo sau là công việc, hoạt động hoặc danh từ chỉ trạng thái: get back to work / normal / the topic. Sau to có thể là danh từ hoặc V-ing: get back to sleeping. Không tách được."
+      },
+      "meaningVi": "Quay trở lại làm việc gì sau khi bị gián đoạn hoặc tạm nghỉ; trở lại trạng thái bình thường.",
+      "definitionEn": "To return to an activity, a subject or a normal situation after stopping or being interrupted.",
+      "senseNoteVi": "Dùng khi sau cuộc họp, giờ nghỉ hay sự cố, bạn quay lại việc đang làm. Hay gặp trong \"Anyway, let's get back to the point\" khi cuộc trò chuyện lạc đề.",
+      "synonyms": [
+        {
+          "word": "return to",
+          "meaningVi": "quay lại",
+          "partOfSpeech": "VERB",
+          "note": "More formal and neutral; also used for places. Get back to is more conversational.",
+          "example": "After the break, we returned to the original question."
+        },
+        {
+          "word": "go back to",
+          "meaningVi": "quay trở lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very close; go back to is also used for places and past periods, while get back to is a bit stronger on resuming an activity.",
+          "example": "I want to go back to studying after a week off."
+        },
+        {
+          "word": "resume",
+          "meaningVi": "tiếp tục lại",
+          "partOfSpeech": "VERB",
+          "note": "Formal; takes the activity directly with no preposition (resume work).",
+          "example": "Normal service will resume on Monday."
+        },
+        {
+          "word": "pick up",
+          "meaningVi": "tiếp tục (việc dang dở)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used with something left unfinished (pick up where we left off); needs an object and has no \"to\".",
+          "example": "Let's pick up the discussion after lunch."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "get back to work",
+          "meaningVi": "quay lại làm việc",
+          "example": "Right, the break is over, so let's get back to work.",
+          "exampleVi": "Được rồi, giờ nghỉ hết rồi, quay lại làm việc thôi.",
+          "highlights": ["get back to work"]
+        },
+        {
+          "phrase": "get back to normal",
+          "meaningVi": "trở lại bình thường",
+          "example": "It took the city almost a month to get back to normal after the flood.",
+          "exampleVi": "Thành phố mất gần một tháng để trở lại bình thường sau trận lụt.",
+          "highlights": ["get back to normal"]
+        },
+        {
+          "phrase": "get back to the point",
+          "meaningVi": "quay lại vấn đề chính",
+          "example": "We're running out of time, so let's get back to the point.",
+          "exampleVi": "Chúng ta sắp hết giờ, nên quay lại vấn đề chính nhé.",
+          "highlights": ["get back to the point"]
+        },
+        {
+          "phrase": "get back to sleep",
+          "meaningVi": "ngủ lại được",
+          "example": "I woke up at three and couldn't get back to sleep.",
+          "exampleVi": "Tôi tỉnh dậy lúc ba giờ sáng và không ngủ lại được.",
+          "highlights": ["get back to sleep"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "After an incident",
+          "en": "Once the database was stable again, the team got back to the feature they had paused that morning.",
+          "vi": "Khi database ổn định lại, nhóm quay về với tính năng đã tạm dừng hồi sáng.",
+          "highlights": ["got back to"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup running long",
+          "en": "That's an interesting idea, but let's park it and get back to today's blockers.",
+          "vi": "Ý đó thú vị, nhưng tạm gác lại và quay về các vướng mắc của hôm nay nhé.",
+          "highlights": ["get back to"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Returning from leave",
+          "en": "It took me a couple of days to get back to my usual pace after two weeks of holiday.",
+          "vi": "Mình mất vài ngày mới lấy lại nhịp làm việc quen thuộc sau hai tuần nghỉ.",
+          "highlights": ["get back to"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you stopped doing a hobby",
+          "en": "I stopped playing badminton for a few months because of an injury, and I was really excited to get back to the court.",
+          "vi": "Tôi ngưng chơi cầu lông vài tháng vì chấn thương, và tôi rất háo hức được trở lại sân.",
+          "highlights": ["get back to"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Recovery after natural disasters",
+          "en": "After a major flood, it can take years for local businesses to get back to their previous level of activity.",
+          "vi": "Sau một trận lũ lớn, các doanh nghiệp địa phương có thể mất nhiều năm mới trở lại mức hoạt động trước đó.",
+          "highlights": ["get back to"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Chatting while studying",
+          "en": "Enough gossip — I really need to get back to my homework.",
+          "vi": "Tám chuyện thế đủ rồi — mình thật sự phải quay lại làm bài tập đây.",
+          "highlights": ["get back to"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "get back to + person (+ with / about / on + information)",
+      "example": "I'll get back to you with the numbers on Thursday.",
+      "exampleVi": "Mình sẽ báo lại bạn số liệu vào thứ Năm."
+    },
+    {
+      "pattern": "get back to + activity / noun",
+      "example": "We should get back to the agenda.",
+      "exampleVi": "Chúng ta nên quay lại với chương trình họp."
+    },
+    {
+      "pattern": "get back to + normal / sleep / work",
+      "example": "Life slowly got back to normal.",
+      "exampleVi": "Cuộc sống dần dần trở lại bình thường."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will get back you tomorrow.",
+      "correct": "I will get back to you tomorrow.",
+      "explanationVi": "Thiếu giới từ \"to\" trước người nhận. Cấu trúc đúng: get back to + someone."
+    },
+    {
+      "incorrect": "I'll get back to you the results on Friday.",
+      "correct": "I'll get back to you with the results on Friday.",
+      "explanationVi": "Thông tin sẽ cung cấp phải đi với \"with\" (hoặc about/on), không đặt thẳng sau you."
+    },
+    {
+      "incorrect": "He got back to home at midnight.",
+      "correct": "He got back home at midnight.",
+      "explanationVi": "Home là trạng từ nên không dùng \"to\" phía trước: get back home. Get back to chỉ dùng trước danh từ hoặc hoạt động."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "get back at",
+      "explanationVi": "Get back at someone = trả đũa ai đó, hoàn toàn khác với get back to someone (liên lạc lại).",
+      "example": "She wanted to get back at her brother for breaking her phone."
+    },
+    {
+      "word": "go back to",
+      "explanationVi": "Go back to thiên về việc đi lại một nơi hay thời điểm; get back to dùng nhiều hơn cho việc liên lạc lại và quay lại hoạt động.",
+      "example": "After university, he went back to his home town."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and very common in business; polite when you cannot answer immediately. In very formal letters, \"I will respond to you shortly\" can be used instead.",
+  "ukUsNote": "Used in both varieties; the past participle is \"got\" in British English and usually \"gotten\" in American English.",
+  "mnemonic": "get back (quay lại) + to (hướng tới ai/việc gì): bây giờ chưa có câu trả lời, nên sau này \"quay lại hướng về\" người đó; hoặc quay lại với việc đang dở.",
+  "usageNotes": [
+    "Câu mẫu rất hữu ích: \"Let me look into it and get back to you by Friday.\"",
+    "Nên kèm mốc thời gian để lời hứa nghe đáng tin cậy, ví dụ \"by end of day\" hoặc \"early next week\"."
+  ],
+  "relatedWords": ["follow up", "reply to", "call back", "go back to", "look into", "get back at"],
+  "tags": ["phrasal-verb", "inseparable", "multi-sense", "communication", "workplace"]
+}

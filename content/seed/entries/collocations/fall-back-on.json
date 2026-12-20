@@ -1,0 +1,247 @@
+{
+  "headword": "fall back on",
+  "lemma": "fall back on",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "subtopic": "Backup plans and resources",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌfɔːl ˈbæk ɒn/",
+    "us": "/ˌfɔːl ˈbæk ɑːn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "falls back on",
+          "pastSimple": "fell back on",
+          "pastParticiple": "fallen back on",
+          "presentParticiple": "falling back on",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "on",
+          "upon"
+        ],
+        "notesVi": "Ba thành phần, không tách được. Fall bất quy tắc: fall – fell – fallen, nên hiện tại hoàn thành là have fallen back on. Tân ngữ là thứ dự phòng bạn dùng được: a plan, savings, experience, a skill. Có thể dùng danh từ: a fallback (kế hoạch dự phòng)."
+      },
+      "meaningVi": "Dùng đến thứ dự phòng khi các cách khác thất bại.",
+      "definitionEn": "To use something safe or reliable when other things have not worked or are no longer available.",
+      "senseNoteVi": "Dùng khi bạn quay về với cách an toàn, nguồn lực dự trữ hoặc kỹ năng sẵn có sau khi kế hoạch chính hỏng: tiền tiết kiệm, bằng cấp, kinh nghiệm, bản sao lưu. Không hàm ý chê bai.",
+      "synonyms": [
+        {
+          "word": "rely on",
+          "meaningVi": "dựa vào",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Stresses depending on something all the time, not only after another thing fails.",
+          "example": "I rely on my notes before every presentation."
+        },
+        {
+          "word": "resort to",
+          "meaningVi": "đành phải dùng đến",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Often a last choice that is unpleasant or extreme; fall back on is calmer and more neutral.",
+          "example": "The company resorted to layoffs."
+        },
+        {
+          "word": "turn to",
+          "meaningVi": "quay sang",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Often for help from a person or from a solution; it is less about a prepared backup.",
+          "example": "When the pipeline broke, she turned to her mentor."
+        },
+        {
+          "word": "draw on",
+          "meaningVi": "tận dụng",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Means to use a store of knowledge, money or experience; it does not say that something else has failed.",
+          "example": "The writer drew on childhood memories."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "fall back on a plan B",
+          "meaningVi": "dùng đến phương án dự phòng",
+          "example": "If the vendor fails, we can fall back on plan B.",
+          "exampleVi": "Nếu nhà cung cấp thất bại, chúng ta có thể dùng phương án B.",
+          "highlights": [
+            "fall back on plan B"
+          ]
+        },
+        {
+          "phrase": "fall back on your savings",
+          "meaningVi": "dùng đến tiền tiết kiệm",
+          "example": "She lost her job but had savings to fall back on.",
+          "exampleVi": "Cô ấy mất việc nhưng có tiền tiết kiệm để dựa vào.",
+          "highlights": [
+            "fall back on"
+          ]
+        },
+        {
+          "phrase": "fall back on experience",
+          "meaningVi": "dựa vào kinh nghiệm",
+          "example": "When the manual was missing, he fell back on years of experience.",
+          "exampleVi": "Khi không có tài liệu hướng dẫn, anh ấy dựa vào nhiều năm kinh nghiệm.",
+          "highlights": [
+            "fell back on years of experience"
+          ]
+        },
+        {
+          "phrase": "have something to fall back on",
+          "meaningVi": "có thứ để dựa vào",
+          "example": "It helps to have a second skill to fall back on.",
+          "exampleVi": "Có thêm một kỹ năng thứ hai để dự phòng rất có ích.",
+          "highlights": [
+            "to fall back on"
+          ]
+        },
+        {
+          "phrase": "fall back on old habits",
+          "meaningVi": "quay lại thói quen cũ",
+          "example": "Under stress, we tend to fall back on old habits.",
+          "exampleVi": "Khi căng thẳng, chúng ta thường quay lại thói quen cũ.",
+          "highlights": [
+            "fall back on old habits"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "If the new payment gateway fails in testing, we can always fall back on the old provider.",
+          "vi": "Nếu cổng thanh toán mới thất bại khi test, chúng ta luôn có thể dùng lại nhà cung cấp cũ.",
+          "highlights": [
+            "fall back on"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident postmortem",
+          "en": "When the automatic failover didn't start, the on-call engineer fell back on the manual runbook.",
+          "vi": "Khi cơ chế failover tự động không chạy, kỹ sư trực đã dùng đến runbook thủ công.",
+          "highlights": [
+            "fell back on"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Career conversation",
+          "en": "With ten years in operations, I know I have a solid background to fall back on if the startup closes.",
+          "vi": "Với mười năm làm vận hành, tôi biết mình có nền tảng vững để dựa vào nếu startup đóng cửa.",
+          "highlights": [
+            "to fall back on"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Careers and security",
+          "en": "It's wise to have a skill you can fall back on, because industries change quickly these days.",
+          "vi": "Có một kỹ năng để dự phòng là khôn ngoan, vì các ngành thay đổi rất nhanh ngày nay.",
+          "highlights": [
+            "fall back on"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Economy and employment",
+          "en": "During a recession, families often fall back on their savings, which can leave them vulnerable later.",
+          "vi": "Trong thời suy thoái, các gia đình thường dùng đến tiền tiết kiệm, điều có thể khiến họ dễ tổn thương về sau.",
+          "highlights": [
+            "fall back on"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Cooking",
+          "en": "The sauce didn't work, so I fell back on a tin of tomatoes and some garlic.",
+          "vi": "Nước sốt không thành, nên mình lấy hộp cà chua và ít tỏi để chữa cháy.",
+          "highlights": [
+            "fell back on"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "fall back on + noun",
+      "example": "We fell back on a simpler design.",
+      "exampleVi": "Chúng tôi quay về thiết kế đơn giản hơn."
+    },
+    {
+      "pattern": "have + noun + to fall back on",
+      "example": "Always have a backup to fall back on.",
+      "exampleVi": "Luôn có bản sao lưu để dự phòng."
+    },
+    {
+      "pattern": "fall back on + V-ing",
+      "example": "They fell back on asking friends for help.",
+      "exampleVi": "Họ đành nhờ bạn bè giúp."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "He fell back to his savings.",
+      "correct": "He fell back on his savings.",
+      "explanationVi": "Giới từ đúng là on, không phải to."
+    },
+    {
+      "incorrect": "We fell on back the plan.",
+      "correct": "We fell back on the plan.",
+      "explanationVi": "Thứ tự là fall + back + on."
+    },
+    {
+      "incorrect": "She has fallen back on it's plan.",
+      "correct": "She has fallen back on the plan.",
+      "explanationVi": "Quá khứ phân từ của fall là fallen."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "fall behind",
+      "explanationVi": "Fall behind = tụt lại, chậm tiến độ; không liên quan đến phương án dự phòng.",
+      "example": "We fell behind schedule."
+    },
+    {
+      "word": "fall back",
+      "explanationVi": "Fall back (không có on) = lùi lại (quân đội) hoặc rút lui; fall back on = dùng đến thứ dự phòng.",
+      "example": "The army fell back to the river."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral, widely used in speech, business writing and essays.",
+  "ukUsNote": "Same in British and American English; fall back upon is slightly more formal.",
+  "mnemonic": "Ngã (fall) ra sau (back) và có thứ để dựa vào (on) — như có một tấm đệm.",
+  "usageNotes": [
+    "Danh từ liên quan: a fallback, hay dùng trong kỹ thuật (fallback option).",
+    "Mẫu \"something to fall back on\" rất thường gặp trong IELTS Speaking về sự nghiệp."
+  ],
+  "relatedWords": [
+    "rely on",
+    "resort to",
+    "turn to",
+    "draw on",
+    "fallback",
+    "backup"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "inseparable",
+    "backup",
+    "resilience"
+  ],
+  "wordFamily": []
+}

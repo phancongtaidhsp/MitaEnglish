@@ -1,0 +1,396 @@
+{
+  "headword": "walk through",
+  "lemma": "walk through",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication",
+  "subtopic": "Explaining a process step by step",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈwɔːk θruː/",
+    "us": "/ˈwɑːk θruː/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "walks through",
+          "pastSimple": "walked through",
+          "pastParticiple": "walked through",
+          "presentParticiple": "walking through",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Cấu trúc: walk somebody through something. Người nghe đứng giữa walk và through: walk me through it. Danh từ walkthrough (một chữ) = bản hướng dẫn từng bước hoặc buổi trình bày. Còn walk-through dùng như tính từ trước danh từ."
+      },
+      "meaningVi": "Trình bày, giải thích cho ai từng bước một về một quy trình, đoạn code, kế hoạch hay tài liệu.",
+      "definitionEn": "To explain or show something to someone in order, one step at a time, so that they understand every part.",
+      "senseNoteVi": "Người trình bày chủ động dẫn dắt từng bước có sẵn (đã chuẩn bị hoặc đã biết). Rất phổ biến trong công việc: walk someone through the code, the design, the onboarding. Khác talk through: không phải thảo luận hai chiều hay trấn an, mà là một người trình bày có thứ tự.",
+      "synonyms": [
+        {
+          "word": "take through",
+          "meaningVi": "giải thích từng bước",
+          "partOfSpeech": "PHRASE",
+          "note": "Very close in meaning and a bit more formal in British English.",
+          "example": "The trainer took the group through the safety procedures."
+        },
+        {
+          "word": "demonstrate",
+          "meaningVi": "trình diễn, minh hoạ",
+          "partOfSpeech": "VERB",
+          "note": "Suggests showing in action; walk through can be spoken only, without a demonstration.",
+          "example": "The engineer demonstrated how the new tool works."
+        },
+        {
+          "word": "run through",
+          "meaningVi": "đi qua nhanh một lượt",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Often quicker and less detailed; can also mean rehearse something once.",
+          "example": "Let's run through the agenda before the client arrives."
+        },
+        {
+          "word": "explain step by step",
+          "meaningVi": "giải thích từng bước",
+          "partOfSpeech": "PHRASE",
+          "note": "Plain description; walk through is shorter and sounds natural in business conversation.",
+          "example": "She explained the process step by step."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "walk someone through the process",
+          "meaningVi": "hướng dẫn ai quy trình",
+          "example": "Could you walk me through the onboarding process?",
+          "exampleVi": "Bạn hướng dẫn tôi quy trình onboarding được không?",
+          "highlights": [
+            "walk me through the onboarding process"
+          ]
+        },
+        {
+          "phrase": "walk through the code",
+          "meaningVi": "giải thích đoạn code từng bước",
+          "example": "Dev, can you walk us through the code you changed?",
+          "exampleVi": "Dev ơi, bạn giải thích từng bước đoạn code bạn sửa được không?",
+          "highlights": [
+            "walk us through the code"
+          ]
+        },
+        {
+          "phrase": "walk someone through the steps",
+          "meaningVi": "hướng dẫn từng bước",
+          "example": "The guide walked us through the steps for the sign-up form.",
+          "exampleVi": "Hướng dẫn viên chỉ chúng tôi từng bước điền biểu mẫu đăng ký.",
+          "highlights": [
+            "walked us through the steps"
+          ]
+        },
+        {
+          "phrase": "walk someone through the plan",
+          "meaningVi": "trình bày kế hoạch cho ai",
+          "example": "He walked the board through the plan in twenty minutes.",
+          "exampleVi": "Anh ấy trình bày kế hoạch cho hội đồng trong hai mươi phút.",
+          "highlights": [
+            "walked the board through the plan"
+          ]
+        },
+        {
+          "phrase": "walk through a demo",
+          "meaningVi": "chạy qua một buổi demo",
+          "example": "Let's walk through the demo once before we present it.",
+          "exampleVi": "Hãy chạy thử qua buổi demo một lần trước khi trình bày.",
+          "highlights": [
+            "walk through the demo"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "New hire onboarding",
+          "en": "I'll walk you through the deployment checklist this afternoon, and then you can try a release on your own.",
+          "vi": "Chiều nay tôi sẽ hướng dẫn bạn checklist deploy, rồi bạn có thể tự thử một lần release.",
+          "highlights": [
+            "walk you through"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request review",
+          "en": "Could you walk me through the logic in this function? I can't follow the nested conditions.",
+          "vi": "Bạn giải thích giúp tôi logic của hàm này được không? Tôi không theo kịp các điều kiện lồng nhau.",
+          "highlights": [
+            "walk me through"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project kickoff",
+          "en": "The architect walked the stakeholders through the migration plan, phase by phase.",
+          "vi": "Kiến trúc sư trình bày kế hoạch di chuyển cho các bên liên quan, từng giai đoạn một.",
+          "highlights": [
+            "walked",
+            "through"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a skill you learned",
+          "en": "My uncle walked me through the basics of photography, from the settings on the camera to choosing the right light.",
+          "vi": "Chú tôi hướng dẫn tôi những điều cơ bản về nhiếp ảnh, từ cài đặt máy ảnh đến chọn ánh sáng phù hợp.",
+          "highlights": [
+            "walked me through"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education and technology",
+          "en": "Interactive tutorials can walk beginners through complex tasks at their own pace, which makes self-study more effective.",
+          "vi": "Các bài hướng dẫn tương tác có thể dẫn người mới qua những việc phức tạp theo nhịp độ riêng, giúp tự học hiệu quả hơn.",
+          "highlights": [
+            "walk beginners through"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home",
+          "en": "The agent walked us through the flat room by room and pointed out the problems with the plumbing.",
+          "vi": "Nhân viên môi giới dẫn chúng tôi xem căn hộ từng phòng và chỉ ra các vấn đề về ống nước.",
+          "highlights": [
+            "walked us through"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "gloss over",
+          "meaningVi": "lướt qua",
+          "note": "To mention a topic briefly without explaining the details."
+        },
+        {
+          "word": "skip over",
+          "meaningVi": "bỏ qua",
+          "note": "To leave out a part and go on to the next."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "walks through",
+          "pastSimple": "walked through",
+          "pastParticiple": "walked through",
+          "presentParticiple": "walking through",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Walk through something/someone: đi xuyên qua (không bắt buộc có tân ngữ là người). Through là giới từ, không thể tách. Dùng cho cả nghĩa đen (walk through the door) và nghĩa bóng."
+      },
+      "meaningVi": "Đi bộ xuyên qua, đi qua một nơi (cửa, công viên, khu phố, đám đông).",
+      "definitionEn": "To go from one side of a place or space to the other on foot.",
+      "senseNoteVi": "Nghĩa đen, đơn giản nhưng cần phân biệt với nghĩa 1 vì trật tự từ khác nhau: walk through the park (không tách) so với walk someone through the plan (người đứng giữa).",
+      "synonyms": [
+        {
+          "word": "stroll through",
+          "meaningVi": "dạo bước qua",
+          "partOfSpeech": "PHRASE",
+          "note": "Slow and relaxed; walk through does not say how fast you go.",
+          "example": "We strolled through the old town in the evening."
+        },
+        {
+          "word": "pass through",
+          "meaningVi": "đi qua",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Not limited to walking; used for any transport or movement.",
+          "example": "The train passes through three tunnels."
+        },
+        {
+          "word": "cross",
+          "meaningVi": "băng qua",
+          "partOfSpeech": "VERB",
+          "note": "Means to go across a road, river or border, rather than going through a space.",
+          "example": "She crossed the bridge on foot."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "walk through the door",
+          "meaningVi": "bước qua cửa",
+          "example": "As soon as she walked through the door, the phone rang.",
+          "exampleVi": "Cô ấy vừa bước qua cửa thì điện thoại reo.",
+          "highlights": [
+            "walked through the door"
+          ]
+        },
+        {
+          "phrase": "walk through the park",
+          "meaningVi": "đi bộ xuyên công viên",
+          "example": "I like to walk through the park on my way to work.",
+          "exampleVi": "Tôi thích đi bộ xuyên công viên trên đường đi làm.",
+          "highlights": [
+            "walk through the park"
+          ]
+        },
+        {
+          "phrase": "walk through the crowd",
+          "meaningVi": "len qua đám đông",
+          "example": "He had to walk through a huge crowd to reach the stage.",
+          "exampleVi": "Anh ấy phải đi xuyên qua đám đông lớn để lên sân khấu.",
+          "highlights": [
+            "walk through a huge crowd"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Office visit",
+          "en": "Please walk through the main lobby and the security guard will give you a visitor pass.",
+          "vi": "Xin hãy đi qua sảnh chính và bảo vệ sẽ phát thẻ khách cho bạn.",
+          "highlights": [
+            "walk through"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Site inspection",
+          "en": "We walked through the data centre with the auditor and checked every door lock.",
+          "vi": "Chúng tôi đi bộ qua trung tâm dữ liệu cùng kiểm toán viên và kiểm tra từng ổ khoá cửa.",
+          "highlights": [
+            "walked through"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Hometown",
+          "en": "In the evening I like to walk through the streets near the Han River because the air is cooler.",
+          "vi": "Buổi tối tôi thích đi bộ qua những con phố gần sông Hàn vì không khí mát hơn.",
+          "highlights": [
+            "walk through"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Urban planning",
+          "en": "Cities should create green corridors so that residents can walk through safe, quiet areas instead of busy roads.",
+          "vi": "Các thành phố nên tạo hành lang xanh để cư dân có thể đi bộ qua những khu yên tĩnh, an toàn thay vì đường đông xe.",
+          "highlights": [
+            "walk through"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "We walked through the old market for an hour and tried every snack we could find.",
+          "vi": "Chúng tôi đi bộ xuyên chợ cũ một tiếng và thử mọi món ăn vặt tìm được.",
+          "highlights": [
+            "walked through"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "walk around",
+          "meaningVi": "đi vòng quanh",
+          "note": "To go around a place instead of passing through it."
+        },
+        {
+          "word": "go around",
+          "meaningVi": "đi vòng",
+          "note": "To avoid crossing a place by taking a longer route."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "walkthrough",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bản hướng dẫn từng bước; buổi trình bày từng bước"
+    },
+    {
+      "word": "walk",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đi bộ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "walk somebody through something",
+      "example": "She walked me through the budget.",
+      "exampleVi": "Cô ấy giải thích ngân sách cho tôi từng bước."
+    },
+    {
+      "pattern": "walk somebody through how/what + clause",
+      "example": "Walk us through how the payment flow works.",
+      "exampleVi": "Hãy giải thích cho chúng tôi cách luồng thanh toán hoạt động."
+    },
+    {
+      "pattern": "walk through + place",
+      "example": "We walked through the museum in silence.",
+      "exampleVi": "Chúng tôi đi qua bảo tàng trong im lặng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Can you walk through me the code?",
+      "correct": "Can you walk me through the code?",
+      "explanationVi": "Người nghe phải đứng giữa walk và through."
+    },
+    {
+      "incorrect": "Let me walk you through to the steps.",
+      "correct": "Let me walk you through the steps.",
+      "explanationVi": "Through là giới từ, không có to sau nó."
+    },
+    {
+      "incorrect": "She walked me the plan through.",
+      "correct": "She walked me through the plan.",
+      "explanationVi": "Cấu trúc là walk somebody through something; không đảo through ra cuối."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "talk through",
+      "explanationVi": "Walk through = người trình bày dẫn từng bước có sẵn cho người nghe; talk through = bàn bạc hai chiều để giải quyết, hoặc hướng dẫn bằng lời khi ai đó đang làm.",
+      "example": "We talked through the options before choosing one."
+    },
+    {
+      "word": "run through",
+      "explanationVi": "Run through = đi qua nhanh, rehearsal; walk through chậm và chi tiết hơn.",
+      "example": "Let's run through the slides quickly."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and very common in workplace English. Suitable for emails, meetings and instructions. \"Take someone through\" is a slightly more British, formal alternative.",
+  "ukUsNote": "Used the same in British and American English. British speakers also say \"take someone through\" more often.",
+  "mnemonic": "walk (đi bộ) + through (xuyên qua): cùng đi bộ với ai xuyên qua từng bước của một việc.",
+  "usageNotes": [
+    "\"Can you walk me through it?\" là câu rất tự nhiên khi nhờ ai giải thích.",
+    "Danh từ walkthrough cũng dùng trong game (hướng dẫn chơi) và trong phần mềm (hướng dẫn sử dụng)."
+  ],
+  "relatedWords": [
+    "explain",
+    "demonstrate",
+    "take through",
+    "run through",
+    "walkthrough",
+    "guide"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "multi-sense",
+    "explaining",
+    "onboarding"
+  ]
+}

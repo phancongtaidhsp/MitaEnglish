@@ -1,0 +1,208 @@
+{
+  "headword": "speak out",
+  "lemma": "speak out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication",
+  "subtopic": "Expressing opinions publicly",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌspiːk ˈaʊt/", "us": "/ˌspiːk ˈaʊt/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "speaks out",
+          "pastSimple": "spoke out",
+          "pastParticiple": "spoken out",
+          "presentParticiple": "speaking out",
+          "irregular": true
+        },
+        "prepositions": ["against", "about", "on", "for", "in support of"],
+        "notesVi": "Nội động từ, không có tân ngữ. Điều phản đối đi với against; vấn đề đi với about / on; điều ủng hộ đi với for / in favour of / in support of. Speak là động từ bất quy tắc: speak – spoke – spoken."
+      },
+      "meaningVi": "Lên tiếng công khai, nói thẳng ý kiến (thường để phản đối, bảo vệ hoặc nêu một vấn đề quan trọng).",
+      "definitionEn": "To say publicly and openly what you think about something, especially an important or difficult subject.",
+      "senseNoteVi": "Mang sắc thái dũng cảm, dám nói điều người khác ngại nói, thường về bất công, sai trái hoặc vấn đề xã hội. Khác speak up (nói to hơn, hoặc phát biểu trong cuộc họp).",
+      "synonyms": [
+        {
+          "word": "speak up",
+          "meaningVi": "lên tiếng, nói to hơn",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Closer and more everyday; can mean to talk louder or to give your opinion in a meeting. Speak out is more public and more serious.",
+          "example": "If you disagree with the plan, please speak up now."
+        },
+        {
+          "word": "come forward",
+          "meaningVi": "đứng ra, trình báo",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "About offering information or help, especially to the police or an official; speak out is about expressing opinions.",
+          "example": "Several witnesses have come forward since the accident."
+        },
+        {
+          "word": "protest",
+          "meaningVi": "phản đối",
+          "partOfSpeech": "VERB",
+          "note": "Always about opposing something, often by action as well as words; speak out can also support something.",
+          "example": "Students protested against the rise in tuition fees."
+        },
+        {
+          "word": "stand up for",
+          "meaningVi": "bảo vệ, ủng hộ",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Takes a person or principle as an object (stand up for your rights); speak out has no object.",
+          "example": "She stood up for her colleague when he was blamed unfairly."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "speak out against",
+          "meaningVi": "lên tiếng phản đối",
+          "example": "Many residents spoke out against the plan to close the local clinic.",
+          "exampleVi": "Nhiều cư dân đã lên tiếng phản đối kế hoạch đóng cửa trạm y tế địa phương.",
+          "highlights": ["spoke out against the plan"]
+        },
+        {
+          "phrase": "speak out about",
+          "meaningVi": "lên tiếng về",
+          "example": "The athlete spoke out about the pressure that young players face.",
+          "exampleVi": "Vận động viên đã lên tiếng về áp lực mà các cầu thủ trẻ phải chịu.",
+          "highlights": ["spoke out about the pressure"]
+        },
+        {
+          "phrase": "speak out in support of",
+          "meaningVi": "lên tiếng ủng hộ",
+          "example": "Teachers across the country spoke out in support of the new curriculum.",
+          "exampleVi": "Giáo viên trên cả nước đã lên tiếng ủng hộ chương trình học mới.",
+          "highlights": ["spoke out in support of the new curriculum"]
+        },
+        {
+          "phrase": "be afraid to speak out",
+          "meaningVi": "sợ không dám lên tiếng",
+          "example": "Some employees are afraid to speak out because they worry about losing their jobs.",
+          "exampleVi": "Một số nhân viên sợ không dám lên tiếng vì lo mất việc.",
+          "highlights": ["afraid to speak out"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Psychological safety in the team",
+          "en": "I want everyone to feel safe enough to speak out when they see a risk in the release plan.",
+          "vi": "Mình muốn mọi người cảm thấy đủ an toàn để lên tiếng khi thấy rủi ro trong kế hoạch release.",
+          "highlights": ["speak out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "After an incident",
+          "en": "The engineer who spoke out about the missing alerts probably saved us from a much bigger outage.",
+          "vi": "Kỹ sư đã lên tiếng về những cảnh báo bị thiếu có lẽ đã cứu chúng ta khỏi một sự cố lớn hơn nhiều.",
+          "highlights": ["spoke out about"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Company town hall",
+          "en": "A few junior colleagues spoke out against the new rule that requires everyone to be in the office five days a week.",
+          "vi": "Một vài đồng nghiệp trẻ đã lên tiếng phản đối quy định mới yêu cầu mọi người đến văn phòng cả năm ngày một tuần.",
+          "highlights": ["spoke out against"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Social issues",
+          "en": "I think ordinary people should speak out when they see something unfair, because change often starts with a single voice.",
+          "vi": "Tôi nghĩ người dân bình thường nên lên tiếng khi thấy điều gì bất công, vì thay đổi thường bắt đầu từ một tiếng nói.",
+          "highlights": ["speak out"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "The role of social media in activism",
+          "en": "Social media gives individuals a platform to speak out against injustice, although it can also spread unverified claims.",
+          "vi": "Mạng xã hội cho cá nhân một nền tảng để lên tiếng chống lại bất công, dù nó cũng có thể lan truyền những thông tin chưa được kiểm chứng.",
+          "highlights": ["speak out against"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Neighbourhood meeting",
+          "en": "Nobody wanted to speak out about the noise from the construction site until my mother raised her hand.",
+          "vi": "Không ai muốn lên tiếng về tiếng ồn từ công trường cho đến khi mẹ mình giơ tay.",
+          "highlights": ["speak out about"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "keep quiet",
+          "meaningVi": "giữ im lặng",
+          "partOfSpeech": "COLLOCATION"
+        },
+        {
+          "word": "stay silent",
+          "meaningVi": "im lặng",
+          "partOfSpeech": "COLLOCATION"
+        }
+      ]
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "speak out against + noun / V-ing",
+      "example": "She spoke out against cutting the budget.",
+      "exampleVi": "Cô ấy lên tiếng phản đối việc cắt giảm ngân sách."
+    },
+    {
+      "pattern": "speak out about / on + topic",
+      "example": "He has spoken out on mental health many times.",
+      "exampleVi": "Anh ấy đã nhiều lần lên tiếng về sức khỏe tinh thần."
+    },
+    {
+      "pattern": "speak out for / in favour of / in support of + noun",
+      "example": "Parents spoke out in favour of a longer school day.",
+      "exampleVi": "Phụ huynh lên tiếng ủng hộ việc kéo dài ngày học."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "She spoke out the problem to the manager.",
+      "correct": "She spoke out about the problem.",
+      "explanationVi": "Speak out không có tân ngữ trực tiếp; chủ đề đi với about / on, điều phản đối đi với against."
+    },
+    {
+      "incorrect": "He speaked out against the decision.",
+      "correct": "He spoke out against the decision.",
+      "explanationVi": "Speak là động từ bất quy tắc: speak – spoke – spoken."
+    },
+    {
+      "incorrect": "Please speak out, I can't hear you.",
+      "correct": "Please speak up, I can't hear you.",
+      "explanationVi": "Khi muốn ai nói to hơn thì dùng speak up. Speak out là công khai nêu ý kiến."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "speak up",
+      "explanationVi": "Speak up = nói to hơn hoặc phát biểu trong nhóm nhỏ; speak out = lên tiếng công khai về vấn đề lớn, thường có yếu tố dũng cảm hoặc tranh luận.",
+      "example": "Could you speak up a little? The room is very noisy."
+    },
+    {
+      "word": "speak out of turn",
+      "explanationVi": "Speak out of turn = nói điều không đúng lúc hoặc không được phép; không có nghĩa lên tiếng bảo vệ.",
+      "example": "I'm sorry if I spoke out of turn in the meeting."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; very common in news, essays about social issues and workplace culture. It sounds serious, so it is less suitable for small everyday matters.",
+  "ukUsNote": "Used the same way in both varieties.",
+  "mnemonic": "speak (nói) + out (ra ngoài): nói ra ngoài cho mọi người nghe, thay vì giữ trong lòng.",
+  "usageNotes": [
+    "Trong IELTS Writing về xã hội, \"speak out against\" là cách diễn đạt tự nhiên cho \"criticise publicly\".",
+    "Danh từ liên quan: \"outspoken\" (thẳng thắn, hay phát biểu công khai) — He is an outspoken critic of the policy."
+  ],
+  "relatedWords": ["speak up", "stand up for", "come forward", "outspoken", "protest", "voice your opinion"],
+  "tags": ["phrasal-verb", "intransitive", "communication", "workplace", "ielts"]
+}

@@ -1,0 +1,338 @@
+{
+  "headword": "pin down",
+  "lemma": "pin down",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌpɪn ˈdaʊn/", "us": "/ˌpɪn ˈdaʊn/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "pins down",
+          "pastSimple": "pinned down",
+          "pastParticiple": "pinned down",
+          "presentParticiple": "pinning down",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Cụm động từ tách được: pin down the cause / pin the cause down. Đại từ đứng giữa: pin it down. Nhớ gấp đôi n: pinned, pinning. Tân ngữ thường là cause, source, location, date, meaning, problem. Hay dùng với exactly: pin down exactly what/where/when."
+      },
+      "meaningVi": "Xác định chính xác, chỉ ra đúng (nguyên nhân, vị trí, thời điểm, ý nghĩa) của một điều còn mơ hồ.",
+      "definitionEn": "To find out or say exactly what, where or when something is, when before it was unclear.",
+      "senseNoteVi": "Nhấn mạnh sự chính xác: từ \"khoảng đâu đó\" thành \"đúng là cái này\". Thường là bước cuối sau khi đã narrow down. Khác với track down (tìm thấy một người hoặc vật bằng cách lần theo dấu vết): pin down xác định điều cụ thể của một sự việc như nguyên nhân hay thời điểm.",
+      "synonyms": [
+        {
+          "word": "identify",
+          "meaningVi": "xác định, nhận ra",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and formal enough for reports. It says that you recognised what something is, but not that it was hard to define exactly.",
+          "example": "The engineers identified the faulty valve within an hour."
+        },
+        {
+          "word": "pinpoint",
+          "meaningVi": "chỉ ra chính xác",
+          "partOfSpeech": "VERB",
+          "note": "Almost the same meaning and often interchangeable. Pinpoint is slightly more common for an exact place or cause; pin down also covers a vague idea that is hard to define.",
+          "example": "The app pinpoints your location to within three metres."
+        },
+        {
+          "word": "isolate",
+          "meaningVi": "cô lập (nguyên nhân)",
+          "partOfSpeech": "VERB",
+          "note": "Used mostly for separating one cause or factor from the others, especially in technical or scientific work. Pin down is wider and can also describe a date or a meaning.",
+          "example": "She isolated the bug to a single configuration flag."
+        },
+        {
+          "word": "establish",
+          "meaningVi": "xác lập, xác định (sự thật)",
+          "partOfSpeech": "VERB",
+          "note": "Formal; used when you prove or confirm a fact (establish the cause of death). Pin down is more informal and suggests the effort of making something clear.",
+          "example": "The inquiry established exactly when the leak began."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "pin down the cause",
+          "meaningVi": "xác định chính xác nguyên nhân",
+          "example": "It took the team a week to pin down the cause of the crashes.",
+          "exampleVi": "Nhóm mất một tuần để xác định chính xác nguyên nhân gây ra các lần crash.",
+          "highlights": ["pin down the cause"]
+        },
+        {
+          "phrase": "pin down exactly what / where / when",
+          "meaningVi": "xác định chính xác cái gì / ở đâu / khi nào",
+          "example": "I can't pin down exactly when the problem started.",
+          "exampleVi": "Tôi không thể xác định chính xác vấn đề bắt đầu từ khi nào.",
+          "highlights": ["pin down exactly when"]
+        },
+        {
+          "phrase": "difficult to pin down",
+          "meaningVi": "khó xác định, khó định nghĩa",
+          "example": "The flavour is difficult to pin down; it is a little like pine and a little like lemon.",
+          "exampleVi": "Hương vị này khó nói cho đúng; hơi giống thông và hơi giống chanh.",
+          "highlights": ["difficult to pin down"]
+        },
+        {
+          "phrase": "pin down the source",
+          "meaningVi": "xác định nguồn gốc",
+          "example": "Investigators are trying to pin down the source of the rumour.",
+          "exampleVi": "Các điều tra viên đang cố xác định nguồn gốc của tin đồn.",
+          "highlights": ["pin down the source"]
+        },
+        {
+          "phrase": "pin it down",
+          "meaningVi": "xác định cho chính xác",
+          "example": "I remember the song from my childhood, but I can't pin it down to a year.",
+          "exampleVi": "Tôi nhớ bài hát đó từ thời thơ ấu, nhưng không xác định được là năm nào.",
+          "highlights": ["pin it down"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "We narrowed the outage to the load balancer, but we still need to pin down exactly which rule failed.",
+          "vi": "Chúng tôi đã thu hẹp sự cố về load balancer, nhưng vẫn cần xác định chính xác rule nào bị lỗi.",
+          "highlights": ["pin down"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement clarification",
+          "en": "The client keeps saying the page is \"slow\", so let's pin down what response time they actually expect.",
+          "vi": "Khách hàng cứ nói trang \"chậm\", nên hãy xác định rõ họ thực sự mong đợi thời gian phản hồi bao nhiêu.",
+          "highlights": ["pin down"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging a flaky test",
+          "en": "The failure only happens one time in fifty, which makes it very hard to pin down.",
+          "vi": "Lỗi chỉ xảy ra một lần trong năm mươi lần, nên rất khó xác định ra nguyên nhân.",
+          "highlights": ["pin down"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a place you remember from childhood",
+          "en": "I can't pin down exactly why I love that village so much, but I think it is the quiet.",
+          "vi": "Tôi không thể nói chính xác vì sao mình yêu ngôi làng đó đến vậy, nhưng tôi nghĩ là vì sự yên tĩnh.",
+          "highlights": ["pin down"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health – Rising obesity",
+          "en": "Researchers have struggled to pin down a single cause of rising obesity, since diet, lifestyle and genes all play a part.",
+          "vi": "Các nhà nghiên cứu đã vất vả trong việc xác định một nguyên nhân duy nhất của tình trạng béo phì gia tăng, vì chế độ ăn, lối sống và gen đều có vai trò.",
+          "highlights": ["pin down"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Remembering a name",
+          "en": "I know I have seen that actor before, but I can't pin down which film it was.",
+          "vi": "Mình biết đã thấy diễn viên đó rồi, nhưng không nhớ chính xác là phim nào.",
+          "highlights": ["pin down"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "leave vague",
+          "meaningVi": "để mơ hồ",
+          "note": "To leave something unclear or not exact."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "pins down",
+          "pastSimple": "pinned down",
+          "pastParticiple": "pinned down",
+          "presentParticiple": "pinning down",
+          "irregular": false
+        },
+        "prepositions": ["on", "to"],
+        "notesVi": "Tân ngữ là người. Đại từ đứng giữa: pin him down. Hay đi với on + vấn đề: pin someone down on a date; hoặc to + cam kết: pin someone down to a decision. Thường dùng ở thể phủ định hoặc với hard/impossible to."
+      },
+      "meaningVi": "Buộc ai phải nói rõ hoặc cam kết (một câu trả lời, ngày giờ, quyết định) thay vì nói chung chung.",
+      "definitionEn": "To make someone give a clear, definite answer or promise instead of avoiding the question.",
+      "senseNoteVi": "Nghĩa này nói về người: ai đó cứ lảng tránh, nói mơ hồ, và bạn buộc họ phải chốt. Khác với nghĩa 1 (xác định một sự việc). Khi tân ngữ là người, hãy nghĩ tới \"ghim chặt\" họ vào một câu trả lời. Hay dùng khi chốt lịch họp, deadline, ngân sách.",
+      "synonyms": [
+        {
+          "word": "get a commitment from",
+          "meaningVi": "bắt cam kết từ ai",
+          "partOfSpeech": "PHRASE",
+          "note": "Neutral and clear; focuses on getting a promise. Pin down suggests that the person was avoiding it.",
+          "example": "I need to get a commitment from the vendor on the delivery date."
+        },
+        {
+          "word": "nail down",
+          "meaningVi": "chốt (một thỏa thuận, chi tiết)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Close in meaning and informal. Nail down is used more for details and agreements (nail down a deal), while pin down is more often used for a person who avoids answering.",
+          "example": "We still have to nail down the budget with finance."
+        },
+        {
+          "word": "corner",
+          "meaningVi": "dồn vào thế phải trả lời",
+          "partOfSpeech": "VERB",
+          "note": "Stronger and a little aggressive: you trap someone so that they cannot escape a question. Pin down is milder.",
+          "example": "The reporter cornered the minister after the speech and asked about the funding."
+        },
+        {
+          "word": "tie down",
+          "meaningVi": "ràng buộc, buộc phải cam kết",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Often used as a negative: to tie someone down means to limit their freedom. It is only similar when you force someone to agree to a fixed date or plan.",
+          "example": "It is hard to tie her down to a date because her schedule changes every week."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "pin someone down on",
+          "meaningVi": "buộc ai nói rõ về",
+          "example": "I tried to pin my landlord down on when the repairs would start.",
+          "exampleVi": "Tôi cố buộc chủ nhà nói rõ khi nào việc sửa chữa sẽ bắt đầu.",
+          "highlights": ["pin", "down on"]
+        },
+        {
+          "phrase": "hard to pin down",
+          "meaningVi": "khó chốt (người hay lảng tránh)",
+          "example": "The consultant is very hard to pin down; he never gives a straight answer about the price.",
+          "exampleVi": "Ông tư vấn rất khó chốt; ông ấy không bao giờ trả lời thẳng về giá.",
+          "highlights": ["hard to pin down"]
+        },
+        {
+          "phrase": "pin someone down to a date",
+          "meaningVi": "buộc ai chốt một ngày cụ thể",
+          "example": "We couldn't pin the supplier down to a delivery date.",
+          "exampleVi": "Chúng tôi không thể buộc nhà cung cấp chốt một ngày giao hàng cụ thể.",
+          "highlights": ["pin the supplier down to a delivery date"]
+        },
+        {
+          "phrase": "try to pin someone down",
+          "meaningVi": "cố buộc ai nói rõ",
+          "example": "Every time I try to pin him down, he changes the subject.",
+          "exampleVi": "Mỗi lần tôi cố buộc anh ấy nói rõ, anh ấy lại đổi chủ đề.",
+          "highlights": ["pin him down"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Project management",
+          "en": "I've tried to pin the product owner down on the release date, but she keeps saying it depends.",
+          "vi": "Mình đã cố buộc product owner chốt ngày release, nhưng chị ấy cứ nói là còn tùy.",
+          "highlights": ["pin", "down"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a stakeholder",
+          "en": "Could we pin you down to a decision by Wednesday? The team can't start the design until we know.",
+          "vi": "Chúng tôi có thể nhờ anh chốt quyết định trước thứ Tư được không? Nhóm không thể bắt đầu thiết kế cho đến khi biết.",
+          "highlights": ["pin", "down"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Meeting with a vendor",
+          "en": "The sales rep was friendly but impossible to pin down on the support terms.",
+          "vi": "Nhân viên kinh doanh thân thiện nhưng không thể buộc nói rõ về điều khoản hỗ trợ.",
+          "highlights": ["pin down"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a friend who is hard to meet",
+          "en": "My friend is always busy, so it's hard to pin him down to a time when we can play badminton.",
+          "vi": "Bạn tôi lúc nào cũng bận nên rất khó chốt với cậu ấy một giờ để chúng tôi chơi cầu lông.",
+          "highlights": ["pin", "down"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Making plans",
+          "en": "I tried to pin my sister down on a date for the family dinner, but she wouldn't commit.",
+          "vi": "Mình cố chốt với chị về ngày ăn tối gia đình, nhưng chị không chịu cam kết.",
+          "highlights": ["pin", "down"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "dodge",
+          "meaningVi": "né tránh",
+          "note": "To avoid answering a question or making a commitment."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "pin", "partOfSpeech": "NOUN", "meaningVi": "cái ghim, cái đinh ghim" },
+    { "word": "pin", "partOfSpeech": "VERB", "meaningVi": "ghim, giữ chặt" },
+    { "word": "pinpoint", "partOfSpeech": "VERB", "meaningVi": "chỉ ra chính xác" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "pin down + noun (cause / source / date / meaning)",
+      "example": "We have finally pinned down the source of the delay.",
+      "exampleVi": "Cuối cùng chúng tôi đã xác định được nguồn gốc của sự chậm trễ."
+    },
+    {
+      "pattern": "pin down + exactly + what / where / when / why + clause",
+      "example": "I can't pin down exactly why the build fails on Fridays.",
+      "exampleVi": "Mình không xác định được chính xác vì sao build lỗi vào các ngày thứ Sáu."
+    },
+    {
+      "pattern": "pin + someone + down on / to + something",
+      "example": "The journalist pinned the mayor down on the cost of the bridge.",
+      "exampleVi": "Nhà báo buộc thị trưởng phải nói rõ chi phí của cây cầu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I can't pin down it.",
+      "correct": "I can't pin it down.",
+      "explanationVi": "Đại từ tân ngữ (it, him) phải nằm giữa pin và down."
+    },
+    {
+      "incorrect": "The doctors pinned down about the cause of the pain.",
+      "correct": "The doctors pinned down the cause of the pain.",
+      "explanationVi": "Pin down là ngoại động từ, không dùng about sau nó."
+    },
+    {
+      "incorrect": "He is hard to pin up on a date.",
+      "correct": "He is hard to pin down on a date.",
+      "explanationVi": "Phải dùng down (xuống, chốt cố định), không phải up."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "narrow down",
+      "explanationVi": "Narrow down = giảm số khả năng xuống còn ít hơn. Pin down = xác định đúng một điều cụ thể. Thường narrow down trước, pin down sau.",
+      "example": "We narrowed the cause down to the network layer, then pinned down the failing router."
+    },
+    {
+      "word": "pinpoint",
+      "explanationVi": "Gần nghĩa với pin down (nghĩa 1) nhưng không dùng cho nghĩa 2 (buộc ai chốt câu trả lời).",
+      "example": "GPS can pinpoint your position."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to informal; common in meetings, emails and reports in technical and business English. For formal writing, \"identify\" or \"establish\" may be better.",
+  "ukUsNote": "Used in the same way in British and American English.",
+  "mnemonic": "pin = ghim, down = xuống: \"pin down\" là ghim cho con bướm nằm yên một chỗ → xác định rõ một điều mơ hồ, hoặc ghim một người lảng tránh vào một câu trả lời.",
+  "usageNotes": [
+    "Nghĩa 1 (xác định) thường đi với cause, source, location, date, meaning; nghĩa 2 (buộc chốt) có tân ngữ là người.",
+    "Thường xuất hiện trong câu phủ định hoặc với hard/difficult: I can't pin it down; he's hard to pin down."
+  ],
+  "relatedWords": ["pinpoint", "nail down", "narrow down", "identify", "isolate", "corner"],
+  "tags": ["phrasal-verb", "separable", "multi-sense", "problem-solving"]
+}

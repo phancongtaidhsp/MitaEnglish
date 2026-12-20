@@ -1,0 +1,208 @@
+{
+  "headword": "trace back to",
+  "lemma": "trace back to",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌtreɪs ˈbæk tuː/", "us": "/ˌtreɪs ˈbæk tuː/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "traces back to",
+          "pastSimple": "traced back to",
+          "pastParticiple": "traced back to",
+          "presentParticiple": "tracing back to",
+          "irregular": false
+        },
+        "prepositions": ["to"],
+        "notesVi": "Cấu trúc: trace something back to something (tách tân ngữ ở giữa): trace the bug back to a commit. Dạng bị động rất phổ biến: be traced back to. Cũng có thể dùng trace ... back (không có to) khi nói điểm đến ở nơi khác: trace the family back three centuries. Nhớ trace có e: traced, tracing."
+      },
+      "meaningVi": "Lần ngược về nguồn gốc, lần ra nguyên nhân hoặc điểm xuất phát (của một vấn đề, sự kiện, dòng tiền, tổ tiên).",
+      "definitionEn": "To follow a problem, event or thing backwards in time to find where it began or what caused it.",
+      "senseNoteVi": "Nhấn mạnh đi ngược lại từ kết quả để tìm điểm khởi đầu. Hay dùng trong điều tra sự cố, truy vết (trace the error back to), lịch sử, nguồn gốc. Khác với track down: track down = tìm thấy một người/vật; trace back to = lần ngược theo chuỗi để thấy nguồn gốc.",
+      "synonyms": [
+        {
+          "word": "attribute to",
+          "meaningVi": "cho là do, quy cho",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Says that something is caused by, or belongs to, something else (attribute the success to teamwork). It does not suggest following a trail backwards, and the connection may be only a belief.",
+          "example": "Doctors attribute the rise in allergies to cleaner living conditions."
+        },
+        {
+          "word": "date back to",
+          "meaningVi": "có từ, bắt nguồn từ thời",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used for how old something is, with a time (the church dates back to 1850). Trace back to is about following the origin, often of a problem or a person.",
+          "example": "The tradition dates back to the fifteenth century."
+        },
+        {
+          "word": "derive from",
+          "meaningVi": "bắt nguồn từ, xuất phát từ",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Formal; usually for words, ideas or names that come from a source. The subject is the thing that came from the origin (the word derives from Latin).",
+          "example": "The word \"salary\" derives from the Latin word for salt."
+        },
+        {
+          "word": "pin on",
+          "meaningVi": "đổ lỗi cho",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and often negative: to blame someone for something. Trace back to is a neutral investigation, not a blame.",
+          "example": "They tried to pin the failure on the new developer."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "trace the problem back to",
+          "meaningVi": "lần ra nguồn gốc của vấn đề",
+          "example": "We traced the problem back to a change in the pricing module.",
+          "exampleVi": "Chúng tôi lần ra nguồn gốc của vấn đề là một thay đổi trong module tính giá.",
+          "highlights": ["traced the problem back to"]
+        },
+        {
+          "phrase": "can be traced back to",
+          "meaningVi": "có thể truy ngược về",
+          "example": "The tradition of giving red envelopes can be traced back to ancient China.",
+          "exampleVi": "Truyền thống lì xì có thể truy ngược về thời Trung Quốc cổ đại.",
+          "highlights": ["can be traced back to"]
+        },
+        {
+          "phrase": "trace the origin back to",
+          "meaningVi": "lần ngược nguồn gốc về",
+          "example": "Historians trace the origin of the festival back to a harvest ritual.",
+          "exampleVi": "Các sử gia lần ngược nguồn gốc của lễ hội về một nghi lễ thu hoạch.",
+          "highlights": ["trace the origin of the festival back to"]
+        },
+        {
+          "phrase": "trace it back to",
+          "meaningVi": "lần ngược nó về",
+          "example": "Once we trace it back to the first failing request, the fix will be obvious.",
+          "exampleVi": "Một khi chúng ta lần ngược nó về request lỗi đầu tiên, cách sửa sẽ rõ ràng.",
+          "highlights": ["trace it back to"]
+        },
+        {
+          "phrase": "trace one's roots back to",
+          "meaningVi": "truy nguồn gốc gia đình về",
+          "example": "My grandmother's family can trace its roots back to a small village in the north.",
+          "exampleVi": "Gia đình bà tôi có thể truy nguồn gốc về một ngôi làng nhỏ ở miền Bắc.",
+          "highlights": ["trace its roots back to"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-mortem",
+          "en": "Using the commit history, we traced the regression back to a refactor merged three weeks ago.",
+          "vi": "Dựa vào lịch sử commit, chúng tôi lần ra lỗi hồi quy bắt nguồn từ một đợt refactor được merge ba tuần trước.",
+          "highlights": ["traced", "back to"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident investigation",
+          "en": "The duplicate payments can be traced back to a retry setting that nobody had reviewed.",
+          "vi": "Các khoản thanh toán trùng có thể truy về một cài đặt retry mà không ai xem xét lại.",
+          "highlights": ["traced back to"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging with distributed tracing",
+          "en": "With the trace ID, I can trace a single request back to the service where it first failed.",
+          "vi": "Với trace ID, mình có thể lần ngược một request về service nơi nó thất bại đầu tiên.",
+          "highlights": ["trace", "back to"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a family tradition",
+          "en": "Our New Year dinner can be traced back to my great-grandparents, who started it in their village.",
+          "vi": "Bữa tối đón năm mới của gia đình tôi có thể truy ngược về ông bà cố, những người bắt đầu nó ở làng của họ.",
+          "highlights": ["traced back to"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society – Social problems",
+          "en": "Many cases of youth crime can be traced back to a lack of support at home and at school.",
+          "vi": "Nhiều trường hợp phạm pháp ở thanh thiếu niên có thể truy về sự thiếu hỗ trợ ở gia đình và nhà trường.",
+          "highlights": ["traced back to"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Health",
+          "en": "My doctor traced my headaches back to too little sleep and too much coffee.",
+          "vi": "Bác sĩ truy ra những cơn đau đầu của tôi bắt nguồn từ ngủ quá ít và uống quá nhiều cà phê.",
+          "highlights": ["traced", "back to"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "trace", "partOfSpeech": "NOUN", "meaningVi": "dấu vết; một chút" },
+    { "word": "trace", "partOfSpeech": "VERB", "meaningVi": "lần theo dấu, truy ra; đồ lại" },
+    { "word": "traceable", "partOfSpeech": "ADJECTIVE", "meaningVi": "có thể truy ra" },
+    { "word": "traceability", "partOfSpeech": "NOUN", "meaningVi": "khả năng truy vết" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "trace + problem / origin + back to + source",
+      "example": "Engineers traced the leak back to a loose pipe.",
+      "exampleVi": "Các kỹ sư đã lần ra điểm rò rỉ là do một đường ống lỏng."
+    },
+    {
+      "pattern": "something + can be traced back to + source (passive)",
+      "example": "The rumour can be traced back to a single post.",
+      "exampleVi": "Tin đồn có thể truy về một bài đăng duy nhất."
+    },
+    {
+      "pattern": "trace + something + back + (to / through / over a period)",
+      "example": "He traced his ancestors back four generations.",
+      "exampleVi": "Anh ấy truy được tổ tiên của mình ngược lại bốn thế hệ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We traced back the error to a missing index.",
+      "correct": "We traced the error back to a missing index.",
+      "explanationVi": "Tân ngữ thường nằm giữa trace và back. Dạng trace back the error cũng có nhưng ít tự nhiên khi có to + nguồn gốc ngay sau."
+    },
+    {
+      "incorrect": "The problem can be traced back at the last update.",
+      "correct": "The problem can be traced back to the last update.",
+      "explanationVi": "Giới từ đúng sau trace back là to (nguồn gốc), không dùng at."
+    },
+    {
+      "incorrect": "The bug was traced to back a commit.",
+      "correct": "The bug was traced back to a commit.",
+      "explanationVi": "Thứ tự phải là trace back to, không đảo to và back."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "track down",
+      "explanationVi": "Track down = tìm thấy một người hoặc vật còn thiếu. Trace back to = lần ngược theo chuỗi sự việc để thấy nguồn gốc.",
+      "example": "We tracked down the engineer who wrote the script, and he helped us trace the error back to its source."
+    },
+    {
+      "word": "date back to",
+      "explanationVi": "Date back to + thời điểm = có từ thời nào. Trace back to + nguồn gốc/sự kiện = truy ra điểm bắt đầu.",
+      "example": "The house dates back to 1920."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to formal; common in reports, news, history and technical writing. Very suitable for IELTS Writing when discussing causes and origins.",
+  "ukUsNote": "Used in the same way in British and American English.",
+  "mnemonic": "trace = dấu vết, back = ngược lại: \"trace back to\" là lần theo dấu vết đi ngược về điểm xuất phát.",
+  "usageNotes": [
+    "Rất hay dùng ở thể bị động: can be traced back to + nguồn gốc.",
+    "Dùng cho cả nguyên nhân (lỗi, vấn đề) và nguồn gốc lịch sử (truyền thống, gia đình, từ ngữ)."
+  ],
+  "relatedWords": ["track down", "trace", "root cause", "date back to", "originate from", "stem from"],
+  "tags": ["phrasal-verb", "separable", "problem-solving", "debugging", "ielts-writing"]
+}

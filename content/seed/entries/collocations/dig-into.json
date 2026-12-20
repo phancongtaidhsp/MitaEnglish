@@ -1,0 +1,334 @@
+{
+  "headword": "dig into",
+  "lemma": "dig into",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "subtopic": "Investigating and getting started",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈdɪɡ ˌɪntuː/",
+    "us": "/ˈdɪɡ ˌɪntuː/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "digs into",
+          "pastSimple": "dug into",
+          "pastParticiple": "dug into",
+          "presentParticiple": "digging into",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "into"
+        ],
+        "notesVi": "Ba thành phần không tách được: dig into + tân ngữ. Dig bất quy tắc: dig – dug – dug. Tân ngữ là sự việc cần điều tra: dig into the logs / a problem / the data / someone's past."
+      },
+      "meaningVi": "Đào sâu tìm hiểu, điều tra kỹ (một vấn đề, dữ liệu).",
+      "definitionEn": "To examine something carefully and in detail in order to learn the facts or find the cause.",
+      "senseNoteVi": "Dùng khi bắt đầu phân tích kỹ để tìm nguyên nhân: log, số liệu, hồ sơ, quá khứ. Mang cảm giác bỏ công sức, đi vào chi tiết, nghe tự nhiên trong họp kỹ thuật.",
+      "synonyms": [
+        {
+          "word": "investigate",
+          "meaningVi": "điều tra",
+          "partOfSpeech": "VERB",
+          "note": "More formal and neutral; it doesn't suggest getting your hands into details.",
+          "example": "The team will investigate why latency doubled."
+        },
+        {
+          "word": "look into",
+          "meaningVi": "xem xét, tìm hiểu",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Lighter than dig into: it can be a quick check rather than a deep search.",
+          "example": "I'll look into the billing question this afternoon."
+        },
+        {
+          "word": "delve into",
+          "meaningVi": "đi sâu vào",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Formal or literary; often used for books, history or reports. Dig into sounds more practical.",
+          "example": "The article delves into the history of the city."
+        },
+        {
+          "word": "probe",
+          "meaningVi": "thăm dò, điều tra sâu",
+          "partOfSpeech": "VERB",
+          "note": "Suggests asking tough or searching questions; can sound intrusive when about people.",
+          "example": "Reporters probed the company's accounts."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "dig into the data",
+          "meaningVi": "đào sâu vào dữ liệu",
+          "example": "Before the meeting, I want to dig into the data on user drop-off.",
+          "exampleVi": "Trước cuộc họp, tôi muốn đào sâu vào dữ liệu về người dùng rời bỏ.",
+          "highlights": [
+            "dig into the data"
+          ]
+        },
+        {
+          "phrase": "dig into the logs",
+          "meaningVi": "soi kỹ log",
+          "example": "Let me dig into the logs and see what failed at midnight.",
+          "exampleVi": "Để tôi soi kỹ log xem cái gì lỗi lúc nửa đêm.",
+          "highlights": [
+            "dig into the logs"
+          ]
+        },
+        {
+          "phrase": "dig into a problem",
+          "meaningVi": "đào sâu một vấn đề",
+          "example": "It's a strange bug, so we'll need time to dig into it properly.",
+          "exampleVi": "Đây là một bug lạ nên chúng ta cần thời gian để đào sâu cho đàng hoàng.",
+          "highlights": [
+            "dig into it"
+          ]
+        },
+        {
+          "phrase": "dig into the causes",
+          "meaningVi": "tìm hiểu kỹ nguyên nhân",
+          "example": "The committee will dig into the causes of the delay.",
+          "exampleVi": "Ủy ban sẽ tìm hiểu kỹ nguyên nhân của sự chậm trễ.",
+          "highlights": [
+            "dig into the causes"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging",
+          "en": "I'll dig into the stack trace after lunch and tell you whether the crash is ours or the library's.",
+          "vi": "Sau bữa trưa tôi sẽ đào sâu vào stack trace rồi báo bạn xem lỗi crash là do mình hay do thư viện.",
+          "highlights": [
+            "dig into"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Quarterly review",
+          "en": "The analyst dug into last year's sales figures and found that one region explained most of the drop.",
+          "vi": "Nhà phân tích đã đào sâu số liệu bán hàng năm ngoái và thấy một khu vực giải thích phần lớn mức giảm.",
+          "highlights": [
+            "dug into"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem you solved",
+          "en": "I had to dig into several settings before I realised the router was blocking my game server.",
+          "vi": "Tôi phải lục tìm vài mục cài đặt trước khi nhận ra bộ định tuyến đang chặn máy chủ game của mình.",
+          "highlights": [
+            "dig into"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Media and journalism",
+          "en": "Investigative journalists dig into the finances of powerful organisations in order to hold them accountable.",
+          "vi": "Các nhà báo điều tra đào sâu vào tài chính của những tổ chức quyền lực để buộc họ chịu trách nhiệm.",
+          "highlights": [
+            "dig into"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "digs into",
+          "pastSimple": "dug into",
+          "pastParticiple": "dug into",
+          "presentParticiple": "digging into",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "into"
+        ],
+        "notesVi": "Không tách. Nghĩa 2 gồm hai cách dùng thân mật: dig into a meal (bắt đầu ăn ngon lành) và dig into savings (lấy tiền tiết kiệm ra dùng). Cũng có nghĩa đen: ấn/đâm sâu vào (Her nails dug into my arm)."
+      },
+      "meaningVi": "Bắt tay vào ăn ngay; động đến tiền tiết kiệm.",
+      "definitionEn": "To start eating something with enthusiasm; also, to start using money that you were saving.",
+      "senseNoteVi": "Hai nghĩa thân mật: (1) bắt đầu ăn ngon lành, (2) phải dùng tới khoản dành dụm. Trong cả hai, dig into hàm ý hành động bắt đầu có chủ đích. Hãy dựa vào ngữ cảnh để phân biệt với nghĩa điều tra ở trên.",
+      "synonyms": [
+        {
+          "word": "tuck into",
+          "meaningVi": "ăn ngon lành",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and mostly British; used only for food.",
+          "example": "The children tucked into the pancakes."
+        },
+        {
+          "word": "start on",
+          "meaningVi": "bắt đầu (ăn, làm)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "More neutral; it doesn't suggest eagerness.",
+          "example": "He started on the soup while it was still hot."
+        },
+        {
+          "word": "draw on",
+          "meaningVi": "dùng đến (nguồn lực)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Neutral and slightly formal; used for savings or experience, but not for food.",
+          "example": "She drew on her savings to open a shop."
+        },
+        {
+          "word": "use up",
+          "meaningVi": "dùng hết",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Means to use all of something; dig into means only to start using it.",
+          "example": "We have used up our budget for the year."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "dig into a meal",
+          "meaningVi": "ăn ngon lành một bữa",
+          "example": "Everyone dug into the meal as soon as the plates arrived.",
+          "exampleVi": "Mọi người bắt đầu ăn ngon lành ngay khi các đĩa được mang ra.",
+          "highlights": [
+            "dug into the meal"
+          ]
+        },
+        {
+          "phrase": "dig into your savings",
+          "meaningVi": "động đến tiền tiết kiệm",
+          "example": "They had to dig into their savings to pay for the repairs.",
+          "exampleVi": "Họ phải động đến tiền tiết kiệm để trả tiền sửa chữa.",
+          "highlights": [
+            "dig into their savings"
+          ]
+        },
+        {
+          "phrase": "dig into the pie / the cake",
+          "meaningVi": "ăn ngay chiếc bánh",
+          "example": "After the game, we all dug into the cake.",
+          "exampleVi": "Sau trận đấu, tất cả chúng tôi xông vào ăn bánh.",
+          "highlights": [
+            "dug into the cake"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team lunch",
+          "en": "As soon as the pizza arrived, the whole team dug into it, and the meeting was forgotten.",
+          "vi": "Pizza vừa đến là cả nhóm xông vào ăn, và cuộc họp bị quên luôn.",
+          "highlights": [
+            "dug into"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Startup finance",
+          "en": "The founders dug into their savings to cover salaries until the next investment round.",
+          "vi": "Những người sáng lập phải động đến tiền tiết kiệm để trả lương cho đến vòng gọi vốn tiếp theo.",
+          "highlights": [
+            "dug into"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family dinner",
+          "en": "Don't wait for me; dig into the soup before it gets cold.",
+          "vi": "Đừng đợi mình; ăn đi trước khi canh nguội nhé.",
+          "highlights": [
+            "dig into"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "dig into + data / logs / a problem / a case",
+      "example": "Let's dig into the numbers.",
+      "exampleVi": "Hãy đào sâu vào các con số."
+    },
+    {
+      "pattern": "dig into + food",
+      "example": "The guests dug into the noodles.",
+      "exampleVi": "Khách bắt đầu ăn mì ngon lành."
+    },
+    {
+      "pattern": "dig into + savings / reserves",
+      "example": "We may have to dig into our reserves.",
+      "exampleVi": "Chúng ta có thể phải động đến khoản dự trữ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will dig the logs into.",
+      "correct": "I will dig into the logs.",
+      "explanationVi": "Dig into không tách, tân ngữ đứng sau into."
+    },
+    {
+      "incorrect": "They dug in the problem.",
+      "correct": "They dug into the problem.",
+      "explanationVi": "Dig in (không có to) có nghĩa khác (bắt đầu ăn hoặc cố thủ); nghĩa điều tra cần into."
+    },
+    {
+      "incorrect": "He digged into the data.",
+      "correct": "He dug into the data.",
+      "explanationVi": "Dig bất quy tắc: dig – dug – dug, không có digged."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "dig in",
+      "explanationVi": "Dig in = bắt đầu ăn (không cần nói món gì) hoặc cố thủ; dig into + tân ngữ = điều tra hoặc ăn món cụ thể.",
+      "example": "Dig in, everyone; there's plenty."
+    },
+    {
+      "word": "dig up",
+      "explanationVi": "Dig up = đào lên; tìm ra (thông tin cũ, bê bối).",
+      "example": "The reporter dug up some old records."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Informal-neutral. Nghĩa điều tra tự nhiên trong họp kỹ thuật và IELTS Speaking; trong văn viết trang trọng dùng investigate / examine.",
+  "ukUsNote": "Same in British and American English; tuck into is the British choice for food.",
+  "mnemonic": "Dig = đào xuống, into = vào trong: đào sâu vào bên trong vấn đề hoặc vào món ăn.",
+  "usageNotes": [
+    "Nghĩa điều tra là nghĩa hữu ích nhất cho kỹ sư: dig into the root cause.",
+    "Nghĩa ăn và nghĩa tiền tiết kiệm rất thân mật, nên chỉ dùng trong văn nói."
+  ],
+  "relatedWords": [
+    "investigate",
+    "look into",
+    "delve into",
+    "probe",
+    "dig in",
+    "dig up"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "inseparable",
+    "investigation",
+    "debugging"
+  ],
+  "wordFamily": []
+}

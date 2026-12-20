@@ -1,0 +1,316 @@
+{
+  "headword": "go over",
+  "lemma": "go over",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication",
+  "subtopic": "Reviewing and explaining; how something is received",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌɡəʊ ˈəʊvə/", "us": "/ˌɡoʊ ˈoʊvɚ/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "goes over",
+          "pastSimple": "went over",
+          "pastParticiple": "gone over",
+          "presentParticiple": "going over",
+          "irregular": true
+        },
+        "prepositions": ["with"],
+        "notesVi": "Không tách được: tân ngữ luôn sau over (go over the plan, go over it). Người cùng xem xét đi với with: go over the report with her. Go là động từ bất quy tắc: go – went – gone."
+      },
+      "meaningVi": "Xem lại, kiểm tra kỹ hoặc điểm lại từng phần của điều gì; cùng nhau xem qua và giải thích.",
+      "definitionEn": "To examine, check or discuss something carefully, usually part by part, to make sure it is correct or understood.",
+      "senseNoteVi": "Dùng cho tài liệu, code, kế hoạch, bài học, hợp đồng. Hàm ý xem kỹ và có hệ thống, hay là cùng ai đó đi qua từng điểm. Không dùng khi chỉ lướt qua nhanh.",
+      "synonyms": [
+        {
+          "word": "review",
+          "meaningVi": "rà soát, xem xét",
+          "partOfSpeech": "VERB",
+          "note": "Slightly more formal and common in writing; often implies judging quality or giving feedback.",
+          "example": "The committee will review the proposal next month."
+        },
+        {
+          "word": "run through",
+          "meaningVi": "điểm nhanh qua",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Quicker and lighter than go over; often a rehearsal or a fast summary of the main points.",
+          "example": "Let's run through the schedule one more time before the guests arrive."
+        },
+        {
+          "word": "look over",
+          "meaningVi": "xem qua, kiểm tra sơ",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Often a quicker check than go over; can be separated (look it over).",
+          "example": "Could you look over my CV before I send it?"
+        },
+        {
+          "word": "examine",
+          "meaningVi": "xem xét kỹ",
+          "partOfSpeech": "VERB",
+          "note": "Formal; focuses on looking at details to understand or find problems. Not used for explaining something to another person.",
+          "example": "Doctors examined the results of the blood test carefully."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "go over the details",
+          "meaningVi": "xem lại chi tiết",
+          "example": "Before we sign anything, let's go over the details once more.",
+          "exampleVi": "Trước khi ký bất cứ thứ gì, hãy xem lại các chi tiết một lần nữa.",
+          "highlights": ["go over the details"]
+        },
+        {
+          "phrase": "go over a plan",
+          "meaningVi": "xem lại kế hoạch",
+          "example": "We went over the travel plan twice to avoid any mistakes.",
+          "exampleVi": "Chúng tôi xem lại kế hoạch chuyến đi hai lần để tránh sai sót.",
+          "highlights": ["went over the travel plan"]
+        },
+        {
+          "phrase": "go over the figures",
+          "meaningVi": "kiểm tra lại số liệu",
+          "example": "The accountant went over the figures line by line.",
+          "exampleVi": "Kế toán kiểm tra lại số liệu từng dòng một.",
+          "highlights": ["went over the figures"]
+        },
+        {
+          "phrase": "go over something with someone",
+          "meaningVi": "cùng ai đó xem lại điều gì",
+          "example": "Could you go over the exercise with me before the exam?",
+          "exampleVi": "Bạn có thể cùng mình xem lại bài tập này trước kỳ thi không?",
+          "highlights": ["go over the exercise with me"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request review",
+          "en": "I went over your pull request this morning and left a few comments about error handling.",
+          "vi": "Sáng nay mình đã xem kỹ pull request của bạn và để lại vài comment về xử lý lỗi.",
+          "highlights": ["went over"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding a new teammate",
+          "en": "On her first day, I went over the deployment process with her step by step.",
+          "vi": "Ngày đầu đi làm, mình đã cùng bạn ấy đi qua quy trình deploy từng bước một.",
+          "highlights": ["went over"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Preparing for a client demo",
+          "en": "Let's go over the demo script again so that nobody is surprised by a question.",
+          "vi": "Chúng ta xem lại kịch bản demo một lần nữa để không ai bị bất ngờ trước câu hỏi nào.",
+          "highlights": ["go over"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Studying",
+          "en": "Before an exam, I like to go over my notes in the evening because it's quiet and I can concentrate.",
+          "vi": "Trước kỳ thi, tôi thích xem lại ghi chép vào buổi tối vì lúc đó yên tĩnh và tôi tập trung được.",
+          "highlights": ["go over"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education and revision",
+          "en": "Students who go over new material shortly after a lesson tend to remember it far longer than those who do not.",
+          "vi": "Học sinh xem lại kiến thức mới ngay sau bài học thường nhớ lâu hơn nhiều so với những em không làm vậy.",
+          "highlights": ["go over"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Before a trip",
+          "en": "We went over our checklist at the door to make sure we hadn't forgotten the tickets.",
+          "vi": "Chúng tôi kiểm tra lại danh sách ngay ở cửa để chắc chắn không quên vé.",
+          "highlights": ["went over"]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "goes over",
+          "pastSimple": "went over",
+          "pastParticiple": "gone over",
+          "presentParticiple": "going over",
+          "irregular": true
+        },
+        "prepositions": ["with"],
+        "notesVi": "Nội động từ, thường đi với trạng từ well / badly / differently hoặc how: go over well. Chủ thể (người được phản ứng) đi với with: go over well with the audience. Nghĩa này hơi thân mật, chủ yếu trong tiếng Anh Mỹ."
+      },
+      "meaningVi": "Được đón nhận (tốt hoặc xấu) bởi người nghe hay người xem; gây phản ứng như thế nào.",
+      "definitionEn": "To be received in a particular way by the people who hear or see it.",
+      "senseNoteVi": "Dùng khi bàn về bài thuyết trình, câu đùa, ý tưởng hoặc thông báo gây ra phản ứng gì. Thường là go over well hay go over badly. Hơi thân mật.",
+      "synonyms": [
+        {
+          "word": "go down",
+          "meaningVi": "được đón nhận",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very close and more British (go down well/badly). Also has many other meanings.",
+          "example": "The new menu went down well with the customers."
+        },
+        {
+          "word": "land",
+          "meaningVi": "gây tiếng vang, được hiểu đúng ý",
+          "partOfSpeech": "VERB",
+          "note": "Informal; used for jokes, messages or ideas that work on an audience (the joke landed). Rarely used with an adverb like badly.",
+          "example": "His joke landed perfectly, and the whole room laughed."
+        },
+        {
+          "word": "be received",
+          "meaningVi": "được đón nhận",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and more formal; usually followed by well, warmly or coldly.",
+          "example": "The film was received warmly by critics."
+        },
+        {
+          "word": "play",
+          "meaningVi": "gây ấn tượng, được chấp nhận",
+          "partOfSpeech": "VERB",
+          "note": "Informal; often about how a decision will be judged (How will this play with voters?).",
+          "example": "How will this announcement play with our investors?"
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "go over well",
+          "meaningVi": "được đón nhận tốt",
+          "example": "The speech went over well with the younger members of the audience.",
+          "exampleVi": "Bài phát biểu được các khán giả trẻ tuổi đón nhận tốt.",
+          "highlights": ["went over well"]
+        },
+        {
+          "phrase": "go over badly",
+          "meaningVi": "bị phản ứng tiêu cực",
+          "example": "The idea of a longer working week went over badly with everyone.",
+          "exampleVi": "Ý tưởng kéo dài tuần làm việc bị mọi người phản ứng tiêu cực.",
+          "highlights": ["went over badly"]
+        },
+        {
+          "phrase": "go over big",
+          "meaningVi": "rất được hoan nghênh",
+          "example": "I didn't expect the free lunches to go over so big with the staff.",
+          "exampleVi": "Tôi không ngờ các bữa trưa miễn phí lại được nhân viên hoan nghênh đến vậy.",
+          "highlights": ["go over so big"]
+        },
+        {
+          "phrase": "wonder how something will go over",
+          "meaningVi": "tự hỏi điều gì sẽ được đón nhận ra sao",
+          "example": "I wonder how my proposal will go over with the board.",
+          "exampleVi": "Mình tự hỏi đề xuất của mình sẽ được hội đồng đón nhận thế nào.",
+          "highlights": ["go over with the board"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "After a team presentation",
+          "en": "I think the new architecture proposal went over well, because nobody pushed back on the timeline.",
+          "vi": "Mình nghĩ đề xuất kiến trúc mới được đón nhận tốt, vì không ai phản đối mốc thời gian.",
+          "highlights": ["went over well"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Announcing a policy change",
+          "en": "The mandatory code freeze before holidays didn't go over very well with the product team.",
+          "vi": "Việc đóng băng code bắt buộc trước kỳ nghỉ không được team product đón nhận cho lắm.",
+          "highlights": ["go over very well"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Planning a team event",
+          "en": "I wonder how a surprise hackathon would go over with a team that is already tired.",
+          "vi": "Mình tự hỏi một buổi hackathon bất ngờ sẽ được đón nhận ra sao với một đội vốn đã mệt.",
+          "highlights": ["go over"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a speech or talk you gave",
+          "en": "I was nervous about telling a joke at the start, but it went over really well and the room relaxed.",
+          "vi": "Tôi lo khi kể chuyện đùa lúc mở đầu, nhưng nó được đón nhận rất tốt và cả phòng thư giãn hẳn.",
+          "highlights": ["went over really well"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At a family dinner",
+          "en": "My grandmother's new recipe went over big with the kids, who asked for a second helping.",
+          "vi": "Công thức mới của bà được lũ trẻ rất thích, chúng còn xin thêm suất nữa.",
+          "highlights": ["went over big"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "go over + document / plan / details (+ with someone)",
+      "example": "Let's go over the contract together.",
+      "exampleVi": "Chúng ta cùng xem lại hợp đồng nhé."
+    },
+    {
+      "pattern": "go over + again / once more / line by line",
+      "example": "The editor went over the article line by line.",
+      "exampleVi": "Biên tập viên xem lại bài báo từng dòng một."
+    },
+    {
+      "pattern": "go over + well / badly (+ with + audience)",
+      "example": "The announcement went over badly with the staff.",
+      "exampleVi": "Thông báo đó bị nhân viên phản ứng tiêu cực."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please go the report over before the meeting.",
+      "correct": "Please go over the report before the meeting.",
+      "explanationVi": "Go over ở nghĩa \"xem lại\" không tách được: tân ngữ đứng sau over."
+    },
+    {
+      "incorrect": "I will go over to the report again.",
+      "correct": "I will go over the report again.",
+      "explanationVi": "Không thêm \"to\" sau over khi muốn nói xem lại một tài liệu."
+    },
+    {
+      "incorrect": "The presentation went over good.",
+      "correct": "The presentation went over well.",
+      "explanationVi": "Bổ nghĩa cho động từ phải dùng trạng từ well, không dùng tính từ good."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "go through",
+      "explanationVi": "Go through cũng có thể là xem lại, nhưng còn nghĩa trải qua điều khó khăn hoặc làm các bước của quy trình; go over thiên về kiểm tra hoặc điểm lại một nội dung.",
+      "example": "She went through a difficult year after moving abroad."
+    },
+    {
+      "word": "go over to",
+      "explanationVi": "Go over to + nơi chốn nghĩa là đi sang chỗ nào đó, hoàn toàn khác với go over + tài liệu (xem lại).",
+      "example": "I'll go over to the printer and pick up the pages."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Sense 1 is neutral and widely used at work and in study. Sense 2 is informal and more American; in writing, \"be received well/badly\" is safer.",
+  "ukUsNote": "Sense 1 is the same in both varieties. For sense 2, British English prefers \"go down well/badly\", while American English uses both \"go over\" and \"go down\".",
+  "mnemonic": "go over (đi qua phía trên): đưa mắt \"đi qua\" từng phần của tài liệu để rà soát; với người nghe, ý của bạn \"đi qua\" họ và gây ra phản ứng.",
+  "usageNotes": [
+    "\"Can we go over the agenda?\" là câu mở đầu rất tự nhiên cho một buổi họp.",
+    "Khi đánh giá phản ứng, có thể nói \"That didn't go over well\" để diễn đạt nhẹ nhàng rằng mọi người không thích."
+  ],
+  "relatedWords": ["review", "run through", "look over", "go through", "go down", "check"],
+  "tags": ["phrasal-verb", "inseparable", "multi-sense", "communication", "workplace"]
+}

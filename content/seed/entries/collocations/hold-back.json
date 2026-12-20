@@ -1,0 +1,338 @@
+{
+  "headword": "hold back",
+  "lemma": "hold back",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication",
+  "subtopic": "Restraining; not saying or showing everything",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌhəʊld ˈbæk/", "us": "/ˌhoʊld ˈbæk/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "holds back",
+          "pastSimple": "held back",
+          "pastParticiple": "held back",
+          "presentParticiple": "holding back",
+          "irregular": true
+        },
+        "prepositions": [],
+        "notesVi": "Tách được: hold someone back / hold back someone; đại từ bắt buộc đứng giữa (hold him back). Tân ngữ có thể là người, cảm xúc (tears, anger), vật (a release, payment). Hold là động từ bất quy tắc: hold – held – held."
+      },
+      "meaningVi": "Ngăn lại, kìm hãm; cản trở sự tiến bộ của ai/cái gì; kìm nén (nước mắt, cảm xúc); giữ lại chưa đưa ra.",
+      "definitionEn": "To stop a person, a thing or a feeling from moving forward, developing or being shown.",
+      "senseNoteVi": "Nghĩa rộng: cản trở sự phát triển (nợ nần hold back the economy), kìm cảm xúc (hold back tears), hoặc giữ lại chưa phát hành, chưa đưa ra (hold back a release, hold back information).",
+      "synonyms": [
+        {
+          "word": "restrain",
+          "meaningVi": "kiềm chế, ngăn lại",
+          "partOfSpeech": "VERB",
+          "note": "More formal; often about physically stopping a person or controlling an impulse.",
+          "example": "Two security guards had to restrain the angry man."
+        },
+        {
+          "word": "suppress",
+          "meaningVi": "kìm nén, đè nén",
+          "partOfSpeech": "VERB",
+          "note": "Formal; for feelings, laughter or information, and sometimes forcefully hiding it. Not used for slowing someone's progress.",
+          "example": "She tried to suppress a smile during the serious meeting."
+        },
+        {
+          "word": "hinder",
+          "meaningVi": "cản trở",
+          "partOfSpeech": "VERB",
+          "note": "Formal; makes progress slower or harder but does not completely stop it.",
+          "example": "Poor internet access hinders students in rural areas."
+        },
+        {
+          "word": "delay",
+          "meaningVi": "trì hoãn, làm chậm",
+          "partOfSpeech": "VERB",
+          "note": "Only about time; hold back also covers feelings and people's development.",
+          "example": "Bad weather delayed the launch by two days."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "hold back tears",
+          "meaningVi": "cố nén nước mắt",
+          "example": "He could barely hold back his tears when he saw his family at the airport.",
+          "exampleVi": "Anh ấy gần như không cầm được nước mắt khi thấy gia đình ở sân bay.",
+          "highlights": ["hold back his tears"]
+        },
+        {
+          "phrase": "hold someone back",
+          "meaningVi": "cản trở sự tiến bộ của ai",
+          "example": "She felt that her lack of confidence was holding her back at work.",
+          "exampleVi": "Cô ấy cảm thấy sự thiếu tự tin đang cản trở mình trong công việc.",
+          "highlights": ["holding her back"]
+        },
+        {
+          "phrase": "hold back progress",
+          "meaningVi": "kìm hãm sự tiến bộ",
+          "example": "Strict approval steps often hold back progress in small teams.",
+          "exampleVi": "Các bước phê duyệt quá chặt thường kìm hãm tiến độ của những nhóm nhỏ.",
+          "highlights": ["hold back progress"]
+        },
+        {
+          "phrase": "hold back a release",
+          "meaningVi": "hoãn lại một bản phát hành",
+          "example": "The security bug was serious enough to hold back the release.",
+          "exampleVi": "Lỗi bảo mật đủ nghiêm trọng để hoãn bản phát hành.",
+          "highlights": ["hold back the release"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "One failing integration test was enough to hold back the whole release until we found the cause.",
+          "vi": "Chỉ một integration test bị fail cũng đủ để giữ lại toàn bộ bản release cho đến khi tìm ra nguyên nhân.",
+          "highlights": ["hold back"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "I don't want unclear priorities to hold you back, so let's agree on three goals for this quarter.",
+          "vi": "Mình không muốn thứ tự ưu tiên mù mờ cản trở bạn, nên hãy thống nhất ba mục tiêu cho quý này.",
+          "highlights": ["hold you back"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Technical debt discussion",
+          "en": "The old build pipeline is holding back every team, so fixing it should be our top priority.",
+          "vi": "Pipeline build cũ đang kìm chân mọi nhóm, nên sửa nó phải là ưu tiên hàng đầu của chúng ta.",
+          "highlights": ["holding back"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe an emotional moment",
+          "en": "When my team won the final, I couldn't hold back my tears because we had trained so hard for it.",
+          "vi": "Khi đội tôi thắng trận chung kết, tôi không cầm được nước mắt vì chúng tôi đã tập luyện rất vất vả.",
+          "highlights": ["hold back my tears"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Economic development",
+          "en": "Corruption and poor infrastructure continue to hold back economic growth in many developing countries.",
+          "vi": "Tham nhũng và hạ tầng yếu kém tiếp tục kìm hãm tăng trưởng kinh tế ở nhiều nước đang phát triển.",
+          "highlights": ["hold back"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At a wedding",
+          "en": "I tried to hold back my laughter when the groom forgot his own speech.",
+          "vi": "Mình cố nhịn cười khi chú rể quên bài phát biểu của chính mình.",
+          "highlights": ["hold back my laughter"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "let go",
+          "meaningVi": "thả ra, bộc lộ",
+          "partOfSpeech": "PHRASAL_VERB"
+        },
+        {
+          "word": "encourage",
+          "meaningVi": "khuyến khích",
+          "partOfSpeech": "VERB"
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "holds back",
+          "pastSimple": "held back",
+          "pastParticiple": "held back",
+          "presentParticiple": "holding back",
+          "irregular": true
+        },
+        "prepositions": ["from", "on"],
+        "notesVi": "Nội động từ. Hold back from + V-ing: ngần ngại không làm gì (hold back from criticising). Hold back on + danh từ: dè dặt, cắt giảm (hold back on spending). Không có tân ngữ trực tiếp."
+      },
+      "meaningVi": "Chần chừ, kiềm chế không làm hoặc nói điều gì; không dùng hết sức hoặc không thể hiện hết.",
+      "definitionEn": "To avoid doing or saying something, or to not use all your effort, because you are unsure, careful or polite.",
+      "senseNoteVi": "Khác nghĩa 1: chủ ngữ tự kiềm chế mình. Thường nói về góp ý, lời phê bình, chi tiêu hoặc nỗ lực. Với lời khuyên: \"Don't hold back!\" nghĩa là cứ nói thẳng, cứ làm hết mình.",
+      "synonyms": [
+        {
+          "word": "hesitate",
+          "meaningVi": "do dự",
+          "partOfSpeech": "VERB",
+          "note": "Means pausing before acting because of doubt; hold back can also be a deliberate choice to be careful or polite.",
+          "example": "Don't hesitate to ask if anything is unclear."
+        },
+        {
+          "word": "refrain",
+          "meaningVi": "kiềm chế không làm",
+          "partOfSpeech": "VERB",
+          "note": "Formal; always followed by from + -ing and often used in notices and rules.",
+          "example": "Please refrain from using your phone during the performance."
+        },
+        {
+          "word": "hang back",
+          "meaningVi": "ngần ngại, đứng lùi lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "More about staying behind physically or socially because of shyness or fear; hold back is more about not doing or saying.",
+          "example": "The new students hung back while the others introduced themselves."
+        },
+        {
+          "word": "restrain yourself",
+          "meaningVi": "tự kiềm chế",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Stronger and suggests resisting a strong urge; hold back is lighter and more everyday.",
+          "example": "I wanted to shout at him, but I restrained myself."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "hold back from criticising",
+          "meaningVi": "kiềm chế không chỉ trích",
+          "example": "He held back from criticising the plan because he did not know the full story.",
+          "exampleVi": "Anh ấy kiềm chế không chỉ trích kế hoạch vì chưa biết toàn bộ câu chuyện.",
+          "highlights": ["held back from criticising"]
+        },
+        {
+          "phrase": "hold back on spending",
+          "meaningVi": "dè dặt, cắt giảm chi tiêu",
+          "example": "Many families are holding back on spending until prices become stable.",
+          "exampleVi": "Nhiều gia đình đang dè dặt chi tiêu cho đến khi giá cả ổn định.",
+          "highlights": ["holding back on spending"]
+        },
+        {
+          "phrase": "don't hold back",
+          "meaningVi": "đừng ngại, cứ nói thẳng",
+          "example": "If you disagree with my idea, please don't hold back.",
+          "exampleVi": "Nếu bạn không đồng ý với ý tưởng của mình, xin đừng ngại nói ra.",
+          "highlights": ["don't hold back"]
+        },
+        {
+          "phrase": "hold back during a game",
+          "meaningVi": "không chơi hết sức",
+          "example": "Our coach noticed that I was holding back during the match.",
+          "exampleVi": "Huấn luyện viên nhận ra tôi đã không chơi hết sức trong trận đấu.",
+          "highlights": ["was holding back"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review feedback",
+          "en": "Please don't hold back in the review — I'd rather hear about the problems now than after we deploy.",
+          "vi": "Bạn đừng ngại trong buổi review — mình muốn nghe về các vấn đề ngay bây giờ hơn là sau khi deploy.",
+          "highlights": ["hold back"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "A few teammates held back from speaking up because the manager was in the room.",
+          "vi": "Một vài đồng nghiệp ngại lên tiếng vì quản lý đang có mặt trong phòng.",
+          "highlights": ["held back from"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Budget meeting",
+          "en": "We should hold back on buying new servers until the load tests show we really need them.",
+          "vi": "Chúng ta nên hoãn việc mua server mới cho đến khi load test cho thấy thật sự cần.",
+          "highlights": ["hold back on"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Speaking English",
+          "en": "I used to hold back in English classes because I was afraid of making mistakes, but now I just try to speak.",
+          "vi": "Trước đây tôi hay ngại nói trong lớp tiếng Anh vì sợ sai, nhưng giờ tôi cứ cố gắng nói.",
+          "highlights": ["hold back"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Eating out with friends",
+          "en": "Go ahead and order whatever you like — don't hold back, it's my treat today.",
+          "vi": "Cứ gọi món bạn thích đi — đừng ngại, hôm nay mình mời.",
+          "highlights": ["hold back"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "go all out",
+          "meaningVi": "dốc hết sức",
+          "partOfSpeech": "PHRASAL_VERB"
+        },
+        {
+          "word": "speak freely",
+          "meaningVi": "nói thoải mái",
+          "partOfSpeech": "COLLOCATION"
+        }
+      ]
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "hold + someone / something + back",
+      "example": "A lack of skills held him back.",
+      "exampleVi": "Việc thiếu kỹ năng đã cản trở anh ấy."
+    },
+    {
+      "pattern": "hold back + feeling (tears, anger, laughter)",
+      "example": "She held back her anger and stayed polite.",
+      "exampleVi": "Cô ấy kìm cơn giận và vẫn giữ thái độ lịch sự."
+    },
+    {
+      "pattern": "hold back from + V-ing / hold back on + noun",
+      "example": "Investors are holding back on new projects.",
+      "exampleVi": "Các nhà đầu tư đang dè dặt với các dự án mới."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "She holded back her tears.",
+      "correct": "She held back her tears.",
+      "explanationVi": "Hold là động từ bất quy tắc: hold – held – held."
+    },
+    {
+      "incorrect": "I hold back to say what I think.",
+      "correct": "I hold back from saying what I think.",
+      "explanationVi": "Sau hold back (nghĩa chần chừ) dùng from + V-ing, không dùng to-infinitive."
+    },
+    {
+      "incorrect": "Don't hold back him.",
+      "correct": "Don't hold him back.",
+      "explanationVi": "Khi tân ngữ là đại từ (him, her, them), phải đặt giữa hold và back."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "hold on",
+      "explanationVi": "Hold on = chờ một chút / nắm chặt; không liên quan đến việc kìm nén hay cản trở như hold back.",
+      "example": "Hold on a second — I need to check the file."
+    },
+    {
+      "word": "keep back",
+      "explanationVi": "Keep back = giữ lại, không đưa ra (thông tin, tiền) hoặc đứng cách xa; ít được dùng cho cảm xúc hơn hold back.",
+      "example": "Please keep back from the edge of the platform."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; appears in conversation, news and essays. For formal writing, \"hinder\", \"restrain\" or \"suppress\" can replace it.",
+  "ukUsNote": "Used the same way in British and American English.",
+  "mnemonic": "hold (giữ) + back (phía sau): giữ ai đó/cảm xúc ở phía sau, không cho tiến lên hay bộc lộ ra.",
+  "usageNotes": [
+    "\"Don't hold back\" là lời khích lệ thân thiện: cứ nói thật, cứ làm hết sức.",
+    "Có thể nói rất lịch sự khi góp ý: \"I didn't want to hold back on the details, so here they are.\""
+  ],
+  "relatedWords": ["restrain", "hinder", "suppress", "hold off", "hang back", "keep back"],
+  "tags": ["phrasal-verb", "separable", "multi-sense", "communication", "workplace"]
+}

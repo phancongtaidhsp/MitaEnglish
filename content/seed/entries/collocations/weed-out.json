@@ -1,0 +1,213 @@
+{
+  "headword": "weed out",
+  "lemma": "weed out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌwiːd ˈaʊt/", "us": "/ˌwiːd ˈaʊt/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "weeds out",
+          "pastSimple": "weeded out",
+          "pastParticiple": "weeded out",
+          "presentParticiple": "weeding out",
+          "irregular": false
+        },
+        "prepositions": ["from"],
+        "notesVi": "Cụm động từ tách được: weed out the weak ideas / weed the weak ideas out. Đại từ đứng giữa: weed them out. Thường có from + nhóm: weed out bad data from the dataset. Tân ngữ là thứ kém, không mong muốn: errors, weak candidates, poor ideas, dead code, unreliable sources."
+      },
+      "meaningVi": "Loại bỏ, gạn bỏ những thứ/người kém, không cần thiết hoặc không mong muốn khỏi một nhóm đã có sẵn.",
+      "definitionEn": "To remove the weak, bad or unwanted people or things from a group, so that only the good ones are left.",
+      "senseNoteVi": "Hình ảnh: nhổ cỏ dại (weed) trong vườn. Dùng khi bạn dọn những phần kém khỏi một tập hợp đang có: bỏ test dư thừa, loại những người không đủ chuẩn khỏi đội. Khác với screen out: screen out = chặn ở cổng kiểm tra trước khi vào; weed out = nhổ bỏ những thứ kém đã nằm trong nhóm.",
+      "synonyms": [
+        {
+          "word": "eliminate",
+          "meaningVi": "loại bỏ",
+          "partOfSpeech": "VERB",
+          "note": "Formal and general; it means to remove completely, but does not suggest picking the poorer items out of a group.",
+          "example": "The new process eliminated most of the manual errors."
+        },
+        {
+          "word": "cull",
+          "meaningVi": "gạn bỏ, loại bớt",
+          "partOfSpeech": "VERB",
+          "note": "To reduce a group by removing some members, often animals. For people, it sounds harsh. Also used for choosing ideas or items from a big collection.",
+          "example": "The editor culled the weaker stories to keep the magazine short."
+        },
+        {
+          "word": "get rid of",
+          "meaningVi": "vứt bỏ, loại bỏ",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal and general: remove or throw away anything. Weed out says that you are choosing the bad ones from the good ones.",
+          "example": "We got rid of all the unused feature flags last week."
+        },
+        {
+          "word": "root out",
+          "meaningVi": "nhổ tận gốc, tiệt trừ",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Stronger: to find and remove something harmful or hidden completely (root out corruption). Weed out is about picking out the weaker ones.",
+          "example": "The new manager promised to root out corruption in the department."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "weed out weak candidates",
+          "meaningVi": "loại những ứng viên yếu",
+          "example": "A two-hour test is a quick way to weed out weak candidates.",
+          "exampleVi": "Bài kiểm tra hai tiếng là cách nhanh để loại những ứng viên yếu.",
+          "highlights": ["weed out weak candidates"]
+        },
+        {
+          "phrase": "weed out errors",
+          "meaningVi": "gạn bỏ lỗi",
+          "example": "Careful proofreading helps weed out errors before publication.",
+          "exampleVi": "Việc soát lỗi cẩn thận giúp gạn bỏ lỗi trước khi xuất bản.",
+          "highlights": ["weed out errors"]
+        },
+        {
+          "phrase": "weed out bad data",
+          "meaningVi": "loại bỏ dữ liệu xấu",
+          "example": "We wrote a script to weed out bad data from the customer table.",
+          "exampleVi": "Chúng tôi viết một script để loại bỏ dữ liệu xấu khỏi bảng khách hàng.",
+          "highlights": ["weed out bad data"]
+        },
+        {
+          "phrase": "weed out the unsuitable",
+          "meaningVi": "gạn bỏ những thứ không phù hợp",
+          "example": "The interview is designed to weed out the unsuitable before the final stage.",
+          "exampleVi": "Buổi phỏng vấn được thiết kế để gạn bỏ những người không phù hợp trước vòng cuối.",
+          "highlights": ["weed out the unsuitable"]
+        },
+        {
+          "phrase": "weed them out",
+          "meaningVi": "gạn bỏ chúng",
+          "example": "Some of these ideas are impractical, so let's weed them out now.",
+          "exampleVi": "Một số ý tưởng này không thực tế, nên hãy gạn bỏ chúng ngay bây giờ.",
+          "highlights": ["weed them out"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Test suite maintenance",
+          "en": "Our test suite is slow because of duplicates, so this sprint we'll weed out the tests that cover the same behaviour.",
+          "vi": "Bộ test của chúng ta chậm vì trùng lặp, nên sprint này chúng ta sẽ gạn bỏ những test cùng kiểm tra một hành vi.",
+          "highlights": ["weed out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Refining the product backlog",
+          "en": "Before the roadmap meeting, let's weed out the tickets that nobody has touched for a year.",
+          "vi": "Trước buổi họp roadmap, hãy gạn bỏ những ticket mà một năm nay không ai đụng đến.",
+          "highlights": ["weed out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking about code review",
+          "en": "A strict code review is the best way to weed out sloppy code before it reaches production.",
+          "vi": "Một buổi code review nghiêm ngặt là cách tốt nhất để loại bỏ code cẩu thả trước khi nó lên production.",
+          "highlights": ["weed out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Education and exams",
+          "en": "I think exams are used to weed out weaker students, but they don't always show who is truly capable.",
+          "vi": "Tôi nghĩ các kỳ thi dùng để loại những học sinh yếu hơn, nhưng chúng không phải lúc nào cũng cho thấy ai thực sự có năng lực.",
+          "highlights": ["weed out"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Media – Fake news",
+          "en": "Platforms must invest in tools that weed out false information before it spreads widely.",
+          "vi": "Các nền tảng phải đầu tư vào công cụ gạn bỏ thông tin sai lệch trước khi nó lan rộng.",
+          "highlights": ["weed out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Wardrobe",
+          "en": "Every spring my mother weeds out the clothes that don't fit anyone any more.",
+          "vi": "Mỗi mùa xuân mẹ tôi lại gạn bỏ những bộ quần áo không còn ai mặc vừa.",
+          "highlights": ["weeds out"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "retain",
+          "meaningVi": "giữ lại",
+          "note": "To keep the good items or people instead of removing them."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "weed", "partOfSpeech": "NOUN", "meaningVi": "cỏ dại" },
+    { "word": "weed", "partOfSpeech": "VERB", "meaningVi": "làm cỏ, nhổ cỏ dại" },
+    { "word": "weedy", "partOfSpeech": "ADJECTIVE", "meaningVi": "đầy cỏ dại; gầy yếu (thân mật)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "weed out + noun (+ from + group)",
+      "example": "The audit weeded out several unreliable suppliers from the list.",
+      "exampleVi": "Đợt đánh giá đã gạn bỏ vài nhà cung cấp thiếu tin cậy khỏi danh sách."
+    },
+    {
+      "pattern": "weed + noun + out",
+      "example": "The manager weeded the weaker proposals out.",
+      "exampleVi": "Quản lý đã gạn bỏ các đề xuất yếu hơn."
+    },
+    {
+      "pattern": "a way / process to weed out + noun",
+      "example": "We need a process to weed out duplicate records.",
+      "exampleVi": "Chúng ta cần một quy trình để gạn bỏ các bản ghi trùng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "They weeded out them from the team.",
+      "correct": "They weeded them out of the team.",
+      "explanationVi": "Đại từ tân ngữ phải đứng giữa weed và out; với from, dùng weed out + danh từ + from, còn với đại từ thì dùng weed them out."
+    },
+    {
+      "incorrect": "The test weeds out the candidates who are good.",
+      "correct": "The test weeds out the candidates who are weak.",
+      "explanationVi": "Weed out luôn loại bỏ cái kém hoặc không mong muốn; nếu muốn giữ người tốt, dùng select hoặc shortlist."
+    },
+    {
+      "incorrect": "We should weed the errors.",
+      "correct": "We should weed out the errors.",
+      "explanationVi": "Weed một mình nghĩa là làm cỏ; cần có out để mang nghĩa loại bỏ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "screen out",
+      "explanationVi": "Screen out = chặn những thứ không đạt ngay ở bước kiểm tra đầu vào. Weed out = nhổ bỏ những thứ kém khỏi một nhóm đã có sẵn.",
+      "example": "A test screens out unsuitable applicants; later, a review weeds out underperforming code."
+    },
+    {
+      "word": "root out",
+      "explanationVi": "Root out = tìm và tiêu diệt tận gốc (tham nhũng, cái xấu ẩn giấu). Weed out = loại những phần kém để giữ phần tốt.",
+      "example": "The inquiry rooted out corruption, while the HR process weeded out unqualified applicants."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; common in business, hiring, data and academic English. It can sound a little harsh when applied to people.",
+  "ukUsNote": "Used in the same way in British and American English.",
+  "mnemonic": "weed = cỏ dại, out = nhổ ra: \"weed out\" là nhổ cỏ dại trong vườn, để lại cây tốt → gạn bỏ những thứ kém.",
+  "usageNotes": [
+    "Thường có hàm ý loại bỏ để giữ chất lượng của nhóm còn lại.",
+    "Khi áp dụng cho người, từ có thể nghe lạnh lùng; dùng cẩn thận trong giao tiếp."
+  ],
+  "relatedWords": ["screen out", "filter out", "cull", "root out", "eliminate", "prune"],
+  "tags": ["phrasal-verb", "separable", "problem-solving", "quality"]
+}

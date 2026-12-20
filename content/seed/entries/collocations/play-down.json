@@ -1,0 +1,213 @@
+{
+  "headword": "play down",
+  "lemma": "play down",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication",
+  "subtopic": "Making something seem less important",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌpleɪ ˈdaʊn/", "us": "/ˌpleɪ ˈdaʊn/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "plays down",
+          "pastSimple": "played down",
+          "pastParticiple": "played down",
+          "presentParticiple": "playing down",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Tách được: play down the risk / play the risk down; đại từ bắt buộc tách (play it down). Có thể dùng bị động: The risks were played down. Tân ngữ thường là risk, problem, role, success, importance."
+      },
+      "meaningVi": "Làm nhẹ đi, hạ thấp tầm quan trọng hoặc mức độ nghiêm trọng của điều gì (bằng lời nói).",
+      "definitionEn": "To make something seem less important, serious or impressive than it really is.",
+      "senseNoteVi": "Có thể là khiêm tốn (play down your achievements) hoặc cố ý che giấu (play down the risks). Tùy ngữ cảnh mà mang nghĩa tích cực hoặc tiêu cực. Đối lập: play up (làm nổi bật).",
+      "synonyms": [
+        {
+          "word": "downplay",
+          "meaningVi": "xem nhẹ, hạ thấp",
+          "partOfSpeech": "VERB",
+          "note": "Almost the same meaning, but a single word; it is slightly more formal and more common in American English.",
+          "example": "The company downplayed the problem in its first statement."
+        },
+        {
+          "word": "understate",
+          "meaningVi": "nói giảm đi",
+          "partOfSpeech": "VERB",
+          "note": "Formal; to say something is smaller or less serious than it is, often in numbers or in writing.",
+          "example": "The official figures understate the real number of cases."
+        },
+        {
+          "word": "minimise",
+          "meaningVi": "giảm thiểu, đánh giá thấp",
+          "partOfSpeech": "VERB",
+          "note": "Formal; can mean making something as small as possible (minimise risk) as well as treating it as unimportant.",
+          "example": "It would be wrong to minimise the impact of the outage."
+        },
+        {
+          "word": "make light of",
+          "meaningVi": "coi nhẹ",
+          "partOfSpeech": "IDIOM",
+          "note": "Suggests treating something serious as a joke or unimportant; usually negative.",
+          "example": "He made light of his injury and kept playing."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "play down the risk",
+          "meaningVi": "xem nhẹ rủi ro",
+          "example": "The report was criticised for playing down the risks of the new drug.",
+          "exampleVi": "Báo cáo bị chỉ trích vì xem nhẹ rủi ro của loại thuốc mới.",
+          "highlights": ["playing down the risks"]
+        },
+        {
+          "phrase": "play down the importance of",
+          "meaningVi": "hạ thấp tầm quan trọng của",
+          "example": "I don't want to play down the importance of good communication in a team.",
+          "exampleVi": "Tôi không muốn xem nhẹ tầm quan trọng của giao tiếp tốt trong một nhóm.",
+          "highlights": ["play down the importance of good communication"]
+        },
+        {
+          "phrase": "play down your achievements",
+          "meaningVi": "khiêm tốn về thành tích của mình",
+          "example": "She always plays down her achievements, even after winning the national prize.",
+          "exampleVi": "Cô ấy luôn khiêm tốn về thành tích, kể cả sau khi giành giải quốc gia.",
+          "highlights": ["plays down her achievements"]
+        },
+        {
+          "phrase": "play down reports / fears",
+          "meaningVi": "bác bỏ nhẹ nhàng các tin đồn / nỗi lo",
+          "example": "The spokesperson tried to play down fears of a price rise.",
+          "exampleVi": "Người phát ngôn cố làm dịu nỗi lo về việc tăng giá.",
+          "highlights": ["play down fears of a price rise"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident report",
+          "en": "We shouldn't play down the outage in the report just because it only lasted twenty minutes.",
+          "vi": "Chúng ta không nên xem nhẹ sự cố trong báo cáo chỉ vì nó chỉ kéo dài hai mươi phút.",
+          "highlights": ["play down"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint review",
+          "en": "Thu tends to play down her role in the launch, although she wrote most of the core service.",
+          "vi": "Thu hay hạ thấp vai trò của mình trong đợt ra mắt, dù chị ấy viết phần lớn service lõi.",
+          "highlights": ["play down"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Stakeholder update",
+          "en": "I'd rather be honest about the delay than play it down and cause a bigger surprise later.",
+          "vi": "Mình thà nói thật về việc chậm trễ còn hơn xem nhẹ nó rồi gây bất ngờ lớn hơn sau này.",
+          "highlights": ["play", "down"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Modesty and success",
+          "en": "In my culture, people often play down their success to avoid sounding proud, even when they have worked really hard.",
+          "vi": "Trong văn hóa của tôi, mọi người thường khiêm tốn về thành công để không nghe có vẻ tự hào, kể cả khi họ đã làm việc rất chăm chỉ.",
+          "highlights": ["play down"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Media responsibility",
+          "en": "Some media outlets play down the dangers of climate change, which makes it harder for the public to support new policies.",
+          "vi": "Một số cơ quan truyền thông xem nhẹ những nguy cơ của biến đổi khí hậu, khiến công chúng khó ủng hộ các chính sách mới hơn.",
+          "highlights": ["play down"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Visiting a friend after a fall",
+          "en": "He keeps playing the injury down, but I can see that he is still limping.",
+          "vi": "Anh ấy cứ xem nhẹ vết thương, nhưng mình thấy anh ấy vẫn đi khập khiễng.",
+          "highlights": ["playing", "down"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "play up",
+          "meaningVi": "nhấn mạnh, làm nổi bật",
+          "partOfSpeech": "PHRASAL_VERB"
+        },
+        {
+          "word": "exaggerate",
+          "meaningVi": "phóng đại",
+          "partOfSpeech": "VERB"
+        },
+        {
+          "word": "emphasise",
+          "meaningVi": "nhấn mạnh",
+          "partOfSpeech": "VERB"
+        }
+      ]
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "play down + noun (risk, problem, role, importance)",
+      "example": "The manager played down the problem.",
+      "exampleVi": "Quản lý đã xem nhẹ vấn đề."
+    },
+    {
+      "pattern": "play + it / them + down",
+      "example": "I tried to play it down, but everyone noticed.",
+      "exampleVi": "Mình cố làm nhẹ đi, nhưng ai cũng nhận ra."
+    },
+    {
+      "pattern": "play down + the fact that + clause",
+      "example": "He played down the fact that the team had missed the deadline.",
+      "exampleVi": "Anh ấy xem nhẹ việc nhóm đã trễ hạn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "He played down it in the meeting.",
+      "correct": "He played it down in the meeting.",
+      "explanationVi": "Đại từ làm tân ngữ phải đứng giữa play và down."
+    },
+    {
+      "incorrect": "The company played down to the risk.",
+      "correct": "The company played down the risk.",
+      "explanationVi": "Không dùng giới từ to giữa play down và tân ngữ."
+    },
+    {
+      "incorrect": "She played down herself.",
+      "correct": "She played down her role. / She was modest about her success.",
+      "explanationVi": "Play down đi với điều được xem nhẹ (vai trò, thành tích), không dùng với người làm chủ thể bằng đại từ phản thân."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "tone down",
+      "explanationVi": "Tone down = làm nhẹ bớt (ngôn ngữ, màu sắc, lời phê bình) để bớt gay gắt; play down = làm cho điều gì có vẻ ít quan trọng.",
+      "example": "Please tone down the language in that email."
+    },
+    {
+      "word": "play up",
+      "explanationVi": "Play up = nhấn mạnh, phóng đại; hoàn toàn ngược với play down.",
+      "example": "The brochure plays up the beach and plays down the long journey."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; very common in news, business and essays. Single-word \"downplay\" or \"understate\" can be used in formal writing.",
+  "ukUsNote": "Used the same way in both varieties; American English also uses the single word \"downplay\" very often.",
+  "mnemonic": "play (chơi, diễn) + down (xuống): \"diễn\" cho điều đó nhỏ xuống, nhẹ xuống.",
+  "usageNotes": [
+    "Khi nhận lời khen, người Anh hay \"play down\" thành tích của mình: \"Oh, it was nothing, really.\"",
+    "Trong báo cáo, play down the risk có thể nghe tiêu cực vì hàm ý che giấu mức độ thật."
+  ],
+  "relatedWords": ["downplay", "understate", "minimise", "make light of", "play up", "tone down"],
+  "tags": ["phrasal-verb", "separable", "communication", "workplace", "ielts"]
+}

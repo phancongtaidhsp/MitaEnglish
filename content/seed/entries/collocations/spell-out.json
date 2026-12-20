@@ -1,0 +1,387 @@
+{
+  "headword": "spell out",
+  "lemma": "spell out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication",
+  "subtopic": "Explaining clearly; saying letters",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌspel ˈaʊt/",
+    "us": "/ˌspel ˈaʊt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "spells out",
+          "pastSimple": "spelled out",
+          "pastParticiple": "spelled out",
+          "presentParticiple": "spelling out",
+          "irregular": false
+        },
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Cụm động từ tách được: spell out the risks / spell the risks out. Đại từ đứng giữa: spell it out. Thường có for + người: spell it out for him. Quá khứ: spelled (US, cũng dùng ở Anh) hoặc spelt (chủ yếu Anh)."
+      },
+      "meaningVi": "Giải thích thật rõ ràng, chi tiết, nói thẳng ra từng điều (để không ai hiểu nhầm).",
+      "definitionEn": "To explain something in a very clear and detailed way, often because it is not obvious or people might misunderstand it.",
+      "senseNoteVi": "Dùng khi bạn nói rõ điều mà người khác chưa hiểu hoặc cố tình không hiểu, hoặc khi văn bản (hợp đồng, quy định) nêu rõ từng điều khoản. \"Do I have to spell it out for you?\" mang sắc thái hơi bực.",
+      "synonyms": [
+        {
+          "word": "explain in detail",
+          "meaningVi": "giải thích chi tiết",
+          "partOfSpeech": "PHRASE",
+          "note": "Neutral and slightly longer; it says nothing about the listener being slow to understand.",
+          "example": "Please explain in detail how the refund process works."
+        },
+        {
+          "word": "make clear",
+          "meaningVi": "làm rõ",
+          "partOfSpeech": "PHRASE",
+          "note": "Neutral; stresses that the message is understood, not that every point is listed.",
+          "example": "The manager made clear that late reports would not be accepted."
+        },
+        {
+          "word": "specify",
+          "meaningVi": "chỉ rõ, quy định cụ thể",
+          "partOfSpeech": "VERB",
+          "note": "More formal; used for exact details such as dates, amounts or requirements. Spell out can also suggest you are stating the obvious.",
+          "example": "The contract specifies a payment deadline of thirty days."
+        },
+        {
+          "word": "set out",
+          "meaningVi": "trình bày, nêu rõ",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used for presenting arguments or terms in an organised way, often in writing; it does not suggest the listener was confused.",
+          "example": "The report sets out three options for reducing costs."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "spell out the details",
+          "meaningVi": "nêu rõ chi tiết",
+          "example": "The brochure never spells out the details of the cancellation policy.",
+          "exampleVi": "Tờ rơi không bao giờ nêu rõ chi tiết về chính sách huỷ.",
+          "highlights": [
+            "spells out the details"
+          ]
+        },
+        {
+          "phrase": "spell out the risks",
+          "meaningVi": "nêu rõ các rủi ro",
+          "example": "The doctor spelled out the risks before we agreed to the operation.",
+          "exampleVi": "Bác sĩ nêu rõ các rủi ro trước khi chúng tôi đồng ý phẫu thuật.",
+          "highlights": [
+            "spelled out the risks"
+          ]
+        },
+        {
+          "phrase": "spell it out for someone",
+          "meaningVi": "nói thẳng cho ai hiểu",
+          "example": "He kept hinting, so in the end I had to spell it out for him.",
+          "exampleVi": "Anh ấy cứ nói bóng gió nên cuối cùng tôi phải nói thẳng cho anh ấy hiểu.",
+          "highlights": [
+            "spell it out for him"
+          ]
+        },
+        {
+          "phrase": "spell out the implications",
+          "meaningVi": "giải thích rõ các hệ quả",
+          "example": "The minister did not spell out the implications of the new tax.",
+          "exampleVi": "Bộ trưởng không giải thích rõ các hệ quả của loại thuế mới.",
+          "highlights": [
+            "spell out the implications"
+          ]
+        },
+        {
+          "phrase": "spell out expectations",
+          "meaningVi": "nói rõ kỳ vọng",
+          "example": "Good managers spell out their expectations in the first week.",
+          "exampleVi": "Quản lý giỏi nói rõ kỳ vọng của mình ngay trong tuần đầu.",
+          "highlights": [
+            "spell out their expectations"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement clarification",
+          "en": "The ticket just says \"improve speed\", so let's spell out which endpoint and what target latency we mean.",
+          "vi": "Ticket chỉ ghi \"cải thiện tốc độ\", nên mình hãy nói rõ là endpoint nào và độ trễ mục tiêu bao nhiêu.",
+          "highlights": [
+            "spell out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "I want to spell the next steps out clearly so you know exactly what is expected by the end of the quarter.",
+          "vi": "Tôi muốn nói rõ các bước tiếp theo để bạn biết chính xác điều gì được kỳ vọng trước cuối quý.",
+          "highlights": [
+            "spell",
+            "out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a vendor",
+          "en": "Could you spell out what is included in the support package and what costs extra?",
+          "vi": "Anh có thể nêu rõ gói hỗ trợ gồm những gì và khoản nào tính thêm phí không?",
+          "highlights": [
+            "spell out"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a teacher who influenced you",
+          "en": "My maths teacher never just gave us the answer; she would spell out every step until the whole class understood.",
+          "vi": "Cô dạy toán của tôi không bao giờ chỉ đưa đáp án; cô giải thích từng bước thật rõ cho đến khi cả lớp hiểu.",
+          "highlights": [
+            "spell out"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government policy",
+          "en": "Legislation should spell out the rights of tenants clearly, so that disputes with landlords can be settled fairly.",
+          "vi": "Luật pháp nên nêu rõ quyền của người thuê nhà để các tranh chấp với chủ nhà được giải quyết công bằng.",
+          "highlights": [
+            "spell out"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family",
+          "en": "Mum had to spell it out: if I wanted pocket money, I had to wash the dishes first.",
+          "vi": "Mẹ phải nói thẳng ra: muốn có tiền tiêu vặt thì phải rửa bát trước.",
+          "highlights": [
+            "spell it out"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "gloss over",
+          "meaningVi": "lướt qua, nói qua loa",
+          "note": "To mention something quickly without giving details, often because it is awkward."
+        },
+        {
+          "word": "hint at",
+          "meaningVi": "ám chỉ",
+          "note": "To suggest something indirectly without saying it clearly."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "spells out",
+          "pastSimple": "spelled out",
+          "pastParticiple": "spelled out",
+          "presentParticiple": "spelling out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Tân ngữ là từ/tên: spell out your surname / spell your surname out. Thường dùng để đánh vần chữ cái từng chữ một qua điện thoại. Cũng có thể không có out: spell your name."
+      },
+      "meaningVi": "Đánh vần, đọc từng chữ cái của một từ.",
+      "definitionEn": "To say or write each letter of a word one by one, in order.",
+      "senseNoteVi": "Rất hữu ích khi gọi điện, đặt vé hoặc đọc tên riêng tiếng Việt cho người nước ngoài. Có thể thêm out để nhấn mạnh việc đọc từng chữ.",
+      "synonyms": [
+        {
+          "word": "spell",
+          "meaningVi": "đánh vần",
+          "partOfSpeech": "VERB",
+          "note": "The ordinary verb; adding out suggests slow, letter-by-letter saying for someone else to write down.",
+          "example": "How do you spell your surname?"
+        },
+        {
+          "word": "say letter by letter",
+          "meaningVi": "đọc từng chữ cái",
+          "partOfSpeech": "PHRASE",
+          "note": "A plain description rather than a fixed phrasal verb; natural when the other person is writing.",
+          "example": "Please say it letter by letter so I can type it correctly."
+        },
+        {
+          "word": "write out",
+          "meaningVi": "viết đầy đủ ra",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Means to write something in full, not to say the letters; it is about writing, not speaking.",
+          "example": "Write out your full name as it appears on your passport."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "spell out your name",
+          "meaningVi": "đánh vần tên bạn",
+          "example": "Could you spell out your name for the hotel booking?",
+          "exampleVi": "Bạn đánh vần tên giúp để đặt phòng khách sạn nhé?",
+          "highlights": [
+            "spell out your name"
+          ]
+        },
+        {
+          "phrase": "spell out the word",
+          "meaningVi": "đánh vần từ đó",
+          "example": "The child tried to spell out the word on the sign.",
+          "exampleVi": "Đứa trẻ cố đánh vần từ trên biển báo.",
+          "highlights": [
+            "spell out the word"
+          ]
+        },
+        {
+          "phrase": "spell out an acronym",
+          "meaningVi": "viết đầy đủ từ viết tắt",
+          "example": "Please spell out each acronym the first time you use it.",
+          "exampleVi": "Hãy viết đầy đủ từng từ viết tắt ở lần đầu bạn dùng.",
+          "highlights": [
+            "spell out each acronym"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Phone call with a customer",
+          "en": "Sorry, the line is bad. Could you spell out your email address one letter at a time?",
+          "vi": "Xin lỗi, đường truyền kém. Anh đọc địa chỉ email từng chữ cái một giúp tôi được không?",
+          "highlights": [
+            "spell out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Writing documentation",
+          "en": "Spell out \"SLA\" in full at the top of the page, because new colleagues may not know the abbreviation.",
+          "vi": "Hãy viết đầy đủ \"SLA\" ở đầu trang vì đồng nghiệp mới có thể chưa biết từ viết tắt này.",
+          "highlights": [
+            "Spell out"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Names",
+          "en": "Foreigners often struggle with my name, so I usually spell it out slowly when I introduce myself.",
+          "vi": "Người nước ngoài thường khó đọc tên tôi nên tôi thường đánh vần chậm khi giới thiệu bản thân.",
+          "highlights": [
+            "spell it out"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Language and communication",
+          "en": "Learners of English frequently misspell words because the way a word is said does not always match how it is written, and teachers often have to spell out the rules.",
+          "vi": "Người học tiếng Anh thường viết sai chính tả vì cách đọc không phải lúc nào cũng khớp cách viết, và giáo viên thường phải đánh vần các quy tắc.",
+          "highlights": [
+            "spell out"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "At the airport she spelled out her surname twice before the clerk typed it correctly.",
+          "vi": "Ở sân bay, cô ấy đánh vần họ của mình hai lần trước khi nhân viên gõ đúng.",
+          "highlights": [
+            "spelled out"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "spelling",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "chính tả, cách viết đúng của một từ"
+    },
+    {
+      "word": "misspell",
+      "partOfSpeech": "VERB",
+      "meaningVi": "viết sai chính tả"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "spell out + noun (explain clearly)",
+      "example": "The policy spells out what staff may and may not do.",
+      "exampleVi": "Chính sách nêu rõ nhân viên được và không được làm gì."
+    },
+    {
+      "pattern": "spell it out (for somebody)",
+      "example": "Let me spell it out: we cannot launch without a security review.",
+      "exampleVi": "Để tôi nói thẳng: chúng ta không thể ra mắt nếu chưa qua rà soát bảo mật."
+    },
+    {
+      "pattern": "spell out + wh-clause",
+      "example": "She spelled out why the budget had to be cut.",
+      "exampleVi": "Cô ấy giải thích rõ vì sao phải cắt ngân sách."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please spell out it for me.",
+      "correct": "Please spell it out for me.",
+      "explanationVi": "Đại từ it phải đứng giữa spell và out."
+    },
+    {
+      "incorrect": "The contract spell out the deadline.",
+      "correct": "The contract spells out the deadline.",
+      "explanationVi": "Chủ ngữ số ít ở thì hiện tại đơn cần spells."
+    },
+    {
+      "incorrect": "He explained me the rules by spelling out.",
+      "correct": "He spelled out the rules for me.",
+      "explanationVi": "Spell out cần tân ngữ; dùng for + người để chỉ người nghe."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "point out",
+      "explanationVi": "Point out = chỉ ra, lưu ý một điều; spell out = giải thích rõ ràng đầy đủ mọi chi tiết.",
+      "example": "She pointed out a mistake in the budget."
+    },
+    {
+      "word": "spell",
+      "explanationVi": "Spell (không có out) chỉ là đánh vần hoặc cấu tạo từ; chỉ spell out mới có nghĩa giải thích rõ.",
+      "example": "How do you spell \"necessary\"?"
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral. \"Do I have to spell it out for you?\" sounds impatient or rude, so avoid it with managers or clients. In formal writing, \"specify\" or \"set out\" is often preferred.",
+  "ukUsNote": "Spelled is standard in American English; British English also uses spelt. Both senses are the same in both varieties.",
+  "mnemonic": "spell (đánh vần) + out (ra ngoài): đánh vần thật rõ từng chữ → nói ra thật rõ từng điều, không để ai hiểu sai.",
+  "usageNotes": [
+    "Khi đưa ra yêu cầu hoặc phản hồi khó nghe, spell out the expectations giúp tránh hiểu nhầm.",
+    "Nhiều người dùng \"spell out\" thay cho \"explain\" mà không biết nó nhấn mạnh việc nói đầy đủ, không để sót."
+  ],
+  "relatedWords": [
+    "explain",
+    "specify",
+    "clarify",
+    "set out",
+    "make clear",
+    "spelling"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "separable",
+    "multi-sense",
+    "clarity"
+  ]
+}

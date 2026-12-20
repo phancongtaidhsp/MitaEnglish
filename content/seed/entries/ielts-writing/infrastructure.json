@@ -1,0 +1,236 @@
+{
+  "headword": "infrastructure",
+  "lemma": "infrastructure",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Urbanisation and housing",
+  "subtopic": "Public systems and services",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈɪn.frəˌstrʌk.tʃə/",
+    "us": "/ˈɪn.frəˌstrʌk.tʃɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Danh từ không đếm được: the infrastructure is old (không nói \"infrastructures\" với nghĩa chung, dù trong IT có khi dùng số nhiều). Thường dùng: invest in infrastructure, infrastructure projects."
+      },
+      "meaningVi": "Cơ sở hạ tầng: các hệ thống và công trình cơ bản như đường sá, cầu, điện, nước và mạng internet giúp một quốc gia hoặc tổ chức vận hành.",
+      "definitionEn": "The basic systems and buildings that a country or organisation needs to work, such as roads, bridges, electricity, water supplies and internet networks.",
+      "senseNoteVi": "Trong IELTS thường dùng cho chủ đề đô thị hóa, giao thông, phát triển kinh tế. Trong IT, infrastructure còn chỉ máy chủ, mạng, cloud mà phần mềm chạy trên đó.",
+      "synonyms": [
+        {
+          "word": "public works",
+          "meaningVi": "công trình công cộng",
+          "partOfSpeech": "NOUN",
+          "note": "Projects built and paid for by the government, such as roads and bridges; narrower than infrastructure, which can also be private.",
+          "example": "The city created thousands of jobs through public works."
+        },
+        {
+          "word": "utilities",
+          "meaningVi": "tiện ích công cộng",
+          "partOfSpeech": "NOUN",
+          "note": "Services such as water, gas and electricity only; it excludes roads, bridges and transport.",
+          "example": "The village still has no reliable utilities."
+        },
+        {
+          "word": "facilities",
+          "meaningVi": "cơ sở vật chất",
+          "partOfSpeech": "NOUN",
+          "note": "A broader and looser word for buildings and equipment for a purpose; not necessarily large-scale systems.",
+          "example": "The new campus has excellent sports facilities."
+        }
+      ],
+      "synonymException": "Infrastructure is a broad term, so the close alternatives are narrower words that name only part of it (public works, utilities, facilities); no single common word covers exactly the same range.",
+      "collocations": [
+        {
+          "phrase": "invest in infrastructure",
+          "meaningVi": "đầu tư vào cơ sở hạ tầng",
+          "example": "Governments should invest in infrastructure before encouraging rapid population growth.",
+          "exampleVi": "Chính phủ nên đầu tư vào cơ sở hạ tầng trước khi khuyến khích dân số tăng nhanh.",
+          "highlights": [
+            "invest in infrastructure"
+          ]
+        },
+        {
+          "phrase": "transport infrastructure",
+          "meaningVi": "hạ tầng giao thông",
+          "example": "Poor transport infrastructure limits trade between rural areas and cities.",
+          "exampleVi": "Hạ tầng giao thông kém hạn chế thương mại giữa nông thôn và thành thị.",
+          "highlights": [
+            "transport infrastructure"
+          ]
+        },
+        {
+          "phrase": "infrastructure project",
+          "meaningVi": "dự án hạ tầng",
+          "example": "The airport extension is the largest infrastructure project in the region.",
+          "exampleVi": "Việc mở rộng sân bay là dự án hạ tầng lớn nhất trong khu vực.",
+          "highlights": [
+            "infrastructure project"
+          ]
+        },
+        {
+          "phrase": "ageing infrastructure",
+          "meaningVi": "hạ tầng xuống cấp",
+          "example": "Ageing infrastructure makes the city's water system prone to leaks.",
+          "exampleVi": "Hạ tầng xuống cấp khiến hệ thống nước của thành phố dễ rò rỉ.",
+          "highlights": [
+            "Ageing infrastructure"
+          ]
+        },
+        {
+          "phrase": "cloud infrastructure",
+          "meaningVi": "hạ tầng đám mây",
+          "example": "We moved our cloud infrastructure to a new region to cut latency.",
+          "exampleVi": "Chúng tôi chuyển hạ tầng đám mây sang một khu vực mới để giảm độ trễ.",
+          "highlights": [
+            "cloud infrastructure"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Platform engineering",
+          "en": "Our infrastructure is defined as code, so we can recreate any environment in minutes.",
+          "vi": "Hạ tầng của chúng tôi được định nghĩa bằng code, nên có thể tạo lại bất kỳ môi trường nào trong vài phút.",
+          "highlights": [
+            "infrastructure"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Budget review",
+          "en": "The finance team approved extra spending on infrastructure to prepare for the holiday traffic.",
+          "vi": "Bộ phận tài chính duyệt thêm chi phí cho hạ tầng để chuẩn bị cho lưu lượng dịp lễ.",
+          "highlights": [
+            "infrastructure"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Client call",
+          "en": "The client's old infrastructure cannot handle the new data volume without an upgrade.",
+          "vi": "Hạ tầng cũ của khách hàng không xử lý nổi lượng dữ liệu mới nếu không nâng cấp.",
+          "highlights": [
+            "infrastructure"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – City development",
+          "en": "I think my city needs better infrastructure, especially wider roads and more bus lanes.",
+          "vi": "Tôi nghĩ thành phố của mình cần hạ tầng tốt hơn, nhất là đường rộng hơn và nhiều làn xe buýt hơn.",
+          "highlights": [
+            "infrastructure"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Urban planning",
+          "en": "Rapid urbanisation will only benefit residents if it is matched by adequate investment in housing and infrastructure.",
+          "vi": "Đô thị hóa nhanh chỉ có lợi cho cư dân nếu có đầu tư tương xứng vào nhà ở và hạ tầng.",
+          "highlights": [
+            "infrastructure"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "The small island was beautiful, but its infrastructure was so basic that the electricity went out twice a day.",
+          "vi": "Hòn đảo nhỏ rất đẹp nhưng hạ tầng quá sơ sài đến mức điện mất hai lần mỗi ngày.",
+          "highlights": [
+            "infrastructure"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "superstructure",
+          "meaningVi": "kiến trúc thượng tầng",
+          "note": "The part built on top of a base; rarely used as an opposite."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "infrastructure",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cơ sở hạ tầng"
+    },
+    {
+      "word": "infrastructural",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thuộc cơ sở hạ tầng"
+    },
+    {
+      "word": "structure",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cấu trúc"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "invest in + infrastructure",
+      "example": "The country is investing in digital infrastructure.",
+      "exampleVi": "Quốc gia đang đầu tư vào hạ tầng số."
+    },
+    {
+      "pattern": "infrastructure + for + noun",
+      "example": "Infrastructure for electric vehicles is still limited.",
+      "exampleVi": "Hạ tầng cho xe điện vẫn còn hạn chế."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The infrastructures are poor.",
+      "correct": "The infrastructure is poor.",
+      "explanationVi": "Với nghĩa chung, infrastructure là danh từ không đếm được."
+    },
+    {
+      "incorrect": "an infrastructure",
+      "correct": "a piece of infrastructure / some infrastructure",
+      "explanationVi": "Dùng \"a piece of\" hoặc \"an infrastructure project\" khi cần đếm."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "facilities",
+      "explanationVi": "\"Facilities\" là các cơ sở vật chất cụ thể (nhà vệ sinh, phòng gym); \"infrastructure\" là hệ thống nền tảng quy mô lớn của khu vực hay quốc gia.",
+      "example": "The hotel has good facilities."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Used in news, government and technical contexts alike.",
+  "ukUsNote": "Same in British and American English; the US pronunciation ends with the rhotic /ɚ/.",
+  "mnemonic": "Infra = bên dưới; structure = cấu trúc: phần cấu trúc nằm dưới, nâng đỡ mọi hoạt động của thành phố.",
+  "usageNotes": [
+    "Trong IELTS, infrastructure đi cùng housing, public transport, healthcare và education khi nói về quy hoạch đô thị.",
+    "Có thể thêm tính từ để cụ thể hóa: digital, transport, energy, water infrastructure."
+  ],
+  "relatedWords": [
+    "structure",
+    "public works",
+    "utilities",
+    "transport network",
+    "urbanisation"
+  ],
+  "tags": [
+    "city",
+    "development",
+    "writing-task-2"
+  ]
+}

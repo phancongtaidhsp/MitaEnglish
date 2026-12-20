@@ -1,0 +1,263 @@
+{
+  "headword": "validate",
+  "lemma": "validate",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Opinion and argument",
+  "subtopic": "Proving and checking",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈvæl.ɪ.deɪt/",
+    "us": "/ˈvæl.ə.deɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "validates",
+          "pastSimple": "validated",
+          "pastParticiple": "validated",
+          "presentParticiple": "validating",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Ngoại động từ: validate + tân ngữ (validate a theory, validate the results). Thường gặp ở bị động: The results were validated by an independent lab."
+      },
+      "meaningVi": "Xác nhận là đúng, chính đáng hoặc hợp lệ; chứng minh một ý tưởng, kết quả hay cảm xúc có cơ sở.",
+      "definitionEn": "To prove or confirm that an idea, result, claim or feeling is correct, reasonable or acceptable.",
+      "senseNoteVi": "Trong học thuật, validate = chứng minh rằng kết quả hoặc giả thuyết đúng bằng bằng chứng. Trong công việc kỹ thuật, nó còn có nghĩa kiểm tra dữ liệu có đúng quy tắc hay không. Với cảm xúc, validate someone's feelings = công nhận rằng cảm xúc đó là hợp lý.",
+      "synonyms": [
+        {
+          "word": "confirm",
+          "meaningVi": "xác nhận",
+          "partOfSpeech": "VERB",
+          "note": "General and common; it just says something is true and does not suggest a formal test.",
+          "example": "The tests confirmed that the new design reduced loading time."
+        },
+        {
+          "word": "verify",
+          "meaningVi": "xác minh",
+          "partOfSpeech": "VERB",
+          "note": "Stresses checking facts or identity to be sure; often used for accounts and data.",
+          "example": "Please verify your email address before logging in."
+        },
+        {
+          "word": "corroborate",
+          "meaningVi": "củng cố bằng chứng",
+          "partOfSpeech": "VERB",
+          "note": "Formal; adds further evidence to support something already stated.",
+          "example": "The second survey corroborated the findings of the first."
+        },
+        {
+          "word": "substantiate",
+          "meaningVi": "chứng minh bằng chứng",
+          "partOfSpeech": "VERB",
+          "note": "Formal; gives solid proof for a claim, often one that was doubted.",
+          "example": "You must substantiate these claims with figures."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "validate a hypothesis",
+          "meaningVi": "kiểm chứng giả thuyết",
+          "example": "The experiment was designed to validate the hypothesis that music improves memory.",
+          "exampleVi": "Thí nghiệm được thiết kế để kiểm chứng giả thuyết rằng âm nhạc cải thiện trí nhớ.",
+          "highlights": [
+            "validate the hypothesis"
+          ]
+        },
+        {
+          "phrase": "validate the results",
+          "meaningVi": "xác thực kết quả",
+          "example": "An independent team was asked to validate the results of the clinical trial.",
+          "exampleVi": "Một nhóm độc lập được yêu cầu xác thực kết quả của thử nghiệm lâm sàng.",
+          "highlights": [
+            "validate the results"
+          ]
+        },
+        {
+          "phrase": "validate an assumption",
+          "meaningVi": "kiểm chứng một giả định",
+          "example": "Before we invest more, we need to validate our assumptions about customer demand.",
+          "exampleVi": "Trước khi đầu tư thêm, chúng ta cần kiểm chứng các giả định về nhu cầu khách hàng.",
+          "highlights": [
+            "validate our assumptions"
+          ]
+        },
+        {
+          "phrase": "validate input",
+          "meaningVi": "kiểm tra dữ liệu đầu vào",
+          "example": "The form must validate the input before it sends anything to the server.",
+          "exampleVi": "Biểu mẫu phải kiểm tra dữ liệu nhập trước khi gửi bất cứ thứ gì lên server.",
+          "highlights": [
+            "validate the input"
+          ]
+        },
+        {
+          "phrase": "validate someone's feelings",
+          "meaningVi": "công nhận cảm xúc của ai",
+          "example": "A good listener does not rush to fix the problem but first validates the speaker's feelings.",
+          "exampleVi": "Người biết lắng nghe không vội giải quyết vấn đề mà trước tiên công nhận cảm xúc của người nói.",
+          "highlights": [
+            "validates the speaker's feelings"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Product discovery",
+          "en": "We should validate the idea with five real users before we build the whole feature.",
+          "vi": "Chúng ta nên kiểm chứng ý tưởng với năm người dùng thật trước khi xây cả tính năng.",
+          "highlights": [
+            "validate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "API design",
+          "en": "The gateway validates every request against the schema and rejects anything malformed.",
+          "vi": "Gateway kiểm tra mọi request theo schema và từ chối bất cứ thứ gì sai định dạng.",
+          "highlights": [
+            "validates"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Data analysis",
+          "en": "The load test validated our capacity plan, so we can keep the current number of servers.",
+          "vi": "Bài load test đã xác nhận kế hoạch năng lực của chúng ta, nên có thể giữ nguyên số server hiện tại.",
+          "highlights": [
+            "validated"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Opinions",
+          "en": "I feel that people use social media to validate themselves, which is not always healthy.",
+          "vi": "Tôi cảm thấy người ta dùng mạng xã hội để tìm sự công nhận cho bản thân, điều này không phải lúc nào cũng lành mạnh.",
+          "highlights": [
+            "validate"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Science and research",
+          "en": "Before a new drug reaches the market, its safety must be independently validated through large-scale trials.",
+          "vi": "Trước khi một loại thuốc mới ra thị trường, độ an toàn của nó phải được xác thực độc lập qua các thử nghiệm quy mô lớn.",
+          "highlights": [
+            "validated"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shopping",
+          "en": "I always check a few reviews to validate my choice before buying something expensive online.",
+          "vi": "Tôi luôn xem vài đánh giá để xác nhận lựa chọn của mình trước khi mua đồ đắt tiền trên mạng.",
+          "highlights": [
+            "validate"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "invalidate",
+          "meaningVi": "làm mất hiệu lực",
+          "note": "To make an argument or result no longer acceptable."
+        },
+        {
+          "word": "refute",
+          "meaningVi": "bác bỏ",
+          "note": "To prove that a claim is wrong."
+        },
+        {
+          "word": "disprove",
+          "meaningVi": "chứng minh là sai",
+          "note": "To show that something is not true."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "validate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "xác thực"
+    },
+    {
+      "word": "validation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự xác thực"
+    },
+    {
+      "word": "valid",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "hợp lệ, có căn cứ"
+    },
+    {
+      "word": "validity",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính hợp lệ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "validate + claim/result/assumption",
+      "example": "The study validated earlier research on sleep and memory.",
+      "exampleVi": "Nghiên cứu đã xác thực các nghiên cứu trước về giấc ngủ và trí nhớ."
+    },
+    {
+      "pattern": "be validated by + source",
+      "example": "The model was validated by real-world data.",
+      "exampleVi": "Mô hình được xác thực bằng dữ liệu thực tế."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The results validated with the second test.",
+      "correct": "The results were validated by the second test.",
+      "explanationVi": "Validate là ngoại động từ; cần bị động (be validated) khi kết quả là chủ ngữ."
+    },
+    {
+      "incorrect": "This validates that the plan is wrong.",
+      "correct": "This confirms that the plan is wrong.",
+      "explanationVi": "\"Validate\" mang nghĩa xác nhận một điều đúng, hợp lý; để nói điều gì đó sai hãy dùng confirm hoặc show."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "verify",
+      "explanationVi": "\"Verify\" = kiểm tra xem có đúng không (hành động kiểm tra). \"Validate\" = chứng minh hoặc xác nhận là đúng, hợp lý, nên nhấn vào kết quả có cơ sở.",
+      "example": "Please verify the account details."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Formal in writing about research, product and data; in speech people often say \"check\" or \"confirm\".",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Va-li-date ≈ \"va-li\" (valid) + \"date\": đặt ngày giờ \"hợp lệ\" lên tờ giấy, như đóng dấu hợp lệ cho vé.",
+  "usageNotes": [
+    "Trong tiếng Anh kỹ thuật, \"validation\" (kiểm tra có đúng quy tắc không) khác \"verification\" (kiểm tra có làm đúng cách không); IELTS thì chỉ cần hiểu nghĩa chung.",
+    "Dùng validate với the findings/theory/model rất tự nhiên trong Task 2 về khoa học."
+  ],
+  "relatedWords": [
+    "validation",
+    "verify",
+    "valid",
+    "credibility"
+  ],
+  "tags": [
+    "research",
+    "proof",
+    "writing-task-2"
+  ]
+}

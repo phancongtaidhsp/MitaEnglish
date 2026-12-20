@@ -1,0 +1,254 @@
+{
+  "headword": "opt for",
+  "lemma": "opt for",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Work and projects",
+  "subtopic": "Choosing between options",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈɒpt fɔː/",
+    "us": "/ˈɑːpt fɔːr/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "opts for",
+          "pastSimple": "opted for",
+          "pastParticiple": "opted for",
+          "presentParticiple": "opting for",
+          "irregular": false
+        },
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Ngoại động từ, không tách: opt for the cheaper plan, opt for it. Sau for là danh từ hoặc V-ing: opt for staying. Opt to + động từ là một cấu trúc khác: opt to stay."
+      },
+      "meaningVi": "Chọn một phương án trong số các lựa chọn có sẵn.",
+      "definitionEn": "To choose one thing or course of action from the ones that are available.",
+      "senseNoteVi": "Hàm ý đã cân nhắc và đưa ra lựa chọn rõ ràng giữa vài phương án; thường là chọn cái cụ thể (opt for the cheaper plan). Trái với opt out (rút khỏi): opt for là chọn vào, opt out là chọn ra.",
+      "synonyms": [
+        {
+          "word": "choose",
+          "meaningVi": "chọn",
+          "partOfSpeech": "VERB",
+          "note": "Most general; opt for sounds a bit more formal and suggests a considered decision.",
+          "example": "They chose a quiet hotel by the river."
+        },
+        {
+          "word": "go for",
+          "meaningVi": "chọn",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and common in speech; stresses a quick or confident pick.",
+          "example": "I'll go for the chicken salad."
+        },
+        {
+          "word": "select",
+          "meaningVi": "lựa chọn",
+          "partOfSpeech": "VERB",
+          "note": "Formal; used for careful or official selection.",
+          "example": "Candidates are selected through an online test."
+        },
+        {
+          "word": "plump for",
+          "meaningVi": "dứt khoát chọn",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "British and informal; suggests choosing quickly between close options.",
+          "example": "She plumped for the red dress in the end."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "opt for the cheaper option",
+          "meaningVi": "chọn phương án rẻ hơn",
+          "example": "We opted for the cheaper option because the budget was tight.",
+          "exampleVi": "Chúng tôi chọn phương án rẻ hơn vì ngân sách eo hẹp.",
+          "highlights": [
+            "opted for the cheaper option"
+          ]
+        },
+        {
+          "phrase": "opt for a different approach",
+          "meaningVi": "chọn cách tiếp cận khác",
+          "example": "The team opted for a different approach after the first test failed.",
+          "exampleVi": "Đội chọn cách tiếp cận khác sau khi bài kiểm tra đầu tiên thất bại.",
+          "highlights": [
+            "opted for a different approach"
+          ]
+        },
+        {
+          "phrase": "opt for convenience",
+          "meaningVi": "chọn sự tiện lợi",
+          "example": "Many commuters opt for convenience over comfort.",
+          "exampleVi": "Nhiều người đi làm chọn sự tiện lợi hơn sự thoải mái.",
+          "highlights": [
+            "opt for convenience"
+          ]
+        },
+        {
+          "phrase": "opt for the safer choice",
+          "meaningVi": "chọn lựa chọn an toàn hơn",
+          "example": "Faced with the risk, she opted for the safer choice.",
+          "exampleVi": "Đứng trước rủi ro, cô ấy chọn lựa chọn an toàn hơn.",
+          "highlights": [
+            "opted for the safer choice"
+          ]
+        },
+        {
+          "phrase": "opt for an online course",
+          "meaningVi": "chọn khóa học trực tuyến",
+          "example": "I opted for an online course because I can study after work.",
+          "exampleVi": "Tôi chọn khóa học trực tuyến vì có thể học sau giờ làm.",
+          "highlights": [
+            "opted for an online course"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture decision",
+          "en": "After comparing the options, we opted for a managed queue service instead of running our own.",
+          "vi": "Sau khi so sánh các phương án, chúng tôi chọn dịch vụ hàng đợi được quản lý thay vì tự vận hành.",
+          "highlights": [
+            "opted for"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Choosing a vendor",
+          "en": "The client opted for the premium support plan, so we need to update the on-call schedule.",
+          "vi": "Khách hàng chọn gói hỗ trợ cao cấp nên chúng ta cần cập nhật lịch trực.",
+          "highlights": [
+            "opted for"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Technical debt",
+          "en": "Given the deadline, I'd opt for a quick fix now and refactor in the next sprint.",
+          "vi": "Với hạn chót này, mình sẽ chọn sửa nhanh bây giờ và refactor trong sprint sau.",
+          "highlights": [
+            "opt for"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Food",
+          "en": "When I eat out, I usually opt for something light, like soup or grilled fish.",
+          "vi": "Khi đi ăn ngoài, tôi thường chọn món nhẹ như súp hoặc cá nướng.",
+          "highlights": [
+            "opt for"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Transport and cities",
+          "en": "More commuters are opting for electric scooters, which are cheaper and cleaner than petrol vehicles.",
+          "vi": "Ngày càng nhiều người đi làm chọn xe máy điện vì rẻ hơn và sạch hơn xe chạy xăng.",
+          "highlights": [
+            "opting for"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a holiday",
+          "en": "We opted for a beach holiday this year because the kids love swimming.",
+          "vi": "Năm nay chúng tôi chọn kỳ nghỉ ở biển vì bọn trẻ thích bơi.",
+          "highlights": [
+            "opted for"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "reject",
+          "meaningVi": "từ chối",
+          "note": "To refuse to accept something."
+        },
+        {
+          "word": "turn down",
+          "meaningVi": "từ chối",
+          "note": "To refuse an offer or request."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "opt for + noun",
+      "example": "We opted for the first plan.",
+      "exampleVi": "Chúng tôi chọn kế hoạch đầu tiên."
+    },
+    {
+      "pattern": "opt for + V-ing",
+      "example": "He opted for working from home.",
+      "exampleVi": "Anh ấy chọn làm việc ở nhà."
+    },
+    {
+      "pattern": "opt for A over B",
+      "example": "They opted for speed over cost.",
+      "exampleVi": "Họ chọn tốc độ hơn chi phí."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "She opted the cheaper plan.",
+      "correct": "She opted for the cheaper plan.",
+      "explanationVi": "Opt là nội động từ, cần giới từ for trước đối tượng được chọn."
+    },
+    {
+      "incorrect": "We opted for to wait.",
+      "correct": "We opted to wait.",
+      "explanationVi": "Sau opt có hai cách: opt for + danh từ / V-ing, hoặc opt to + động từ; không dùng for to."
+    },
+    {
+      "incorrect": "I opt of the cheaper one.",
+      "correct": "I opt for the cheaper one.",
+      "explanationVi": "Dùng for để chọn; of không đúng."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "opt out",
+      "explanationVi": "Opt out là chọn không tham gia hoặc rút khỏi; opt for là chọn một phương án.",
+      "example": "Employees can opt out of the scheme."
+    },
+    {
+      "word": "opt in",
+      "explanationVi": "Opt in là chọn tham gia, đăng ký; opt for là chọn trong các phương án.",
+      "example": "You must opt in to receive the newsletter."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to slightly formal; common in news, business and writing.",
+  "ukUsNote": "Same in both varieties.",
+  "mnemonic": "opt (chọn, gốc từ option) + for: \"option\" cho phép bạn chọn; opt for là chọn một phương án.",
+  "usageNotes": [
+    "Hay dùng khi giải thích lý do: \"We opted for X because…\".",
+    "Option là danh từ có liên quan: \"We had three options, and we opted for the second.\""
+  ],
+  "relatedWords": [
+    "choose",
+    "select",
+    "go for",
+    "plump for",
+    "decide on",
+    "settle on"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "inseparable",
+    "choosing",
+    "workplace"
+  ]
+}

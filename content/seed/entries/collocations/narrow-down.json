@@ -1,0 +1,218 @@
+{
+  "headword": "narrow down",
+  "lemma": "narrow down",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌnærəʊ ˈdaʊn/", "us": "/ˌneroʊ ˈdaʊn/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "narrows down",
+          "pastSimple": "narrowed down",
+          "pastParticiple": "narrowed down",
+          "presentParticiple": "narrowing down",
+          "irregular": false
+        },
+        "prepositions": ["to", "by"],
+        "notesVi": "Cụm động từ tách được: narrow down the options / narrow the options down. Đại từ đứng giữa: narrow them down. Giới từ to chỉ kết quả còn lại: narrow it down to three candidates; by chỉ cách làm: narrow it down by elimination."
+      },
+      "meaningVi": "Thu hẹp (số lượng lựa chọn, khả năng, phạm vi) bằng cách loại dần, để còn lại ít hơn hoặc chính xác hơn.",
+      "definitionEn": "To reduce the number of possible choices, causes or answers until only a few are left.",
+      "senseNoteVi": "Tập trung vào việc giảm số lượng từ nhiều xuống ít, chưa chắc đã ra đáp án cuối cùng. Khác với track down (tìm thấy một thứ cụ thể) và pin down (xác định chính xác một điều): narrow down chỉ thu hẹp phạm vi. Rất hay dùng khi debug, tuyển dụng, chọn mua, chọn địa điểm.",
+      "synonyms": [
+        {
+          "word": "whittle down",
+          "meaningVi": "cắt giảm dần",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Suggests reducing a large number step by step, like cutting wood with a knife. Slightly more informal and mostly used with lists, numbers or amounts (whittle down a list).",
+          "example": "The judges whittled the entries down from two hundred to ten."
+        },
+        {
+          "word": "reduce",
+          "meaningVi": "giảm",
+          "partOfSpeech": "VERB",
+          "note": "A general word for making something smaller or fewer. It does not suggest choosing between possibilities as narrow down does.",
+          "example": "We reduced the shortlist to four people."
+        },
+        {
+          "word": "shortlist",
+          "meaningVi": "đưa vào danh sách rút gọn",
+          "partOfSpeech": "VERB",
+          "note": "Only for choosing candidates, products or proposals for a final decision, especially in hiring or competitions. It is not used for causes or bugs.",
+          "example": "The committee shortlisted three architects for the library project."
+        },
+        {
+          "word": "limit",
+          "meaningVi": "giới hạn",
+          "partOfSpeech": "VERB",
+          "note": "Means to set a maximum, often by a rule. Narrow down means to remove possibilities through investigation or comparison.",
+          "example": "The organisers limited the contest to ten finalists."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "narrow down the options",
+          "meaningVi": "thu hẹp các lựa chọn",
+          "example": "I narrowed down the options to two laptops and then compared the batteries.",
+          "exampleVi": "Tôi thu hẹp các lựa chọn còn hai chiếc laptop rồi so sánh pin.",
+          "highlights": ["narrowed down the options"]
+        },
+        {
+          "phrase": "narrow down the cause",
+          "meaningVi": "thu hẹp nguyên nhân",
+          "example": "Checking the logs helped us narrow down the cause of the slowdown.",
+          "exampleVi": "Việc kiểm tra log giúp chúng tôi thu hẹp nguyên nhân gây chậm.",
+          "highlights": ["narrow down the cause"]
+        },
+        {
+          "phrase": "narrow down a list",
+          "meaningVi": "rút gọn một danh sách",
+          "example": "It took her an afternoon to narrow down a list of fifty restaurants.",
+          "exampleVi": "Cô ấy mất cả buổi chiều để rút gọn danh sách năm mươi nhà hàng.",
+          "highlights": ["narrow down a list"]
+        },
+        {
+          "phrase": "narrow it down to",
+          "meaningVi": "thu hẹp còn lại",
+          "example": "We narrowed it down to three possible destinations.",
+          "exampleVi": "Chúng tôi thu hẹp còn ba điểm đến có thể.",
+          "highlights": ["narrowed it down to"]
+        },
+        {
+          "phrase": "narrow down the search",
+          "meaningVi": "thu hẹp phạm vi tìm kiếm",
+          "example": "Adding a date filter will narrow down the search considerably.",
+          "exampleVi": "Thêm bộ lọc theo ngày sẽ thu hẹp đáng kể phạm vi tìm kiếm.",
+          "highlights": ["narrow down the search"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging",
+          "en": "I disabled the plugins one by one to narrow down which one was causing the memory leak.",
+          "vi": "Mình tắt từng plugin một để thu hẹp xem cái nào gây ra memory leak.",
+          "highlights": ["narrow down"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Hiring discussion",
+          "en": "After the phone screens, we narrowed the candidates down to three for the final round.",
+          "vi": "Sau các buổi phỏng vấn điện thoại, chúng tôi thu hẹp còn ba ứng viên cho vòng cuối.",
+          "highlights": ["narrowed", "down"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Technology selection meeting",
+          "en": "Can we narrow down the message queue options before Friday's architecture review?",
+          "vi": "Chúng ta có thể thu hẹp các lựa chọn message queue trước buổi review kiến trúc hôm thứ Sáu không?",
+          "highlights": ["narrow down"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a decision you made",
+          "en": "When I chose a university, I narrowed down my choices by visiting each campus and talking to current students.",
+          "vi": "Khi chọn trường đại học, tôi thu hẹp lựa chọn bằng cách đến thăm từng trường và nói chuyện với sinh viên hiện tại.",
+          "highlights": ["narrowed down"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – Online information",
+          "en": "Search engines allow users to narrow down millions of results to the few pages that are genuinely relevant.",
+          "vi": "Công cụ tìm kiếm cho phép người dùng thu hẹp hàng triệu kết quả xuống vài trang thực sự liên quan.",
+          "highlights": ["narrow down"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shopping",
+          "en": "There were so many phone cases online that I had to narrow them down by price and colour.",
+          "vi": "Có quá nhiều ốp lưng điện thoại trên mạng nên mình phải lọc dần theo giá và màu sắc.",
+          "highlights": ["narrow", "down"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "broaden",
+          "meaningVi": "mở rộng",
+          "note": "To make a search or range of options wider."
+        },
+        {
+          "word": "expand",
+          "meaningVi": "mở rộng, nới rộng",
+          "note": "To make the list of options or the scope bigger."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "narrow", "partOfSpeech": "ADJECTIVE", "meaningVi": "hẹp, chật" },
+    { "word": "narrow", "partOfSpeech": "VERB", "meaningVi": "thu hẹp, trở nên hẹp" },
+    { "word": "narrowly", "partOfSpeech": "ADVERB", "meaningVi": "suýt soát, sát sao" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "narrow down + noun + to + number / noun",
+      "example": "We narrowed down the venues to two.",
+      "exampleVi": "Chúng tôi thu hẹp các địa điểm còn hai."
+    },
+    {
+      "pattern": "narrow down + what / which / where + clause",
+      "example": "Let's narrow down which services are affected.",
+      "exampleVi": "Hãy thu hẹp xem những service nào bị ảnh hưởng."
+    },
+    {
+      "pattern": "narrow it / them down (pronoun in the middle)",
+      "example": "There are twenty suspects, but the evidence will help us narrow them down.",
+      "exampleVi": "Có hai mươi nghi phạm, nhưng bằng chứng sẽ giúp chúng tôi thu hẹp lại."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We narrowed down it to two choices.",
+      "correct": "We narrowed it down to two choices.",
+      "explanationVi": "Đại từ tân ngữ (it, them) phải nằm giữa narrow và down."
+    },
+    {
+      "incorrect": "I narrowed down to three options.",
+      "correct": "I narrowed it down to three options. / I narrowed the list down to three options.",
+      "explanationVi": "Narrow down là ngoại động từ, cần có tân ngữ (thứ bị thu hẹp) trước to."
+    },
+    {
+      "incorrect": "We narrow down the problem and found the exact line.",
+      "correct": "We narrowed down the problem and found the exact line.",
+      "explanationVi": "Kể về việc đã xảy ra thì phải chia quá khứ: narrowed down."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "track down",
+      "explanationVi": "Track down = tìm ra được một người hoặc vật cụ thể sau khi lần theo dấu vết. Narrow down = chỉ làm số khả năng ít đi, chưa chắc đã tìm ra.",
+      "example": "We narrowed the bug down to two modules, then tracked it down to a single function."
+    },
+    {
+      "word": "pin down",
+      "explanationVi": "Pin down = xác định chính xác một điều (nguyên nhân, thời điểm). Narrow down thường là bước trước đó: loại bớt để còn ít khả năng.",
+      "example": "Narrowing down the suspects was easy; pinning down the culprit took longer."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; very common in spoken English, meetings and written reports. Fine for IELTS Speaking and Writing.",
+  "ukUsNote": "Used in the same way in British and American English.",
+  "mnemonic": "narrow = hẹp, down = giảm xuống: \"narrow down\" là làm cái phễu hẹp dần từ nhiều xuống ít → thu hẹp lựa chọn.",
+  "usageNotes": [
+    "Thường dùng cho việc loại trừ dần; kết quả chưa chắc là một đáp án duy nhất.",
+    "Trong debug, \"narrow it down\" là bước điển hình: bisect, tắt bớt từng phần, thử từng khả năng."
+  ],
+  "relatedWords": ["whittle down", "shortlist", "filter", "zero in on", "pin down", "track down"],
+  "tags": ["phrasal-verb", "separable", "problem-solving", "debugging"]
+}

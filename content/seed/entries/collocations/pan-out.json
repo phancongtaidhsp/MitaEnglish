@@ -1,0 +1,216 @@
+{
+  "headword": "pan out",
+  "lemma": "pan out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌpæn ˈaʊt/", "us": "/ˌpæn ˈaʊt/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "pans out",
+          "pastSimple": "panned out",
+          "pastParticiple": "panned out",
+          "presentParticiple": "panning out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Nội động từ, không có tân ngữ và không tách được. Chủ ngữ thường là plan, idea, deal, situation, things. Hay đi với how/as: see how things pan out, as planned. Rất hay dùng ở thể phủ định: it didn't pan out. Nhớ gấp đôi n: panned, panning."
+      },
+      "meaningVi": "Diễn tiến và có kết quả (tốt hay xấu); thường dùng nghĩa \"thành công, đạt kết quả như mong đợi\".",
+      "definitionEn": "To develop in a particular way, or to end with a successful result.",
+      "senseNoteVi": "Không có tân ngữ: chủ ngữ là kế hoạch, ý tưởng, tình huống. Nói \"how things pan out\" là cách nói trung tính về việc xem sự việc diễn ra thế nào. Không có trạng từ thì thường mang nghĩa tốt: \"it didn't pan out\" = không đạt kết quả như mong đợi. Gốc từ: đãi vàng bằng cái chảo (pan): đãi ra vàng nghĩa là có kết quả.",
+      "synonyms": [
+        {
+          "word": "work out",
+          "meaningVi": "diễn ra tốt đẹp, thành công",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very close and often interchangeable (it didn't work out). Work out is more general and can be used for people and relationships; pan out mostly talks about plans and situations.",
+          "example": "I hope the new schedule works out for everyone."
+        },
+        {
+          "word": "turn out",
+          "meaningVi": "hóa ra, rốt cuộc là",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Often used with a to-infinitive or that-clause (it turned out to be), which pan out does not take. Turn out focuses on the final result being a surprise.",
+          "example": "The interview turned out better than I had expected."
+        },
+        {
+          "word": "develop",
+          "meaningVi": "phát triển, diễn biến",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and a little formal; used for situations and events changing over time (the situation developed). It does not show success or failure on its own.",
+          "example": "We will see how the negotiations develop over the next week."
+        },
+        {
+          "word": "succeed",
+          "meaningVi": "thành công",
+          "partOfSpeech": "VERB",
+          "note": "Directly says that the result is successful. Pan out, in contrast, is often used without an adverb for a hopeful result, and it is not used with a person as subject.",
+          "example": "The campaign succeeded beyond our expectations."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "pan out well",
+          "meaningVi": "diễn ra tốt đẹp",
+          "example": "The deal panned out well for both companies.",
+          "exampleVi": "Thương vụ diễn ra tốt đẹp cho cả hai công ty.",
+          "highlights": ["panned out well"]
+        },
+        {
+          "phrase": "didn't pan out",
+          "meaningVi": "không đạt kết quả như mong đợi",
+          "example": "She had hoped to study abroad, but the scholarship didn't pan out.",
+          "exampleVi": "Cô ấy từng hy vọng đi du học, nhưng học bổng không thành.",
+          "highlights": ["didn't pan out"]
+        },
+        {
+          "phrase": "see how things pan out",
+          "meaningVi": "chờ xem mọi việc diễn ra thế nào",
+          "example": "We'll wait a month and see how things pan out before hiring anyone.",
+          "exampleVi": "Chúng ta sẽ chờ một tháng xem mọi việc diễn ra thế nào rồi mới tuyển người.",
+          "highlights": ["see how things pan out"]
+        },
+        {
+          "phrase": "pan out as planned",
+          "meaningVi": "diễn ra đúng kế hoạch",
+          "example": "Not every project pans out as planned, so keep a backup option.",
+          "exampleVi": "Không phải dự án nào cũng diễn ra đúng kế hoạch, nên hãy giữ một phương án dự phòng.",
+          "highlights": ["pans out as planned"]
+        },
+        {
+          "phrase": "however things pan out",
+          "meaningVi": "dù mọi chuyện diễn ra thế nào",
+          "example": "However things pan out, we will have learned something from the experiment.",
+          "exampleVi": "Dù mọi chuyện diễn ra thế nào, chúng ta cũng sẽ học được điều gì đó từ thử nghiệm này.",
+          "highlights": ["However things pan out"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Project retrospective",
+          "en": "The pilot with the first customer panned out, so we are rolling the feature out to everyone next sprint.",
+          "vi": "Đợt thử nghiệm với khách hàng đầu tiên cho kết quả tốt, nên sprint sau chúng ta sẽ triển khai tính năng cho tất cả mọi người.",
+          "highlights": ["panned out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "The vendor's proposal sounded great, but it didn't pan out once we saw their pricing.",
+          "vi": "Đề xuất của nhà cung cấp nghe rất hay, nhưng không thành khi chúng tôi xem bảng giá của họ.",
+          "highlights": ["didn't pan out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message about a migration",
+          "en": "Let's keep the old cluster for a week and see how the migration pans out.",
+          "vi": "Hãy giữ cluster cũ thêm một tuần và xem việc migrate diễn ra thế nào.",
+          "highlights": ["pans out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Plans for the future",
+          "en": "I have a few plans for my career, but I'll just have to see how things pan out over the next few years.",
+          "vi": "Tôi có vài kế hoạch cho sự nghiệp, nhưng tôi sẽ phải chờ xem mọi việc diễn ra thế nào trong vài năm tới.",
+          "highlights": ["pan out"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government – Long-term policy",
+          "en": "Policies that look sensible on paper do not always pan out in practice, which is why trials are essential.",
+          "vi": "Những chính sách trông hợp lý trên giấy không phải lúc nào cũng thành công trong thực tế, đó là lý do thử nghiệm là điều cần thiết.",
+          "highlights": ["pan out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weekend plans",
+          "en": "Our picnic plan didn't pan out because it rained all Sunday afternoon.",
+          "vi": "Kế hoạch đi dã ngoại của chúng tôi không thành vì chiều Chủ nhật mưa suốt.",
+          "highlights": ["didn't pan out"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fall through",
+          "meaningVi": "đổ bể, thất bại",
+          "note": "Used when a plan or deal fails to happen."
+        },
+        {
+          "word": "backfire",
+          "meaningVi": "gây tác dụng ngược",
+          "note": "Used when a plan has the opposite effect to the one you wanted."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "pan", "partOfSpeech": "NOUN", "meaningVi": "cái chảo, cái xoong" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "something + pan out (+ well / badly / as planned)",
+      "example": "The investment panned out well.",
+      "exampleVi": "Khoản đầu tư đã mang lại kết quả tốt."
+    },
+    {
+      "pattern": "see how things pan out",
+      "example": "Let's see how the trial pans out before we decide.",
+      "exampleVi": "Hãy xem đợt thử nghiệm diễn ra thế nào rồi hãy quyết định."
+    },
+    {
+      "pattern": "if / when it pans out, ...",
+      "example": "If the prototype pans out, we'll build the full product.",
+      "exampleVi": "Nếu bản mẫu cho kết quả tốt, chúng ta sẽ làm sản phẩm hoàn chỉnh."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "She panned out her plan very well.",
+      "correct": "Her plan panned out very well.",
+      "explanationVi": "Pan out là nội động từ: chủ ngữ là kế hoạch/sự việc và không có tân ngữ. Không dùng người làm chủ ngữ để \"thực hiện thành công\"."
+    },
+    {
+      "incorrect": "The project didn't pan out us.",
+      "correct": "The project didn't pan out for us.",
+      "explanationVi": "Không đặt người ngay sau pan out; muốn nói \"đối với ai\" thì dùng for."
+    },
+    {
+      "incorrect": "Things will be panning out as I expect.",
+      "correct": "Things will pan out as I expect.",
+      "explanationVi": "Dùng thì đơn thông thường cho kết quả hoặc dự đoán, không cần tiếp diễn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "turn out",
+      "explanationVi": "Turn out + to be / that = hóa ra là, thường là bất ngờ. Pan out = diễn ra và cho kết quả (thường là tốt), không đi với to be hay that.",
+      "example": "The rumour turned out to be false."
+    },
+    {
+      "word": "work out",
+      "explanationVi": "Work out còn có nghĩa tập thể dục, tính toán, nên rộng hơn. Pan out chỉ nói về diễn tiến và kết quả của một việc.",
+      "example": "The plan worked out, and then we all went to work out at the gym."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Informal to neutral; common in spoken English and workplace chat. In formal writing, prefer \"succeed\", \"develop\" or \"prove effective\".",
+  "ukUsNote": "Originally American (from panning for gold); now common in British English as well.",
+  "mnemonic": "pan = cái chảo đãi vàng: người đãi vàng đãi cát cho đến khi \"ra\" (out) vàng. Pan out = rốt cuộc ra kết quả, nhất là kết quả tốt.",
+  "usageNotes": [
+    "Dùng không có trạng từ thường mang nghĩa tốt: \"It panned out\" = đã thành công.",
+    "Hay gặp ở dạng phủ định để nói một kế hoạch không như ý: It didn't pan out."
+  ],
+  "relatedWords": ["work out", "turn out", "come off", "fall through", "play out", "unfold"],
+  "tags": ["phrasal-verb", "inseparable", "informal", "problem-solving"]
+}

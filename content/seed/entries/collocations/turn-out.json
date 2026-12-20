@@ -1,0 +1,456 @@
+{
+  "headword": "turn out",
+  "lemma": "turn out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Problem solving",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌtɜːn ˈaʊt/", "us": "/ˌtɝːn ˈaʊt/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "turns out",
+          "pastSimple": "turned out",
+          "pastParticiple": "turned out",
+          "presentParticiple": "turning out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Nội động từ, không tách được. Hai cấu trúc chính: turn out + to be + danh từ/tính từ (It turned out to be a mistake) và it turns out (that) + mệnh đề (It turned out that the server was down). Cũng có turn out + tính từ/trạng từ: turn out well/badly/fine. Không dùng ở thì tiếp diễn với nghĩa này."
+      },
+      "meaningVi": "Hóa ra là, rốt cuộc thì; cuối cùng cho kết quả (như thế nào).",
+      "definitionEn": "To be shown, in the end, to be a particular thing or to have a particular result, often when this was not expected.",
+      "senseNoteVi": "Nghĩa phổ biến nhất. Dùng khi kết quả hoặc sự thật được lộ ra sau đó, thường là bất ngờ. Khác với pan out (chỉ diễn tiến và kết quả của kế hoạch, thường tốt), turn out đi được với to be và that-clause. Câu \"as it turned out\" = hóa ra thì.",
+      "synonyms": [
+        {
+          "word": "prove",
+          "meaningVi": "tỏ ra là, chứng tỏ là",
+          "partOfSpeech": "VERB",
+          "note": "More formal; prove (to be) says the result showed what something really was (it proved difficult). It cannot be followed by a that-clause in the same way as it turns out that.",
+          "example": "The new method proved more effective than the old one."
+        },
+        {
+          "word": "end up",
+          "meaningVi": "rốt cuộc là, cuối cùng thành",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Focuses on the final situation, often after a series of events (we ended up staying home). Turn out focuses more on a fact or result being revealed.",
+          "example": "We ended up eating at a small café near the station."
+        },
+        {
+          "word": "emerge",
+          "meaningVi": "lộ ra, nổi lên (là)",
+          "partOfSpeech": "VERB",
+          "note": "Formal; used when facts or results become known (it emerged that…). Not used with to be.",
+          "example": "It later emerged that the data had been incomplete."
+        },
+        {
+          "word": "work out",
+          "meaningVi": "diễn ra (tốt hay xấu)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used for how a plan or situation goes (it worked out well). It does not take to be or a that-clause the way turn out does.",
+          "example": "Everything worked out in the end."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "turn out to be",
+          "meaningVi": "hóa ra là",
+          "example": "The strange noise turned out to be a broken fan.",
+          "exampleVi": "Tiếng động lạ hóa ra là do một cái quạt hỏng.",
+          "highlights": ["turned out to be"]
+        },
+        {
+          "phrase": "it turns out (that)",
+          "meaningVi": "hóa ra là",
+          "example": "It turns out that the shop closes at four on Sundays.",
+          "exampleVi": "Hóa ra cửa hàng đóng cửa lúc bốn giờ vào các ngày Chủ nhật.",
+          "highlights": ["It turns out that"]
+        },
+        {
+          "phrase": "turn out well / badly",
+          "meaningVi": "có kết quả tốt / xấu",
+          "example": "The cake turned out better than I had expected.",
+          "exampleVi": "Chiếc bánh ra tốt hơn tôi tưởng.",
+          "highlights": ["turned out better"]
+        },
+        {
+          "phrase": "as it turned out",
+          "meaningVi": "hóa ra thì",
+          "example": "I packed an umbrella, but, as it turned out, I didn't need it.",
+          "exampleVi": "Tôi mang theo ô, nhưng hóa ra thì không cần.",
+          "highlights": ["as it turned out"]
+        },
+        {
+          "phrase": "turn out fine",
+          "meaningVi": "rốt cuộc ổn cả",
+          "example": "Don't worry about the delay; things usually turn out fine.",
+          "exampleVi": "Đừng lo về việc chậm trễ; mọi việc thường rốt cuộc đều ổn.",
+          "highlights": ["turn out fine"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging",
+          "en": "The \"memory leak\" turned out to be a log file that nobody had rotated for months.",
+          "vi": "\"Memory leak\" hóa ra là một file log mà nhiều tháng không ai rotate.",
+          "highlights": ["turned out to be"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-incident review",
+          "en": "It turned out that the alert had been muted by mistake during the last maintenance window.",
+          "vi": "Hóa ra cảnh báo đã bị tắt nhầm trong đợt bảo trì vừa rồi.",
+          "highlights": ["turned out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project update",
+          "en": "The migration turned out smoother than we feared, and we finished a day early.",
+          "vi": "Việc migrate hóa ra suôn sẻ hơn chúng tôi lo, và chúng tôi xong sớm một ngày.",
+          "highlights": ["turned out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a surprise",
+          "en": "I thought the hostel would be noisy, but it turned out to be the quietest place of the whole trip.",
+          "vi": "Tôi nghĩ nhà nghỉ sẽ ồn ào, nhưng hóa ra đó lại là nơi yên tĩnh nhất của cả chuyến đi.",
+          "highlights": ["turned out to be"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – Social media",
+          "en": "Many online trends that seemed harmless have turned out to affect the mental health of young people.",
+          "vi": "Nhiều xu hướng trên mạng trông vô hại hóa ra lại ảnh hưởng đến sức khỏe tinh thần của giới trẻ.",
+          "highlights": ["turned out to affect"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Cooking",
+          "en": "My first attempt at pho turned out surprisingly well, even though I used a very old recipe.",
+          "vi": "Lần đầu mình nấu phở ra kết quả tốt đến bất ngờ, dù mình dùng một công thức rất cũ.",
+          "highlights": ["turned out"]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "turns out",
+          "pastSimple": "turned out",
+          "pastParticiple": "turned out",
+          "presentParticiple": "turning out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Ngoại động từ, tách được: turn out products / turn products out. Đại từ đứng giữa: turn them out. Chủ ngữ thường là nhà máy, công ty, trường học, người viết; tân ngữ là sản phẩm, bài viết, sinh viên."
+      },
+      "meaningVi": "Sản xuất ra, cho ra đời, đào tạo ra (một số lượng đều đặn sản phẩm, kết quả hoặc người).",
+      "definitionEn": "To produce something, usually regularly or in large quantities.",
+      "senseNoteVi": "Nghĩa này nói về năng suất đầu ra: nhà máy turn out 500 xe mỗi ngày, trường turn out kỹ sư giỏi. Khác với nghĩa 1: có tân ngữ và chủ ngữ là nơi/người sản xuất.",
+      "synonyms": [
+        {
+          "word": "produce",
+          "meaningVi": "sản xuất",
+          "partOfSpeech": "VERB",
+          "note": "General and neutral; works for any kind of output. Turn out suggests a regular flow of products or results.",
+          "example": "The factory produces about two thousand bicycles a month."
+        },
+        {
+          "word": "churn out",
+          "meaningVi": "sản xuất ào ạt (hàm ý chất lượng thấp)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and often negative: it suggests large quantities made quickly without much care. Turn out is neutral.",
+          "example": "Some websites churn out dozens of low-quality articles every day."
+        },
+        {
+          "word": "manufacture",
+          "meaningVi": "chế tạo, sản xuất (hàng hóa)",
+          "partOfSpeech": "VERB",
+          "note": "Formal and only for physical goods made in a factory. Turn out can also be used for graduates, writing or code.",
+          "example": "The company manufactures electric scooters in northern Vietnam."
+        },
+        {
+          "word": "put out",
+          "meaningVi": "phát hành, cho ra mắt",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used for releasing or publishing something such as a product, a statement or a newsletter. It does not describe the continuous making of products.",
+          "example": "The studio puts out a new game every autumn."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "turn out products",
+          "meaningVi": "sản xuất ra sản phẩm",
+          "example": "The workshop turns out about fifty handmade chairs a week.",
+          "exampleVi": "Xưởng làm ra khoảng năm mươi chiếc ghế thủ công mỗi tuần.",
+          "highlights": ["turns out about fifty handmade chairs"]
+        },
+        {
+          "phrase": "turn out graduates",
+          "meaningVi": "đào tạo ra sinh viên tốt nghiệp",
+          "example": "The university turns out thousands of engineering graduates every year.",
+          "exampleVi": "Trường đại học đào tạo ra hàng nghìn kỹ sư tốt nghiệp mỗi năm.",
+          "highlights": ["turns out thousands of engineering graduates"]
+        },
+        {
+          "phrase": "turn out quality work",
+          "meaningVi": "làm ra sản phẩm chất lượng",
+          "example": "A small team can turn out quality work if the scope is clear.",
+          "exampleVi": "Một nhóm nhỏ có thể làm ra sản phẩm chất lượng nếu phạm vi rõ ràng.",
+          "highlights": ["turn out quality work"]
+        },
+        {
+          "phrase": "turn out a steady stream of",
+          "meaningVi": "làm ra đều đặn một lượng",
+          "example": "The newsroom turns out a steady stream of stories on local politics.",
+          "exampleVi": "Tòa soạn cho ra đều đặn một loạt bài về chính trị địa phương.",
+          "highlights": ["turns out a steady stream of stories"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team productivity",
+          "en": "With the new template, our team can turn out a client report in half the time.",
+          "vi": "Với mẫu mới, nhóm chúng tôi có thể làm ra một báo cáo cho khách hàng trong nửa thời gian.",
+          "highlights": ["turn out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Quarterly review",
+          "en": "Last quarter, the platform team turned out three new internal tools in addition to its normal maintenance.",
+          "vi": "Quý trước, nhóm platform đã làm ra ba công cụ nội bộ mới ngoài công việc bảo trì thường ngày.",
+          "highlights": ["turned out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking about a vendor",
+          "en": "The agency turns out polished designs very quickly, but they sometimes skip the accessibility checks.",
+          "vi": "Công ty đó làm ra các bản thiết kế chỉn chu rất nhanh, nhưng đôi khi bỏ qua bước kiểm tra khả năng truy cập.",
+          "highlights": ["turns out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Education",
+          "en": "Vietnam's universities turn out a lot of engineers every year, but not all of them have practical experience.",
+          "vi": "Các trường đại học ở Việt Nam đào tạo ra rất nhiều kỹ sư mỗi năm, nhưng không phải ai cũng có kinh nghiệm thực tế.",
+          "highlights": ["turn out"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – Universities and employment",
+          "en": "Universities that turn out graduates without practical skills risk leaving them unprepared for the labour market.",
+          "vi": "Các trường đại học đào tạo ra sinh viên không có kỹ năng thực hành có nguy cơ khiến họ chưa sẵn sàng cho thị trường lao động.",
+          "highlights": ["turn out"]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "turns out",
+          "pastSimple": "turned out",
+          "pastParticiple": "turned out",
+          "presentParticiple": "turning out",
+          "irregular": false
+        },
+        "prepositions": ["for", "to"],
+        "notesVi": "Nội động từ. Thường đi với for + sự kiện (turn out for the vote) hoặc to + động từ (turn out to vote, turn out to watch). Chủ ngữ là một nhóm người, đám đông. Danh từ liên quan: turnout (số người đến dự, tỷ lệ đi bầu)."
+      },
+      "meaningVi": "Đến tham dự, kéo đến (nhất là đông người) để dự một sự kiện, bầu cử, cuộc họp.",
+      "definitionEn": "To go to a public event or place, especially in large numbers, in order to take part or watch.",
+      "senseNoteVi": "Dùng cho đám đông đến dự bầu cử, lễ hội, trận đấu, cuộc biểu tình. Danh từ turnout = số người đến. Khác với nghĩa 1: chủ ngữ là người và nói về việc đến một sự kiện.",
+      "synonyms": [
+        {
+          "word": "show up",
+          "meaningVi": "xuất hiện, có mặt",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; says that someone appeared or arrived, even only one person. Turn out is mainly used for groups of people at a public event.",
+          "example": "Only five people showed up for the meeting."
+        },
+        {
+          "word": "attend",
+          "meaningVi": "tham dự",
+          "partOfSpeech": "VERB",
+          "note": "Formal and takes a direct object (attend the ceremony). Turn out is intransitive and often takes for or to.",
+          "example": "Over two hundred delegates attended the conference."
+        },
+        {
+          "word": "come along",
+          "meaningVi": "đến dự, đi cùng",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal invitation word for joining an activity; it does not suggest a crowd or a public duty like voting.",
+          "example": "Why don't you come along to the match on Saturday?"
+        },
+        {
+          "word": "gather",
+          "meaningVi": "tụ họp",
+          "partOfSpeech": "VERB",
+          "note": "Describes people coming together in one place, but it does not show that they came for an event, as turn out does.",
+          "example": "Hundreds of people gathered outside the stadium."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "turn out to vote",
+          "meaningVi": "đi bỏ phiếu",
+          "example": "Fewer young people turned out to vote in the last election.",
+          "exampleVi": "Ít người trẻ đi bỏ phiếu hơn trong cuộc bầu cử vừa rồi.",
+          "highlights": ["turned out to vote"]
+        },
+        {
+          "phrase": "turn out in large numbers",
+          "meaningVi": "đến rất đông",
+          "example": "Residents turned out in large numbers to welcome the marathon runners.",
+          "exampleVi": "Người dân đến rất đông để chào đón các vận động viên marathon.",
+          "highlights": ["turned out in large numbers"]
+        },
+        {
+          "phrase": "turn out for",
+          "meaningVi": "đến dự (một sự kiện)",
+          "example": "Hundreds of fans turned out for the opening ceremony despite the rain.",
+          "exampleVi": "Hàng trăm người hâm mộ đã đến dự lễ khai mạc dù trời mưa.",
+          "highlights": ["turned out for the opening ceremony"]
+        },
+        {
+          "phrase": "a good / poor turnout",
+          "meaningVi": "số người đến đông / ít",
+          "example": "The charity run had a good turnout, with more than a thousand runners.",
+          "exampleVi": "Cuộc chạy từ thiện có số người đến đông, với hơn một nghìn người chạy.",
+          "highlights": ["a good turnout"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Company event",
+          "en": "A lot of colleagues turned out for the charity bake sale, and we raised more money than last year.",
+          "vi": "Rất nhiều đồng nghiệp đã đến dự buổi bán bánh từ thiện, và chúng tôi quyên được nhiều tiền hơn năm ngoái.",
+          "highlights": ["turned out"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Internal tech talk",
+          "en": "I hope enough people turn out for the lunchtime talk on Kubernetes, since the speaker has travelled from Singapore.",
+          "vi": "Mình hy vọng đủ người đến dự buổi nói chuyện giờ ăn trưa về Kubernetes, vì diễn giả đã bay từ Singapore sang.",
+          "highlights": ["turn out"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a public event you attended",
+          "en": "Thousands of people turned out for the fireworks in Da Nang, and the whole riverside was full.",
+          "vi": "Hàng nghìn người đã đến xem pháo hoa ở Đà Nẵng, và cả bờ sông đều kín chỗ.",
+          "highlights": ["turned out"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government – Voting",
+          "en": "If voting were made more convenient, more citizens would probably turn out at elections.",
+          "vi": "Nếu việc bỏ phiếu thuận tiện hơn, nhiều công dân có lẽ sẽ đi bầu hơn.",
+          "highlights": ["turn out"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Neighbourhood",
+          "en": "The whole street turned out to say goodbye to our old neighbour when she moved away.",
+          "vi": "Cả con phố đã ra tiễn người hàng xóm cũ khi bà chuyển đi.",
+          "highlights": ["turned out"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "stay away",
+          "meaningVi": "vắng mặt, không đến",
+          "note": "To choose not to attend an event."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "turnout", "partOfSpeech": "NOUN", "meaningVi": "số người đến dự; tỷ lệ cử tri đi bầu" },
+    { "word": "turn", "partOfSpeech": "VERB", "meaningVi": "quay, rẽ, chuyển" },
+    { "word": "outturn", "partOfSpeech": "NOUN", "meaningVi": "sản lượng (ít dùng)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "It turns out (that) + clause",
+      "example": "It turns out that the deadline was moved.",
+      "exampleVi": "Hóa ra là hạn chót đã bị dời."
+    },
+    {
+      "pattern": "something + turn out + to be + noun / adjective",
+      "example": "The rumour turned out to be true.",
+      "exampleVi": "Tin đồn hóa ra là thật."
+    },
+    {
+      "pattern": "turn out + adjective / adverb (well / fine / badly)",
+      "example": "The project turned out well in the end.",
+      "exampleVi": "Dự án rốt cuộc cho kết quả tốt."
+    },
+    {
+      "pattern": "turn out + for / to + event / verb",
+      "example": "Over a million people turned out to protest.",
+      "exampleVi": "Hơn một triệu người đã kéo ra biểu tình."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "It turned out to that the server was down.",
+      "correct": "It turned out that the server was down.",
+      "explanationVi": "Sau it turns out dùng that-clause, hoặc turn out to be + danh từ; không thêm to trước that."
+    },
+    {
+      "incorrect": "The test is turning out to be a failure.",
+      "correct": "The test turned out to be a failure.",
+      "explanationVi": "Nghĩa \"hóa ra\" ít dùng thì tiếp diễn; thường dùng quá khứ đơn hoặc hiện tại hoàn thành. Tiếp diễn chỉ dùng được cho nghĩa \"sản xuất\" (The factory is turning out 200 cars a day)."
+    },
+    {
+      "incorrect": "The result turned out be good.",
+      "correct": "The result turned out to be good.",
+      "explanationVi": "Thiếu to: turn out + to be."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "pan out",
+      "explanationVi": "Pan out = diễn ra và cho kết quả, thường là tốt; không đi với to be hoặc that-clause. Turn out còn nghĩa \"hóa ra là\".",
+      "example": "The plan didn't pan out, and it turned out that we had misread the data."
+    },
+    {
+      "word": "turn up",
+      "explanationVi": "Turn up = xuất hiện, đến (một người hay một vật, không nhất thiết là một đám đông), hoặc vặn to. Turn out (nghĩa 3) hướng đến sự kiện công cộng và số đông.",
+      "example": "Only ten people turned up, which was a poor turnout."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; extremely common in speech and writing. In formal writing, \"prove to be\", \"emerge\" or \"produce\" may be used.",
+  "ukUsNote": "Used in the same way in British and American English. In British English, \"turn out\" can also mean to switch off a light (turn out the lights), which is less common in American English.",
+  "mnemonic": "turn = quay, out = ra ngoài: \"turn out\" là quay mặt ra cho thấy: sự thật hiện ra (hóa ra), sản phẩm lộ ra (sản xuất), người kéo ra đường (đến dự).",
+  "usageNotes": [
+    "Nghĩa 1 (hóa ra) là nghĩa quan trọng nhất; học thuộc cả hai cấu trúc it turns out that và turn out to be.",
+    "Còn có nghĩa tắt đèn trong tiếng Anh Anh (turn out the light), và đuổi ai ra ngoài; ít gặp hơn."
+  ],
+  "relatedWords": ["turnout", "end up", "pan out", "prove", "show up", "produce"],
+  "tags": ["phrasal-verb", "multi-sense", "problem-solving", "high-frequency"]
+}
