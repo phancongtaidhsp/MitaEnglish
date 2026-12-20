@@ -180,6 +180,6 @@ Each database has its own migration history: SQLite in `prisma/migrations`, Post
   (`SafetyBackup`), so they survive redeploys and go with the account.
 - **Scaling:** more Fargate tasks are safe; writes are serialised across them, which is fine for this
   app's write volume. Watch RDS connections (tasks × (`DATABASE_POOL_SIZE` + 1), more during starts).
-- **Email:** queued in memory per task and sent in the background; an email being sent while a task
-  stops is lost (the user can ask again).
+- **Email:** sent while the request waits (a few hundred milliseconds through SES); a failure answers
+  502 `EMAIL_FAILED` ("try again") instead of being lost.
 - **Health:** `/api/health` does not touch the database (liveness only).

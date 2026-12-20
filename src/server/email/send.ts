@@ -18,7 +18,6 @@ export interface EmailMessage {
 export type EmailKind = "verify-email" | "reset-password";
 
 const memoryOutbox: (EmailMessage & { kind: EmailKind })[] = [];
-const pending = new Set<Promise<void>>();
 let smtpCache: { key: string; transporter: Transporter } | null = null;
 
 function smtpTransporter(cfg: SmtpConfig): Transporter {
@@ -78,25 +77,22 @@ export async function sendEmail(kind: EmailKind, message: EmailMessage): Promise
 }
 
 /**
- * Send in the background, so a slow mail server never holds up the request (and the response time
- * does not depend on it). Failures are logged with the kind and a scrubbed error only.
+ * Send now and wait for the mail server, so an email is never lost when the server restarts and two
+ * quick re-sends cannot arrive out of order. A failure is logged with the kind and a scrubbed error
+ * (no address) and reported as 502 `EMAIL_FAILED`; 503 `EMAIL_DISABLED` passes through.
  */
-export function queueEmail(kind: EmailKind, message: EmailMessage): void {
-  const job = sendEmail(kind, message)
-    .catch((error: unknown) => {
-      logger.warn("email.failed", {
-        kind,
-        errorName: error instanceof Error ? error.name : "error",
-        errorMessage: scrub(error instanceof Error ? error.message : String(error)),
-      });
-    })
-    .finally(() => pending.delete(job));
-  pending.add(job);
-}
-
-/** Tests: wait for queued emails. */
-export async function flushEmails(): Promise<void> {
-  while (pending.size > 0) await Promise.all([...pending]);
+export async function deliverEmail(kind: EmailKind, message: EmailMessage): Promise<void> {
+  try {
+    await sendEmail(kind, message);
+  } catch (error) {
+    if (error instanceof AppError) throw error;
+    logger.warn("email.failed", {
+      kind,
+      errorName: error instanceof Error ? error.name : "error",
+      errorMessage: scrub(error instanceof Error ? error.message : String(error)),
+    });
+    throw new AppError("EMAIL_FAILED", "The email could not be sent. Please try again in a moment.", 502);
+  }
 }
 
 /** Tests (`EMAIL_TRANSPORT=memory`): the emails sent so far, oldest first. */

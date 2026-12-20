@@ -12,7 +12,7 @@ import { signInWithGoogle } from "@/server/auth/accounts";
 import { adminResetPassword } from "@/server/auth/admin";
 import { checkResetToken, LINK_TTL_MS } from "@/server/auth/email-links";
 import { validateSessionToken } from "@/server/auth/session";
-import { clearSentEmails, flushEmails, sentEmails } from "@/server/email/send";
+import { clearSentEmails, sentEmails } from "@/server/email/send";
 import { authedRequest, createTestUser, LEGACY_OWNER_ID, resetDatabase } from "./helpers";
 
 const ORIGIN = "http://127.0.0.1:3000";
@@ -59,9 +59,8 @@ const verify = (token: string, as?: { token: string }) =>
   );
 const login = (email: string, password: string) => call(loginPOST as Handler, request("/api/auth/login", { email, password }));
 
-/** The emails sent so far (after the background queue has drained). */
+/** The emails sent so far (sending is awaited by the request). */
 async function outbox() {
-  await flushEmails();
   return sentEmails();
 }
 
@@ -298,6 +297,19 @@ describe("without email", () => {
     const me = await (meGET as Handler)(authedRequest(u, "GET", "/api/auth/me"), { params: Promise.resolve({}) });
     expect(await me.json()).toMatchObject({ emailEnabled: false });
     expect((await call(resendPOST as Handler, authedRequest(u, "POST", "/api/auth/verify-email/resend"))).status).toBe(503);
+  });
+
+  it("reports a mail server failure (502) instead of losing the email", async () => {
+    await createTestUser({ email: "down@example.com" });
+    vi.stubEnv("EMAIL_TRANSPORT", "smtp");
+    vi.stubEnv("SMTP_HOST", "127.0.0.1");
+    vi.stubEnv("SMTP_PORT", "1"); // nothing listens: connection refused
+    vi.stubEnv("EMAIL_FROM", "VocabFlow <no-reply@example.com>");
+    vi.stubEnv("APP_URL", ORIGIN);
+    const res = await forgot("down@example.com");
+    expect(res.status).toBe(502);
+    expect(res.body?.error).toMatchObject({ code: "EMAIL_FAILED", message: "The email could not be sent. Please try again in a moment." });
+    expect(JSON.stringify(res.body)).not.toContain("down@example.com");
   });
 
   it("turns SMTP off when APP_URL is missing", async () => {

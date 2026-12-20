@@ -6,3 +6,7 @@ onlyBuiltDependencies:
   - prisma
   - "@prisma/engines"
   - esbuild
+# Security: @prisma/config 7.10.1 pins effect 3.20.0 (ReDoS, GHSA-7589-6fvf-x4pw, fixed in 3.22.1).
+# Same major version; remove once Prisma ships a release that depends on a fixed effect.
+overrides:
+  "effect@<3.22.1": "3.22.6"

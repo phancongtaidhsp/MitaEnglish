@@ -5,7 +5,7 @@ import { prisma, withWriteLock } from "@/server/db";
 import { AppError, notFound } from "@/server/errors";
 import { logger } from "@/server/logger";
 import { emailEnabled, emailLinkOrigin } from "@/server/email/config";
-import { queueEmail } from "@/server/email/send";
+import { deliverEmail } from "@/server/email/send";
 import { resetPasswordMessage, verifyEmailMessage } from "@/server/email/templates";
 import { passwordInput } from "./accounts";
 import { isReservedEmail, normalizeEmail } from "./email";
@@ -87,7 +87,7 @@ async function tokenUser(tx: Prisma.TransactionClient | typeof prisma, token: st
 /**
  * Send (or re-send) the confirmation link to a user's own address, at most 5 per address per hour
  * (429 `TOO_MANY_ATTEMPTS`, sign-ups included). Returns `alreadyVerified` without sending or
- * counting when there is nothing to confirm. The email is sent in the background.
+ * counting when there is nothing to confirm. Waits for the mail server (502 `EMAIL_FAILED` on failure).
  */
 export async function sendVerificationEmail(userId: string, origin: string, now = new Date()): Promise<{ alreadyVerified: boolean }> {
   const user = await prisma.user.findUnique({
@@ -98,7 +98,7 @@ export async function sendVerificationEmail(userId: string, origin: string, now 
   if (user.emailVerified !== null) return { alreadyVerified: true };
   await reserveAttempts([{ kind: "VERIFY_SEND_EMAIL", value: user.email }], now);
   const token = await issueToken(userId, user.email, "VERIFY_EMAIL", now);
-  queueEmail("verify-email", verifyEmailMessage(user.email, linkFor(origin, "VERIFY_EMAIL", token)));
+  await deliverEmail("verify-email", verifyEmailMessage(user.email, linkFor(origin, "VERIFY_EMAIL", token)));
   return { alreadyVerified: false };
 }
 
@@ -142,7 +142,7 @@ export async function requestPasswordReset(rawEmail: string, origin: string, now
   const user = await prisma.user.findUnique({ where: { email }, select: { id: true, disabledAt: true, claimedAt: true } });
   if (!user || user.disabledAt !== null || user.claimedAt === null) return;
   const token = await issueToken(user.id, email, "RESET_PASSWORD", now);
-  queueEmail("reset-password", resetPasswordMessage(email, linkFor(origin, "RESET_PASSWORD", token)));
+  await deliverEmail("reset-password", resetPasswordMessage(email, linkFor(origin, "RESET_PASSWORD", token)));
 }
 
 /** Whether a reset token is currently usable (the page checks this before asking for a password). */

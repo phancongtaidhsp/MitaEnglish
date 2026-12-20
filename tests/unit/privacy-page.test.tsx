@@ -4,11 +4,12 @@ import { describe, expect, it } from "vitest";
 import PrivacyPage from "@/app/privacy/page";
 
 describe("privacy page", () => {
-  it("leaves the operator and contact as marked blanks", () => {
-    render(<PrivacyPage />);
+  it("names the operator and a working contact address, with no blanks left", () => {
+    const { container } = render(<PrivacyPage />);
     expect(screen.getByRole("heading", { level: 1, name: "Privacy" })).toBeInTheDocument();
-    expect(screen.getByText("[Operator name — to be filled in]")).toBeInTheDocument();
-    expect(screen.getByText("[Contact email — to be filled in]")).toBeInTheDocument();
+    expect(container).toHaveTextContent("run by the VocabFlow operator");
+    expect(screen.getByRole("link", { name: "phancongtaicntt2@gmail.com" })).toHaveAttribute("href", "mailto:phancongtaicntt2@gmail.com");
+    expect(container).not.toHaveTextContent("to be filled in");
   });
 
   it("describes immediate deletion and the session cookie", () => {

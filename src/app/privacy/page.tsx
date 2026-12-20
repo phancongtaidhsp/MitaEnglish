@@ -4,19 +4,23 @@ import { Logo } from "@/components/app/logo";
 export const metadata = { title: "Privacy" };
 
 /**
- * Public privacy notice. It describes only what this app actually does. The operator's identity and
- * contact are left as marked blanks for the person who runs the server to fill in.
+ * Public privacy notice. It describes only what this app actually does. Operator and contact as chosen
+ * by the person who runs vocab.keocaulong.com (2026-12-20).
  */
-const OPERATOR_NAME = "[Operator name — to be filled in]";
-const CONTACT_EMAIL = "[Contact email — to be filled in]";
-const LAST_UPDATED = "18 December 2026";
+const OPERATOR_NAME = "the VocabFlow operator";
+const CONTACT_EMAIL = "phancongtaicntt2@gmail.com";
+const LAST_UPDATED = "20 December 2026";
 
 const sections: { title: string; body: React.ReactNode }[] = [
   {
     title: "Who runs this service",
     body: (
       <p>
-        VocabFlow on this server is run by <b>{OPERATOR_NAME}</b>. For questions about your data, contact <b>{CONTACT_EMAIL}</b>.
+        VocabFlow on this server is run by {OPERATOR_NAME}. For questions about your data, write to{" "}
+        <a href={`mailto:${CONTACT_EMAIL}`} className="font-medium underline underline-offset-2">
+          {CONTACT_EMAIL}
+        </a>
+        .
       </p>
     ),
   },

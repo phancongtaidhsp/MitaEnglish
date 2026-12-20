@@ -20,7 +20,7 @@ stays off on the real server until SMTP settings are added.
 on: SMTP through SES with a send-only IAM user (`vocabflow-ses-smtp`), credentials in Parameter Store as
 SecureString; a test message through SES's mailbox simulator was accepted (250). Local database upgraded with the same
 migration (backup `data/backups/pre-migrate-vocabflow-20261220-075146.db`). SES production access was granted on 2026-12-20 (out of the sandbox: any recipient, 50,000/day, 14/s).
-Still open: the privacy page's operator name and contact, Google sign-in (optional). MFA on the `mita-english`
+The privacy page names the operator and contact (2026-12-20). Not done by choice: Google sign-in. MFA on the `mita-english`
 IAM user (administrator rights): the owner chose not to enable it for now (2026-12-20).
 
 **2026-12-20: no more setup code** (decision #45): every sign-up is a learner; administrators are made on the
@@ -89,7 +89,7 @@ refused (both). Container: `--build-arg DATABASE_PROVIDER=postgresql` image on a
 seed (106 entries), server up, pages 200, HSTS header. Not verified: anything on AWS (nothing exists there).
 
 **Open:** Prisma's pg adapter issues overlapping queries inside transactions (a pg deprecation warning, removed
-in pg 9: keep pg on 8.x until Prisma changes it); emails queued in memory; the `effect` audit warning (Prisma CLI).
+in pg 9: keep pg on 8.x until Prisma changes it).
 
 ## Phase 2b (2026-12-18)
 
@@ -98,7 +98,8 @@ in pg 9: keep pg on 8.x until Prisma changes it); emails queued in memory; the `
 - Email sending (`src/server/email/**`, nodemailer 10): `smtp` when `SMTP_HOST` is set (needs `EMAIL_FROM` and
   `APP_URL`; port 465 = TLS, other ports require STARTTLS), otherwise a local outbox folder in development
   (`data/outbox`, `pnpm dev:qa` uses `data/qa-outbox`) and **off** in production. `EMAIL_TRANSPORT` forces a mode;
-  tests use `memory`. Emails are sent in the background; failures are logged with the kind and a scrubbed error.
+  tests use `memory`. Emails are sent while the request waits (502 `EMAIL_FAILED` on failure, logged with the kind
+  and a scrubbed error).
   The server prints at start-up when email goes to the outbox or is off because of incomplete settings.
 - One-time links (`src/server/auth/email-links.ts`, table `EmailToken`, migration
   `20261218144949_phase2b_email_tokens`): 32-byte token in the URL fragment, only its SHA-256 stored, single use,
@@ -126,10 +127,9 @@ reload; an admin's temporary password cancels emailed reset links; `EMAIL_TRANSP
 production; `SMTP_SECURE` documented. The confirmation page now sends one request per link (module-level), after
 a ref-based "run once" guard failed to send in development.
 
-**Open (deferred):** emails are queued in memory (lost if the server stops mid-send; two quick re-sends can arrive
-out of order, and only the newer link works); outbox files hold working links and are never cleaned (development
-only); `pnpm audit` reports a high-severity ReDoS in `effect` ≤3.22.0, pulled in by Prisma's CLI config loader
-(dev tooling, not the app's request path), waiting for a Prisma release.
+**Open (deferred):** outbox files hold working links and are never cleaned (development only). Fixed on
+2026-12-20: emails are sent while the request waits (no loss on restart, no out-of-order links); the `effect`
+ReDoS (Prisma's config loader) is overridden to 3.22.6 in `pnpm-workspace.yaml` until Prisma ships a fix.
 
 **Verified:** typecheck, lint, format, 193 unit and 626 integration tests (new `email-links` suite, unit tests for
 settings and messages, isolation manifest entries for the four new routes; the squatting test fails when the
