@@ -48,7 +48,8 @@ Changed files in `deploy/aws-ec2/` must be copied to `/opt/vocabflow` first. Mig
 every container start; the database is SQLite on the `vocabflow-data` volume.
 
 **Admin setup code** (first admin only): printed in the app's log on every start until claimed. Read it with
-`aws ssm send-command` running `docker compose -f /opt/vocabflow/compose.yaml logs app | grep "setup code"`.
+`aws ssm send-command` running `docker compose -f /opt/vocabflow/compose.yaml logs app | grep "setup code"`. Enter it on
+`https://vocab.keocaulong.com/register?setup=1`: the field is only shown there (normal sign-up never shows it).
 
 **Email:** off until SMTP settings are in Parameter Store (`SMTP_HOST=email-smtp.ap-southeast-1.amazonaws.com`,
 `SMTP_PORT=587`, `SMTP_USER`, `SMTP_PASSWORD` as SecureString, `EMAIL_FROM=VocabFlow <no-reply@vocab.keocaulong.com>`)
@@ -122,7 +123,7 @@ hosted zone and the domain registration. Stop or delete them to stop the cost.
    DNS: alias `vocab.your-domain` → ALB.
 9. **First start** runs `prisma migrate deploy` and the idempotent seed (shared library) by itself.
 10. **Claim admin** while the service runs **one task** (every start prints a new code and only the latest
-    works): read the setup code from the CloudWatch log, open `/register` and sign up with `ADMIN_EMAIL` and
+    works): read the setup code from the CloudWatch log, open `/register?setup=1` and sign up with `ADMIN_EMAIL` and
     the code. If you copied your data, sign in with your existing account instead (it is already claimed). Then test: sign-up of a second account, confirmation email, password reset,
     Google sign-in (if configured), a review session.
 

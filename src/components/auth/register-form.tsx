@@ -41,10 +41,11 @@ function apiFieldErrors(e: unknown): { fields: FieldErrors; general: string | nu
 }
 
 /**
- * Open sign-up: name, email, password (twice) and Google. The setup code field appears only while
- * the first administrator account is unclaimed (`setupPending`).
+ * Open sign-up: name, email, password (twice) and Google. The setup code field (claiming the first
+ * administrator account) is shown only when `showSetupCode` is set: on `/register?setup=1` while
+ * that account is unclaimed. Normal sign-up never shows it.
  */
-export function RegisterForm({ googleEnabled, setupPending, next }: { googleEnabled: boolean; setupPending: boolean; next: string }) {
+export function RegisterForm({ googleEnabled, showSetupCode, next }: { googleEnabled: boolean; showSetupCode: boolean; next: string }) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -71,7 +72,7 @@ export function RegisterForm({ googleEnabled, setupPending, next }: { googleEnab
     if (Object.keys(local).length > 0) return;
     setBusy(true);
     try {
-      const code = setupPending ? setupCode.trim() : "";
+      const code = showSetupCode ? setupCode.trim() : "";
       await api("/api/auth/register", {
         method: "POST",
         body: { email, password, ...(name.trim() ? { name } : {}), ...(code ? { setupCode: code } : {}) },
@@ -103,7 +104,7 @@ export function RegisterForm({ googleEnabled, setupPending, next }: { googleEnab
       )}
       {googleEnabled && (
         <>
-          <GoogleButton next={next} setupCode={setupPending ? setupCode : undefined} onError={setGeneral} />
+          <GoogleButton next={next} setupCode={showSetupCode ? setupCode : undefined} onError={setGeneral} />
           <OrDivider />
         </>
       )}
@@ -163,7 +164,7 @@ export function RegisterForm({ googleEnabled, setupPending, next }: { googleEnab
           />
           <FieldError id="register-confirm-error" message={errors.confirm} />
         </div>
-        {setupPending && (
+        {showSetupCode && (
           <div className="space-y-1.5">
             <Label htmlFor="register-setupCode">Setup code (administrators only)</Label>
             <Input

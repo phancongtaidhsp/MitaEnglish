@@ -60,7 +60,7 @@ async function printSetupCode(ensureSetupCode: () => Promise<string | null>) {
       "",
       line,
       `  VocabFlow setup code (admin claim): ${code}`,
-      "  Enter it on /register to claim the existing data as admin.",
+      "  Enter it on /register?setup=1 to claim the existing data as admin.",
       "  It is single-use and changes on every server start.",
       line,
       "",

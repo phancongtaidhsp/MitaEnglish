@@ -4,6 +4,7 @@ import userEvent from "@testing-library/user-event";
 import { describe, expect, it } from "vitest";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { LoginForm } from "@/components/auth/login-form";
+import { RegisterForm } from "@/components/auth/register-form";
 import { CompletenessBar, ContentStatusBadge, ExampleLine, Highlighted } from "@/components/vocab/primitives";
 
 const wrap = (ui: React.ReactNode) => render(<TooltipProvider>{ui}</TooltipProvider>);
@@ -43,6 +44,17 @@ describe("vocabulary UI primitives", () => {
     );
     expect(screen.getByText("Incomplete")).toBeInTheDocument();
     expect(screen.getByLabelText("Content completeness 62%")).toBeInTheDocument();
+  });
+});
+
+describe("register form", () => {
+  it("hides the admin setup code field on normal sign-up and shows it only when asked to", () => {
+    const normal = within(render(<RegisterForm googleEnabled={false} showSetupCode={false} next="/" />).container);
+    expect(normal.queryByLabelText(/Setup code/)).toBeNull();
+    expect(normal.getByLabelText("Email")).toBeInTheDocument();
+    const setup = within(render(<RegisterForm googleEnabled={false} showSetupCode next="/" />).container);
+    expect(setup.getByLabelText(/Setup code/)).toBeInTheDocument();
+    cleanup();
   });
 });
 

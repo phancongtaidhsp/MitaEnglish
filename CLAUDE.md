@@ -15,7 +15,7 @@ Read `AGENTS.md` too: this is Next.js 16 — check `node_modules/next/dist/docs/
 1. Read `docs/PROGRESS.md` (current state, known issues, next actions) and `docs/DECISIONS.md`.
 2. `pnpm install && pnpm db:setup` (idempotent), then `pnpm verify` to confirm a green baseline.
 3. Manual QA uses a **separate database**: `pnpm db:setup:qa && pnpm dev:qa` (port 3001, mocked AI). Never test on `data/vocabflow.db`.
-   Every page needs a session: claim the QA admin on `/register` with the setup code that `pnpm dev:qa` prints,
+   Every page needs a session: claim the QA admin on `/register?setup=1` with the setup code that `pnpm dev:qa` prints,
    or register normal users to test isolation.
 4. Update `docs/PROGRESS.md` when you finish a chunk of work.
 

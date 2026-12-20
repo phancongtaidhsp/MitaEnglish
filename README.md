@@ -68,7 +68,7 @@ claimed:
    The code is single-use and changes on every server start; only its hash is stored. With Docker, read it
    with `docker compose logs vocabflow`.
 
-2. Open `/register`, enter your name, email and password, and the code in **Setup code (administrators only)**.
+2. Open `/register?setup=1` (the setup code field is only shown there), enter your name, email and password, and the code in **Setup code (administrators only)**.
    (With Google configured, you can instead enter the code and press "Continue with Google".)
 3. You are signed in as the administrator and own the existing data. The setup field disappears.
 
@@ -95,7 +95,7 @@ account, claim with another email, or make the existing account an administrator
    `data/backups/pre-migrate-<time>.db`, applies the migrations (all existing data goes to the legacy owner)
    and runs the idempotent seed.
 3. Start the server and note the setup code it prints.
-4. Claim the administrator on `/register` with that code, using the email you intend to keep (see above).
+4. Claim the administrator on `/register?setup=1` with that code, using the email you intend to keep (see above).
 5. Open **Admin → AI provider & budget** once and check the settings carried over from your old AI settings.
 
 ## Google sign-in (optional)

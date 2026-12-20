@@ -27,7 +27,7 @@ export function toPublicUser(user: AuthUser): PublicUser {
 export interface MeResponse {
   user: PublicUser | null;
   googleEnabled: boolean;
-  /** The legacy owner is still unclaimed: /register shows the setup code field. */
+  /** The legacy owner is still unclaimed: /register?setup=1 shows the setup code field. */
   setupPending: boolean;
   /** This server can send email (forgot password, confirmation links). */
   emailEnabled: boolean;
