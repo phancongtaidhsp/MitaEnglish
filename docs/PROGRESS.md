@@ -20,7 +20,8 @@ stays off on the real server until SMTP settings are added.
 on: SMTP through SES with a send-only IAM user (`vocabflow-ses-smtp`), credentials in Parameter Store as
 SecureString; a test message through SES's mailbox simulator was accepted (250). Local database upgraded with the same
 migration (backup `data/backups/pre-migrate-vocabflow-20261220-075146.db`). SES production access was granted on 2026-12-20 (out of the sandbox: any recipient, 50,000/day, 14/s).
-Still open: MFA on the `mita-english` IAM user, the privacy page's operator name and contact, Google sign-in (optional).
+Still open: the privacy page's operator name and contact, Google sign-in (optional). MFA on the `mita-english`
+IAM user (administrator rights): the owner chose not to enable it for now (2026-12-20).
 
 **2026-12-20: no more setup code** (decision #45): every sign-up is a learner; administrators are made on the
 server with `pnpm admin:promote <email>` (live site: through Systems Manager). The setup-code field, its
