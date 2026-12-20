@@ -1,0 +1,2333 @@
+[
+ {
+  "headword": "breaking change",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "API design",
+  "priority": 5
+ },
+ {
+  "headword": "idempotent",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "API design",
+  "priority": 5
+ },
+ {
+  "headword": "decouple",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Architecture",
+  "priority": 5
+ },
+ {
+  "headword": "dependency",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Architecture",
+  "priority": 5
+ },
+ {
+  "headword": "loosely coupled",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Architecture",
+  "priority": 5
+ },
+ {
+  "headword": "separation of concerns",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Architecture",
+  "priority": 5
+ },
+ {
+  "headword": "tightly coupled",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Architecture",
+  "priority": 5
+ },
+ {
+  "headword": "scalability",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Architecture",
+  "priority": 5
+ },
+ {
+  "headword": "push back",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Code review",
+  "priority": 5
+ },
+ {
+  "headword": "race condition",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Concurrency",
+  "priority": 5
+ },
+ {
+  "headword": "intermittent",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Debugging",
+  "priority": 5
+ },
+ {
+  "headword": "narrow down",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Debugging",
+  "priority": 5
+ },
+ {
+  "headword": "pinpoint",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Debugging",
+  "priority": 5
+ },
+ {
+  "headword": "reproduce a bug",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Debugging",
+  "priority": 5
+ },
+ {
+  "headword": "roll out",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Deployment",
+  "priority": 5
+ },
+ {
+  "headword": "constraint",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 5
+ },
+ {
+  "headword": "over-engineered",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 5
+ },
+ {
+  "headword": "rationale",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 5
+ },
+ {
+  "headword": "estimate",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Estimation",
+  "priority": 5
+ },
+ {
+  "headword": "downtime",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Incidents",
+  "priority": 5
+ },
+ {
+  "headword": "outage",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Incidents",
+  "priority": 5
+ },
+ {
+  "headword": "postmortem",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Incidents",
+  "priority": 5
+ },
+ {
+  "headword": "root cause",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Incidents",
+  "priority": 5
+ },
+ {
+  "headword": "migrate",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Migration",
+  "priority": 5
+ },
+ {
+  "headword": "premature optimization",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 5
+ },
+ {
+  "headword": "throughput",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 5
+ },
+ {
+  "headword": "blocker",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Planning",
+  "priority": 5
+ },
+ {
+  "headword": "out of scope",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "topic": "Planning",
+  "priority": 5
+ },
+ {
+  "headword": "scope creep",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Planning",
+  "priority": 5
+ },
+ {
+  "headword": "fault tolerance",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Reliability",
+  "priority": 5
+ },
+ {
+  "headword": "graceful degradation",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Reliability",
+  "priority": 5
+ },
+ {
+  "headword": "resilient",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Reliability",
+  "priority": 5
+ },
+ {
+  "headword": "single point of failure",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Reliability",
+  "priority": 5
+ },
+ {
+  "headword": "circuit breaker",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Reliability",
+  "priority": 5
+ },
+ {
+  "headword": "vulnerability",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Security",
+  "priority": 5
+ },
+ {
+  "headword": "technical debt",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Technical debt",
+  "priority": 5
+ },
+ {
+  "headword": "edge case",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Testing",
+  "priority": 5
+ },
+ {
+  "headword": "flaky",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Testing",
+  "priority": 5
+ },
+ {
+  "headword": "regression",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Testing",
+  "priority": 5
+ },
+ {
+  "headword": "contract",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "API design",
+  "priority": 4
+ },
+ {
+  "headword": "abstraction",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Architecture",
+  "priority": 4
+ },
+ {
+  "headword": "downstream",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Architecture",
+  "priority": 4
+ },
+ {
+  "headword": "modular",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Architecture",
+  "priority": 4
+ },
+ {
+  "headword": "under the hood",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "topic": "Architecture",
+  "priority": 4
+ },
+ {
+  "headword": "upstream",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Architecture",
+  "priority": 4
+ },
+ {
+  "headword": "granularity",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Architecture",
+  "priority": 4
+ },
+ {
+  "headword": "leaky abstraction",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Architecture",
+  "priority": 4
+ },
+ {
+  "headword": "address feedback",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Code review",
+  "priority": 4
+ },
+ {
+  "headword": "ambiguous",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Code review",
+  "priority": 4
+ },
+ {
+  "headword": "approve a pull request",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Code review",
+  "priority": 4
+ },
+ {
+  "headword": "readability",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Code review",
+  "priority": 4
+ },
+ {
+  "headword": "request changes",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Code review",
+  "priority": 4
+ },
+ {
+  "headword": "buy-in",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Collaboration",
+  "priority": 4
+ },
+ {
+  "headword": "flag",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Collaboration",
+  "priority": 4
+ },
+ {
+  "headword": "hand off",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Collaboration",
+  "priority": 4
+ },
+ {
+  "headword": "loop in",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Collaboration",
+  "priority": 4
+ },
+ {
+  "headword": "ownership",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Collaboration",
+  "priority": 4
+ },
+ {
+  "headword": "raise a concern",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Collaboration",
+  "priority": 4
+ },
+ {
+  "headword": "sign off",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "topic": "Collaboration",
+  "priority": 4
+ },
+ {
+  "headword": "take ownership of",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Collaboration",
+  "priority": 4
+ },
+ {
+  "headword": "asynchronous",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Concurrency",
+  "priority": 4
+ },
+ {
+  "headword": "concurrency",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Concurrency",
+  "priority": 4
+ },
+ {
+  "headword": "deadlock",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Concurrency",
+  "priority": 4
+ },
+ {
+  "headword": "resource contention",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Concurrency",
+  "priority": 4
+ },
+ {
+  "headword": "data integrity",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Data",
+  "priority": 4
+ },
+ {
+  "headword": "eventual consistency",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Data",
+  "priority": 4
+ },
+ {
+  "headword": "single source of truth",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Data",
+  "priority": 4
+ },
+ {
+  "headword": "stale",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Data",
+  "priority": 4
+ },
+ {
+  "headword": "data loss",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Data",
+  "priority": 4
+ },
+ {
+  "headword": "consistency guarantee",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Data",
+  "priority": 4
+ },
+ {
+  "headword": "at-least-once delivery",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Data",
+  "priority": 4
+ },
+ {
+  "headword": "diagnose",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Debugging",
+  "priority": 4
+ },
+ {
+  "headword": "dig into",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Debugging",
+  "priority": 4
+ },
+ {
+  "headword": "steps to reproduce",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "topic": "Debugging",
+  "priority": 4
+ },
+ {
+  "headword": "subtle bug",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Debugging",
+  "priority": 4
+ },
+ {
+  "headword": "track down",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Debugging",
+  "priority": 4
+ },
+ {
+  "headword": "go live",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Deployment",
+  "priority": 4
+ },
+ {
+  "headword": "hot fix",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Deployment",
+  "priority": 4
+ },
+ {
+  "headword": "revert",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Deployment",
+  "priority": 4
+ },
+ {
+  "headword": "rollout",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Deployment",
+  "priority": 4
+ },
+ {
+  "headword": "ship",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Deployment",
+  "priority": 4
+ },
+ {
+  "headword": "assumption",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 4
+ },
+ {
+  "headword": "design doc",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 4
+ },
+ {
+  "headword": "downside",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 4
+ },
+ {
+  "headword": "drawback",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 4
+ },
+ {
+  "headword": "leverage",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 4
+ },
+ {
+  "headword": "overengineering",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 4
+ },
+ {
+  "headword": "pragmatic",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 4
+ },
+ {
+  "headword": "reinvent the wheel",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 4
+ },
+ {
+  "headword": "rule of thumb",
+  "type": "IDIOM",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 4
+ },
+ {
+  "headword": "weigh up",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 4
+ },
+ {
+  "headword": "ballpark figure",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Estimation",
+  "priority": 4
+ },
+ {
+  "headword": "rough estimate",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Estimation",
+  "priority": 4
+ },
+ {
+  "headword": "underestimate",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Estimation",
+  "priority": 4
+ },
+ {
+  "headword": "order of magnitude",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Estimation",
+  "priority": 4
+ },
+ {
+  "headword": "blameless",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Incidents",
+  "priority": 4
+ },
+ {
+  "headword": "blast radius",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Incidents",
+  "priority": 4
+ },
+ {
+  "headword": "contributing factor",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Incidents",
+  "priority": 4
+ },
+ {
+  "headword": "on-call",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Incidents",
+  "priority": 4
+ },
+ {
+  "headword": "restore service",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Incidents",
+  "priority": 4
+ },
+ {
+  "headword": "severity",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Incidents",
+  "priority": 4
+ },
+ {
+  "headword": "triage",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Incidents",
+  "priority": 4
+ },
+ {
+  "headword": "migration",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Migration",
+  "priority": 4
+ },
+ {
+  "headword": "phase out",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "topic": "Migration",
+  "priority": 4
+ },
+ {
+  "headword": "observability",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Monitoring",
+  "priority": 4
+ },
+ {
+  "headword": "threshold",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Monitoring",
+  "priority": 4
+ },
+ {
+  "headword": "anomaly",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Monitoring",
+  "priority": 4
+ },
+ {
+  "headword": "at scale",
+  "type": "PHRASE",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 4
+ },
+ {
+  "headword": "baseline",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 4
+ },
+ {
+  "headword": "benchmark",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Performance",
+  "priority": 4
+ },
+ {
+  "headword": "degradation",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 4
+ },
+ {
+  "headword": "headroom",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 4
+ },
+ {
+  "headword": "memory leak",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Performance",
+  "priority": 4
+ },
+ {
+  "headword": "overhead",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Performance",
+  "priority": 4
+ },
+ {
+  "headword": "rate limit",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Performance",
+  "priority": 4
+ },
+ {
+  "headword": "scale up",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Performance",
+  "priority": 4
+ },
+ {
+  "headword": "spike",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Performance",
+  "priority": 4
+ },
+ {
+  "headword": "throttle",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 4
+ },
+ {
+  "headword": "thundering herd",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 4
+ },
+ {
+  "headword": "acceptance criteria",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Planning",
+  "priority": 4
+ },
+ {
+  "headword": "backlog",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Planning",
+  "priority": 4
+ },
+ {
+  "headword": "bandwidth",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Planning",
+  "priority": 4
+ },
+ {
+  "headword": "behind schedule",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "topic": "Planning",
+  "priority": 4
+ },
+ {
+  "headword": "contingency plan",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Planning",
+  "priority": 4
+ },
+ {
+  "headword": "low-hanging fruit",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "topic": "Planning",
+  "priority": 4
+ },
+ {
+  "headword": "on track",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "topic": "Planning",
+  "priority": 4
+ },
+ {
+  "headword": "proof of concept",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Planning",
+  "priority": 4
+ },
+ {
+  "headword": "unblock",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Planning",
+  "priority": 4
+ },
+ {
+  "headword": "cut scope",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Planning",
+  "priority": 4
+ },
+ {
+  "headword": "critical path",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Planning",
+  "priority": 4
+ },
+ {
+  "headword": "action item",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Process",
+  "priority": 4
+ },
+ {
+  "headword": "best practice",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Process",
+  "priority": 4
+ },
+ {
+  "headword": "guardrail",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Process",
+  "priority": 4
+ },
+ {
+  "headword": "cascading failure",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Reliability",
+  "priority": 4
+ },
+ {
+  "headword": "failover",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Reliability",
+  "priority": 4
+ },
+ {
+  "headword": "fall back",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Reliability",
+  "priority": 4
+ },
+ {
+  "headword": "fallback",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Reliability",
+  "priority": 4
+ },
+ {
+  "headword": "redundancy",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Reliability",
+  "priority": 4
+ },
+ {
+  "headword": "resilience",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Reliability",
+  "priority": 4
+ },
+ {
+  "headword": "exponential backoff",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Reliability",
+  "priority": 4
+ },
+ {
+  "headword": "fail fast",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "topic": "Reliability",
+  "priority": 4
+ },
+ {
+  "headword": "degrade gracefully",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Reliability",
+  "priority": 4
+ },
+ {
+  "headword": "breach",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Security",
+  "priority": 4
+ },
+ {
+  "headword": "compliance",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Security",
+  "priority": 4
+ },
+ {
+  "headword": "least privilege",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Security",
+  "priority": 4
+ },
+ {
+  "headword": "patch",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Security",
+  "priority": 4
+ },
+ {
+  "headword": "lock down",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "topic": "Security",
+  "priority": 4
+ },
+ {
+  "headword": "privilege escalation",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Security",
+  "priority": 4
+ },
+ {
+  "headword": "code smell",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Technical debt",
+  "priority": 4
+ },
+ {
+  "headword": "cut corners",
+  "type": "IDIOM",
+  "cefr": "B2",
+  "topic": "Technical debt",
+  "priority": 4
+ },
+ {
+  "headword": "legacy code",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Technical debt",
+  "priority": 4
+ },
+ {
+  "headword": "maintainability",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Technical debt",
+  "priority": 4
+ },
+ {
+  "headword": "pay down",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "topic": "Technical debt",
+  "priority": 4
+ },
+ {
+  "headword": "brittle",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Testing",
+  "priority": 4
+ },
+ {
+  "headword": "sanity check",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Testing",
+  "priority": 4
+ },
+ {
+  "headword": "test coverage",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Testing",
+  "priority": 4
+ },
+ {
+  "headword": "flaky test",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Testing",
+  "priority": 4
+ },
+ {
+  "headword": "deprecation notice",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "API design",
+  "priority": 3
+ },
+ {
+  "headword": "endpoint",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "API design",
+  "priority": 3
+ },
+ {
+  "headword": "pagination",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "API design",
+  "priority": 3
+ },
+ {
+  "headword": "payload",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "API design",
+  "priority": 3
+ },
+ {
+  "headword": "sunset",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "API design",
+  "priority": 3
+ },
+ {
+  "headword": "versioning",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "API design",
+  "priority": 3
+ },
+ {
+  "headword": "opt in",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "API design",
+  "priority": 3
+ },
+ {
+  "headword": "boundary",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Architecture",
+  "priority": 3
+ },
+ {
+  "headword": "cohesion",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Architecture",
+  "priority": 3
+ },
+ {
+  "headword": "encapsulate",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Architecture",
+  "priority": 3
+ },
+ {
+  "headword": "monolith",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Architecture",
+  "priority": 3
+ },
+ {
+  "headword": "boilerplate",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Code review",
+  "priority": 3
+ },
+ {
+  "headword": "dead code",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Code review",
+  "priority": 3
+ },
+ {
+  "headword": "duplicate code",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Code review",
+  "priority": 3
+ },
+ {
+  "headword": "merge conflict",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Code review",
+  "priority": 3
+ },
+ {
+  "headword": "naming convention",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Code review",
+  "priority": 3
+ },
+ {
+  "headword": "nit",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Code review",
+  "priority": 3
+ },
+ {
+  "headword": "nitpick",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Code review",
+  "priority": 3
+ },
+ {
+  "headword": "self-explanatory",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Code review",
+  "priority": 3
+ },
+ {
+  "headword": "simplify",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Code review",
+  "priority": 3
+ },
+ {
+  "headword": "hard-coded",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Code review",
+  "priority": 3
+ },
+ {
+  "headword": "rubber-stamp",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Code review",
+  "priority": 3
+ },
+ {
+  "headword": "alignment",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Collaboration",
+  "priority": 3
+ },
+ {
+  "headword": "bus factor",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Collaboration",
+  "priority": 3
+ },
+ {
+  "headword": "handover",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Collaboration",
+  "priority": 3
+ },
+ {
+  "headword": "knowledge sharing",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Collaboration",
+  "priority": 3
+ },
+ {
+  "headword": "onboard",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Collaboration",
+  "priority": 3
+ },
+ {
+  "headword": "pair programming",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Collaboration",
+  "priority": 3
+ },
+ {
+  "headword": "ramp up",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "topic": "Collaboration",
+  "priority": 3
+ },
+ {
+  "headword": "reach consensus",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Collaboration",
+  "priority": 3
+ },
+ {
+  "headword": "sync up",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Collaboration",
+  "priority": 3
+ },
+ {
+  "headword": "take a step back",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "topic": "Collaboration",
+  "priority": 3
+ },
+ {
+  "headword": "on the same page",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "topic": "Collaboration",
+  "priority": 3
+ },
+ {
+  "headword": "contention",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Concurrency",
+  "priority": 3
+ },
+ {
+  "headword": "in parallel",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "topic": "Concurrency",
+  "priority": 3
+ },
+ {
+  "headword": "non-blocking",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Concurrency",
+  "priority": 3
+ },
+ {
+  "headword": "synchronous",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Concurrency",
+  "priority": 3
+ },
+ {
+  "headword": "atomic",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Data",
+  "priority": 3
+ },
+ {
+  "headword": "backfill",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Data",
+  "priority": 3
+ },
+ {
+  "headword": "consistent",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Data",
+  "priority": 3
+ },
+ {
+  "headword": "schema evolution",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Data",
+  "priority": 3
+ },
+ {
+  "headword": "denormalize",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Data",
+  "priority": 3
+ },
+ {
+  "headword": "cryptic",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Debugging",
+  "priority": 3
+ },
+ {
+  "headword": "error handling",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Debugging",
+  "priority": 3
+ },
+ {
+  "headword": "non-deterministic",
+  "type": "WORD",
+  "cefr": "C2",
+  "topic": "Debugging",
+  "priority": 3
+ },
+ {
+  "headword": "rule out a cause",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Debugging",
+  "priority": 3
+ },
+ {
+  "headword": "silently fail",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Debugging",
+  "priority": 3
+ },
+ {
+  "headword": "sporadic",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Debugging",
+  "priority": 3
+ },
+ {
+  "headword": "stack trace",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Debugging",
+  "priority": 3
+ },
+ {
+  "headword": "swallow an error",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Debugging",
+  "priority": 3
+ },
+ {
+  "headword": "tricky",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Debugging",
+  "priority": 3
+ },
+ {
+  "headword": "correlate",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Debugging",
+  "priority": 3
+ },
+ {
+  "headword": "bisect",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Debugging",
+  "priority": 3
+ },
+ {
+  "headword": "red herring",
+  "type": "EXPRESSION",
+  "cefr": "C1",
+  "topic": "Debugging",
+  "priority": 3
+ },
+ {
+  "headword": "dig deeper",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Debugging",
+  "priority": 3
+ },
+ {
+  "headword": "canary release",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Deployment",
+  "priority": 3
+ },
+ {
+  "headword": "code freeze",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Deployment",
+  "priority": 3
+ },
+ {
+  "headword": "feature flag",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Deployment",
+  "priority": 3
+ },
+ {
+  "headword": "freeze",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Deployment",
+  "priority": 3
+ },
+ {
+  "headword": "gradual rollout",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Deployment",
+  "priority": 3
+ },
+ {
+  "headword": "production environment",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Deployment",
+  "priority": 3
+ },
+ {
+  "headword": "rollback plan",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Deployment",
+  "priority": 3
+ },
+ {
+  "headword": "staging environment",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Deployment",
+  "priority": 3
+ },
+ {
+  "headword": "spin up",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Deployment",
+  "priority": 3
+ },
+ {
+  "headword": "drift",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Deployment",
+  "priority": 3
+ },
+ {
+  "headword": "alternative",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "compromise",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "extensible",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "from scratch",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "in the long run",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "intuitive",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "justify",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "keep it simple",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "non-goal",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "nuance",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "off the shelf",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "open question",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "opinionated",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "proposal",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "pros and cons",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "requirement",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "silver bullet",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "specification",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "trade off",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "upside",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "elegant solution",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Design",
+  "priority": 3
+ },
+ {
+  "headword": "buffer",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Estimation",
+  "priority": 3
+ },
+ {
+  "headword": "slip",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Estimation",
+  "priority": 3
+ },
+ {
+  "headword": "hand-wavy",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Estimation",
+  "priority": 3
+ },
+ {
+  "headword": "lessons learned",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Incidents",
+  "priority": 3
+ },
+ {
+  "headword": "page someone",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Incidents",
+  "priority": 3
+ },
+ {
+  "headword": "playbook",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Incidents",
+  "priority": 3
+ },
+ {
+  "headword": "recover from",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Incidents",
+  "priority": 3
+ },
+ {
+  "headword": "runbook",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Incidents",
+  "priority": 3
+ },
+ {
+  "headword": "fix forward",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Incidents",
+  "priority": 3
+ },
+ {
+  "headword": "war room",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Incidents",
+  "priority": 3
+ },
+ {
+  "headword": "customer-facing",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Incidents",
+  "priority": 3
+ },
+ {
+  "headword": "cut over",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "topic": "Migration",
+  "priority": 3
+ },
+ {
+  "headword": "cutover",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Migration",
+  "priority": 3
+ },
+ {
+  "headword": "seamless",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Migration",
+  "priority": 3
+ },
+ {
+  "headword": "zero downtime",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Migration",
+  "priority": 3
+ },
+ {
+  "headword": "alert fatigue",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Monitoring",
+  "priority": 3
+ },
+ {
+  "headword": "alerting",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Monitoring",
+  "priority": 3
+ },
+ {
+  "headword": "monitoring",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Monitoring",
+  "priority": 3
+ },
+ {
+  "headword": "noisy",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Monitoring",
+  "priority": 3
+ },
+ {
+  "headword": "visibility",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Monitoring",
+  "priority": 3
+ },
+ {
+  "headword": "steady state",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Monitoring",
+  "priority": 3
+ },
+ {
+  "headword": "back pressure",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 3
+ },
+ {
+  "headword": "cache invalidation",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 3
+ },
+ {
+  "headword": "cold start",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 3
+ },
+ {
+  "headword": "horizontal scaling",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 3
+ },
+ {
+  "headword": "hot path",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 3
+ },
+ {
+  "headword": "load balancing",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Performance",
+  "priority": 3
+ },
+ {
+  "headword": "optimize",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Performance",
+  "priority": 3
+ },
+ {
+  "headword": "peak load",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Performance",
+  "priority": 3
+ },
+ {
+  "headword": "profile",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 3
+ },
+ {
+  "headword": "scale out",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 3
+ },
+ {
+  "headword": "tail latency",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 3
+ },
+ {
+  "headword": "traffic spike",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Performance",
+  "priority": 3
+ },
+ {
+  "headword": "long-running",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Performance",
+  "priority": 3
+ },
+ {
+  "headword": "saturate",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 3
+ },
+ {
+  "headword": "noisy neighbour",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Performance",
+  "priority": 3
+ },
+ {
+  "headword": "capacity",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Planning",
+  "priority": 3
+ },
+ {
+  "headword": "deprioritize",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Planning",
+  "priority": 3
+ },
+ {
+  "headword": "descope",
+  "type": "WORD",
+  "cefr": "C2",
+  "topic": "Planning",
+  "priority": 3
+ },
+ {
+  "headword": "in scope",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "topic": "Planning",
+  "priority": 3
+ },
+ {
+  "headword": "milestone",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Planning",
+  "priority": 3
+ },
+ {
+  "headword": "prototype",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Planning",
+  "priority": 3
+ },
+ {
+  "headword": "time-box",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Planning",
+  "priority": 3
+ },
+ {
+  "headword": "timeline",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Planning",
+  "priority": 3
+ },
+ {
+  "headword": "follow-up",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Process",
+  "priority": 3
+ },
+ {
+  "headword": "lightweight",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Process",
+  "priority": 3
+ },
+ {
+  "headword": "retrospective",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Process",
+  "priority": 3
+ },
+ {
+  "headword": "standardize",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Process",
+  "priority": 3
+ },
+ {
+  "headword": "streamline",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Process",
+  "priority": 3
+ },
+ {
+  "headword": "tribal knowledge",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Process",
+  "priority": 3
+ },
+ {
+  "headword": "availability",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Reliability",
+  "priority": 3
+ },
+ {
+  "headword": "degrade",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Reliability",
+  "priority": 3
+ },
+ {
+  "headword": "disaster recovery",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Reliability",
+  "priority": 3
+ },
+ {
+  "headword": "durable",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Reliability",
+  "priority": 3
+ },
+ {
+  "headword": "retry",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Reliability",
+  "priority": 3
+ },
+ {
+  "headword": "service level objective",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Reliability",
+  "priority": 3
+ },
+ {
+  "headword": "timeout",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Reliability",
+  "priority": 3
+ },
+ {
+  "headword": "fail open",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Reliability",
+  "priority": 3
+ },
+ {
+  "headword": "attack surface",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Security",
+  "priority": 3
+ },
+ {
+  "headword": "audit trail",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Security",
+  "priority": 3
+ },
+ {
+  "headword": "authenticate",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Security",
+  "priority": 3
+ },
+ {
+  "headword": "authorization",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Security",
+  "priority": 3
+ },
+ {
+  "headword": "data breach",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Security",
+  "priority": 3
+ },
+ {
+  "headword": "encrypt",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Security",
+  "priority": 3
+ },
+ {
+  "headword": "exploit",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Security",
+  "priority": 3
+ },
+ {
+  "headword": "expose",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Security",
+  "priority": 3
+ },
+ {
+  "headword": "harden",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Security",
+  "priority": 3
+ },
+ {
+  "headword": "leak",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Security",
+  "priority": 3
+ },
+ {
+  "headword": "revoke",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Security",
+  "priority": 3
+ },
+ {
+  "headword": "rotate credentials",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Security",
+  "priority": 3
+ },
+ {
+  "headword": "sanitize",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Security",
+  "priority": 3
+ },
+ {
+  "headword": "sensitive data",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Security",
+  "priority": 3
+ },
+ {
+  "headword": "tighten up",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "topic": "Security",
+  "priority": 3
+ },
+ {
+  "headword": "band-aid solution",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "topic": "Technical debt",
+  "priority": 3
+ },
+ {
+  "headword": "quick fix",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Technical debt",
+  "priority": 3
+ },
+ {
+  "headword": "corner case",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Testing",
+  "priority": 3
+ },
+ {
+  "headword": "deterministic",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Testing",
+  "priority": 3
+ },
+ {
+  "headword": "double-check",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Testing",
+  "priority": 3
+ },
+ {
+  "headword": "fragile",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Testing",
+  "priority": 3
+ },
+ {
+  "headword": "integration test",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Testing",
+  "priority": 3
+ },
+ {
+  "headword": "regression testing",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Testing",
+  "priority": 3
+ },
+ {
+  "headword": "reproducible",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Testing",
+  "priority": 3
+ },
+ {
+  "headword": "smoke test",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "topic": "Testing",
+  "priority": 3
+ },
+ {
+  "headword": "test suite",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Testing",
+  "priority": 3
+ },
+ {
+  "headword": "validate",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Testing",
+  "priority": 3
+ },
+ {
+  "headword": "verify",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Testing",
+  "priority": 3
+ },
+ {
+  "headword": "invariant",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Testing",
+  "priority": 3
+ },
+ {
+  "headword": "mock out",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "topic": "Testing",
+  "priority": 3
+ },
+ {
+  "headword": "bikeshedding",
+  "type": "WORD",
+  "cefr": "C1",
+  "topic": "Collaboration",
+  "priority": 2
+ },
+ {
+  "headword": "yak shaving",
+  "type": "EXPRESSION",
+  "cefr": "C1",
+  "topic": "Process",
+  "priority": 2
+ }
+]
