@@ -1,0 +1,374 @@
+{
+  "headword": "variable",
+  "lemma": "variable",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Describing trends",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈveə.ri.ə.bəl/",
+    "us": "/ˈver.i.ə.bəl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Danh từ đếm được: a variable, two variables. Trong khoa học, thống kê và lập trình, chỉ yếu tố có thể thay đổi giá trị."
+      },
+      "meaningVi": "Biến số; yếu tố có thể thay đổi và ảnh hưởng đến kết quả.",
+      "definitionEn": "A factor or amount that can change, especially one that affects the result of something.",
+      "senseNoteVi": "Dùng trong nghiên cứu, thống kê và lập trình. Trong nghiên cứu: independent variable (biến độc lập) và dependent variable (biến phụ thuộc). Trong lập trình, variable là biến lưu giá trị.",
+      "synonyms": [
+        {
+          "word": "factor",
+          "meaningVi": "yếu tố",
+          "partOfSpeech": "NOUN",
+          "note": "A more general word for something that influences a result; variable stresses it can change in value.",
+          "example": "Price is an important factor in most purchases."
+        },
+        {
+          "word": "element",
+          "meaningVi": "thành phần",
+          "partOfSpeech": "NOUN",
+          "note": "A part of something; it is not always a thing that changes.",
+          "example": "Trust is a key element of teamwork."
+        },
+        {
+          "word": "parameter",
+          "meaningVi": "tham số",
+          "partOfSpeech": "NOUN",
+          "note": "In technical contexts a value that sets how a system works; a variable can change during use.",
+          "example": "The test uses three parameters to set the speed."
+        },
+        {
+          "word": "determinant",
+          "meaningVi": "yếu tố quyết định",
+          "partOfSpeech": "NOUN",
+          "note": "Formal; a factor that decides the result.",
+          "example": "Income is a major determinant of health."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "key variable",
+          "meaningVi": "biến số quan trọng",
+          "example": "Temperature is a key variable in the experiment.",
+          "exampleVi": "Nhiệt độ là biến số quan trọng trong thí nghiệm.",
+          "highlights": [
+            "key variable"
+          ]
+        },
+        {
+          "phrase": "control a variable",
+          "meaningVi": "kiểm soát một biến số",
+          "example": "Scientists try to control every variable except one.",
+          "exampleVi": "Các nhà khoa học cố gắng kiểm soát mọi biến số trừ một biến.",
+          "highlights": [
+            "control every variable"
+          ]
+        },
+        {
+          "phrase": "dependent variable",
+          "meaningVi": "biến phụ thuộc",
+          "example": "Exam scores were the dependent variable in the study.",
+          "exampleVi": "Điểm thi là biến phụ thuộc trong nghiên cứu.",
+          "highlights": [
+            "dependent variable"
+          ]
+        },
+        {
+          "phrase": "independent variable",
+          "meaningVi": "biến độc lập",
+          "example": "The amount of sleep was the independent variable.",
+          "exampleVi": "Lượng thời gian ngủ là biến độc lập.",
+          "highlights": [
+            "independent variable"
+          ]
+        },
+        {
+          "phrase": "declare a variable",
+          "meaningVi": "khai báo biến",
+          "example": "You must declare a variable before you use it.",
+          "exampleVi": "Bạn phải khai báo biến trước khi sử dụng nó.",
+          "highlights": [
+            "declare a variable"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Please rename this variable to something clearer than x, so others can understand the code.",
+          "vi": "Hãy đổi tên biến này thành thứ rõ nghĩa hơn x để người khác hiểu code.",
+          "highlights": [
+            "variable"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Data analysis meeting",
+          "en": "Server location is a variable we have not tested yet, so the latency data may be incomplete.",
+          "vi": "Vị trí máy chủ là một biến chúng ta chưa kiểm thử, nên dữ liệu độ trễ có thể chưa đầy đủ.",
+          "highlights": [
+            "variable"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Education",
+          "en": "I think the teacher is the most important variable in whether a student enjoys a subject.",
+          "vi": "Tôi nghĩ giáo viên là yếu tố quan trọng nhất quyết định học sinh có thích một môn hay không.",
+          "highlights": [
+            "variable"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Research and society",
+          "en": "Researchers should isolate each variable in order to understand how income affects health outcomes.",
+          "vi": "Các nhà nghiên cứu nên tách riêng từng biến số để hiểu thu nhập ảnh hưởng thế nào đến kết quả sức khỏe.",
+          "highlights": [
+            "variable"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "constant",
+          "meaningVi": "hằng số",
+          "note": "A value that does not change."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": "more variable",
+        "superlative": "most variable",
+        "prepositions": [],
+        "notesVi": "Tính từ: variable + noun (variable weather, variable results) hoặc be variable. Có thể so sánh: more variable."
+      },
+      "meaningVi": "Hay thay đổi, không ổn định, khác nhau tùy trường hợp.",
+      "definitionEn": "Changing often or able to be different at different times.",
+      "senseNoteVi": "Dùng với thời tiết, chất lượng, kết quả, thu nhập. Mang nghĩa trung lập; \"variable\" gần với \"inconsistent\" nhưng ít tiêu cực hơn.",
+      "synonyms": [
+        {
+          "word": "changeable",
+          "meaningVi": "hay thay đổi",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Often used for weather and moods; it is slightly more informal.",
+          "example": "The weather in spring is very changeable."
+        },
+        {
+          "word": "inconsistent",
+          "meaningVi": "không nhất quán",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Suggests the changes are a problem or a weakness.",
+          "example": "Her performance has been inconsistent this season."
+        },
+        {
+          "word": "fluctuating",
+          "meaningVi": "dao động",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Shows regular up and down changes, as in prices or temperatures.",
+          "example": "Fluctuating prices make planning hard."
+        },
+        {
+          "word": "unstable",
+          "meaningVi": "không ổn định",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stronger; it suggests a risk that things may fail or become dangerous.",
+          "example": "The market is unstable at the moment."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "variable results",
+          "meaningVi": "kết quả không đồng đều",
+          "example": "Test results were highly variable between schools.",
+          "exampleVi": "Kết quả kiểm tra rất khác nhau giữa các trường.",
+          "highlights": [
+            "variable"
+          ]
+        },
+        {
+          "phrase": "variable quality",
+          "meaningVi": "chất lượng không đồng đều",
+          "example": "The quality of online courses is variable.",
+          "exampleVi": "Chất lượng các khóa học trực tuyến không đồng đều.",
+          "highlights": [
+            "variable"
+          ]
+        },
+        {
+          "phrase": "variable income",
+          "meaningVi": "thu nhập không ổn định",
+          "example": "Freelancers often have a variable income.",
+          "exampleVi": "Người làm tự do thường có thu nhập không ổn định.",
+          "highlights": [
+            "variable income"
+          ]
+        },
+        {
+          "phrase": "variable weather",
+          "meaningVi": "thời tiết thất thường",
+          "example": "Variable weather makes it difficult to plan outdoor events.",
+          "exampleVi": "Thời tiết thất thường khiến việc lên kế hoạch cho sự kiện ngoài trời khó khăn.",
+          "highlights": [
+            "Variable weather"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance testing",
+          "en": "The response times are variable, so we need to run the test several more times.",
+          "vi": "Thời gian phản hồi không ổn định, vì vậy chúng ta cần chạy thử nhiều lần nữa.",
+          "highlights": [
+            "variable"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Budget meeting",
+          "en": "Cloud costs are variable and depend on how many users are online each month.",
+          "vi": "Chi phí cloud thay đổi và phụ thuộc vào số người dùng trực tuyến mỗi tháng.",
+          "highlights": [
+            "variable"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Economy",
+          "en": "Because agricultural income is highly variable, many farmers find it difficult to save money.",
+          "vi": "Vì thu nhập nông nghiệp rất không ổn định nên nhiều nông dân khó tiết kiệm tiền.",
+          "highlights": [
+            "variable"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weather",
+          "en": "The wind on the badminton court was variable today, so it was hard to control the shuttle.",
+          "vi": "Gió trên sân cầu lông hôm nay thay đổi liên tục nên khó kiểm soát quả cầu.",
+          "highlights": [
+            "variable"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "constant",
+          "meaningVi": "không đổi",
+          "note": "Staying the same."
+        },
+        {
+          "word": "consistent",
+          "meaningVi": "nhất quán",
+          "note": "Not changing in quality or behaviour."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "vary",
+      "partOfSpeech": "VERB",
+      "meaningVi": "thay đổi, khác nhau"
+    },
+    {
+      "word": "variable",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "biến số"
+    },
+    {
+      "word": "variable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "hay thay đổi"
+    },
+    {
+      "word": "variation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự biến đổi"
+    },
+    {
+      "word": "variability",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính biến thiên"
+    },
+    {
+      "word": "variably",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách thay đổi"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a key/important variable",
+      "example": "Cost is a key variable in the decision.",
+      "exampleVi": "Chi phí là một biến số quan trọng trong quyết định."
+    },
+    {
+      "pattern": "be highly variable",
+      "example": "Rainfall is highly variable.",
+      "exampleVi": "Lượng mưa rất thay đổi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The weather is variety today.",
+      "correct": "The weather is variable today.",
+      "explanationVi": "Variety là danh từ (sự đa dạng). Tính từ là variable."
+    },
+    {
+      "incorrect": "There are many variables of results.",
+      "correct": "The results are variable. / There are many variables affecting the results.",
+      "explanationVi": "Variable (adj) = hay thay đổi; variable (n) = biến số, không dùng lẫn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "variable vs various",
+      "explanationVi": "Various = nhiều loại khác nhau. Variable = hay thay đổi hoặc là biến số.",
+      "example": "Various factors affect a variable."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Neutral to formal; very common in research, statistics, science and programming.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Vary + able: có thể thay đổi (able to vary).",
+  "usageNotes": [
+    "Nghĩa danh từ phổ biến trong học thuật và lập trình; nghĩa tính từ dùng để mô tả sự không ổn định.",
+    "Trong IELTS Writing, variable dùng được để nói \"thay đổi nhiều\" thay cho \"changing\"."
+  ],
+  "relatedWords": [
+    "vary",
+    "variation",
+    "factor",
+    "fluctuate"
+  ],
+  "tags": [
+    "research",
+    "statistics",
+    "trends"
+  ]
+}

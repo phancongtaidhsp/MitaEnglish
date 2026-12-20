@@ -1,0 +1,255 @@
+{
+  "headword": "negligible",
+  "lemma": "negligible",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Describing trends",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈneɡ.lɪ.dʒə.bl̩/",
+    "us": "/ˈnɛɡ.lɪ.dʒə.bl̩/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in",
+          "to"
+        ],
+        "notesVi": "Tính từ không gradable thông thường: không nói \"very negligible\"; có thể dùng \"almost/virtually negligible\". Đứng trước danh từ (a negligible amount) hoặc sau to be (the effect is negligible)."
+      },
+      "meaningVi": "Không đáng kể, quá nhỏ hoặc không quan trọng nên có thể bỏ qua.",
+      "definitionEn": "So small or unimportant that it is not worth considering.",
+      "senseNoteVi": "Dùng cho lượng, tỉ lệ, tác động, chi phí. Trong IELTS Task 1 dùng khi một con số rất nhỏ so với phần còn lại; trong công việc dùng để nói một rủi ro hoặc chi phí không ảnh hưởng đến quyết định.",
+      "synonyms": [
+        {
+          "word": "insignificant",
+          "meaningVi": "không đáng kể, vô nghĩa",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stresses lack of importance or meaning; negligible stresses small size.",
+          "example": "The difference between the two results is statistically insignificant."
+        },
+        {
+          "word": "minimal",
+          "meaningVi": "tối thiểu",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Means as small as possible, often by design or effort; negligible just means too small to matter.",
+          "example": "We aim to keep downtime minimal during the upgrade."
+        },
+        {
+          "word": "trivial",
+          "meaningVi": "tầm thường, vụn vặt",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Suggests something is unimportant or silly, sometimes with a mildly negative tone.",
+          "example": "Do not waste time on trivial details."
+        },
+        {
+          "word": "marginal",
+          "meaningVi": "nhỏ, không đáng kể",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Refers to a very small change or effect that is only just noticeable.",
+          "example": "There was only a marginal improvement in test scores."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a negligible amount",
+          "meaningVi": "một lượng không đáng kể",
+          "example": "The factory releases a negligible amount of waste into the river.",
+          "exampleVi": "Nhà máy thải một lượng không đáng kể chất thải ra sông.",
+          "highlights": [
+            "a negligible amount"
+          ]
+        },
+        {
+          "phrase": "negligible impact",
+          "meaningVi": "tác động không đáng kể",
+          "example": "The extra tax had a negligible impact on household spending.",
+          "exampleVi": "Khoản thuế bổ sung có tác động không đáng kể đến chi tiêu hộ gia đình.",
+          "highlights": [
+            "negligible impact"
+          ]
+        },
+        {
+          "phrase": "virtually negligible",
+          "meaningVi": "gần như không đáng kể",
+          "example": "The risk of data loss is virtually negligible.",
+          "exampleVi": "Rủi ro mất dữ liệu gần như không đáng kể.",
+          "highlights": [
+            "virtually negligible"
+          ]
+        },
+        {
+          "phrase": "negligible difference",
+          "meaningVi": "sự khác biệt không đáng kể",
+          "example": "The difference in price between the two models is negligible.",
+          "exampleVi": "Sự chênh lệch giá giữa hai mẫu là không đáng kể.",
+          "highlights": [
+            "negligible"
+          ]
+        },
+        {
+          "phrase": "negligible effect",
+          "meaningVi": "ảnh hưởng không đáng kể",
+          "example": "Small changes in diet had a negligible effect on the results.",
+          "exampleVi": "Những thay đổi nhỏ trong chế độ ăn có ảnh hưởng không đáng kể đến kết quả.",
+          "highlights": [
+            "negligible effect"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "The extra logging has a negligible effect on latency, so we can keep it enabled in production.",
+          "vi": "Việc ghi log thêm có ảnh hưởng không đáng kể đến độ trễ, nên chúng ta có thể giữ nó bật trên production.",
+          "highlights": [
+            "negligible"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Cost discussion",
+          "en": "The licence fee is negligible compared with the cost of hiring another engineer.",
+          "vi": "Phí bản quyền không đáng kể so với chi phí thuê thêm một kỹ sư.",
+          "highlights": [
+            "negligible"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Risk assessment",
+          "en": "We consider the chance of a security breach through this route to be negligible.",
+          "vi": "Chúng tôi cho rằng khả năng bị xâm nhập bảo mật qua đường này là không đáng kể.",
+          "highlights": [
+            "negligible"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Environment",
+          "en": "I think the effect of one person using a plastic bag is negligible, but millions of people together cause real damage.",
+          "vi": "Tôi nghĩ ảnh hưởng của một người dùng một túi nhựa là không đáng kể, nhưng hàng triệu người cộng lại gây ra thiệt hại thật sự.",
+          "highlights": [
+            "negligible"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Task 1 – Pie chart on energy sources",
+          "en": "Solar power accounted for a negligible proportion of total energy production, at under 1%.",
+          "vi": "Điện mặt trời chiếm tỉ lệ không đáng kể trong tổng sản lượng năng lượng, dưới 1%.",
+          "highlights": [
+            "negligible"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shopping",
+          "en": "The price difference between the two brands is negligible, so I just chose the closer shop.",
+          "vi": "Chênh lệch giá giữa hai thương hiệu là không đáng kể nên tôi chỉ chọn cửa hàng gần hơn.",
+          "highlights": [
+            "negligible"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "significant",
+          "meaningVi": "đáng kể",
+          "note": "Large or important enough to notice."
+        },
+        {
+          "word": "substantial",
+          "meaningVi": "đáng kể, lớn",
+          "note": "Large in size, amount or value."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "neglect",
+      "partOfSpeech": "VERB",
+      "meaningVi": "bỏ bê, lơ là"
+    },
+    {
+      "word": "negligible",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không đáng kể"
+    },
+    {
+      "word": "negligibly",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách không đáng kể"
+    },
+    {
+      "word": "negligence",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự cẩu thả"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be + negligible (compared with/to + noun)",
+      "example": "The cost is negligible compared with the benefit.",
+      "exampleVi": "Chi phí là không đáng kể so với lợi ích."
+    },
+    {
+      "pattern": "a/the + negligible + noun",
+      "example": "a negligible increase",
+      "exampleVi": "một mức tăng không đáng kể"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The effect is very negligible.",
+      "correct": "The effect is negligible. / The effect is almost negligible.",
+      "explanationVi": "Negligible đã mang nghĩa rất nhỏ nên không đi với \"very\"; dùng \"almost\" hoặc \"virtually\"."
+    },
+    {
+      "incorrect": "He is a negligible person.",
+      "correct": "He is a careless person. / He is negligent.",
+      "explanationVi": "Negligible chỉ dùng cho vật, lượng hoặc tác động, không dùng cho người. Với người, dùng negligent (cẩu thả)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "negligent",
+      "explanationVi": "Negligent nghĩa là cẩu thả, thiếu cẩn thận (nói về người). Negligible nghĩa là rất nhỏ, không đáng kể.",
+      "example": "The company was negligent in checking safety."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Phù hợp với văn viết học thuật, báo cáo kỹ thuật và IELTS Writing. Trong hội thoại thường nói \"tiny\" hoặc \"not a big deal\".",
+  "ukUsNote": "Giống nhau giữa tiếng Anh Anh và Mỹ.",
+  "mnemonic": "Từ \"neglect\" (bỏ qua) → \"negligible\" là thứ nhỏ đến mức có thể bỏ qua mà không sao.",
+  "usageNotes": [
+    "Hay đi với từ như amount, effect, impact, risk, difference, proportion, cost.",
+    "Không dùng cho người; với người dùng negligent."
+  ],
+  "relatedWords": [
+    "insignificant",
+    "minimal",
+    "trivial",
+    "marginal",
+    "slight"
+  ],
+  "tags": [
+    "amount",
+    "impact",
+    "task1"
+  ]
+}

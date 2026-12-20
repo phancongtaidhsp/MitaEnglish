@@ -1,0 +1,252 @@
+{
+  "headword": "ecosystem",
+  "lemma": "ecosystem",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Environment",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈiː.kəʊˌsɪs.təm/",
+    "us": "/ˈiː.koʊˌsɪs.t̬əm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "ecosystems",
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "in"
+        ],
+        "notesVi": "Danh từ đếm được: an ecosystem, many ecosystems. Thường gặp: marine/forest/fragile ecosystem."
+      },
+      "meaningVi": "Hệ sinh thái, cộng đồng gồm các sinh vật sống và môi trường xung quanh chúng, tác động qua lại với nhau.",
+      "definitionEn": "All the living things in a particular area, together with their surroundings, and the way they depend on each other.",
+      "senseNoteVi": "Dùng trong sinh học và môi trường (coral reef ecosystem). Nghĩa mở rộng: mạng lưới các bên liên quan trong kinh doanh hay công nghệ (startup ecosystem).",
+      "synonyms": [
+        {
+          "word": "habitat",
+          "meaningVi": "môi trường sống",
+          "partOfSpeech": "NOUN",
+          "note": "The natural home of one animal or plant; an ecosystem includes all living things and their interactions.",
+          "example": "The wetland is a perfect habitat for many kinds of birds."
+        },
+        {
+          "word": "biosphere",
+          "meaningVi": "sinh quyển",
+          "partOfSpeech": "NOUN",
+          "note": "Refers to the whole part of the Earth where life exists; much larger than an ecosystem.",
+          "example": "Pollution of the oceans damages the biosphere as a whole."
+        },
+        {
+          "word": "environment",
+          "meaningVi": "môi trường",
+          "partOfSpeech": "NOUN",
+          "note": "A general word for natural surroundings; less scientific and less specific than ecosystem.",
+          "example": "Plastic waste is harmful to the marine environment."
+        },
+        {
+          "word": "biome",
+          "meaningVi": "quần xã sinh vật lớn",
+          "partOfSpeech": "NOUN",
+          "note": "A large natural area such as tundra or rainforest defined by climate; larger and more technical than ecosystem.",
+          "example": "The desert biome receives very little rain each year."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "fragile ecosystem",
+          "meaningVi": "hệ sinh thái mong manh",
+          "example": "Tourism can easily damage a fragile ecosystem such as a coral reef.",
+          "exampleVi": "Du lịch có thể dễ dàng gây hại cho một hệ sinh thái mong manh như rạn san hô.",
+          "highlights": [
+            "fragile ecosystem"
+          ]
+        },
+        {
+          "phrase": "marine ecosystem",
+          "meaningVi": "hệ sinh thái biển",
+          "example": "Warmer water is changing the marine ecosystem along the coast.",
+          "exampleVi": "Nước ấm lên đang làm thay đổi hệ sinh thái biển dọc bờ biển.",
+          "highlights": [
+            "marine ecosystem"
+          ]
+        },
+        {
+          "phrase": "disrupt the ecosystem",
+          "meaningVi": "làm xáo trộn hệ sinh thái",
+          "example": "Introducing foreign fish can disrupt the ecosystem of a lake.",
+          "exampleVi": "Du nhập các loài cá ngoại lai có thể làm xáo trộn hệ sinh thái của một hồ nước.",
+          "highlights": [
+            "disrupt the ecosystem"
+          ]
+        },
+        {
+          "phrase": "balance of the ecosystem",
+          "meaningVi": "sự cân bằng của hệ sinh thái",
+          "example": "Predators play an important role in the balance of the ecosystem.",
+          "exampleVi": "Động vật săn mồi đóng vai trò quan trọng trong sự cân bằng của hệ sinh thái.",
+          "highlights": [
+            "balance of the ecosystem"
+          ]
+        },
+        {
+          "phrase": "protect ecosystems",
+          "meaningVi": "bảo vệ các hệ sinh thái",
+          "example": "Wetlands protect ecosystems by filtering water and reducing floods.",
+          "exampleVi": "Các vùng đất ngập nước bảo vệ hệ sinh thái bằng cách lọc nước và giảm lũ.",
+          "highlights": [
+            "protect ecosystems"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Technology strategy",
+          "en": "Our platform is part of a wider ecosystem of partners, plugins and third-party tools.",
+          "vi": "Nền tảng của chúng tôi là một phần của hệ sinh thái rộng hơn gồm đối tác, plugin và công cụ bên thứ ba.",
+          "highlights": [
+            "ecosystem"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Hiring discussion",
+          "en": "The city's startup ecosystem has grown quickly, so competition for engineers is strong.",
+          "vi": "Hệ sinh thái khởi nghiệp của thành phố phát triển nhanh nên sự cạnh tranh để tuyển kỹ sư rất gay gắt.",
+          "highlights": [
+            "startup ecosystem"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Vendor evaluation",
+          "en": "Before choosing a cloud provider, we compared how rich each ecosystem of supported services was.",
+          "vi": "Trước khi chọn nhà cung cấp đám mây, chúng tôi so sánh độ phong phú của hệ sinh thái dịch vụ mà mỗi bên hỗ trợ.",
+          "highlights": [
+            "ecosystem"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a natural place you have visited",
+          "en": "The coral reef I saw on holiday looked like a whole ecosystem, with fish, shells and plants living together.",
+          "vi": "Rạn san hô tôi thấy trong kỳ nghỉ trông như cả một hệ sinh thái, với cá, vỏ sò và thực vật sống cùng nhau.",
+          "highlights": [
+            "ecosystem"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment",
+          "en": "The loss of a single species can disturb the whole ecosystem in unexpected ways.",
+          "vi": "Việc mất đi một loài duy nhất có thể làm xáo trộn cả hệ sinh thái theo những cách không ngờ tới.",
+          "highlights": [
+            "ecosystem"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment",
+          "en": "Governments must act to protect fragile ecosystems from the effects of industrial pollution.",
+          "vi": "Chính phủ phải hành động để bảo vệ các hệ sinh thái mong manh khỏi tác động của ô nhiễm công nghiệp.",
+          "highlights": [
+            "ecosystems"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Garden",
+          "en": "Our small pond has become a mini ecosystem with frogs, snails and water plants.",
+          "vi": "Cái ao nhỏ của chúng tôi đã trở thành một hệ sinh thái thu nhỏ với ếch, ốc và cây thủy sinh.",
+          "highlights": [
+            "ecosystem"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "ecosystem",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "hệ sinh thái"
+    },
+    {
+      "word": "ecology",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sinh thái học"
+    },
+    {
+      "word": "ecological",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thuộc sinh thái"
+    },
+    {
+      "word": "ecologist",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "nhà sinh thái học"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the ecosystem of + place",
+      "example": "The ecosystem of the Mekong Delta depends on seasonal floods.",
+      "exampleVi": "Hệ sinh thái của đồng bằng sông Cửu Long phụ thuộc vào lũ theo mùa."
+    },
+    {
+      "pattern": "ecosystem + services/health/collapse",
+      "example": "Scientists warn that ecosystem collapse could happen if the forest keeps shrinking.",
+      "exampleVi": "Các nhà khoa học cảnh báo hệ sinh thái có thể sụp đổ nếu rừng tiếp tục bị thu hẹp."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Pollution destroys the ecosystems of the environment.",
+      "correct": "Pollution destroys ecosystems.",
+      "explanationVi": "Ecosystem đã bao gồm môi trường sống; thêm \"of the environment\" làm câu dư và lặp nghĩa."
+    },
+    {
+      "incorrect": "An ecosystem system is very complex.",
+      "correct": "An ecosystem is very complex.",
+      "explanationVi": "Từ ecosystem đã chứa \"system\" nên không thêm \"system\" lần nữa."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "ecology",
+      "explanationVi": "Ecology là ngành khoa học nghiên cứu về sinh vật và môi trường; ecosystem là chính hệ thống ấy trong thực tế.",
+      "example": "She studies marine ecology at university."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ khoa học nhưng đã rất phổ biến trong báo chí, bài luận và cả văn nói; còn dùng ẩn dụ trong kinh doanh và công nghệ.",
+  "ukUsNote": "Cách viết giống nhau; phát âm US thường có t̬ (flap) ở âm tiết cuối.",
+  "mnemonic": "Eco (nhà, môi trường) + system (hệ thống) = hệ thống của các sinh vật và môi trường sống.",
+  "usageNotes": [
+    "Nghĩa ẩn dụ trong công nghệ: Apple ecosystem, developer ecosystem.",
+    "Hay đi cùng tính từ: fragile, delicate, marine, forest, terrestrial, aquatic."
+  ],
+  "relatedWords": [
+    "habitat",
+    "biodiversity",
+    "food chain",
+    "environment"
+  ],
+  "tags": [
+    "environment",
+    "biology",
+    "technology"
+  ]
+}

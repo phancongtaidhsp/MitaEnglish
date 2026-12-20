@@ -1,0 +1,238 @@
+{
+  "headword": "underlie",
+  "lemma": "underlie",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Academic verbs and nouns",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌʌn.dəˈlaɪ/",
+    "us": "/ˌʌn.dɚˈlaɪ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "underlies",
+          "pastSimple": "underlay",
+          "pastParticiple": "underlain",
+          "presentParticiple": "underlying",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Ngoại động từ bất quy tắc: underlie + tân ngữ (the causes that underlie the problem). Thường dùng ở thì hiện tại; dạng V-ing \"underlying\" rất hay dùng làm tính từ (underlying cause)."
+      },
+      "meaningVi": "Là nền tảng, là nguyên nhân sâu xa nằm dưới một sự việc.",
+      "definitionEn": "To be the hidden basis or cause of something.",
+      "senseNoteVi": "Dùng trong văn học thuật để nói về lý do, nguyên tắc hay giả định ẩn phía sau một hiện tượng. Chủ ngữ là cái nền tảng, tân ngữ là cái được hình thành từ nó.",
+      "synonyms": [
+        {
+          "word": "form the basis of",
+          "meaningVi": "là cơ sở của",
+          "partOfSpeech": "PHRASE",
+          "note": "Plainer and more flexible; it can take many different subjects.",
+          "example": "Trust forms the basis of any team."
+        },
+        {
+          "word": "lie behind",
+          "meaningVi": "nằm sau, là nguyên nhân của",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Less formal; it points to a hidden reason that we want to find.",
+          "example": "What lies behind the sudden drop in sales?"
+        },
+        {
+          "word": "support",
+          "meaningVi": "hỗ trợ, làm nền tảng",
+          "partOfSpeech": "VERB",
+          "note": "Can be physical or abstract; underlie does not mean giving help.",
+          "example": "Strong evidence supports this theory."
+        },
+        {
+          "word": "drive",
+          "meaningVi": "thúc đẩy",
+          "partOfSpeech": "VERB",
+          "note": "Stresses a force that makes something happen; underlie is more about the basic reason.",
+          "example": "Fear of failure drives many students to study late."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "underlie the problem",
+          "meaningVi": "là nguyên nhân sâu xa của vấn đề",
+          "example": "Poor communication may underlie the problem of missed deadlines.",
+          "exampleVi": "Giao tiếp kém có thể là nguyên nhân sâu xa của vấn đề trễ hạn.",
+          "highlights": [
+            "underlie the problem"
+          ]
+        },
+        {
+          "phrase": "principles that underlie",
+          "meaningVi": "các nguyên tắc nền tảng",
+          "example": "The principles that underlie good design are simple.",
+          "exampleVi": "Các nguyên tắc nền tảng của thiết kế tốt rất đơn giản.",
+          "highlights": [
+            "principles that underlie"
+          ]
+        },
+        {
+          "phrase": "assumptions underlie",
+          "meaningVi": "các giả định làm nền",
+          "example": "Several assumptions underlie this forecast.",
+          "exampleVi": "Một vài giả định làm nền tảng cho dự báo này.",
+          "highlights": [
+            "underlie"
+          ]
+        },
+        {
+          "phrase": "underlying cause",
+          "meaningVi": "nguyên nhân gốc rễ",
+          "example": "Doctors tried to find the underlying cause of his headaches.",
+          "exampleVi": "Các bác sĩ cố tìm nguyên nhân gốc rễ gây đau đầu cho anh ấy.",
+          "highlights": [
+            "underlying cause"
+          ]
+        },
+        {
+          "phrase": "underlie the success",
+          "meaningVi": "là nền tảng của thành công",
+          "example": "Hard work and good habits underlie the success of many athletes.",
+          "exampleVi": "Chăm chỉ và thói quen tốt là nền tảng thành công của nhiều vận động viên.",
+          "highlights": [
+            "underlie the success"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem",
+          "en": "The same lack of monitoring seems to underlie all three outages this month.",
+          "vi": "Cùng một sự thiếu giám sát dường như là gốc rễ của cả ba sự cố trong tháng này.",
+          "highlights": [
+            "underlie"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "We should write down the assumptions that underlie our capacity estimates.",
+          "vi": "Chúng ta nên ghi lại những giả định làm nền cho các ước tính dung lượng.",
+          "highlights": [
+            "underlie"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Education",
+          "en": "I think the desire to get a good job underlies most students' choice of university.",
+          "vi": "Tôi nghĩ mong muốn có một công việc tốt là nền tảng cho phần lớn lựa chọn đại học của sinh viên.",
+          "highlights": [
+            "underlies"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Social issues",
+          "en": "Economic inequality is one of the factors that underlie rising crime rates in large cities.",
+          "vi": "Bất bình đẳng kinh tế là một trong những yếu tố nằm sau tỉ lệ tội phạm gia tăng ở các thành phố lớn.",
+          "highlights": [
+            "underlie"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family",
+          "en": "I think love and respect underlie every good friendship.",
+          "vi": "Tôi nghĩ tình thương và sự tôn trọng là nền tảng của mọi tình bạn tốt đẹp.",
+          "highlights": [
+            "underlie"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "result from",
+          "meaningVi": "là kết quả của",
+          "note": "Shows the cause is behind the effect, from the effect's view."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "underlie",
+      "partOfSpeech": "VERB",
+      "meaningVi": "là nền tảng"
+    },
+    {
+      "word": "underlying",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nền tảng, ẩn bên dưới"
+    },
+    {
+      "word": "underlay",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lớp lót"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X underlie(s) Y",
+      "example": "Fear underlies many bad decisions.",
+      "exampleVi": "Nỗi sợ là nguyên nhân sâu xa của nhiều quyết định tồi."
+    },
+    {
+      "pattern": "the underlying + noun",
+      "example": "The underlying problem is trust.",
+      "exampleVi": "Vấn đề gốc rễ là sự tin tưởng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Poverty is underlied by crime.",
+      "correct": "Poverty underlies crime. / Crime is rooted in poverty.",
+      "explanationVi": "Underlie hiếm khi dùng ở bị động. Chủ ngữ phải là yếu tố nền tảng."
+    },
+    {
+      "incorrect": "The reason underlie the issue.",
+      "correct": "The reason underlies the issue.",
+      "explanationVi": "Ngôi thứ ba số ít ở hiện tại cần -s: underlies."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "underlie vs underline",
+      "explanationVi": "Underline = gạch chân hoặc nhấn mạnh. Underlie = là nền tảng, hai từ khác nghĩa và khác phát âm.",
+      "example": "The report underlines the problem."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Formal academic verb; common in essays, research and analysis.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Under + lie: nằm (lie) ở bên dưới. Cái nằm dưới chính là nền tảng.",
+  "usageNotes": [
+    "Dạng quá khứ \"underlay\" hiếm gặp; thường chỉ cần dùng hiện tại.",
+    "Tính từ underlying gặp nhiều hơn động từ."
+  ],
+  "relatedWords": [
+    "underlying",
+    "root cause",
+    "basis",
+    "foundation"
+  ],
+  "tags": [
+    "academic",
+    "cause",
+    "verb"
+  ]
+}

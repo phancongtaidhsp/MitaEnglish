@@ -1,0 +1,281 @@
+{
+  "headword": "induce",
+  "lemma": "induce",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Cause and effect",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ɪnˈdjuːs/",
+    "us": "/ɪnˈduːs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "induces",
+          "pastSimple": "induced",
+          "pastParticiple": "induced",
+          "presentParticiple": "inducing",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to"
+        ],
+        "notesVi": "Hai cấu trúc: induce + danh từ (induce sleep, induce stress) và induce + someone + to-V (thuyết phục/khiến ai làm gì). Ngoại động từ."
+      },
+      "meaningVi": "Gây ra, làm phát sinh (một trạng thái hoặc phản ứng); thuyết phục, khiến ai làm gì.",
+      "definitionEn": "To cause a particular state or reaction to happen, or to persuade someone to do something.",
+      "senseNoteVi": "Trang trọng, hay gặp trong y học, khoa học và kinh tế. Với danh từ chỉ trạng thái cơ thể/cảm xúc (sleep, stress, panic) nó có nghĩa là gây ra; với người thì có nghĩa là thuyết phục.",
+      "synonyms": [
+        {
+          "word": "cause",
+          "meaningVi": "gây ra",
+          "partOfSpeech": "VERB",
+          "note": "Plain and general; it works in every register and with any result.",
+          "example": "The new schedule caused a lot of confusion."
+        },
+        {
+          "word": "provoke",
+          "meaningVi": "khơi dậy, kích động",
+          "partOfSpeech": "VERB",
+          "note": "Suggests a strong or angry reaction, often unwanted.",
+          "example": "His comments provoked an angry response from the audience."
+        },
+        {
+          "word": "trigger",
+          "meaningVi": "kích hoạt",
+          "partOfSpeech": "VERB",
+          "note": "Suggests something that starts a reaction or process suddenly.",
+          "example": "Strong coffee can trigger headaches in some people."
+        },
+        {
+          "word": "prompt",
+          "meaningVi": "thúc đẩy, khiến",
+          "partOfSpeech": "VERB",
+          "note": "Shows a quick reaction or decision after a cause, often with a to-infinitive.",
+          "example": "The complaints prompted the company to change its policy."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "induce sleep",
+          "meaningVi": "gây buồn ngủ",
+          "example": "Some medicines induce sleep within thirty minutes.",
+          "exampleVi": "Một số loại thuốc gây buồn ngủ trong vòng ba mươi phút.",
+          "highlights": [
+            "induce sleep"
+          ]
+        },
+        {
+          "phrase": "induce stress",
+          "meaningVi": "gây căng thẳng",
+          "example": "Long commutes can induce stress and reduce productivity.",
+          "exampleVi": "Việc đi làm xa có thể gây căng thẳng và làm giảm năng suất.",
+          "highlights": [
+            "induce stress"
+          ]
+        },
+        {
+          "phrase": "induce someone to",
+          "meaningVi": "khiến ai làm gì",
+          "example": "Generous discounts induced customers to buy more than they needed.",
+          "exampleVi": "Giảm giá hào phóng khiến khách hàng mua nhiều hơn mức họ cần.",
+          "highlights": [
+            "induced customers to"
+          ]
+        },
+        {
+          "phrase": "induce labour",
+          "meaningVi": "kích thích chuyển dạ",
+          "example": "Doctors sometimes induce labour if a baby is overdue.",
+          "exampleVi": "Bác sĩ đôi khi kích thích chuyển dạ nếu em bé quá ngày dự sinh.",
+          "highlights": [
+            "induce labour"
+          ]
+        },
+        {
+          "phrase": "induce a reaction",
+          "meaningVi": "gây ra phản ứng",
+          "example": "The substance can induce an allergic reaction in sensitive people.",
+          "exampleVi": "Chất này có thể gây ra phản ứng dị ứng ở những người nhạy cảm.",
+          "highlights": [
+            "induce an allergic reaction"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team wellbeing talk",
+          "en": "Constant on-call alerts at night can induce chronic fatigue in the whole team.",
+          "vi": "Các cảnh báo trực đêm liên tục có thể gây mệt mỏi kinh niên cho cả nhóm.",
+          "highlights": [
+            "induce"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance testing",
+          "en": "We ran a load test that induced a memory leak in the worker process.",
+          "vi": "Chúng tôi chạy một bài load test làm phát sinh rò rỉ bộ nhớ trong process worker.",
+          "highlights": [
+            "induced"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Product discussion",
+          "en": "A free trial may induce more users to upgrade to the paid plan.",
+          "vi": "Một bản dùng thử miễn phí có thể khiến nhiều người dùng nâng cấp lên gói trả phí.",
+          "highlights": [
+            "induce",
+            "to"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Sleep and health",
+          "en": "I believe too much screen time before bed can induce poor sleep and bad moods the next day.",
+          "vi": "Tôi tin rằng xem màn hình quá nhiều trước khi ngủ có thể gây ngủ kém và tâm trạng xấu vào hôm sau.",
+          "highlights": [
+            "induce"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Advertising and consumers",
+          "en": "Persuasive advertising can induce consumers to purchase products that they do not really need.",
+          "vi": "Quảng cáo thuyết phục có thể khiến người tiêu dùng mua những sản phẩm họ không thực sự cần.",
+          "highlights": [
+            "induce",
+            "to"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health",
+          "en": "Excessive workloads are known to induce anxiety and depression among employees.",
+          "vi": "Khối lượng công việc quá tải được biết là gây ra lo âu và trầm cảm ở nhân viên.",
+          "highlights": [
+            "induce"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Hobbies",
+          "en": "A long evening walk usually induces a calm mood in me.",
+          "vi": "Một buổi đi bộ dài vào buổi tối thường làm tôi thấy bình tĩnh.",
+          "highlights": [
+            "induces"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "prevent",
+          "meaningVi": "ngăn chặn",
+          "note": "To stop something from happening."
+        },
+        {
+          "word": "suppress",
+          "meaningVi": "kìm nén",
+          "note": "To stop a reaction or feeling from appearing."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "induce",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gây ra, thuyết phục"
+    },
+    {
+      "word": "induction",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự gây ra, sự giới thiệu, quy nạp"
+    },
+    {
+      "word": "inducement",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự khích lệ, thứ để thuyết phục"
+    },
+    {
+      "word": "-induced",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "do … gây ra (stress-induced)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "induce + noun",
+      "example": "Fear can induce panic.",
+      "exampleVi": "Nỗi sợ có thể gây hoảng loạn."
+    },
+    {
+      "pattern": "induce + someone + to-V",
+      "example": "Low prices induce people to spend more.",
+      "exampleVi": "Giá thấp khiến mọi người chi tiêu nhiều hơn."
+    },
+    {
+      "pattern": "noun-induced + noun",
+      "example": "stress-induced illness",
+      "exampleVi": "bệnh do căng thẳng gây ra"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The drug induced me to sleepy.",
+      "correct": "The drug made me sleepy. / The drug induced sleep.",
+      "explanationVi": "Induce đi với danh từ (induce sleep) hoặc induce + người + to-V; không đi trực tiếp với tính từ."
+    },
+    {
+      "incorrect": "They induced him for signing.",
+      "correct": "They induced him to sign.",
+      "explanationVi": "Sau induce someone dùng to-V, không dùng giới từ + V-ing."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "deduce",
+      "explanationVi": "Deduce = suy ra từ chứng cứ; induce = gây ra hoặc thuyết phục.",
+      "example": "From the data, we deduced the cause; the data induced no panic."
+    },
+    {
+      "word": "introduce",
+      "explanationVi": "Introduce = giới thiệu; không phải gây ra.",
+      "example": "She introduced me to her team."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Formal, technical; common in medicine, psychology and academic writing. In speech people say \"cause\" or \"make\".",
+  "ukUsNote": "Phát âm khác nhau ở nguyên âm đầu của âm tiết thứ hai: Anh /djuːs/, Mỹ /duːs/. Anh viết labour, Mỹ viết labor.",
+  "mnemonic": "\"In-\" = vào, \"duce\" = dẫn: dẫn một phản ứng hoặc trạng thái vào ai đó — tức là gây ra hay thuyết phục họ.",
+  "usageNotes": [
+    "Dạng tính từ ghép -induced rất phổ biến: stress-induced, drug-induced.",
+    "Khi nghĩa là thuyết phục, thường có yếu tố động cơ (tiền thưởng, giảm giá, áp lực)."
+  ],
+  "relatedWords": [
+    "cause",
+    "provoke",
+    "trigger",
+    "persuade",
+    "prompt"
+  ],
+  "tags": [
+    "cause-effect",
+    "verbs",
+    "academic"
+  ]
+}

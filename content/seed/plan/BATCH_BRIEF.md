@@ -34,6 +34,8 @@ commands report no blocking problems for them. Fix warnings when it makes lingui
 
 ## Rules
 
+- Helper scripts, if you need any: put them in a new folder of your own (e.g. `mktemp -d`), never in a
+  shared scratch folder, where other writers' files live.
 - Only create or edit your own files. Do not touch any other file, do not run git, do not run the app,
   migrations or tests.
 - Never fabricate linguistic facts (IPA, verb forms, collocations, usage). If unsure, choose a safer,

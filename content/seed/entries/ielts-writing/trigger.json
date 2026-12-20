@@ -1,0 +1,264 @@
+{
+  "headword": "trigger",
+  "lemma": "trigger",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Cause and effect",
+  "subtopic": "Causing events",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈtrɪɡ.ə/",
+    "us": "/ˈtrɪɡ.ɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "triggers",
+          "pastSimple": "triggered",
+          "pastParticiple": "triggered",
+          "presentParticiple": "triggering",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Ngoại động từ: trigger + tân ngữ (a reaction, an alert). Thường dùng bị động: The fire was triggered by a short circuit. Khi nói về người, 'be triggered' là cách nói thân mật chỉ bị gợi lại cảm xúc mạnh."
+      },
+      "meaningVi": "Gây ra, kích hoạt, làm phát sinh (một sự kiện hoặc phản ứng)",
+      "definitionEn": "To cause something to start suddenly, especially something unwanted or serious.",
+      "senseNoteVi": "Thường dùng cho phản ứng, sự kiện hoặc khủng hoảng bắt đầu đột ngột: trigger a reaction/crisis/debate/alert. Chủ ngữ là yếu tố 'châm ngòi'. Trong lập trình còn có nghĩa kích hoạt một job, một event hay alert.",
+      "synonyms": [
+        {
+          "word": "spark",
+          "meaningVi": "châm ngòi, gây ra",
+          "partOfSpeech": "VERB",
+          "note": "Often for protests, debates or arguments that start suddenly; slightly more vivid.",
+          "example": "The new tax sparked protests across the country."
+        },
+        {
+          "word": "set off",
+          "meaningVi": "làm khởi phát",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Common phrasal verb; separable (set an alarm off); often used for alarms and chain reactions.",
+          "example": "The smoke set off the fire alarm."
+        },
+        {
+          "word": "provoke",
+          "meaningVi": "gây ra, khiêu khích",
+          "partOfSpeech": "VERB",
+          "note": "Suggests a strong emotional or angry reaction, often deliberately.",
+          "example": "His comment provoked an angry response from the audience."
+        },
+        {
+          "word": "prompt",
+          "meaningVi": "thúc đẩy, khiến",
+          "partOfSpeech": "VERB",
+          "note": "Weaker than trigger; often means to make someone do something or lead to a decision.",
+          "example": "The complaints prompted the firm to review its policy."
+        },
+        {
+          "word": "cause",
+          "meaningVi": "gây ra",
+          "partOfSpeech": "VERB",
+          "note": "General word; does not suggest the sudden start that trigger does.",
+          "example": "The delay caused several cancellations."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "trigger a reaction",
+          "meaningVi": "gây ra phản ứng",
+          "example": "Certain foods can trigger an allergic reaction in some people.",
+          "exampleVi": "Một số loại thực phẩm có thể gây ra phản ứng dị ứng ở một số người.",
+          "highlights": [
+            "trigger an allergic reaction"
+          ]
+        },
+        {
+          "phrase": "trigger an alert",
+          "meaningVi": "kích hoạt cảnh báo",
+          "example": "A sudden spike in errors will trigger an alert for the on-call engineer.",
+          "exampleVi": "Một đợt tăng đột biến lỗi sẽ kích hoạt cảnh báo cho kỹ sư trực.",
+          "highlights": [
+            "trigger an alert"
+          ]
+        },
+        {
+          "phrase": "trigger a crisis",
+          "meaningVi": "châm ngòi cho khủng hoảng",
+          "example": "The bank's collapse triggered a financial crisis.",
+          "exampleVi": "Sự sụp đổ của ngân hàng đã châm ngòi cho một cuộc khủng hoảng tài chính.",
+          "highlights": [
+            "triggered a financial crisis"
+          ]
+        },
+        {
+          "phrase": "trigger a debate",
+          "meaningVi": "gây ra cuộc tranh luận",
+          "example": "The proposal has triggered a heated debate among parents.",
+          "exampleVi": "Đề xuất này đã gây ra cuộc tranh luận sôi nổi giữa các bậc phụ huynh.",
+          "highlights": [
+            "triggered a heated debate"
+          ]
+        },
+        {
+          "phrase": "trigger memories",
+          "meaningVi": "gợi lại ký ức",
+          "example": "The smell of the sea triggers memories of my childhood holidays.",
+          "exampleVi": "Mùi biển gợi lại ký ức về những kỳ nghỉ thời thơ ấu của tôi.",
+          "highlights": [
+            "triggers memories"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "On-call handover",
+          "en": "The deployment triggered a spike in error rates, so we paused the rollout.",
+          "vi": "Đợt deploy đã gây ra một đợt tăng đột biến tỷ lệ lỗi, nên chúng tôi tạm dừng việc triển khai.",
+          "highlights": [
+            "triggered"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Technical design",
+          "en": "Every new order will trigger a notification to the warehouse team.",
+          "vi": "Mỗi đơn hàng mới sẽ kích hoạt một thông báo gửi đến đội kho.",
+          "highlights": [
+            "trigger"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team meeting",
+          "en": "I'm not sure what triggered the argument between the two departments last week.",
+          "vi": "Tôi không chắc điều gì đã châm ngòi cho cuộc tranh cãi giữa hai phòng ban tuần trước.",
+          "highlights": [
+            "triggered"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a memorable trip",
+          "en": "The smell of street food in Hoi An triggered a lot of happy memories from my first visit.",
+          "vi": "Mùi đồ ăn đường phố ở Hội An gợi lại rất nhiều kỷ niệm vui từ chuyến thăm đầu tiên của tôi.",
+          "highlights": [
+            "triggered"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health",
+          "en": "Stress and lack of sleep can trigger a range of health problems, from headaches to heart disease.",
+          "vi": "Căng thẳng và thiếu ngủ có thể gây ra hàng loạt vấn đề sức khỏe, từ đau đầu đến bệnh tim.",
+          "highlights": [
+            "trigger"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Global economy",
+          "en": "A sudden rise in oil prices can trigger inflation and slow down economic growth worldwide.",
+          "vi": "Giá dầu tăng đột ngột có thể châm ngòi lạm phát và làm chậm tăng trưởng kinh tế toàn cầu.",
+          "highlights": [
+            "trigger"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home",
+          "en": "Burnt toast triggered the smoke alarm again this morning.",
+          "vi": "Bánh mì nướng cháy lại làm chuông báo khói kêu sáng nay.",
+          "highlights": [
+            "triggered"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "trigger",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gây ra, kích hoạt"
+    },
+    {
+      "word": "trigger",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tác nhân gây ra; cò súng"
+    },
+    {
+      "word": "triggered",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị kích hoạt"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "A + trigger(s) + B",
+      "example": "The news triggered a wave of selling.",
+      "exampleVi": "Tin tức đó đã gây ra một làn sóng bán tháo."
+    },
+    {
+      "pattern": "B + be triggered by + A",
+      "example": "The reaction was triggered by dust.",
+      "exampleVi": "Phản ứng đó là do bụi gây ra."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The accident was triggered to happen.",
+      "correct": "The accident was triggered by icy roads.",
+      "explanationVi": "Trigger không đi với 'to + V'; dùng 'trigger + danh từ' hoặc 'be triggered by'."
+    },
+    {
+      "incorrect": "trigger about a crisis",
+      "correct": "trigger a crisis",
+      "explanationVi": "Là ngoại động từ, không cần giới từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "cause",
+      "explanationVi": "'Cause' là từ chung nhất; 'trigger' nhấn mạnh sự khởi phát đột ngột, thường là phản ứng dây chuyền.",
+      "example": "The storm caused delays."
+    },
+    {
+      "word": "trigger vs. trigger (noun)",
+      "explanationVi": "Trigger (danh từ) là yếu tố khởi phát; nghĩa này khác sense động từ này.",
+      "example": "Stress is a common trigger for migraines."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng trong cả văn nói và viết; trang trọng vừa phải. Trong công nghệ, 'trigger' còn là thuật ngữ kỹ thuật thông dụng.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; US phát âm /ɚ/ ở cuối.",
+  "mnemonic": "Trigger = cò súng: bóp cò nhẹ là cả chuỗi phản ứng bắt đầu.",
+  "usageNotes": [
+    "Thường dùng bị động với 'by'.",
+    "Có thể dùng với người hoặc sự kiện làm chủ ngữ, nhưng trong IELTS Writing nên dùng với yếu tố (factor, event) hơn là người."
+  ],
+  "relatedWords": [
+    "spark",
+    "set off",
+    "provoke",
+    "prompt",
+    "catalyst"
+  ],
+  "tags": [
+    "cause-effect",
+    "technical",
+    "academic"
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "headword": "granted",
+  "lemma": "granted",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Contrast and concession",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈɡrɑːntɪd/",
+    "us": "/ˈɡræntɪd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADVERB",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Dùng như trạng ngữ đứng đầu câu: Granted, + mệnh đề. Cũng có dạng Granted that + mệnh đề. Câu tiếp theo thường mở đầu bằng but, however hoặc yet."
+      },
+      "meaningVi": "Cứ cho là, thừa nhận là (nhượng bộ một điểm trước khi đưa ra ý đối lập).",
+      "definitionEn": "Used to admit that something is true before you say something that seems to go against it.",
+      "senseNoteVi": "Dùng để thừa nhận lập luận của đối phương hoặc một mặt trái, sau đó phản biện. Rất hữu ích trong đoạn thân bài của IELTS Writing Task 2.",
+      "synonyms": [
+        {
+          "word": "admittedly",
+          "meaningVi": "phải thừa nhận",
+          "partOfSpeech": "ADVERB",
+          "note": "Often appears in the middle or at the end as well; granted nearly always starts the sentence and prepares a reply.",
+          "example": "The software is admittedly slow, but it is very reliable."
+        },
+        {
+          "word": "of course",
+          "meaningVi": "tất nhiên",
+          "partOfSpeech": "PHRASE",
+          "note": "Suggests that the point is obvious to everyone; granted suggests that you are accepting a point.",
+          "example": "Of course there are risks, but they are manageable."
+        },
+        {
+          "word": "it is true that",
+          "meaningVi": "đúng là",
+          "partOfSpeech": "PHRASE",
+          "note": "A longer, more formal frame for the same concession move.",
+          "example": "It is true that the course is expensive, but it is worth the money."
+        },
+        {
+          "word": "to be fair",
+          "meaningVi": "công bằng mà nói",
+          "partOfSpeech": "PHRASE",
+          "note": "More conversational; it often gives credit to the other side or a person.",
+          "example": "To be fair, he had only been in the team for a week."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "granted, however",
+          "meaningVi": "đành thừa nhận, nhưng",
+          "example": "Granted, however, the plan is not without risk.",
+          "exampleVi": "Cứ cho là vậy, nhưng kế hoạch không phải không có rủi ro.",
+          "highlights": [
+            "Granted"
+          ]
+        },
+        {
+          "phrase": "granted that",
+          "meaningVi": "cứ cho rằng",
+          "example": "Granted that cars are convenient, they remain a major source of pollution.",
+          "exampleVi": "Cứ cho rằng xe hơi tiện lợi, chúng vẫn là nguồn ô nhiễm lớn.",
+          "highlights": [
+            "Granted that"
+          ]
+        },
+        {
+          "phrase": "granted, but",
+          "meaningVi": "cứ cho là vậy, nhưng",
+          "example": "Granted, but it does not explain why the cost doubled.",
+          "exampleVi": "Cứ cho là vậy, nhưng điều đó không giải thích vì sao chi phí tăng gấp đôi.",
+          "highlights": [
+            "Granted"
+          ]
+        },
+        {
+          "phrase": "granted, it is",
+          "meaningVi": "đúng là",
+          "example": "Granted, it is a small sample, but the trend is clear.",
+          "exampleVi": "Đúng là mẫu nhỏ, nhưng xu hướng thì rõ ràng.",
+          "highlights": [
+            "Granted"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "Granted, microservices add operational overhead, but they let each team deploy independently.",
+          "vi": "Cứ cho là microservice làm tăng chi phí vận hành, nhưng chúng cho phép mỗi nhóm triển khai độc lập.",
+          "highlights": [
+            "Granted"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Meeting with a manager",
+          "en": "Granted that the deadline is tight, I would still prefer to add basic monitoring before launch.",
+          "vi": "Cứ cho rằng hạn chót gấp, tôi vẫn muốn thêm monitoring cơ bản trước khi ra mắt.",
+          "highlights": [
+            "Granted that"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Granted, the old approach was simpler. However, it does not scale to ten times the traffic.",
+          "vi": "Đúng là cách cũ đơn giản hơn. Tuy nhiên, nó không mở rộng được khi lưu lượng tăng gấp mười lần.",
+          "highlights": [
+            "Granted"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Cities and transport",
+          "en": "Granted, motorbikes are cheap and flexible, but I believe the city needs better public transport in the long run.",
+          "vi": "Cứ cho là xe máy rẻ và linh hoạt, nhưng tôi tin thành phố cần giao thông công cộng tốt hơn về lâu dài.",
+          "highlights": [
+            "Granted"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology",
+          "en": "Granted that artificial intelligence can automate routine tasks, it cannot yet replace human judgement in complex decisions.",
+          "vi": "Cứ cho rằng trí tuệ nhân tạo có thể tự động hoá các công việc thường lệ, nó vẫn chưa thể thay thế phán đoán của con người trong các quyết định phức tạp.",
+          "highlights": [
+            "Granted that"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "Granted, the hostel was basic, but the location made it a great base for exploring the old town.",
+          "vi": "Đúng là nhà trọ khá sơ sài, nhưng vị trí khiến nó thành điểm xuất phát rất tốt để khám phá khu phố cổ.",
+          "highlights": [
+            "Granted"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "grant",
+      "partOfSpeech": "VERB",
+      "meaningVi": "cho phép, thừa nhận"
+    },
+    {
+      "word": "grant",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khoản tài trợ"
+    },
+    {
+      "word": "granted",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được cấp, được thừa nhận"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "Granted, + clause, but/yet/however + clause",
+      "example": "Granted, the course is demanding, but it is also rewarding.",
+      "exampleVi": "Cứ cho là khoá học khó, nhưng nó cũng đáng giá."
+    },
+    {
+      "pattern": "Granted that + clause, + main clause",
+      "example": "Granted that exams are stressful, they still motivate students to work.",
+      "exampleVi": "Cứ cho rằng kỳ thi gây căng thẳng, chúng vẫn thúc đẩy học sinh cố gắng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Granted, the cost is high. And it is worth it.",
+      "correct": "Granted, the cost is high, but it is worth it.",
+      "explanationVi": "Granted chuẩn bị cho một sự đối lập, nên cần but/yet/however; dùng and sẽ làm câu mất logic."
+    },
+    {
+      "incorrect": "I take it granted that you agree.",
+      "correct": "I take it for granted that you agree.",
+      "explanationVi": "Cụm cố định là take (something) for granted; thiếu for thì sai."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "take for granted",
+      "explanationVi": "Take something for granted = coi là hiển nhiên, không biết trân trọng; nghĩa khác hẳn với granted dùng để nhượng bộ.",
+      "example": "We often take clean water for granted."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Formal to neutral. Typical in essays, debates and presentations to show that you have considered the opposing view.",
+  "ukUsNote": "No difference between British and American English apart from the vowel in the first syllable.",
+  "mnemonic": "\"Grant\" = cho phép: granted = tôi cho phép điểm này đúng, nhưng...",
+  "usageNotes": [
+    "Đứng đầu câu và luôn cần vế đối lập phía sau.",
+    "Đừng nhầm với \"take for granted\" hay danh từ grant (khoản tài trợ)."
+  ],
+  "relatedWords": [
+    "admittedly",
+    "it is true that",
+    "to be fair",
+    "while",
+    "however"
+  ],
+  "tags": [
+    "concession",
+    "contrast",
+    "argument"
+  ]
+}

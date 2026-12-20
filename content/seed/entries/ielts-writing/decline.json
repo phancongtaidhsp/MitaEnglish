@@ -1,0 +1,429 @@
+{
+  "headword": "decline",
+  "lemma": "decline",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Describing trends",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/dɪˈklaɪn/",
+    "us": "/dɪˈklaɪn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "declines",
+          "pastSimple": "declined",
+          "pastParticiple": "declined",
+          "presentParticiple": "declining",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "by",
+          "from",
+          "to",
+          "in"
+        ],
+        "notesVi": "Nội động từ khi nói về giảm: sales declined by 10% / from 50 to 40. Ngoài ra \"decline\" còn là ngoại động từ nghĩa \"từ chối lịch sự\" (decline an offer)."
+      },
+      "meaningVi": "Giảm xuống, suy giảm (về số lượng, giá trị, chất lượng).",
+      "definitionEn": "To become smaller in number, amount or value over time.",
+      "senseNoteVi": "Dùng rất nhiều trong IELTS Writing Task 1 để mô tả xu hướng đi xuống. \"Decline\" nghe trang trọng và hơi chậm rãi hơn \"fall\" hay \"drop\", và thường chỉ sự giảm kéo dài chứ không phải một lần rơi đột ngột.",
+      "synonyms": [
+        {
+          "word": "fall",
+          "meaningVi": "giảm",
+          "partOfSpeech": "VERB",
+          "note": "The most common and neutral word; it works for sudden and gradual changes.",
+          "example": "Unemployment fell to 4% in March."
+        },
+        {
+          "word": "drop",
+          "meaningVi": "giảm, tụt",
+          "partOfSpeech": "VERB",
+          "note": "Suggests a quicker or sharper fall; slightly more informal.",
+          "example": "Sales dropped sharply after the price rise."
+        },
+        {
+          "word": "decrease",
+          "meaningVi": "giảm bớt",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and technical; it is often used with measurable quantities.",
+          "example": "The number of students decreased by a third."
+        },
+        {
+          "word": "dwindle",
+          "meaningVi": "giảm dần, cạn dần",
+          "partOfSpeech": "VERB",
+          "note": "Suggests a slow shrinking until very little is left; not used with precise percentages.",
+          "example": "Our savings dwindled during the long winter."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "decline sharply",
+          "meaningVi": "giảm mạnh",
+          "example": "Newspaper sales declined sharply after the arrival of online news.",
+          "exampleVi": "Doanh số báo in giảm mạnh sau khi tin tức trực tuyến xuất hiện.",
+          "highlights": [
+            "declined sharply"
+          ]
+        },
+        {
+          "phrase": "decline steadily",
+          "meaningVi": "giảm đều",
+          "example": "The birth rate has declined steadily since the 1990s.",
+          "exampleVi": "Tỉ lệ sinh đã giảm đều kể từ thập niên 1990.",
+          "highlights": [
+            "declined steadily"
+          ]
+        },
+        {
+          "phrase": "decline by 20%",
+          "meaningVi": "giảm 20%",
+          "example": "Visitor numbers declined by 20% during the rainy season.",
+          "exampleVi": "Lượng khách giảm 20% trong mùa mưa.",
+          "highlights": [
+            "declined by 20%"
+          ]
+        },
+        {
+          "phrase": "decline from ... to ...",
+          "meaningVi": "giảm từ ... xuống ...",
+          "example": "Rice production declined from 6 million to 4 million tonnes.",
+          "exampleVi": "Sản lượng gạo giảm từ 6 triệu xuống 4 triệu tấn.",
+          "highlights": [
+            "declined from"
+          ]
+        },
+        {
+          "phrase": "be declining",
+          "meaningVi": "đang suy giảm",
+          "example": "The popularity of landline phones is declining.",
+          "exampleVi": "Mức độ phổ biến của điện thoại bàn đang suy giảm.",
+          "highlights": [
+            "is declining"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Metrics review",
+          "en": "Response times declined by 30% after we moved the service to a closer region.",
+          "vi": "Thời gian phản hồi giảm 30% sau khi chúng tôi chuyển dịch vụ sang khu vực gần hơn.",
+          "highlights": [
+            "declined"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Product meeting",
+          "en": "Daily active users have been declining since the redesign, and we need to find out why.",
+          "vi": "Số người dùng hoạt động hằng ngày đã giảm kể từ khi thiết kế lại, và chúng ta cần tìm hiểu lý do.",
+          "highlights": [
+            "declining"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Quality update",
+          "en": "The number of critical bugs has declined steadily over the past four sprints.",
+          "vi": "Số lỗi nghiêm trọng đã giảm đều trong bốn sprint vừa qua.",
+          "highlights": [
+            "declined"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Traditional culture",
+          "en": "I think interest in traditional music has declined because young people prefer streaming pop songs.",
+          "vi": "Tôi nghĩ mối quan tâm đến nhạc truyền thống đã giảm vì giới trẻ thích nghe nhạc pop trực tuyến.",
+          "highlights": [
+            "declined"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Task 1 – Line graph on fish stocks",
+          "en": "The graph shows that cod stocks declined dramatically between 1980 and 2000, falling from 300,000 to 80,000 tonnes.",
+          "vi": "Biểu đồ cho thấy trữ lượng cá tuyết suy giảm mạnh từ 1980 đến 2000, từ 300.000 xuống 80.000 tấn.",
+          "highlights": [
+            "declined"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Health",
+          "en": "My energy declines in the afternoon if I skip lunch, so I always bring a snack.",
+          "vi": "Năng lượng của tôi giảm vào buổi chiều nếu bỏ bữa trưa, nên tôi luôn mang theo đồ ăn nhẹ.",
+          "highlights": [
+            "declines"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "rise",
+          "meaningVi": "tăng",
+          "note": "The most common opposite for numbers and prices."
+        },
+        {
+          "word": "grow",
+          "meaningVi": "tăng trưởng",
+          "note": "Used for something that becomes larger over time."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "declines",
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in",
+          "of"
+        ],
+        "notesVi": "Danh từ đếm được ở dạng \"a decline in + danh từ\" hoặc \"a decline of + con số\". Hay dùng sau show, see, experience, lead to."
+      },
+      "meaningVi": "Sự suy giảm, sự giảm sút.",
+      "definitionEn": "A gradual reduction in the amount, quality or importance of something.",
+      "senseNoteVi": "Mô tả xu hướng giảm trong cả Task 1 lẫn Task 2 (ví dụ nói về sự suy giảm của một truyền thống hoặc ngành nghề). Thường đi với tính từ chỉ mức độ: a sharp/steady/slight decline.",
+      "synonyms": [
+        {
+          "word": "a fall",
+          "meaningVi": "sự giảm",
+          "partOfSpeech": "NOUN",
+          "note": "Short and neutral; it can describe both small and large reductions.",
+          "example": "There was a fall in house prices last year."
+        },
+        {
+          "word": "a decrease",
+          "meaningVi": "sự giảm",
+          "partOfSpeech": "NOUN",
+          "note": "Technical and neutral; it suggests the reduction can be measured.",
+          "example": "A decrease in rainfall hurt farmers."
+        },
+        {
+          "word": "a reduction",
+          "meaningVi": "sự cắt giảm",
+          "partOfSpeech": "NOUN",
+          "note": "Often suggests the change was deliberate, such as a reduction in taxes.",
+          "example": "The council announced a reduction in parking fees."
+        },
+        {
+          "word": "a downturn",
+          "meaningVi": "sự suy thoái",
+          "partOfSpeech": "NOUN",
+          "note": "Mostly used for the economy or business conditions; not for single numbers.",
+          "example": "The downturn forced several shops to close."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a sharp decline in",
+          "meaningVi": "sự giảm mạnh về",
+          "example": "The city has seen a sharp decline in bicycle accidents.",
+          "exampleVi": "Thành phố chứng kiến sự giảm mạnh các vụ tai nạn xe đạp.",
+          "highlights": [
+            "a sharp decline in"
+          ]
+        },
+        {
+          "phrase": "a steady decline",
+          "meaningVi": "sự suy giảm đều",
+          "example": "There has been a steady decline in the use of cash.",
+          "exampleVi": "Việc sử dụng tiền mặt suy giảm đều.",
+          "highlights": [
+            "a steady decline"
+          ]
+        },
+        {
+          "phrase": "be in decline",
+          "meaningVi": "đang đi xuống",
+          "example": "Print newspapers are in decline across the world.",
+          "exampleVi": "Báo in đang đi xuống trên khắp thế giới.",
+          "highlights": [
+            "in decline"
+          ]
+        },
+        {
+          "phrase": "a decline of 15%",
+          "meaningVi": "mức giảm 15%",
+          "example": "The company reported a decline of 15% in annual profit.",
+          "exampleVi": "Công ty báo cáo lợi nhuận hằng năm giảm 15%.",
+          "highlights": [
+            "a decline of 15%"
+          ]
+        },
+        {
+          "phrase": "lead to a decline in",
+          "meaningVi": "dẫn đến sự suy giảm",
+          "example": "Pollution can lead to a decline in fish populations.",
+          "exampleVi": "Ô nhiễm có thể dẫn đến sự suy giảm quần thể cá.",
+          "highlights": [
+            "a decline in"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Monthly business review",
+          "en": "We have noticed a decline in newsletter sign-ups since the form was moved to the footer.",
+          "vi": "Chúng tôi nhận thấy số lượt đăng ký bản tin giảm kể từ khi biểu mẫu được chuyển xuống chân trang.",
+          "highlights": [
+            "a decline in"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "A sharp decline in test coverage worries me, because it usually leads to more production bugs.",
+          "vi": "Mức độ bao phủ kiểm thử giảm mạnh khiến tôi lo, vì nó thường dẫn đến nhiều lỗi hơn trên production.",
+          "highlights": [
+            "A sharp decline in"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Client report",
+          "en": "The client is concerned about the decline in conversion rate during the last quarter.",
+          "vi": "Khách hàng lo ngại về sự giảm tỉ lệ chuyển đổi trong quý vừa rồi.",
+          "highlights": [
+            "decline in"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Reading habits",
+          "en": "I believe there has been a decline in reading, because people now spend more time on short videos.",
+          "vi": "Tôi tin rằng thói quen đọc sách đang suy giảm, vì mọi người giờ dành nhiều thời gian cho video ngắn.",
+          "highlights": [
+            "a decline in"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Task 2 – Rural life",
+          "en": "The decline of rural communities is partly caused by young people moving to cities in search of better jobs.",
+          "vi": "Sự suy giảm của các cộng đồng nông thôn một phần do giới trẻ chuyển lên thành phố tìm việc tốt hơn.",
+          "highlights": [
+            "decline of"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Fitness",
+          "en": "I noticed a decline in my stamina after two weeks without training.",
+          "vi": "Tôi nhận thấy sức bền của mình suy giảm sau hai tuần không tập.",
+          "highlights": [
+            "a decline in"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "an increase",
+          "meaningVi": "sự tăng",
+          "note": "The opposite direction for numbers."
+        },
+        {
+          "word": "growth",
+          "meaningVi": "sự tăng trưởng",
+          "note": "The opposite for economies, businesses or populations."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "decline",
+      "partOfSpeech": "VERB",
+      "meaningVi": "giảm; từ chối"
+    },
+    {
+      "word": "decline",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự suy giảm"
+    },
+    {
+      "word": "declining",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đang suy giảm"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "Noun + declined (sharply/steadily) + by X% / from X to Y",
+      "example": "Sales declined steadily from 900 to 650 units.",
+      "exampleVi": "Doanh số giảm đều từ 900 xuống 650 đơn vị."
+    },
+    {
+      "pattern": "There was a (sharp/slight) decline in + noun",
+      "example": "There was a slight decline in tourism last winter.",
+      "exampleVi": "Có một sự giảm nhẹ về du lịch vào mùa đông năm ngoái."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The number of visitors was declined by 10%.",
+      "correct": "The number of visitors declined by 10%.",
+      "explanationVi": "Ở nghĩa \"giảm\", decline là nội động từ nên không dùng bị động."
+    },
+    {
+      "incorrect": "There was a decline of the number of cars.",
+      "correct": "There was a decline in the number of cars.",
+      "explanationVi": "Đối tượng bị giảm đi với \"in\"; \"of\" dùng cho con số hoặc phần trăm (a decline of 10%)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "decline (từ chối)",
+      "explanationVi": "\"Decline an invitation/offer\" nghĩa là từ chối lịch sự. Cùng mặt chữ nhưng ngoại động từ, hoàn toàn khác nghĩa \"giảm\".",
+      "example": "She declined the job offer politely."
+    },
+    {
+      "word": "deteriorate",
+      "explanationVi": "\"Deteriorate\" nghĩa là trở nên tệ hơn (chất lượng, sức khỏe), không phải chỉ giảm số lượng.",
+      "example": "His health deteriorated quickly."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong văn viết học thuật, báo cáo và IELTS Task 1. Khi nói chuyện thân mật, người bản ngữ thường dùng \"go down\" hoặc \"drop\".",
+  "ukUsNote": "Giống nhau giữa Anh và Mỹ.",
+  "mnemonic": "\"Decline\" ≈ \"de-\" (xuống) + \"cline\" (nghiêng): nghiêng xuống như một con dốc đi xuống.",
+  "usageNotes": [
+    "Nghĩa \"giảm\" là nội động từ, nên không có thể bị động.",
+    "Dùng trạng từ để đổi sắc thái: decline slightly / gradually / sharply / dramatically."
+  ],
+  "relatedWords": [
+    "fall",
+    "drop",
+    "decrease",
+    "downturn",
+    "deteriorate"
+  ],
+  "tags": [
+    "trend",
+    "graph",
+    "task1"
+  ]
+}
