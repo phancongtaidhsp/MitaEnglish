@@ -1,0 +1,251 @@
+{
+  "headword": "hand-wavy",
+  "lemma": "hand-wavy",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Estimation",
+  "subtopic": "Vague or unsupported reasoning",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈhænd ˌweɪ.vi/",
+    "us": "/ˈhænd ˌweɪ.vi/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": "more hand-wavy",
+        "superlative": "most hand-wavy",
+        "prepositions": [],
+        "notesVi": "Tính từ, có gạch nối: hand-wavy (cũng viết handwavy hoặc hand-waving). Đứng trước danh từ (a hand-wavy estimate) hoặc sau be (That's a bit hand-wavy). So sánh: more hand-wavy, most hand-wavy. Danh từ liên quan: hand-waving (sự nói chung chung). Động từ: to hand-wave (nói lướt qua)."
+      },
+      "meaningVi": "Mơ hồ, chung chung, thiếu cơ sở: nói hoặc lập luận mà không đưa ra chi tiết hay bằng chứng cụ thể.",
+      "definitionEn": "Vague and without enough detail or proof, so that the person speaking is not really explaining how something works.",
+      "senseNoteVi": "Cách nói thân mật của dân kỹ thuật để chê một ước tính, giải thích hoặc kế hoạch quá chung chung, như thể người nói chỉ \"vẫy tay\" cho qua. Mang sắc thái hơi phê bình, nên dùng khéo khi nói với người khác; tự nhận xét về chính mình (\"This is a bit hand-wavy, but...\") thì rất lịch sự và phổ biến. Ngược lại là có số liệu, có căn cứ.",
+      "synonyms": [
+        {
+          "word": "vague",
+          "meaningVi": "mơ hồ",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "The most general word. Vague can describe memories or instructions; hand-wavy specifically means avoiding detail and proof in an explanation or plan.",
+          "example": "The ticket description is too vague to estimate."
+        },
+        {
+          "word": "sketchy",
+          "meaningVi": "sơ sài",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Means incomplete or not well worked out. It can also mean suspicious or unsafe in informal speech, which hand-wavy does not.",
+          "example": "The notes about the incident are a bit sketchy."
+        },
+        {
+          "word": "loose",
+          "meaningVi": "lỏng lẻo, không chặt chẽ",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes reasoning or estimates that are not precise. Softer than hand-wavy and does not imply skipping the proof.",
+          "example": "This is only a loose estimate based on last quarter's traffic."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a hand-wavy explanation",
+          "meaningVi": "một lời giải thích chung chung",
+          "example": "His hand-wavy explanation didn't tell us why the cache keeps expiring.",
+          "exampleVi": "Lời giải thích chung chung của anh ấy không cho chúng tôi biết vì sao cache cứ hết hạn.",
+          "highlights": [
+            "hand-wavy explanation"
+          ]
+        },
+        {
+          "phrase": "a hand-wavy estimate",
+          "meaningVi": "một ước tính qua loa",
+          "example": "I can give you a hand-wavy estimate now, but I'd rather check the code first.",
+          "exampleVi": "Bây giờ tôi có thể đưa ra một ước tính qua loa, nhưng tôi muốn xem code trước.",
+          "highlights": [
+            "hand-wavy estimate"
+          ]
+        },
+        {
+          "phrase": "a bit hand-wavy",
+          "meaningVi": "hơi chung chung",
+          "example": "The plan feels a bit hand-wavy around data migration.",
+          "exampleVi": "Kế hoạch có vẻ hơi chung chung ở phần di chuyển dữ liệu.",
+          "highlights": [
+            "a bit hand-wavy"
+          ]
+        },
+        {
+          "phrase": "too hand-wavy",
+          "meaningVi": "quá chung chung",
+          "example": "The security section of the doc is too hand-wavy for an audit.",
+          "exampleVi": "Phần bảo mật trong tài liệu quá chung chung để vượt qua đợt kiểm toán.",
+          "highlights": [
+            "too hand-wavy"
+          ]
+        },
+        {
+          "phrase": "a hand-wavy answer",
+          "meaningVi": "một câu trả lời lấp lửng",
+          "example": "I gave a hand-wavy answer because I hadn't read the logs yet.",
+          "exampleVi": "Tôi đưa ra câu trả lời lấp lửng vì chưa đọc log.",
+          "highlights": [
+            "hand-wavy answer"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Estimation meeting",
+          "en": "My estimate is hand-wavy at this point: two to four weeks, depending on how bad the legacy API really is.",
+          "vi": "Lúc này ước tính của tôi còn chung chung: hai đến bốn tuần, tùy API cũ thực sự tệ đến đâu.",
+          "highlights": [
+            "hand-wavy"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design doc review",
+          "en": "The paragraph on scaling is hand-wavy; can you add numbers for expected requests per second and storage growth?",
+          "vi": "Đoạn về scaling còn chung chung; bạn có thể thêm số liệu về số request mỗi giây và mức tăng dung lượng lưu trữ không?",
+          "highlights": [
+            "hand-wavy"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "We said the outage was caused by network issues, but that's hand-wavy; we still don't know which component failed.",
+          "vi": "Chúng ta nói sự cố do vấn đề mạng, nhưng như vậy còn chung chung; chúng ta vẫn chưa biết thành phần nào hỏng.",
+          "highlights": [
+            "hand-wavy"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Opinions and evidence",
+          "en": "When people talk about the economy in a hand-wavy way, I find it hard to trust them, because I like to see real numbers.",
+          "vi": "Khi mọi người nói về kinh tế một cách chung chung, tôi thấy khó tin họ, vì tôi thích nhìn thấy số liệu thật.",
+          "highlights": [
+            "hand-wavy"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government – policy and evidence",
+          "en": "Policies based on hand-wavy promises rather than measurable targets make it impossible for citizens to hold governments accountable.",
+          "vi": "Những chính sách dựa trên lời hứa chung chung thay vì các mục tiêu đo lường được khiến công dân không thể buộc chính phủ chịu trách nhiệm.",
+          "highlights": [
+            "hand-wavy"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Friends discussing plans",
+          "en": "He keeps saying he'll save money this year, but his plan is pretty hand-wavy; he has no budget at all.",
+          "vi": "Anh ấy cứ nói sẽ tiết kiệm tiền trong năm nay, nhưng kế hoạch khá chung chung; anh ấy chẳng có ngân sách nào cả.",
+          "highlights": [
+            "hand-wavy"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "precise",
+          "meaningVi": "chính xác",
+          "note": "Nói về một phát biểu hoặc ước tính có chi tiết đúng và cụ thể."
+        },
+        {
+          "word": "rigorous",
+          "meaningVi": "chặt chẽ",
+          "note": "Được hỗ trợ bởi lập luận và bằng chứng cẩn thận."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "hand-wavy",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "mơ hồ, qua loa"
+    },
+    {
+      "word": "hand-waving",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự nói chung chung, lấp liếm"
+    },
+    {
+      "word": "hand-wave",
+      "partOfSpeech": "VERB",
+      "meaningVi": "nói lướt qua, gạt đi bằng lời chung chung"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be hand-wavy about + noun",
+      "example": "The doc is hand-wavy about rollback.",
+      "exampleVi": "Tài liệu nói chung chung về rollback."
+    },
+    {
+      "pattern": "a bit / a little hand-wavy",
+      "example": "Sorry, that was a bit hand-wavy.",
+      "exampleVi": "Xin lỗi, câu đó hơi chung chung."
+    },
+    {
+      "pattern": "hand-wave something away",
+      "example": "Don't hand-wave away the risks.",
+      "exampleVi": "Đừng gạt các rủi ro đi bằng vài lời chung chung."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This is a hand wavy estimate.",
+      "correct": "This is a hand-wavy estimate.",
+      "explanationVi": "Khi đứng trước danh từ, hand-wavy cần có gạch nối vì là tính từ ghép."
+    },
+    {
+      "incorrect": "My estimate is hand-waving.",
+      "correct": "My estimate is hand-wavy.",
+      "explanationVi": "Hand-waving là danh từ (sự nói chung chung) hoặc dạng V-ing; để mô tả ước tính hãy dùng tính từ hand-wavy."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "vague",
+      "explanationVi": "Vague mô tả bất kỳ điều gì thiếu rõ ràng. Hand-wavy chỉ lập luận hoặc ước tính thiếu chi tiết và chứng minh, thường mang ý chê nhẹ.",
+      "example": "The brief was vague; his answer was hand-wavy because he skipped the numbers."
+    },
+    {
+      "word": "rough",
+      "explanationVi": "Rough chỉ ước tính sơ bộ nhưng có thể vẫn dựa trên dữ liệu và được nói thẳng thắn; hand-wavy ngụ ý thiếu cơ sở.",
+      "example": "A rough estimate based on last year's data is better than a hand-wavy guess."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Tiếng lóng kỹ thuật, dùng nhiều trong họp, code review và chat giữa kỹ sư và nhà khoa học. Tránh dùng trong văn bản rất trang trọng; có thể mang ý chê, nên nhẹ nhàng khi nhận xét người khác.",
+  "ukUsNote": "Same in British and American English. Often written without a hyphen (handwavy) in chat.",
+  "mnemonic": "Hand (tay) + wave (vẫy): chỉ vẫy tay cho qua thay vì giải thích. Hình dung người nói đưa tay lên vẫy vẫy thay cho số liệu.",
+  "usageNotes": [
+    "Tự nhận trước một lời nói chung chung: \"This is a bit hand-wavy, but...\" giúp bạn lịch sự và trung thực.",
+    "Khi nhận xét đồng nghiệp: \"Could you make this part less hand-wavy?\" nhẹ nhàng hơn \"This is nonsense.\"",
+    "Đừng dùng cho đồ vật; dùng cho lời giải thích, ước tính, kế hoạch, lập luận."
+  ],
+  "relatedWords": [
+    "vague",
+    "rough estimate",
+    "back-of-the-envelope",
+    "rigorous",
+    "evidence-based"
+  ],
+  "tags": [
+    "estimation",
+    "informal",
+    "communication"
+  ]
+}

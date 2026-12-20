@@ -1,0 +1,251 @@
+{
+  "headword": "monitoring",
+  "lemma": "monitoring",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Monitoring",
+  "subtopic": "Watching the health of systems in production",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈmɒn.ɪ.tər.ɪŋ/",
+    "us": "/ˈmɑː.nə.t̬ɚ.ɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "for"
+        ],
+        "notesVi": "Danh từ không đếm được, từ động từ monitor (theo dõi). Thường đi với of + đối tượng: monitoring of the database; hoặc dùng như tính từ ghép: monitoring tools, monitoring dashboard. Cấu trúc: set up monitoring for the new service. Không nói a monitoring nếu muốn nói chung; có thể nói a monitoring system. Dạng V-ing cũng là động từ: We are monitoring the queue."
+      },
+      "meaningVi": "Giám sát (monitoring): việc liên tục thu thập và theo dõi số liệu, log và trạng thái của hệ thống để biết nó có đang hoạt động tốt hay không.",
+      "definitionEn": "The continuous collecting and watching of data about a system to see whether it is working as expected.",
+      "senseNoteVi": "Trong công nghệ, monitoring là nền tảng của độ tin cậy: theo dõi CPU, bộ nhớ, độ trễ, tỷ lệ lỗi, trạng thái dịch vụ. Monitoring trả lời câu hỏi đã biết trước (is the service up? is latency high?), thường hiển thị bằng dashboard và đi cùng alerting. Khác với observability: observability cho phép tìm câu trả lời cho câu hỏi chưa lường trước. Ngoài IT, monitoring còn dùng trong y tế (monitoring a patient), giáo dục (monitoring progress), môi trường (monitoring air quality).",
+      "synonyms": [
+        {
+          "word": "tracking",
+          "meaningVi": "theo dõi",
+          "partOfSpeech": "NOUN",
+          "note": "Used for following a quantity or an item over time, such as tracking orders. It is less common for the health of a system.",
+          "example": "We started tracking the daily active users."
+        },
+        {
+          "word": "observation",
+          "meaningVi": "sự quan sát",
+          "partOfSpeech": "NOUN",
+          "note": "More general and scientific. It does not suggest an ongoing, automatic process.",
+          "example": "The doctor kept the patient under observation overnight."
+        },
+        {
+          "word": "oversight",
+          "meaningVi": "sự giám sát (quản lý)",
+          "partOfSpeech": "NOUN",
+          "note": "About supervising and checking that rules are followed, not about metrics and dashboards.",
+          "example": "The project needs more oversight from senior managers."
+        },
+        {
+          "word": "supervision",
+          "meaningVi": "sự giám sát (người)",
+          "partOfSpeech": "NOUN",
+          "note": "About watching people or work to make sure they are done correctly, rarely used for machines.",
+          "example": "The interns work under the supervision of a senior engineer."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "set up monitoring",
+          "meaningVi": "thiết lập hệ thống giám sát",
+          "example": "Please set up monitoring for the new service before the launch.",
+          "exampleVi": "Vui lòng thiết lập giám sát cho dịch vụ mới trước khi ra mắt.",
+          "highlights": [
+            "set up monitoring"
+          ]
+        },
+        {
+          "phrase": "monitoring tools",
+          "meaningVi": "công cụ giám sát",
+          "example": "We evaluated three monitoring tools and picked the one with the best dashboards.",
+          "exampleVi": "Chúng tôi đánh giá ba công cụ giám sát và chọn công cụ có dashboard tốt nhất.",
+          "highlights": [
+            "monitoring tools"
+          ]
+        },
+        {
+          "phrase": "continuous monitoring",
+          "meaningVi": "giám sát liên tục",
+          "example": "The bank requires continuous monitoring of all payment services.",
+          "exampleVi": "Ngân hàng yêu cầu giám sát liên tục tất cả dịch vụ thanh toán.",
+          "highlights": [
+            "continuous monitoring"
+          ]
+        },
+        {
+          "phrase": "monitoring and alerting",
+          "meaningVi": "giám sát và cảnh báo",
+          "example": "Monitoring and alerting are part of the definition of done for every new service.",
+          "exampleVi": "Giám sát và cảnh báo là một phần của định nghĩa hoàn thành cho mọi dịch vụ mới.",
+          "highlights": [
+            "Monitoring and alerting"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Production readiness",
+          "en": "Our monitoring showed that memory had been climbing for three days before the pod crashed.",
+          "vi": "Hệ thống giám sát của chúng ta cho thấy bộ nhớ đã tăng suốt ba ngày trước khi pod sập.",
+          "highlights": [
+            "monitoring"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request review",
+          "en": "Could you add some monitoring around the retry loop? I'd like to see how often it actually retries.",
+          "vi": "Bạn có thể thêm giám sát quanh vòng lặp thử lại không? Tôi muốn thấy thực tế nó thử lại bao nhiêu lần.",
+          "highlights": [
+            "monitoring"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident postmortem",
+          "en": "The outage lasted an hour because we had no monitoring on the queue depth.",
+          "vi": "Sự cố kéo dài một giờ vì chúng ta không có giám sát độ sâu của hàng đợi.",
+          "highlights": [
+            "monitoring"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "A big part of my job is monitoring our services, so I check dashboards every morning to make sure nothing looks strange.",
+          "vi": "Một phần lớn công việc của tôi là giám sát các dịch vụ, nên mỗi sáng tôi kiểm tra dashboard để đảm bảo không có gì lạ.",
+          "highlights": [
+            "monitoring"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment and technology",
+          "en": "Constant monitoring of air quality in large cities enables governments to introduce traffic restrictions before pollution reaches dangerous levels.",
+          "vi": "Việc giám sát liên tục chất lượng không khí ở các thành phố lớn giúp chính phủ đưa ra hạn chế giao thông trước khi ô nhiễm đạt mức nguy hiểm.",
+          "highlights": [
+            "monitoring"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Health",
+          "en": "My father uses a small device for blood pressure monitoring and writes the numbers in a notebook every morning.",
+          "vi": "Bố tôi dùng một thiết bị nhỏ để theo dõi huyết áp và ghi số liệu vào sổ mỗi sáng.",
+          "highlights": [
+            "monitoring"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "neglect",
+          "meaningVi": "sự bỏ mặc",
+          "note": "Not paying attention to something that needs it. The opposite of careful monitoring."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "monitor",
+      "partOfSpeech": "VERB",
+      "meaningVi": "theo dõi, giám sát"
+    },
+    {
+      "word": "monitor",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "màn hình; người/thiết bị giám sát"
+    },
+    {
+      "word": "monitoring",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc giám sát"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "monitoring + of + noun",
+      "example": "monitoring of the cluster",
+      "exampleVi": "giám sát cụm máy"
+    },
+    {
+      "pattern": "set up + monitoring + for",
+      "example": "Set up monitoring for the API.",
+      "exampleVi": "Thiết lập giám sát cho API."
+    },
+    {
+      "pattern": "monitoring + noun",
+      "example": "a monitoring dashboard",
+      "exampleVi": "một dashboard giám sát"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need a monitoring.",
+      "correct": "We need monitoring. / We need a monitoring system.",
+      "explanationVi": "Monitoring là danh từ không đếm được khi nói chung."
+    },
+    {
+      "incorrect": "We have many monitorings.",
+      "correct": "We have a lot of monitoring. / We have many monitors.",
+      "explanationVi": "Không dùng monitorings; monitors là các thiết bị hoặc màn hình."
+    },
+    {
+      "incorrect": "The monitoring is the screen on my desk.",
+      "correct": "The monitor is the screen on my desk.",
+      "explanationVi": "Monitor (danh từ) là màn hình; monitoring là hoạt động giám sát."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "observability",
+      "explanationVi": "Monitoring kiểm tra các vấn đề đã biết trước bằng số liệu và dashboard. Observability là khả năng hiểu hệ thống từ log, metric và trace để tìm ra các vấn đề chưa lường trước.",
+      "example": "Monitoring tells us the API is slow; observability helps us discover why."
+    },
+    {
+      "word": "alerting",
+      "explanationVi": "Monitoring là theo dõi; alerting là tự động báo cho người khi có vấn đề. Có thể có monitoring mà chưa có alerting.",
+      "example": "We watch the dashboard, but only alerting wakes us at 3 a.m."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ thông dụng, dùng được ở mọi ngữ cảnh: công nghệ, y tế, khoa học, quản lý. Trong IT, thường nghe cùng với metrics, dashboards, logging.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. UK /ˈmɒn.ɪ.tər.ɪŋ/, US /ˈmɑː.nə.t̬ɚ.ɪŋ/ (t vỗ ở Mỹ).",
+  "mnemonic": "Monitor = màn hình theo dõi, -ing = việc làm: monitoring là việc ngồi nhìn màn hình theo dõi sức khỏe của hệ thống, như bác sĩ nhìn máy theo dõi nhịp tim.",
+  "usageNotes": [
+    "Khi hoàn thành tính năng: Did you add monitoring for it?",
+    "Cụm: monitoring and alerting, monitoring dashboard, application monitoring.",
+    "Không nhầm monitoring (hoạt động) với monitor (màn hình/thiết bị)."
+  ],
+  "relatedWords": [
+    "observability",
+    "alerting",
+    "metrics",
+    "dashboard",
+    "logging",
+    "uptime"
+  ],
+  "tags": [
+    "monitoring",
+    "reliability",
+    "operations"
+  ]
+}

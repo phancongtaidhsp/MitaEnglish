@@ -1,0 +1,240 @@
+{
+  "headword": "alternative",
+  "lemma": "alternative",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Options and trade-offs",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ɔːlˈtɜː.nə.tɪv/",
+    "us": "/ɔːlˈtɝː.nə.t̬ɪv/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to"
+        ],
+        "notesVi": "Danh từ đếm được: an alternative, alternatives. Mẫu: an alternative to + noun/V-ing; no alternative but to + V; have no alternative. Cũng là tính từ (an alternative approach). Lưu ý: không dùng \"alternative of\".",
+        "plural": "alternatives"
+      },
+      "meaningVi": "Phương án thay thế (alternative): một lựa chọn khác có thể dùng thay cho lựa chọn đang xét.",
+      "definitionEn": "Another possible choice or solution that could be used instead of the one being discussed.",
+      "senseNoteVi": "Rất hay dùng trong design doc, mục \"Alternatives considered\" liệt kê các phương án đã cân nhắc và lý do không chọn. Trong họp, \"Is there an alternative?\" nghĩa là hỏi xem còn cách khác không. Chú ý giới từ: an alternative TO something.",
+      "synonyms": [
+        {
+          "word": "option",
+          "meaningVi": "lựa chọn",
+          "partOfSpeech": "NOUN",
+          "note": "The most general word for any choice. An option may not replace anything; an alternative is always compared with another choice.",
+          "example": "We have two options for the rollout."
+        },
+        {
+          "word": "substitute",
+          "meaningVi": "vật thay thế",
+          "partOfSpeech": "NOUN",
+          "note": "Suggests something that takes the place of the original and is often a lesser one. Alternative is more neutral.",
+          "example": "There is no substitute for good test coverage."
+        },
+        {
+          "word": "replacement",
+          "meaningVi": "cái thay thế",
+          "partOfSpeech": "NOUN",
+          "note": "Refers to something that actually takes the place of another, not only a possibility.",
+          "example": "We need a replacement for the old queue library."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "an alternative to",
+          "meaningVi": "một phương án thay cho",
+          "example": "Redis Streams could be an alternative to Kafka for this small workload.",
+          "exampleVi": "Redis Streams có thể là một phương án thay cho Kafka với khối lượng nhỏ này.",
+          "highlights": [
+            "an alternative to"
+          ]
+        },
+        {
+          "phrase": "a viable alternative",
+          "meaningVi": "một phương án khả thi",
+          "example": "Is polling a viable alternative if webhooks are unreliable?",
+          "exampleVi": "Polling có phải là một phương án khả thi nếu webhook không đáng tin cậy không?",
+          "highlights": [
+            "a viable alternative"
+          ]
+        },
+        {
+          "phrase": "have no alternative",
+          "meaningVi": "không còn lựa chọn nào khác",
+          "example": "Since the vendor ends support in June, we have no alternative but to migrate.",
+          "exampleVi": "Vì nhà cung cấp ngừng hỗ trợ vào tháng Sáu, chúng ta không còn lựa chọn nào ngoài việc migrate.",
+          "highlights": [
+            "have no alternative"
+          ]
+        },
+        {
+          "phrase": "alternatives considered",
+          "meaningVi": "các phương án đã cân nhắc",
+          "example": "Please add an alternatives considered section to the design doc.",
+          "exampleVi": "Vui lòng thêm mục các phương án đã cân nhắc vào design doc.",
+          "highlights": [
+            "alternatives considered"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Reviewer: before we approve, can you list the alternatives to a new microservice, such as a module inside the monolith?",
+          "vi": "Người review: trước khi duyệt, bạn liệt kê giúp các phương án thay thế cho một microservice mới được không, ví dụ một module trong monolith?",
+          "highlights": [
+            "alternatives to"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Writing a design doc",
+          "en": "I've added three alternatives to the doc and explained why each one was rejected, so the decision is easy to follow.",
+          "vi": "Tôi đã thêm ba phương án thay thế vào tài liệu và giải thích vì sao từng cái bị loại, để quyết định dễ theo dõi.",
+          "highlights": [
+            "alternatives"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Transport in cities",
+          "en": "I think the metro is a good alternative to motorbikes, but only if the stations are close to where people live.",
+          "vi": "Tôi nghĩ tàu điện ngầm là một phương án tốt thay cho xe máy, nhưng chỉ khi các ga gần nơi người ta sống.",
+          "highlights": [
+            "alternative to"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – renewable energy",
+          "en": "Governments should invest in solar and wind power as clean alternatives to coal, which still supplies much of the region's electricity.",
+          "vi": "Chính phủ nên đầu tư vào điện mặt trời và điện gió như những phương án sạch thay cho than, thứ vẫn cung cấp phần lớn điện của khu vực.",
+          "highlights": [
+            "alternatives to"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Rainy day plans",
+          "en": "If it rains on Saturday, the alternative is to play badminton indoors.",
+          "vi": "Nếu thứ Bảy trời mưa, phương án thay thế là chơi cầu lông trong nhà.",
+          "highlights": [
+            "alternative"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "the original / first choice",
+          "meaningVi": "lựa chọn ban đầu",
+          "note": "The option you would normally pick before looking at other ones."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "alternative",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phương án thay thế"
+    },
+    {
+      "word": "alternative",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thay thế, khác"
+    },
+    {
+      "word": "alternatively",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "hoặc là, nói cách khác"
+    },
+    {
+      "word": "alternate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "luân phiên"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "an alternative to + noun",
+      "example": "gRPC is an alternative to REST for internal calls.",
+      "exampleVi": "gRPC là một phương án thay cho REST cho các lời gọi nội bộ."
+    },
+    {
+      "pattern": "no alternative but to + V",
+      "example": "We had no alternative but to roll back.",
+      "exampleVi": "Chúng tôi không còn cách nào ngoài rollback."
+    },
+    {
+      "pattern": "Alternatively, + clause",
+      "example": "Alternatively, we could cache the result.",
+      "exampleVi": "Hoặc là, chúng ta có thể cache kết quả."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This is an alternative of the current design.",
+      "correct": "This is an alternative to the current design.",
+      "explanationVi": "Giới từ đúng là to, không phải of."
+    },
+    {
+      "incorrect": "We have only one alternative.",
+      "correct": "We have only one option.",
+      "explanationVi": "Truyền thống alternative cần ít nhất hai lựa chọn nên \"only one alternative\" nghe lạ; dùng option hoặc choice."
+    },
+    {
+      "incorrect": "Alternatively to this, we can retry.",
+      "correct": "Alternatively, we can retry.",
+      "explanationVi": "Alternatively đứng đầu câu hoặc mệnh đề, không đi với to."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "alternate",
+      "explanationVi": "Alternate (động từ): luân phiên, thay phiên nhau; alternative: phương án khác. Ở Mỹ, alternate (tính từ) cũng có thể bằng alternative.",
+      "example": "The team alternates on-call weeks; we also need an alternative to the current rota."
+    },
+    {
+      "word": "option",
+      "explanationVi": "Option là lựa chọn nói chung; alternative luôn gợi sự so sánh với một lựa chọn khác đang xét.",
+      "example": "We have three options; the third is an alternative to the first two."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ thông dụng trong mọi văn cảnh; trong design doc có mục chuẩn \"Alternatives Considered\".",
+  "ukUsNote": "Ở Anh, alternate (tính từ) = xen kẽ, alternative = khác; ở Mỹ alternate đôi khi dùng như alternative. Phát âm US: /ɔːlˈtɝː.nə.t̬ɪv/.",
+  "mnemonic": "Alter = thay đổi; alternative = cái ta có thể đổi sang. Hãy nghĩ: \"đổi to cái khác\" -> an alternative TO.",
+  "usageNotes": [
+    "Design doc tốt nào cũng có mục \"Alternatives considered\" để người đọc thấy bạn đã cân nhắc các cách khác.",
+    "Nói \"What are the alternatives?\" là cách lịch sự để hỏi còn cách nào khác trong design review.",
+    "Cụm \"no alternative but to + động từ\" dùng khi bị buộc phải làm một việc."
+  ],
+  "relatedWords": [
+    "trade-off",
+    "option",
+    "explore alternatives",
+    "design doc",
+    "decision record"
+  ],
+  "tags": [
+    "design",
+    "decision-making"
+  ]
+}

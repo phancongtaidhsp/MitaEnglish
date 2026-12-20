@@ -1,0 +1,233 @@
+{
+  "headword": "audit trail",
+  "lemma": "audit trail",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Recording who did what",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈɔː.dɪt ˌtreɪl/",
+    "us": "/ˈɑː.dɪt ˌtreɪl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Danh từ đếm được: an audit trail, the audit trail of a payment. Động từ hay đi kèm: keep, leave, maintain, preserve. Cũng có audit log, audit logging (hoạt động ghi log)."
+      },
+      "meaningVi": "Dấu vết kiểm toán / nhật ký truy vết: bản ghi theo thứ tự thời gian về ai đã làm gì, vào lúc nào trong hệ thống, để có thể kiểm tra lại sau này.",
+      "definitionEn": "A record, in time order, of who did what and when in a system, kept so that people can check the actions later.",
+      "senseNoteVi": "Trong phần mềm tài chính, y tế và quản trị truy cập, audit trail thường bắt buộc theo quy định tuân thủ. Nó phải đủ chi tiết (ai, hành động gì, đối tượng nào, khi nào, từ đâu) và không được sửa hay xóa tùy tiện. Khác log gỡ lỗi: log gỡ lỗi giúp dev tìm bug, còn audit trail là bằng chứng về hành động của con người và hệ thống.",
+      "synonyms": [
+        {
+          "word": "audit log",
+          "meaningVi": "nhật ký kiểm toán",
+          "partOfSpeech": "NOUN",
+          "note": "Gần như đồng nghĩa; audit log nhấn vào tệp hoặc bảng lưu trữ, audit trail nhấn vào chuỗi sự kiện có thể lần theo.",
+          "example": "The audit log shows that the role was changed at 02:14."
+        },
+        {
+          "word": "paper trail",
+          "meaningVi": "dấu vết giấy tờ",
+          "partOfSpeech": "NOUN",
+          "note": "Rộng hơn và đời thường hơn: bằng chứng bằng văn bản như email, hợp đồng, hóa đơn. Không nhất thiết là log hệ thống.",
+          "example": "Please confirm the decision by email so that we have a paper trail."
+        },
+        {
+          "word": "activity log",
+          "meaningVi": "nhật ký hoạt động",
+          "partOfSpeech": "NOUN",
+          "note": "Thân thiện với người dùng hơn, hay xuất hiện trong giao diện SaaS. Có thể không đủ nghiêm ngặt để dùng làm bằng chứng kiểm toán.",
+          "example": "The activity log on the dashboard lists every login to the account."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "keep an audit trail",
+          "meaningVi": "lưu giữ dấu vết kiểm toán",
+          "example": "Regulators expect banks to keep an audit trail of every transfer.",
+          "exampleVi": "Cơ quan quản lý mong các ngân hàng lưu giữ dấu vết kiểm toán của mọi giao dịch chuyển tiền.",
+          "highlights": [
+            "keep an audit trail"
+          ]
+        },
+        {
+          "phrase": "leave an audit trail",
+          "meaningVi": "để lại dấu vết kiểm toán",
+          "example": "Every manual database change should leave an audit trail.",
+          "exampleVi": "Mọi thay đổi thủ công trong database đều nên để lại dấu vết kiểm toán.",
+          "highlights": [
+            "leave an audit trail"
+          ]
+        },
+        {
+          "phrase": "a full audit trail",
+          "meaningVi": "một dấu vết kiểm toán đầy đủ",
+          "example": "With a full audit trail, we could see exactly who exported the customer list.",
+          "exampleVi": "Nhờ có dấu vết kiểm toán đầy đủ, chúng tôi thấy chính xác ai đã xuất danh sách khách hàng.",
+          "highlights": [
+            "a full audit trail"
+          ]
+        },
+        {
+          "phrase": "a tamper-proof audit trail",
+          "meaningVi": "dấu vết kiểm toán chống sửa đổi",
+          "example": "The vendor sells a tamper-proof audit trail stored in write-once storage.",
+          "exampleVi": "Nhà cung cấp bán một dấu vết kiểm toán chống sửa đổi được lưu trong kho chỉ ghi một lần.",
+          "highlights": [
+            "a tamper-proof audit trail"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Compliance meeting",
+          "en": "The auditor asked for an audit trail showing who approved each production deployment last quarter.",
+          "vi": "Kiểm toán viên yêu cầu một dấu vết kiểm toán cho thấy ai đã duyệt từng lần triển khai lên production quý trước.",
+          "highlights": [
+            "audit trail"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident investigation",
+          "en": "Because the admin panel has no audit trail, we cannot prove who disabled the two-factor setting.",
+          "vi": "Vì admin panel không có dấu vết kiểm toán, chúng tôi không thể chứng minh ai đã tắt cài đặt xác thực hai yếu tố.",
+          "highlights": [
+            "audit trail"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design discussion",
+          "en": "I suggest writing the audit trail to an append-only table so nobody can quietly edit it afterwards.",
+          "vi": "Tôi đề xuất ghi audit trail vào bảng chỉ thêm (append-only) để không ai có thể lặng lẽ sửa nó về sau.",
+          "highlights": [
+            "audit trail"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you had to prove you did something",
+          "en": "When I once claimed a refund, I was glad I had kept an email audit trail, because the shop could see every message and the dates I had sent them.",
+          "vi": "Có lần tôi xin hoàn tiền, tôi mừng vì đã giữ được một chuỗi email làm dấu vết, vì cửa hàng thấy được mọi tin nhắn và ngày tôi gửi.",
+          "highlights": [
+            "audit trail"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business – accountability in the public sector",
+          "en": "Public bodies that spend taxpayers' money should be required to keep a clear audit trail so that citizens can hold them accountable.",
+          "vi": "Các cơ quan công dùng tiền thuế của dân nên bị yêu cầu lưu một dấu vết kiểm toán rõ ràng để người dân có thể bắt họ chịu trách nhiệm.",
+          "highlights": [
+            "audit trail"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shared household",
+          "en": "We write every shared expense in a notebook, which gives us an audit trail when we argue about who paid for what.",
+          "vi": "Chúng tôi ghi mọi khoản chi chung vào một cuốn sổ, nó thành dấu vết để đối chiếu khi cãi nhau xem ai đã trả gì.",
+          "highlights": [
+            "audit trail"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "audit",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cuộc kiểm toán"
+    },
+    {
+      "word": "audit",
+      "partOfSpeech": "VERB",
+      "meaningVi": "kiểm toán"
+    },
+    {
+      "word": "auditor",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "kiểm toán viên"
+    },
+    {
+      "word": "auditable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có thể kiểm toán / lần theo được"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "keep / leave + an audit trail + of + something",
+      "example": "The system keeps an audit trail of every permission change.",
+      "exampleVi": "Hệ thống lưu dấu vết kiểm toán của mọi thay đổi quyền."
+    },
+    {
+      "pattern": "make + something + auditable",
+      "example": "We made the payment flow auditable by logging each state change.",
+      "exampleVi": "Chúng tôi làm luồng thanh toán có thể kiểm toán bằng cách ghi lại mỗi lần đổi trạng thái."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need an audit tracking.",
+      "correct": "We need an audit trail.",
+      "explanationVi": "Cụm cố định là audit trail (hoặc audit log), không phải audit tracking."
+    },
+    {
+      "incorrect": "Debug logs are our audit trail.",
+      "correct": "Debug logs help us fix bugs; an audit trail records who did what for accountability.",
+      "explanationVi": "Log gỡ lỗi thường dễ bị xóa và không ghi đủ người thực hiện; audit trail phải đầy đủ và không bị sửa tùy tiện."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "paper trail",
+      "explanationVi": "Paper trail là bằng chứng bằng văn bản nói chung (email, hợp đồng). Audit trail là bản ghi có cấu trúc về hành động trong hệ thống, thường do máy sinh ra.",
+      "example": "Email approval gives us a paper trail, but only the audit trail shows the exact time the setting changed."
+    },
+    {
+      "word": "application log",
+      "explanationVi": "Application log phục vụ gỡ lỗi và theo dõi vận hành. Audit trail phục vụ trách nhiệm giải trình và tuân thủ, nên phải ghi rõ người thực hiện.",
+      "example": "An application log may say a request failed; an audit trail says which admin deleted the account."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng trong tài liệu thiết kế, kiểm toán, tuân thủ và kế toán; trong đời thường người ta thường dùng paper trail với nghĩa tương tự.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. Phát âm: UK /ˈɔː.dɪt/, US thường /ˈɑː.dɪt/ (một số người Mỹ nói /ˈɔː.dɪt/).",
+  "mnemonic": "Trail = vết chân trên đường mòn. Audit trail là vết chân của mọi hành động trong hệ thống: ai cũng lần theo được để biết ai đã đi qua đây.",
+  "usageNotes": [
+    "Một audit trail tốt trả lời năm câu hỏi: who, what, when, where, and from which system.",
+    "Nên lưu ở nơi chỉ thêm, không sửa (append-only) và có thời hạn giữ theo quy định.",
+    "Không đưa mật khẩu hay dữ liệu nhạy cảm vào audit trail; chỉ ghi định danh và hành động."
+  ],
+  "relatedWords": [
+    "audit log",
+    "paper trail",
+    "compliance",
+    "accountability",
+    "tamper-proof"
+  ],
+  "tags": [
+    "security",
+    "compliance",
+    "logging"
+  ]
+}

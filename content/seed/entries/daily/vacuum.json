@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 1,
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "priority": 4,
+  "headword": "vacuum",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Home and chores",
+  "subtopic": "Cleaning floors",
+  "pronunciation": {
+    "uk": "/ˈvæk.juːm/",
+    "us": "/ˈvæk.juːm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "vacuums",
+          "pastSimple": "vacuumed",
+          "pastParticiple": "vacuumed",
+          "presentParticiple": "vacuuming",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Có thể có hoặc không có tân ngữ: \"vacuum the carpet\" / \"I vacuumed this morning\". Người Anh hay nói \"hoover\" (từ thương hiệu) và \"do the hoovering\"."
+      },
+      "meaningVi": "Hút bụi (sàn nhà, thảm, ghế).",
+      "definitionEn": "To clean a floor or other surface by using a machine that sucks up dust and dirt.",
+      "senseNoteVi": "Động từ chỉ việc hút bụi bằng máy hút bụi. Danh từ \"a vacuum (cleaner)\" là chiếc máy. Cũng có thể nói \"vacuum the sofa/car\".",
+      "synonyms": [
+        {
+          "word": "hoover",
+          "meaningVi": "hút bụi (Anh)",
+          "partOfSpeech": "VERB",
+          "note": "British informal, from the brand Hoover; people in the US usually say vacuum.",
+          "example": "I hoovered the whole flat before my parents arrived."
+        },
+        {
+          "word": "sweep",
+          "meaningVi": "quét",
+          "partOfSpeech": "VERB",
+          "note": "Uses a broom, not a machine; it is better for hard floors and outdoor areas.",
+          "example": "She swept the leaves off the balcony."
+        },
+        {
+          "word": "clean the carpet",
+          "meaningVi": "làm sạch thảm",
+          "partOfSpeech": "VERB",
+          "note": "More general: it could mean shampooing or brushing, not only sucking up dust.",
+          "example": "We cleaned the carpet before the guests arrived."
+        },
+        {
+          "word": "dust",
+          "meaningVi": "lau bụi",
+          "partOfSpeech": "VERB",
+          "note": "Removes dust from furniture and shelves with a cloth, not from the floor.",
+          "example": "I dusted the shelves and then vacuumed the floor."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "vacuum the floor",
+          "meaningVi": "hút bụi sàn nhà",
+          "example": "I vacuum the floor twice a week because of the dust in the city.",
+          "exampleVi": "Tôi hút bụi sàn hai lần một tuần vì bụi trong thành phố.",
+          "highlights": [
+            "vacuum the floor"
+          ]
+        },
+        {
+          "phrase": "vacuum the carpet",
+          "meaningVi": "hút bụi thảm",
+          "example": "Please vacuum the carpet before our guests arrive.",
+          "exampleVi": "Hãy hút bụi thảm trước khi khách đến.",
+          "highlights": [
+            "vacuum the carpet"
+          ]
+        },
+        {
+          "phrase": "vacuum the car",
+          "meaningVi": "hút bụi xe",
+          "example": "He vacuumed the car at the petrol station.",
+          "exampleVi": "Anh ấy hút bụi xe ở trạm xăng.",
+          "highlights": [
+            "vacuumed the car"
+          ]
+        },
+        {
+          "phrase": "vacuum under the sofa",
+          "meaningVi": "hút bụi dưới ghế sofa",
+          "example": "The robot cleaner can vacuum under the sofa.",
+          "exampleVi": "Robot hút bụi có thể hút ở dưới ghế sofa.",
+          "highlights": [
+            "vacuum under the sofa"
+          ]
+        },
+        {
+          "phrase": "a robot vacuum",
+          "meaningVi": "robot hút bụi",
+          "example": "We bought a robot vacuum because nobody liked cleaning the floor.",
+          "exampleVi": "Chúng tôi mua robot hút bụi vì không ai thích lau dọn sàn.",
+          "highlights": [
+            "robot vacuum"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Casual chat about chores",
+          "en": "I've set my robot vacuum to run while I'm at work, so I come home to a clean floor.",
+          "vi": "Tôi cài robot hút bụi chạy khi tôi đi làm nên về nhà là sàn nhà đã sạch.",
+          "highlights": [
+            "robot vacuum"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Office kitchen etiquette",
+          "en": "The cleaners vacuum the meeting rooms every evening, so please don't leave cables on the floor.",
+          "vi": "Nhân viên vệ sinh hút bụi các phòng họp mỗi tối nên vui lòng đừng để dây cáp trên sàn.",
+          "highlights": [
+            "vacuum"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Hosting a visiting team",
+          "en": "I need to vacuum the apartment before my team comes over for the hot pot party.",
+          "vi": "Tôi cần hút bụi căn hộ trước khi nhóm đến ăn lẩu.",
+          "highlights": [
+            "vacuum"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – A household task you dislike",
+          "en": "I don't really like to vacuum because the machine is loud and heavy, but I do it every weekend.",
+          "vi": "Tôi không thích hút bụi lắm vì máy ồn và nặng nhưng cuối tuần nào tôi cũng làm.",
+          "highlights": [
+            "vacuum"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology at home",
+          "en": "Devices that vacuum and mop automatically save families hours of housework each week.",
+          "vi": "Các thiết bị tự động hút bụi và lau nhà giúp gia đình tiết kiệm hàng giờ làm việc nhà mỗi tuần.",
+          "highlights": [
+            "vacuum"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weekend plans",
+          "en": "I'll vacuum the living room if you wash the dishes.",
+          "vi": "Anh hút bụi phòng khách nếu em rửa chén.",
+          "highlights": [
+            "vacuum"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "vacuums",
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Nghĩa này là danh từ đếm được, thường là \"a vacuum\" (viết tắt của vacuum cleaner). Nghĩa \"chân không\" trong vật lý là danh từ khác, không nói ở đây."
+      },
+      "meaningVi": "Máy hút bụi.",
+      "definitionEn": "A machine that cleans floors and carpets by sucking up dust.",
+      "senseNoteVi": "Cách nói ngắn của \"vacuum cleaner\", rất thông dụng ở Mỹ. Người Anh hay nói \"hoover\" cho cả máy và hành động.",
+      "synonyms": [
+        {
+          "word": "vacuum cleaner",
+          "meaningVi": "máy hút bụi",
+          "partOfSpeech": "NOUN",
+          "note": "The full, standard name; vacuum is the short everyday version.",
+          "example": "We bought a new vacuum cleaner last week."
+        },
+        {
+          "word": "hoover",
+          "meaningVi": "máy hút bụi (Anh)",
+          "partOfSpeech": "NOUN",
+          "note": "British informal, from a brand name; Americans usually do not use it.",
+          "example": "Where did you leave the hoover?"
+        },
+        {
+          "word": "robot cleaner",
+          "meaningVi": "robot hút bụi",
+          "partOfSpeech": "NOUN",
+          "note": "A type of vacuum that moves by itself; not every vacuum is a robot.",
+          "example": "The robot cleaner got stuck under the bed again."
+        },
+        {
+          "word": "carpet sweeper",
+          "meaningVi": "chổi quét thảm",
+          "partOfSpeech": "NOUN",
+          "note": "A simple manual tool with rollers; it has no motor.",
+          "example": "My grandmother still uses a carpet sweeper."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a cordless vacuum",
+          "meaningVi": "máy hút bụi không dây",
+          "example": "A cordless vacuum is easy to use on the stairs.",
+          "exampleVi": "Máy hút bụi không dây rất dễ dùng ở cầu thang.",
+          "highlights": [
+            "cordless vacuum"
+          ]
+        },
+        {
+          "phrase": "plug in the vacuum",
+          "meaningVi": "cắm máy hút bụi",
+          "example": "Can you plug in the vacuum? The socket is behind the cabinet.",
+          "exampleVi": "Bạn cắm máy hút bụi giúp mình được không? Ổ cắm ở sau tủ.",
+          "highlights": [
+            "plug in the vacuum"
+          ]
+        },
+        {
+          "phrase": "empty the vacuum",
+          "meaningVi": "đổ bụi của máy hút bụi",
+          "example": "Remember to empty the vacuum when the bag is full.",
+          "exampleVi": "Nhớ đổ bụi khỏi máy hút bụi khi túi đã đầy.",
+          "highlights": [
+            "empty the vacuum"
+          ]
+        },
+        {
+          "phrase": "the vacuum is noisy",
+          "meaningVi": "máy hút bụi ồn",
+          "example": "The vacuum is noisy, so I only use it in the afternoon.",
+          "exampleVi": "Máy hút bụi ồn nên tôi chỉ dùng vào buổi chiều.",
+          "highlights": [
+            "vacuum is noisy"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Small talk with a colleague",
+          "en": "I'm thinking of buying a cordless vacuum because the cable always gets in the way.",
+          "vi": "Tôi đang nghĩ đến việc mua máy hút bụi không dây vì dây điện cứ vướng.",
+          "highlights": [
+            "cordless vacuum"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Home office tips",
+          "en": "Keep a small vacuum near your desk so you can clean the crumbs from your keyboard area.",
+          "vi": "Hãy để một chiếc máy hút bụi nhỏ gần bàn để làm sạch vụn bánh quanh khu bàn phím.",
+          "highlights": [
+            "vacuum"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sharing a gadget review",
+          "en": "My team lead recommended a vacuum with a strong filter because of my dust allergy.",
+          "vi": "Trưởng nhóm của tôi giới thiệu máy hút bụi có bộ lọc mạnh vì tôi bị dị ứng bụi.",
+          "highlights": [
+            "vacuum"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – A useful gadget",
+          "en": "The most useful thing in my apartment is probably my robot vacuum, because it saves me so much time.",
+          "vi": "Thứ hữu ích nhất trong căn hộ của tôi có lẽ là robot hút bụi vì nó giúp tôi tiết kiệm rất nhiều thời gian.",
+          "highlights": [
+            "robot vacuum"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Household technology",
+          "en": "The invention of the vacuum transformed housework by making it quicker and less physically tiring.",
+          "vi": "Việc phát minh ra máy hút bụi đã thay đổi việc nhà bằng cách làm nó nhanh hơn và ít tốn sức hơn.",
+          "highlights": [
+            "vacuum"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At the store",
+          "en": "Do you know if this vacuum comes with a bag, or is it bagless?",
+          "vi": "Anh biết cái máy hút bụi này có túi hay không dùng túi không?",
+          "highlights": [
+            "vacuum"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "vacuum",
+      "partOfSpeech": "VERB",
+      "meaningVi": "hút bụi"
+    },
+    {
+      "word": "vacuum cleaner",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "máy hút bụi"
+    },
+    {
+      "word": "vacuuming",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc hút bụi"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "vacuum + the floor/carpet/sofa",
+      "example": "She vacuums the carpet every Saturday.",
+      "exampleVi": "Cô ấy hút bụi thảm mỗi thứ Bảy."
+    },
+    {
+      "pattern": "do the vacuuming",
+      "example": "It's my turn to do the vacuuming.",
+      "exampleVi": "Đến lượt tôi hút bụi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I vacuumed up the floor.",
+      "correct": "I vacuumed the floor.",
+      "explanationVi": "Với sàn nhà không cần \"up\". \"Vacuum up\" dùng khi hút thứ gì đó cụ thể: \"vacuum up the crumbs\"."
+    },
+    {
+      "incorrect": "I will vacuum cleaner the room.",
+      "correct": "I will vacuum the room.",
+      "explanationVi": "Động từ là \"vacuum\"; \"vacuum cleaner\" là danh từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "sweep",
+      "explanationVi": "\"Sweep\" là quét bằng chổi, còn \"vacuum\" dùng máy hút. Chổi hợp với sàn cứng và ngoài trời; máy hút bụi hợp với thảm và khe nhỏ.",
+      "example": "I swept the kitchen floor and vacuumed the living room carpet."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Everyday; the verb and the noun are both common in speech and writing.",
+  "ukUsNote": "British English often uses \"hoover\" (verb and noun) and \"vacuum cleaner\"; American English uses \"vacuum\" for both the machine and the action.",
+  "mnemonic": "\"Vacuum\" = chân không, tạo lực hút — máy hút bụi hút bụi bằng áp suất thấp.",
+  "usageNotes": [
+    "Pronunciation /ˈvæk.juːm/ có hai âm \"u\"; đọc rõ cả hai.",
+    "Đừng nhầm với \"vacuum\" nghĩa là chân không trong vật lý."
+  ],
+  "relatedWords": [
+    "vacuum cleaner",
+    "hoover",
+    "sweep",
+    "mop",
+    "dust"
+  ],
+  "tags": [
+    "home",
+    "chores",
+    "cleaning"
+  ],
+  "lemma": "vacuum"
+}

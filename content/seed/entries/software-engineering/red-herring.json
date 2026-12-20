@@ -1,0 +1,250 @@
+{
+  "headword": "red herring",
+  "lemma": "red herring",
+  "type": "EXPRESSION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "subtopic": "Misleading clues",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌred ˈher.ɪŋ/",
+    "us": "/ˌrɛd ˈhɛr.ɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Thành ngữ, danh từ đếm được: a red herring / red herrings. Thường đi sau be, turn out to be, prove to be hoặc chase a red herring. Không dùng như tính từ. Phát âm herring giống \"herring\" (cá trích), không đọc là \"hearing\"."
+      },
+      "meaningVi": "Red herring (manh mối đánh lạc hướng): thứ trông như manh mối hoặc nguyên nhân nhưng thật ra không liên quan, khiến người ta đi sai hướng.",
+      "definitionEn": "Something that seems important or helpful but is not, and makes people pay attention to the wrong thing.",
+      "senseNoteVi": "Trong debug, red herring là dấu hiệu gây hiểu lầm: một dòng cảnh báo trong log xuất hiện ngay trước lỗi nhưng vô hại, hoặc một thay đổi gần đây trông đáng ngờ nhưng không phải thủ phạm. Cũng dùng trong truyện trinh thám, tranh luận và chính trị với nghĩa chung: chi tiết gây xao nhãng khỏi vấn đề thật. Nguồn gốc: cá trích hun khói có mùi nồng, dùng để đánh lạc hướng chó săn. Cách dùng kỹ thuật và nghĩa chung giống nhau nên gộp trong một nghĩa.",
+      "synonyms": [
+        {
+          "word": "false lead",
+          "meaningVi": "manh mối sai",
+          "partOfSpeech": "NOUN",
+          "note": "Very close and more literal: a clue that leads you nowhere. Red herring also suggests that something is misleading, sometimes on purpose.",
+          "example": "The suspicious query turned out to be a false lead."
+        },
+        {
+          "word": "distraction",
+          "meaningVi": "thứ gây xao nhãng",
+          "partOfSpeech": "NOUN",
+          "note": "Broader: any thing that takes your attention, even if it is not misleading about the cause. A red herring specifically looks like part of the answer.",
+          "example": "The deprecation warning was a distraction; the real bug was in the cache."
+        },
+        {
+          "word": "decoy",
+          "meaningVi": "mồi nhử",
+          "partOfSpeech": "NOUN",
+          "note": "Stronger: something placed deliberately to attract attention. A red herring can be accidental.",
+          "example": "The attackers used a harmless spike in traffic as a decoy."
+        },
+        {
+          "word": "wrong turn",
+          "meaningVi": "hướng đi sai",
+          "partOfSpeech": "NOUN",
+          "note": "Describes the mistaken step you took, not the misleading thing itself. It is informal and rarely used as a technical term.",
+          "example": "Blaming the network was a wrong turn that cost us an hour."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "turn out to be a red herring",
+          "meaningVi": "hóa ra chỉ là manh mối giả",
+          "example": "The memory spike turned out to be a red herring, because the real problem was a slow database query.",
+          "exampleVi": "Đợt tăng vọt bộ nhớ hóa ra chỉ là manh mối giả, vì vấn đề thật là một truy vấn cơ sở dữ liệu chậm.",
+          "highlights": [
+            "turned out to be a red herring"
+          ]
+        },
+        {
+          "phrase": "chase a red herring",
+          "meaningVi": "đuổi theo manh mối sai",
+          "example": "We spent half a day chasing a red herring in the load balancer logs.",
+          "exampleVi": "Chúng tôi mất nửa ngày đuổi theo một manh mối sai trong log của load balancer.",
+          "highlights": [
+            "chasing a red herring"
+          ]
+        },
+        {
+          "phrase": "a classic red herring",
+          "meaningVi": "một manh mối đánh lạc hướng điển hình",
+          "example": "That warning is a classic red herring; it appears in every healthy build.",
+          "exampleVi": "Cảnh báo đó là một manh mối đánh lạc hướng điển hình; nó xuất hiện ở mọi bản build bình thường.",
+          "highlights": [
+            "a classic red herring"
+          ]
+        },
+        {
+          "phrase": "dismiss something as a red herring",
+          "meaningVi": "bác bỏ điều gì là chi tiết gây lạc hướng",
+          "example": "Don't dismiss the timeout as a red herring until we have checked the retry logic.",
+          "exampleVi": "Đừng vội bác bỏ lỗi timeout là chi tiết gây lạc hướng khi chúng ta chưa kiểm tra logic thử lại.",
+          "highlights": [
+            "dismiss the timeout as a red herring"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident investigation",
+          "en": "The CPU graph looked scary, but it was a red herring; the outage started with an expired certificate.",
+          "vi": "Biểu đồ CPU trông đáng sợ, nhưng đó chỉ là manh mối giả; sự cố bắt đầu từ một chứng chỉ hết hạn.",
+          "highlights": [
+            "red herring"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "Yesterday I suspected the new library, but that was a red herring, so today I'm looking at the build cache.",
+          "vi": "Hôm qua tôi nghi ngờ thư viện mới, nhưng đó là hướng sai, nên hôm nay tôi xem lại bộ nhớ đệm của quá trình build.",
+          "highlights": [
+            "red herring"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem review",
+          "en": "Several red herrings in the logs slowed us down, so we agreed to clean up noisy warnings.",
+          "vi": "Nhiều chi tiết gây lạc hướng trong log đã làm chúng tôi chậm lại, nên chúng tôi thống nhất dọn dẹp các cảnh báo gây nhiễu.",
+          "highlights": [
+            "red herrings"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a book or film you enjoyed",
+          "en": "I love detective stories because the writer always leaves a red herring, so you suspect the wrong person until the very end.",
+          "vi": "Tôi thích truyện trinh thám vì tác giả luôn để lại một manh mối đánh lạc hướng, nên bạn nghi ngờ nhầm người cho đến phút cuối.",
+          "highlights": [
+            "red herring"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government – public debate and policy",
+          "en": "Politicians sometimes raise minor issues as red herrings, which distract voters from the real economic problems.",
+          "vi": "Các chính trị gia đôi khi nêu ra những vấn đề nhỏ như chi tiết đánh lạc hướng, làm cử tri xao nhãng khỏi các vấn đề kinh tế thật sự.",
+          "highlights": [
+            "red herrings"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Fixing a household problem",
+          "en": "I thought the noisy fridge was broken, but the noise was a red herring: a loose shelf was rattling.",
+          "vi": "Tôi tưởng tủ lạnh ồn bị hỏng, nhưng tiếng ồn chỉ là manh mối giả: một cái kệ lỏng đang rung.",
+          "highlights": [
+            "red herring"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "a real clue",
+          "meaningVi": "manh mối thật",
+          "note": "A piece of evidence that leads to the true cause."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "red herring",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "manh mối đánh lạc hướng"
+    },
+    {
+      "word": "herring",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cá trích"
+    },
+    {
+      "word": "a red herring fallacy",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "ngụy biện đánh lạc hướng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be / prove / turn out to be + a red herring",
+      "example": "The error message proved to be a red herring.",
+      "exampleVi": "Thông báo lỗi hóa ra là manh mối đánh lạc hướng."
+    },
+    {
+      "pattern": "chase / follow + a red herring",
+      "example": "Don't follow every red herring in the logs.",
+      "exampleVi": "Đừng đi theo mọi manh mối giả trong log."
+    },
+    {
+      "pattern": "a red herring + for / in + noun",
+      "example": "Cache misses are a red herring in this case.",
+      "exampleVi": "Cache miss chỉ là chi tiết gây lạc hướng trong trường hợp này."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "It was a red fish.",
+      "correct": "It was a red herring.",
+      "explanationVi": "Thành ngữ cố định là \"red herring\"; thay bằng \"red fish\" hay từ khác sẽ không ai hiểu."
+    },
+    {
+      "incorrect": "This clue is red herring.",
+      "correct": "This clue is a red herring.",
+      "explanationVi": "Red herring là danh từ đếm được, cần mạo từ a hoặc dùng số nhiều: red herrings."
+    },
+    {
+      "incorrect": "The bug was red herring to the real cause.",
+      "correct": "The bug was a red herring that hid the real cause.",
+      "explanationVi": "Dùng mệnh đề (that hid ...) thay vì \"to\" để nói nó che khuất điều gì."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "wild goose chase",
+      "explanationVi": "Wild goose chase là hành động tìm kiếm vô vọng, mất công vô ích. Red herring là thứ khiến bạn đi tìm sai chỗ. Thường: chase a red herring → thành wild goose chase.",
+      "example": "Following that red herring turned the whole investigation into a wild goose chase."
+    },
+    {
+      "word": "root cause",
+      "explanationVi": "Root cause là nguyên nhân thật sự. Red herring là thứ trông giống nguyên nhân nhưng không phải.",
+      "example": "The expired token was the root cause; the slow disk was a red herring."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "An established English idiom, used in detective fiction, journalism, politics and engineering. Safe in meetings and writing; a little informal in strict academic prose, though common in essays.",
+  "ukUsNote": "Same in British and American English. Pronunciation: UK /ˌred ˈher.ɪŋ/, US /ˌrɛd ˈhɛr.ɪŋ/; both stress herring.",
+  "mnemonic": "Red herring = cá trích hun khói đỏ, mùi nồng. Tưởng tượng kéo con cá trích ngang đường chó săn đang đánh hơi: chó chạy theo mùi cá thay vì theo con mồi.",
+  "usageNotes": [
+    "Khi ghi chép sự cố, hãy ghi rõ giả thuyết nào đã bị loại là red herring để người sau khỏi lặp lại.",
+    "Cách nói lịch sự khi nghi ngờ đồng nghiệp đang đi sai hướng: \"I wonder if that's a red herring.\"",
+    "Hay dùng với chase / follow / dismiss / prove to be."
+  ],
+  "relatedWords": [
+    "wild goose chase",
+    "root cause",
+    "distraction",
+    "noise",
+    "false positive",
+    "misleading"
+  ],
+  "tags": [
+    "debugging",
+    "idiom",
+    "incident"
+  ]
+}

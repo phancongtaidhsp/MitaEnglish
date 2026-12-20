@@ -1,0 +1,251 @@
+{
+  "headword": "hot path",
+  "lemma": "hot path",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Where the time is spent",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈhɒt ˌpɑːθ/",
+    "us": "/ˈhɑːt ˌpæθ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in",
+          "on"
+        ],
+        "notesVi": "Danh từ đếm được (the hot path, hot paths). Thường đi với in/on: on the hot path (nằm trên đường chạy nóng), in the hot path. Đối lập: cold path.",
+        "plural": "hot paths"
+      },
+      "meaningVi": "Đường chạy nóng (hot path): đoạn code được thực thi rất thường xuyên hoặc nằm trên luồng xử lý quan trọng về hiệu năng, nên chỉ cần chậm một chút cũng ảnh hưởng toàn hệ thống.",
+      "definitionEn": "The part of a program or request flow that runs most often or most affects speed, so even small delays there matter a lot.",
+      "senseNoteVi": "Khi tối ưu hiệu năng, ta đo (profiling) để tìm hot path rồi mới sửa; không đoán mò. Trong kiến trúc, \"on the hot path\" nghĩa là nằm trong luồng phục vụ request của người dùng (ví dụ kiểm tra thanh toán), khác với cold path (job nền, báo cáo, việc ít chạy). Đừng đặt thao tác chậm như gọi mạng đồng bộ vào hot path.",
+      "synonyms": [
+        {
+          "word": "critical path",
+          "meaningVi": "đường găng, đường quan trọng",
+          "partOfSpeech": "NOUN",
+          "note": "Often means the sequence of steps that determines total delay; the hot path is defined by how often it runs.",
+          "example": "The database call sits on the critical path of every login."
+        },
+        {
+          "word": "fast path",
+          "meaningVi": "đường nhanh",
+          "partOfSpeech": "NOUN",
+          "note": "An optimised shortcut for the common case, usually inside the hot path; it is a design choice, not the area itself.",
+          "example": "We added a fast path for requests that are already cached."
+        },
+        {
+          "word": "bottleneck",
+          "meaningVi": "điểm nghẽn",
+          "partOfSpeech": "NOUN",
+          "note": "The slowest part limiting throughput; a hot path may or may not be a bottleneck.",
+          "example": "The serializer is the bottleneck in our export job."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "on the hot path",
+          "meaningVi": "trên đường chạy nóng",
+          "example": "Logging every field on the hot path doubled our latency.",
+          "exampleVi": "Việc log mọi trường trên hot path làm độ trễ tăng gấp đôi.",
+          "highlights": [
+            "on the hot path"
+          ]
+        },
+        {
+          "phrase": "optimise the hot path",
+          "meaningVi": "tối ưu hot path",
+          "example": "We profiled the service and decided to optimise the hot path first.",
+          "exampleVi": "Chúng tôi profile dịch vụ và quyết định tối ưu hot path trước.",
+          "highlights": [
+            "optimise the hot path"
+          ]
+        },
+        {
+          "phrase": "keep something off the hot path",
+          "meaningVi": "giữ khỏi hot path",
+          "example": "Keep audit logging off the hot path by sending it to a queue.",
+          "exampleVi": "Hãy giữ việc ghi audit log khỏi hot path bằng cách đẩy nó vào hàng đợi.",
+          "highlights": [
+            "off the hot path"
+          ]
+        },
+        {
+          "phrase": "a hot path in the code",
+          "meaningVi": "một hot path trong code",
+          "example": "The profiler shows a hot path in the JSON parser.",
+          "exampleVi": "Profiler cho thấy một hot path trong bộ phân tích JSON.",
+          "highlights": [
+            "hot path"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "The flame graph shows that 60 percent of CPU time is spent in one function, so that is our hot path.",
+          "vi": "Flame graph cho thấy 60 phần trăm thời gian CPU nằm ở một hàm, đó chính là hot path của chúng ta.",
+          "highlights": [
+            "hot path"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Please don't make a network call inside the loop; this method is on the hot path and runs for every request.",
+          "vi": "Đừng gọi mạng bên trong vòng lặp; phương thức này nằm trên hot path và chạy cho mọi request.",
+          "highlights": [
+            "hot path"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design discussion",
+          "en": "Sending the email can happen later; let's keep it off the hot path and do it in a background worker.",
+          "vi": "Việc gửi email có thể làm sau; hãy giữ nó khỏi hot path và chạy trong worker nền.",
+          "highlights": [
+            "hot path"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a skill you learned",
+          "en": "One thing I learned is to measure before optimising: I used to guess, but now I look for the hot path with a profiler.",
+          "vi": "Một điều tôi học được là đo trước khi tối ưu: trước đây tôi đoán, giờ tôi dùng profiler để tìm hot path.",
+          "highlights": [
+            "hot path"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – efficiency",
+          "en": "Programmers who improve the hot path of widely used software can save significant energy across millions of devices.",
+          "vi": "Các lập trình viên cải thiện hot path của phần mềm được dùng rộng rãi có thể tiết kiệm đáng kể năng lượng trên hàng triệu thiết bị.",
+          "highlights": [
+            "hot path"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Commute analogy",
+          "en": "My commute has a hot path: the same five-kilometre road I take every day, so a single roadwork there affects me most.",
+          "vi": "Quãng đường đi làm của tôi có một hot path: đoạn đường năm cây số tôi đi mỗi ngày, nên một công trình ở đó ảnh hưởng tôi nhiều nhất.",
+          "highlights": [
+            "hot path"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "cold path",
+          "meaningVi": "đường chạy nguội",
+          "note": "Code that runs rarely or in the background, where speed matters less."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "hot path",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đường chạy nóng"
+    },
+    {
+      "word": "cold path",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đường chạy nguội"
+    },
+    {
+      "word": "hot",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nóng; được dùng nhiều"
+    },
+    {
+      "word": "hotspot",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điểm nóng (nơi tốn nhiều tài nguyên)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be on the hot path",
+      "example": "This lock is on the hot path.",
+      "exampleVi": "Cái khóa này nằm trên hot path."
+    },
+    {
+      "pattern": "move / keep + something + off the hot path",
+      "example": "We moved validation off the hot path.",
+      "exampleVi": "Chúng tôi chuyển việc validate ra khỏi hot path."
+    },
+    {
+      "pattern": "profile + to find + the hot path",
+      "example": "Profile the service to find the hot path.",
+      "exampleVi": "Hãy profile dịch vụ để tìm hot path."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This is the hot code way.",
+      "correct": "This is the hot path.",
+      "explanationVi": "Cụm cố định là hot path, không phải hot way."
+    },
+    {
+      "incorrect": "We should optimise everything because it is all hot path.",
+      "correct": "We should optimise only the hot path, because most code runs rarely.",
+      "explanationVi": "Hot path là phần nhỏ chiếm nhiều thời gian; không phải mọi đoạn code."
+    },
+    {
+      "incorrect": "The hot path means the bug path.",
+      "correct": "The hot path is where the program spends most of its time.",
+      "explanationVi": "Hot path nói về tần suất/tác động hiệu năng, không phải lỗi."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "critical path",
+      "explanationVi": "Critical path (trong quản lý dự án và hiệu năng) là chuỗi bước quyết định tổng thời gian. Hot path là đoạn chạy nhiều nhất. Hai thứ thường trùng nhưng không phải lúc nào cũng vậy.",
+      "example": "The report is on the critical path of the release, but it isn't a hot path."
+    },
+    {
+      "word": "bottleneck",
+      "explanationVi": "Bottleneck là chỗ nghẽn giới hạn thông lượng; hot path là chỗ chạy nhiều. Hot path chưa chắc là bottleneck.",
+      "example": "The hot path is fast enough; the bottleneck is the disk."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ lóng kỹ thuật phổ biến trong performance engineering và game/systems programming.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; khác ở nguyên âm: UK /ɒ/ và /ɑː/, US /ɑː/ và /æ/.",
+  "mnemonic": "Hot = nóng, đường mòn bị giẫm nhiều nên nóng: hot path là con đường mà mọi request đi qua liên tục.",
+  "usageNotes": [
+    "Quy tắc vàng: profile trước, tối ưu hot path sau; đừng tối ưu sớm các đoạn ít chạy.",
+    "Trong code review: \"Is this on the hot path?\" là câu hỏi rất hay gặp.",
+    "Trong hệ thống streaming, tách hot path (xử lý thời gian thực) và cold path (xử lý theo lô)."
+  ],
+  "relatedWords": [
+    "bottleneck",
+    "profiling",
+    "flame graph",
+    "fast path",
+    "premature optimization"
+  ],
+  "tags": [
+    "performance",
+    "profiling",
+    "architecture"
+  ]
+}

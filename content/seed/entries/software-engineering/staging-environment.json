@@ -1,0 +1,259 @@
+{
+  "headword": "staging environment",
+  "lemma": "staging environment",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Deployment",
+  "subtopic": "Environments",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈsteɪ.dʒɪŋ ɪnˌvaɪ.rən.mənt/",
+    "us": "/ˈsteɪ.dʒɪŋ ɪnˌvaɪ.rən.mənt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "on",
+          "in",
+          "to"
+        ],
+        "notesVi": "Danh từ ghép đếm được: a staging environment / the staging environment. Nói gọn: staging (We tested it on staging). Giới từ: on staging, in staging, in the staging environment, to staging. Gần như luôn đi với the vì mỗi dự án thường chỉ có một staging."
+      },
+      "meaningVi": "Môi trường staging (môi trường dàn dựng): bản sao gần giống production, dùng để kiểm thử lần cuối trước khi phát hành, không có người dùng thật và không dùng dữ liệu khách hàng thật.",
+      "definitionEn": "A copy of the live system, set up to be as similar as possible, where a team tests a new version one last time before real users get it.",
+      "senseNoteVi": "Staging nằm giữa test và production: cấu hình, phiên bản dịch vụ, dung lượng hạ tầng càng giống production càng tốt để phát hiện lỗi cấu hình, migration hay hiệu năng. Điểm khác chính với production: không có người dùng thật, dữ liệu giả hoặc đã ẩn danh, và hỏng thì không ai bị ảnh hưởng. Từ \"staging\" xuất phát từ \"stage\" (sân khấu): buổi diễn tập cuối trước khi lên sàn diễn thật. Cẩn thận: staging khác \"test environment\" (rộng hơn, dùng cho kiểm thử tự động và QA) và khác \"UAT\" (nơi người dùng nghiệp vụ nghiệm thu).",
+      "synonyms": [
+        {
+          "word": "staging",
+          "meaningVi": "staging (cách nói gọn)",
+          "partOfSpeech": "NOUN",
+          "note": "Very common shorthand; no article after on or in: \"It's on staging now.\"",
+          "example": "The new build is already on staging."
+        },
+        {
+          "word": "pre-production",
+          "meaningVi": "tiền production",
+          "partOfSpeech": "NOUN",
+          "note": "Almost the same, but it often sounds more formal and can include several environments (such as UAT and performance testing) before production.",
+          "example": "Pre-production mirrors the live database schema."
+        },
+        {
+          "word": "pre-prod",
+          "meaningVi": "pre-prod (viết tắt)",
+          "partOfSpeech": "NOUN",
+          "note": "Informal shortened form of pre-production, used in chat and pipelines.",
+          "example": "Deploy the branch to pre-prod and ping QA."
+        },
+        {
+          "word": "test environment",
+          "meaningVi": "môi trường kiểm thử",
+          "partOfSpeech": "NOUN",
+          "note": "Broader and less strict: any place for testing, even a very different setup from production. Staging is the test environment that deliberately copies production.",
+          "example": "The unit tests ran in a test environment with fake services."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "deploy to the staging environment",
+          "meaningVi": "deploy lên môi trường staging",
+          "example": "The CI pipeline deploys every merged pull request to the staging environment automatically.",
+          "exampleVi": "Pipeline CI tự động deploy mỗi pull request đã merge lên môi trường staging.",
+          "highlights": [
+            "deploys every merged pull request to the staging environment"
+          ]
+        },
+        {
+          "phrase": "test something on staging",
+          "meaningVi": "kiểm thử cái gì đó trên staging",
+          "example": "Please test the migration on staging before we touch customer data.",
+          "exampleVi": "Hãy kiểm thử migration trên staging trước khi chúng ta động đến dữ liệu khách hàng.",
+          "highlights": [
+            "test the migration on staging"
+          ]
+        },
+        {
+          "phrase": "a staging environment that mirrors production",
+          "meaningVi": "môi trường staging giống production",
+          "example": "We need a staging environment that mirrors production, otherwise performance results mean nothing.",
+          "exampleVi": "Chúng ta cần một môi trường staging giống production, nếu không kết quả hiệu năng chẳng có ý nghĩa gì.",
+          "highlights": [
+            "staging environment that mirrors production"
+          ]
+        },
+        {
+          "phrase": "promote from staging to production",
+          "meaningVi": "chuyển từ staging lên production",
+          "example": "If QA signs off, we will promote the build from staging to production on Monday.",
+          "exampleVi": "Nếu QA đồng ý, chúng ta sẽ chuyển bản build từ staging lên production vào thứ Hai.",
+          "highlights": [
+            "promote the build from staging to production"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "The payment fix is ready on the staging environment, so QA can start the final regression tests today.",
+          "vi": "Bản sửa lỗi thanh toán đã sẵn sàng trên môi trường staging, nên QA có thể bắt đầu các bài regression test cuối cùng hôm nay.",
+          "highlights": [
+            "staging environment"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release review",
+          "en": "The memory leak did not show up in the staging environment because it has far less traffic than production.",
+          "vi": "Lỗi rò rỉ bộ nhớ không xuất hiện trong môi trường staging vì lưu lượng ở đó ít hơn production rất nhiều.",
+          "highlights": [
+            "staging environment"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review comment",
+          "en": "Please rehearse this database migration in the staging environment and post the duration in the ticket.",
+          "vi": "Hãy diễn tập migration cơ sở dữ liệu này trong môi trường staging và ghi thời gian chạy vào ticket.",
+          "highlights": [
+            "staging environment"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you prepared for something important",
+          "en": "Before launching our app I tried it in a staging environment, like a dress rehearsal, so any mistakes would not be seen by real customers.",
+          "vi": "Trước khi ra mắt ứng dụng, tôi đã thử nó trong một môi trường staging, giống như buổi tổng duyệt, để mọi sai sót sẽ không bị khách hàng thật nhìn thấy.",
+          "highlights": [
+            "staging environment"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – testing before release",
+          "en": "Public institutions should use a staging environment to check new online services thoroughly before citizens depend on them.",
+          "vi": "Các cơ quan công nên dùng một môi trường staging để kiểm tra kỹ dịch vụ trực tuyến mới trước khi người dân phụ thuộc vào chúng.",
+          "highlights": [
+            "staging environment"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Preparing a presentation",
+          "en": "I practised the whole talk in front of my sister first, a kind of staging environment for my nerves.",
+          "vi": "Tôi luyện cả bài nói trước mặt em gái trước, như một môi trường staging cho sự hồi hộp của mình.",
+          "highlights": [
+            "staging environment"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "production environment",
+          "meaningVi": "môi trường production",
+          "note": "The real system used by customers, where mistakes have real consequences."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "staging environment",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "môi trường staging"
+    },
+    {
+      "word": "staging",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "staging; giai đoạn dàn dựng"
+    },
+    {
+      "word": "stage",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chuẩn bị, đưa lên môi trường chờ (to stage a release)"
+    },
+    {
+      "word": "staged",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được thực hiện theo từng giai đoạn / đã đưa lên staging"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "deploy / push + to staging",
+      "example": "We deployed the branch to staging.",
+      "exampleVi": "Chúng tôi đã deploy nhánh lên staging."
+    },
+    {
+      "pattern": "on / in staging",
+      "example": "The test passes on staging but fails locally.",
+      "exampleVi": "Bài test chạy được trên staging nhưng lỗi ở máy cục bộ."
+    },
+    {
+      "pattern": "verify + something + in staging + before + production",
+      "example": "Verify the fix in staging before production.",
+      "exampleVi": "Hãy xác minh bản sửa trên staging trước khi lên production."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We test with real customers in the staging environment.",
+      "correct": "We test with fake or anonymised data in the staging environment.",
+      "explanationVi": "Staging không có khách hàng thật; nếu dùng người dùng thật thì đó là production hoặc beta."
+    },
+    {
+      "incorrect": "It is a stage environment.",
+      "correct": "It is a staging environment.",
+      "explanationVi": "Danh từ ghép đúng là staging environment (dạng -ing), không phải stage environment."
+    },
+    {
+      "incorrect": "We deploy on the staging environment.",
+      "correct": "We deploy to the staging environment.",
+      "explanationVi": "Deploy to chỉ đích đến của việc deploy; on dùng cho nền tảng (deploy on Kubernetes)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "production environment",
+      "explanationVi": "Production có người dùng thật và dữ liệu thật; hỏng là ảnh hưởng khách hàng. Staging là bản sao để kiểm thử, không có người dùng thật; hỏng chỉ làm chậm đội kiểm thử.",
+      "example": "A bug in staging delays the release, but a bug in the production environment affects customers."
+    },
+    {
+      "word": "test environment",
+      "explanationVi": "Test environment là cách gọi chung cho nơi chạy kiểm thử, có thể rất khác production. Staging cố ý giống production nhất để kiểm tra lần cuối.",
+      "example": "Unit tests run in the test environment, while the final checks run in the staging environment."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Core DevOps vocabulary used in meetings, tickets, pipelines and documentation; in casual chat people just say \"staging\".",
+  "ukUsNote": "Same in British and American English. Staging is /ˈsteɪ.dʒɪŋ/ in both.",
+  "mnemonic": "Stage = sân khấu. Staging environment = buổi tổng duyệt cuối cùng (dress rehearsal) trên sân khấu thử, trước khi diễn thật (production) cho khán giả.",
+  "usageNotes": [
+    "Nên giữ staging giống production về phiên bản, cấu hình và quy mô, nếu không bạn sẽ gặp lỗi chỉ xuất hiện ở production.",
+    "Không đưa dữ liệu khách hàng thật vào staging; hãy dùng dữ liệu giả hoặc đã ẩn danh.",
+    "Luồng điển hình: development → test → staging → production."
+  ],
+  "relatedWords": [
+    "production environment",
+    "development environment",
+    "pre-production",
+    "UAT",
+    "regression test",
+    "dress rehearsal"
+  ],
+  "tags": [
+    "deployment",
+    "environments",
+    "testing"
+  ]
+}

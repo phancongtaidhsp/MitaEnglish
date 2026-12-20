@@ -1,0 +1,250 @@
+{
+  "headword": "proposal",
+  "lemma": "proposal",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Writing up and pitching ideas",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/prəˈpəʊ.zəl/",
+    "us": "/prəˈpoʊ.zəl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "to",
+          "from"
+        ],
+        "notesVi": "Danh từ đếm được: a proposal, two proposals. Giới từ: a proposal for + cái gì / a proposal to + động từ nguyên mẫu (a proposal to migrate to gRPC). Động từ tương ứng: propose (đề xuất). Trọng âm rơi vào âm 2: /prəˈpəʊ.zəl/.",
+        "plural": "proposals"
+      },
+      "meaningVi": "Đề xuất, bản đề xuất: một kế hoạch hoặc ý tưởng được viết ra hoặc trình bày chính thức để người khác xem xét và quyết định.",
+      "definitionEn": "A formal plan or idea that you present to other people so that they can consider it and decide whether to accept it.",
+      "senseNoteVi": "Trong công việc kỹ thuật, proposal thường là một tài liệu ngắn (1–3 trang) nêu vấn đề, giải pháp đề nghị, các phương án thay thế và chi phí, được gửi cho team hoặc tech lead duyệt trước khi bắt tay làm. Nó nhẹ hơn một design doc đầy đủ và có thể bị bác bỏ. Ngoài đời, proposal còn có nghĩa là lời cầu hôn (a marriage proposal).",
+      "synonyms": [
+        {
+          "word": "suggestion",
+          "meaningVi": "gợi ý",
+          "partOfSpeech": "NOUN",
+          "note": "Less formal and usually just an idea, often spoken. A proposal is more developed and usually written or presented.",
+          "example": "Thanks for the suggestion; I'll turn it into a proper write-up next week."
+        },
+        {
+          "word": "pitch",
+          "meaningVi": "bài thuyết phục, lời chào ý tưởng",
+          "partOfSpeech": "NOUN",
+          "note": "Stresses persuading people, often in a short talk. It is more about selling the idea than describing the plan in detail.",
+          "example": "Her pitch convinced the managers to fund a pilot."
+        },
+        {
+          "word": "recommendation",
+          "meaningVi": "khuyến nghị",
+          "partOfSpeech": "NOUN",
+          "note": "Comes from someone who has studied the options and gives advice. A proposal asks for approval of a specific plan.",
+          "example": "The consultant's recommendation was to keep the monolith for now."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "submit a proposal",
+          "meaningVi": "nộp một bản đề xuất",
+          "example": "I'll submit the proposal to the architecture group by Friday.",
+          "exampleVi": "Tôi sẽ nộp bản đề xuất cho nhóm kiến trúc trước thứ Sáu.",
+          "highlights": [
+            "submit the proposal"
+          ]
+        },
+        {
+          "phrase": "a proposal for something",
+          "meaningVi": "một đề xuất về điều gì",
+          "example": "She wrote a proposal for replacing the cron jobs with a workflow engine.",
+          "exampleVi": "Chị ấy viết một đề xuất về việc thay các cron job bằng một workflow engine.",
+          "highlights": [
+            "a proposal for replacing"
+          ]
+        },
+        {
+          "phrase": "put forward a proposal",
+          "meaningVi": "đưa ra một đề xuất",
+          "example": "Minh put forward a proposal to freeze deployments on Fridays.",
+          "exampleVi": "Minh đưa ra đề xuất cấm deploy vào thứ Sáu.",
+          "highlights": [
+            "put forward a proposal"
+          ]
+        },
+        {
+          "phrase": "a proposal is rejected",
+          "meaningVi": "đề xuất bị bác",
+          "example": "Our proposal was rejected because it didn't account for the migration cost.",
+          "exampleVi": "Đề xuất của chúng tôi bị bác vì không tính đến chi phí migration.",
+          "highlights": [
+            "proposal was rejected"
+          ]
+        },
+        {
+          "phrase": "draft a proposal",
+          "meaningVi": "soạn thảo một đề xuất",
+          "example": "I'm drafting a proposal to move our logs to a cheaper storage tier.",
+          "exampleVi": "Tôi đang soạn một đề xuất chuyển log sang tầng lưu trữ rẻ hơn.",
+          "highlights": [
+            "drafting a proposal"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "Before we spend a month on the rewrite, could you share a one-page proposal so the team can comment on the approach?",
+          "vi": "Trước khi tốn một tháng cho việc viết lại, bạn có thể chia sẻ một bản đề xuất một trang để cả team góp ý về hướng tiếp cận không?",
+          "highlights": [
+            "proposal"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack, team channel",
+          "en": "I've posted my proposal for splitting the billing service in the RFC channel; please leave comments by Wednesday.",
+          "vi": "Tôi đã đăng đề xuất tách billing service trong kênh RFC; mọi người vui lòng comment trước thứ Tư.",
+          "highlights": [
+            "proposal"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "One-to-one with a manager",
+          "en": "My manager liked the proposal but asked me to add a rollback plan and a rough estimate before she signs off.",
+          "vi": "Quản lý của tôi thích đề xuất này nhưng yêu cầu tôi bổ sung kế hoạch rollback và ước tính sơ bộ trước khi chị ấy duyệt.",
+          "highlights": [
+            "proposal"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe an idea you suggested at work or school",
+          "en": "Last year I made a proposal to run short English practice sessions before our weekly meeting, and to my surprise everyone agreed to try it.",
+          "vi": "Năm ngoái tôi đưa ra một đề xuất tổ chức các buổi luyện tiếng Anh ngắn trước cuộc họp hàng tuần, và thật bất ngờ là mọi người đều đồng ý thử.",
+          "highlights": [
+            "proposal"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – urban planning",
+          "en": "The city council's proposal to ban private cars from the centre deserves support, provided that frequent and affordable public transport is available first.",
+          "vi": "Đề xuất của hội đồng thành phố về việc cấm ô tô cá nhân vào trung tâm đáng được ủng hộ, với điều kiện là phải có giao thông công cộng thường xuyên và giá phải chăng trước.",
+          "highlights": [
+            "proposal"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Friends planning a trip",
+          "en": "Her proposal was simple: skip the hotel and rent a house by the beach, so we all agreed straight away.",
+          "vi": "Đề xuất của cô ấy rất đơn giản: bỏ khách sạn và thuê một căn nhà ven biển, nên tất cả chúng tôi đồng ý ngay.",
+          "highlights": [
+            "proposal"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "proposal",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đề xuất"
+    },
+    {
+      "word": "propose",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đề xuất, đề nghị"
+    },
+    {
+      "word": "proposer",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người đề xuất"
+    },
+    {
+      "word": "proposed",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được đề xuất (the proposed change)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a proposal to + verb",
+      "example": "The proposal to adopt trunk-based development was approved.",
+      "exampleVi": "Đề xuất áp dụng trunk-based development đã được duyệt."
+    },
+    {
+      "pattern": "a proposal for + noun/-ing",
+      "example": "We need a proposal for handling rate limits.",
+      "exampleVi": "Chúng ta cần một đề xuất để xử lý rate limit."
+    },
+    {
+      "pattern": "make / submit / reject + a proposal",
+      "example": "The committee rejected the proposal.",
+      "exampleVi": "Ủy ban đã bác đề xuất."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will propose you a new approach.",
+      "correct": "I will propose a new approach to you. / I will make you a proposal.",
+      "explanationVi": "Propose không theo cấu trúc propose + người + vật. Dùng propose something (to someone), hoặc make someone a proposal."
+    },
+    {
+      "incorrect": "He did a proposal to change the schema.",
+      "correct": "He made a proposal to change the schema.",
+      "explanationVi": "Proposal đi với make/submit/put forward/draft, không dùng do."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "suggestion",
+      "explanationVi": "Suggestion thường ngắn, bất chính thức và có thể nói miệng. Proposal là kế hoạch cụ thể hơn, thường bằng văn bản và cần người có thẩm quyền duyệt.",
+      "example": "I have a suggestion; let me write it up as a proposal."
+    },
+    {
+      "word": "requirement",
+      "explanationVi": "Requirement là điều bắt buộc phải đáp ứng; proposal là cách bạn đề nghị đáp ứng nó, có thể bị từ chối.",
+      "example": "The requirement is zero downtime; my proposal is a blue-green deploy."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng trong cả văn nói và văn viết công việc. Trong công ty công nghệ, proposal đôi khi được gọi là RFC hoặc design proposal.",
+  "ukUsNote": "The same in British and American English. Spelling is identical.",
+  "mnemonic": "Pro- (về phía trước) + pose (đặt): đặt một ý tưởng ra phía trước để mọi người xem xét.",
+  "usageNotes": [
+    "Trong email, bạn có thể nói: \"I'd like to put forward a proposal\" để mở đầu lịch sự.",
+    "Một proposal tốt nên nêu vấn đề, đề xuất, phương án thay thế, rủi ro và bước tiếp theo.",
+    "Marriage proposal (lời cầu hôn) là nghĩa khác, nên tránh nhầm khi nói với đồng nghiệp."
+  ],
+  "relatedWords": [
+    "RFC",
+    "design doc",
+    "pitch",
+    "approval",
+    "sign off"
+  ],
+  "tags": [
+    "design",
+    "writing",
+    "communication"
+  ]
+}

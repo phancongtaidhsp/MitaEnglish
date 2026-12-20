@@ -1,0 +1,356 @@
+{
+  "headword": "availability",
+  "lemma": "availability",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "How often a system is up and usable",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/əˌveɪ.ləˈbɪl.ə.ti/",
+    "us": "/əˌveɪ.ləˈbɪl.ə.t̬i/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "for"
+        ],
+        "notesVi": "Danh từ không đếm được: availability, không dùng an availability trong nghĩa này. Thường đi với of/for: the availability of the service. Tính từ: available; trạng từ: availably hiếm. Hay đi cùng số phần trăm: 99.9% availability."
+      },
+      "meaningVi": "Độ sẵn sàng (availability): tỷ lệ thời gian một hệ thống hoạt động và người dùng truy cập được.",
+      "definitionEn": "How much of the time a system is working and ready for people to use, often shown as a percentage.",
+      "senseNoteVi": "Một trong các chỉ số độ tin cậy cơ bản. 99.9% availability cho phép khoảng 8,8 giờ ngừng hoạt động mỗi năm. Thường đo bằng uptime so với tổng thời gian. Khác performance (nhanh hay chậm): hệ thống có thể available nhưng chậm.",
+      "synonyms": [
+        {
+          "word": "uptime",
+          "meaningVi": "thời gian hoạt động",
+          "partOfSpeech": "NOUN",
+          "note": "Uptime is the actual time a system was running. Availability is the same idea shown as a proportion and may include whether it worked correctly.",
+          "example": "Last month our uptime was 99.95 percent."
+        },
+        {
+          "word": "reliability",
+          "meaningVi": "độ tin cậy",
+          "partOfSpeech": "NOUN",
+          "note": "Broader: the system works correctly over time. A system can be available but unreliable if it returns wrong data.",
+          "example": "Reliability includes correct results, not just being online."
+        },
+        {
+          "word": "accessibility",
+          "meaningVi": "khả năng truy cập",
+          "partOfSpeech": "NOUN",
+          "note": "Can mean ease of access for users with different needs. In reliability it is not a normal replacement for availability.",
+          "example": "The page accessibility for screen readers was tested separately."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "high availability",
+          "meaningVi": "độ sẵn sàng cao",
+          "example": "The payment service needs high availability, so we run it in three zones.",
+          "exampleVi": "Dịch vụ thanh toán cần độ sẵn sàng cao, nên chúng tôi chạy nó ở ba vùng.",
+          "highlights": [
+            "high availability"
+          ]
+        },
+        {
+          "phrase": "improve availability",
+          "meaningVi": "cải thiện độ sẵn sàng",
+          "example": "Adding a read replica helped improve availability during maintenance.",
+          "exampleVi": "Thêm một bản sao chỉ đọc đã giúp cải thiện độ sẵn sàng trong lúc bảo trì.",
+          "highlights": [
+            "improve availability"
+          ]
+        },
+        {
+          "phrase": "service availability",
+          "meaningVi": "độ sẵn sàng của dịch vụ",
+          "example": "Service availability dropped below our target after the bad deployment.",
+          "exampleVi": "Độ sẵn sàng của dịch vụ giảm xuống dưới mục tiêu sau lần triển khai lỗi.",
+          "highlights": [
+            "Service availability"
+          ]
+        },
+        {
+          "phrase": "an availability target",
+          "meaningVi": "mục tiêu độ sẵn sàng",
+          "example": "We set an availability target of 99.9 percent for the public API.",
+          "exampleVi": "Chúng tôi đặt mục tiêu độ sẵn sàng 99,9 phần trăm cho API công khai.",
+          "highlights": [
+            "an availability target"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "With one database node, our availability is limited to whatever that machine can give us, so we need failover.",
+          "vi": "Với một node cơ sở dữ liệu, độ sẵn sàng của chúng ta bị giới hạn bởi những gì cái máy đó mang lại, nên cần failover.",
+          "highlights": [
+            "availability"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer meeting",
+          "en": "The customer asked for 99.99 percent availability, which leaves less than an hour of downtime per year.",
+          "vi": "Khách hàng yêu cầu độ sẵn sàng 99,99 phần trăm, tức là chỉ còn dưới một giờ ngừng hoạt động mỗi năm.",
+          "highlights": [
+            "availability"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Monthly report",
+          "en": "Availability was 99.97 percent this month, but latency during peak hours still needs work.",
+          "vi": "Độ sẵn sàng tháng này là 99,97 phần trăm, nhưng độ trễ vào giờ cao điểm vẫn cần cải thiện.",
+          "highlights": [
+            "Availability"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology in daily life",
+          "en": "People expect online banking to have almost perfect availability, because even a short outage can cause a lot of stress.",
+          "vi": "Mọi người mong ngân hàng trực tuyến gần như luôn sẵn sàng, vì chỉ một sự cố ngắn cũng gây nhiều căng thẳng.",
+          "highlights": [
+            "availability"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – digital public services",
+          "en": "The availability of essential government services online must be guaranteed, because many citizens depend on them for everyday tasks.",
+          "vi": "Sự sẵn sàng của các dịch vụ công thiết yếu trực tuyến phải được bảo đảm, vì nhiều người dân phụ thuộc vào chúng cho công việc hằng ngày.",
+          "highlights": [
+            "availability"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "downtime",
+          "meaningVi": "thời gian ngừng hoạt động",
+          "note": "The time when the system is not usable."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "for"
+        ],
+        "notesVi": "Danh từ không đếm được. Người: share/check your availability; vật: the availability of tickets/housing. Cụm hay gặp: subject to availability (tuỳ tình trạng còn hàng), depends on availability."
+      },
+      "meaningVi": "Sự rảnh rỗi / sự có sẵn: người có thời gian để gặp hay làm việc, hoặc thứ gì đó có thể mua, thuê, dùng được.",
+      "definitionEn": "Whether a person is free to do something at a certain time, or whether something can be got or used.",
+      "senseNoteVi": "Với người: dùng khi hẹn lịch (let me know your availability). Với vật: hàng hoá, chỗ ở, tài nguyên (the availability of affordable housing). Cụm subject to availability thường thấy trong khách sạn, vé, ưu đãi.",
+      "synonyms": [
+        {
+          "word": "free time",
+          "meaningVi": "thời gian rảnh",
+          "partOfSpeech": "NOUN",
+          "note": "Plain everyday phrase. In emails about meetings, availability sounds more professional.",
+          "example": "I don't have much free time during exam week."
+        },
+        {
+          "word": "supply",
+          "meaningVi": "nguồn cung",
+          "partOfSpeech": "NOUN",
+          "note": "About goods or resources in an economy. It does not describe a person's free time.",
+          "example": "The supply of skilled engineers is limited in the city."
+        },
+        {
+          "word": "accessibility",
+          "meaningVi": "mức độ tiếp cận",
+          "partOfSpeech": "NOUN",
+          "note": "Focus on how easily people can reach or use something, not whether it exists.",
+          "example": "The accessibility of public transport affects where people choose to live."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "check availability",
+          "meaningVi": "kiểm tra lịch rảnh / tình trạng còn hàng",
+          "example": "Let me check availability and get back to you with a few time slots.",
+          "exampleVi": "Để tôi kiểm tra lịch rảnh rồi gửi lại cho bạn vài khung giờ.",
+          "highlights": [
+            "check availability"
+          ]
+        },
+        {
+          "phrase": "share your availability",
+          "meaningVi": "cho biết lịch rảnh của bạn",
+          "example": "Please share your availability for next week so we can book the interview.",
+          "exampleVi": "Hãy cho biết lịch rảnh của bạn tuần sau để chúng tôi đặt lịch phỏng vấn.",
+          "highlights": [
+            "share your availability"
+          ]
+        },
+        {
+          "phrase": "subject to availability",
+          "meaningVi": "tuỳ tình trạng còn chỗ / còn hàng",
+          "example": "The upgrade is free, subject to availability at check-in.",
+          "exampleVi": "Việc nâng hạng phòng là miễn phí, tuỳ tình trạng còn phòng lúc nhận phòng.",
+          "highlights": [
+            "subject to availability"
+          ]
+        },
+        {
+          "phrase": "limited availability",
+          "meaningVi": "số lượng hoặc thời gian có hạn",
+          "example": "Tickets for the tournament have limited availability, so book early.",
+          "exampleVi": "Vé giải đấu có số lượng hạn chế, nên hãy đặt sớm.",
+          "highlights": [
+            "limited availability"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Scheduling an interview",
+          "en": "Could you send me your availability for Thursday or Friday? The hiring manager is flexible.",
+          "vi": "Bạn có thể gửi cho tôi lịch rảnh vào thứ Năm hoặc thứ Sáu được không? Quản lý tuyển dụng khá linh hoạt.",
+          "highlights": [
+            "availability"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project planning",
+          "en": "Our availability in December is limited because half of the team will be on leave during Tet preparation.",
+          "vi": "Lịch rảnh của chúng tôi trong tháng Mười hai bị hạn chế vì một nửa nhóm sẽ nghỉ phép trong thời gian chuẩn bị Tết.",
+          "highlights": [
+            "availability"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Booking a badminton court",
+          "en": "I'll call the sports centre to ask about court availability on Saturday evening.",
+          "vi": "Tôi sẽ gọi trung tâm thể thao hỏi xem tối thứ Bảy còn sân trống không.",
+          "highlights": [
+            "availability"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "unavailability",
+          "meaningVi": "sự không rảnh / không có sẵn",
+          "note": "Used less often; many people say \"not available\" instead."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "availability",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "độ sẵn sàng, sự rảnh/có sẵn"
+    },
+    {
+      "word": "available",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "sẵn sàng, rảnh, có sẵn"
+    },
+    {
+      "word": "unavailable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không sẵn sàng"
+    },
+    {
+      "word": "availably",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "hiếm dùng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "availability + of + noun",
+      "example": "The availability of cloud regions affects our design.",
+      "exampleVi": "Việc có sẵn các vùng cloud ảnh hưởng đến thiết kế của chúng tôi."
+    },
+    {
+      "pattern": "x percent availability",
+      "example": "We promise 99.9 percent availability.",
+      "exampleVi": "Chúng tôi cam kết độ sẵn sàng 99,9 phần trăm."
+    },
+    {
+      "pattern": "be subject to availability",
+      "example": "Rooms are subject to availability.",
+      "exampleVi": "Phòng tuỳ thuộc vào tình trạng còn trống."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have 99.9% availabilities.",
+      "correct": "We have 99.9% availability.",
+      "explanationVi": "Availability không đếm được, không thêm s."
+    },
+    {
+      "incorrect": "The availability of the server is slowly.",
+      "correct": "The availability of the server is low.",
+      "explanationVi": "Availability là danh từ nên dùng tính từ low/high, không dùng slowly."
+    },
+    {
+      "incorrect": "Send me your available.",
+      "correct": "Send me your availability.",
+      "explanationVi": "Available là tính từ; cần danh từ availability sau your."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "uptime",
+      "explanationVi": "Uptime là thời gian hệ thống chạy được tính bằng giờ hoặc phần trăm. Availability là khái niệm rộng hơn, đôi khi tính cả việc người dùng thực sự dùng được, không chỉ máy đang chạy.",
+      "example": "A server can show 100% uptime but poor availability if every request returns an error."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được ở mọi mức độ trang trọng. Trong kỹ thuật là chỉ số độ tin cậy; trong công việc văn phòng là cách lịch sự để hỏi lịch rảnh.",
+  "ukUsNote": "No difference between British and American spelling. US /əˌveɪ.ləˈbɪl.ə.t̬i/ with a flapped t.",
+  "mnemonic": "Available + -ity: tính chất \"có sẵn\". Nhớ: bao nhiêu phần trăm thời gian hệ thống \"có mặt\" khi bạn cần.",
+  "usageNotes": [
+    "Nói 99.9% là \"three nines\" (ba số chín); 99.99% là \"four nines\".",
+    "Trong email hẹn lịch: \"Please let me know your availability.\"",
+    "Phân biệt availability (có truy cập được) với latency (nhanh hay chậm)."
+  ],
+  "relatedWords": [
+    "uptime",
+    "downtime",
+    "reliability",
+    "failover",
+    "redundancy"
+  ],
+  "tags": [
+    "reliability",
+    "sla",
+    "metrics",
+    "scheduling"
+  ]
+}

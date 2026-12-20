@@ -1,0 +1,246 @@
+{
+  "headword": "scale out",
+  "lemma": "scale out",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Handling growth by adding machines",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌskeɪl ˈaʊt/",
+    "us": "/ˌskeɪl ˈaʊt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "scales out",
+          "pastSimple": "scaled out",
+          "pastParticiple": "scaled out",
+          "presentParticiple": "scaling out",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to",
+          "across"
+        ],
+        "notesVi": "Vừa nội động vừa ngoại động: The cluster scaled out. / We scaled out the workers (tách được: scaled the workers out). Thường đi với to + số lượng: scale out to 20 nodes. Danh từ/tính từ: scale-out (a scale-out architecture). Trái nghĩa: scale in. Khác scale up (tăng sức mạnh một máy)."
+      },
+      "meaningVi": "Scale out (mở rộng theo chiều ngang): tăng khả năng xử lý bằng cách thêm nhiều máy/instance chạy song song, thay vì làm một máy mạnh hơn.",
+      "definitionEn": "To handle more load by adding more machines or copies of a service, instead of making one machine bigger.",
+      "senseNoteVi": "Còn gọi là horizontal scaling. Phù hợp với dịch vụ stateless (không giữ trạng thái), đứng sau load balancer; trong Kubernetes là tăng số replica. Cái giá phải trả là sự phức tạp: dữ liệu dùng chung, nhất quán, chia phiên. Trái với scale up (vertical scaling): nâng cấu hình một máy.",
+      "synonyms": [
+        {
+          "word": "scale horizontally",
+          "meaningVi": "mở rộng theo chiều ngang",
+          "partOfSpeech": "PHRASE",
+          "note": "Same meaning, a bit more formal and common in documentation. Scale out is the everyday phrasal verb in conversation.",
+          "example": "The stateless API scales horizontally behind the load balancer."
+        },
+        {
+          "word": "add more nodes",
+          "meaningVi": "thêm node",
+          "partOfSpeech": "PHRASE",
+          "note": "Describes the concrete action. It does not name the strategy, so it is less technical than scale out.",
+          "example": "If the queue keeps growing, we can add more nodes to the consumer group."
+        },
+        {
+          "word": "expand capacity",
+          "meaningVi": "mở rộng năng lực xử lý",
+          "partOfSpeech": "PHRASE",
+          "note": "General: it can also mean upgrading a single machine, so it does not say how the capacity is increased.",
+          "example": "We need to expand capacity before the sale starts on Friday."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "scale out horizontally",
+          "meaningVi": "mở rộng theo chiều ngang",
+          "example": "When traffic doubles, we can scale out horizontally by adding replicas.",
+          "exampleVi": "Khi lưu lượng tăng gấp đôi, chúng ta có thể mở rộng theo chiều ngang bằng cách thêm replica.",
+          "highlights": [
+            "scale out horizontally"
+          ]
+        },
+        {
+          "phrase": "scale out to N nodes",
+          "meaningVi": "mở rộng ra N node",
+          "example": "The cluster scaled out to thirty nodes during the campaign.",
+          "exampleVi": "Cụm đã mở rộng ra ba mươi node trong suốt chiến dịch.",
+          "highlights": [
+            "scaled out to thirty nodes"
+          ]
+        },
+        {
+          "phrase": "scale out the workers",
+          "meaningVi": "mở rộng số worker",
+          "example": "Let's scale out the workers before the nightly batch starts.",
+          "exampleVi": "Hãy mở rộng số worker trước khi batch ban đêm bắt đầu.",
+          "highlights": [
+            "scale out the workers"
+          ]
+        },
+        {
+          "phrase": "a scale-out architecture",
+          "meaningVi": "kiến trúc mở rộng ngang",
+          "example": "A scale-out architecture needs services that keep no local state.",
+          "exampleVi": "Kiến trúc mở rộng ngang cần các service không giữ trạng thái cục bộ.",
+          "highlights": [
+            "scale-out architecture"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "Because the API is stateless, we can simply scale out instead of buying a bigger database server for every spike.",
+          "vi": "Vì API không giữ trạng thái, chúng ta có thể đơn giản scale out thay vì mua máy chủ database lớn hơn cho mỗi đợt tăng đột biến.",
+          "highlights": [
+            "scale out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel",
+          "en": "The autoscaler scaled out to twelve pods in two minutes, but the database became the next limit.",
+          "vi": "Autoscaler đã scale out lên mười hai pod trong hai phút, nhưng database trở thành giới hạn kế tiếp.",
+          "highlights": [
+            "scaled out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Capacity planning",
+          "en": "Scaling out the consumers won't help if every message goes to a single partition.",
+          "vi": "Scale out các consumer sẽ không giúp gì nếu mọi thông điệp đều vào một partition.",
+          "highlights": [
+            "Scaling out"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time a system got very busy",
+          "en": "When our website had a flash sale, we scaled out by adding more servers, and honestly it was like opening extra checkout lanes in a supermarket.",
+          "vi": "Khi website của chúng tôi có đợt flash sale, chúng tôi đã scale out bằng cách thêm máy chủ, và thật ra nó giống như mở thêm quầy thanh toán trong siêu thị.",
+          "highlights": [
+            "scaled out"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – digital infrastructure",
+          "en": "Online services that anticipate sudden demand can scale out across many inexpensive machines, which is generally more resilient than relying on one powerful server.",
+          "vi": "Các dịch vụ trực tuyến lường trước nhu cầu tăng đột ngột có thể mở rộng trên nhiều máy rẻ tiền, thường bền vững hơn việc dựa vào một máy chủ mạnh.",
+          "highlights": [
+            "scale out"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Restaurant analogy",
+          "en": "The café scaled out for the festival by opening two extra stalls next to the main shop.",
+          "vi": "Quán cà phê đã mở rộng cho lễ hội bằng cách mở thêm hai gian hàng cạnh cửa hàng chính.",
+          "highlights": [
+            "scaled out"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "scale in",
+          "meaningVi": "thu hẹp theo chiều ngang",
+          "note": "Remove instances when the load drops. Also called scale down in some tools, but scale down often means making one machine smaller."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "scale out",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "mở rộng theo chiều ngang"
+    },
+    {
+      "word": "scale-out",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "kiểu mở rộng ngang (a scale-out design)"
+    },
+    {
+      "word": "scale in",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "thu hẹp theo chiều ngang"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "scale out + to + number",
+      "example": "We scaled out to eight replicas.",
+      "exampleVi": "Chúng tôi đã scale out lên tám replica."
+    },
+    {
+      "pattern": "scale + object + out",
+      "example": "Scale the workers out before the batch starts.",
+      "exampleVi": "Hãy scale các worker ra trước khi batch bắt đầu."
+    },
+    {
+      "pattern": "be able to scale out",
+      "example": "The design must be able to scale out without downtime.",
+      "exampleVi": "Thiết kế phải có khả năng scale out mà không gây downtime."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We scaled out the server by adding more RAM.",
+      "correct": "We scaled up the server by adding more RAM.",
+      "explanationVi": "Thêm RAM/CPU cho một máy là scale up. Scale out là thêm nhiều máy hoặc instance."
+    },
+    {
+      "incorrect": "The database can scale out easily because it is stateless.",
+      "correct": "The API can scale out easily because it is stateless.",
+      "explanationVi": "Scale out dễ với dịch vụ stateless. Database có trạng thái nên scale out phức tạp hơn nhiều (sharding, replication)."
+    },
+    {
+      "incorrect": "We need scale out the cluster.",
+      "correct": "We need to scale out the cluster.",
+      "explanationVi": "Sau need phải có to + động từ nguyên mẫu."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "scale up",
+      "explanationVi": "Scale up: làm một máy mạnh hơn (thêm CPU, RAM); scale out: thêm nhiều máy. Hai khái niệm này hay bị lẫn trong tiếng Việt vì đều dịch là 'mở rộng'. Lưu ý: scale up cũng có thể dùng nghĩa chung là mở rộng hoạt động.",
+      "example": "Scaling up hit the limit of the biggest instance, so we had to scale out instead."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ thông dụng trong thiết kế hệ thống, DevOps và phỏng vấn system design.",
+  "ukUsNote": "Không khác biệt Anh–Mỹ.",
+  "mnemonic": "Out = ra ngoài, sang hai bên. Scale out là nhân ra theo chiều ngang, như thêm nhiều quầy thu ngân đứng cạnh nhau. Scale up = đi lên, một máy cao hơn.",
+  "usageNotes": [
+    "Trong Kubernetes: kubectl scale --replicas=10 là scale out; thay đổi resource requests là scale up.",
+    "Câu hỏi phỏng vấn: 'How would you scale this out?'. Trả lời: stateless service, load balancer, partition dữ liệu.",
+    "Scale out cần giải quyết trạng thái dùng chung: session, cache, khóa phân tán."
+  ],
+  "relatedWords": [
+    "scale up",
+    "horizontal scaling",
+    "load balancer",
+    "replica",
+    "autoscaling"
+  ],
+  "tags": [
+    "scaling",
+    "infrastructure",
+    "architecture"
+  ]
+}

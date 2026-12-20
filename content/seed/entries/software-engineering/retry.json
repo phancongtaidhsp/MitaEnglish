@@ -1,0 +1,353 @@
+{
+  "headword": "retry",
+  "lemma": "retry",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "Trying failed operations again",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌriːˈtraɪ/",
+    "us": "/ˌriːˈtraɪ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "retries",
+          "pastSimple": "retried",
+          "pastParticiple": "retried",
+          "presentParticiple": "retrying",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "on",
+          "with",
+          "after"
+        ],
+        "notesVi": "Ngoại động từ và nội động từ: retry a request / the request retries. Trong code, hay thêm giới từ: retry on failure, retry with backoff, retry after 5 seconds. Dạng rút gọn không có gì đặc biệt: retries, retried, retrying."
+      },
+      "meaningVi": "Thử lại (retry): chạy lại một thao tác đã thất bại, hy vọng lần sau thành công.",
+      "definitionEn": "To try an action again after it has failed, such as sending a request or running a job.",
+      "senseNoteVi": "Retry thường dùng cho lỗi tạm thời (mạng chập chờn, timeout). Không nên retry mù quáng: có thể làm quá tải hệ thống (retry storm) hoặc thực hiện thao tác hai lần nếu không idempotent. Hay đi với backoff, jitter, max attempts.",
+      "synonyms": [
+        {
+          "word": "try again",
+          "meaningVi": "thử lại",
+          "partOfSpeech": "VERB",
+          "note": "The everyday phrase. Retry is the shorter technical word, used for code and requests.",
+          "example": "The page says to try again in a few minutes."
+        },
+        {
+          "word": "reattempt",
+          "meaningVi": "làm lại lần nữa",
+          "partOfSpeech": "VERB",
+          "note": "More formal and rare in conversation. It does not suggest automatic repetition.",
+          "example": "You may reattempt the payment after twenty-four hours."
+        },
+        {
+          "word": "rerun",
+          "meaningVi": "chạy lại",
+          "partOfSpeech": "VERB",
+          "note": "Starting the whole job or test again, not only the failed step. Retry can repeat just one call.",
+          "example": "I reran the pipeline and it passed this time."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "retry a request",
+          "meaningVi": "gửi lại một request",
+          "example": "The client will retry a request up to three times before it gives up.",
+          "exampleVi": "Client sẽ gửi lại một request tối đa ba lần trước khi bỏ cuộc.",
+          "highlights": [
+            "retry a request"
+          ]
+        },
+        {
+          "phrase": "retry with backoff",
+          "meaningVi": "thử lại với khoảng chờ tăng dần",
+          "example": "We retry with exponential backoff, so we don't overload a service that is already struggling.",
+          "exampleVi": "Chúng tôi thử lại với backoff luỹ thừa, để không làm quá tải một dịch vụ vốn đã khó khăn.",
+          "highlights": [
+            "retry with exponential backoff"
+          ]
+        },
+        {
+          "phrase": "retry on failure",
+          "meaningVi": "thử lại khi lỗi",
+          "example": "The job is set to retry on failure, but only for network errors.",
+          "exampleVi": "Job được đặt để thử lại khi lỗi, nhưng chỉ với lỗi mạng.",
+          "highlights": [
+            "retry on failure"
+          ]
+        },
+        {
+          "phrase": "automatically retry",
+          "meaningVi": "tự động thử lại",
+          "example": "The SDK will automatically retry when the server returns a 503.",
+          "exampleVi": "SDK sẽ tự động thử lại khi server trả về lỗi 503.",
+          "highlights": [
+            "automatically retry"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "If the call times out, we retry once, but the payment request needs an idempotency key first.",
+          "vi": "Nếu lời gọi bị timeout, chúng ta thử lại một lần, nhưng request thanh toán cần idempotency key trước.",
+          "highlights": [
+            "retry"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel",
+          "en": "Please don't keep retrying the deployment; each attempt restarts the pods and makes the outage worse.",
+          "vi": "Xin đừng cứ thử lại việc triển khai; mỗi lần đều khởi động lại các pod và làm sự cố tệ hơn.",
+          "highlights": [
+            "retrying"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging a flaky test",
+          "en": "The test failed because the first call hit a cold cache; it passed after I retried it.",
+          "vi": "Bài test lỗi vì lần gọi đầu rơi vào cache nguội; nó đã qua sau khi tôi chạy lại.",
+          "highlights": [
+            "retried"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you solved a problem",
+          "en": "When my internet dropped during an online exam, I kept refreshing and retrying until the page finally loaded.",
+          "vi": "Khi mạng của tôi rớt trong lúc thi trực tuyến, tôi cứ làm mới và thử lại cho đến khi trang cuối cùng cũng tải được.",
+          "highlights": [
+            "retrying"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – resilience of systems",
+          "en": "Well-designed online services retry failed operations automatically, so that users rarely notice temporary network problems.",
+          "vi": "Các dịch vụ trực tuyến được thiết kế tốt tự động thử lại những thao tác thất bại, để người dùng hiếm khi nhận ra các sự cố mạng tạm thời.",
+          "highlights": [
+            "retry"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "give up",
+          "meaningVi": "bỏ cuộc",
+          "note": "To stop trying after failure instead of attempting again."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "retries",
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Danh từ đếm được: a retry, two retries. Trong cấu hình: max retries, retry count, retry policy, retry logic. Thường nhấn trọng âm đầu: /ˈriː.traɪ/."
+      },
+      "meaningVi": "Lần thử lại / cơ chế thử lại (retry): một lần thử thêm của thao tác thất bại, hoặc cấu hình điều khiển việc thử lại.",
+      "definitionEn": "A further attempt at something that failed, or the setting or code that controls how often that happens.",
+      "senseNoteVi": "Hay thấy trong cấu hình và tài liệu: retry policy (chính sách), retry limit (giới hạn), max retries (số lần tối đa), retry storm (bão thử lại: nhiều client thử lại cùng lúc làm sập hệ thống).",
+      "synonyms": [
+        {
+          "word": "reattempt",
+          "meaningVi": "lần thử lại",
+          "partOfSpeech": "NOUN",
+          "note": "A formal word for one more try. It is not used for the configuration.",
+          "example": "The second reattempt also failed."
+        },
+        {
+          "word": "second attempt",
+          "meaningVi": "lần thử thứ hai",
+          "partOfSpeech": "NOUN",
+          "note": "Plain and exact; it names only the next try, not the retry setting.",
+          "example": "The second attempt succeeded."
+        },
+        {
+          "word": "retry policy",
+          "meaningVi": "chính sách thử lại",
+          "partOfSpeech": "NOUN",
+          "note": "The rules about how many times and how long to wait. It describes the setting, not one attempt.",
+          "example": "Our retry policy allows five attempts."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "max retries",
+          "meaningVi": "số lần thử lại tối đa",
+          "example": "We set max retries to three; after that, the message goes to a dead-letter queue.",
+          "exampleVi": "Chúng tôi đặt số lần thử lại tối đa là ba; sau đó thông điệp được chuyển vào hàng đợi dead-letter.",
+          "highlights": [
+            "max retries"
+          ]
+        },
+        {
+          "phrase": "retry logic",
+          "meaningVi": "logic thử lại",
+          "example": "The retry logic had a bug, so it kept sending the same request every millisecond.",
+          "exampleVi": "Logic thử lại bị lỗi, nên nó cứ gửi cùng một request mỗi mili giây.",
+          "highlights": [
+            "retry logic"
+          ]
+        },
+        {
+          "phrase": "a retry storm",
+          "meaningVi": "bão thử lại",
+          "example": "One slow database caused a retry storm that took down three other services.",
+          "exampleVi": "Một cơ sở dữ liệu chậm gây ra một bão thử lại làm sập ba dịch vụ khác.",
+          "highlights": [
+            "a retry storm"
+          ]
+        },
+        {
+          "phrase": "a retry policy",
+          "meaningVi": "chính sách thử lại",
+          "example": "The retry policy waits longer after each failed attempt.",
+          "exampleVi": "Chính sách thử lại chờ lâu hơn sau mỗi lần thất bại.",
+          "highlights": [
+            "retry policy"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem",
+          "en": "The root cause was a retry storm: every client sent a retry at the same second after the database came back.",
+          "vi": "Nguyên nhân gốc là bão thử lại: mọi client gửi lần thử lại vào cùng một giây sau khi cơ sở dữ liệu hoạt động trở lại.",
+          "highlights": [
+            "retry"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Configuration review",
+          "en": "Why is the retry limit set to fifty? Three should be more than enough for a temporary network error.",
+          "vi": "Sao giới hạn thử lại lại đặt là năm mươi? Ba lần là quá đủ cho một lỗi mạng tạm thời.",
+          "highlights": [
+            "retry"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Online ticket booking",
+          "en": "The ticket website showed a retry button after the payment error, but I was afraid of paying twice.",
+          "vi": "Trang web bán vé hiện nút thử lại sau lỗi thanh toán, nhưng tôi sợ bị trừ tiền hai lần.",
+          "highlights": [
+            "retry"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "retry",
+      "partOfSpeech": "VERB",
+      "meaningVi": "thử lại"
+    },
+    {
+      "word": "retry",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lần thử lại"
+    },
+    {
+      "word": "retries",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "các lần thử lại (số nhiều)"
+    },
+    {
+      "word": "retryable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có thể thử lại"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "retry + something",
+      "example": "Retry the request.",
+      "exampleVi": "Thử lại request."
+    },
+    {
+      "pattern": "retry + with + backoff",
+      "example": "Retry with jitter.",
+      "exampleVi": "Thử lại với jitter."
+    },
+    {
+      "pattern": "set max retries to + number",
+      "example": "Set max retries to three.",
+      "exampleVi": "Đặt số lần thử lại tối đa là ba."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We retried again.",
+      "correct": "We retried. / We tried again.",
+      "explanationVi": "Re- đã mang nghĩa \"lại\", nên không cần thêm again."
+    },
+    {
+      "incorrect": "The system retry the request.",
+      "correct": "The system retries the request.",
+      "explanationVi": "Ngôi thứ ba số ít: retries (đổi y thành ies)."
+    },
+    {
+      "incorrect": "We do many retry.",
+      "correct": "We do many retries.",
+      "explanationVi": "Danh từ số nhiều của retry là retries."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "retrace",
+      "explanationVi": "Retry là thử lại hành động. Retrace là lần theo lại đường đi cũ (retrace your steps). Dễ nhầm vì cùng tiền tố re-.",
+      "example": "If the build fails, retry it; if you lose your keys, retrace your steps."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật phổ biến. Trong văn nói đời thường dùng try again; dạng danh từ retry thường chỉ gặp trong cấu hình, log và tài liệu.",
+  "ukUsNote": "Same in British and American English. The verb stress is /ˌriːˈtraɪ/; for the noun many speakers stress the first syllable /ˈriː.traɪ/.",
+  "mnemonic": "Re- (lại) + try (thử) = retry: thử lại. Nhớ \"retry\" cần đi đôi với \"backoff\": thử lại nhưng đợi chút.",
+  "usageNotes": [
+    "Luôn cân nhắc idempotency khi retry thao tác có tác dụng phụ.",
+    "Hay đi với exponential backoff và jitter để tránh retry storm.",
+    "Chỉ retry lỗi tạm thời (timeout, 503), không retry lỗi người dùng (400)."
+  ],
+  "relatedWords": [
+    "idempotent",
+    "backoff",
+    "timeout",
+    "dead-letter queue",
+    "circuit breaker"
+  ],
+  "tags": [
+    "reliability",
+    "networking",
+    "errors"
+  ]
+}

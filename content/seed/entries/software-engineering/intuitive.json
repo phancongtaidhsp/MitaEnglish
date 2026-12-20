@@ -1,0 +1,254 @@
+{
+  "headword": "intuitive",
+  "lemma": "intuitive",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Usability",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ɪnˈtjuː.ɪ.tɪv/",
+    "us": "/ɪnˈtuː.ə.t̬ɪv/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": "more intuitive",
+        "superlative": "most intuitive",
+        "prepositions": [
+          "to",
+          "for"
+        ],
+        "notesVi": "Tính từ có thể so sánh: more intuitive, most intuitive. Mẫu: intuitive to use / for users; an intuitive interface. Trạng từ: intuitively. Cũng chỉ người nhạy cảm, trực giác tốt (an intuitive person)."
+      },
+      "meaningVi": "Trực quan, dễ hiểu ngay (intuitive): dễ dùng và dễ hiểu mà không cần hướng dẫn hay giải thích nhiều.",
+      "definitionEn": "Easy to understand or use naturally, without needing instructions or long explanations.",
+      "senseNoteVi": "Dùng nhiều khi đánh giá UI, API, CLI, tên hàm: an intuitive API là API mà đoán cũng đúng cách dùng. Người nói thường dùng để khen thiết kế; not intuitive là lời chê lịch sự. Lưu ý: \"intuitive\" mang tính chủ quan, nên nên kèm lý do hoặc ví dụ.",
+      "synonyms": [
+        {
+          "word": "user-friendly",
+          "meaningVi": "thân thiện với người dùng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Focuses on how pleasant a product is for non-experts. Intuitive is about being understood without learning.",
+          "example": "The new dashboard is more user-friendly."
+        },
+        {
+          "word": "self-explanatory",
+          "meaningVi": "tự giải thích",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Something that needs no extra explanation because the meaning is clear. It is narrower, often used for labels and names.",
+          "example": "The error message is self-explanatory."
+        },
+        {
+          "word": "straightforward",
+          "meaningVi": "đơn giản, dễ hiểu",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Easy and direct, with no complicated steps. It can describe a task, while intuitive often describes a design.",
+          "example": "Setting up the CLI is straightforward."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "an intuitive interface",
+          "meaningVi": "một giao diện trực quan",
+          "example": "Users praised the intuitive interface, which needs almost no training.",
+          "exampleVi": "Người dùng khen giao diện trực quan, gần như không cần đào tạo.",
+          "highlights": [
+            "intuitive interface"
+          ]
+        },
+        {
+          "phrase": "an intuitive API",
+          "meaningVi": "một API dễ đoán, dễ dùng",
+          "example": "A good SDK has an intuitive API, so you can guess the method names.",
+          "exampleVi": "Một SDK tốt có API trực quan, nên bạn có thể đoán được tên phương thức.",
+          "highlights": [
+            "an intuitive API"
+          ]
+        },
+        {
+          "phrase": "intuitive to use",
+          "meaningVi": "dễ dùng một cách tự nhiên",
+          "example": "The editor is powerful, but it isn't very intuitive to use at first.",
+          "exampleVi": "Trình soạn thảo mạnh, nhưng lúc đầu không dễ dùng một cách tự nhiên.",
+          "highlights": [
+            "intuitive to use"
+          ]
+        },
+        {
+          "phrase": "not very intuitive",
+          "meaningVi": "không trực quan lắm",
+          "example": "The flag names are not very intuitive, so please add examples to the help text.",
+          "exampleVi": "Tên các flag không trực quan lắm, nên hãy thêm ví dụ vào phần help.",
+          "highlights": [
+            "not very intuitive"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review of a public API",
+          "en": "I'd rename this method to cancelOrder; processVoid is not intuitive, and nobody will find it.",
+          "vi": "Tôi sẽ đổi tên phương thức này thành cancelOrder; processVoid không trực quan, và sẽ không ai tìm ra nó.",
+          "highlights": [
+            "intuitive"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review – CLI",
+          "en": "Compared with the old script, the new command line is far more intuitive: the verbs match what people already type in git.",
+          "vi": "So với script cũ, dòng lệnh mới trực quan hơn nhiều: các động từ giống với những gì mọi người vẫn gõ trong git.",
+          "highlights": [
+            "more intuitive"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Product feedback meeting",
+          "en": "Our users in Europe found the settings page hard to navigate, so we're redesigning it to be more intuitive.",
+          "vi": "Người dùng châu Âu thấy trang cài đặt khó điều hướng, nên chúng tôi thiết kế lại để trực quan hơn.",
+          "highlights": [
+            "intuitive"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a useful app",
+          "en": "The app is really intuitive, so even my grandmother learned to book a taxi with it in five minutes.",
+          "vi": "Ứng dụng này rất trực quan, đến mức bà tôi cũng học cách đặt taxi chỉ trong năm phút.",
+          "highlights": [
+            "intuitive"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – elderly people",
+          "en": "To help older people use digital services, companies should design intuitive interfaces with large buttons and clear instructions.",
+          "vi": "Để giúp người lớn tuổi dùng các dịch vụ số, các công ty nên thiết kế giao diện trực quan với nút lớn và hướng dẫn rõ ràng.",
+          "highlights": [
+            "intuitive"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Buying a camera",
+          "en": "This camera has an intuitive menu, so I could take good photos without reading the manual.",
+          "vi": "Máy ảnh này có menu trực quan, nên tôi chụp được ảnh đẹp mà không cần đọc hướng dẫn.",
+          "highlights": [
+            "intuitive"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "confusing",
+          "meaningVi": "gây rối",
+          "note": "Hard to understand or follow."
+        },
+        {
+          "word": "counterintuitive",
+          "meaningVi": "phản trực giác",
+          "note": "Different from what you would naturally expect."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "intuitive",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "trực quan, dễ hiểu"
+    },
+    {
+      "word": "intuitively",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách trực giác"
+    },
+    {
+      "word": "intuition",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "trực giác"
+    },
+    {
+      "word": "counterintuitive",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "phản trực giác"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be intuitive to + V",
+      "example": "The tool is intuitive to use.",
+      "exampleVi": "Công cụ này dễ dùng một cách tự nhiên."
+    },
+    {
+      "pattern": "be intuitive for + people",
+      "example": "The layout is intuitive for beginners.",
+      "exampleVi": "Bố cục này trực quan với người mới."
+    },
+    {
+      "pattern": "It is not intuitive that + clause",
+      "example": "It's not intuitive that this call returns a list.",
+      "exampleVi": "Việc lời gọi này trả về một danh sách không trực quan."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The app is very intuition.",
+      "correct": "The app is very intuitive.",
+      "explanationVi": "Intuition là danh từ (trực giác); tính từ là intuitive."
+    },
+    {
+      "incorrect": "It is intuitive for me to understand.",
+      "correct": "It is easy for me to understand.",
+      "explanationVi": "Intuitive mô tả sản phẩm hay thiết kế, ít khi dùng để nói \"tôi hiểu\"; dùng easy to understand."
+    },
+    {
+      "incorrect": "It's an instinct design.",
+      "correct": "It's an intuitive design.",
+      "explanationVi": "Instinct là danh từ; instinctive/intuitive mới là tính từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "instinctive",
+      "explanationVi": "Instinctive: theo bản năng, phản ứng tự động (instinctive reaction). Intuitive: hiểu ngay mà không cần suy luận hay hướng dẫn, nhất là với thiết kế.",
+      "example": "I made an instinctive move to catch the shuttle; the app's layout was intuitive."
+    },
+    {
+      "word": "user-friendly",
+      "explanationVi": "User-friendly nhấn mạnh sự dễ chịu khi dùng; intuitive nhấn mạnh dùng được ngay mà không cần học.",
+      "example": "The tool is user-friendly, but a few options still aren't intuitive."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong đánh giá sản phẩm và thiết kế; dùng được cả văn nói và viết.",
+  "ukUsNote": "Cách viết giống nhau; phát âm US thường là /ɪnˈtuː.ə.t̬ɪv/ (flapped t), UK /ɪnˈtjuː.ɪ.tɪv/.",
+  "mnemonic": "Intuition = trực giác. Intuitive = \"hợp trực giác\": bạn không cần nghĩ, tay tự biết bấm vào đâu.",
+  "usageNotes": [
+    "Khi review API, dùng \"It's not very intuitive\" thay vì \"It's bad\" để góp ý lịch sự.",
+    "Ý \"phản trực giác\" dùng counterintuitive (counterintuitive behaviour).",
+    "Nên kèm lý do cụ thể: \"It's intuitive because the names follow the REST conventions\"."
+  ],
+  "relatedWords": [
+    "user-friendly",
+    "usability",
+    "self-explanatory",
+    "counterintuitive",
+    "developer experience"
+  ],
+  "tags": [
+    "design",
+    "usability"
+  ]
+}

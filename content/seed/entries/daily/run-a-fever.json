@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "priority": 4,
+  "headword": "run a fever",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "topic": "Health",
+  "subtopic": "Symptoms",
+  "pronunciation": {
+    "uk": "/ˌrʌn ə ˈfiːvə/",
+    "us": "/ˌrʌn ə ˈfiːvɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "runs a fever",
+          "pastSimple": "ran a fever",
+          "pastParticiple": "run a fever",
+          "presentParticiple": "running a fever",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Chủ ngữ là người: \"She is running a fever.\" Thường dùng thì tiếp diễn khi đang sốt; nói \"a fever\" hoặc \"a high fever\", không nói \"a fevers\". Người Anh thường nói \"have a temperature\"."
+      },
+      "meaningVi": "Bị sốt, có thân nhiệt cao hơn bình thường.",
+      "definitionEn": "To have a body temperature that is higher than normal because of illness.",
+      "senseNoteVi": "Dùng khi nói về bệnh nhân (bản thân, con nhỏ, đồng nghiệp). Thường kèm mức độ: \"a slight fever\", \"a high fever\", \"a low-grade fever\" (sốt nhẹ kéo dài).",
+      "synonyms": [
+        {
+          "word": "have a fever",
+          "meaningVi": "bị sốt",
+          "partOfSpeech": "COLLOCATION",
+          "note": "The most neutral and common choice; run a fever focuses a little more on the temperature being raised for a period.",
+          "example": "My daughter has a fever, so I will stay home today."
+        },
+        {
+          "word": "have a temperature",
+          "meaningVi": "bị sốt (cách nói của người Anh)",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Common in British English; in American English it sounds incomplete without \"high\".",
+          "example": "The nurse said I had a temperature and sent me home."
+        },
+        {
+          "word": "be feverish",
+          "meaningVi": "hâm hấp sốt, người nóng ran",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes how you feel (hot, shivery) and not always a measured temperature.",
+          "example": "He felt feverish after the flight and went to bed early."
+        },
+        {
+          "word": "be burning up",
+          "meaningVi": "nóng như lửa, sốt cao",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and exaggerated; it suggests a very high temperature.",
+          "example": "Touch her forehead, she is burning up."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "run a high fever",
+          "meaningVi": "sốt cao",
+          "example": "The little boy ran a high fever for two days, so we took him to the hospital.",
+          "exampleVi": "Cậu bé sốt cao suốt hai ngày nên chúng tôi đưa cháu đến bệnh viện.",
+          "highlights": [
+            "ran a high fever"
+          ]
+        },
+        {
+          "phrase": "run a low-grade fever",
+          "meaningVi": "sốt nhẹ kéo dài",
+          "example": "I have been running a low-grade fever since Monday.",
+          "exampleVi": "Từ thứ Hai đến giờ tôi bị sốt nhẹ.",
+          "highlights": [
+            "running a low-grade fever"
+          ]
+        },
+        {
+          "phrase": "run a slight fever",
+          "meaningVi": "hơi sốt",
+          "example": "She ran a slight fever last night but felt fine this morning.",
+          "exampleVi": "Tối qua cô ấy hơi sốt nhưng sáng nay thấy ổn.",
+          "highlights": [
+            "ran a slight fever"
+          ]
+        },
+        {
+          "phrase": "run a fever of 39 degrees",
+          "meaningVi": "sốt 39 độ",
+          "example": "He was running a fever of 39 degrees when he arrived at the clinic.",
+          "exampleVi": "Anh ấy sốt 39 độ khi đến phòng khám.",
+          "highlights": [
+            "running a fever of 39 degrees"
+          ]
+        },
+        {
+          "phrase": "keep running a fever",
+          "meaningVi": "cứ sốt hoài",
+          "example": "If you keep running a fever after three days, see a doctor.",
+          "exampleVi": "Nếu bạn vẫn sốt sau ba ngày thì hãy đi khám.",
+          "highlights": [
+            "keep running a fever"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Telling the team lead you are sick",
+          "en": "Sorry, I can't join the sprint review today. I'm running a fever and the doctor told me to rest.",
+          "vi": "Xin lỗi, hôm nay tôi không dự sprint review được. Tôi đang sốt và bác sĩ bảo tôi nghỉ ngơi.",
+          "highlights": [
+            "running a fever"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to a manager",
+          "en": "My son ran a fever overnight, so I'll be offline until I take him to the clinic.",
+          "vi": "Con trai tôi bị sốt đêm qua nên tôi sẽ offline cho đến khi đưa cháu đi khám.",
+          "highlights": [
+            "ran a fever"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Office wellness policy",
+          "en": "If you run a fever, please work from home until it is gone so you do not pass it on to others.",
+          "vi": "Nếu bạn bị sốt, hãy làm việc ở nhà cho đến khi hết sốt để không lây cho người khác.",
+          "highlights": [
+            "run a fever"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Health",
+          "en": "When I was a kid, I often ran a fever after getting caught in the rain, and my mother would put a cool towel on my forehead.",
+          "vi": "Hồi nhỏ tôi hay bị sốt sau khi dính mưa, và mẹ tôi thường đặt khăn mát lên trán tôi.",
+          "highlights": [
+            "ran a fever"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Public health",
+          "en": "Schools should require students who run a fever to stay at home in order to limit the spread of infectious diseases.",
+          "vi": "Trường học nên yêu cầu học sinh bị sốt ở nhà để hạn chế sự lây lan của các bệnh truyền nhiễm.",
+          "highlights": [
+            "run a fever"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Calling a friend",
+          "en": "I think I'm running a fever, my head hurts and I keep shivering.",
+          "vi": "Mình nghĩ mình đang sốt, đầu đau và cứ run lên.",
+          "highlights": [
+            "running a fever"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "fever",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cơn sốt"
+    },
+    {
+      "word": "feverish",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "hâm hấp sốt"
+    },
+    {
+      "word": "feverishly",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách hối hả (nghĩa bóng)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be + running a (high/slight) fever",
+      "example": "The patient is running a high fever.",
+      "exampleVi": "Bệnh nhân đang sốt cao."
+    },
+    {
+      "pattern": "run a fever of + number + degrees",
+      "example": "She ran a fever of 38.5 degrees.",
+      "exampleVi": "Cô ấy sốt 38,5 độ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I am running fever.",
+      "correct": "I am running a fever.",
+      "explanationVi": "Cần mạo từ \"a\": \"a fever\" (đếm được trong cụm này)."
+    },
+    {
+      "incorrect": "I am having fever since yesterday.",
+      "correct": "I have been running a fever since yesterday.",
+      "explanationVi": "Với \"since\" dùng hiện tại hoàn thành (tiếp diễn); và nhớ mạo từ \"a\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "catch a cold / come down with",
+      "explanationVi": "\"Run a fever\" chỉ triệu chứng sốt đang có; \"come down with\" hoặc \"catch\" nói về việc bắt đầu mắc bệnh.",
+      "example": "I came down with the flu and ran a fever for three days."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; common in both speech and medical writing. In casual speech people often just say \"I have a fever\".",
+  "ukUsNote": "Both varieties use \"run a fever\". British speakers also say \"have a temperature\" and \"run a temperature\".",
+  "mnemonic": "\"Run\" ở đây giống động cơ đang chạy: cơ thể \"chạy\" ở nhiệt độ cao hơn bình thường.",
+  "usageNotes": [
+    "Thân nhiệt khoảng 38°C (100.4°F) trở lên thường được coi là sốt.",
+    "Dùng thì tiếp diễn khi đang sốt: \"She is running a fever\"."
+  ],
+  "relatedWords": [
+    "temperature",
+    "thermometer",
+    "chills",
+    "paracetamol"
+  ],
+  "tags": [
+    "health",
+    "symptom"
+  ],
+  "lemma": "run a fever"
+}

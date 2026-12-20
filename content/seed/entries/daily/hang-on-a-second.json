@@ -1,0 +1,237 @@
+{
+  "headword": "hang on a second",
+  "lemma": "hang on a second",
+  "type": "EXPRESSION",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Everyday phrases",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌhæŋ ɒn ə ˈsek.ənd/",
+    "us": "/ˌhæŋ ɑːn ə ˈsek.ənd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "hangs on",
+          "pastSimple": "hung on",
+          "pastParticiple": "hung on",
+          "presentParticiple": "hanging on",
+          "irregular": true
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "on"
+        ],
+        "notesVi": "Mệnh lệnh thân mật dựa trên phrasal verb \"hang on\" (chờ). Thay a second bằng a minute / a sec / a moment. Hang bất quy tắc: hang – hung – hung (nghĩa này)."
+      },
+      "meaningVi": "Chờ một chút nhé, đợi tôi một giây.",
+      "definitionEn": "Used to ask someone to wait for a very short time, or to stop them while you check or think about something.",
+      "senseNoteVi": "Rất phổ biến trong hội thoại, điện thoại và họp online. Cũng dùng để ngắt lời ai: \"Hang on, that's not right\" (Khoan đã, cái đó không đúng). Thân mật hơn \"please bear with me\".",
+      "synonyms": [
+        {
+          "word": "hold on",
+          "meaningVi": "chờ chút",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Almost the same; common on the phone, and in American English it is slightly more usual.",
+          "example": "Hold on, I'll get him for you."
+        },
+        {
+          "word": "wait a second",
+          "meaningVi": "đợi một giây",
+          "partOfSpeech": "VERB",
+          "note": "A little more direct; it can sound like an order if you do not smile.",
+          "example": "Wait a second, I need to find my charger."
+        },
+        {
+          "word": "just a sec",
+          "meaningVi": "chờ xíu",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Shorter and very casual; mostly spoken or in chat messages.",
+          "example": "Just a sec, I'm opening the file now."
+        },
+        {
+          "word": "one moment",
+          "meaningVi": "xin chờ một lát",
+          "partOfSpeech": "EXPRESSION",
+          "note": "More polite and formal; fits customer service and meetings.",
+          "example": "One moment, please, while I check your booking."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "hang on a minute",
+          "meaningVi": "chờ một phút",
+          "example": "Hang on a minute, I think I forgot to attach the file.",
+          "exampleVi": "Chờ một phút, hình như tôi quên đính kèm tệp.",
+          "highlights": [
+            "Hang on a minute"
+          ]
+        },
+        {
+          "phrase": "hang on a sec",
+          "meaningVi": "chờ xíu",
+          "example": "Hang on a sec, my phone is ringing.",
+          "exampleVi": "Chờ xíu, điện thoại tôi đang đổ chuông.",
+          "highlights": [
+            "Hang on a sec"
+          ]
+        },
+        {
+          "phrase": "hang on, let me",
+          "meaningVi": "khoan, để tôi",
+          "example": "Hang on, let me share my screen.",
+          "exampleVi": "Khoan, để tôi chia sẻ màn hình.",
+          "highlights": [
+            "Hang on, let me"
+          ]
+        },
+        {
+          "phrase": "hang on, that's",
+          "meaningVi": "khoan, cái đó",
+          "example": "Hang on, that's not what we agreed last week.",
+          "exampleVi": "Khoan, cái đó không phải điều chúng ta đã thống nhất tuần trước.",
+          "highlights": [
+            "Hang on, that's"
+          ]
+        },
+        {
+          "phrase": "hang on a moment",
+          "meaningVi": "chờ một lát",
+          "example": "Could you hang on a moment while I connect the call?",
+          "exampleVi": "Bạn có thể chờ một lát trong khi tôi kết nối cuộc gọi không?",
+          "highlights": [
+            "hang on a moment"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Video call",
+          "en": "Hang on a second, I think you're on mute. Can you say that again?",
+          "vi": "Chờ một chút, hình như bạn đang tắt mic. Bạn nói lại được không?",
+          "highlights": [
+            "Hang on a second"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging with a teammate",
+          "en": "Hang on a second, the logs show two requests with the same ID. Let me check why.",
+          "vi": "Khoan đã, log hiện hai request có cùng ID. Để tôi kiểm tra vì sao.",
+          "highlights": [
+            "Hang on a second"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Phone call with a client",
+          "en": "Hang on a second, I'll put you through to our billing team.",
+          "vi": "Xin chờ một chút, tôi sẽ nối máy sang bộ phận thanh toán.",
+          "highlights": [
+            "Hang on a second"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Phone calls",
+          "en": "When I call my parents, my mum often says, \"Hang on a second,\" because she is looking for her glasses.",
+          "vi": "Khi tôi gọi cho bố mẹ, mẹ tôi thường nói \"Chờ một chút\" vì bà đang tìm kính.",
+          "highlights": [
+            "Hang on a second"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Communication",
+          "en": "In formal writing, speakers' phrases such as hang on a second are avoided, and polite alternatives such as one moment are preferred.",
+          "vi": "Trong văn viết trang trọng, người ta tránh các cụm nói như \"hang on a second\" và ưu tiên cách nói lịch sự như \"one moment\".",
+          "highlights": [
+            "hang on a second"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At home",
+          "en": "Hang on a second, I'll just grab my keys and then we can leave.",
+          "vi": "Chờ một chút, để tôi lấy chìa khóa rồi chúng ta đi.",
+          "highlights": [
+            "Hang on a second"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "hang on",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "chờ; bám chặt"
+    },
+    {
+      "word": "hang-up",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "nỗi ám ảnh, vướng mắc"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "Hang on a + short time word",
+      "example": "Hang on a minute, I'll be right back.",
+      "exampleVi": "Chờ một phút, tôi quay lại ngay."
+    },
+    {
+      "pattern": "Hang on, + question or objection",
+      "example": "Hang on, who invited him?",
+      "exampleVi": "Khoan đã, ai mời anh ta vậy?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Hang on me a second.",
+      "correct": "Hang on a second. / Bear with me for a second.",
+      "explanationVi": "Không thêm \"me\" sau hang on; nếu muốn nói \"kiên nhẫn với tôi\" thì dùng \"bear with me\"."
+    },
+    {
+      "incorrect": "Hang up a second.",
+      "correct": "Hang on a second.",
+      "explanationVi": "Hang up nghĩa là cúp máy, trái nghĩa với việc chờ trong cuộc gọi."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "hold on / bear with me",
+      "explanationVi": "Hold on gần như cùng nghĩa nhưng hơi trung tính. Bear with me lịch sự hơn, dùng khi bạn cần nhiều thời gian hơn để giải thích hoặc xử lý. Hang on a second thân mật nhất; trong họp với khách hàng nên chọn one moment hoặc bear with me.",
+      "example": "Hang on a second, you said Friday? Sorry, bear with me while I check the calendar."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Informal, spoken and common in chats. In more formal settings use \"one moment, please\" or \"please bear with me\".",
+  "ukUsNote": "Both varieties use hang on; American English also says hold on very often, while British English uses hang on and hold on about equally.",
+  "mnemonic": "Hang on = \"treo lại\" — cứ giữ nguyên máy, đừng đi đâu trong một giây.",
+  "usageNotes": [
+    "Hang on có thể dùng để ngắt lời hoặc phản đối: \"Hang on, that's wrong.\"",
+    "Trong nhắn tin, người ta viết \"hang on\" hoặc \"gimme a sec\" để thông báo sẽ quay lại ngay."
+  ],
+  "relatedWords": [
+    "hold on",
+    "wait a minute",
+    "just a sec",
+    "bear with me"
+  ],
+  "tags": [
+    "expression",
+    "phone",
+    "informal"
+  ]
+}

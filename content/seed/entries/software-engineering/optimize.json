@@ -1,0 +1,256 @@
+{
+  "headword": "optimize",
+  "lemma": "optimize",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Making things faster or cheaper",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈɒp.tɪ.maɪz/",
+    "us": "/ˈɑːp.tə.maɪz/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "optimizes",
+          "pastSimple": "optimized",
+          "pastParticiple": "optimized",
+          "presentParticiple": "optimizing",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "by"
+        ],
+        "notesVi": "Ngoại động từ: optimize + something (+ for + goal). Anh-Anh viết optimise/optimised/optimising. Mẫu: optimize a query for speed; optimize by caching. Danh từ: optimization."
+      },
+      "meaningVi": "Tối ưu hóa: cải tiến cái gì để nó chạy tốt nhất có thể, thường là nhanh hơn, rẻ hơn hoặc dùng ít tài nguyên hơn.",
+      "definitionEn": "To change something so that it works as well as possible, usually faster, cheaper or using fewer resources.",
+      "senseNoteVi": "Trong kỹ thuật là việc rất hàng ngày: optimize a query, a build, an image, cloud cost. Khác với \"fix\": hệ thống đang đúng nhưng ta làm nó tốt hơn theo một tiêu chí (optimize for latency / for cost / for readability). Lưu ý \"premature optimization\" (tối ưu quá sớm) đã có mục riêng. Nghĩa chung: optimize your time, optimize your resume (SEO...).",
+      "synonyms": [
+        {
+          "word": "improve",
+          "meaningVi": "cải thiện",
+          "partOfSpeech": "VERB",
+          "note": "Very general and not limited to speed or cost; optimize means improving against a clear goal.",
+          "example": "We improved the onboarding flow after the survey."
+        },
+        {
+          "word": "streamline",
+          "meaningVi": "tinh gọn, làm gọn quy trình",
+          "partOfSpeech": "VERB",
+          "note": "Best for processes with unnecessary steps; it is less about technical speed.",
+          "example": "The new checklist streamlines the release process."
+        },
+        {
+          "word": "fine-tune",
+          "meaningVi": "tinh chỉnh",
+          "partOfSpeech": "VERB",
+          "note": "Suggests small final adjustments to settings; optimising may involve larger changes.",
+          "example": "We fine-tuned the garbage collector settings."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "optimize for",
+          "meaningVi": "tối ưu cho (mục tiêu)",
+          "example": "We optimized the schema for read-heavy workloads.",
+          "exampleVi": "Chúng tôi tối ưu schema cho khối lượng công việc nặng về đọc.",
+          "highlights": [
+            "optimized the schema for"
+          ]
+        },
+        {
+          "phrase": "optimize a query",
+          "meaningVi": "tối ưu một câu truy vấn",
+          "example": "Adding an index was the easiest way to optimize the slow query.",
+          "exampleVi": "Thêm index là cách dễ nhất để tối ưu câu truy vấn chậm.",
+          "highlights": [
+            "optimize the slow query"
+          ]
+        },
+        {
+          "phrase": "optimize performance",
+          "meaningVi": "tối ưu hiệu năng",
+          "example": "The team spent a sprint trying to optimize performance of the search page.",
+          "exampleVi": "Nhóm dành một sprint để tối ưu hiệu năng trang tìm kiếm.",
+          "highlights": [
+            "optimize performance"
+          ]
+        },
+        {
+          "phrase": "optimize costs",
+          "meaningVi": "tối ưu chi phí",
+          "example": "By right-sizing instances we optimized costs without hurting reliability.",
+          "exampleVi": "Bằng cách chọn đúng cỡ instance, chúng tôi tối ưu chi phí mà không ảnh hưởng độ tin cậy.",
+          "highlights": [
+            "optimized costs"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "This ticket is to optimize the image upload so that it uses less memory on mobile devices.",
+          "vi": "Ticket này là để tối ưu việc upload ảnh sao cho dùng ít bộ nhớ hơn trên thiết bị di động.",
+          "highlights": [
+            "optimize"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Database review",
+          "en": "Before you optimize that query, run EXPLAIN and check whether an index is already being used.",
+          "vi": "Trước khi tối ưu câu truy vấn đó, hãy chạy EXPLAIN và kiểm tra xem đã dùng index chưa.",
+          "highlights": [
+            "optimize"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Cloud cost meeting",
+          "en": "Our goal this quarter is to optimize AWS spending by moving batch jobs to spot instances.",
+          "vi": "Mục tiêu quý này của chúng ta là tối ưu chi phí AWS bằng cách chuyển các batch job sang spot instance.",
+          "highlights": [
+            "optimize"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Time management",
+          "en": "I try to optimize my mornings by preparing my clothes and my bag the night before.",
+          "vi": "Tôi cố tối ưu các buổi sáng bằng cách chuẩn bị quần áo và túi từ tối hôm trước.",
+          "highlights": [
+            "optimize"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business – productivity",
+          "en": "Companies should optimise their working hours, because shorter, focused schedules can increase output without exhausting employees.",
+          "vi": "Các công ty nên tối ưu giờ làm việc, vì lịch làm ngắn và tập trung có thể tăng sản lượng mà không làm nhân viên kiệt sức.",
+          "highlights": [
+            "optimise"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel planning",
+          "en": "I used a map app to optimize our route so that we could visit all five temples in one afternoon.",
+          "vi": "Tôi dùng ứng dụng bản đồ để tối ưu lộ trình nên chúng tôi ghé được cả năm ngôi chùa trong một buổi chiều.",
+          "highlights": [
+            "optimize"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "degrade",
+          "meaningVi": "làm xấu đi",
+          "note": "To make performance or quality worse over time."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "optimize",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tối ưu hóa"
+    },
+    {
+      "word": "optimization",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tối ưu hóa"
+    },
+    {
+      "word": "optimal",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "tối ưu, tốt nhất"
+    },
+    {
+      "word": "optimizer",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bộ tối ưu (ví dụ query optimizer)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "optimize + something + for + goal",
+      "example": "Optimize the build for speed.",
+      "exampleVi": "Hãy tối ưu build cho tốc độ."
+    },
+    {
+      "pattern": "optimize + by + V-ing",
+      "example": "We optimized the page by lazy-loading images.",
+      "exampleVi": "Chúng tôi tối ưu trang bằng cách tải ảnh theo yêu cầu."
+    },
+    {
+      "pattern": "be optimized + for + noun",
+      "example": "The index is optimized for range queries.",
+      "exampleVi": "Index được tối ưu cho các truy vấn khoảng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We optimized for improve the speed.",
+      "correct": "We optimized for speed. / We optimized to improve the speed.",
+      "explanationVi": "Sau for dùng danh từ; muốn chỉ mục đích bằng động từ thì dùng to + V."
+    },
+    {
+      "incorrect": "We need to optimal the query.",
+      "correct": "We need to optimize the query.",
+      "explanationVi": "Optimal là tính từ; động từ là optimize."
+    },
+    {
+      "incorrect": "The code is optimized to the speed.",
+      "correct": "The code is optimized for speed.",
+      "explanationVi": "Giới từ đúng là for (mục tiêu), không phải to."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "improve",
+      "explanationVi": "Improve là cải thiện nói chung. Optimize nhấn vào việc đạt mức tốt nhất theo một tiêu chí cụ thể (tốc độ, chi phí), thường bằng đo đạc.",
+      "example": "We improved the UI but optimized the database queries."
+    },
+    {
+      "word": "premature optimization",
+      "explanationVi": "Premature optimization là tối ưu quá sớm, khi chưa đo hay chưa cần; đây là lời cảnh báo, không phải việc tối ưu bình thường.",
+      "example": "Optimize after profiling, not before."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được trong kỹ thuật lẫn đời sống và kinh doanh (optimize your schedule). Hơi trang trọng hơn \"make better\".",
+  "ukUsNote": "Mỹ: optimize/optimization; Anh: optimise/optimisation (cả hai dạng đều được hiểu; dự án dùng một cách nhất quán).",
+  "mnemonic": "Optim- giống \"optimal\"/\"optimum\" = tốt nhất; thêm -ize = làm cho trở nên tốt nhất.",
+  "usageNotes": [
+    "Hãy nêu rõ tiêu chí: \"optimize for latency\", \"optimize for cost\", \"optimize for readability\".",
+    "Tối ưu nên dựa trên số đo (benchmark, profiler), không dựa trên cảm tính.",
+    "Câu cảnh báo kinh điển: \"Don't optimize prematurely.\""
+  ],
+  "relatedWords": [
+    "premature optimization",
+    "profiling",
+    "benchmark",
+    "bottleneck",
+    "streamline"
+  ],
+  "tags": [
+    "performance",
+    "cost",
+    "engineering-practice"
+  ]
+}

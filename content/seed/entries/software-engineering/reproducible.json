@@ -1,0 +1,246 @@
+{
+  "headword": "reproducible",
+  "lemma": "reproducible",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Testing",
+  "subtopic": "Bugs, builds and results that can be recreated",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌriː.prəˈdjuː.sə.bəl/",
+    "us": "/ˌriː.prəˈduː.sə.bəl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "by",
+          "on"
+        ],
+        "notesVi": "Tính từ, thường không so sánh. Viết reproducible (không phải reproduceable). Trạng từ: reproducibly; danh từ: reproducibility. Đi với by: reproducible by anyone; on: reproducible on staging."
+      },
+      "meaningVi": "Có thể tái tạo, tái hiện được: làm lại (hoặc bởi người khác) vẫn cho cùng kết quả hoặc cùng lỗi.",
+      "definitionEn": "Able to be done again, by you or by someone else, with the same result.",
+      "senseNoteVi": "Trong lập trình, lỗi reproducible là lỗi mà bạn gây ra lại được theo các bước rõ ràng; chỉ khi đó mới sửa và kiểm chứng được. Build reproducible: cùng mã nguồn cho ra cùng tệp nhị phân. Trong khoa học: thí nghiệm có thể được nhóm khác lặp lại. Đừng nhầm với reproductive (thuộc sinh sản).",
+      "synonyms": [
+        {
+          "word": "repeatable",
+          "meaningVi": "có thể lặp lại",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Means you can do it again yourself; reproducible usually adds that others can too.",
+          "example": "The benchmark is repeatable on my laptop."
+        },
+        {
+          "word": "replicable",
+          "meaningVi": "có thể tái lập",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "More formal and common in science; it often means another team can repeat the study.",
+          "example": "The results were replicable in two independent labs."
+        },
+        {
+          "word": "deterministic",
+          "meaningVi": "có tính xác định",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Related but not the same: deterministic describes the system; reproducible describes whether the result can be recreated.",
+          "example": "A deterministic simulation makes the crash reproducible."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a reproducible bug",
+          "meaningVi": "một lỗi tái hiện được",
+          "example": "A reproducible bug is half fixed, because you can test your change straight away.",
+          "exampleVi": "Một lỗi tái hiện được coi như đã sửa một nửa, vì bạn có thể kiểm tra thay đổi ngay.",
+          "highlights": [
+            "A reproducible bug"
+          ]
+        },
+        {
+          "phrase": "a reproducible build",
+          "meaningVi": "bản build tái lập được",
+          "example": "Reproducible builds help us confirm that the binary matches the source code.",
+          "exampleVi": "Các bản build tái lập được giúp chúng tôi xác nhận tệp nhị phân khớp với mã nguồn.",
+          "highlights": [
+            "Reproducible builds"
+          ]
+        },
+        {
+          "phrase": "reproducible results",
+          "meaningVi": "kết quả tái lập được",
+          "example": "Without a fixed environment we cannot get reproducible results.",
+          "exampleVi": "Nếu không cố định môi trường, chúng ta không thể có kết quả tái lập được.",
+          "highlights": [
+            "reproducible results"
+          ]
+        },
+        {
+          "phrase": "a minimal reproducible example",
+          "meaningVi": "ví dụ tối giản để tái hiện lỗi",
+          "example": "Please attach a minimal reproducible example to the issue.",
+          "exampleVi": "Vui lòng đính kèm một ví dụ tối giản có thể tái hiện lỗi vào issue.",
+          "highlights": [
+            "minimal reproducible example"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Bug triage",
+          "en": "I can't fix it until the bug is reproducible; right now it only happens on one customer's laptop.",
+          "vi": "Tôi chưa thể sửa cho đến khi lỗi tái hiện được; hiện giờ nó chỉ xảy ra trên laptop của một khách hàng.",
+          "highlights": [
+            "reproducible"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Open-source issue",
+          "en": "Please add a minimal reproducible example, otherwise we cannot tell whether the problem is in your code or in the library.",
+          "vi": "Vui lòng thêm một ví dụ tối giản tái hiện được lỗi, nếu không chúng tôi không biết vấn đề nằm ở code của bạn hay trong thư viện.",
+          "highlights": [
+            "reproducible"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release engineering",
+          "en": "We switched to a reproducible build so that two people compiling the same tag get byte-identical binaries.",
+          "vi": "Chúng tôi chuyển sang bản build tái lập được để hai người biên dịch cùng một tag nhận được tệp nhị phân giống hệt từng byte.",
+          "highlights": [
+            "reproducible"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Science and trust",
+          "en": "Scientists say a good experiment has to be reproducible, because if nobody else can get the same result, I wouldn't trust it.",
+          "vi": "Các nhà khoa học nói một thí nghiệm tốt phải tái lập được, vì nếu không ai khác có thể ra cùng kết quả thì tôi sẽ không tin nó.",
+          "highlights": [
+            "reproducible"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Science – research integrity",
+          "en": "For research to earn public trust, its findings must be reproducible by independent teams, which requires that data and methods are shared openly.",
+          "vi": "Để nghiên cứu được công chúng tin cậy, các phát hiện của nó phải được các nhóm độc lập tái lập, điều này đòi hỏi dữ liệu và phương pháp được chia sẻ công khai.",
+          "highlights": [
+            "reproducible"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family cooking",
+          "en": "My grandmother's soup is not reproducible: she never measures anything, so nobody in the family can make it taste the same.",
+          "vi": "Món canh của bà tôi không thể làm lại y hệt: bà chẳng bao giờ đong đo gì nên không ai trong nhà nấu ra vị giống vậy.",
+          "highlights": [
+            "reproducible"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "irreproducible",
+          "meaningVi": "không thể tái hiện",
+          "note": "Cannot be recreated; also written non-reproducible."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "reproducible",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "tái tạo được"
+    },
+    {
+      "word": "reproducibility",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khả năng tái tạo"
+    },
+    {
+      "word": "reproduce",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tái hiện, tái tạo"
+    },
+    {
+      "word": "reproduction",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tái tạo; sự sinh sản"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be reproducible + on / in + environment",
+      "example": "The crash is reproducible on Android 14.",
+      "exampleVi": "Sự cố tái hiện được trên Android 14."
+    },
+    {
+      "pattern": "reproducible + by + person",
+      "example": "The experiment is reproducible by any lab with the same equipment.",
+      "exampleVi": "Thí nghiệm này có thể được phòng thí nghiệm nào có thiết bị tương tự tái lập."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The bug is reproduceable.",
+      "correct": "The bug is reproducible.",
+      "explanationVi": "Mất chữ e: reproducible, không phải reproduceable."
+    },
+    {
+      "incorrect": "reproductive bug",
+      "correct": "reproducible bug",
+      "explanationVi": "Reproductive nghĩa là thuộc sinh sản; lỗi tái hiện được là reproducible."
+    },
+    {
+      "incorrect": "The problem is reproducible sometimes.",
+      "correct": "The problem is only intermittently reproducible. / The problem is intermittent.",
+      "explanationVi": "Reproducible nghĩa là làm lại được theo các bước; lỗi lúc có lúc không gọi là intermittent."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "reproductive",
+      "explanationVi": "Reproductive liên quan đến sinh sản (reproductive health). Reproducible nói về việc làm lại được cùng kết quả.",
+      "example": "A reproductive biologist wants reproducible experiments."
+    },
+    {
+      "word": "deterministic",
+      "explanationVi": "Deterministic là tính chất của hệ thống (cùng đầu vào, cùng đầu ra). Reproducible là có thể tái tạo lại được, thường nhờ hệ thống đó deterministic và môi trường được ghi lại.",
+      "example": "A deterministic algorithm makes the failure reproducible."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Technical and academic, but also normal in bug reports and engineering chat: \"Is it reproducible?\" Short forms: repro, steps to reproduce.",
+  "ukUsNote": "Same in British and American English. Pronunciation of the second syllable: UK /djuː/, US /duː/.",
+  "mnemonic": "Re- = lại, produce = tạo ra, -ible = có thể. Reproducible: có thể tạo ra lại.",
+  "usageNotes": [
+    "Câu hỏi quen thuộc khi triage: \"Is it reproducible? What are the steps?\"",
+    "Trong báo cáo lỗi hãy ghi phiên bản, môi trường, bước thực hiện để lỗi reproducible.",
+    "Khoa học: reproducibility crisis (khủng hoảng khả năng tái lập) là chủ đề hay gặp trong bài đọc IELTS."
+  ],
+  "relatedWords": [
+    "reproduce a bug",
+    "steps to reproduce",
+    "deterministic",
+    "flaky",
+    "minimal example",
+    "replicable"
+  ],
+  "tags": [
+    "testing",
+    "debugging",
+    "science"
+  ]
+}

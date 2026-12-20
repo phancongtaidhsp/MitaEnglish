@@ -1,0 +1,381 @@
+{
+  "headword": "spin up",
+  "lemma": "spin up",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Deployment",
+  "subtopic": "Creating servers and environments",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌspɪn ˈʌp/",
+    "us": "/ˌspɪn ˈʌp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "spins up",
+          "pastSimple": "spun up",
+          "pastParticiple": "spun up",
+          "presentParticiple": "spinning up",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Cụm động từ tách được: spin up a server = spin a server up; với đại từ BẮT BUỘC tách: spin it up (không nói \"spin up it\"). Thường dùng với to-nguyên mẫu hoặc trong cấu trúc spin up + máy chủ/container/môi trường. Danh từ/tính từ hóa: spin-up time (thời gian khởi động). Nghĩa ngược: spin down."
+      },
+      "meaningVi": "Spin up (khởi tạo nhanh): tạo và chạy một máy chủ, container, máy ảo hoặc môi trường, thường chỉ trong vài giây hay vài phút, và thường tự động.",
+      "definitionEn": "To create and start a computer resource, such as a server or a test environment, quickly when you need it.",
+      "senseNoteVi": "Gắn với điện toán đám mây và container: bạn có thể spin up một EC2 instance, một Docker container hoặc một môi trường tạm cho pull request. Hàm ý nhanh, nhẹ và dùng xong có thể bỏ (spin down / tear down). Khác deploy: deploy là đưa phần mềm lên chạy; spin up là tạo ra hạ tầng hoặc môi trường để chạy.",
+      "synonyms": [
+        {
+          "word": "provision",
+          "meaningVi": "cấp phát (tài nguyên)",
+          "partOfSpeech": "VERB",
+          "note": "More formal and more complete: it means preparing and configuring resources for use, often through infrastructure tools. Spin up emphasises speed and starting them.",
+          "example": "Terraform provisions the database and the network."
+        },
+        {
+          "word": "start up",
+          "meaningVi": "khởi động",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Neutral: turn on or begin running something that already exists. Spin up implies creating it on demand.",
+          "example": "Start up the local server and open the dashboard."
+        },
+        {
+          "word": "launch",
+          "meaningVi": "khởi chạy",
+          "partOfSpeech": "VERB",
+          "note": "In cloud tools it means to create an instance (launch an EC2 instance). It sounds more formal and does not suggest the speed or lightness of spin up.",
+          "example": "We launched three instances for the load test."
+        },
+        {
+          "word": "set up",
+          "meaningVi": "thiết lập",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Broader: arrange and configure anything. Spin up means that the resource is created and running quickly, usually by automation.",
+          "example": "I'll set up the test database this afternoon."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "spin up a server",
+          "meaningVi": "khởi tạo một máy chủ",
+          "example": "It takes less than a minute to spin up a server from our template.",
+          "exampleVi": "Chỉ mất chưa đến một phút để khởi tạo một máy chủ từ template của chúng tôi.",
+          "highlights": [
+            "spin up a server"
+          ]
+        },
+        {
+          "phrase": "spin up a container",
+          "meaningVi": "khởi tạo một container",
+          "example": "Let me spin up a container with the old version so we can compare the output.",
+          "exampleVi": "Để tôi khởi tạo một container với phiên bản cũ để chúng ta so sánh kết quả đầu ra.",
+          "highlights": [
+            "spin up a container"
+          ]
+        },
+        {
+          "phrase": "spin up a test environment",
+          "meaningVi": "khởi tạo môi trường kiểm thử",
+          "example": "The pipeline spins up a test environment for every pull request.",
+          "exampleVi": "Pipeline khởi tạo một môi trường kiểm thử cho mỗi pull request.",
+          "highlights": [
+            "spins up a test environment"
+          ]
+        },
+        {
+          "phrase": "spin up on demand",
+          "meaningVi": "khởi tạo theo nhu cầu",
+          "example": "Our build agents are spun up on demand, so we only pay when they run.",
+          "exampleVi": "Các build agent của chúng tôi được khởi tạo theo nhu cầu, nên chỉ trả tiền khi chúng chạy.",
+          "highlights": [
+            "spun up on demand"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging session",
+          "en": "I'll spin up a clean staging environment so we can check whether the bug comes from our config.",
+          "vi": "Tôi sẽ khởi tạo một môi trường staging sạch để chúng ta kiểm tra xem lỗi có đến từ cấu hình của mình không.",
+          "highlights": [
+            "spin up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Load testing planning",
+          "en": "Spin ten more instances up before the test starts, then shut them down when we are done.",
+          "vi": "Hãy khởi tạo thêm mười instance trước khi bài kiểm tra bắt đầu, rồi tắt chúng khi xong.",
+          "highlights": [
+            "Spin",
+            "up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pair programming",
+          "en": "It's much easier now that we can spin it up locally with one Docker command.",
+          "vi": "Giờ dễ hơn nhiều vì chúng ta có thể khởi tạo nó ở máy cục bộ chỉ bằng một lệnh Docker.",
+          "highlights": [
+            "spin",
+            "up"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and business",
+          "en": "Thanks to the cloud, a small company can spin up powerful servers in minutes, whereas in the past they had to buy expensive machines.",
+          "vi": "Nhờ điện toán đám mây, một công ty nhỏ có thể khởi tạo máy chủ mạnh trong vài phút, trong khi trước đây họ phải mua những cỗ máy đắt tiền.",
+          "highlights": [
+            "spin up"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – cloud computing and start-ups",
+          "en": "Cloud platforms allow start-ups to spin up large computing resources only when they need them, which lowers the cost of entering the market.",
+          "vi": "Các nền tảng đám mây cho phép công ty khởi nghiệp khởi tạo tài nguyên tính toán lớn chỉ khi cần, nhờ đó giảm chi phí gia nhập thị trường.",
+          "highlights": [
+            "spin up"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Setting up a game with friends",
+          "en": "Our group wanted to play online on Saturday, so my friend spun up a private game server in five minutes.",
+          "vi": "Nhóm chúng tôi muốn chơi trực tuyến vào thứ Bảy, nên bạn tôi đã dựng một máy chủ game riêng chỉ trong năm phút.",
+          "highlights": [
+            "spun up"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "spin down",
+          "meaningVi": "tắt, dừng và giải phóng",
+          "note": "To stop and remove a resource when it is no longer needed."
+        },
+        {
+          "word": "tear down",
+          "meaningVi": "gỡ bỏ hoàn toàn",
+          "note": "To delete a whole environment after use."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "spins up",
+          "pastSimple": "spun up",
+          "pastParticiple": "spun up",
+          "presentParticiple": "spinning up",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Cụm động từ tách được: spin up a server = spin a server up; với đại từ BẮT BUỘC tách: spin it up (không nói \"spin up it\"). Thường dùng với to-nguyên mẫu hoặc trong cấu trúc spin up + máy chủ/container/môi trường. Danh từ/tính từ hóa: spin-up time (thời gian khởi động). Nghĩa ngược: spin down."
+      },
+      "meaningVi": "Spin up (lập nhanh một nhóm, dự án): thành lập hoặc bắt đầu một nhóm, dự án hay sáng kiến một cách nhanh chóng.",
+      "definitionEn": "To start a new team, project or activity quickly, often with limited time or planning.",
+      "senseNoteVi": "Nghĩa mở rộng, hơi thân mật, phổ biến trong công ty công nghệ Mỹ: spin up a task force, a pilot, a working group. Hàm ý khởi động nhanh, thường là tạm thời và có thể dừng sau đó. Ít dùng trong văn viết trang trọng. Không nhầm với \"spin\" trong truyền thông (spin = xoay chuyển thông tin theo hướng có lợi).",
+      "synonyms": [
+        {
+          "word": "set up",
+          "meaningVi": "thành lập",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Neutral and suitable for formal or informal use. It does not suggest the fast, lightweight start of spin up.",
+          "example": "We set up a small committee to review the proposal."
+        },
+        {
+          "word": "kick off",
+          "meaningVi": "khởi động (dự án)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Marks the official start, often with a meeting. It focuses on the beginning of the work, not on the speed of creating it.",
+          "example": "We kicked off the migration project in September."
+        },
+        {
+          "word": "assemble",
+          "meaningVi": "tập hợp, lập nên",
+          "partOfSpeech": "VERB",
+          "note": "More formal; usually about gathering people into a group. It does not apply to projects or services.",
+          "example": "The manager assembled a team to handle the launch."
+        },
+        {
+          "word": "launch",
+          "meaningVi": "phát động",
+          "partOfSpeech": "VERB",
+          "note": "Suggests a public or official start, often with more planning than spin up.",
+          "example": "The company launched a new training programme."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "spin up a task force",
+          "meaningVi": "lập nhanh một nhóm đặc nhiệm",
+          "example": "Management spun up a task force to investigate the outage.",
+          "exampleVi": "Ban quản lý lập nhanh một nhóm đặc nhiệm để điều tra sự cố.",
+          "highlights": [
+            "spun up a task force"
+          ]
+        },
+        {
+          "phrase": "spin up a pilot",
+          "meaningVi": "khởi động nhanh một dự án thí điểm",
+          "example": "Let's spin up a small pilot with one customer before committing the budget.",
+          "exampleVi": "Hãy khởi động nhanh một dự án thí điểm với một khách hàng trước khi cam kết ngân sách.",
+          "highlights": [
+            "spin up a small pilot"
+          ]
+        },
+        {
+          "phrase": "spin up a project",
+          "meaningVi": "khởi động nhanh một dự án",
+          "example": "We can spin up a new project once the requirements are approved.",
+          "exampleVi": "Chúng ta có thể khởi động nhanh một dự án mới khi yêu cầu được duyệt.",
+          "highlights": [
+            "spin up a new project"
+          ]
+        },
+        {
+          "phrase": "spin up a team",
+          "meaningVi": "lập nhanh một đội",
+          "example": "The company spun up a team of five engineers to build the prototype.",
+          "exampleVi": "Công ty lập nhanh một đội năm kỹ sư để xây bản mẫu.",
+          "highlights": [
+            "spun up a team"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Management meeting",
+          "en": "If the pilot works, we'll spin up a dedicated team for the new product next quarter.",
+          "vi": "Nếu thí điểm thành công, chúng ta sẽ lập nhanh một đội riêng cho sản phẩm mới vào quý sau.",
+          "highlights": [
+            "spin up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project kickoff email",
+          "en": "We need to spin a working group up quickly, because the customer's deadline moved forward by two weeks.",
+          "vi": "Chúng ta cần lập nhanh một nhóm làm việc, vì hạn chót của khách hàng đã được đẩy sớm hai tuần.",
+          "highlights": [
+            "spin",
+            "up"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "spin up",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "khởi tạo nhanh; lập nhanh"
+    },
+    {
+      "word": "spin down",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "tắt và giải phóng"
+    },
+    {
+      "word": "spin-up",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự khởi tạo (spin-up time: thời gian khởi tạo)"
+    },
+    {
+      "word": "spin",
+      "partOfSpeech": "VERB",
+      "meaningVi": "xoay; (nghĩa bóng) xoay chuyển thông tin"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "spin up + something / spin + something + up",
+      "example": "I'll spin up a database for the demo.",
+      "exampleVi": "Tôi sẽ khởi tạo một cơ sở dữ liệu cho buổi demo."
+    },
+    {
+      "pattern": "spin + pronoun + up",
+      "example": "Our script spins them up automatically.",
+      "exampleVi": "Script của chúng tôi tự động khởi tạo chúng."
+    },
+    {
+      "pattern": "spin up + resource + to + verb",
+      "example": "We spun up a cluster to run the migration.",
+      "exampleVi": "Chúng tôi khởi tạo một cụm để chạy migration."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will spin up it.",
+      "correct": "I will spin it up.",
+      "explanationVi": "Với đại từ (it, them) bắt buộc đứng giữa cụm động từ tách được."
+    },
+    {
+      "incorrect": "We spinned up three servers.",
+      "correct": "We spun up three servers.",
+      "explanationVi": "Spin là động từ bất quy tắc: spin – spun – spun."
+    },
+    {
+      "incorrect": "Please spin up the website to the customers.",
+      "correct": "Please deploy the website to the customers.",
+      "explanationVi": "Spin up là tạo hạ tầng/môi trường; đưa phần mềm đến người dùng gọi là deploy hoặc release."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "deploy",
+      "explanationVi": "Deploy là đưa phiên bản phần mềm lên chạy ở một môi trường. Spin up là tạo ra máy chủ, container hoặc môi trường để chạy. Bạn spin up một server rồi deploy ứng dụng lên đó.",
+      "example": "We spun up a new server and then deployed the app to it."
+    },
+    {
+      "word": "spin (nghĩa truyền thông)",
+      "explanationVi": "\"Spin\" trong báo chí/chính trị là diễn giải thông tin theo hướng có lợi (spin the news). Không liên quan đến spin up, trừ việc cùng gốc \"xoay\".",
+      "example": "The press office tried to spin the bad results, while the engineers spun up extra servers to handle the traffic."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Common in cloud, DevOps and start-up jargon, in chat, meetings and documentation. In formal documents, prefer provision or create.",
+  "ukUsNote": "Used in both varieties, but the non-technical sense (spin up a team or a project) sounds more American. Spin is irregular: spin – spun – spun in both varieties.",
+  "mnemonic": "Spin = quay. Hãy tưởng tượng quay cái ổ đĩa (hay cánh quạt) lên tốc độ: máy \"quay lên\" tức là bắt đầu chạy. Quay xong thì spin down: quay chậm lại và tắt.",
+  "usageNotes": [
+    "Spin up thường đi với infrastructure as code (Terraform, Docker Compose, Kubernetes) để môi trường lập lại được.",
+    "Nhớ spin down tài nguyên tạm sau khi dùng để tránh tốn chi phí đám mây.",
+    "Trong phỏng vấn: \"How quickly can you spin up a new environment?\" nhằm kiểm tra mức độ tự động hóa."
+  ],
+  "relatedWords": [
+    "spin down",
+    "provision",
+    "deploy",
+    "tear down",
+    "container",
+    "on demand"
+  ],
+  "tags": [
+    "cloud",
+    "devops",
+    "infrastructure"
+  ]
+}

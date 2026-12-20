@@ -1,0 +1,348 @@
+{
+  "headword": "playbook",
+  "lemma": "playbook",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "subtopic": "Response plans and strategies",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈpleɪ.bʊk/",
+    "us": "/ˈpleɪ.bʊk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "on"
+        ],
+        "notesVi": "Danh từ đếm được: a playbook, our incident playbook. Giới từ: a playbook for + tình huống (a playbook for a data breach). Cũng có thể đứng trước danh từ khác: playbook steps. Trong Ansible, playbook là tệp YAML mô tả các bước tự động hóa.",
+        "plural": "playbooks"
+      },
+      "meaningVi": "Playbook (sổ tay ứng phó): một tài liệu hoặc bộ quy trình mô tả cách cả đội phản ứng với một loại tình huống, ai làm gì và quyết định thế nào.",
+      "definitionEn": "A written plan that explains how a team should respond to a certain kind of situation, including who does what and what decisions to make.",
+      "senseNoteVi": "Trong vận hành, playbook thiên về chiến lược và vai trò cho một loại sự cố (ví dụ data breach, outage lớn): ai là incident commander, khi nào thông báo khách hàng, khi nào leo thang. Khác runbook: runbook là các bước kỹ thuật chi tiết để xử lý một việc cụ thể (restart service, failover database). Playbook trả lời \"chúng ta nên phối hợp thế nào\", runbook trả lời \"gõ lệnh gì\". Trong Ansible, playbook là tệp tự động hóa.",
+      "synonyms": [
+        {
+          "word": "response plan",
+          "meaningVi": "kế hoạch ứng phó",
+          "partOfSpeech": "NOUN",
+          "note": "A general term. A playbook is a response plan with defined roles and decisions; a response plan can also be a short list of actions.",
+          "example": "Our response plan for a data leak is two pages long."
+        },
+        {
+          "word": "protocol",
+          "meaningVi": "quy trình, giao thức",
+          "partOfSpeech": "NOUN",
+          "note": "A formal set of rules that must be followed. Playbooks give guidance, while a protocol is stricter.",
+          "example": "Hospitals follow a strict protocol when a patient collapses."
+        },
+        {
+          "word": "procedure",
+          "meaningVi": "thủ tục",
+          "partOfSpeech": "NOUN",
+          "note": "A set of steps for doing something. Procedures are more specific than playbooks and often cover one task.",
+          "example": "The procedure for rotating secrets takes ten minutes."
+        }
+      ],
+      "synonymException": "There is no exact synonym; response plan, protocol and procedure each cover only part of the meaning of a playbook in operations.",
+      "collocations": [
+        {
+          "phrase": "an incident response playbook",
+          "meaningVi": "playbook ứng phó sự cố",
+          "example": "The incident response playbook says that security must be informed within thirty minutes.",
+          "exampleVi": "Playbook ứng phó sự cố quy định bộ phận bảo mật phải được thông báo trong vòng ba mươi phút.",
+          "highlights": [
+            "incident response playbook"
+          ]
+        },
+        {
+          "phrase": "follow the playbook",
+          "meaningVi": "làm theo playbook",
+          "example": "During the outage everyone followed the playbook, so nobody argued about who leads.",
+          "exampleVi": "Trong sự cố, mọi người làm theo playbook, nên không ai tranh cãi ai chỉ huy.",
+          "highlights": [
+            "followed the playbook"
+          ]
+        },
+        {
+          "phrase": "write a playbook",
+          "meaningVi": "viết một playbook",
+          "example": "We wrote a playbook for cloud region failures after last year's outage.",
+          "exampleVi": "Chúng tôi viết một playbook cho sự cố region đám mây sau đợt ngừng hoạt động năm ngoái.",
+          "highlights": [
+            "wrote a playbook"
+          ]
+        },
+        {
+          "phrase": "update the playbook",
+          "meaningVi": "cập nhật playbook",
+          "example": "We should update the playbook with what we learned from the failover test.",
+          "exampleVi": "Chúng ta nên cập nhật playbook theo những gì học được từ bài kiểm tra failover.",
+          "highlights": [
+            "update the playbook"
+          ]
+        },
+        {
+          "phrase": "a playbook for something",
+          "meaningVi": "playbook cho tình huống nào",
+          "example": "Do we have a playbook for a leaked API key?",
+          "exampleVi": "Chúng ta có playbook cho trường hợp lộ API key không?",
+          "highlights": [
+            "a playbook for a leaked API key"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "The playbook assigns clear roles, so the incident commander handled communication while the rest of us fixed the database.",
+          "vi": "Playbook phân vai rõ ràng, nên incident commander lo việc truyền thông trong khi chúng tôi sửa cơ sở dữ liệu.",
+          "highlights": [
+            "playbook"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security training",
+          "en": "Our playbook for ransomware starts with isolating the affected machines, then notifying legal and the CTO.",
+          "vi": "Playbook của chúng tôi cho ransomware bắt đầu bằng việc cô lập các máy bị ảnh hưởng, rồi thông báo bộ phận pháp lý và CTO.",
+          "highlights": [
+            "playbook"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Ansible discussion",
+          "en": "I put the server setup into an Ansible playbook, so we can rebuild the test environment with one command.",
+          "vi": "Tôi đưa phần cài đặt server vào một Ansible playbook, nên chúng ta có thể dựng lại môi trường test bằng một lệnh.",
+          "highlights": [
+            "Ansible playbook"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a plan you made",
+          "en": "I made a playbook for my badminton club, with simple steps for what to do if a player gets injured during a match.",
+          "vi": "Tôi soạn một playbook cho câu lạc bộ cầu lông của mình, với những bước đơn giản về việc cần làm khi một người chơi bị thương trong trận.",
+          "highlights": [
+            "playbook"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government – crisis management",
+          "en": "Governments that prepare a detailed playbook for natural disasters can respond faster and save more lives than those that improvise.",
+          "vi": "Những chính phủ chuẩn bị một playbook chi tiết cho thiên tai có thể phản ứng nhanh hơn và cứu được nhiều sinh mạng hơn những chính phủ làm theo ứng biến.",
+          "highlights": [
+            "playbook"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "improvisation",
+          "meaningVi": "sự ứng biến",
+          "note": "Doing things without a prepared plan."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "on"
+        ],
+        "notesVi": "Dùng bóng nghĩa: someone's playbook = bộ chiêu thức quen dùng của họ. Cụm: straight out of the playbook, a page from someone's playbook, rip up the playbook.",
+        "plural": "playbooks"
+      },
+      "meaningVi": "Chiến thuật quen thuộc: tập hợp các chiến lược hoặc cách làm mà một người, công ty hay đội thường dùng để đạt mục tiêu.",
+      "definitionEn": "The usual set of methods or strategies that a person, company or group uses to get what they want.",
+      "senseNoteVi": "Nghĩa gốc là cuốn sổ ghi các \"plays\" (chiến thuật) của đội bóng bầu dục Mỹ. Từ đó dùng rộng trong kinh doanh: sales playbook, growth playbook, hiring playbook; hoặc nói đối thủ \"using the same old playbook\". Mang sắc thái trung tính, có thể hơi phê bình khi nói về chiêu cũ.",
+      "synonyms": [
+        {
+          "word": "strategy",
+          "meaningVi": "chiến lược",
+          "partOfSpeech": "NOUN",
+          "note": "A general plan to reach a goal. A playbook is a collection of ready-made strategies and moves.",
+          "example": "Our hiring strategy is to build a strong internship programme."
+        },
+        {
+          "word": "approach",
+          "meaningVi": "cách tiếp cận",
+          "partOfSpeech": "NOUN",
+          "note": "A way of dealing with something. Less detailed than a playbook, which suggests a set of specific tactics.",
+          "example": "We took a gradual approach to the migration."
+        },
+        {
+          "word": "formula",
+          "meaningVi": "công thức",
+          "partOfSpeech": "NOUN",
+          "note": "Suggests a fixed recipe for success. A playbook allows adjustments depending on the situation.",
+          "example": "There is no magic formula for a great product."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "straight out of the playbook",
+          "meaningVi": "đúng kiểu chiêu quen thuộc",
+          "example": "Offering a big discount to keep a customer is straight out of the sales playbook.",
+          "exampleVi": "Giảm giá lớn để giữ khách là chiêu quen thuộc của bộ phận bán hàng.",
+          "highlights": [
+            "straight out of the sales playbook"
+          ]
+        },
+        {
+          "phrase": "a sales playbook",
+          "meaningVi": "playbook bán hàng",
+          "example": "The sales playbook explains how to handle objections from new clients.",
+          "exampleVi": "Playbook bán hàng giải thích cách xử lý phản đối từ khách mới.",
+          "highlights": [
+            "sales playbook"
+          ]
+        },
+        {
+          "phrase": "rip up the playbook",
+          "meaningVi": "bỏ lối cũ, làm khác",
+          "example": "When the market collapsed, the company had to rip up the playbook and start again.",
+          "exampleVi": "Khi thị trường sụp đổ, công ty phải bỏ lối cũ và bắt đầu lại.",
+          "highlights": [
+            "rip up the playbook"
+          ]
+        },
+        {
+          "phrase": "run the same playbook",
+          "meaningVi": "dùng lại cùng một chiêu",
+          "example": "The startup ran the same playbook as its rival and expanded to three new countries.",
+          "exampleVi": "Công ty khởi nghiệp dùng lại cùng chiêu của đối thủ và mở rộng sang ba nước mới.",
+          "highlights": [
+            "ran the same playbook"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team lead talking about hiring",
+          "en": "We have a simple playbook for interviews: a coding task, a design chat and a culture conversation, always in that order.",
+          "vi": "Chúng tôi có một bộ chiêu đơn giản cho phỏng vấn: bài code, buổi trao đổi thiết kế và cuộc trò chuyện văn hóa, luôn theo thứ tự đó.",
+          "highlights": [
+            "playbook"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Product strategy meeting",
+          "en": "Our competitor is using the usual open source playbook: free core product first, paid support and hosting later.",
+          "vi": "Đối thủ của chúng ta đang dùng bộ chiêu mã nguồn mở quen thuộc: sản phẩm lõi miễn phí trước, hỗ trợ và hosting trả phí sau.",
+          "highlights": [
+            "playbook"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Football match",
+          "en": "The coach opened his playbook at half time and changed the whole attack.",
+          "vi": "Huấn luyện viên mở sổ chiến thuật vào giờ nghỉ giữa hiệp và thay đổi cả hàng công.",
+          "highlights": [
+            "playbook"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "playbook",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sổ tay ứng phó, bộ chiêu thức"
+    },
+    {
+      "word": "play",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "một chiến thuật (trong thể thao)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a playbook for + noun",
+      "example": "We need a playbook for supplier failures.",
+      "exampleVi": "Chúng ta cần một playbook cho sự cố nhà cung cấp."
+    },
+    {
+      "pattern": "follow / run / use the playbook",
+      "example": "Run the playbook for a major outage.",
+      "exampleVi": "Chạy playbook cho một sự cố lớn."
+    },
+    {
+      "pattern": "straight out of the playbook",
+      "example": "That's straight out of the startup playbook.",
+      "exampleVi": "Đó đúng là chiêu quen thuộc của startup."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The playbook is a list of commands to restart the server.",
+      "correct": "The runbook is a list of commands to restart the server.",
+      "explanationVi": "Danh sách lệnh để xử lý một việc cụ thể là runbook. Playbook nói về phối hợp, vai trò và quyết định cho một loại tình huống."
+    },
+    {
+      "incorrect": "We play the playbook.",
+      "correct": "We follow / run the playbook.",
+      "explanationVi": "Động từ đi với playbook thường là follow, run, use, update, không phải play."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "runbook",
+      "explanationVi": "Runbook là các bước kỹ thuật chi tiết cho một tác vụ hoặc cảnh báo cụ thể (restart service, failover DB). Playbook bao quát hơn: vai trò, quyết định, truyền thông cho một loại sự cố.",
+      "example": "The runbook says how to fail over the database; the playbook says who calls the customer."
+    },
+    {
+      "word": "handbook",
+      "explanationVi": "Handbook là sổ tay chung (nội quy công ty, hướng dẫn). Playbook là sổ tay hành động cho tình huống hoặc chiến lược cụ thể.",
+      "example": "The employee handbook covers holidays; the incident playbook covers outages."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ vận hành và kinh doanh, phổ biến ở công ty công nghệ Mỹ. Cũng dùng trong marketing, bán hàng, an ninh mạng.",
+  "ukUsNote": "Playbook comes from American football and is used in both British and American English today, though it is more common in American business English.",
+  "mnemonic": "Play (chiến thuật) + book (sách): cuốn sách ghi các chiêu thức của đội.",
+  "usageNotes": [
+    "Nhớ cặp: playbook = ai làm gì và khi nào; runbook = gõ lệnh nào, theo thứ tự nào.",
+    "Playbook có thể là tài liệu giấy hoặc một tệp tự động hóa (Ansible).",
+    "Khi nói bóng nghĩa, từ này thường đi với out of / from + the playbook."
+  ],
+  "relatedWords": [
+    "runbook",
+    "incident response",
+    "protocol",
+    "escalation",
+    "strategy"
+  ],
+  "tags": [
+    "incidents",
+    "operations",
+    "strategy"
+  ]
+}

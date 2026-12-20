@@ -1,0 +1,253 @@
+{
+  "headword": "customer-facing",
+  "lemma": "customer-facing",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "subtopic": "Who sees a change or an error",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌkʌs.tə.mə ˈfeɪ.sɪŋ/",
+    "us": "/ˌkʌs.tə.mɚ ˈfeɪ.sɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Tính từ ghép (viết có gạch nối khi đứng trước danh từ): a customer-facing issue, customer-facing features. Sau động từ be vẫn viết có gạch nối: The API is customer-facing. Không so sánh hơn/nhất (không nói more customer-facing một cách trang trọng). Danh từ liên quan: customer-facing team (nhóm làm việc với khách hàng)."
+      },
+      "meaningVi": "Hướng tới khách hàng: thứ mà khách hàng nhìn thấy, dùng trực tiếp hoặc phải làm việc với, khác với phần nội bộ chỉ nhân viên dùng.",
+      "definitionEn": "Describes something, or someone, that customers see, use or deal with directly.",
+      "senseNoteVi": "Trong công nghệ, customer-facing dùng để phân biệt lỗi, dịch vụ, tài liệu hoặc nhóm tiếp xúc trực tiếp với người dùng và những thứ chạy bên trong. Một lỗi customer-facing thường có độ ưu tiên cao hơn một lỗi chỉ ảnh hưởng công cụ nội bộ. Cũng dùng cho người: customer-facing roles như hỗ trợ, bán hàng. Gần với user-facing, nhưng customer-facing nhấn mạnh khách hàng trả tiền.",
+      "synonyms": [
+        {
+          "word": "client-facing",
+          "meaningVi": "hướng tới khách hàng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Almost the same. It is more common in consulting and agencies, where the people you serve are called clients.",
+          "example": "She works in a client-facing role at the consultancy."
+        },
+        {
+          "word": "public-facing",
+          "meaningVi": "hướng ra công chúng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Visible to anyone on the internet, including people who are not customers. A public-facing API may be open to all.",
+          "example": "The public-facing website was down for an hour."
+        },
+        {
+          "word": "user-facing",
+          "meaningVi": "hướng tới người dùng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Used for features that end users see, even in free products. Customer-facing suggests paying customers.",
+          "example": "We hid the user-facing error behind a friendly message."
+        },
+        {
+          "word": "front-line",
+          "meaningVi": "tuyến đầu",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Used mainly for people, such as support staff who talk to customers all day. Less common for systems.",
+          "example": "Our front-line support agents report most issues first."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a customer-facing issue",
+          "meaningVi": "vấn đề ảnh hưởng đến khách hàng",
+          "example": "This is a customer-facing issue, so please mark it as severity one.",
+          "exampleVi": "Đây là một vấn đề ảnh hưởng đến khách hàng, vì vậy hãy đánh dấu mức độ nghiêm trọng một.",
+          "highlights": [
+            "customer-facing issue"
+          ]
+        },
+        {
+          "phrase": "customer-facing teams",
+          "meaningVi": "các nhóm làm việc với khách hàng",
+          "example": "Customer-facing teams need a clear update before we post anything publicly.",
+          "exampleVi": "Các nhóm làm việc với khách hàng cần một cập nhật rõ ràng trước khi chúng ta đăng bất cứ điều gì công khai.",
+          "highlights": [
+            "Customer-facing teams"
+          ]
+        },
+        {
+          "phrase": "customer-facing documentation",
+          "meaningVi": "tài liệu dành cho khách hàng",
+          "example": "The customer-facing documentation still describes the old login flow.",
+          "exampleVi": "Tài liệu dành cho khách hàng vẫn mô tả luồng đăng nhập cũ.",
+          "highlights": [
+            "customer-facing documentation"
+          ]
+        },
+        {
+          "phrase": "a customer-facing role",
+          "meaningVi": "vai trò tiếp xúc khách hàng",
+          "example": "After five years as a backend engineer she moved into a customer-facing role.",
+          "exampleVi": "Sau năm năm làm kỹ sư backend, cô ấy chuyển sang một vai trò tiếp xúc khách hàng.",
+          "highlights": [
+            "customer-facing role"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident triage",
+          "en": "Is the error customer-facing, or does it only break the admin dashboard?",
+          "vi": "Lỗi này có ảnh hưởng đến khách hàng không, hay chỉ làm hỏng dashboard quản trị?",
+          "highlights": [
+            "customer-facing"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release notes review",
+          "en": "Please rewrite the release notes in simple language, because they are customer-facing and the sales team will forward them.",
+          "vi": "Vui lòng viết lại release notes bằng ngôn ngữ đơn giản, vì chúng dành cho khách hàng và bên kinh doanh sẽ chuyển tiếp.",
+          "highlights": [
+            "customer-facing"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Let's fix the customer-facing checkout bug first and leave the internal report tool for next week.",
+          "vi": "Hãy sửa lỗi thanh toán ảnh hưởng đến khách hàng trước và để công cụ báo cáo nội bộ sang tuần sau.",
+          "highlights": [
+            "customer-facing"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "I'm a backend engineer, so I'm not in a customer-facing job, but I sometimes join calls to explain technical problems.",
+          "vi": "Tôi là kỹ sư backend nên không làm công việc tiếp xúc khách hàng, nhưng đôi khi tôi tham gia các cuộc gọi để giải thích vấn đề kỹ thuật.",
+          "highlights": [
+            "customer-facing"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business and customer service",
+          "en": "Employees in customer-facing positions should receive regular training, since their behaviour shapes how the public views the whole company.",
+          "vi": "Nhân viên ở các vị trí tiếp xúc khách hàng nên được đào tạo thường xuyên, vì hành vi của họ định hình cách công chúng nhìn nhận cả công ty.",
+          "highlights": [
+            "customer-facing"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shopping",
+          "en": "The shop's customer-facing staff were friendly, but nobody in the back office could answer my question.",
+          "vi": "Nhân viên tiếp khách của cửa hàng rất thân thiện, nhưng không ai ở bộ phận hậu trường trả lời được câu hỏi của tôi.",
+          "highlights": [
+            "customer-facing"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "internal",
+          "meaningVi": "nội bộ",
+          "note": "Used only inside the company, for example an internal tool."
+        },
+        {
+          "word": "back-end",
+          "meaningVi": "phía sau, hậu trường",
+          "note": "Not seen by customers. Often used for systems and staff."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "customer",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khách hàng"
+    },
+    {
+      "word": "face",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đối mặt, hướng về"
+    },
+    {
+      "word": "customer-facing",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "hướng tới khách hàng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a customer-facing + noun",
+      "example": "a customer-facing outage",
+      "exampleVi": "một sự cố ảnh hưởng đến khách hàng"
+    },
+    {
+      "pattern": "be customer-facing",
+      "example": "The dashboard is customer-facing.",
+      "exampleVi": "Dashboard này dành cho khách hàng."
+    },
+    {
+      "pattern": "customer-facing + role/team",
+      "example": "a customer-facing team",
+      "exampleVi": "một nhóm làm việc với khách hàng"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "It is a customer facing issue.",
+      "correct": "It is a customer-facing issue.",
+      "explanationVi": "Tính từ ghép cần dấu gạch nối."
+    },
+    {
+      "incorrect": "Customers-facing teams",
+      "correct": "Customer-facing teams",
+      "explanationVi": "Phần customer luôn ở số ít trong tính từ ghép."
+    },
+    {
+      "incorrect": "a customer-facing person who writes code",
+      "correct": "an engineer (not customer-facing)",
+      "explanationVi": "Customer-facing mô tả vai trò hoặc sản phẩm tiếp xúc khách; không dùng để mô tả công việc viết code."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "user-facing",
+      "explanationVi": "User-facing dùng cho bất kỳ người dùng nào; customer-facing nhấn mạnh khách hàng (thường trả tiền hoặc là đối tác).",
+      "example": "The user-facing app is free, but the billing portal is customer-facing."
+    },
+    {
+      "word": "public-facing",
+      "explanationVi": "Public-facing nghĩa là mở ra internet cho mọi người; customer-facing chỉ cần khách hàng thấy, có thể sau đăng nhập.",
+      "example": "Our API is public-facing; the invoice page is customer-facing."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ phổ biến trong công việc, kinh doanh và công nghệ. Dùng được trong cả họp và văn bản; không dùng trong lời nói thân mật với bạn bè.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; chỉ khác chút ở phát âm đuôi: UK /ˌkʌs.tə.mə/, US /ˌkʌs.tə.mɚ/.",
+  "mnemonic": "Customer = khách hàng, face = mặt: mặt hướng về khách hàng, tức khách nhìn thấy trực tiếp, khác với mặt sau hậu trường.",
+  "usageNotes": [
+    "Hỏi khi phân loại sự cố: Is it customer-facing?",
+    "Dùng trước danh từ cần dấu gạch nối: customer-facing feature.",
+    "Đối lập tự nhiên với internal trong cặp internal vs. customer-facing."
+  ],
+  "relatedWords": [
+    "user-facing",
+    "public-facing",
+    "internal",
+    "stakeholder",
+    "severity",
+    "front-line"
+  ],
+  "tags": [
+    "incident",
+    "customer",
+    "severity"
+  ]
+}

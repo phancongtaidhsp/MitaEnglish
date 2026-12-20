@@ -1,0 +1,370 @@
+{
+  "headword": "tighten up",
+  "lemma": "tighten up",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Making rules, controls and drafts stricter",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌtaɪ.tən ˈʌp/",
+    "us": "/ˌtaɪ.tən ˈʌp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "tightens up",
+          "pastSimple": "tightened up",
+          "pastParticiple": "tightened up",
+          "presentParticiple": "tightening up",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "on"
+        ],
+        "notesVi": "Cụm động từ có thể tách: tighten up the rules / tighten the rules up / tighten them up (đại từ luôn đứng giữa). Cũng dùng với giới từ on: tighten up on security. Có thể dùng không tân ngữ (Things have tightened up). Tighten là động từ có quy tắc."
+      },
+      "meaningVi": "Siết chặt (quy tắc, kiểm soát, bảo mật) để ít sai sót hoặc rủi ro lọt qua hơn.",
+      "definitionEn": "To make rules, controls or protection stricter so that fewer mistakes or risks get through.",
+      "senseNoteVi": "Nghĩa phổ biến nhất trong bảo mật, quy trình và quản trị: siết quyền truy cập, siết kiểm tra đầu vào, siết quy định. Hàm ý trước đây quá lỏng lẻo. Tighten up on + việc nghĩa là trở nên nghiêm khắc hơn về việc đó.",
+      "synonyms": [
+        {
+          "word": "harden",
+          "meaningVi": "gia cố, làm cho an toàn hơn",
+          "partOfSpeech": "VERB",
+          "note": "Technical and specific to security: harden a server or a configuration. Not used for rules or policies.",
+          "example": "We hardened the base image by removing every package the service does not need."
+        },
+        {
+          "word": "strengthen",
+          "meaningVi": "tăng cường",
+          "partOfSpeech": "VERB",
+          "note": "More general and neutral; it does not say that something was too loose before, as tighten up does.",
+          "example": "The new policy strengthens protection for customer data."
+        },
+        {
+          "word": "lock down",
+          "meaningVi": "khóa chặt, hạn chế tối đa",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Stronger than tighten up: it means to restrict access almost completely, often after an incident.",
+          "example": "After the breach, the team locked down every admin account."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "tighten up security",
+          "meaningVi": "siết chặt bảo mật",
+          "example": "The audit told us to tighten up security around the staging environment.",
+          "exampleVi": "Cuộc kiểm toán yêu cầu chúng tôi siết chặt bảo mật quanh môi trường staging.",
+          "highlights": [
+            "tighten up security"
+          ]
+        },
+        {
+          "phrase": "tighten up access controls",
+          "meaningVi": "siết chặt kiểm soát truy cập",
+          "example": "Please tighten up the access controls so that only the on-call engineers can read production logs.",
+          "exampleVi": "Hãy siết chặt kiểm soát truy cập để chỉ kỹ sư trực mới đọc được log production.",
+          "highlights": [
+            "tighten up the access controls"
+          ]
+        },
+        {
+          "phrase": "tighten up the rules",
+          "meaningVi": "siết chặt quy định",
+          "example": "The bank decided to tighten up the rules for large transfers.",
+          "exampleVi": "Ngân hàng quyết định siết chặt quy định với các giao dịch chuyển tiền lớn.",
+          "highlights": [
+            "tighten up the rules"
+          ]
+        },
+        {
+          "phrase": "tighten up on something",
+          "meaningVi": "nghiêm khắc hơn về việc gì",
+          "example": "We need to tighten up on code review; too many changes are merged without a second pair of eyes.",
+          "exampleVi": "Chúng ta cần nghiêm khắc hơn về code review; quá nhiều thay đổi được merge mà không có người thứ hai xem.",
+          "highlights": [
+            "tighten up on code review"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-incident review",
+          "en": "After the leaked API key, we agreed to tighten up access to every production secret.",
+          "vi": "Sau vụ lộ API key, chúng tôi thống nhất siết chặt quyền truy cập mọi secret ở production.",
+          "highlights": [
+            "tighten",
+            "up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Can you tighten the input validation up a bit? At the moment this endpoint accepts any string as an email address.",
+          "vi": "Bạn siết kiểm tra đầu vào chặt hơn một chút được không? Hiện giờ endpoint này nhận bất kỳ chuỗi nào làm địa chỉ email.",
+          "highlights": [
+            "tighten",
+            "up"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Online safety",
+          "en": "I tightened up my online security last year: I installed a password manager and turned on two-step login for all my accounts.",
+          "vi": "Năm ngoái tôi đã siết chặt bảo mật trực tuyến: tôi cài trình quản lý mật khẩu và bật đăng nhập hai bước cho mọi tài khoản.",
+          "highlights": [
+            "tightened",
+            "up"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – data privacy",
+          "en": "Governments should tighten up regulations on data collection so that companies cannot use personal information without clear consent.",
+          "vi": "Chính phủ nên siết chặt các quy định về thu thập dữ liệu để các công ty không thể dùng thông tin cá nhân khi chưa có sự đồng ý rõ ràng.",
+          "highlights": [
+            "tighten",
+            "up"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "The airport has tightened up its checks, so we queued for almost an hour.",
+          "vi": "Sân bay đã siết chặt việc kiểm tra nên chúng tôi xếp hàng gần một tiếng.",
+          "highlights": [
+            "tightened",
+            "up"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "loosen",
+          "meaningVi": "nới lỏng",
+          "note": "Loosen the rules means to make them less strict; it is the direct opposite of tighten up in this sense."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "tightens up",
+          "pastSimple": "tightened up",
+          "pastParticiple": "tightened up",
+          "presentParticiple": "tightening up",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Vẫn là cụm động từ tách được: tighten up the wording / tighten the wording up. Thường dùng với văn bản, code, kế hoạch, kỹ thuật thể thao. Gần nghĩa với \"làm gọn và chặt chẽ hơn\"."
+      },
+      "meaningVi": "Chỉnh cho chặt chẽ, gọn gàng hơn bằng cách bỏ phần thừa và sửa chỗ yếu (văn bản, code, kế hoạch).",
+      "definitionEn": "To improve something by removing unnecessary parts or weak points so that it becomes neater and more effective.",
+      "senseNoteVi": "Dùng khi bản đầu còn dài dòng, lỏng lẻo hoặc có lỗ hổng logic. Trong review tài liệu và code, \"tighten this up\" là lời góp ý lịch sự, không có nghĩa là viết lại từ đầu.",
+      "synonyms": [
+        {
+          "word": "streamline",
+          "meaningVi": "tinh gọn",
+          "partOfSpeech": "VERB",
+          "note": "Used mainly for processes and systems: remove steps to make them faster. Not usually used for wording.",
+          "example": "We streamlined the onboarding checklist from twenty steps to eight."
+        },
+        {
+          "word": "refine",
+          "meaningVi": "tinh chỉnh",
+          "partOfSpeech": "VERB",
+          "note": "Suggests gradual improvement through small changes; it does not specially mean cutting things out.",
+          "example": "The team refined the scoring model over several sprints."
+        },
+        {
+          "word": "polish",
+          "meaningVi": "trau chuốt",
+          "partOfSpeech": "VERB",
+          "note": "Stresses the final touches on something that is already good, especially writing or presentations.",
+          "example": "She polished the slides the night before the client meeting."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "tighten up the wording",
+          "meaningVi": "chỉnh lại câu chữ cho chặt chẽ",
+          "example": "Let's tighten up the wording of the error messages so users know what to do next.",
+          "exampleVi": "Hãy chỉnh lại câu chữ của các thông báo lỗi để người dùng biết phải làm gì tiếp.",
+          "highlights": [
+            "tighten up the wording"
+          ]
+        },
+        {
+          "phrase": "tighten up the logic",
+          "meaningVi": "làm cho logic chặt chẽ hơn",
+          "example": "Before merging, tighten up the logic in the retry loop; there is a path where it never stops.",
+          "exampleVi": "Trước khi merge, hãy làm chặt logic trong vòng lặp thử lại; có một nhánh khiến nó không bao giờ dừng.",
+          "highlights": [
+            "tighten up the logic"
+          ]
+        },
+        {
+          "phrase": "tighten up a draft",
+          "meaningVi": "chỉnh một bản nháp cho gọn",
+          "example": "I spent the evening trying to tighten up my first draft.",
+          "exampleVi": "Tôi dành cả buổi tối để chỉnh bản nháp đầu tiên cho gọn hơn.",
+          "highlights": [
+            "tighten up my first draft"
+          ]
+        },
+        {
+          "phrase": "tighten up the plan",
+          "meaningVi": "làm kế hoạch chặt chẽ hơn",
+          "example": "We have to tighten up the plan, because the migration has two steps that depend on each other.",
+          "exampleVi": "Chúng ta phải làm kế hoạch chặt chẽ hơn, vì quá trình migration có hai bước phụ thuộc lẫn nhau.",
+          "highlights": [
+            "tighten up the plan"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Reviewing a design document",
+          "en": "The proposal is solid, but I would tighten up the introduction: it takes three paragraphs to say one idea.",
+          "vi": "Đề xuất khá vững, nhưng tôi sẽ chỉnh phần mở đầu cho gọn hơn: phải mất ba đoạn mới nói xong một ý.",
+          "highlights": [
+            "tighten",
+            "up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Refactoring discussion",
+          "en": "Let's tighten up this function before the release; it has three nested loops and the same check appears twice.",
+          "vi": "Hãy chỉnh hàm này cho gọn trước khi phát hành; nó có ba vòng lặp lồng nhau và cùng một lần kiểm tra xuất hiện hai lần.",
+          "highlights": [
+            "tighten",
+            "up"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Sport",
+          "en": "My coach told me to tighten up my footwork if I want to reach the shuttle faster.",
+          "vi": "Huấn luyện viên bảo tôi phải làm bước chân gọn và chặt hơn nếu muốn chạm cầu nhanh hơn.",
+          "highlights": [
+            "tighten",
+            "up"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "loosen up",
+          "meaningVi": "thả lỏng, bớt chặt",
+          "note": "Describes relaxing a style or a body, not the opposite of cutting unnecessary content."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "tighten",
+      "partOfSpeech": "VERB",
+      "meaningVi": "siết chặt"
+    },
+    {
+      "word": "tight",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chặt, khít, nghiêm ngặt"
+    },
+    {
+      "word": "tightly",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách chặt chẽ"
+    },
+    {
+      "word": "tightening",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự siết chặt"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "tighten up + (on) + noun",
+      "example": "The company tightened up on expense claims.",
+      "exampleVi": "Công ty đã siết chặt việc thanh toán chi phí."
+    },
+    {
+      "pattern": "tighten + noun + up / tighten it up",
+      "example": "The draft is long; can you tighten it up?",
+      "exampleVi": "Bản nháp dài quá; bạn chỉnh cho gọn được không?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to tighten up it before release.",
+      "correct": "We need to tighten it up before release.",
+      "explanationVi": "Khi tân ngữ là đại từ (it, them), phải đặt giữa tighten và up."
+    },
+    {
+      "incorrect": "We should tight up the security.",
+      "correct": "We should tighten up the security.",
+      "explanationVi": "Động từ là tighten; tight là tính từ."
+    },
+    {
+      "incorrect": "The company tightened its belt on access rights.",
+      "correct": "The company tightened up access rights.",
+      "explanationVi": "Tighten your belt là thành ngữ về tiết kiệm tiền, không liên quan đến siết quy định."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "tighten your belt",
+      "explanationVi": "Thành ngữ nghĩa là chi tiêu ít đi vì thiếu tiền. Tighten up nói về làm cho quy tắc hoặc nội dung chặt chẽ hơn.",
+      "example": "After the budget cut we had to tighten our belts, and we also tightened up the approval process."
+    },
+    {
+      "word": "tighten (không có up)",
+      "explanationVi": "Tighten thường là nghĩa vật lý (siết ốc) hoặc dùng trang trọng hơn; tighten up nghe tự nhiên hơn trong hội thoại công việc.",
+      "example": "He tightened the screws, then tightened up the checklist."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Natural in meetings, code reviews, emails and spoken English. In very formal writing, strengthen or reinforce may be preferred.",
+  "ukUsNote": "Same in British and American English. Tighten up on (something) is slightly more common in British English.",
+  "mnemonic": "Tight = chặt, up = hoàn tất/lên mức. Tighten up: vặn thêm cho chặt, như siết ốc thêm một vòng, nhưng cho quy tắc hoặc câu chữ.",
+  "usageNotes": [
+    "Sau sự cố bảo mật, \"We need to tighten up…\" là cách mở đầu tự nhiên cho action item.",
+    "Trong review: \"Could you tighten this up?\" xin người viết làm gọn, lịch sự hơn \"This is too long\".",
+    "Dùng tighten up on + danh từ khi nói về việc nghiêm khắc hơn với một thói quen hoặc quy trình."
+  ],
+  "relatedWords": [
+    "harden",
+    "lock down",
+    "streamline",
+    "crack down on",
+    "least privilege",
+    "tighten your belt"
+  ],
+  "tags": [
+    "security",
+    "code-review",
+    "process"
+  ]
+}

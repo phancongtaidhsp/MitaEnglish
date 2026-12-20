@@ -1,0 +1,254 @@
+{
+  "headword": "page someone",
+  "lemma": "page someone",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "subtopic": "On-call alerting and escalation",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈpeɪdʒ ˌsʌm.wʌn/",
+    "us": "/ˈpeɪdʒ ˌsʌm.wʌn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "pages someone",
+          "pastSimple": "paged someone",
+          "pastParticiple": "paged someone",
+          "presentParticiple": "paging someone",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "about",
+          "for"
+        ],
+        "notesVi": "Ngoại động từ có tân ngữ là người: page + someone (page the on-call engineer). Có thể nói be paged (bị gọi bởi cảnh báo). Giới từ: page someone about/for + sự cố. Danh từ: a page (một cảnh báo gửi đến thiết bị của người trực). Chia: page, pages, paged, paging."
+      },
+      "meaningVi": "Gọi (báo) ai đó khẩn cấp bằng hệ thống cảnh báo, thường là kỹ sư trực (on-call) khi có sự cố.",
+      "definitionEn": "To send an urgent automatic message or alert to someone's phone or device so that they come and deal with a problem.",
+      "senseNoteVi": "Trong vận hành, page someone là gửi cảnh báo qua công cụ như PagerDuty, Opsgenie đến điện thoại người đang trực. Khác với nhắn tin thường: một page đòi hỏi phản hồi ngay. Người nhận nói: \"I got paged at 3 a.m.\" Hệ thống cũng có thể tự page ai đó (the alert pages the on-call). Nghĩa gốc là gọi ai qua loa phát thanh hoặc máy nhắn tin (pager).",
+      "synonyms": [
+        {
+          "word": "alert",
+          "meaningVi": "cảnh báo",
+          "partOfSpeech": "VERB",
+          "note": "More general: you can alert a team by email or chat. Page implies a loud, urgent notification meant to wake or interrupt someone.",
+          "example": "The monitor alerts us when disk usage is above 90 percent."
+        },
+        {
+          "word": "escalate to",
+          "meaningVi": "chuyển lên cấp cao hơn",
+          "partOfSpeech": "VERB",
+          "note": "Means passing the problem to someone more senior or specialised. You may page someone as part of escalating.",
+          "example": "If the primary can't fix it in 15 minutes, escalate to the database team."
+        },
+        {
+          "word": "call out",
+          "meaningVi": "gọi người đến xử lý",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and mostly British. Means to ask someone to come to a problem, often outside normal hours.",
+          "example": "They called out an engineer at midnight when the payments stopped."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "page the on-call engineer",
+          "meaningVi": "gọi kỹ sư đang trực",
+          "example": "If the error rate stays above five percent, the system will page the on-call engineer.",
+          "exampleVi": "Nếu tỉ lệ lỗi vẫn trên năm phần trăm, hệ thống sẽ gọi kỹ sư đang trực.",
+          "highlights": [
+            "page the on-call engineer"
+          ]
+        },
+        {
+          "phrase": "get paged",
+          "meaningVi": "bị gọi (nhận cảnh báo)",
+          "example": "I got paged twice last night because of a noisy disk alert.",
+          "exampleVi": "Đêm qua tôi bị gọi hai lần vì một cảnh báo ổ đĩa nhiễu.",
+          "highlights": [
+            "got paged"
+          ]
+        },
+        {
+          "phrase": "page someone at night",
+          "meaningVi": "gọi ai đó giữa đêm",
+          "example": "Please don't page someone at night unless customers are affected.",
+          "exampleVi": "Xin đừng gọi ai giữa đêm trừ khi khách hàng bị ảnh hưởng.",
+          "highlights": [
+            "page someone at night"
+          ]
+        },
+        {
+          "phrase": "page someone about something",
+          "meaningVi": "gọi ai về việc gì",
+          "example": "Don't hesitate to page me about a production outage, even on weekends.",
+          "exampleVi": "Đừng ngần ngại gọi tôi về sự cố production, kể cả cuối tuần.",
+          "highlights": [
+            "page me about"
+          ]
+        },
+        {
+          "phrase": "page the team",
+          "meaningVi": "gọi cả nhóm",
+          "example": "The alert is severe enough to page the whole platform team.",
+          "exampleVi": "Cảnh báo đủ nghiêm trọng để gọi cả team platform.",
+          "highlights": [
+            "page the whole platform team"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel",
+          "en": "The database is down; I'm going to page the DBA on call because we can't fix this without them.",
+          "vi": "Cơ sở dữ liệu đang sập; tôi sẽ gọi DBA đang trực vì chúng ta không thể sửa nếu thiếu họ.",
+          "highlights": [
+            "page the DBA on call"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Alert tuning meeting",
+          "en": "This alert fires every night but nobody needs to act, so let's stop it from paging people and turn it into a ticket.",
+          "vi": "Cảnh báo này nổ mỗi đêm nhưng không ai cần xử lý, nên hãy để nó ngừng gọi người và biến thành ticket.",
+          "highlights": [
+            "paging people"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Handover note",
+          "en": "If checkout latency goes above two seconds, page me directly; I'll be online even though I'm travelling.",
+          "vi": "Nếu độ trễ checkout vượt hai giây, hãy gọi thẳng tôi; tôi sẽ online dù đang đi công tác.",
+          "highlights": [
+            "page me"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work and sleep",
+          "en": "Sometimes I get paged in the middle of the night, so I've learned to go back to sleep quickly once the problem is solved.",
+          "vi": "Đôi khi tôi bị gọi giữa đêm, nên tôi đã học cách ngủ lại nhanh khi vấn đề được giải quyết.",
+          "highlights": [
+            "get paged"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – work-life balance",
+          "en": "Employers who page staff outside working hours for non-urgent matters risk burnout, so organisations should reserve such alerts for genuine emergencies.",
+          "vi": "Những nhà tuyển dụng gọi nhân viên ngoài giờ làm việc vì các việc không khẩn cấp có nguy cơ gây kiệt sức, nên các tổ chức chỉ nên dành những cảnh báo như vậy cho các trường hợp khẩn cấp thực sự.",
+          "highlights": [
+            "page staff"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Hospital visit",
+          "en": "In the waiting room, the nurse said she would page the doctor, and he arrived within five minutes.",
+          "vi": "Trong phòng chờ, y tá nói sẽ gọi bác sĩ qua máy nhắn tin, và ông đến trong vòng năm phút.",
+          "highlights": [
+            "page the doctor"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "page",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gọi bằng cảnh báo khẩn"
+    },
+    {
+      "word": "page",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cảnh báo khẩn gửi đến người trực"
+    },
+    {
+      "word": "pager",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "máy nhắn tin / ứng dụng cảnh báo"
+    },
+    {
+      "word": "paging",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "hoạt động gửi cảnh báo"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "page + someone",
+      "example": "The system pages the on-call.",
+      "exampleVi": "Hệ thống gọi người đang trực."
+    },
+    {
+      "pattern": "be paged for + incident",
+      "example": "I was paged for a failing health check.",
+      "exampleVi": "Tôi bị gọi vì một health check lỗi."
+    },
+    {
+      "pattern": "page someone about / over + issue",
+      "example": "Page the on-call about the outage.",
+      "exampleVi": "Hãy gọi người trực về sự cố."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will page to the on-call.",
+      "correct": "I will page the on-call.",
+      "explanationVi": "Page ở nghĩa này là ngoại động từ, không cần to."
+    },
+    {
+      "incorrect": "I paged a message to the on-call engineer.",
+      "correct": "I paged the on-call engineer. / I sent a message to the on-call engineer.",
+      "explanationVi": "Page nhận trực tiếp người làm tân ngữ, không phải một tin nhắn. Nếu chỉ gửi tin nhắn thường thì dùng send a message hoặc ping."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "ping",
+      "explanationVi": "Ping là nhắn nhanh qua chat hay Slack, không khẩn cấp. Page là cảnh báo gấp gửi qua công cụ trực để người nhận phải hành động ngay.",
+      "example": "I'll ping you after lunch; if the site goes down, they will page you."
+    },
+    {
+      "word": "call",
+      "explanationVi": "Call chỉ đơn giản là gọi điện. Page là hệ thống hoặc người dùng công cụ để gửi cảnh báo và có thể tự động leo thang nếu không ai trả lời.",
+      "example": "If nobody acknowledges the page in ten minutes, it will escalate and call the manager."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng thường xuyên trong vận hành, DevOps và SRE; trong chat bạn sẽ nghe: \"Who's getting paged?\" Nghĩa gọi qua loa hoặc nhắn tin (page a doctor) cũng đúng trong đời thường.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Page = trang giấy bị lật liên tục; hay nhớ: điện thoại rung bần bật như lật trang để gọi bạn dậy.",
+  "usageNotes": [
+    "Người trực thường nói: \"I'll ack the page\" (xác nhận đã nhận cảnh báo).",
+    "Cảnh báo tốt phải actionable; nếu page mà không cần làm gì thì cần chỉnh lại.",
+    "Hỏi lịch sự: \"Who's on call this week?\" trước khi page."
+  ],
+  "relatedWords": [
+    "on-call",
+    "alert",
+    "escalate",
+    "incident",
+    "acknowledge"
+  ],
+  "tags": [
+    "incidents",
+    "on-call",
+    "operations"
+  ]
+}

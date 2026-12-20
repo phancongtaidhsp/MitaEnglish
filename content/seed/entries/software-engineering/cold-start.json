@@ -1,0 +1,251 @@
+{
+  "headword": "cold start",
+  "lemma": "cold start",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Start-up latency",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈkəʊld ˌstɑːt/",
+    "us": "/ˈkoʊld ˌstɑːrt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "on"
+        ],
+        "notesVi": "Danh từ đếm được (a cold start, cold starts); làm tính từ trước danh từ: cold-start latency, cold-start problem. Động từ tương ứng: start cold / cold-start something (ít dùng hơn).",
+        "plural": "cold starts"
+      },
+      "meaningVi": "Khởi động nguội (cold start): lần chạy đầu của một dịch vụ, hàm hoặc cache chưa được khởi tạo, nên chậm hơn bình thường.",
+      "definitionEn": "The slow first run of a program or service that has to load code, connections or data because nothing is ready or stored yet.",
+      "senseNoteVi": "Rất hay gặp với serverless (AWS Lambda): khi không có instance đang chạy, nền tảng phải tạo container, nạp runtime rồi mới xử lý, nên request đầu tiên chậm. Cũng dùng cho JVM chưa warm up, cache trống, hoặc \"cold start problem\" trong hệ gợi ý (chưa có dữ liệu về người dùng mới). Cách giảm: provisioned concurrency, giữ instance ấm (keep warm), giảm kích thước gói code.",
+      "synonyms": [
+        {
+          "word": "warm-up delay",
+          "meaningVi": "độ trễ khởi động",
+          "partOfSpeech": "NOUN",
+          "note": "Plain description of the same slow period; it does not suggest that an instance was newly created.",
+          "example": "There's a short warm-up delay after every restart."
+        },
+        {
+          "word": "start-up latency",
+          "meaningVi": "độ trễ khi khởi động",
+          "partOfSpeech": "NOUN",
+          "note": "A neutral measurement term; cold start also tells you why: nothing was ready.",
+          "example": "Start-up latency is above two seconds for the Java function."
+        },
+        {
+          "word": "first-request penalty",
+          "meaningVi": "phạt ở request đầu",
+          "partOfSpeech": "NOUN",
+          "note": "Informal description focusing on the user who gets the slow first call; less common than cold start.",
+          "example": "Users in a new region pay a first-request penalty."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "cold start latency",
+          "meaningVi": "độ trễ do cold start",
+          "example": "Our Lambda has a cold start latency of about three seconds.",
+          "exampleVi": "Hàm Lambda của chúng tôi có độ trễ cold start khoảng ba giây.",
+          "highlights": [
+            "cold start latency"
+          ]
+        },
+        {
+          "phrase": "reduce cold starts",
+          "meaningVi": "giảm cold start",
+          "example": "Provisioned concurrency helps reduce cold starts for the login function.",
+          "exampleVi": "Provisioned concurrency giúp giảm cold start cho hàm đăng nhập.",
+          "highlights": [
+            "reduce cold starts"
+          ]
+        },
+        {
+          "phrase": "suffer from cold starts",
+          "meaningVi": "chịu ảnh hưởng của cold start",
+          "example": "Serverless APIs often suffer from cold starts after quiet periods.",
+          "exampleVi": "API serverless thường chịu cold start sau những lúc vắng khách.",
+          "highlights": [
+            "suffer from cold starts"
+          ]
+        },
+        {
+          "phrase": "the cold start problem",
+          "meaningVi": "vấn đề khởi động nguội",
+          "example": "Recommendation engines face the cold start problem with brand-new users.",
+          "exampleVi": "Hệ thống gợi ý gặp vấn đề cold start với người dùng hoàn toàn mới.",
+          "highlights": [
+            "cold start problem"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Serverless performance review",
+          "en": "The first request after midnight takes four seconds because of a cold start, while the rest return in under 100 milliseconds.",
+          "vi": "Request đầu tiên sau nửa đêm mất bốn giây vì cold start, còn các request sau trả về dưới 100 mili giây.",
+          "highlights": [
+            "cold start"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Let's move the heavy dependency injection setup out of the handler; it adds almost a second to every cold start.",
+          "vi": "Hãy chuyển phần thiết lập dependency injection nặng ra khỏi handler; nó làm mỗi lần cold start chậm thêm gần một giây.",
+          "highlights": [
+            "cold start"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Cost discussion with a manager",
+          "en": "Keeping instances warm costs money, but it removes cold starts for our biggest customers.",
+          "vi": "Giữ các instance ấm tốn tiền nhưng loại bỏ được cold start cho những khách hàng lớn nhất của chúng ta.",
+          "highlights": [
+            "cold starts"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time something was slow",
+          "en": "I once demoed an app to a client and the first screen took ages to load, like an engine on a cold morning, which engineers call a cold start.",
+          "vi": "Có lần tôi demo ứng dụng cho khách hàng và màn hình đầu tiên tải rất lâu, như máy xe vào buổi sáng lạnh, điều mà kỹ sư gọi là cold start.",
+          "highlights": [
+            "cold start"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – personalised services",
+          "en": "Streaming platforms must overcome the cold start problem, because they know nothing about the tastes of new subscribers.",
+          "vi": "Các nền tảng phát trực tuyến phải vượt qua vấn đề cold start vì họ chẳng biết gì về sở thích của người đăng ký mới.",
+          "highlights": [
+            "cold start problem"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Motorbike",
+          "en": "On cold mornings my old scooter needs a few tries to start, a real cold start, before it runs smoothly.",
+          "vi": "Vào những sáng lạnh, chiếc xe máy cũ của tôi cần thử vài lần mới nổ, đúng nghĩa khởi động nguội, rồi mới chạy êm.",
+          "highlights": [
+            "cold start"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "warm start",
+          "meaningVi": "khởi động ấm",
+          "note": "A start where the instance, cache or connection is already prepared, so it responds quickly."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "cold start",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khởi động nguội"
+    },
+    {
+      "word": "warm start",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khởi động ấm"
+    },
+    {
+      "word": "warm up",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "làm nóng, chuẩn bị sẵn"
+    },
+    {
+      "word": "cold",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "lạnh, chưa chuẩn bị"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a cold start + of + service",
+      "example": "A cold start of the container takes several seconds.",
+      "exampleVi": "Một lần cold start của container mất vài giây."
+    },
+    {
+      "pattern": "avoid / eliminate + cold starts",
+      "example": "We eliminated cold starts with provisioned concurrency.",
+      "exampleVi": "Chúng tôi loại bỏ cold start bằng provisioned concurrency."
+    },
+    {
+      "pattern": "cold start + causes + delay",
+      "example": "The cold start causes a delay on the first call.",
+      "exampleVi": "Cold start gây ra độ trễ ở lần gọi đầu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The function has a code start.",
+      "correct": "The function has a cold start.",
+      "explanationVi": "Cold (lạnh, chưa chuẩn bị), không phải code."
+    },
+    {
+      "incorrect": "Cold start means the server is down.",
+      "correct": "Cold start means the server is up but has to prepare before it can respond quickly.",
+      "explanationVi": "Cold start không phải lỗi hay sập; chỉ là chậm ở lần đầu."
+    },
+    {
+      "incorrect": "Our system coldstarts often.",
+      "correct": "Our system has frequent cold starts.",
+      "explanationVi": "Cold start là danh từ ghép; không dùng như một động từ liền."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "warm-up",
+      "explanationVi": "Warm-up là hành động hoặc giai đoạn chuẩn bị (JVM warm-up, gửi request giả để làm nóng). Cold start là hiện tượng chậm khi chưa warm-up.",
+      "example": "A warm-up script reduces the pain of a cold start."
+    },
+    {
+      "word": "cold boot",
+      "explanationVi": "Cold boot là khởi động lại phần cứng/máy tính từ trạng thái tắt hẳn. Cold start trong phần mềm thường là instance mới được tạo hoặc cache trống.",
+      "example": "A cold boot restarts the machine; a cold start is when the first request builds everything."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật phổ biến trong serverless, di động (cold start của app) và machine learning; dùng được cả khi nói chuyện thân mật giữa kỹ sư.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; chỉ khác phát âm: /əʊ/ (UK) và /oʊ/ (US), US phát âm r trong start.",
+  "mnemonic": "Hãy nghĩ đến chiếc xe máy buổi sáng lạnh: máy \"nguội\" (cold) nên khởi động (start) chậm; chạy một lúc rồi thì \"ấm\" và nhanh.",
+  "usageNotes": [
+    "Câu hay dùng: \"The first request hits a cold start.\"",
+    "Đo p99 latency thay vì trung bình, vì cold start làm đuôi độ trễ dài ra.",
+    "Trong recommender systems, \"cold start problem\" nghĩa là thiếu dữ liệu về người dùng hoặc sản phẩm mới."
+  ],
+  "relatedWords": [
+    "warm-up",
+    "serverless",
+    "provisioned concurrency",
+    "latency",
+    "p99"
+  ],
+  "tags": [
+    "performance",
+    "serverless",
+    "latency"
+  ]
+}

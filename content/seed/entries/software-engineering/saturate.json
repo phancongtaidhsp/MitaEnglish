@@ -1,0 +1,362 @@
+{
+  "headword": "saturate",
+  "lemma": "saturate",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Resources that are full",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈsætʃ.ə.reɪt/",
+    "us": "/ˈsætʃ.ə.reɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "saturates",
+          "pastSimple": "saturated",
+          "pastParticiple": "saturated",
+          "presentParticiple": "saturating",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "with"
+        ],
+        "notesVi": "Ngoại động từ: saturate + resource (the network, the CPU, a link). Dạng bị động hay dùng: The link is saturated. Tính từ saturated cũng dùng sau become/get. Danh từ: saturation (reach saturation)."
+      },
+      "meaningVi": "Saturate (làm bão hòa): dùng hết gần như toàn bộ năng lực của một tài nguyên (CPU, băng thông, kết nối), khiến nó không còn xử lý thêm được.",
+      "definitionEn": "To use up almost all the capacity of a resource, such as a network link or a processor, so that it cannot handle any more work.",
+      "senseNoteVi": "Dùng cho tài nguyên bị dùng đến mức tối đa: băng thông, CPU, thread pool, connection pool, đĩa I/O. Khi hệ thống bị saturate, độ trễ tăng vọt và yêu cầu xếp hàng. Danh từ saturation thường là một chỉ số cần theo dõi (CPU saturation, queue saturation). Khác với 'overload' (quá tải do nhu cầu), saturate nhấn mạnh tài nguyên đã đầy.",
+      "synonyms": [
+        {
+          "word": "max out",
+          "meaningVi": "dùng hết công suất",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and very common in speech. It means taking something to its limit, and sounds less technical than saturate.",
+          "example": "The batch job maxed out the CPU for ten minutes."
+        },
+        {
+          "word": "exhaust",
+          "meaningVi": "làm cạn kiệt",
+          "partOfSpeech": "VERB",
+          "note": "Exhaust means the resource is used up completely and nothing is left (memory, file descriptors). Saturate allows that it is full but still working slowly.",
+          "example": "Each request opened a connection and never closed it, so we exhausted the pool."
+        },
+        {
+          "word": "overwhelm",
+          "meaningVi": "làm quá tải",
+          "partOfSpeech": "VERB",
+          "note": "Describes the effect on a system or person that gets more requests than it can handle. It focuses on demand, not on the resource being full.",
+          "example": "A burst of retries overwhelmed the payment service."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "saturate the network",
+          "meaningVi": "làm bão hòa mạng",
+          "example": "The backup job saturated the network and slowed every other service.",
+          "exampleVi": "Job sao lưu đã làm bão hòa mạng và làm chậm mọi service khác.",
+          "highlights": [
+            "saturated the network"
+          ]
+        },
+        {
+          "phrase": "saturate the CPU",
+          "meaningVi": "làm CPU chạy hết công suất",
+          "example": "A single regular expression can saturate the CPU when the input is large.",
+          "exampleVi": "Chỉ một biểu thức chính quy cũng có thể làm CPU chạy hết công suất khi đầu vào lớn.",
+          "highlights": [
+            "saturate the CPU"
+          ]
+        },
+        {
+          "phrase": "a saturated link",
+          "meaningVi": "đường truyền bị bão hòa",
+          "example": "On a saturated link, latency rises sharply and packets start to drop.",
+          "exampleVi": "Trên đường truyền bị bão hòa, độ trễ tăng vọt và các gói tin bắt đầu bị rơi.",
+          "highlights": [
+            "saturated link"
+          ]
+        },
+        {
+          "phrase": "reach saturation",
+          "meaningVi": "đạt đến mức bão hòa",
+          "example": "The connection pool reached saturation just after midnight.",
+          "exampleVi": "Connection pool đạt mức bão hòa ngay sau nửa đêm.",
+          "highlights": [
+            "reached saturation"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Load test review",
+          "en": "At about 2,000 requests per second the database connections are saturated, and everything after that just waits in a queue.",
+          "vi": "Ở khoảng 2.000 request mỗi giây các kết nối database bị bão hòa, và mọi thứ sau đó chỉ chờ trong hàng đợi.",
+          "highlights": [
+            "saturated"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel",
+          "en": "The nightly export is saturating our uplink, so the API responses are timing out in the middle of the night.",
+          "vi": "Bản export ban đêm đang làm bão hòa đường truyền ra ngoài của chúng ta, nên các phản hồi API bị timeout giữa đêm.",
+          "highlights": [
+            "saturating"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Capacity planning",
+          "en": "If we add more workers, we will only saturate the disk faster, because I/O is the real limit, not the CPU.",
+          "vi": "Nếu chúng ta thêm worker, chúng ta chỉ làm bão hòa đĩa nhanh hơn, vì I/O mới là giới hạn thật sự chứ không phải CPU.",
+          "highlights": [
+            "saturate"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Internet and technology",
+          "en": "At home, if my brother streams a film while I'm on a video call, he saturates our Wi-Fi and my picture freezes.",
+          "vi": "Ở nhà, nếu em trai tôi xem phim trực tuyến trong lúc tôi họp video, em ấy làm bão hòa Wi-Fi của chúng tôi và hình của tôi bị đứng.",
+          "highlights": [
+            "saturates"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – digital infrastructure in cities",
+          "en": "When millions of residents stream video at the same moment, mobile networks can become saturated, which is why investment in infrastructure must keep pace with demand.",
+          "vi": "Khi hàng triệu cư dân xem video cùng lúc, mạng di động có thể trở nên bão hòa, đó là lý do đầu tư hạ tầng phải theo kịp nhu cầu.",
+          "highlights": [
+            "saturated"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "underused",
+          "meaningVi": "chưa dùng hết",
+          "note": "Describes a resource with plenty of unused capacity."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "saturates",
+          "pastSimple": "saturated",
+          "pastParticiple": "saturated",
+          "presentParticiple": "saturating",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "with"
+        ],
+        "notesVi": "Thường dùng bị động hoặc dạng tính từ: The market is saturated. / saturated with something. Ngoại động từ: saturate + something + with + something. Danh từ market saturation (sự bão hòa thị trường). Nghĩa vật lý: ngấm đầy nước (saturated soil)."
+      },
+      "meaningVi": "Bão hòa; làm cho đầy tràn (thị trường, nơi chốn, chất lỏng thấm đầy).",
+      "definitionEn": "To fill something so completely that nothing more can be added or absorbed.",
+      "senseNoteVi": "Nghĩa phổ thông: a saturated market (thị trường bão hòa: có quá nhiều sản phẩm giống nhau và khách hàng tiềm năng đã mua hết), saturated with advertising (ngập tràn quảng cáo), saturated soil (đất đã ngấm đầy nước). Trong kinh doanh, nói market saturation khi tăng trưởng gần như dừng lại.",
+      "synonyms": [
+        {
+          "word": "flood",
+          "meaningVi": "tràn ngập",
+          "partOfSpeech": "VERB",
+          "note": "Flood suggests a sudden, large arrival of something (flood the market with cheap phones). Saturate suggests it is already full.",
+          "example": "Cheap imports flooded the market last year."
+        },
+        {
+          "word": "fill",
+          "meaningVi": "làm đầy",
+          "partOfSpeech": "VERB",
+          "note": "The everyday general word. It lacks the idea of reaching a limit where nothing else can fit.",
+          "example": "The soil was filled with water after three days of rain."
+        },
+        {
+          "word": "swamp",
+          "meaningVi": "làm ngập, áp đảo",
+          "partOfSpeech": "VERB",
+          "note": "Informal and slightly negative: something arrives in such numbers that you cannot cope with it.",
+          "example": "New apps swamped the market and users could not choose."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "saturated market",
+          "meaningVi": "thị trường bão hòa",
+          "example": "The food delivery market in big cities is already saturated.",
+          "exampleVi": "Thị trường giao đồ ăn ở các thành phố lớn đã bão hòa.",
+          "highlights": [
+            "already saturated"
+          ]
+        },
+        {
+          "phrase": "saturate the market",
+          "meaningVi": "làm bão hòa thị trường",
+          "example": "Too many sellers saturate the market and prices fall.",
+          "exampleVi": "Quá nhiều người bán làm bão hòa thị trường và giá giảm.",
+          "highlights": [
+            "saturate the market"
+          ]
+        },
+        {
+          "phrase": "saturated with",
+          "meaningVi": "ngập tràn, thấm đầy",
+          "example": "The city is saturated with advertising for the same three brands.",
+          "exampleVi": "Thành phố ngập tràn quảng cáo của cùng ba thương hiệu.",
+          "highlights": [
+            "saturated with"
+          ]
+        },
+        {
+          "phrase": "saturated soil",
+          "meaningVi": "đất đã ngấm đầy nước",
+          "example": "Saturated soil cannot absorb more rain, so the water runs off into the street.",
+          "exampleVi": "Đất đã ngấm đầy nước không thể thấm thêm mưa, nên nước tràn ra đường.",
+          "highlights": [
+            "Saturated soil"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Product strategy meeting",
+          "en": "The note-taking app space is saturated, so we should aim at a niche, such as notes for engineers, instead of competing head-on.",
+          "vi": "Mảng ứng dụng ghi chú đã bão hòa, nên chúng ta nên nhắm vào một ngách, chẳng hạn ghi chú cho kỹ sư, thay vì cạnh tranh trực diện.",
+          "highlights": [
+            "saturated"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Hiring discussion",
+          "en": "Junior frontend roles are saturated at the moment: we get three hundred applications for every opening.",
+          "vi": "Các vị trí frontend junior hiện đang bão hòa: chúng ta nhận ba trăm hồ sơ cho mỗi vị trí.",
+          "highlights": [
+            "saturated"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "The tourist streets in Hoi An are saturated with souvenir shops that all sell almost the same lanterns.",
+          "vi": "Các con phố du lịch ở Hội An ngập tràn cửa hàng quà lưu niệm bán gần như cùng một loại đèn lồng.",
+          "highlights": [
+            "saturated"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "saturate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "làm bão hòa"
+    },
+    {
+      "word": "saturated",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị bão hòa, ngập đầy"
+    },
+    {
+      "word": "saturation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự bão hòa"
+    },
+    {
+      "word": "unsaturated",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chưa bão hòa"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "saturate + the network / CPU / disk",
+      "example": "The job saturates the disk during the nightly compaction.",
+      "exampleVi": "Job này làm bão hòa đĩa trong lúc nén dữ liệu ban đêm."
+    },
+    {
+      "pattern": "be saturated with + something",
+      "example": "The market is saturated with similar tools.",
+      "exampleVi": "Thị trường đã ngập các công cụ tương tự."
+    },
+    {
+      "pattern": "reach / approach + saturation",
+      "example": "The thread pool is approaching saturation.",
+      "exampleVi": "Thread pool đang gần đạt mức bão hòa."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The network was saturate yesterday.",
+      "correct": "The network was saturated yesterday.",
+      "explanationVi": "Sau was cần phân từ hai: saturated."
+    },
+    {
+      "incorrect": "We saturated the CPU, so the system was fast.",
+      "correct": "We saturated the CPU, so the system slowed down.",
+      "explanationVi": "Bão hòa tài nguyên làm hệ thống chậm đi, không nhanh lên."
+    },
+    {
+      "incorrect": "The market is saturated by too many phones.",
+      "correct": "The market is saturated with too many phones.",
+      "explanationVi": "Saturated thường đi với giới từ with (bị ngập đầy bởi) chứ không phải by."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "overload",
+      "explanationVi": "Overload: yêu cầu vượt quá khả năng chịu đựng; saturate: tài nguyên đã đầy hoặc gần đầy. Một hệ thống có thể bị bão hòa mà không hẳn bị quá tải kéo dài.",
+      "example": "The link is saturated, but the service is not overloaded because the queue is short."
+    },
+    {
+      "word": "exhaust",
+      "explanationVi": "Exhaust: dùng cạn kiệt hoàn toàn (không còn gì); saturate: đầy đến mức không nhận thêm được, nhưng vẫn đang hoạt động.",
+      "example": "Memory was exhausted and the process crashed; the network was only saturated and requests were slow."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Nghĩa kỹ thuật dùng giữa các kỹ sư hạ tầng; nghĩa 'thị trường bão hòa' xuất hiện nhiều trong kinh doanh và IELTS Writing.",
+  "ukUsNote": "Chính tả giống nhau ở Anh và Mỹ. Phát âm khá giống: /ˈsætʃ.ə.reɪt/; một số người Mỹ nói /ˈsætʃ.ɚ.eɪt/.",
+  "mnemonic": "Sa-tu-rate: nghĩ đến pin 'sạc đầy 100%' thì không nạp thêm được. Tài nguyên đầy 100% là saturated.",
+  "usageNotes": [
+    "Theo dõi saturation (độ bão hòa) cùng với utilisation và errors, theo phương pháp USE.",
+    "Khi nói về băng thông: 'saturate the link' là chạm tới giới hạn đường truyền.",
+    "Trong IELTS Writing, 'a saturated market' hữu ích cho chủ đề kinh doanh và việc làm."
+  ],
+  "relatedWords": [
+    "bottleneck",
+    "throughput",
+    "capacity",
+    "overload",
+    "throttle"
+  ],
+  "tags": [
+    "performance",
+    "capacity",
+    "infrastructure"
+  ]
+}

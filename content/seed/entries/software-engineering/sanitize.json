@@ -1,0 +1,240 @@
+{
+  "headword": "sanitize",
+  "lemma": "sanitize",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Cleaning untrusted data",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈsæn.ɪ.taɪz/",
+    "us": "/ˈsæn.ə.taɪz/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "sanitizes",
+          "pastSimple": "sanitized",
+          "pastParticiple": "sanitized",
+          "presentParticiple": "sanitizing",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "before",
+          "of"
+        ],
+        "notesVi": "Ngoại động từ: sanitize input / data / logs / HTML. Hay đi với trạng từ chỉ thời điểm: sanitize before storing. Chính tả Anh: sanitise. Danh từ: sanitization; tính từ: sanitized (sanitized output)."
+      },
+      "meaningVi": "Làm sạch dữ liệu: loại bỏ hoặc vô hiệu hóa phần nguy hiểm hay không mong muốn (mã script độc hại, thông tin cá nhân, ký tự đặc biệt) khỏi dữ liệu trước khi xử lý, lưu hay chia sẻ.",
+      "definitionEn": "To clean data by removing or neutralising dangerous or private parts before the data is used, stored or shared.",
+      "senseNoteVi": "Hai ngữ cảnh chính: (1) bảo mật ứng dụng: sanitize user input để chặn XSS, injection; (2) bảo vệ quyền riêng tư: sanitize logs hoặc database dump để xóa email, token trước khi chia sẻ. Nghĩa thường ngày là làm vệ sinh, khử trùng; nghĩa bóng (sanitize the news) là làm cho nghe dễ chịu hơn bằng cách lược bớt điều khó chấp nhận.",
+      "synonyms": [
+        {
+          "word": "clean",
+          "meaningVi": "làm sạch",
+          "partOfSpeech": "VERB",
+          "note": "Chung chung: clean data cũng có thể chỉ sửa lỗi định dạng. Sanitize nhắm vào phần nguy hiểm hoặc riêng tư.",
+          "example": "The pipeline cleans the dataset before training."
+        },
+        {
+          "word": "scrub",
+          "meaningVi": "chà sạch, xóa sạch",
+          "partOfSpeech": "VERB",
+          "note": "Thân mật, hay dùng với dữ liệu cá nhân (scrub personal data from a dump); mang nghĩa xóa kỹ càng.",
+          "example": "We scrub customer emails from the test database."
+        },
+        {
+          "word": "filter",
+          "meaningVi": "lọc",
+          "partOfSpeech": "VERB",
+          "note": "Chỉ việc lọc bỏ một phần theo điều kiện; sanitize có thể sửa lại dữ liệu thay vì chỉ bỏ.",
+          "example": "The proxy filters out requests that contain suspicious characters."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "sanitize user input",
+          "meaningVi": "làm sạch dữ liệu người dùng nhập",
+          "example": "The form handler must sanitize user input before it touches the database.",
+          "exampleVi": "Trình xử lý biểu mẫu phải làm sạch dữ liệu người dùng nhập trước khi nó chạm vào database.",
+          "highlights": [
+            "sanitize user input"
+          ]
+        },
+        {
+          "phrase": "sanitize HTML",
+          "meaningVi": "làm sạch HTML",
+          "example": "We sanitize HTML in comments so that nobody can inject a script.",
+          "exampleVi": "Chúng tôi làm sạch HTML trong bình luận để không ai chèn được script.",
+          "highlights": [
+            "sanitize HTML"
+          ]
+        },
+        {
+          "phrase": "sanitize logs",
+          "meaningVi": "làm sạch log",
+          "example": "Before attaching the logs to the ticket, sanitize them and remove tokens and emails.",
+          "exampleVi": "Trước khi đính kèm log vào ticket, hãy làm sạch chúng và xóa token cùng email.",
+          "highlights": [
+            "sanitize them"
+          ]
+        },
+        {
+          "phrase": "a sanitized copy",
+          "meaningVi": "một bản sao đã được làm sạch",
+          "example": "The vendor only receives a sanitized copy of the production database.",
+          "exampleVi": "Nhà cung cấp chỉ nhận một bản sao đã được làm sạch của database production.",
+          "highlights": [
+            "a sanitized copy"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This comment field is rendered as raw HTML, so we must sanitize it or someone will paste a script into it.",
+          "vi": "Trường bình luận này được hiển thị dưới dạng HTML thô, nên chúng ta phải làm sạch nó nếu không ai đó sẽ dán script vào.",
+          "highlights": [
+            "sanitize"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Data handling",
+          "en": "Please sanitize the database dump before you share it with the QA team in the US, because it contains real phone numbers.",
+          "vi": "Hãy làm sạch bản dump database trước khi chia sẻ cho đội QA ở Mỹ, vì nó chứa số điện thoại thật.",
+          "highlights": [
+            "sanitize"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security testing",
+          "en": "Our tests showed that the search endpoint sanitized quotes but not angle brackets, and that gap led to an XSS bug.",
+          "vi": "Các bài test cho thấy endpoint tìm kiếm làm sạch dấu nháy nhưng không làm sạch dấu ngoặc nhọn, và kẽ hở đó dẫn đến lỗi XSS.",
+          "highlights": [
+            "sanitized"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you cleaned or fixed something",
+          "en": "When I shared a photo of my desk with my team, I sanitized it first by blurring the screen so no passwords were visible.",
+          "vi": "Khi chia sẻ ảnh bàn làm việc với nhóm, tôi làm sạch nó trước bằng cách làm mờ màn hình để không thấy mật khẩu nào.",
+          "highlights": [
+            "sanitized"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – personal data in research",
+          "en": "Before researchers publish health data, they must sanitize it so that individual patients cannot be identified.",
+          "vi": "Trước khi các nhà nghiên cứu công bố dữ liệu sức khỏe, họ phải làm sạch nó để không thể nhận ra từng bệnh nhân.",
+          "highlights": [
+            "sanitize"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Sharing a screenshot",
+          "en": "I sanitized the screenshot before posting it in the group chat, so my address was not visible.",
+          "vi": "Tôi làm sạch ảnh chụp màn hình trước khi đăng vào nhóm chat, nên địa chỉ nhà tôi không hiện ra.",
+          "highlights": [
+            "sanitized"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "sanitize",
+      "partOfSpeech": "VERB",
+      "meaningVi": "làm sạch (dữ liệu)"
+    },
+    {
+      "word": "sanitization",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự làm sạch"
+    },
+    {
+      "word": "sanitized",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã được làm sạch"
+    },
+    {
+      "word": "sanitary",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thuộc vệ sinh"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "sanitize + data + before + verb-ing",
+      "example": "Sanitize the filename before saving the upload.",
+      "exampleVi": "Hãy làm sạch tên tệp trước khi lưu tệp tải lên."
+    },
+    {
+      "pattern": "sanitize + something + of + unwanted content",
+      "example": "The tool sanitizes each report of personal details.",
+      "exampleVi": "Công cụ làm sạch từng báo cáo khỏi các thông tin cá nhân."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We sanitize the password with SHA-256.",
+      "correct": "We hash the password; we sanitize user input.",
+      "explanationVi": "Sanitize là làm sạch dữ liệu đầu vào hoặc đầu ra; hash mật khẩu là việc khác."
+    },
+    {
+      "incorrect": "The input was sanitization before saving.",
+      "correct": "The input was sanitized before saving.",
+      "explanationVi": "Sanitization là danh từ; bị động dùng sanitized."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "validate",
+      "explanationVi": "Validate kiểm tra dữ liệu có đúng quy tắc không rồi chấp nhận hoặc từ chối. Sanitize làm sạch hoặc sửa dữ liệu rồi mới dùng. Thường dùng cả hai.",
+      "example": "We validate that the age is a number, and we sanitize the free-text field before showing it on a page."
+    },
+    {
+      "word": "escape",
+      "explanationVi": "Escape chuyển ký tự đặc biệt thành dạng an toàn tùy ngữ cảnh đầu ra (HTML, SQL). Sanitize rộng hơn và có thể xóa hẳn phần nguy hiểm.",
+      "example": "The template escapes angle brackets, while the sanitizer removes script tags completely."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng thường xuyên trong code review và tài liệu bảo mật. Trong đời thường, sanitize cũng chỉ việc khử trùng (sanitize your hands).",
+  "ukUsNote": "Anh: sanitise; Mỹ: sanitize. Cả hai được dùng trong tài liệu kỹ thuật, nhưng sanitize (có z) phổ biến hơn trong ngành phần mềm toàn cầu. Phát âm UK /ˈsæn.ɪ.taɪz/, US /ˈsæn.ə.taɪz/.",
+  "mnemonic": "Sanitary (vệ sinh) + -ize: làm cho vệ sinh. Như rửa tay trước khi vào phòng mổ, dữ liệu cũng cần \"rửa\" trước khi vào hệ thống.",
+  "usageNotes": [
+    "Nguyên tắc: không tin dữ liệu từ bên ngoài, luôn xử lý ở biên hệ thống.",
+    "Ưu tiên thư viện đã được kiểm chứng; tự viết bộ lọc bằng regex rất dễ sót.",
+    "Sanitize đầu vào giúp chống injection; encode đầu ra giúp chống XSS đúng ngữ cảnh."
+  ],
+  "relatedWords": [
+    "validate",
+    "escape",
+    "injection",
+    "XSS",
+    "untrusted input"
+  ],
+  "tags": [
+    "security",
+    "web",
+    "data-protection"
+  ]
+}

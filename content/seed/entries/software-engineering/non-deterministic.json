@@ -1,0 +1,240 @@
+{
+  "headword": "non-deterministic",
+  "lemma": "non-deterministic",
+  "type": "WORD",
+  "cefr": "C2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "subtopic": "Unpredictable behaviour",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌnɒn.dɪˌtɜː.mɪˈnɪs.tɪk/",
+    "us": "/ˌnɑːn.dɪˌtɝː.məˈnɪs.tɪk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in"
+        ],
+        "notesVi": "Tính từ không so sánh. Cách viết: non-deterministic hoặc nondeterministic (cả hai đều dùng). Danh từ: non-determinism / nondeterminism. Trạng từ: non-deterministically. Trọng âm chính ở âm -nis-."
+      },
+      "meaningVi": "Không có tính xác định: chạy nhiều lần với cùng đầu vào và điều kiện vẫn cho kết quả khác nhau.",
+      "definitionEn": "Giving different results on different runs even when the input and the settings are the same.",
+      "senseNoteVi": "Dùng khi hành vi của chương trình thay đổi dù không đổi code hay input, thường do race condition, thứ tự thread/async, giờ hệ thống, dữ liệu ngẫu nhiên hoặc phụ thuộc bên ngoài. Là nguyên nhân phổ biến của flaky test và bug khó tái hiện. Cũng dùng cho các mô hình AI sinh văn bản (output có thể khác mỗi lần).",
+      "synonyms": [
+        {
+          "word": "unpredictable",
+          "meaningVi": "không đoán trước được",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Everyday word. Unpredictable describes anything you cannot guess; non-deterministic is the technical way to say that identical runs differ.",
+          "example": "The service's response time is unpredictable under heavy load."
+        },
+        {
+          "word": "indeterminate",
+          "meaningVi": "không xác định",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Formal and mathematical. It means not fixed or not settled, but it is not used for programs that give different results.",
+          "example": "The cause of the delay is still indeterminate."
+        },
+        {
+          "word": "random",
+          "meaningVi": "ngẫu nhiên",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Means no pattern, often on purpose. A random result is intended; a non-deterministic one is often an accident that causes bugs.",
+          "example": "The game picks a random card at the start of each round."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "non-deterministic behaviour",
+          "meaningVi": "hành vi không xác định",
+          "example": "Race conditions often show up as non-deterministic behaviour that disappears in the debugger.",
+          "exampleVi": "Race condition thường xuất hiện dưới dạng hành vi không xác định, biến mất khi chạy trong debugger.",
+          "highlights": [
+            "non-deterministic behaviour"
+          ]
+        },
+        {
+          "phrase": "non-deterministic test",
+          "meaningVi": "test không xác định",
+          "example": "A non-deterministic test passes in the morning and fails in the pipeline.",
+          "exampleVi": "Một test không xác định thì sáng pass nhưng lại fail trong pipeline.",
+          "highlights": [
+            "non-deterministic test"
+          ]
+        },
+        {
+          "phrase": "non-deterministic output",
+          "meaningVi": "đầu ra không xác định",
+          "example": "Sampling makes the model's output non-deterministic unless the temperature is zero.",
+          "exampleVi": "Việc lấy mẫu làm đầu ra của mô hình không xác định trừ khi temperature bằng 0.",
+          "highlights": [
+            "output non-deterministic"
+          ]
+        },
+        {
+          "phrase": "non-deterministic order",
+          "meaningVi": "thứ tự không xác định",
+          "example": "The set returns items in non-deterministic order, so never rely on it in assertions.",
+          "exampleVi": "Set trả về các phần tử theo thứ tự không xác định, nên đừng bao giờ dựa vào nó trong assertion.",
+          "highlights": [
+            "non-deterministic order"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging a flaky pipeline",
+          "en": "The failures are non-deterministic: the same commit goes green on one run and red on the next, so I suspect a race between two async calls.",
+          "vi": "Các lỗi này không xác định: cùng một commit lúc chạy xanh lúc chạy đỏ, nên tôi nghi có race giữa hai lời gọi async.",
+          "highlights": [
+            "non-deterministic"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Iterating over a hash map gives a non-deterministic order here, which makes the generated report differ between runs.",
+          "vi": "Duyệt qua hash map ở đây cho thứ tự không xác định, khiến báo cáo sinh ra khác nhau giữa các lần chạy.",
+          "highlights": [
+            "non-deterministic"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and reliability",
+          "en": "Some software bugs are non-deterministic, so they are like a sound that your car makes only sometimes: very difficult to fix because the mechanic never hears it.",
+          "vi": "Một số lỗi phần mềm là không xác định, giống tiếng động xe chỉ thỉnh thoảng phát ra: rất khó sửa vì thợ máy không bao giờ nghe thấy.",
+          "highlights": [
+            "non-deterministic"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – artificial intelligence in society",
+          "en": "Because many AI systems are non-deterministic, they may give different answers to the same question, which raises serious concerns when they are used in law or medicine.",
+          "vi": "Vì nhiều hệ thống AI không xác định nên chúng có thể đưa ra các câu trả lời khác nhau cho cùng một câu hỏi, điều này gây lo ngại nghiêm trọng khi được dùng trong luật hoặc y học.",
+          "highlights": [
+            "non-deterministic"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Playing a video game",
+          "en": "The enemy's attacks feel non-deterministic: I do exactly the same moves and sometimes I win and sometimes I lose.",
+          "vi": "Các đòn tấn công của kẻ địch cảm giác không xác định: tôi làm đúng y chang các thao tác mà có lúc thắng, có lúc thua.",
+          "highlights": [
+            "non-deterministic"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "deterministic",
+          "meaningVi": "có tính xác định",
+          "note": "The same input and conditions always give the same output."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "non-deterministic",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không xác định"
+    },
+    {
+      "word": "non-determinism",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính không xác định"
+    },
+    {
+      "word": "non-deterministically",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách không xác định"
+    },
+    {
+      "word": "deterministic",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có tính xác định"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be non-deterministic",
+      "example": "The scheduler is non-deterministic by design.",
+      "exampleVi": "Bộ lập lịch được thiết kế để không xác định."
+    },
+    {
+      "pattern": "non-deterministic + noun",
+      "example": "Non-deterministic tests erode the team's trust in the pipeline.",
+      "exampleVi": "Các test không xác định làm giảm lòng tin của nhóm vào pipeline."
+    },
+    {
+      "pattern": "remove non-determinism from + something",
+      "example": "We removed non-determinism from the build by pinning versions.",
+      "exampleVi": "Chúng tôi loại bỏ tính không xác định khỏi bản build bằng cách cố định phiên bản."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The function is non-deterministic because it takes no input.",
+      "correct": "The function is non-deterministic because it returns different values for the same input.",
+      "explanationVi": "Non-deterministic nói về việc cùng đầu vào cho kết quả khác nhau, không liên quan đến việc có đầu vào hay không."
+    },
+    {
+      "incorrect": "Non-deterministic means the program has a bug.",
+      "correct": "Non-deterministic means the result can differ between runs; it is sometimes intended, as in random sampling.",
+      "explanationVi": "Không phải lúc nào cũng là lỗi: nhiều thuật toán cố ý không xác định."
+    },
+    {
+      "incorrect": "This is a non deterministic bug.",
+      "correct": "This is a non-deterministic bug.",
+      "explanationVi": "Viết có gạch nối (non-deterministic) hoặc liền (nondeterministic), không viết tách rời."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "flaky",
+      "explanationVi": "Flaky thường chỉ test lúc pass lúc fail. Non-deterministic là tính chất của hành vi hoặc chương trình, và là một nguyên nhân hay gặp của test flaky.",
+      "example": "The flaky test was caused by non-deterministic ordering of the results."
+    },
+    {
+      "word": "random",
+      "explanationVi": "Random là ngẫu nhiên, thường có chủ đích (số ngẫu nhiên). Non-deterministic là kết quả không lặp lại được, có thể vì nhiều lý do ngoài ý muốn.",
+      "example": "Using a random seed makes a random process deterministic again."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ kỹ thuật dùng trong khoa học máy tính, testing và AI. Trong hội thoại thường ngày hãy nói it behaves differently each time.",
+  "ukUsNote": "Spelling variants non-deterministic and nondeterministic exist in both varieties. Pronunciation: UK /ˌnɒn/ at the start, US /ˌnɑːn/.",
+  "mnemonic": "Non- (không) + deterministic (xác định): cùng input mà mỗi lần ra một kiểu như xóc xúc xắc.",
+  "usageNotes": [
+    "Khi gặp lỗi không tái hiện được, hãy kiểm tra nguồn non-determinism: thời gian, thứ tự thread, dữ liệu ngẫu nhiên, mạng.",
+    "Cố định seed, giả lập thời gian và tránh phụ thuộc vào thứ tự để làm test deterministic.",
+    "Với LLM, đặt temperature thấp làm đầu ra ít non-deterministic hơn nhưng không phải lúc nào cũng loại bỏ hoàn toàn."
+  ],
+  "relatedWords": [
+    "deterministic",
+    "flaky",
+    "race condition",
+    "reproducible",
+    "seed"
+  ],
+  "tags": [
+    "debugging",
+    "testing",
+    "concurrency"
+  ]
+}

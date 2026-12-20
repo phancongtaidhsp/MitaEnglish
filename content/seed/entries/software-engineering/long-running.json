@@ -1,0 +1,327 @@
+{
+  "headword": "long-running",
+  "lemma": "long-running",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Jobs, queries and processes that take a long time",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌlɒŋ ˈrʌn.ɪŋ/",
+    "us": "/ˌlɑːŋ ˈrʌn.ɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Tính từ ghép (có gạch nối) đứng trước danh từ: a long-running job. Có thể đứng sau be nhưng ít gặp hơn, và khi đó thường viết thành 'runs for a long time'. Không so sánh hơn/nhất (có thể dùng 'longer-running' khi so sánh). Danh từ liên quan: runtime, run time."
+      },
+      "meaningVi": "Chạy lâu (long-running): nói về tiến trình, job, truy vấn hoặc tác vụ mất nhiều giây/phút/giờ mới xong.",
+      "definitionEn": "Describes a task, process or query that takes a long time to finish after it starts.",
+      "senseNoteVi": "Hay gặp: long-running query, long-running job, long-running process, long-running transaction. Vấn đề điển hình: giữ khóa database lâu, vượt timeout của HTTP, mất tiến độ khi redeploy, tốn kết nối. Cách xử lý: đưa việc sang hàng đợi/worker, trả về job ID cho client tự polling, chia nhỏ việc.",
+      "synonyms": [
+        {
+          "word": "lengthy",
+          "meaningVi": "dài, mất nhiều thời gian",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Lengthy describes anything that takes a long time or space, including meetings and documents. It does not suggest that a process keeps running in the background.",
+          "example": "The lengthy approval process delayed the release by a week."
+        },
+        {
+          "word": "time-consuming",
+          "meaningVi": "tốn thời gian",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Focuses on the effort and time a person must spend, not on a program running. A manual task can be time-consuming but not long-running.",
+          "example": "Reviewing every migration by hand is time-consuming."
+        },
+        {
+          "word": "extended",
+          "meaningVi": "kéo dài",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Often used for a period that has been made longer on purpose, such as an extended timeout. It is more formal and less technical.",
+          "example": "We requested an extended timeout for the report generator."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "long-running query",
+          "meaningVi": "truy vấn chạy lâu",
+          "example": "A long-running query was holding a lock and blocking the checkout table.",
+          "exampleVi": "Một truy vấn chạy lâu đang giữ khóa và chặn bảng checkout.",
+          "highlights": [
+            "long-running query"
+          ]
+        },
+        {
+          "phrase": "long-running job",
+          "meaningVi": "job chạy lâu",
+          "example": "Move every long-running job to the background worker instead of handling it in the request.",
+          "exampleVi": "Hãy chuyển mọi job chạy lâu sang worker nền thay vì xử lý trong request.",
+          "highlights": [
+            "long-running job"
+          ]
+        },
+        {
+          "phrase": "long-running process",
+          "meaningVi": "tiến trình chạy lâu",
+          "example": "The long-running process leaked memory until the pod was killed.",
+          "exampleVi": "Tiến trình chạy lâu rò rỉ bộ nhớ cho đến khi pod bị kill.",
+          "highlights": [
+            "long-running process"
+          ]
+        },
+        {
+          "phrase": "long-running transaction",
+          "meaningVi": "giao dịch (database) chạy lâu",
+          "example": "A long-running transaction prevents the database from cleaning up old rows.",
+          "exampleVi": "Một giao dịch chạy lâu ngăn database dọn các dòng cũ.",
+          "highlights": [
+            "long-running transaction"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "The outage started when a long-running report query held a lock and every checkout request queued behind it.",
+          "vi": "Sự cố bắt đầu khi một truy vấn báo cáo chạy lâu giữ khóa và mọi request thanh toán xếp hàng chờ phía sau.",
+          "highlights": [
+            "long-running"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "API design discussion",
+          "en": "Exporting a year of data is a long-running operation, so the endpoint should return a job ID and let the client poll.",
+          "vi": "Xuất dữ liệu một năm là thao tác chạy lâu, nên endpoint nên trả về job ID và để client tự polling.",
+          "highlights": [
+            "long-running"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Deployment planning",
+          "en": "Please check for any long-running jobs before the rollout, because the new pods will kill them halfway through.",
+          "vi": "Hãy kiểm tra các job chạy lâu trước khi rollout, vì các pod mới sẽ kill chúng giữa chừng.",
+          "highlights": [
+            "long-running"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a project you worked on for a long time",
+          "en": "The most difficult part was a long-running data migration that took nearly two days, so we had to watch it carefully and fix small errors as they appeared.",
+          "vi": "Phần khó nhất là một lần migration dữ liệu chạy lâu mất gần hai ngày, nên chúng tôi phải theo dõi cẩn thận và sửa các lỗi nhỏ khi chúng xuất hiện.",
+          "highlights": [
+            "long-running"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "short-lived",
+          "meaningVi": "tồn tại ngắn, ngắn hạn",
+          "note": "Used for processes, containers or tokens that exist briefly. For tasks, quick or fast is more natural."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": "longer-running",
+        "superlative": "longest-running",
+        "prepositions": [],
+        "notesVi": "Dạng tính từ dùng trước danh từ: a long-running dispute / series / debate / feud. Khi nói về chương trình truyền hình hay sự kiện, nghĩa là 'được phát/diễn ra nhiều năm liền'. Không dùng cho người. So sánh: longer-running / longest-running."
+      },
+      "meaningVi": "Kéo dài nhiều năm (nói về tranh chấp, loạt chương trình, vấn đề): đã tồn tại hoặc diễn ra rất lâu và vẫn tiếp diễn.",
+      "definitionEn": "Describes something such as a dispute, show or problem that has continued for many years.",
+      "senseNoteVi": "Nghĩa phổ thông, thường gặp trong báo chí: a long-running dispute (tranh chấp kéo dài), the longest-running TV series (loạt phim phát lâu nhất). Sắc thái: vừa 'đã kéo dài', vừa 'vẫn đang tiếp diễn', thường không tích cực khi nói về tranh chấp.",
+      "synonyms": [
+        {
+          "word": "longstanding",
+          "meaningVi": "lâu đời, tồn tại lâu",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Longstanding stresses that something has existed for a long time (a longstanding agreement). It is less about continuing action and often sounds positive.",
+          "example": "They have a longstanding partnership with the university."
+        },
+        {
+          "word": "ongoing",
+          "meaningVi": "đang diễn ra",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Ongoing means it has not finished yet, but it does not say that it has lasted a long time.",
+          "example": "The ongoing investigation has not found a cause yet."
+        },
+        {
+          "word": "protracted",
+          "meaningVi": "kéo dài lê thê",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "More formal and negative: it suggests that something lasts longer than it should, such as a protracted negotiation.",
+          "example": "The protracted negotiations tired both teams."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a long-running dispute",
+          "meaningVi": "tranh chấp kéo dài",
+          "example": "The vendors finally settled a long-running dispute over licence fees.",
+          "exampleVi": "Các nhà cung cấp cuối cùng đã giải quyết tranh chấp kéo dài về phí giấy phép.",
+          "highlights": [
+            "long-running dispute"
+          ]
+        },
+        {
+          "phrase": "a long-running series",
+          "meaningVi": "loạt phim/chương trình chạy lâu năm",
+          "example": "It is the longest-running series on the channel, with more than twenty seasons.",
+          "exampleVi": "Đây là loạt chương trình chạy lâu nhất trên kênh, với hơn hai mươi mùa.",
+          "highlights": [
+            "longest-running series"
+          ]
+        },
+        {
+          "phrase": "a long-running debate",
+          "meaningVi": "cuộc tranh luận kéo dài",
+          "example": "There is a long-running debate in the team about tabs versus spaces.",
+          "exampleVi": "Trong nhóm có một cuộc tranh luận kéo dài về tab và dấu cách.",
+          "highlights": [
+            "long-running debate"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team retrospective",
+          "en": "The tabs-versus-spaces argument is a long-running joke on our team, and nobody remembers who started it.",
+          "vi": "Cuộc cãi nhau về tab và dấu cách là một trò đùa kéo dài trong nhóm, và không ai nhớ ai bắt đầu.",
+          "highlights": [
+            "long-running"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Vendor management",
+          "en": "This long-running disagreement with the supplier over support hours has to be settled before we renew the contract.",
+          "vi": "Bất đồng kéo dài này với nhà cung cấp về giờ hỗ trợ phải được giải quyết trước khi chúng ta gia hạn hợp đồng.",
+          "highlights": [
+            "long-running"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society – international relations",
+          "en": "Long-running disputes between neighbouring countries are rarely solved by force; dialogue and economic cooperation tend to be more effective.",
+          "vi": "Các tranh chấp kéo dài giữa các nước láng giềng hiếm khi được giải quyết bằng vũ lực; đối thoại và hợp tác kinh tế thường hiệu quả hơn.",
+          "highlights": [
+            "Long-running"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family evening",
+          "en": "My grandmother has watched the same long-running TV drama for fifteen years and she still cries at every season finale.",
+          "vi": "Bà tôi xem cùng một bộ phim truyền hình dài tập suốt mười lăm năm và vẫn khóc ở mỗi tập cuối mùa.",
+          "highlights": [
+            "long-running"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "long-running",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chạy lâu, kéo dài"
+    },
+    {
+      "word": "run time / runtime",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thời gian chạy"
+    },
+    {
+      "word": "short-lived",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "tồn tại ngắn"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a long-running + noun",
+      "example": "A long-running query blocked the migration.",
+      "exampleVi": "Một truy vấn chạy lâu đã chặn migration."
+    },
+    {
+      "pattern": "avoid / cancel / kill + long-running + noun",
+      "example": "We kill any long-running job after thirty minutes.",
+      "exampleVi": "Chúng tôi kill mọi job chạy lâu sau ba mươi phút."
+    },
+    {
+      "pattern": "the longest-running + noun",
+      "example": "It is the longest-running project in our company.",
+      "exampleVi": "Đây là dự án chạy lâu nhất trong công ty chúng tôi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The job is long running and failed.",
+      "correct": "The long-running job failed.",
+      "explanationVi": "Tính từ ghép đứng trước danh từ cần gạch nối: long-running job. Đứng sau be thì thường diễn đạt lại: The job runs for a long time."
+    },
+    {
+      "incorrect": "This is a very long running time query.",
+      "correct": "This is a long-running query.",
+      "explanationVi": "Không ghép nhiều danh từ thừa. Dùng long-running trực tiếp trước query."
+    },
+    {
+      "incorrect": "a long-runned process",
+      "correct": "a long-running process",
+      "explanationVi": "Run là động từ bất quy tắc; ở đây phải dùng -ing (running) vì là tính từ chủ động."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "lengthy",
+      "explanationVi": "Lengthy chỉ cái gì dài (văn bản, quá trình hành chính) hoặc mất nhiều thời gian; long-running nhấn mạnh một tiến trình đang chạy mãi hoặc một việc kéo dài nhiều năm.",
+      "example": "A lengthy email can still be quick to send, but a long-running job takes time to finish."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được ở cả văn nói và viết; nghĩa kỹ thuật phổ biến trong backend, database và DevOps.",
+  "ukUsNote": "Không khác biệt Anh–Mỹ; luôn có dấu gạch nối khi đứng trước danh từ.",
+  "mnemonic": "Long + running: 'chạy dài'. Hãy hình dung một vận động viên marathon (tiến trình) chạy mãi không dừng, giữ đường (khóa, kết nối) cho riêng mình.",
+  "usageNotes": [
+    "Trong thiết kế API: long-running operation → trả 202 Accepted và một job ID.",
+    "Trong database: theo dõi long-running transactions vì chúng giữ khóa và làm tăng bloat.",
+    "Dùng cho tranh chấp, chương trình, vấn đề kéo dài nhiều năm khi viết báo cáo hoặc IELTS Writing."
+  ],
+  "relatedWords": [
+    "timeout",
+    "background job",
+    "worker",
+    "queue",
+    "deadlock"
+  ],
+  "tags": [
+    "performance",
+    "backend",
+    "databases"
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "headword": "visibility",
+  "lemma": "visibility",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Monitoring",
+  "subtopic": "Seeing what a system is doing",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌvɪz.əˈbɪl.ə.ti/",
+    "us": "/ˌvɪz.əˈbɪl.ə.t̬i/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "into",
+          "of"
+        ],
+        "notesVi": "Danh từ không đếm được, thường đi với into/of: visibility into the system, visibility of failures. Hay đi với động từ have, get, gain, lack, improve."
+      },
+      "meaningVi": "Khả năng quan sát, tầm nhìn (vào hệ thống): mức độ bạn thấy và hiểu được hệ thống hoặc quy trình đang làm gì.",
+      "definitionEn": "The degree to which people can see and understand what is happening inside a system, process or project.",
+      "senseNoteVi": "Trong kỹ thuật, \"visibility into X\" nghĩa là có đủ log, metric, trace hoặc báo cáo để biết X đang diễn ra thế nào. Gần với observability nhưng thân thiện, ít học thuật hơn; cũng dùng cho quản lý: \"visibility into progress\". Thường nói \"lack visibility\" hay \"zero visibility\" khi than phiền.",
+      "synonyms": [
+        {
+          "word": "transparency",
+          "meaningVi": "sự minh bạch",
+          "partOfSpeech": "NOUN",
+          "note": "Stresses openness of information shared by people or organisations; visibility is about being able to see, often through tools.",
+          "example": "The team promised more transparency about the migration status."
+        },
+        {
+          "word": "insight",
+          "meaningVi": "sự thấu hiểu, góc nhìn sâu",
+          "partOfSpeech": "NOUN",
+          "note": "Means a deeper understanding gained from data; you can have visibility without gaining real insight.",
+          "example": "The traces gave us insight into why the checkout was slow."
+        },
+        {
+          "word": "observability",
+          "meaningVi": "khả năng quan sát hệ thống",
+          "partOfSpeech": "NOUN",
+          "note": "A more technical term for how well internal state can be inferred from outputs; visibility is the everyday word.",
+          "example": "Improving observability starts with structured logging."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "visibility into",
+          "meaningVi": "khả năng quan sát vào",
+          "example": "We have almost no visibility into what happens after a message enters the queue.",
+          "exampleVi": "Chúng tôi gần như không quan sát được chuyện gì xảy ra sau khi thông điệp vào hàng đợi.",
+          "highlights": [
+            "visibility into"
+          ]
+        },
+        {
+          "phrase": "lack visibility",
+          "meaningVi": "thiếu khả năng quan sát",
+          "example": "Without tracing we lack visibility across the five microservices.",
+          "exampleVi": "Không có tracing thì chúng tôi thiếu tầm nhìn xuyên suốt năm microservice.",
+          "highlights": [
+            "lack visibility"
+          ]
+        },
+        {
+          "phrase": "gain visibility",
+          "meaningVi": "có được khả năng quan sát",
+          "example": "The dashboard helped product managers gain visibility into release progress.",
+          "exampleVi": "Dashboard giúp các quản lý sản phẩm nắm được tiến độ phát hành.",
+          "highlights": [
+            "gain visibility"
+          ]
+        },
+        {
+          "phrase": "improve visibility",
+          "meaningVi": "cải thiện khả năng quan sát",
+          "example": "We added request IDs to improve visibility during incidents.",
+          "exampleVi": "Chúng tôi thêm request ID để cải thiện khả năng quan sát khi có sự cố.",
+          "highlights": [
+            "improve visibility"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "The root cause took hours to find because we had no visibility into the third-party payment calls.",
+          "vi": "Nguyên nhân gốc mất nhiều giờ mới tìm ra vì chúng tôi không quan sát được các cuộc gọi tới bên thanh toán thứ ba.",
+          "highlights": [
+            "visibility"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Planning with a manager",
+          "en": "I'd like to share a weekly update so leadership gets better visibility of the migration risks.",
+          "vi": "Tôi muốn chia sẻ báo cáo hằng tuần để ban lãnh đạo thấy rõ hơn các rủi ro của việc migration.",
+          "highlights": [
+            "visibility"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "Moving jobs into Kubernetes gave us far more visibility into resource usage per team.",
+          "vi": "Chuyển các job vào Kubernetes giúp chúng tôi thấy rõ hơn nhiều mức dùng tài nguyên của từng team.",
+          "highlights": [
+            "visibility"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a project you worked on",
+          "en": "The biggest problem was that nobody had visibility of the full process, so I built a simple status board that everyone could check.",
+          "vi": "Vấn đề lớn nhất là không ai thấy được toàn bộ quy trình, nên tôi làm một bảng trạng thái đơn giản để mọi người cùng xem.",
+          "highlights": [
+            "visibility"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business – corporate accountability",
+          "en": "Greater visibility into supply chains allows consumers to hold companies responsible for environmental damage.",
+          "vi": "Khả năng nhìn rõ chuỗi cung ứng giúp người tiêu dùng buộc các công ty chịu trách nhiệm về tác hại môi trường.",
+          "highlights": [
+            "visibility"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Delivery app",
+          "en": "The app finally gives me visibility into where my parcel is, instead of just saying \"in transit\".",
+          "vi": "Cuối cùng ứng dụng cũng cho tôi biết bưu kiện đang ở đâu, thay vì chỉ ghi \"đang vận chuyển\".",
+          "highlights": [
+            "visibility"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "blind spot",
+          "meaningVi": "điểm mù",
+          "note": "An area where you cannot see what is happening, the opposite of good visibility."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Danh từ không đếm được: poor/good/low visibility. Thường dùng với thời tiết, lái xe, hàng không."
+      },
+      "meaningVi": "Tầm nhìn xa: khoảng cách mà ta nhìn rõ được, phụ thuộc vào thời tiết.",
+      "definitionEn": "How far you can see clearly, depending on light and weather.",
+      "senseNoteVi": "Nghĩa vật lý, thông dụng trong dự báo thời tiết và giao thông: sương mù làm giảm tầm nhìn. Cụm hay gặp: poor visibility, reduced visibility, visibility drops.",
+      "synonyms": [
+        {
+          "word": "sight",
+          "meaningVi": "tầm nhìn (khả năng thấy)",
+          "partOfSpeech": "NOUN",
+          "note": "Usually means the ability to see, or a view; it is not used for weather conditions.",
+          "example": "The pilot lost sight of the runway in the cloud."
+        },
+        {
+          "word": "clarity",
+          "meaningVi": "độ rõ",
+          "partOfSpeech": "NOUN",
+          "note": "Used for how clear air, water or an image is; it is less common for weather forecasts.",
+          "example": "The clarity of the water allowed divers to see far below."
+        },
+        {
+          "word": "view",
+          "meaningVi": "tầm nhìn, quang cảnh",
+          "partOfSpeech": "NOUN",
+          "note": "Means what can be seen from a place; it does not measure distance in weather reports.",
+          "example": "The hotel has a fine view of the bay."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "poor visibility",
+          "meaningVi": "tầm nhìn kém",
+          "example": "Heavy rain caused poor visibility on the mountain pass.",
+          "exampleVi": "Mưa lớn khiến tầm nhìn kém trên đèo.",
+          "highlights": [
+            "poor visibility"
+          ]
+        },
+        {
+          "phrase": "reduced visibility",
+          "meaningVi": "tầm nhìn bị giảm",
+          "example": "Fog led to reduced visibility, and several flights were delayed.",
+          "exampleVi": "Sương mù làm tầm nhìn giảm và nhiều chuyến bay bị hoãn.",
+          "highlights": [
+            "reduced visibility"
+          ]
+        },
+        {
+          "phrase": "visibility is good",
+          "meaningVi": "tầm nhìn tốt",
+          "example": "Visibility is good today, so we can see the Marble Mountains from the beach.",
+          "exampleVi": "Hôm nay tầm nhìn tốt, nên từ bãi biển chúng tôi thấy được Ngũ Hành Sơn.",
+          "highlights": [
+            "Visibility is good"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Business trip planning",
+          "en": "Please allow extra time for the transfer; there's poor visibility on the Hai Van Pass in the morning.",
+          "vi": "Hãy tính thêm thời gian cho chặng di chuyển; sáng nay tầm nhìn trên đèo Hải Vân kém.",
+          "highlights": [
+            "poor visibility"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team offsite",
+          "en": "The drone shoot was cancelled because of low visibility, so we filmed indoors instead.",
+          "vi": "Buổi quay bằng drone bị hủy vì tầm nhìn thấp nên chúng tôi quay trong nhà.",
+          "highlights": [
+            "low visibility"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Weather",
+          "en": "In winter the visibility here can drop quickly when the fog rolls in, so I drive more slowly.",
+          "vi": "Mùa đông tầm nhìn ở đây có thể giảm nhanh khi sương mù kéo đến, nên tôi lái chậm hơn.",
+          "highlights": [
+            "visibility"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Transport safety",
+          "en": "Many road accidents occur in conditions of reduced visibility, so stricter speed limits during fog are justified.",
+          "vi": "Nhiều tai nạn giao thông xảy ra khi tầm nhìn bị giảm, nên giới hạn tốc độ nghiêm hơn trong sương mù là hợp lý.",
+          "highlights": [
+            "reduced visibility"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Morning commute",
+          "en": "Visibility was so bad in the smog that I couldn't see the next traffic light.",
+          "vi": "Khói bụi dày đến mức tầm nhìn tệ tới nỗi tôi không thấy đèn giao thông kế tiếp.",
+          "highlights": [
+            "Visibility"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "blindness",
+          "meaningVi": "mù",
+          "note": "Not the real opposite; zero visibility is the usual expression."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "visible",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có thể nhìn thấy"
+    },
+    {
+      "word": "visibility",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khả năng quan sát; tầm nhìn"
+    },
+    {
+      "word": "visibly",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "rõ rệt, có thể thấy được"
+    },
+    {
+      "word": "invisible",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "vô hình, không nhìn thấy"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "have/get visibility into + noun",
+      "example": "We need visibility into queue depth before the sale starts.",
+      "exampleVi": "Chúng ta cần nắm được độ sâu hàng đợi trước khi đợt sale bắt đầu."
+    },
+    {
+      "pattern": "lack/zero visibility of + noun",
+      "example": "Support has zero visibility of failed deployments.",
+      "exampleVi": "Bộ phận hỗ trợ hoàn toàn không thấy được các lần triển khai lỗi."
+    },
+    {
+      "pattern": "visibility + drop/improve",
+      "example": "Visibility dropped after we switched off verbose logging.",
+      "exampleVi": "Khả năng quan sát giảm sau khi chúng tôi tắt log chi tiết."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need more visibilities into the system.",
+      "correct": "We need more visibility into the system.",
+      "explanationVi": "Visibility là danh từ không đếm được, không thêm -s."
+    },
+    {
+      "incorrect": "The visible of the system is poor.",
+      "correct": "The visibility of the system is poor.",
+      "explanationVi": "Visible là tính từ; danh từ là visibility."
+    },
+    {
+      "incorrect": "We have no visibility on the queue.",
+      "correct": "We have no visibility into the queue.",
+      "explanationVi": "Chuẩn nhất là visibility into/of, không dùng on."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "observability",
+      "explanationVi": "Observability là thuộc tính kỹ thuật chính xác: suy ra trạng thái bên trong từ output (log, metric, trace). Visibility là cách nói rộng hơn, đời thường hơn về \"thấy được\" cả hệ thống lẫn tiến độ dự án.",
+      "example": "Observability helps engineers; visibility also helps managers see progress."
+    },
+    {
+      "word": "transparency",
+      "explanationVi": "Transparency là sự công khai thông tin (của người hoặc tổ chức). Visibility là khả năng thực sự nhìn thấy, thường nhờ công cụ.",
+      "example": "Transparency is a choice; visibility needs dashboards."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng trong cả giao tiếp kỹ thuật lẫn quản lý (\"visibility into\" rất phổ biến trong tech và business). Nghĩa thời tiết trung tính.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; chỉ khác IPA ở âm t giữa (US: flap t̬).",
+  "mnemonic": "Visi- (thấy, như vision) + -bility (khả năng): khả năng nhìn thấy.",
+  "usageNotes": [
+    "Câu than phiền quen thuộc: \"We don't have enough visibility into production.\"",
+    "Khi báo cáo cho quản lý: \"I'll add a dashboard to give us visibility into progress.\"",
+    "Đừng nhầm visibility (quan sát) với availability (sẵn sàng hoạt động)."
+  ],
+  "relatedWords": [
+    "observability",
+    "transparency",
+    "blind spot",
+    "monitoring",
+    "tracing"
+  ],
+  "tags": [
+    "monitoring",
+    "observability",
+    "communication"
+  ]
+}

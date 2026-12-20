@@ -1,0 +1,230 @@
+{
+  "headword": "disaster recovery",
+  "lemma": "disaster recovery",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "Restoring systems after a major failure",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/dɪˌzɑː.stə rɪˈkʌv.ər.i/",
+    "us": "/dɪˌzæs.tɚ rɪˈkʌv.ɚ.i/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Danh từ không đếm được, thường dùng như danh từ ghép: a disaster recovery plan, disaster recovery site/test. Viết tắt DR. Không thêm s vào disaster ở dạng ghép."
+      },
+      "meaningVi": "Khôi phục sau thảm hoạ (disaster recovery, DR): kế hoạch và quy trình đưa hệ thống và dữ liệu trở lại hoạt động sau một sự cố nghiêm trọng như mất datacenter.",
+      "definitionEn": "The plans, tools and steps used to get systems and data working again after a major event, such as a fire, a cyber attack or the loss of a whole region.",
+      "senseNoteVi": "Khác backup: backup chỉ là bản sao dữ liệu; disaster recovery gồm cả hạ tầng dự phòng, quy trình và diễn tập. Hai thông số quan trọng: RTO (thời gian khôi phục tối đa chấp nhận) và RPO (lượng dữ liệu mất tối đa chấp nhận). Một kế hoạch DR chưa từng được thử thì chưa đáng tin.",
+      "synonyms": [
+        {
+          "word": "DR",
+          "meaningVi": "viết tắt DR",
+          "partOfSpeech": "NOUN",
+          "note": "The short form used in talk and chat. It means the same thing but is informal.",
+          "example": "Is the DR environment ready for Friday's test?"
+        },
+        {
+          "word": "business continuity",
+          "meaningVi": "duy trì hoạt động kinh doanh",
+          "partOfSpeech": "NOUN",
+          "note": "Wider: keeping the whole business running, including people and offices. Disaster recovery is the technical part for systems and data.",
+          "example": "Business continuity also covers where staff will work if the office closes."
+        },
+        {
+          "word": "contingency plan",
+          "meaningVi": "kế hoạch dự phòng",
+          "partOfSpeech": "NOUN",
+          "note": "A general plan for anything that might go wrong. It is not specific to IT systems.",
+          "example": "We have a contingency plan in case the supplier is late."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a disaster recovery plan",
+          "meaningVi": "kế hoạch khôi phục sau thảm hoạ",
+          "example": "The auditor asked to see our disaster recovery plan and the last test results.",
+          "exampleVi": "Kiểm toán viên yêu cầu xem kế hoạch khôi phục sau thảm hoạ và kết quả lần thử gần nhất.",
+          "highlights": [
+            "disaster recovery plan"
+          ]
+        },
+        {
+          "phrase": "test disaster recovery",
+          "meaningVi": "kiểm thử khôi phục sau thảm hoạ",
+          "example": "We test disaster recovery twice a year by moving traffic to the second region.",
+          "exampleVi": "Chúng tôi kiểm thử khôi phục sau thảm hoạ hai lần mỗi năm bằng cách chuyển lưu lượng sang vùng thứ hai.",
+          "highlights": [
+            "test disaster recovery"
+          ]
+        },
+        {
+          "phrase": "a disaster recovery site",
+          "meaningVi": "địa điểm khôi phục sau thảm hoạ",
+          "example": "The disaster recovery site runs in another city, so a local flood cannot affect both.",
+          "exampleVi": "Địa điểm khôi phục sau thảm hoạ nằm ở thành phố khác, nên một trận lụt cục bộ không thể ảnh hưởng cả hai.",
+          "highlights": [
+            "disaster recovery site"
+          ]
+        },
+        {
+          "phrase": "disaster recovery drill",
+          "meaningVi": "buổi diễn tập khôi phục",
+          "example": "After the disaster recovery drill, we found that the restore script was missing a password.",
+          "exampleVi": "Sau buổi diễn tập khôi phục sau thảm hoạ, chúng tôi phát hiện script khôi phục thiếu một mật khẩu.",
+          "highlights": [
+            "disaster recovery drill"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Compliance meeting",
+          "en": "For our disaster recovery, the target is to restore the database within one hour and lose no more than five minutes of data.",
+          "vi": "Với khôi phục sau thảm hoạ, mục tiêu là khôi phục cơ sở dữ liệu trong vòng một giờ và mất không quá năm phút dữ liệu.",
+          "highlights": [
+            "disaster recovery"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Infrastructure planning",
+          "en": "Backups alone are not disaster recovery; until we have restored one in a clean account, we don't know they work.",
+          "vi": "Chỉ có backup chưa phải là khôi phục sau thảm hoạ; cho đến khi chúng ta khôi phục thử trong một tài khoản sạch, ta chưa biết chúng có chạy hay không.",
+          "highlights": [
+            "disaster recovery"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-drill retro",
+          "en": "The disaster recovery exercise went well, but the runbook assumed one person who has already left the company.",
+          "vi": "Buổi diễn tập khôi phục sau thảm hoạ diễn ra tốt, nhưng runbook lại giả định một người đã rời công ty.",
+          "highlights": [
+            "disaster recovery"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Preparing for emergencies",
+          "en": "Hospitals need strong disaster recovery for their computer systems, because patient records must be available even after a major breakdown.",
+          "vi": "Bệnh viện cần khôi phục sau thảm hoạ vững chắc cho hệ thống máy tính, vì hồ sơ bệnh nhân phải truy cập được ngay cả sau một sự cố lớn.",
+          "highlights": [
+            "disaster recovery"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business – managing risk",
+          "en": "Companies should invest in disaster recovery before a crisis occurs, since the cost of lost data and lost trust is usually far greater than the cost of preparation.",
+          "vi": "Các công ty nên đầu tư vào khôi phục sau thảm hoạ trước khi khủng hoảng xảy ra, vì chi phí mất dữ liệu và mất niềm tin thường lớn hơn nhiều so với chi phí chuẩn bị.",
+          "highlights": [
+            "disaster recovery"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "disaster recovery",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khôi phục sau thảm hoạ"
+    },
+    {
+      "word": "disaster",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thảm hoạ"
+    },
+    {
+      "word": "recover",
+      "partOfSpeech": "VERB",
+      "meaningVi": "khôi phục, hồi phục"
+    },
+    {
+      "word": "recovery",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự khôi phục"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a disaster recovery plan for + system",
+      "example": "We wrote a disaster recovery plan for the payment database.",
+      "exampleVi": "Chúng tôi viết kế hoạch khôi phục sau thảm hoạ cho cơ sở dữ liệu thanh toán."
+    },
+    {
+      "pattern": "disaster recovery + noun",
+      "example": "The disaster recovery test passed.",
+      "exampleVi": "Bài kiểm thử khôi phục sau thảm hoạ đã đạt."
+    },
+    {
+      "pattern": "have/test/run disaster recovery",
+      "example": "We run disaster recovery every quarter.",
+      "exampleVi": "Chúng tôi chạy khôi phục sau thảm hoạ mỗi quý."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have a disasters recovery plan.",
+      "correct": "We have a disaster recovery plan.",
+      "explanationVi": "Trong danh từ ghép, danh từ đứng trước ở dạng số ít."
+    },
+    {
+      "incorrect": "Disaster recovery is the same as backup.",
+      "correct": "Backups are one part of disaster recovery.",
+      "explanationVi": "Backup chỉ là bản sao; DR gồm hạ tầng, quy trình, diễn tập."
+    },
+    {
+      "incorrect": "We recovery the data after the disaster.",
+      "correct": "We recover the data after the disaster.",
+      "explanationVi": "Recovery là danh từ; động từ là recover."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "backup",
+      "explanationVi": "Backup là một bản sao dữ liệu. Disaster recovery là toàn bộ khả năng khôi phục: dữ liệu, hạ tầng dự phòng, quy trình và diễn tập.",
+      "example": "We have nightly backups, but our disaster recovery plan also describes how to rebuild the cluster in another region."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ chuẩn trong vận hành, bảo mật và kiểm toán. Hay đi với RTO và RPO. Trong văn nói thường rút gọn DR.",
+  "ukUsNote": "British spelling: no differences in this term. UK /dɪˌzɑː.stə/ vs US /dɪˌzæs.tɚ/ in the first word.",
+  "mnemonic": "Disaster (thảm hoạ) + recovery (hồi phục): sau khi \"trời sập\", bạn cần một kế hoạch dựng lại hệ thống như thế nào.",
+  "usageNotes": [
+    "Hai con số cần nhớ: RTO (bao lâu khôi phục xong) và RPO (mất bao nhiêu dữ liệu).",
+    "Câu hay dùng: \"When did we last test disaster recovery?\"",
+    "Một kế hoạch DR chưa từng được diễn tập thì chỉ là giả định."
+  ],
+  "relatedWords": [
+    "backup",
+    "failover",
+    "RTO",
+    "RPO",
+    "business continuity"
+  ],
+  "tags": [
+    "reliability",
+    "backup",
+    "operations"
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "headword": "production environment",
+  "lemma": "production environment",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Deployment",
+  "subtopic": "Environments",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/prəˌdʌk.ʃən ɪnˈvaɪ.rən.mənt/",
+    "us": "/prəˌdʌk.ʃən ɪnˈvaɪ.rən.mənt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in",
+          "on",
+          "to"
+        ],
+        "notesVi": "Danh từ ghép đếm được: a production environment / the production environment. Viết tắt rất phổ biến: prod (We deployed to prod). Giới từ: in production / in the production environment, on prod, to production. \"In production\" không có mạo từ, nghĩa là đang chạy thật cho người dùng."
+      },
+      "meaningVi": "Môi trường production (môi trường thật): nơi phần mềm đang chạy cho người dùng thật, với dữ liệu thật; mọi lỗi ở đây đều ảnh hưởng đến khách hàng và doanh thu.",
+      "definitionEn": "The place where software runs for real users and uses real data, as opposed to places where it is only tested.",
+      "senseNoteVi": "Production là môi trường cuối cùng, thường có quyền truy cập hạn chế, giám sát chặt và quy trình thay đổi nghiêm ngặt. Các môi trường khác (development, test, staging) chỉ để phát triển và kiểm thử. Trong giao tiếp nói gọn là \"prod\": \"It works on staging but fails on prod.\" Cẩn thận: chạy lệnh nhầm trên production có thể xóa dữ liệu thật, nên hay có câu hỏi xác nhận \"Are you sure you are on prod?\". Phân biệt rõ với staging: staging mô phỏng production nhưng không có người dùng thật.",
+      "synonyms": [
+        {
+          "word": "production",
+          "meaningVi": "môi trường production (cách nói gọn)",
+          "partOfSpeech": "NOUN",
+          "note": "The most common short form; use it without an article after in or to: deploy to production.",
+          "example": "We shipped the fix to production at noon."
+        },
+        {
+          "word": "prod",
+          "meaningVi": "prod (cách nói thân mật)",
+          "partOfSpeech": "NOUN",
+          "note": "Very common spoken and chat shorthand among engineers. Avoid it in formal documents.",
+          "example": "Don't run that script on prod."
+        },
+        {
+          "word": "live environment",
+          "meaningVi": "môi trường đang chạy thật",
+          "partOfSpeech": "NOUN",
+          "note": "Plain-English wording, often used with non-engineers. It stresses that the system is running for real users now.",
+          "example": "The change is already in the live environment."
+        },
+        {
+          "word": "live system",
+          "meaningVi": "hệ thống đang chạy thật",
+          "partOfSpeech": "NOUN",
+          "note": "Focuses on the running system rather than its setup, and is also used for non-software systems such as machines in a factory.",
+          "example": "Please do not test on the live system."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "deploy to the production environment",
+          "meaningVi": "deploy lên môi trường production",
+          "example": "The pipeline deploys to the production environment only after two approvals.",
+          "exampleVi": "Pipeline chỉ deploy lên môi trường production sau khi có hai lượt phê duyệt.",
+          "highlights": [
+            "deploys to the production environment"
+          ]
+        },
+        {
+          "phrase": "a bug in the production environment",
+          "meaningVi": "lỗi trong môi trường production",
+          "example": "We found a bug in the production environment that never appeared in testing.",
+          "exampleVi": "Chúng tôi phát hiện một lỗi trong môi trường production mà trong lúc kiểm thử chưa từng xuất hiện.",
+          "highlights": [
+            "bug in the production environment"
+          ]
+        },
+        {
+          "phrase": "production data",
+          "meaningVi": "dữ liệu production",
+          "example": "Never copy production data to a laptop without anonymising it first.",
+          "exampleVi": "Đừng bao giờ sao chép dữ liệu production vào laptop khi chưa ẩn danh hóa.",
+          "highlights": [
+            "production data"
+          ]
+        },
+        {
+          "phrase": "access to the production environment",
+          "meaningVi": "quyền truy cập môi trường production",
+          "example": "Only the on-call engineers have access to the production environment.",
+          "exampleVi": "Chỉ các kỹ sư trực mới có quyền truy cập môi trường production.",
+          "highlights": [
+            "access to the production environment"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "The new endpoint passed all tests in staging, and I plan to push it to the production environment this afternoon.",
+          "vi": "Endpoint mới đã vượt qua mọi bài test trên staging, và tôi dự định đẩy nó lên môi trường production vào chiều nay.",
+          "highlights": [
+            "production environment"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident response",
+          "en": "We can only reproduce the crash in the production environment, because it depends on real customer traffic.",
+          "vi": "Chúng tôi chỉ tái hiện được lỗi sập trong môi trường production, vì nó phụ thuộc vào lưu lượng khách hàng thật.",
+          "highlights": [
+            "production environment"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security review",
+          "en": "Developers should have read-only access to the production environment, and every change should go through the pipeline.",
+          "vi": "Lập trình viên nên chỉ có quyền đọc trên môi trường production, và mọi thay đổi nên đi qua pipeline.",
+          "highlights": [
+            "production environment"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "In my job, the production environment is the real version of our app that customers use, so I have to be very careful when I change it.",
+          "vi": "Trong công việc của tôi, môi trường production là phiên bản thật của ứng dụng mà khách hàng sử dụng, nên tôi phải rất cẩn thận khi thay đổi nó.",
+          "highlights": [
+            "production environment"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – reliability of digital services",
+          "en": "Because banks operate their services in a production environment used by millions, even a short fault can damage public confidence.",
+          "vi": "Vì các ngân hàng vận hành dịch vụ trong một môi trường production phục vụ hàng triệu người, ngay cả một lỗi ngắn cũng có thể làm tổn hại lòng tin của công chúng.",
+          "highlights": [
+            "production environment"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Cooking at a restaurant",
+          "en": "A chef practises a dish in the training kitchen, but the production kitchen is where the customers' orders are cooked for real.",
+          "vi": "Đầu bếp luyện món ăn trong bếp thử, còn bếp \"production\" mới là nơi nấu những món khách gọi thật sự.",
+          "highlights": [
+            "production kitchen"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "development environment",
+          "meaningVi": "môi trường phát triển",
+          "note": "Where developers write and test code, with fake or small data and no real users."
+        },
+        {
+          "word": "test environment",
+          "meaningVi": "môi trường kiểm thử",
+          "note": "Where changes are checked before release; broken things here do not hurt customers."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "production environment",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "môi trường production"
+    },
+    {
+      "word": "production",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "production, môi trường thật"
+    },
+    {
+      "word": "productionise",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đưa lên production, làm cho sẵn sàng chạy thật"
+    },
+    {
+      "word": "prod",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "prod (viết tắt)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "deploy / push / release + to production",
+      "example": "We deployed the patch to production on Tuesday.",
+      "exampleVi": "Chúng tôi đã deploy bản vá lên production vào thứ Ba."
+    },
+    {
+      "pattern": "in production / in the production environment",
+      "example": "The bug only happens in production.",
+      "exampleVi": "Lỗi chỉ xảy ra trên production."
+    },
+    {
+      "pattern": "work on staging but fail on prod",
+      "example": "It works on my machine, but it fails on prod.",
+      "exampleVi": "Nó chạy được trên máy tôi, nhưng lỗi trên prod."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We tested it directly in the production environment to be safe.",
+      "correct": "We tested it in staging first to be safe.",
+      "explanationVi": "Kiểm thử trực tiếp trên production là không an toàn vì ảnh hưởng người dùng và dữ liệu thật."
+    },
+    {
+      "incorrect": "The bug is in production environments of customer.",
+      "correct": "The bug is in the customer's production environment.",
+      "explanationVi": "Dùng sở hữu cách ('s) hoặc of + danh từ có mạo từ; thứ tự danh từ ghép giữ nguyên: production environment."
+    },
+    {
+      "incorrect": "We deployed to the production.",
+      "correct": "We deployed to production.",
+      "explanationVi": "Sau to/in, production không có mạo từ khi nói về môi trường thật; chỉ dùng the production environment khi có đủ cụm danh từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "staging environment",
+      "explanationVi": "Staging là bản sao gần giống production để kiểm thử lần cuối, không có người dùng thật và thường dùng dữ liệu giả hoặc đã ẩn danh. Production là nơi người dùng thật dùng, dữ liệu thật.",
+      "example": "The fix passed in the staging environment, but we saw new errors once it reached the production environment."
+    },
+    {
+      "word": "development environment",
+      "explanationVi": "Development là nơi lập trình viên viết và thử mã (thường là máy cá nhân), ít giống production nhất. Production là phiên bản thật cho khách hàng.",
+      "example": "I broke the feature in my development environment on purpose, not in production."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Core DevOps vocabulary, used in meetings, documentation, tickets and chat. Everyone in software knows \"prod\"; use the full phrase in formal writing.",
+  "ukUsNote": "Same in British and American English. Environment: /ɪnˈvaɪ.rən.mənt/ in both; some UK speakers say /ɪnˈvaɪ.ə.rən.mənt/.",
+  "mnemonic": "Production = \"sản xuất, thật\" (như dây chuyền sản xuất): đây là chỗ \"sản phẩm thật\" được giao đến tay khách. Mọi thứ trước đó chỉ là \"diễn tập\".",
+  "usageNotes": [
+    "Câu cửa miệng khi báo lỗi: \"I can't reproduce it locally, but it happens in production.\"",
+    "Giữ quyền truy cập production ở mức tối thiểu (least privilege) và luôn kiểm tra bạn đang kết nối vào môi trường nào.",
+    "Luồng điển hình: development → test → staging → production."
+  ],
+  "relatedWords": [
+    "staging environment",
+    "development environment",
+    "deploy",
+    "roll back",
+    "least privilege",
+    "outage"
+  ],
+  "tags": [
+    "deployment",
+    "environments",
+    "operations"
+  ]
+}

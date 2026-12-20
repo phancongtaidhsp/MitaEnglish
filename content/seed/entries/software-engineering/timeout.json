@@ -1,0 +1,342 @@
+{
+  "headword": "timeout",
+  "lemma": "timeout",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "Limits on waiting for a response",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈtaɪm.aʊt/",
+    "us": "/ˈtaɪm.aʊt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "timeouts",
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "for"
+        ],
+        "notesVi": "Danh từ đếm được: a timeout, timeouts. Trong lập trình cũng là thông số (timeout = 30). Động từ tương ứng là phrasal verb time out (the request timed out). Có thể viết time-out hoặc time out (động từ), nhưng trong code dùng timeout."
+      },
+      "meaningVi": "Timeout: khoảng thời gian tối đa chương trình chờ một phản hồi; khi hết giờ mà chưa có kết quả, thao tác bị coi là thất bại.",
+      "definitionEn": "A limit on how long a program waits for something to happen. If the time ends, the action is stopped and counted as a failure.",
+      "senseNoteVi": "Nên đặt timeout cho mọi lời gọi qua mạng, nếu không một dịch vụ chậm có thể làm cạn thread và kéo sập cả hệ thống. Timeout quá ngắn gây lỗi giả; quá dài khiến người dùng chờ lâu. Phân biệt connect timeout (kết nối) và read timeout (đợi dữ liệu).",
+      "synonyms": [
+        {
+          "word": "time limit",
+          "meaningVi": "giới hạn thời gian",
+          "partOfSpeech": "NOUN",
+          "note": "General for any rule about time. Timeout is the technical event or setting in software.",
+          "example": "The exam has a two-hour time limit."
+        },
+        {
+          "word": "deadline",
+          "meaningVi": "hạn chót",
+          "partOfSpeech": "NOUN",
+          "note": "A fixed date or time by which work must be finished. A timeout is how long to wait for one operation.",
+          "example": "The deadline for the report is Friday."
+        },
+        {
+          "word": "expiry",
+          "meaningVi": "sự hết hạn",
+          "partOfSpeech": "NOUN",
+          "note": "For things that become invalid after a period, such as tokens or offers. It is not about waiting for a response.",
+          "example": "The session expiry is set to thirty minutes."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "set a timeout",
+          "meaningVi": "đặt timeout",
+          "example": "Please set a timeout on every outgoing HTTP call.",
+          "exampleVi": "Hãy đặt timeout cho mọi lời gọi HTTP đi ra.",
+          "highlights": [
+            "set a timeout"
+          ]
+        },
+        {
+          "phrase": "a connection timeout",
+          "meaningVi": "timeout kết nối",
+          "example": "A connection timeout usually means the host is unreachable or blocked by a firewall.",
+          "exampleVi": "Timeout kết nối thường có nghĩa máy chủ không với tới được hoặc bị tường lửa chặn.",
+          "highlights": [
+            "A connection timeout"
+          ]
+        },
+        {
+          "phrase": "a request timeout",
+          "meaningVi": "timeout của request",
+          "example": "The gateway returns a 504 after a request timeout of sixty seconds.",
+          "exampleVi": "Gateway trả về 504 sau khi request timeout sáu mươi giây.",
+          "highlights": [
+            "request timeout"
+          ]
+        },
+        {
+          "phrase": "increase the timeout",
+          "meaningVi": "tăng timeout",
+          "example": "Increasing the timeout only hid the slow query; it did not fix it.",
+          "exampleVi": "Việc tăng timeout chỉ che đi truy vấn chậm chứ không sửa được nó.",
+          "highlights": [
+            "Increasing the timeout"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging a 504",
+          "en": "The timeout is thirty seconds on the load balancer but sixty on the app, so the client sees an error before the app finishes.",
+          "vi": "Timeout là ba mươi giây ở load balancer nhưng sáu mươi giây ở ứng dụng, nên client thấy lỗi trước khi ứng dụng xử lý xong.",
+          "highlights": [
+            "timeout"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Without a timeout, one hung dependency can hold threads forever and slowly take down the whole service.",
+          "vi": "Nếu không có timeout, một phụ thuộc bị treo có thể giữ các thread mãi mãi và dần dần làm sập cả dịch vụ.",
+          "highlights": [
+            "timeout"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack discussion",
+          "en": "Don't just increase the timeout to five minutes; fix the slow query, or users will stare at a spinner.",
+          "vi": "Đừng chỉ tăng timeout lên năm phút; hãy sửa truy vấn chậm, nếu không người dùng sẽ nhìn vòng quay mãi.",
+          "highlights": [
+            "timeout"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a frustrating experience with technology",
+          "en": "Last month I was booking a flight and the page showed a timeout error just as I was about to pay, which really annoyed me.",
+          "vi": "Tháng trước tôi đang đặt vé máy bay thì trang báo lỗi timeout đúng lúc tôi sắp thanh toán, điều đó làm tôi rất bực.",
+          "highlights": [
+            "timeout"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – reliability of online services",
+          "en": "Setting a sensible timeout helps websites fail quickly and clearly, instead of leaving users waiting without any explanation.",
+          "vi": "Việc đặt timeout hợp lý giúp các trang web thất bại nhanh và rõ ràng, thay vì để người dùng chờ mà không có lời giải thích.",
+          "highlights": [
+            "timeout"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "timeouts",
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "from"
+        ],
+        "notesVi": "Danh từ đếm được: take/call a timeout, a short timeout. Nghĩa thể thao rất phổ biến trong tiếng Anh Mỹ. Với trẻ em: a time-out (bắt ngồi riêng như hình phạt nhẹ)."
+      },
+      "meaningVi": "Quãng nghỉ ngắn (timeout): thời gian tạm dừng trận đấu hoặc hoạt động để nghỉ, bàn chiến thuật hoặc bình tĩnh lại.",
+      "definitionEn": "A short break in a game or activity, used to rest, discuss what to do or calm down.",
+      "senseNoteVi": "Dùng trong thể thao (basketball, bóng chuyền, cầu lông dùng interval) và cả đời sống: take a timeout nghĩa là tạm dừng để suy nghĩ lại. Cũng dùng với trẻ em: give a child a time-out.",
+      "synonyms": [
+        {
+          "word": "break",
+          "meaningVi": "giờ nghỉ",
+          "partOfSpeech": "NOUN",
+          "note": "The everyday word for any rest. Timeout suggests the stop was called on purpose and is short.",
+          "example": "Let's take a five-minute break."
+        },
+        {
+          "word": "pause",
+          "meaningVi": "sự tạm dừng",
+          "partOfSpeech": "NOUN",
+          "note": "Neutral and works for video, talk or work. It does not suggest a planned team discussion.",
+          "example": "There was a long pause before she answered."
+        },
+        {
+          "word": "breather",
+          "meaningVi": "quãng nghỉ lấy hơi",
+          "partOfSpeech": "NOUN",
+          "note": "Informal and means a short rest to recover your energy.",
+          "example": "Let's take a breather before the last set."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "call a timeout",
+          "meaningVi": "gọi tạm dừng",
+          "example": "The coach called a timeout to change our tactics.",
+          "exampleVi": "Huấn luyện viên gọi tạm dừng để thay đổi chiến thuật của chúng tôi.",
+          "highlights": [
+            "called a timeout"
+          ]
+        },
+        {
+          "phrase": "take a timeout",
+          "meaningVi": "nghỉ một lát",
+          "example": "After the argument, I took a timeout to calm down.",
+          "exampleVi": "Sau cuộc tranh cãi, tôi nghỉ một lát cho bình tĩnh lại.",
+          "highlights": [
+            "took a timeout"
+          ]
+        },
+        {
+          "phrase": "a short timeout",
+          "meaningVi": "quãng nghỉ ngắn",
+          "example": "A short timeout helped the team to recover before the final minutes.",
+          "exampleVi": "Một quãng nghỉ ngắn đã giúp đội hồi sức trước những phút cuối.",
+          "highlights": [
+            "A short timeout"
+          ]
+        },
+        {
+          "phrase": "ask for a timeout",
+          "meaningVi": "xin tạm dừng",
+          "example": "The player asked for a timeout because of cramp.",
+          "exampleVi": "Cầu thủ xin tạm dừng vì bị chuột rút.",
+          "highlights": [
+            "asked for a timeout"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Tense planning meeting",
+          "en": "Let's call a timeout: we've been arguing for twenty minutes, so let each person write down one proposal.",
+          "vi": "Hãy tạm dừng một chút: chúng ta đã tranh cãi hai mươi phút rồi, nên mỗi người hãy viết ra một đề xuất.",
+          "highlights": [
+            "timeout"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Crunch before release",
+          "en": "After the late-night debugging, our manager suggested a timeout for the afternoon so that everyone could go home early.",
+          "vi": "Sau đêm debug muộn, quản lý đề nghị nghỉ một buổi chiều để mọi người về sớm.",
+          "highlights": [
+            "timeout"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Badminton with friends",
+          "en": "When my partner was tired, we took a timeout, drank some water and then finished the game.",
+          "vi": "Khi bạn đánh cặp của tôi mệt, chúng tôi nghỉ một lát, uống nước rồi đánh nốt trận.",
+          "highlights": [
+            "timeout"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "timeout",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "giới hạn chờ; quãng nghỉ"
+    },
+    {
+      "word": "time out",
+      "partOfSpeech": "VERB",
+      "meaningVi": "hết thời gian chờ (phrasal verb)"
+    },
+    {
+      "word": "timed out",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã hết thời gian chờ"
+    },
+    {
+      "word": "time-out",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "quãng nghỉ, hình phạt cho trẻ (cách viết khác)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "set a timeout of + time",
+      "example": "Set a timeout of ten seconds.",
+      "exampleVi": "Đặt timeout mười giây."
+    },
+    {
+      "pattern": "a timeout on + operation",
+      "example": "Add a timeout on the database call.",
+      "exampleVi": "Thêm timeout cho lời gọi cơ sở dữ liệu."
+    },
+    {
+      "pattern": "call/take a timeout",
+      "example": "The coach called a timeout.",
+      "exampleVi": "Huấn luyện viên gọi tạm dừng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The request is timeout.",
+      "correct": "The request timed out. / The request hit a timeout.",
+      "explanationVi": "Time out là phrasal verb (timed out); timeout là danh từ."
+    },
+    {
+      "incorrect": "The timeout is too short time.",
+      "correct": "The timeout is too short.",
+      "explanationVi": "Không thêm danh từ time sau short khi nói về timeout."
+    },
+    {
+      "incorrect": "We need a timeout of waiting.",
+      "correct": "We need a timeout on waiting. / We need a limit on waiting.",
+      "explanationVi": "Timeout bản thân đã là giới hạn chờ; dùng giới từ on."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "deadline",
+      "explanationVi": "Deadline là hạn chót để hoàn thành công việc. Timeout là thời gian tối đa chờ một thao tác trả lời; hết là hệ thống bỏ chờ.",
+      "example": "We missed the project deadline, and the payment call failed with a timeout."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Nghĩa kỹ thuật dùng hằng ngày trong ngành phần mềm. Nghĩa quãng nghỉ phổ biến trong thể thao và đời sống, đặc biệt trong tiếng Anh Mỹ.",
+  "ukUsNote": "In American English timeout is the normal word for a break in sport; British speakers may say a break or an interval. The word is often spelled time-out outside code.",
+  "mnemonic": "Time (thời gian) + out (hết): hết giờ. Request \"hết giờ\" thì bị bỏ.",
+  "usageNotes": [
+    "Nên đặt timeout cho mọi lời gọi mạng.",
+    "Timeout giữa các lớp phải hợp lý: timeout phía trong nhỏ hơn timeout phía ngoài.",
+    "Kết hợp với retry và backoff để xử lý lỗi tạm thời."
+  ],
+  "relatedWords": [
+    "retry",
+    "latency",
+    "deadline",
+    "circuit breaker",
+    "504"
+  ],
+  "tags": [
+    "reliability",
+    "networking",
+    "configuration"
+  ]
+}

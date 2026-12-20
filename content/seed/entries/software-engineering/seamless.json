@@ -1,0 +1,258 @@
+{
+  "headword": "seamless",
+  "lemma": "seamless",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Migration",
+  "subtopic": "Changes users do not notice",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈsiːm.ləs/",
+    "us": "/ˈsiːm.ləs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [
+          "between",
+          "for"
+        ],
+        "notesVi": "Tính từ, thường không so sánh nhưng có thể dùng more/most seamless. Đứng trước danh từ (a seamless migration) hoặc sau be (The upgrade was seamless). Trạng từ: seamlessly (work seamlessly). Danh từ: seamlessness (ít gặp). Giới từ: seamless between systems, seamless for users. Phát âm: nhấn âm 1 (/ˈsiːm/), không đọc là /siːmz/.",
+        "comparative": "more seamless",
+        "superlative": "most seamless"
+      },
+      "meaningVi": "Liền mạch, trơn tru: diễn ra mượt mà, không bị gián đoạn hay để lộ chỗ nối, đến mức người dùng không nhận ra sự thay đổi.",
+      "definitionEn": "Smooth and continuous, with no breaks or visible problems when one thing changes into another.",
+      "senseNoteVi": "Trong công nghệ, seamless dùng để khen một lần di chuyển, nâng cấp, tích hợp hoặc trải nghiệm người dùng diễn ra mà không ai bị ảnh hưởng. Trong tiếp thị, nó rất hay xuất hiện (seamless integration) nên đôi khi nghe quảng cáo; kỹ sư thường cụ thể hơn: no downtime, no data loss. Nghĩa gốc là không có đường may (seam), dùng cho quần áo, đường ống, vật liệu.",
+      "synonyms": [
+        {
+          "word": "smooth",
+          "meaningVi": "êm, trơn tru",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Much more common and informal. Smooth says there were no problems; seamless adds that you could not see the join between two things.",
+          "example": "The release was smooth and nobody complained."
+        },
+        {
+          "word": "frictionless",
+          "meaningVi": "không có ma sát, không trở ngại",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Used mostly for user experience and payments. It means there is no effort or obstacle for the user, not necessarily an invisible switch.",
+          "example": "We want a frictionless sign-up with no extra forms."
+        },
+        {
+          "word": "uninterrupted",
+          "meaningVi": "không bị gián đoạn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stresses that there was no break in time or service. It does not say anything about how smooth things felt.",
+          "example": "The service stayed uninterrupted during the upgrade."
+        },
+        {
+          "word": "effortless",
+          "meaningVi": "dễ dàng, không tốn sức",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Focuses on how little effort it takes, often from the user's point of view, not on the invisible switch.",
+          "example": "Booking a flight through the app is effortless."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a seamless migration",
+          "meaningVi": "một cuộc di chuyển liền mạch",
+          "example": "The team promised a seamless migration, but several users were logged out.",
+          "exampleVi": "Nhóm đã hứa một cuộc di chuyển liền mạch, nhưng nhiều người dùng bị đăng xuất.",
+          "highlights": [
+            "seamless migration"
+          ]
+        },
+        {
+          "phrase": "seamless integration",
+          "meaningVi": "tích hợp liền mạch",
+          "example": "We chose the vendor because of its seamless integration with our existing tools.",
+          "exampleVi": "Chúng tôi chọn nhà cung cấp vì khả năng tích hợp liền mạch với các công cụ hiện có.",
+          "highlights": [
+            "seamless integration"
+          ]
+        },
+        {
+          "phrase": "a seamless experience",
+          "meaningVi": "một trải nghiệm liền mạch",
+          "example": "Customers expect a seamless experience between the web app and the mobile app.",
+          "exampleVi": "Khách hàng mong đợi một trải nghiệm liền mạch giữa ứng dụng web và ứng dụng di động.",
+          "highlights": [
+            "seamless experience"
+          ]
+        },
+        {
+          "phrase": "work seamlessly",
+          "meaningVi": "hoạt động trơn tru",
+          "example": "The new cache layer works seamlessly with the old API.",
+          "exampleVi": "Lớp cache mới hoạt động trơn tru với API cũ.",
+          "highlights": [
+            "works seamlessly"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Upgrade announcement",
+          "en": "Our goal is a seamless upgrade: users should keep working without even noticing the new version.",
+          "vi": "Mục tiêu của chúng ta là một lần nâng cấp liền mạch: người dùng cứ làm việc mà không nhận ra phiên bản mới.",
+          "highlights": [
+            "seamless"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Vendor evaluation",
+          "en": "The demo looked seamless, but I want to test what happens when the connection drops halfway through a sync.",
+          "vi": "Bản demo trông rất liền mạch, nhưng tôi muốn thử điều gì xảy ra khi kết nối đứt giữa chừng lúc đồng bộ.",
+          "highlights": [
+            "seamless"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "Honestly, the cutover was not seamless; we had two minutes of failed payments that we should have caught earlier.",
+          "vi": "Thực lòng thì cutover không liền mạch; chúng ta có hai phút thanh toán thất bại mà lẽ ra phải phát hiện sớm hơn.",
+          "highlights": [
+            "seamless"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Technology",
+          "en": "I love apps that give you a seamless experience, like when I start a video on my phone and continue on my laptop.",
+          "vi": "Tôi thích những ứng dụng mang lại trải nghiệm liền mạch, như khi tôi bắt đầu một video trên điện thoại và xem tiếp trên laptop.",
+          "highlights": [
+            "seamless"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Transport and urban planning",
+          "en": "A seamless connection between buses, trains and bicycles encourages residents to leave their cars at home.",
+          "vi": "Sự kết nối liền mạch giữa xe buýt, tàu và xe đạp khuyến khích cư dân để ô tô ở nhà.",
+          "highlights": [
+            "seamless"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "The airport transfer was seamless: the driver was waiting, the car was clean and we reached the hotel in twenty minutes.",
+          "vi": "Việc đưa đón sân bay rất trơn tru: tài xế đã chờ sẵn, xe sạch sẽ và chúng tôi đến khách sạn trong hai mươi phút.",
+          "highlights": [
+            "seamless"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "disjointed",
+          "meaningVi": "rời rạc, không liền mạch",
+          "note": "Parts do not connect well, so the experience feels broken."
+        },
+        {
+          "word": "clunky",
+          "meaningVi": "cồng kềnh, vụng về",
+          "note": "Informal. A system or process that feels awkward to use."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "seamless",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "liền mạch"
+    },
+    {
+      "word": "seamlessly",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách liền mạch"
+    },
+    {
+      "word": "seam",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đường may, mối nối"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a seamless + noun",
+      "example": "a seamless handover",
+      "exampleVi": "một cuộc bàn giao liền mạch"
+    },
+    {
+      "pattern": "seamless + between + A and B",
+      "example": "seamless between devices",
+      "exampleVi": "liền mạch giữa các thiết bị"
+    },
+    {
+      "pattern": "be seamless for + someone",
+      "example": "The change was seamless for users.",
+      "exampleVi": "Thay đổi này liền mạch đối với người dùng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The migration was seamlessly.",
+      "correct": "The migration was seamless. / The migration went seamlessly.",
+      "explanationVi": "Sau be dùng tính từ seamless; sau động từ hành động (go, work) dùng trạng từ seamlessly."
+    },
+    {
+      "incorrect": "It is a very seamless.",
+      "correct": "It is very seamless.",
+      "explanationVi": "Seamless là tính từ, không cần a ở đây khi không có danh từ."
+    },
+    {
+      "incorrect": "seamless = smooth in any case",
+      "correct": "Seamless means the switch is invisible; smooth can describe any easy process.",
+      "explanationVi": "Không phải mọi thứ êm đều là seamless; seamless đòi hỏi không thấy chỗ nối hoặc gián đoạn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "smooth",
+      "explanationVi": "Smooth: không có sự cố. Seamless: không thấy chỗ chuyển giữa hai thứ. Một lần phát hành có thể smooth nhưng chưa chắc seamless nếu người dùng bị yêu cầu đăng nhập lại.",
+      "example": "The release was smooth, but not seamless: everyone had to log in again."
+    },
+    {
+      "word": "frictionless",
+      "explanationVi": "Frictionless nói về sự dễ dàng với người dùng (ít bước, ít cản trở); seamless nói về sự liền mạch giữa các phần hay các hệ thống.",
+      "example": "A frictionless checkout is quick; a seamless checkout also works across devices."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong công nghệ, kinh doanh và quảng cáo. Trong báo cáo kỹ thuật nên đi kèm số liệu (no downtime, 0 errors) để tránh nghe như khẩu hiệu.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ, phát âm /ˈsiːm.ləs/. Không có khác biệt chính tả.",
+  "mnemonic": "Seam = đường may, -less = không có: một thứ không có đường may nên không thấy chỗ nối, như tấm vải liền khối.",
+  "usageNotes": [
+    "Khen kết quả di chuyển: The migration was seamless for our customers.",
+    "Đừng lạm dụng như lời quảng cáo; hãy chứng minh bằng chỉ số.",
+    "Cụm hay gặp: seamless integration, seamless experience, seamless handover."
+  ],
+  "relatedWords": [
+    "smooth",
+    "frictionless",
+    "downtime",
+    "migration",
+    "handover",
+    "integration"
+  ],
+  "tags": [
+    "migration",
+    "ux",
+    "quality"
+  ]
+}

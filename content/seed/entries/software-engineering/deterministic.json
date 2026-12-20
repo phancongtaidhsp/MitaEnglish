@@ -1,0 +1,244 @@
+{
+  "headword": "deterministic",
+  "lemma": "deterministic",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Testing",
+  "subtopic": "Predictable behaviour of code and builds",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/dɪˌtɜː.mɪˈnɪs.tɪk/",
+    "us": "/dɪˌtɝː.məˈnɪs.tɪk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Tính từ không so sánh (không nói more deterministic trừ khi nói rất tự do). Trạng từ: deterministically. Danh từ: determinism. Dùng sau be hoặc trước danh từ: a deterministic algorithm. Nhấn âm 3 (/-ˈnɪs-/)."
+      },
+      "meaningVi": "Có tính xác định: cùng đầu vào và điều kiện ban đầu thì luôn cho đúng cùng một kết quả, không có yếu tố ngẫu nhiên.",
+      "definitionEn": "Always producing exactly the same result when given the same input and starting conditions, with no element of chance.",
+      "senseNoteVi": "Dùng nhiều khi nói về thuật toán, build, test và hệ thống phân tán. Một test deterministic không lúc xanh lúc đỏ. Khác với idempotent (lặp lại không đổi trạng thái thêm) và reproducible (người khác tái tạo lại được); ba khái niệm hay bị nhầm. Ngoài lập trình còn dùng trong triết học, vật lý, kinh tế.",
+      "synonyms": [
+        {
+          "word": "predictable",
+          "meaningVi": "có thể đoán trước",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Everyday word. A predictable system behaves as expected, but it may still contain small random parts.",
+          "example": "The new scheduler is much more predictable under heavy load."
+        },
+        {
+          "word": "repeatable",
+          "meaningVi": "có thể lặp lại",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes a process that can be run again with the same outcome; less strict than deterministic about every input.",
+          "example": "We want a repeatable deployment, not one that depends on who runs it."
+        },
+        {
+          "word": "consistent",
+          "meaningVi": "nhất quán",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "General word for results that do not change; it does not say that identical input must give identical output.",
+          "example": "The API gives consistent error codes across all services."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a deterministic algorithm",
+          "meaningVi": "một thuật toán xác định",
+          "example": "The sorting step is a deterministic algorithm, so the same list always comes out in the same order.",
+          "exampleVi": "Bước sắp xếp là một thuật toán xác định, nên cùng một danh sách luôn ra cùng một thứ tự.",
+          "highlights": [
+            "a deterministic algorithm"
+          ]
+        },
+        {
+          "phrase": "deterministic output",
+          "meaningVi": "kết quả đầu ra xác định",
+          "example": "Our code generator needs deterministic output, otherwise every run creates a huge diff.",
+          "exampleVi": "Bộ sinh code của chúng tôi cần đầu ra xác định, nếu không mỗi lần chạy đều tạo ra một diff khổng lồ.",
+          "highlights": [
+            "deterministic output"
+          ]
+        },
+        {
+          "phrase": "a deterministic build",
+          "meaningVi": "bản build xác định",
+          "example": "A deterministic build means the checksum is the same on every machine.",
+          "exampleVi": "Một bản build xác định nghĩa là mã checksum giống nhau trên mọi máy.",
+          "highlights": [
+            "A deterministic build"
+          ]
+        },
+        {
+          "phrase": "fully deterministic",
+          "meaningVi": "hoàn toàn xác định",
+          "example": "The simulation is fully deterministic once you fix the random seed.",
+          "exampleVi": "Mô phỏng này hoàn toàn xác định khi bạn cố định random seed.",
+          "highlights": [
+            "fully deterministic"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "CI discussion",
+          "en": "We pinned every dependency version to keep the build deterministic: same commit, same artifact, every time.",
+          "vi": "Chúng tôi ghim phiên bản mọi dependency để bản build xác định: cùng commit, cùng artifact, lần nào cũng vậy.",
+          "highlights": [
+            "deterministic"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging a scheduler",
+          "en": "The scheduler is only deterministic when priorities differ; with equal priority, the order depends on timing.",
+          "vi": "Scheduler chỉ xác định khi độ ưu tiên khác nhau; khi độ ưu tiên bằng nhau, thứ tự phụ thuộc vào thời điểm.",
+          "highlights": [
+            "deterministic"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a game you enjoy",
+          "en": "Chess is completely deterministic, there are no dice, so every loss feels like my own mistake and not bad luck.",
+          "vi": "Cờ vua hoàn toàn mang tính xác định, không có xúc xắc, nên mỗi lần thua đều giống như lỗi của chính tôi chứ không phải xui rủi.",
+          "highlights": [
+            "deterministic"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – artificial intelligence",
+          "en": "Traditional software is deterministic, so its errors can be traced and corrected, whereas many modern AI systems behave less predictably, which makes accountability harder.",
+          "vi": "Phần mềm truyền thống mang tính xác định nên lỗi có thể truy vết và sửa, trong khi nhiều hệ thống AI hiện đại khó đoán hơn, khiến việc quy trách nhiệm khó khăn hơn.",
+          "highlights": [
+            "deterministic"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Everyday analogy",
+          "en": "A vending machine is deterministic: press B4 and you get the same snack every time, unless it is empty.",
+          "vi": "Máy bán hàng tự động có tính xác định: bấm B4 là lần nào cũng ra cùng một món, trừ khi hết hàng.",
+          "highlights": [
+            "deterministic"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "non-deterministic",
+          "meaningVi": "không xác định",
+          "note": "Gives different results on different runs, even with the same input."
+        },
+        {
+          "word": "random",
+          "meaningVi": "ngẫu nhiên",
+          "note": "Outcome depends on chance; deterministic systems can only look random if they use a fixed seed."
+        },
+        {
+          "word": "stochastic",
+          "meaningVi": "ngẫu nhiên (xác suất)",
+          "note": "Technical word in maths and machine learning for processes involving probability."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "deterministic",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có tính xác định"
+    },
+    {
+      "word": "deterministically",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách xác định"
+    },
+    {
+      "word": "determinism",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thuyết tiền định, tính xác định"
+    },
+    {
+      "word": "non-deterministic",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không xác định"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be deterministic",
+      "example": "Unit tests should be deterministic.",
+      "exampleVi": "Unit test nên mang tính xác định."
+    },
+    {
+      "pattern": "make + noun + deterministic",
+      "example": "Sorting the keys makes the JSON output deterministic.",
+      "exampleVi": "Sắp xếp các key làm đầu ra JSON mang tính xác định."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The endpoint is deterministic, so retrying it twice is safe.",
+      "correct": "The endpoint is idempotent, so retrying it twice is safe.",
+      "explanationVi": "An toàn khi thử lại là idempotent. Deterministic chỉ nói cùng đầu vào cho cùng đầu ra."
+    },
+    {
+      "incorrect": "The result is deterministic by chance.",
+      "correct": "The result is deterministic, with no chance involved.",
+      "explanationVi": "Deterministic loại trừ ngẫu nhiên."
+    },
+    {
+      "incorrect": "a determinist test",
+      "correct": "a deterministic test",
+      "explanationVi": "Tính từ là deterministic; determinist là người theo thuyết tiền định."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "idempotent",
+      "explanationVi": "Deterministic: cùng đầu vào luôn cho cùng đầu ra. Idempotent: làm nhiều lần cho cùng trạng thái cuối như làm một lần.",
+      "example": "Adding the current time to a record is not deterministic, but marking an order as paid twice can still be idempotent."
+    },
+    {
+      "word": "reproducible",
+      "explanationVi": "Reproducible nói người khác có thể tái tạo lại kết quả hoặc lỗi. Deterministic là tính chất của chính hệ thống hay thuật toán khiến việc tái tạo khả thi.",
+      "example": "Because the algorithm is deterministic, the bug is reproducible on any laptop."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Technical and academic; common in engineering, maths, philosophy and AI. In casual speech, say \"it always gives the same result\".",
+  "ukUsNote": "Same spelling in both varieties. Pronunciation: UK /dɪˌtɜː.mɪˈnɪs.tɪk/, US /dɪˌtɝː.məˈnɪs.tɪk/.",
+  "mnemonic": "Determine = quyết định. Deterministic: mọi thứ đã được \"quyết định\" trước bởi đầu vào, nên kết quả không thể khác.",
+  "usageNotes": [
+    "Test flaky thường do mã không deterministic (thời gian, thứ tự, race condition).",
+    "Để làm kết quả deterministic: cố định seed, sắp xếp key, ghim phiên bản, tránh phụ thuộc đồng hồ.",
+    "Trong phỏng vấn: \"Is this function deterministic? Is it idempotent?\" hỏi hai tính chất khác nhau."
+  ],
+  "relatedWords": [
+    "non-deterministic",
+    "idempotent",
+    "reproducible",
+    "flaky",
+    "random seed",
+    "race condition"
+  ],
+  "tags": [
+    "testing",
+    "reliability",
+    "builds"
+  ]
+}

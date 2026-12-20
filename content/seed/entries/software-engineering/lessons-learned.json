@@ -1,0 +1,248 @@
+{
+  "headword": "lessons learned",
+  "lemma": "lessons learned",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "subtopic": "Learning from mistakes and projects",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌles.ənz ˈlɜːnd/",
+    "us": "/ˌles.ənz ˈlɝːnd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "from"
+        ],
+        "notesVi": "Luôn dùng số nhiều lessons learned (cũng có thể nói lessons we learned). Dùng như danh từ: the lessons learned are..., share lessons learned. Giới từ: lessons learned from + sự việc (lessons learned from the outage). Ở Anh cũng viết learnt: lessons learnt. Số ít a lesson learned dùng khi nói một bài học.",
+        "plural": "lessons learned"
+      },
+      "meaningVi": "Bài học kinh nghiệm: những điều rút ra được từ một dự án, sự cố hoặc sai lầm để lần sau làm tốt hơn.",
+      "definitionEn": "Useful knowledge that a person or team gains from an experience, especially from a failure or a project, so that they can do better next time.",
+      "senseNoteVi": "Trong quản lý dự án và vận hành, \"lessons learned\" là một mục chính thức trong postmortem hoặc retrospective, thường kèm danh sách hành động. Một cuộc họp lessons learned tập trung vào quy trình, không tìm người để đổ lỗi (blameless). Người ta cũng nói \"What did we learn?\" hoặc \"key takeaways\".",
+      "synonyms": [
+        {
+          "word": "takeaways",
+          "meaningVi": "điều rút ra",
+          "partOfSpeech": "NOUN",
+          "note": "More casual and common after a talk or meeting. Takeaways are the main points; lessons learned come from experience, usually a failure.",
+          "example": "My main takeaways from the conference were about observability."
+        },
+        {
+          "word": "insights",
+          "meaningVi": "những nhận định sâu sắc",
+          "partOfSpeech": "NOUN",
+          "note": "Deeper understanding from data or analysis. Not necessarily from a mistake or project.",
+          "example": "The logs gave us useful insights into user behaviour."
+        },
+        {
+          "word": "learnings",
+          "meaningVi": "điều học được",
+          "partOfSpeech": "NOUN",
+          "note": "Informal business jargon, mostly American, used in the same way. Some people dislike it as a noun.",
+          "example": "The team shared its learnings after the launch."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "document the lessons learned",
+          "meaningVi": "ghi lại các bài học kinh nghiệm",
+          "example": "We documented the lessons learned in the wiki so new joiners can read them.",
+          "exampleVi": "Chúng tôi ghi lại các bài học kinh nghiệm trên wiki để người mới có thể đọc.",
+          "highlights": [
+            "lessons learned"
+          ]
+        },
+        {
+          "phrase": "share lessons learned",
+          "meaningVi": "chia sẻ bài học kinh nghiệm",
+          "example": "After every big release we share lessons learned in the engineering all-hands.",
+          "exampleVi": "Sau mỗi lần phát hành lớn, chúng tôi chia sẻ bài học kinh nghiệm trong buổi all-hands của khối kỹ thuật.",
+          "highlights": [
+            "share lessons learned"
+          ]
+        },
+        {
+          "phrase": "a lessons learned session",
+          "meaningVi": "buổi rút kinh nghiệm",
+          "example": "We scheduled a lessons learned session for Thursday to review the failed migration.",
+          "exampleVi": "Chúng tôi lên lịch một buổi rút kinh nghiệm vào thứ Năm để xem lại đợt migration thất bại.",
+          "highlights": [
+            "lessons learned session"
+          ]
+        },
+        {
+          "phrase": "lessons learned from something",
+          "meaningVi": "bài học rút ra từ việc gì",
+          "example": "The biggest lessons learned from the outage were about alerting and ownership.",
+          "exampleVi": "Những bài học lớn nhất rút ra từ sự cố là về cảnh báo và quyền sở hữu.",
+          "highlights": [
+            "lessons learned from the outage"
+          ]
+        },
+        {
+          "phrase": "apply lessons learned",
+          "meaningVi": "áp dụng bài học kinh nghiệm",
+          "example": "We applied the lessons learned from the first rollout to the second one.",
+          "exampleVi": "Chúng tôi áp dụng các bài học kinh nghiệm từ đợt triển khai đầu cho đợt thứ hai.",
+          "highlights": [
+            "applied the lessons learned"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem meeting",
+          "en": "Let's end the postmortem with lessons learned: what worked, what didn't, and which actions we are committing to.",
+          "vi": "Hãy kết thúc buổi postmortem bằng các bài học kinh nghiệm: điều gì hiệu quả, điều gì không, và chúng ta cam kết hành động nào.",
+          "highlights": [
+            "lessons learned"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project closure",
+          "en": "The lessons learned from this project are simple: involve QA earlier and write the acceptance criteria together with the product owner.",
+          "vi": "Các bài học kinh nghiệm từ dự án này rất đơn giản: đưa QA vào sớm hơn và viết tiêu chí nghiệm thu cùng product owner.",
+          "highlights": [
+            "lessons learned"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to stakeholders",
+          "en": "I'm attaching the timeline and a short list of lessons learned so you can see how we plan to prevent this from happening again.",
+          "vi": "Tôi đính kèm dòng thời gian và một danh sách ngắn các bài học kinh nghiệm để anh chị thấy chúng tôi định ngăn chuyện này tái diễn thế nào.",
+          "highlights": [
+            "lessons learned"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a mistake you made",
+          "en": "It was an embarrassing mistake, but the lessons learned were valuable, and now I always double-check before I send anything important.",
+          "vi": "Đó là một sai lầm đáng xấu hổ, nhưng những bài học rút ra rất quý giá, và giờ tôi luôn kiểm tra lại trước khi gửi bất cứ thứ gì quan trọng.",
+          "highlights": [
+            "lessons learned"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business – failure and innovation",
+          "en": "Companies that openly record lessons learned from failed projects are more likely to innovate, because employees no longer fear punishment for honest mistakes.",
+          "vi": "Những công ty ghi chép công khai bài học rút ra từ các dự án thất bại có nhiều khả năng đổi mới hơn, vì nhân viên không còn sợ bị phạt vì những sai lầm trung thực.",
+          "highlights": [
+            "lessons learned"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "After a trip",
+          "en": "The lessons learned from our trip were clear: pack lighter and book the hotel near the station.",
+          "vi": "Những bài học rút ra từ chuyến đi của chúng tôi rất rõ: mang hành lý nhẹ hơn và đặt khách sạn gần nhà ga.",
+          "highlights": [
+            "lessons learned"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "lesson",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bài học"
+    },
+    {
+      "word": "learn",
+      "partOfSpeech": "VERB",
+      "meaningVi": "học, rút ra"
+    },
+    {
+      "word": "learned / learnt",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã học được (lessons learned)"
+    },
+    {
+      "word": "learning",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự học; (ngành) điều học được"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "lessons learned from + noun",
+      "example": "What are the lessons learned from the migration?",
+      "exampleVi": "Những bài học rút ra từ migration là gì?"
+    },
+    {
+      "pattern": "capture / document + lessons learned",
+      "example": "Capture lessons learned while memories are fresh.",
+      "exampleVi": "Hãy ghi lại bài học khi ký ức còn mới."
+    },
+    {
+      "pattern": "the key lessons (we) learned",
+      "example": "These are the key lessons we learned.",
+      "exampleVi": "Đây là những bài học chính chúng tôi rút ra."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have a lesson learn from this bug.",
+      "correct": "We have a lesson learned from this bug.",
+      "explanationVi": "Learned (quá khứ phân từ) đứng sau lesson để chỉ bài học đã được rút ra."
+    },
+    {
+      "incorrect": "The lessons learned is clear.",
+      "correct": "The lessons learned are clear.",
+      "explanationVi": "Lessons learned là số nhiều, động từ chia theo số nhiều: are."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "root cause",
+      "explanationVi": "Root cause là nguyên nhân gốc của vấn đề. Lessons learned là điều bạn rút ra để làm khác đi trong tương lai.",
+      "example": "The root cause was an expired certificate; the lesson learned is to automate renewal."
+    },
+    {
+      "word": "action items",
+      "explanationVi": "Action items là những việc cụ thể phải làm sau cuộc họp. Lessons learned là nhận thức; nó dẫn tới action items nhưng không giống nhau.",
+      "example": "One lesson learned became three action items for next sprint."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Cụm cố định trong quản lý dự án, hay xuất hiện trong báo cáo, postmortem và retrospective. Thích hợp cả văn nói và viết.",
+  "ukUsNote": "British English often spells it lessons learnt; American English prefers lessons learned. Both are understood everywhere.",
+  "mnemonic": "Lesson (bài học) + learned (đã học): bài học bạn đã \"trả giá\" để học được, nên đừng bỏ phí.",
+  "usageNotes": [
+    "Thường đi cùng postmortem, retrospective và action items.",
+    "Tránh đổ lỗi cá nhân: nói \"we learned\" thay vì \"you failed\".",
+    "Dùng số nhiều trong hầu hết trường hợp; a lesson learned khi nói về một bài học."
+  ],
+  "relatedWords": [
+    "postmortem",
+    "retrospective",
+    "takeaways",
+    "root cause",
+    "action items"
+  ],
+  "tags": [
+    "incidents",
+    "postmortem",
+    "project-management"
+  ]
+}

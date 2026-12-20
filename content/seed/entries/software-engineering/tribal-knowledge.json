@@ -1,0 +1,246 @@
+{
+  "headword": "tribal knowledge",
+  "lemma": "tribal knowledge",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Process",
+  "subtopic": "Knowledge that is not written down",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌtraɪ.bəl ˈnɒl.ɪdʒ/",
+    "us": "/ˌtraɪ.bəl ˈnɑː.lɪdʒ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "about"
+        ],
+        "notesVi": "Danh từ không đếm được (không nói a tribal knowledge, không thêm s). Thường đi với: rely on, depend on, capture, document, lose tribal knowledge. Là thuật ngữ quản lý, không liên quan đến bộ lạc thật."
+      },
+      "meaningVi": "Tri thức truyền miệng trong nhóm (tribal knowledge): hiểu biết chỉ vài người biết, chưa được ghi lại thành tài liệu.",
+      "definitionEn": "Information or skills that only some people in a group know, passed on by talking and experience, because nobody wrote them down.",
+      "senseNoteVi": "Thường là lời phàn nàn: nếu người giữ tri thức nghỉ việc, nhóm mất kiến thức. Cách giải quyết: viết runbook, tài liệu hoá, pair, onboarding. Không mang nghĩa xúc phạm, nhưng đừng dùng để nói về cộng đồng bộ lạc thật.",
+      "synonyms": [
+        {
+          "word": "institutional knowledge",
+          "meaningVi": "tri thức của tổ chức",
+          "partOfSpeech": "NOUN",
+          "note": "More formal and often about a whole organisation, including its history. It is not always unwritten.",
+          "example": "Our oldest employees hold a lot of institutional knowledge about customers."
+        },
+        {
+          "word": "know-how",
+          "meaningVi": "bí quyết, kinh nghiệm",
+          "partOfSpeech": "NOUN",
+          "note": "General and positive: practical skill. It does not suggest that the knowledge is missing from the documents.",
+          "example": "The team has the technical know-how to migrate the database."
+        },
+        {
+          "word": "undocumented knowledge",
+          "meaningVi": "kiến thức chưa được ghi chép",
+          "partOfSpeech": "NOUN",
+          "note": "A plain description that directly says the information is not documented. It is less common as a fixed term.",
+          "example": "The deployment relies on undocumented knowledge that one engineer keeps in his head."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "rely on tribal knowledge",
+          "meaningVi": "dựa vào tri thức truyền miệng",
+          "example": "Our deployment process relies on tribal knowledge, so new joiners get stuck.",
+          "exampleVi": "Quy trình triển khai của chúng tôi dựa vào tri thức truyền miệng, nên người mới vào hay bị mắc kẹt.",
+          "highlights": [
+            "relies on tribal knowledge"
+          ]
+        },
+        {
+          "phrase": "capture tribal knowledge",
+          "meaningVi": "ghi lại tri thức truyền miệng",
+          "example": "We recorded the walkthrough to capture tribal knowledge before Nam moved teams.",
+          "exampleVi": "Chúng tôi quay video hướng dẫn để ghi lại tri thức truyền miệng trước khi Nam chuyển nhóm.",
+          "highlights": [
+            "capture tribal knowledge"
+          ]
+        },
+        {
+          "phrase": "lose tribal knowledge",
+          "meaningVi": "mất tri thức truyền miệng",
+          "example": "When two senior engineers left, we lost a lot of tribal knowledge about the billing system.",
+          "exampleVi": "Khi hai kỹ sư cao cấp nghỉ việc, chúng tôi mất rất nhiều tri thức truyền miệng về hệ thống thanh toán.",
+          "highlights": [
+            "lost a lot of tribal knowledge"
+          ]
+        },
+        {
+          "phrase": "a lot of tribal knowledge",
+          "meaningVi": "nhiều tri thức truyền miệng",
+          "example": "This legacy service has a lot of tribal knowledge and almost no documentation.",
+          "exampleVi": "Service cũ này có rất nhiều tri thức truyền miệng và gần như không có tài liệu.",
+          "highlights": [
+            "a lot of tribal knowledge"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding review",
+          "en": "The setup guide is missing steps; much of it is tribal knowledge that only the founders remember.",
+          "vi": "Hướng dẫn cài đặt thiếu bước; phần lớn là tri thức truyền miệng mà chỉ những người sáng lập nhớ.",
+          "highlights": [
+            "tribal knowledge"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident postmortem",
+          "en": "The fix took hours because the right command was tribal knowledge and nobody on call had ever used it.",
+          "vi": "Việc sửa mất hàng giờ vì câu lệnh đúng chỉ là tri thức truyền miệng và không ai trong ca trực từng dùng nó.",
+          "highlights": [
+            "tribal knowledge"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team planning",
+          "en": "Let's turn our tribal knowledge into runbooks this quarter, starting with the payment jobs.",
+          "vi": "Hãy biến tri thức truyền miệng của chúng ta thành runbook trong quý này, bắt đầu từ các job thanh toán.",
+          "highlights": [
+            "tribal knowledge"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Training and knowledge at work",
+          "en": "In many companies, a lot of tribal knowledge stays in people's heads, so training new staff can take much longer than it should.",
+          "vi": "Ở nhiều công ty, rất nhiều tri thức truyền miệng nằm trong đầu mọi người, nên việc đào tạo nhân viên mới có thể mất lâu hơn nhiều so với cần thiết.",
+          "highlights": [
+            "tribal knowledge"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business – knowledge management",
+          "en": "Organisations that depend on tribal knowledge are vulnerable, because the departure of a few experienced staff can disrupt entire departments.",
+          "vi": "Các tổ chức phụ thuộc vào tri thức truyền miệng rất dễ bị tổn thương, vì sự ra đi của vài nhân viên giàu kinh nghiệm có thể làm gián đoạn cả phòng ban.",
+          "highlights": [
+            "tribal knowledge"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family restaurant",
+          "en": "My aunt's recipe is pure tribal knowledge: she never measures anything and nothing is written down.",
+          "vi": "Công thức của dì tôi hoàn toàn là tri thức truyền miệng: dì chẳng bao giờ đong đo gì và không có gì được viết ra.",
+          "highlights": [
+            "tribal knowledge"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "documented knowledge",
+          "meaningVi": "kiến thức đã được tài liệu hoá",
+          "note": "Information that is written down and available to everyone."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "tribal knowledge",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tri thức truyền miệng"
+    },
+    {
+      "word": "tribe",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bộ lạc"
+    },
+    {
+      "word": "tribal",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thuộc bộ lạc"
+    },
+    {
+      "word": "knowledge",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "kiến thức"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "rely on tribal knowledge",
+      "example": "The process relies on tribal knowledge.",
+      "exampleVi": "Quy trình dựa vào tri thức truyền miệng."
+    },
+    {
+      "pattern": "tribal knowledge about + system",
+      "example": "There is tribal knowledge about the cron jobs.",
+      "exampleVi": "Có tri thức truyền miệng về các cron job."
+    },
+    {
+      "pattern": "turn tribal knowledge into + documents",
+      "example": "Turn tribal knowledge into runbooks.",
+      "exampleVi": "Biến tri thức truyền miệng thành runbook."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have many tribal knowledges.",
+      "correct": "We have a lot of tribal knowledge.",
+      "explanationVi": "Knowledge không đếm được, không thêm s."
+    },
+    {
+      "incorrect": "The tribal knowledge is a tribe of experts.",
+      "correct": "The tribal knowledge sits with a few experts.",
+      "explanationVi": "Tribal knowledge là kiến thức, không phải nhóm người."
+    },
+    {
+      "incorrect": "This is tribe knowledge.",
+      "correct": "This is tribal knowledge.",
+      "explanationVi": "Phải dùng tính từ tribal, không dùng danh từ tribe."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "institutional knowledge",
+      "explanationVi": "Institutional knowledge là kiến thức tích luỹ của cả tổ chức (lịch sử, khách hàng, cách làm), có thể đã được ghi lại. Tribal knowledge nhấn mạnh phần chưa được ghi lại và chỉ vài người biết.",
+      "example": "A long-serving manager has institutional knowledge, but the weird deployment trick known only to two engineers is tribal knowledge."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ phổ biến trong kỹ thuật và quản lý. Hàm ý hơi phê phán (thiếu tài liệu). Trong môi trường quốc tế có người nhạy cảm với từ tribal; có thể thay bằng institutional hoặc undocumented knowledge khi cần trung lập hơn.",
+  "ukUsNote": "Same in British and American English. UK: /ˈnɒl.ɪdʒ/, US: /ˈnɑː.lɪdʒ/.",
+  "mnemonic": "Tribal (bộ lạc) + knowledge: như truyện kể quanh đống lửa, chỉ người trong bộ lạc biết. Kiến thức nằm trong đầu người, không nằm trong giấy.",
+  "usageNotes": [
+    "Khi muốn giảm rủi ro, nói: \"Let's reduce our reliance on tribal knowledge.\"",
+    "Cụm hay đi với bus factor: nếu tri thức nằm ở một người, bus factor thấp.",
+    "Đọc nhanh: \"tribal knowledge\" thường dẫn đến việc viết runbook hoặc README."
+  ],
+  "relatedWords": [
+    "bus factor",
+    "runbook",
+    "onboarding",
+    "documentation",
+    "institutional knowledge"
+  ],
+  "tags": [
+    "documentation",
+    "knowledge",
+    "onboarding"
+  ]
+}

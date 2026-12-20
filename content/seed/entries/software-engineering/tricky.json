@@ -1,0 +1,253 @@
+{
+  "headword": "tricky",
+  "lemma": "tricky",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "subtopic": "Difficult problems and edge cases",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈtrɪk.i/",
+    "us": "/ˈtrɪk.i/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": "trickier",
+        "superlative": "trickiest",
+        "prepositions": [
+          "to",
+          "about"
+        ],
+        "notesVi": "Tính từ, so sánh: trickier, trickiest. Hay đi với to + động từ (tricky to reproduce, tricky to test) hoặc đứng trước danh từ (a tricky bug). Dùng sau be/get/seem. Là từ thân mật, mềm hơn difficult."
+      },
+      "meaningVi": "Khó xử lý, khó làm đúng vì có nhiều chi tiết ẩn, dễ nhầm hoặc nhạy cảm; không phải khó vì cần sức mạnh.",
+      "definitionEn": "Difficult to do or deal with because it has hidden details, is easy to get wrong, or needs great care.",
+      "senseNoteVi": "Rất thông dụng khi nói về bug, edge case, migration, tình huống với khách hàng… Tricky ngụ ý có cái bẫy hoặc chi tiết dễ bỏ sót, không nhất thiết là quá nặng. Nghe tự nhiên hơn difficult trong hội thoại. Cấu trúc hay gặp: It's tricky to + verb, a bit tricky.",
+      "synonyms": [
+        {
+          "word": "difficult",
+          "meaningVi": "khó",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "The general word. Difficult can be about effort or skill, while tricky suggests small traps or details.",
+          "example": "Estimating the work is difficult because the requirements keep changing."
+        },
+        {
+          "word": "awkward",
+          "meaningVi": "khó xử, vụng về",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes something uncomfortable or badly shaped to handle, such as an awkward API or an awkward conversation.",
+          "example": "The old API has an awkward way of handling pagination."
+        },
+        {
+          "word": "delicate",
+          "meaningVi": "tế nhị, mong manh",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Used for situations that need great care or could easily be damaged, especially with people or sensitive systems.",
+          "example": "This is a delicate situation, so please speak to the client carefully."
+        },
+        {
+          "word": "finicky",
+          "meaningVi": "khó chiều, kén chọn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Informal. A finicky tool or process works only under exact conditions, which is a particular kind of tricky.",
+          "example": "The build is finicky and only works with one version of the compiler."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a tricky bug",
+          "meaningVi": "một bug khó nhằn",
+          "example": "It was a tricky bug that only appeared when two users edited at the same moment.",
+          "exampleVi": "Đó là một bug khó nhằn chỉ xuất hiện khi hai người dùng cùng chỉnh sửa tại một thời điểm.",
+          "highlights": [
+            "a tricky bug"
+          ]
+        },
+        {
+          "phrase": "tricky to reproduce",
+          "meaningVi": "khó tái hiện",
+          "example": "The crash is tricky to reproduce because it depends on timing.",
+          "exampleVi": "Lỗi crash khó tái hiện vì nó phụ thuộc vào thời điểm.",
+          "highlights": [
+            "tricky to reproduce"
+          ]
+        },
+        {
+          "phrase": "a tricky edge case",
+          "meaningVi": "một edge case khó",
+          "example": "Leap years are a tricky edge case in any scheduling feature.",
+          "exampleVi": "Năm nhuận là một edge case khó trong bất kỳ tính năng lập lịch nào.",
+          "highlights": [
+            "a tricky edge case"
+          ]
+        },
+        {
+          "phrase": "a tricky situation",
+          "meaningVi": "một tình huống khó xử",
+          "example": "Telling a client their deadline is impossible is always a tricky situation.",
+          "exampleVi": "Nói với khách hàng rằng thời hạn là bất khả thi luôn là một tình huống khó xử.",
+          "highlights": [
+            "a tricky situation"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "Yesterday I was on a tricky issue with time zones: the report is right for most users, but wrong for people near midnight.",
+          "vi": "Hôm qua tôi xử lý một vấn đề hóc búa về múi giờ: báo cáo đúng với hầu hết người dùng nhưng sai với những người gần nửa đêm.",
+          "highlights": [
+            "tricky"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "The migration itself is simple, but the rollback is tricky, so let's give it an extra day.",
+          "vi": "Bản thân migration thì đơn giản, nhưng việc rollback khá khó, nên hãy cho nó thêm một ngày.",
+          "highlights": [
+            "tricky"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a difficult task you completed",
+          "en": "The trickiest part was not writing the code but understanding why it only broke on Fridays, and I finally traced it to a weekly import job.",
+          "vi": "Phần khó nhất không phải là viết code mà là hiểu tại sao nó chỉ hỏng vào thứ Sáu, và cuối cùng tôi lần ra một job nhập dữ liệu hằng tuần.",
+          "highlights": [
+            "trickiest"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – teaching complex subjects",
+          "en": "Mathematics can be tricky for young learners, so teachers should give examples from daily life before introducing abstract rules.",
+          "vi": "Toán học có thể khó nhằn với người học nhỏ tuổi, nên giáo viên nên đưa ví dụ từ đời sống trước khi giới thiệu các quy tắc trừu tượng.",
+          "highlights": [
+            "tricky"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel planning",
+          "en": "Parking in the old quarter is tricky, so we'd better take a taxi.",
+          "vi": "Đỗ xe ở khu phố cổ khá rắc rối, nên tốt hơn là mình đi taxi.",
+          "highlights": [
+            "tricky"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "straightforward",
+          "meaningVi": "đơn giản, dễ hiểu",
+          "note": "Easy to understand or do, with no hidden problems."
+        },
+        {
+          "word": "easy",
+          "meaningVi": "dễ",
+          "note": "Needs little effort or skill."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "tricky",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "khó nhằn, hóc búa"
+    },
+    {
+      "word": "trickiness",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "độ khó, tính hóc búa"
+    },
+    {
+      "word": "trick",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mẹo, chiêu trò"
+    },
+    {
+      "word": "trick",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đánh lừa"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "It is + tricky + to + verb",
+      "example": "It's tricky to test code that depends on the clock.",
+      "exampleVi": "Thật khó để test code phụ thuộc vào đồng hồ hệ thống."
+    },
+    {
+      "pattern": "be + a bit / rather / quite + tricky",
+      "example": "The deployment order is a bit tricky.",
+      "exampleVi": "Thứ tự deploy hơi rắc rối."
+    },
+    {
+      "pattern": "a tricky + noun",
+      "example": "We ran into a tricky merge conflict.",
+      "exampleVi": "Chúng tôi gặp một merge conflict rắc rối."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "It is tricky for do this task.",
+      "correct": "It is tricky to do this task.",
+      "explanationVi": "Sau tricky dùng to + động từ nguyên mẫu, không dùng for do."
+    },
+    {
+      "incorrect": "He is a tricky person, so everyone trusts him.",
+      "correct": "He is a tricky person, so nobody fully trusts him. / The task is tricky.",
+      "explanationVi": "Nói về người, tricky nghĩa là xảo quyệt (tiêu cực). Với việc, tricky nghĩa là khó, nên tránh dùng tricky để khen một người."
+    },
+    {
+      "incorrect": "This weight is tricky to lift.",
+      "correct": "This weight is heavy and hard to lift.",
+      "explanationVi": "Tricky nói về chi tiết dễ nhầm, không phải khó vì nặng hay mệt."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "difficult",
+      "explanationVi": "Difficult là khó nói chung và trang trọng hơn. Tricky ngụ ý có cái bẫy, chi tiết ẩn hoặc cần cẩn thận, và thân mật hơn.",
+      "example": "Writing a compiler is difficult; getting the quoting rules of a shell script right is tricky."
+    },
+    {
+      "word": "tough",
+      "explanationVi": "Tough là khó vì nặng nề, vất vả hoặc cứng rắn (a tough week). Tricky là khó vì phức tạp, dễ sai.",
+      "example": "It was a tough week with long hours, and the last bug was especially tricky."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Thân mật và rất tự nhiên trong họp nhóm, Slack, standup. Trong văn bản trang trọng nên dùng complex hoặc challenging.",
+  "ukUsNote": "Same spelling and meaning in British and American English. Tricky is slightly more frequent in British speech.",
+  "mnemonic": "Tricky có chữ trick (mẹo, cái bẫy): một việc tricky thường có cái bẫy nhỏ khiến bạn dễ vấp.",
+  "usageNotes": [
+    "Muốn lịch sự khi nói điều khó: It's a bit tricky nghe nhẹ hơn It's impossible.",
+    "Cụm tricky to reproduce rất hay dùng khi báo bug.",
+    "Dùng a tricky one khi nói gọn: That's a tricky one, let me think."
+  ],
+  "relatedWords": [
+    "challenging",
+    "edge case",
+    "subtle",
+    "awkward",
+    "straightforward"
+  ],
+  "tags": [
+    "debugging",
+    "everyday-engineering",
+    "informal"
+  ]
+}

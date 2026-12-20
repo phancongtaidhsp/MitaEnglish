@@ -1,0 +1,255 @@
+{
+  "headword": "revoke",
+  "lemma": "revoke",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Cancelling access and tokens",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/rɪˈvəʊk/",
+    "us": "/rɪˈvoʊk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "revokes",
+          "pastSimple": "revoked",
+          "pastParticiple": "revoked",
+          "presentParticiple": "revoking",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Ngoại động từ: revoke + quyền/token/giấy phép (revoke access, revoke a certificate). Dạng bị động phổ biến: The token was revoked. Danh từ: revocation; tính từ: revoked."
+      },
+      "meaningVi": "Thu hồi, hủy bỏ: làm cho một quyền truy cập, token, chứng chỉ hoặc giấy phép đã cấp không còn giá trị để dùng nữa.",
+      "definitionEn": "To officially cancel something that was given, such as a permission, a token or a certificate, so that it can no longer be used.",
+      "senseNoteVi": "Trong bảo mật, revoke là bước đầu tiên khi một credential bị lộ hoặc một nhân viên rời công ty: access token, API key, SSH key, chứng chỉ TLS và quyền của người dùng đều có thể bị revoke. Quyền hay token vẫn tồn tại như một bản ghi nhưng không còn hiệu lực. Ngoài đời, revoke cũng dùng cho giấy phép lái xe, visa, quyết định pháp lý.",
+      "synonyms": [
+        {
+          "word": "cancel",
+          "meaningVi": "hủy",
+          "partOfSpeech": "VERB",
+          "note": "Phổ thông và rộng hơn: cancel dùng cho đặt chỗ, đăng ký. Revoke nhấn vào việc rút lại quyền hoặc xác nhận đã cấp.",
+          "example": "Please cancel the old subscription."
+        },
+        {
+          "word": "withdraw",
+          "meaningVi": "rút lại",
+          "partOfSpeech": "VERB",
+          "note": "Rút lại thứ mình đã đưa ra (withdraw consent, withdraw an offer); không nhất thiết làm mất hiệu lực kỹ thuật ngay.",
+          "example": "Users can withdraw their consent at any time."
+        },
+        {
+          "word": "invalidate",
+          "meaningVi": "làm mất hiệu lực",
+          "partOfSpeech": "VERB",
+          "note": "Kỹ thuật hơn: làm cho token hoặc cache không còn đúng. Dùng khi nhấn vào kết quả kỹ thuật chứ không phải quyết định cấp quyền.",
+          "example": "Changing the password invalidates every active session."
+        },
+        {
+          "word": "rescind",
+          "meaningVi": "bãi bỏ",
+          "partOfSpeech": "VERB",
+          "note": "Rất trang trọng, thường cho luật, quyết định hay lời đề nghị; ít gặp trong kỹ thuật.",
+          "example": "The board rescinded its earlier decision."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "revoke access",
+          "meaningVi": "thu hồi quyền truy cập",
+          "example": "HR told us to revoke access for the contractor on Friday evening.",
+          "exampleVi": "Bộ phận nhân sự bảo chúng tôi thu hồi quyền truy cập của nhà thầu vào tối thứ Sáu.",
+          "highlights": [
+            "revoke access"
+          ]
+        },
+        {
+          "phrase": "revoke a token",
+          "meaningVi": "thu hồi một token",
+          "example": "The endpoint lets users revoke a token if they lose their phone.",
+          "exampleVi": "Endpoint này cho phép người dùng thu hồi một token nếu họ mất điện thoại.",
+          "highlights": [
+            "revoke a token"
+          ]
+        },
+        {
+          "phrase": "revoke a certificate",
+          "meaningVi": "thu hồi một chứng chỉ",
+          "example": "The authority revoked the certificate after its private key was stolen.",
+          "exampleVi": "Cơ quan cấp chứng chỉ đã thu hồi chứng chỉ sau khi khóa riêng của nó bị đánh cắp.",
+          "highlights": [
+            "revoked the certificate"
+          ]
+        },
+        {
+          "phrase": "revoke permissions",
+          "meaningVi": "thu hồi các quyền",
+          "example": "Remove the role to revoke permissions from everyone in that group.",
+          "exampleVi": "Hãy xóa vai trò để thu hồi các quyền của mọi người trong nhóm đó.",
+          "highlights": [
+            "revoke permissions"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Offboarding",
+          "en": "When someone leaves the team, we revoke their access to GitHub, AWS and the VPN on the same day.",
+          "vi": "Khi có người rời nhóm, chúng tôi thu hồi quyền truy cập GitHub, AWS và VPN của họ ngay trong ngày.",
+          "highlights": [
+            "revoke"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident response",
+          "en": "As soon as we saw the key on a public repository, I revoked it and created a new one.",
+          "vi": "Ngay khi thấy khóa trên một repository công khai, tôi đã thu hồi nó và tạo khóa mới.",
+          "highlights": [
+            "revoked"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "The token service needs a way to revoke a refresh token immediately, not only when it expires.",
+          "vi": "Dịch vụ token cần một cách để thu hồi refresh token ngay lập tức, chứ không chỉ khi nó hết hạn.",
+          "highlights": [
+            "revoke"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Driving and transport",
+          "en": "In some countries, the police can revoke your driving licence if you break the speed limit too often.",
+          "vi": "Ở một số nước, cảnh sát có thể thu hồi bằng lái nếu bạn vượt tốc độ quá thường xuyên.",
+          "highlights": [
+            "revoke"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society – social media and children",
+          "en": "Parents should be able to revoke a child's access to an app if it harms the child's mental health.",
+          "vi": "Cha mẹ nên có thể thu hồi quyền truy cập của con vào một ứng dụng nếu nó gây hại cho sức khỏe tinh thần của trẻ.",
+          "highlights": [
+            "revoke"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family trip",
+          "en": "My brother lost his hotel key card, so reception revoked it and gave him a new one.",
+          "vi": "Anh tôi làm mất thẻ khóa phòng khách sạn, nên lễ tân đã hủy thẻ đó và đưa cho anh một thẻ mới.",
+          "highlights": [
+            "revoked"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "grant",
+          "meaningVi": "cấp, ban cho",
+          "note": "Cho phép ai đó có quyền hay quyền truy cập."
+        },
+        {
+          "word": "issue",
+          "meaningVi": "cấp phát",
+          "note": "Tạo ra và đưa token, chứng chỉ hay giấy phép cho ai."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "revoke",
+      "partOfSpeech": "VERB",
+      "meaningVi": "thu hồi"
+    },
+    {
+      "word": "revocation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự thu hồi"
+    },
+    {
+      "word": "revoked",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã bị thu hồi"
+    },
+    {
+      "word": "irrevocable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không thể thu hồi/đảo ngược"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "revoke + something + from + someone",
+      "example": "We revoked admin rights from the former intern.",
+      "exampleVi": "Chúng tôi đã thu hồi quyền quản trị của bạn thực tập sinh cũ."
+    },
+    {
+      "pattern": "be revoked + after / when + event",
+      "example": "The certificate is revoked when the key is compromised.",
+      "exampleVi": "Chứng chỉ bị thu hồi khi khóa bị xâm phạm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We invoked the token because it was leaked.",
+      "correct": "We revoked the token because it was leaked.",
+      "explanationVi": "Invoke nghĩa là gọi/kích hoạt (invoke a function); revoke mới là thu hồi. Hai từ rất giống nhau."
+    },
+    {
+      "incorrect": "We revoke the user's account to the system.",
+      "correct": "We revoke the user's access to the system.",
+      "explanationVi": "Revoke đi với quyền/token (access, permission); xóa tài khoản dùng delete hoặc deactivate."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "invoke",
+      "explanationVi": "Invoke: gọi hoặc kích hoạt (invoke a function, invoke a Lambda). Revoke: rút lại quyền hoặc làm mất hiệu lực. Chỉ khác chữ cái đầu, nghĩa gần như ngược nhau.",
+      "example": "The script invokes the API with a token that we revoked yesterday, so it fails."
+    },
+    {
+      "word": "delete",
+      "explanationVi": "Delete xóa bản ghi khỏi hệ thống. Revoke làm cho credential không còn dùng được, và bản ghi có thể vẫn được giữ để audit.",
+      "example": "We revoked the key, but we keep its record in the audit trail."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Hơi trang trọng, dùng trong tài liệu kỹ thuật, chính sách bảo mật và pháp lý. Trong lời nói thân mật có thể nghe như cancel hoặc turn off access.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. UK /rɪˈvəʊk/, US /rɪˈvoʊk/. Nhấn vào âm thứ hai.",
+  "mnemonic": "Re- (lại) + voke (gọi, như voice): gọi lại thứ mình đã cấp. Nhớ khác invoke (gọi ra dùng) bằng chữ cái đầu: Re = rút lại.",
+  "usageNotes": [
+    "Khi credential bị lộ: revoke trước, rồi rotate và điều tra.",
+    "Chứng chỉ có danh sách thu hồi (CRL) và giao thức OCSP để kiểm tra đã revoke chưa.",
+    "Đừng nhầm revoke (hủy hiệu lực) với expire (tự hết hạn theo thời gian)."
+  ],
+  "relatedWords": [
+    "grant",
+    "token",
+    "credential",
+    "rotate credentials",
+    "offboarding"
+  ],
+  "tags": [
+    "security",
+    "access-control",
+    "identity"
+  ]
+}

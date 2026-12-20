@@ -1,0 +1,238 @@
+{
+  "headword": "take your time",
+  "lemma": "take your time",
+  "type": "EXPRESSION",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Everyday phrases",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌteɪk jə ˈtaɪm/",
+    "us": "/ˌteɪk jɚ ˈtaɪm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "takes your time",
+          "pastSimple": "took your time",
+          "pastParticiple": "taken your time",
+          "presentParticiple": "taking your time",
+          "irregular": true
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "with",
+          "to"
+        ],
+        "notesVi": "Câu mệnh lệnh lịch sự: \"Take your time (with + danh từ / to + động từ)\". Your đổi theo người: take his/her/their time, took my time. Động từ take bất quy tắc: take – took – taken."
+      },
+      "meaningVi": "Cứ từ từ, không cần vội, cứ thong thả.",
+      "definitionEn": "Used to tell someone that they do not need to hurry and can do something at their own speed.",
+      "senseNoteVi": "Dùng để trấn an người khác, làm họ bớt áp lực: \"Take your time\" = \"Không cần vội\". Cũng có thể dùng với nghĩa mỉa mai khi ai đó quá chậm (\"He really took his time\"), tùy ngữ điệu.",
+      "synonyms": [
+        {
+          "word": "no rush",
+          "meaningVi": "không cần vội",
+          "partOfSpeech": "EXPRESSION",
+          "note": "More casual and often about a deadline or request; it doesn't give permission to relax, just says there's no pressure.",
+          "example": "No rush on the report, any time this week is fine."
+        },
+        {
+          "word": "there's no hurry",
+          "meaningVi": "không có gì phải vội",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Slightly more formal than no rush; both are polite and calm.",
+          "example": "There's no hurry, the shop is open until nine."
+        },
+        {
+          "word": "whenever you're ready",
+          "meaningVi": "khi nào bạn sẵn sàng",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Used to start or continue when the other person is prepared; it fits waiters, teachers and presenters.",
+          "example": "Whenever you're ready, we can start the demo."
+        },
+        {
+          "word": "don't rush",
+          "meaningVi": "đừng vội",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Focuses on quality: it advises someone to be careful, not only relaxed.",
+          "example": "Don't rush the review; a missed bug is worse than a late answer."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "take your time with",
+          "meaningVi": "cứ thong thả với",
+          "example": "Take your time with the design document; we have a week.",
+          "exampleVi": "Cứ thong thả với tài liệu thiết kế; chúng ta có cả tuần.",
+          "highlights": [
+            "Take your time with"
+          ]
+        },
+        {
+          "phrase": "take your time to decide",
+          "meaningVi": "cứ từ từ quyết định",
+          "example": "Please take your time to decide, and let me know tomorrow.",
+          "exampleVi": "Cứ từ từ quyết định, mai báo lại tôi cũng được.",
+          "highlights": [
+            "take your time to decide"
+          ]
+        },
+        {
+          "phrase": "take all the time you need",
+          "meaningVi": "cứ dành bao nhiêu thời gian cần thiết",
+          "example": "Take all the time you need to read the contract.",
+          "exampleVi": "Cứ dành bao nhiêu thời gian bạn cần để đọc hợp đồng.",
+          "highlights": [
+            "take all the time you need"
+          ]
+        },
+        {
+          "phrase": "take your time and",
+          "meaningVi": "cứ từ từ và",
+          "example": "Take your time and don't worry about the questions you can't answer.",
+          "exampleVi": "Cứ từ từ và đừng lo về những câu bạn không trả lời được.",
+          "highlights": [
+            "Take your time and"
+          ]
+        },
+        {
+          "phrase": "take his time",
+          "meaningVi": "làm chậm rãi (ngụ ý chê)",
+          "example": "He really took his time answering my message.",
+          "exampleVi": "Anh ta đúng là chậm chạp mới trả lời tin nhắn của tôi.",
+          "highlights": [
+            "took his time"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Pair programming",
+          "en": "Take your time; I'd rather you understand the logic than finish this ticket in a hurry.",
+          "vi": "Cứ từ từ; tôi muốn bạn hiểu logic hơn là làm vội cho xong ticket này.",
+          "highlights": [
+            "Take your time"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Interview",
+          "en": "If you need a moment to think about the question, please take your time.",
+          "vi": "Nếu bạn cần một chút để suy nghĩ về câu hỏi, cứ thong thả.",
+          "highlights": [
+            "take your time"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message",
+          "en": "Thanks for picking up the review. Take your time, it isn't urgent.",
+          "vi": "Cảm ơn bạn đã nhận review. Cứ thong thả, việc này không gấp.",
+          "highlights": [
+            "Take your time"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Modern life",
+          "en": "I think people should take their time when they make big decisions like buying a house.",
+          "vi": "Tôi nghĩ mọi người nên cân nhắc thật kỹ khi đưa ra những quyết định lớn như mua nhà.",
+          "highlights": [
+            "take their time"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education",
+          "en": "Students who take their time to read each question carefully usually perform better in examinations.",
+          "vi": "Những học sinh dành thời gian đọc kỹ từng câu hỏi thường làm bài thi tốt hơn.",
+          "highlights": [
+            "take their time"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At a restaurant",
+          "en": "Take your time with the menu, I'll come back in a few minutes.",
+          "vi": "Cứ thong thả xem thực đơn, vài phút nữa tôi quay lại.",
+          "highlights": [
+            "Take your time"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "time",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thời gian"
+    },
+    {
+      "word": "timely",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "kịp thời"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "take + possessive + time (+ with / to + verb)",
+      "example": "She took her time choosing a laptop.",
+      "exampleVi": "Cô ấy thong thả chọn một chiếc laptop."
+    },
+    {
+      "pattern": "Take your time, + reassurance",
+      "example": "Take your time, we're not in a hurry.",
+      "exampleVi": "Cứ từ từ, chúng tôi không vội."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Take time.",
+      "correct": "Take your time.",
+      "explanationVi": "Phải có sở hữu cách (your / his / their...) cho nghĩa \"cứ từ từ\"."
+    },
+    {
+      "incorrect": "Take your times.",
+      "correct": "Take your time.",
+      "explanationVi": "Time ở đây không đếm được, không thêm -s."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "waste your time",
+      "explanationVi": "Take your time là lời trấn an, còn waste your time nghĩa là lãng phí thời gian. Take your time cũng khác với \"take time\" (cần mất thời gian): \"This will take time\" nói việc cần nhiều thời gian.",
+      "example": "Take your time with this; it will take time to get it right."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and polite; fine with friends, colleagues and customers. With a sarcastic tone, \"He certainly took his time\" is criticism.",
+  "ukUsNote": "Used the same way in British and American English.",
+  "mnemonic": "Thời gian là của bạn — \"take your time\" = cứ lấy thời gian của mình, không ai giục.",
+  "usageNotes": [
+    "Đổi your theo người được nói đến: take her time, take our time.",
+    "Trong dịch vụ, người bán hàng hay nói \"Take your time\" để khách thoải mái chọn."
+  ],
+  "relatedWords": [
+    "no rush",
+    "no hurry",
+    "at your own pace",
+    "patience"
+  ],
+  "tags": [
+    "expression",
+    "polite",
+    "everyday"
+  ]
+}

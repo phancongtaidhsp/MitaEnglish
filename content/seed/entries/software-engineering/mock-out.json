@@ -1,0 +1,258 @@
+{
+  "headword": "mock out",
+  "lemma": "mock out",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Testing",
+  "subtopic": "Isolating code in unit tests",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌmɒk ˈaʊt/",
+    "us": "/ˌmɑːk ˈaʊt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "mocks out",
+          "pastSimple": "mocked out",
+          "pastParticiple": "mocked out",
+          "presentParticiple": "mocking out",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "with"
+        ],
+        "notesVi": "Cụm động từ có thể tách: mock out the API / mock the API out; với đại từ phải tách: mock it out (không nói \"mock out it\"). Thường dùng với: mock out + dependency (+ with + fake). Gần nghĩa với mock + danh từ; \"out\" nhấn mạnh việc loại bỏ phần phụ thuộc thật ra khỏi bài test. Không nhầm với mock up (làm bản mẫu)."
+      },
+      "meaningVi": "Giả lập (thay thế) một thành phần phụ thuộc thật bằng bản mock trong test, để kiểm thử code mà không gọi tới dịch vụ hay cơ sở dữ liệu thật.",
+      "definitionEn": "To replace a real part of a system, such as a database or an external service, with a fake version so that a test can run quickly and in isolation.",
+      "senseNoteVi": "Dùng trong unit test và integration test: mock out thanh toán, email, đồng hồ hệ thống, API bên thứ ba... Lợi ích: test nhanh, ổn định, không tốn tiền hay gây tác dụng phụ. Rủi ro: mock quá nhiều có thể khiến test không còn phản ánh thực tế, nên cần có thêm test tích hợp. Cũng có thể nói: stub out (chỉ trả giá trị cố định) hoặc fake.",
+      "synonyms": [
+        {
+          "word": "stub out",
+          "meaningVi": "thay bằng stub",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "A stub only returns canned answers. A mock also records calls so a test can check them, but people often use the two words loosely.",
+          "example": "We stubbed out the weather API so the test always gets sunshine."
+        },
+        {
+          "word": "fake",
+          "meaningVi": "làm bản giả",
+          "partOfSpeech": "VERB",
+          "note": "General word for using a simple working replacement, such as an in-memory database. It does not imply a mocking library.",
+          "example": "The team faked the clock in the scheduler tests."
+        },
+        {
+          "word": "simulate",
+          "meaningVi": "mô phỏng",
+          "partOfSpeech": "VERB",
+          "note": "Broader and more formal; also used for load or failure scenarios, not only for replacing dependencies in tests.",
+          "example": "We simulate a slow network to see how the app behaves."
+        },
+        {
+          "word": "replace with a test double",
+          "meaningVi": "thay bằng test double",
+          "partOfSpeech": "PHRASE",
+          "note": "The formal, textbook way to say it. Test double covers dummies, stubs, spies, mocks and fakes.",
+          "example": "In the unit tests we replace the payment client with a test double."
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "mock out a dependency",
+          "meaningVi": "giả lập một dependency",
+          "example": "It's easier to test the service when you mock out each external dependency.",
+          "exampleVi": "Test service sẽ dễ hơn khi bạn giả lập từng dependency bên ngoài.",
+          "highlights": [
+            "mock out each external dependency"
+          ]
+        },
+        {
+          "phrase": "mock out the database",
+          "meaningVi": "giả lập cơ sở dữ liệu",
+          "example": "We mocked out the database in the unit tests, and used a real one only in the integration suite.",
+          "exampleVi": "Chúng tôi giả lập cơ sở dữ liệu trong unit test và chỉ dùng cái thật ở bộ integration test.",
+          "highlights": [
+            "mocked out the database"
+          ]
+        },
+        {
+          "phrase": "mock out an API call",
+          "meaningVi": "giả lập một lời gọi API",
+          "example": "You should mock out the API call, otherwise the test fails whenever their server is down.",
+          "exampleVi": "Bạn nên giả lập lời gọi API, nếu không test sẽ lỗi mỗi khi server của họ ngừng hoạt động.",
+          "highlights": [
+            "mock out the API call"
+          ]
+        },
+        {
+          "phrase": "mock something out with",
+          "meaningVi": "giả lập cái gì bằng",
+          "example": "He mocked the SMTP server out with a small local stub.",
+          "exampleVi": "Anh ấy giả lập máy chủ SMTP bằng một stub cục bộ nhỏ.",
+          "highlights": [
+            "mocked",
+            "out"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Unit testing discussion",
+          "en": "Let's mock out the payment gateway in this test, so we don't create real charges every time CI runs.",
+          "vi": "Hãy giả lập cổng thanh toán trong test này để không tạo giao dịch thật mỗi lần CI chạy.",
+          "highlights": [
+            "mock out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "You've mocked out so much here that the test would pass even if the real query were broken.",
+          "vi": "Bạn đã giả lập nhiều đến mức test này vẫn qua ngay cả khi truy vấn thật bị hỏng.",
+          "highlights": [
+            "mocked out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Flaky test investigation",
+          "en": "The test was flaky because we hadn't mocked the network call out, so it depended on the staging server being up.",
+          "vi": "Test này không ổn định vì chúng tôi chưa giả lập lời gọi mạng, nên nó phụ thuộc vào việc server staging đang chạy.",
+          "highlights": [
+            "mocked",
+            "out"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a skill you learned",
+          "en": "When I learned testing, the most useful trick was to mock out the slow parts of a program, like the internet, so my tests ran in seconds instead of minutes.",
+          "vi": "Khi học kiểm thử, mẹo hữu ích nhất là giả lập những phần chậm của chương trình, như internet, để test chạy trong vài giây thay vì vài phút.",
+          "highlights": [
+            "mock out"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – software quality",
+          "en": "Teams that mock out external services can test their code frequently and cheaply, although they must still run some tests against the real systems.",
+          "vi": "Những nhóm giả lập các dịch vụ bên ngoài có thể kiểm thử mã thường xuyên và rẻ, dù họ vẫn phải chạy một số test với hệ thống thật.",
+          "highlights": [
+            "mock out"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Talking to a friend who is learning to code",
+          "en": "Don't call the real weather site in your test; just mock it out and return a fixed answer.",
+          "vi": "Đừng gọi trang thời tiết thật trong test của bạn; cứ giả lập nó và trả về một kết quả cố định.",
+          "highlights": [
+            "mock",
+            "out"
+          ]
+        }
+      ],
+      "synonymException": null,
+      "collocationException": null,
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "mock",
+      "partOfSpeech": "VERB",
+      "meaningVi": "giả lập"
+    },
+    {
+      "word": "mock",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đối tượng mock"
+    },
+    {
+      "word": "mocking",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc giả lập"
+    },
+    {
+      "word": "mock out",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "giả lập (thay thế phần phụ thuộc)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "mock out + dependency",
+      "example": "We mocked out the cache in this test.",
+      "exampleVi": "Chúng tôi giả lập cache trong test này."
+    },
+    {
+      "pattern": "mock + it/them + out",
+      "example": "The queue is slow, so mock it out.",
+      "exampleVi": "Hàng đợi chậm, nên hãy giả lập nó."
+    },
+    {
+      "pattern": "mock out + X + with + Y",
+      "example": "He mocked out the clock with a fixed time.",
+      "exampleVi": "Anh ấy giả lập đồng hồ bằng một mốc thời gian cố định."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please mock out it in the test.",
+      "correct": "Please mock it out in the test.",
+      "explanationVi": "Với đại từ, tân ngữ phải nằm giữa động từ và out."
+    },
+    {
+      "incorrect": "We mocked up the database for the test.",
+      "correct": "We mocked out the database for the test.",
+      "explanationVi": "Mock up là dựng bản mẫu (ví dụ giao diện); mock out là thay thế phần phụ thuộc trong test."
+    },
+    {
+      "incorrect": "We mock the service out for to make the test faster.",
+      "correct": "We mock out the service to make the test faster.",
+      "explanationVi": "Mục đích đi với to + V (hoặc so that), không dùng for to."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "mock up",
+      "explanationVi": "Mock up: làm một bản mẫu hoặc mô hình (a mock-up of the design). Mock out: thay thành phần thật bằng bản giả trong test.",
+      "example": "The designer mocked up the page; I mocked out the API in the test."
+    },
+    {
+      "word": "mock (someone)",
+      "explanationVi": "Mock còn nghĩa là chế giễu ai; ngữ cảnh kỹ thuật sẽ rõ nghĩa, nhưng mock out không dùng để chỉ việc chế giễu.",
+      "example": "They mocked him for his accent. (chế giễu, không phải kỹ thuật)"
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Engineers' jargon, informal to neutral. Fine in code reviews and standups; in a formal document you may prefer \"replace with a test double\".",
+  "ukUsNote": "Same in British and American English. The vowel in mock differs: /mɒk/ (UK), /mɑːk/ (US).",
+  "mnemonic": "Mock = giả; out = loại phần thật ra ngoài. Mock out = \"đẩy cái thật ra, đặt cái giả vào\".",
+  "usageNotes": [
+    "Khi review code, nhận xét hay gặp: \"Don't mock out what you don't own.\"",
+    "Mock quá nhiều làm test nhanh nhưng kém giá trị; hãy giữ vài test tích hợp thật."
+  ],
+  "relatedWords": [
+    "stub",
+    "fake",
+    "spy",
+    "test double",
+    "dependency injection"
+  ],
+  "tags": [
+    "testing",
+    "unit-test",
+    "tdd"
+  ]
+}

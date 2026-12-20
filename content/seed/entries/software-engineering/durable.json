@@ -1,0 +1,349 @@
+{
+  "headword": "durable",
+  "lemma": "durable",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "Data that survives crashes",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈdjʊə.rə.bəl/",
+    "us": "/ˈdʊr.ə.bəl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Tính từ, thường đứng trước danh từ (durable storage) hoặc sau be (the queue is durable). Trạng từ: durably; danh từ: durability (chữ D trong ACID)."
+      },
+      "meaningVi": "Bền vững (dữ liệu, thông điệp): đã được ghi an toàn nên không mất khi máy lỗi, khởi động lại hoặc mất điện.",
+      "definitionEn": "Describes data or messages that are saved in a safe way, so they are not lost even if the system crashes or restarts.",
+      "senseNoteVi": "Trong cơ sở dữ liệu, durable nghĩa là khi giao dịch đã được commit thì không mất dù hệ thống sập ngay sau đó. Dùng cho storage, queue, log, subscription. Trái với in-memory (nhanh nhưng có thể mất).",
+      "synonyms": [
+        {
+          "word": "persistent",
+          "meaningVi": "được lưu bền",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Close in meaning: kept after the program stops. Durable adds a strong promise that committed data survives failures.",
+          "example": "A persistent volume keeps files after the pod is restarted."
+        },
+        {
+          "word": "long-lasting",
+          "meaningVi": "lâu dài",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "General, and about time. It does not say that data was safely written to disk.",
+          "example": "The vendor promised long-lasting storage."
+        },
+        {
+          "word": "crash-safe",
+          "meaningVi": "an toàn khi sập",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "A more informal engineering term that explains the practical result. It is not a standard textbook term.",
+          "example": "The new write path is crash-safe."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "durable storage",
+          "meaningVi": "lưu trữ bền",
+          "example": "Logs must go to durable storage, not to the container's temporary disk.",
+          "exampleVi": "Log phải được ghi vào lưu trữ bền, không phải ổ đĩa tạm của container.",
+          "highlights": [
+            "durable storage"
+          ]
+        },
+        {
+          "phrase": "a durable queue",
+          "meaningVi": "một hàng đợi bền",
+          "example": "We switched to a durable queue so messages survive a broker restart.",
+          "exampleVi": "Chúng tôi chuyển sang hàng đợi bền để thông điệp không mất khi broker khởi động lại.",
+          "highlights": [
+            "a durable queue"
+          ]
+        },
+        {
+          "phrase": "durable write",
+          "meaningVi": "ghi dữ liệu bền",
+          "example": "A durable write is acknowledged only after the data reaches disk on several nodes.",
+          "exampleVi": "Một lần ghi bền chỉ được xác nhận sau khi dữ liệu tới đĩa trên nhiều node.",
+          "highlights": [
+            "durable write"
+          ]
+        },
+        {
+          "phrase": "make data durable",
+          "meaningVi": "làm cho dữ liệu bền",
+          "example": "Flushing the buffer to disk makes the data durable before we answer the client.",
+          "exampleVi": "Việc đẩy bộ đệm xuống đĩa làm dữ liệu bền trước khi chúng ta trả lời client.",
+          "highlights": [
+            "makes the data durable"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Database design review",
+          "en": "After COMMIT returns, the order must be durable: even if the node dies now, the customer's order cannot disappear.",
+          "vi": "Sau khi COMMIT trả về, đơn hàng phải bền: dù node chết ngay lúc này, đơn của khách cũng không thể biến mất.",
+          "highlights": [
+            "durable"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Messaging choice",
+          "en": "A cache is fast but not durable, so we shouldn't keep the only copy of a payment event there.",
+          "vi": "Cache thì nhanh nhưng không bền, nên chúng ta không nên giữ bản sao duy nhất của một sự kiện thanh toán ở đó.",
+          "highlights": [
+            "durable"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident follow-up",
+          "en": "The incident happened because the queue was not durable; when the broker restarted, about two thousand jobs were lost.",
+          "vi": "Sự cố xảy ra vì hàng đợi không bền; khi broker khởi động lại, khoảng hai nghìn job bị mất.",
+          "highlights": [
+            "durable"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Keeping information safe",
+          "en": "Companies today want durable storage for their records, because losing customer data after a power cut would be a disaster.",
+          "vi": "Ngày nay các công ty muốn lưu trữ bền cho hồ sơ của mình, vì mất dữ liệu khách hàng sau một lần cúp điện sẽ là thảm hoạ.",
+          "highlights": [
+            "durable"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – digital archives",
+          "en": "Libraries that convert old books into digital form must ensure that the new archives are durable, otherwise future generations may lose that heritage.",
+          "vi": "Các thư viện số hoá sách cũ phải bảo đảm các kho lưu trữ mới là bền vững, nếu không các thế hệ sau có thể mất đi di sản đó.",
+          "highlights": [
+            "durable"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "volatile",
+          "meaningVi": "dễ mất (khi mất điện)",
+          "note": "Volatile memory loses its content when the power is off."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": "more durable",
+        "superlative": "most durable",
+        "prepositions": [],
+        "notesVi": "Tính từ, có thể so sánh: more durable, most durable. Đi với danh từ vật dụng: durable goods, durable fabric; hoặc trừu tượng: durable peace, durable friendship."
+      },
+      "meaningVi": "Bền (đồ vật): chắc chắn, dùng lâu mà không hỏng hoặc không mòn.",
+      "definitionEn": "Strong enough to stay in good condition after being used for a long time.",
+      "senseNoteVi": "Nghĩa đời thường: durable goods (hàng lâu bền như tủ lạnh, xe), durable shoes, durable materials. Mở rộng cho thứ trừu tượng: durable peace (hoà bình lâu dài). Từ gần: sturdy (chắc chắn), hard-wearing (UK).",
+      "synonyms": [
+        {
+          "word": "sturdy",
+          "meaningVi": "chắc chắn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Strong and well built. Sturdy describes how solid something feels, while durable is about lasting over time.",
+          "example": "I bought a sturdy tripod for windy beaches."
+        },
+        {
+          "word": "hard-wearing",
+          "meaningVi": "dùng lâu không hỏng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Mainly British English and used for clothes, floors and materials that resist daily use.",
+          "example": "Hard-wearing trousers are good for hiking."
+        },
+        {
+          "word": "long-lasting",
+          "meaningVi": "dùng được lâu",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Focuses only on time. It can be used for effects or feelings, such as a long-lasting smell.",
+          "example": "The battery is long-lasting."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "durable goods",
+          "meaningVi": "hàng hoá lâu bền",
+          "example": "Sales of durable goods such as washing machines fall when people worry about money.",
+          "exampleVi": "Doanh số hàng hoá lâu bền như máy giặt giảm khi người ta lo về tiền bạc.",
+          "highlights": [
+            "durable goods"
+          ]
+        },
+        {
+          "phrase": "a durable material",
+          "meaningVi": "một vật liệu bền",
+          "example": "Stainless steel is a durable material for kitchen equipment.",
+          "exampleVi": "Thép không gỉ là vật liệu bền cho thiết bị nhà bếp.",
+          "highlights": [
+            "a durable material"
+          ]
+        },
+        {
+          "phrase": "extremely durable",
+          "meaningVi": "cực kỳ bền",
+          "example": "This phone case is extremely durable; I've dropped it many times.",
+          "exampleVi": "Ốp điện thoại này cực kỳ bền; tôi đã làm rơi nó nhiều lần.",
+          "highlights": [
+            "extremely durable"
+          ]
+        },
+        {
+          "phrase": "durable peace",
+          "meaningVi": "hoà bình lâu dài",
+          "example": "The treaty aimed to build durable peace between the two countries.",
+          "exampleVi": "Hiệp ước nhằm xây dựng hoà bình lâu dài giữa hai nước.",
+          "highlights": [
+            "durable peace"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Equipment purchase",
+          "en": "For the demo devices we need durable cases, since they will travel to six events this year.",
+          "vi": "Với các thiết bị demo, chúng ta cần ốp bền, vì chúng sẽ đi tới sáu sự kiện trong năm nay.",
+          "highlights": [
+            "durable"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Office renovation",
+          "en": "The facilities team picked a durable carpet for the meeting rooms because it needs to cope with heavy traffic.",
+          "vi": "Đội cơ sở vật chất chọn thảm bền cho các phòng họp vì nó phải chịu được lượng người qua lại lớn.",
+          "highlights": [
+            "durable"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Buying shoes",
+          "en": "I prefer durable shoes over cheap ones; they cost more but last for years.",
+          "vi": "Tôi thích giày bền hơn giày rẻ; chúng đắt hơn nhưng dùng được nhiều năm.",
+          "highlights": [
+            "durable"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "flimsy",
+          "meaningVi": "mỏng manh, dễ hỏng",
+          "note": "Weak and easily broken."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "durable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bền"
+    },
+    {
+      "word": "durability",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "độ bền, tính bền vững"
+    },
+    {
+      "word": "durably",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách bền"
+    },
+    {
+      "word": "endure",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chịu đựng, tồn tại lâu"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "durable + noun",
+      "example": "We need durable storage.",
+      "exampleVi": "Chúng ta cần lưu trữ bền."
+    },
+    {
+      "pattern": "be durable against + failure",
+      "example": "The log is durable against crashes.",
+      "exampleVi": "Log này bền vững trước các sự cố sập."
+    },
+    {
+      "pattern": "durable goods",
+      "example": "Durable goods last for years.",
+      "exampleVi": "Hàng lâu bền dùng được nhiều năm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The data is durability.",
+      "correct": "The data is durable. / The system provides durability.",
+      "explanationVi": "Durable là tính từ; durability mới là danh từ."
+    },
+    {
+      "incorrect": "The data is permanent durable.",
+      "correct": "The data is durable.",
+      "explanationVi": "Không cần thêm permanent; durable đã chứa ý lâu dài."
+    },
+    {
+      "incorrect": "A durable queue is the same as a fast queue.",
+      "correct": "A durable queue is safe against restarts, but it may be slower.",
+      "explanationVi": "Độ bền đổi bằng tốc độ: ghi đĩa chậm hơn bộ nhớ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "persistent",
+      "explanationVi": "Persistent nhấn mạnh việc dữ liệu vẫn còn sau khi chương trình dừng. Durable hứa hẹn mạnh hơn: dữ liệu đã commit sẽ tồn tại ngay cả khi hệ thống sập đột ngột.",
+      "example": "A persistent file may be incomplete after a crash, but a durable commit is guaranteed to survive it."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Là thuật ngữ trong cơ sở dữ liệu và hệ thống phân tán (chữ D trong ACID). Nghĩa đời thường phổ biến trong quảng cáo và kinh tế.",
+  "ukUsNote": "UK /ˈdjʊə.rə.bəl/ keeps a /j/ sound; US /ˈdʊr.ə.bəl/ drops it. Same spelling in both.",
+  "mnemonic": "Dur- (Latin: cứng, kéo dài; như during = trong suốt) + -able: có khả năng tồn tại lâu. Dữ liệu \"cứng\" như đá, không bay mất khi sập nguồn.",
+  "usageNotes": [
+    "ACID gồm Atomicity, Consistency, Isolation, Durability.",
+    "Khi chọn queue, hỏi: \"Is it durable, or do we lose messages on restart?\"",
+    "Đồ vật bền thường dùng sturdy hoặc long-lasting trong văn nói."
+  ],
+  "relatedWords": [
+    "persistent",
+    "volatile",
+    "ACID",
+    "commit",
+    "fault tolerance"
+  ],
+  "tags": [
+    "database",
+    "storage",
+    "reliability"
+  ]
+}

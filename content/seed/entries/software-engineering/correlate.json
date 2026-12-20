@@ -1,0 +1,384 @@
+{
+  "headword": "correlate",
+  "lemma": "correlate",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "subtopic": "Connecting evidence from logs and metrics",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈkɒr.ə.leɪt/",
+    "us": "/ˈkɔːr.ə.leɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "correlates",
+          "pastSimple": "correlated",
+          "pastParticiple": "correlated",
+          "presentParticiple": "correlating",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "with",
+          "across",
+          "between"
+        ],
+        "notesVi": "Ngoại động từ: correlate A with B (ghép/đối chiếu A với B), hoặc correlate + dữ liệu/sự kiện. Cũng dùng với across: correlate logs across services. Danh từ: correlation (đã có mục riêng); correlation ID dùng để nối các log của một request."
+      },
+      "meaningVi": "Đối chiếu, liên kết các sự kiện hoặc dữ liệu từ nhiều nguồn để thấy chúng liên quan với nhau (ví dụ log với metric).",
+      "definitionEn": "To compare events or data from different sources in order to find out how they are connected.",
+      "senseNoteVi": "Dùng nhiều trong incident analysis và observability: ta correlate log của nhiều service, hoặc correlate một đợt tăng latency với lần deploy. Việc này dựa vào timestamp và correlation ID. Chú ý: correlate chỉ là tìm mối liên hệ, chưa chứng minh nguyên nhân.",
+      "synonyms": [
+        {
+          "word": "cross-reference",
+          "meaningVi": "đối chiếu chéo",
+          "partOfSpeech": "VERB",
+          "note": "Check one source against another. It is a bit more general and can be used for documents as well as data.",
+          "example": "I cross-referenced the deploy times with the error spikes."
+        },
+        {
+          "word": "match up",
+          "meaningVi": "khớp lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal. Join records or events that belong together, for example by an ID.",
+          "example": "We matched up the failed payments with the retry logs."
+        },
+        {
+          "word": "link",
+          "meaningVi": "liên kết",
+          "partOfSpeech": "VERB",
+          "note": "Means to connect two things. Correlate also includes the work of comparing them to see whether the link is real.",
+          "example": "The tool links each trace to its log lines."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "correlate logs",
+          "meaningVi": "đối chiếu log",
+          "example": "It took us an hour to correlate logs from the gateway and the billing service.",
+          "exampleVi": "Chúng tôi mất một giờ để đối chiếu log từ gateway và service thanh toán.",
+          "highlights": [
+            "correlate logs"
+          ]
+        },
+        {
+          "phrase": "correlate A with B",
+          "meaningVi": "đối chiếu A với B",
+          "example": "Let's correlate the latency spike with the deployment timeline.",
+          "exampleVi": "Hãy đối chiếu đợt tăng latency với dòng thời gian của các lần deploy.",
+          "highlights": [
+            "correlate the latency spike with the deployment timeline"
+          ]
+        },
+        {
+          "phrase": "correlate events across services",
+          "meaningVi": "đối chiếu sự kiện giữa các service",
+          "example": "A trace ID lets us correlate events across services.",
+          "exampleVi": "Một trace ID cho phép chúng tôi đối chiếu các sự kiện giữa các service.",
+          "highlights": [
+            "correlate events across services"
+          ]
+        },
+        {
+          "phrase": "correlate metrics",
+          "meaningVi": "đối chiếu metric",
+          "example": "Grafana makes it easy to correlate metrics from different clusters on one screen.",
+          "exampleVi": "Grafana giúp dễ dàng đối chiếu metric của nhiều cluster trên cùng một màn hình.",
+          "highlights": [
+            "correlate metrics"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident analysis",
+          "en": "To find the root cause, I'm going to correlate the error logs with the Kubernetes events from the same ten-minute window.",
+          "vi": "Để tìm nguyên nhân gốc, tôi sẽ đối chiếu log lỗi với các event của Kubernetes trong cùng khoảng mười phút.",
+          "highlights": [
+            "correlate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Observability setup",
+          "en": "Without a request ID in every service, we can't correlate one customer's failed request across the whole system.",
+          "vi": "Nếu không có request ID ở mọi service, chúng ta không thể đối chiếu yêu cầu thất bại của một khách hàng trên toàn hệ thống.",
+          "highlights": [
+            "correlate"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Work and problem solving",
+          "en": "When something breaks at work, I try to correlate several sources, like logs and graphs, because one source alone can be misleading.",
+          "vi": "Khi có gì đó hỏng ở công ty, tôi cố đối chiếu nhiều nguồn, như log và biểu đồ, vì một nguồn riêng lẻ có thể gây hiểu lầm.",
+          "highlights": [
+            "correlate"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health – public health research",
+          "en": "Researchers can correlate hospital records with air-quality data to discover whether pollution levels affect the number of breathing problems in a city.",
+          "vi": "Các nhà nghiên cứu có thể đối chiếu hồ sơ bệnh viện với dữ liệu chất lượng không khí để tìm hiểu xem mức độ ô nhiễm có ảnh hưởng đến số ca bệnh hô hấp trong thành phố hay không.",
+          "highlights": [
+            "correlate"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Checking a bank statement",
+          "en": "I tried to correlate my phone bill with the dates I travelled, to see why it was so high last month.",
+          "vi": "Tôi cố đối chiếu hóa đơn điện thoại với các ngày đi du lịch để xem vì sao tháng trước nó cao thế.",
+          "highlights": [
+            "correlate"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "correlates",
+          "pastSimple": "correlated",
+          "pastParticiple": "correlated",
+          "presentParticiple": "correlating",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "with"
+        ],
+        "notesVi": "Nội động từ: A correlates with B (A tương quan với B). Có thể dùng ngoại động từ trong thống kê (correlate two variables). Trạng từ: positively/negatively correlated; strongly/closely/weakly correlated. Trong thì bị động dùng be correlated with."
+      },
+      "meaningVi": "Tương quan: hai thứ cùng thay đổi theo một cách nhất định, ví dụ cái này tăng thì cái kia cũng tăng.",
+      "definitionEn": "To be connected so that when one thing changes, the other tends to change in a regular way.",
+      "senseNoteVi": "Nghĩa phổ thông và thống kê. Rất hay đi với with: Memory use correlates with the number of open connections. Nhớ rằng tương quan khác nhân quả: correlation does not imply causation. Dùng thận trọng khi nêu nguyên nhân.",
+      "synonyms": [
+        {
+          "word": "be linked to",
+          "meaningVi": "có liên quan đến",
+          "partOfSpeech": "PHRASE",
+          "note": "Neutral and general. Something linked to another might be related in many ways; correlate points to a measurable pattern.",
+          "example": "Poor sleep is linked to lower exam scores."
+        },
+        {
+          "word": "go hand in hand with",
+          "meaningVi": "đi đôi với",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Idiomatic. Two things appear together naturally, often with an idea of cause or accompaniment.",
+          "example": "Faster growth often goes hand in hand with technical debt."
+        },
+        {
+          "word": "be associated with",
+          "meaningVi": "có liên hệ với",
+          "partOfSpeech": "PHRASE",
+          "note": "More formal and used in research. It is weaker than correlate because it does not suggest a measured pattern.",
+          "example": "Long working hours are associated with higher stress."
+        },
+        {
+          "word": "track",
+          "meaningVi": "đi cùng xu hướng",
+          "partOfSpeech": "VERB",
+          "note": "Informal in data talk: one number tracks another when they rise and fall together.",
+          "example": "Our error count tracks the number of active users closely."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "correlate with",
+          "meaningVi": "tương quan với",
+          "example": "In our data, response time correlates with the size of the request.",
+          "exampleVi": "Trong dữ liệu của chúng tôi, thời gian phản hồi tương quan với kích thước request.",
+          "highlights": [
+            "correlates with the size of the request"
+          ]
+        },
+        {
+          "phrase": "strongly correlated",
+          "meaningVi": "tương quan mạnh",
+          "example": "CPU usage and request count are strongly correlated on this service.",
+          "exampleVi": "Mức dùng CPU và số request tương quan mạnh trên service này.",
+          "highlights": [
+            "strongly correlated"
+          ]
+        },
+        {
+          "phrase": "positively correlated",
+          "meaningVi": "tương quan thuận",
+          "example": "Study time and exam results are positively correlated.",
+          "exampleVi": "Thời gian học và kết quả thi có tương quan thuận.",
+          "highlights": [
+            "positively correlated"
+          ]
+        },
+        {
+          "phrase": "negatively correlate",
+          "meaningVi": "tương quan nghịch",
+          "example": "Sleep and the number of mistakes negatively correlate in most studies.",
+          "exampleVi": "Giấc ngủ và số lỗi sai tương quan nghịch trong hầu hết các nghiên cứu.",
+          "highlights": [
+            "negatively correlate"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review of a service",
+          "en": "Memory usage correlates with the number of open WebSocket connections, so the leak is probably in the connection handler.",
+          "vi": "Mức dùng bộ nhớ tương quan với số kết nối WebSocket đang mở, nên rò rỉ có lẽ nằm ở connection handler.",
+          "highlights": [
+            "correlates"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team meeting",
+          "en": "The slowdowns correlate with our nightly batch job, but let's check before we say that it's the cause.",
+          "vi": "Các lần chậm đi tương quan với batch job hằng đêm, nhưng hãy kiểm tra trước khi kết luận đó là nguyên nhân.",
+          "highlights": [
+            "correlate"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Study habits",
+          "en": "For me, the amount of coffee I drink correlates with how many hours I slept, which is not a healthy pattern.",
+          "vi": "Với tôi, lượng cà phê tôi uống tương quan với số giờ tôi ngủ, đó không phải một thói quen lành mạnh.",
+          "highlights": [
+            "correlates"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – factors in academic success",
+          "en": "Studies show that students' attendance is positively correlated with their final grades, although this does not prove that attendance alone causes success.",
+          "vi": "Các nghiên cứu cho thấy việc đi học đều của học sinh tương quan thuận với điểm cuối kỳ, mặc dù điều này không chứng minh việc đi học một mình tạo nên thành công.",
+          "highlights": [
+            "positively correlated"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Chatting about sports",
+          "en": "In badminton, my results correlate with how much I warm up, so I never skip it any more.",
+          "vi": "Trong cầu lông, kết quả của tôi tương quan với việc tôi khởi động kỹ thế nào, nên giờ tôi không bao giờ bỏ qua nó.",
+          "highlights": [
+            "correlate"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "correlate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tương quan; đối chiếu"
+    },
+    {
+      "word": "correlation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tương quan"
+    },
+    {
+      "word": "correlated",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có tương quan"
+    },
+    {
+      "word": "correlative",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "tương ứng (trang trọng, hiếm)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "correlate + A + with + B",
+      "example": "We correlated the crashes with the new release.",
+      "exampleVi": "Chúng tôi đối chiếu các lần crash với bản phát hành mới."
+    },
+    {
+      "pattern": "A + correlates + with + B",
+      "example": "Latency correlates with payload size.",
+      "exampleVi": "Latency tương quan với kích thước payload."
+    },
+    {
+      "pattern": "be + adverb + correlated + with",
+      "example": "The two metrics are weakly correlated with each other.",
+      "exampleVi": "Hai metric này tương quan yếu với nhau."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Latency correlates to the payload size.",
+      "correct": "Latency correlates with the payload size.",
+      "explanationVi": "Giới từ thường dùng là with (đôi khi to cũng gặp nhưng with là chuẩn)."
+    },
+    {
+      "incorrect": "The deployment correlated the outage, so it is the root cause.",
+      "correct": "The outage correlates with the deployment, but we still need to prove it is the cause.",
+      "explanationVi": "Ở nghĩa tương quan, correlate là nội động từ đi với with, và tương quan không chứng minh nguyên nhân."
+    },
+    {
+      "incorrect": "We need correlation the logs.",
+      "correct": "We need to correlate the logs.",
+      "explanationVi": "Correlation là danh từ; sau need to dùng động từ correlate."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "correlation",
+      "explanationVi": "Correlation là danh từ (mối tương quan, có mục riêng). Correlate là động từ: hành động đối chiếu, hoặc việc hai thứ có tương quan. Dùng we found a correlation hay these two correlate đều được, nhưng không trộn dạng từ.",
+      "example": "We found a correlation, which means the two metrics correlate."
+    },
+    {
+      "word": "cause",
+      "explanationVi": "Cause nghĩa là gây ra, có quan hệ nhân quả. Correlate chỉ nói hai thứ cùng thay đổi, chưa nói cái nào gây ra cái nào.",
+      "example": "Ice cream sales correlate with sunburn, but ice cream does not cause it."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Phổ biến trong kỹ thuật, thống kê và nghiên cứu; cũng dùng được trong họp kỹ thuật. Trong nói chuyện thân mật có thể dùng go together hoặc line up.",
+  "ukUsNote": "Same spelling in British and American English. Pronunciation: UK /ˈkɒr.ə.leɪt/, US /ˈkɔːr.ə.leɪt/ (some US speakers say /ˈkɑːr-/).",
+  "mnemonic": "Co- (cùng) + relate (liên hệ): cùng liên hệ với nhau, đi cùng nhau; nhưng đi cùng chưa chắc là gây ra nhau.",
+  "usageNotes": [
+    "Khi phân tích sự cố, correlate bằng timestamp, trace ID và request ID để nối log của nhiều service.",
+    "Nói an cẩn thận: it correlates with... thay vì it causes... khi chưa có bằng chứng.",
+    "Đồng bộ đồng hồ (NTP) giữa các máy để việc correlate theo thời gian chính xác."
+  ],
+  "relatedWords": [
+    "correlation",
+    "causation",
+    "trace ID",
+    "root cause",
+    "observability"
+  ],
+  "tags": [
+    "debugging",
+    "observability",
+    "statistics",
+    "incident"
+  ]
+}

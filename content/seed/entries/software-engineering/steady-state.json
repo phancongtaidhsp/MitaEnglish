@@ -1,0 +1,250 @@
+{
+  "headword": "steady state",
+  "lemma": "steady state",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Monitoring",
+  "subtopic": "Normal behaviour of a running system",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌsted.i ˈsteɪt/",
+    "us": "/ˌsted.i ˈsteɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "BOTH",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in",
+          "at"
+        ],
+        "notesVi": "Danh từ ghép; hay đi với in (in a steady state, in steady state) và là tính từ ghép khi đứng trước danh từ: steady-state traffic, steady-state load. Dạng không gạch nối \"steady state\" ở vị trí danh từ, có gạch nối khi làm tính từ."
+      },
+      "meaningVi": "Trạng thái ổn định (hoạt động bình thường): lúc hệ thống đã chạy đều, các chỉ số như tải, độ trễ, bộ nhớ ít thay đổi theo thời gian.",
+      "definitionEn": "The normal condition in which a system has finished starting or changing and its measurements stay about the same over time.",
+      "senseNoteVi": "Trong vận hành, steady state là mức cơ sở để so sánh khi dựng cảnh báo hoặc kiểm thử chaos (\"define the steady state, then break something\"). Trước steady state thường là giai đoạn khởi động (ramp-up, warm-up); sau đó có thể là spike hay sự cố. Nghĩa vật lý/khoa học tương tự: hệ thống không đổi theo thời gian.",
+      "synonyms": [
+        {
+          "word": "baseline",
+          "meaningVi": "mức cơ sở",
+          "partOfSpeech": "NOUN",
+          "note": "The reference level you compare against; it is a number or range, while steady state is a condition of the system.",
+          "example": "CPU usage is well above the baseline we measured last week."
+        },
+        {
+          "word": "normal operation",
+          "meaningVi": "vận hành bình thường",
+          "partOfSpeech": "NOUN",
+          "note": "Plain-English version; it does not suggest that metrics have stabilised after a start-up period.",
+          "example": "Everything returned to normal operation after the failover."
+        },
+        {
+          "word": "equilibrium",
+          "meaningVi": "trạng thái cân bằng",
+          "partOfSpeech": "NOUN",
+          "note": "A science word for balance between opposing forces; steady state does not need two forces.",
+          "example": "The population reached an equilibrium after several years."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "reach a steady state",
+          "meaningVi": "đạt tới trạng thái ổn định",
+          "example": "The cache hit rate reaches a steady state about ten minutes after deployment.",
+          "exampleVi": "Tỷ lệ cache hit đạt tới trạng thái ổn định khoảng mười phút sau khi triển khai.",
+          "highlights": [
+            "reaches a steady state"
+          ]
+        },
+        {
+          "phrase": "in steady state",
+          "meaningVi": "ở trạng thái ổn định",
+          "example": "In steady state, the service handles about 800 requests per second.",
+          "exampleVi": "Ở trạng thái ổn định, dịch vụ xử lý khoảng 800 request mỗi giây.",
+          "highlights": [
+            "In steady state"
+          ]
+        },
+        {
+          "phrase": "steady-state traffic",
+          "meaningVi": "lưu lượng ở trạng thái ổn định",
+          "example": "Autoscaling should be sized for steady-state traffic plus a safety margin.",
+          "exampleVi": "Autoscaling nên được cấu hình theo lưu lượng ổn định cộng một biên an toàn.",
+          "highlights": [
+            "steady-state traffic"
+          ]
+        },
+        {
+          "phrase": "return to a steady state",
+          "meaningVi": "trở lại trạng thái ổn định",
+          "example": "The queue returned to a steady state once the backlog was cleared.",
+          "exampleVi": "Hàng đợi trở lại trạng thái ổn định sau khi xử lý xong lượng tồn đọng.",
+          "highlights": [
+            "returned to a steady state"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Load-test review",
+          "en": "During the first minutes the database is busy warming up, so measure latency only once the system is in steady state.",
+          "vi": "Trong vài phút đầu cơ sở dữ liệu còn bận khởi động, nên chỉ đo độ trễ khi hệ thống đã ở trạng thái ổn định.",
+          "highlights": [
+            "steady state"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Chaos engineering planning",
+          "en": "Before we kill any pods, let's write down what the steady state looks like in terms of error rate and p99 latency.",
+          "vi": "Trước khi tắt pod nào, hãy ghi lại trạng thái ổn định trông như thế nào về tỷ lệ lỗi và độ trễ p99.",
+          "highlights": [
+            "steady state"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Capacity discussion",
+          "en": "Our steady-state memory use is only 40 percent, but the nightly import pushes it past 90.",
+          "vi": "Mức dùng bộ nhớ ở trạng thái ổn định chỉ 40 phần trăm, nhưng job nhập dữ liệu ban đêm đẩy nó vượt 90.",
+          "highlights": [
+            "steady-state"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Routines",
+          "en": "After a few weeks in a new job things settle into a steady state, and that's when I feel really comfortable.",
+          "vi": "Sau vài tuần ở công việc mới mọi thứ đi vào ổn định, và đó là lúc tôi thực sự thấy thoải mái.",
+          "highlights": [
+            "steady state"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Economics – sustainable growth",
+          "en": "Economists often assume that a mature economy approaches a steady state in which output grows only slowly.",
+          "vi": "Các nhà kinh tế thường cho rằng một nền kinh tế trưởng thành tiến tới trạng thái ổn định, trong đó sản lượng chỉ tăng chậm.",
+          "highlights": [
+            "steady state"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Kitchen",
+          "en": "My kitchen scale takes a few seconds to reach a steady state, so I wait before reading the weight.",
+          "vi": "Cân nhà bếp của tôi mất vài giây mới ổn định, nên tôi chờ rồi mới đọc cân nặng.",
+          "highlights": [
+            "steady state"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "transient state",
+          "meaningVi": "trạng thái tạm thời, chuyển tiếp",
+          "note": "The period of change before or after the system settles, for example a start-up or a spike."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "steady",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đều đặn, ổn định"
+    },
+    {
+      "word": "steadily",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách đều đặn"
+    },
+    {
+      "word": "steady state",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "trạng thái ổn định"
+    },
+    {
+      "word": "steady-state",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "ở trạng thái ổn định (đứng trước danh từ)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "reach / settle into + a steady state",
+      "example": "Latency settles into a steady state after the JIT warms up.",
+      "exampleVi": "Độ trễ đi vào trạng thái ổn định sau khi JIT được làm nóng."
+    },
+    {
+      "pattern": "in steady state, + clause",
+      "example": "In steady state, the job processes one batch per minute.",
+      "exampleVi": "Ở trạng thái ổn định, job xử lý một lô mỗi phút."
+    },
+    {
+      "pattern": "steady-state + noun",
+      "example": "Steady-state CPU is low, which leaves room for peaks.",
+      "exampleVi": "CPU ở trạng thái ổn định thấp, nên còn chỗ cho các đỉnh tải."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The system is steady stated now.",
+      "correct": "The system is in a steady state now.",
+      "explanationVi": "Steady state là danh từ, không phải động từ; dùng in a steady state."
+    },
+    {
+      "incorrect": "We measured the steady-state of load.",
+      "correct": "We measured the steady-state load. / We measured load in steady state.",
+      "explanationVi": "Có gạch nối khi làm tính từ trước danh từ (steady-state load); khi là danh từ thì viết rời (steady state)."
+    },
+    {
+      "incorrect": "Steady state means no traffic.",
+      "correct": "Steady state means traffic and metrics stay roughly constant.",
+      "explanationVi": "Steady state không phải là không có tải; là tải và chỉ số ổn định theo thời gian."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "baseline",
+      "explanationVi": "Baseline là con số/khoảng giá trị tham chiếu để so sánh. Steady state là trạng thái của hệ thống khi các chỉ số ổn định; ta đo baseline khi hệ thống ở steady state.",
+      "example": "We record the baseline once the system reaches steady state."
+    },
+    {
+      "word": "stable",
+      "explanationVi": "Stable (ổn định) nói chung về độ tin cậy, không hay sập. Steady state nói về giai đoạn các chỉ số không đổi sau khi khởi động hoặc thay đổi; hệ thống stable vẫn có thể chưa ở steady state.",
+      "example": "The service is stable, but it takes five minutes to reach steady state."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ trong kỹ thuật, SRE, vật lý và kinh tế. Thân mật hơn có thể nói \"normal\" hoặc \"business as usual\".",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Steady = vững, đều; state = trạng thái: trạng thái \"đều đều\" khi mọi thứ ngừng dao động như mặt hồ yên.",
+  "usageNotes": [
+    "Trong chaos engineering, bước đầu tiên thường là \"define the steady state\".",
+    "Khi load test, bỏ qua giai đoạn warm-up và chỉ phân tích dữ liệu ở steady state.",
+    "Alert tốt thường dựa trên độ lệch so với steady state, không phải con số tuyệt đối."
+  ],
+  "relatedWords": [
+    "baseline",
+    "warm-up",
+    "ramp-up",
+    "transient",
+    "chaos engineering"
+  ],
+  "tags": [
+    "monitoring",
+    "performance",
+    "sre"
+  ]
+}

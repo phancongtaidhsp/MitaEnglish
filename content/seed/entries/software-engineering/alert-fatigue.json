@@ -1,0 +1,252 @@
+{
+  "headword": "alert fatigue",
+  "lemma": "alert fatigue",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Monitoring",
+  "subtopic": "Too many notifications for engineers",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/əˈlɜːt fəˌtiːɡ/",
+    "us": "/əˈlɝːt fəˌtiːɡ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "from",
+          "of",
+          "among"
+        ],
+        "notesVi": "Danh từ ghép không đếm được: suffer from alert fatigue, reduce alert fatigue. Khi cần nói về nguyên nhân dùng due to/caused by: alert fatigue caused by noisy rules. Nói về nhóm: alert fatigue among engineers. Không dùng với s hoặc a. Dạng thân mật: be fatigued by alerts."
+      },
+      "meaningVi": "Mệt mỏi vì cảnh báo (alert fatigue): tình trạng người trực nhận quá nhiều cảnh báo, nhiều cảnh báo vô ích, nên dần phớt lờ hoặc phản ứng chậm với cả cảnh báo quan trọng.",
+      "definitionEn": "A state in which people receive so many notifications about problems, many of them unimportant, that they stop paying proper attention to them.",
+      "senseNoteVi": "Alert fatigue là vấn đề thật của các đội on-call: pager kêu liên tục vì ngưỡng quá nhạy hoặc cảnh báo trùng lặp, nên kỹ sư tắt tiếng, bỏ qua, và cuối cùng bỏ lỡ sự cố thật. Cách giảm: chỉ gửi cảnh báo cần hành động ngay (actionable), gộp trùng lặp, đặt ngưỡng hợp lý, xem lại định kỳ. Thuật ngữ cũng dùng trong y tế (bác sĩ phớt lờ cảnh báo thuốc) và an ninh mạng. Khác với alerting: alerting là hệ thống gửi cảnh báo; alert fatigue là hậu quả khi hệ thống đó gửi quá nhiều.",
+      "synonyms": [
+        {
+          "word": "alarm fatigue",
+          "meaningVi": "mệt mỏi vì chuông báo",
+          "partOfSpeech": "NOUN",
+          "note": "Common in healthcare, where staff ignore beeping machines. In tech it means the same and is used by some teams.",
+          "example": "Alarm fatigue is a known danger in intensive care units."
+        },
+        {
+          "word": "notification fatigue",
+          "meaningVi": "mệt mỏi vì thông báo",
+          "partOfSpeech": "NOUN",
+          "note": "Broader: it also covers chat apps and email, not only systems warnings.",
+          "example": "Notification fatigue made me mute every Slack channel."
+        },
+        {
+          "word": "alert overload",
+          "meaningVi": "quá tải cảnh báo",
+          "partOfSpeech": "NOUN",
+          "note": "Stresses the amount of alerts rather than the tiredness of the people. Used more in reports than in conversation.",
+          "example": "The report blamed alert overload for the missed outage."
+        },
+        {
+          "word": "desensitisation",
+          "meaningVi": "sự chai lì (trước tín hiệu)",
+          "partOfSpeech": "NOUN",
+          "note": "A more academic word for getting used to a signal until you stop reacting. It is the result, not the usual term in engineering teams.",
+          "example": "Constant false alarms lead to desensitisation among staff."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "suffer from alert fatigue",
+          "meaningVi": "bị mệt mỏi vì cảnh báo",
+          "example": "Our on-call engineers suffer from alert fatigue after getting forty pages a night.",
+          "exampleVi": "Các kỹ sư trực của chúng tôi bị mệt mỏi vì cảnh báo sau khi nhận bốn mươi cuộc gọi mỗi đêm.",
+          "highlights": [
+            "suffer from alert fatigue"
+          ]
+        },
+        {
+          "phrase": "reduce alert fatigue",
+          "meaningVi": "giảm mệt mỏi vì cảnh báo",
+          "example": "Removing duplicate rules helped reduce alert fatigue across the team.",
+          "exampleVi": "Việc loại bỏ các quy tắc trùng lặp đã giúp giảm mệt mỏi vì cảnh báo trong cả nhóm.",
+          "highlights": [
+            "reduce alert fatigue"
+          ]
+        },
+        {
+          "phrase": "cause alert fatigue",
+          "meaningVi": "gây ra mệt mỏi vì cảnh báo",
+          "example": "Noisy CPU alerts that never need action cause alert fatigue.",
+          "exampleVi": "Những cảnh báo CPU ồn ào không bao giờ cần xử lý sẽ gây ra mệt mỏi vì cảnh báo.",
+          "highlights": [
+            "cause alert fatigue"
+          ]
+        },
+        {
+          "phrase": "combat alert fatigue",
+          "meaningVi": "chống lại mệt mỏi vì cảnh báo",
+          "example": "To combat alert fatigue, we only page people for problems customers can feel.",
+          "exampleVi": "Để chống mệt mỏi vì cảnh báo, chúng tôi chỉ gọi người trực khi có vấn đề khách hàng cảm nhận được.",
+          "highlights": [
+            "combat alert fatigue"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "On-call review",
+          "en": "Half of last week's pages were false positives, and that kind of noise leads straight to alert fatigue.",
+          "vi": "Một nửa số cuộc gọi tuần trước là cảnh báo sai, và kiểu nhiễu này dẫn thẳng đến mệt mỏi vì cảnh báo.",
+          "highlights": [
+            "alert fatigue"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team retrospective",
+          "en": "We're getting alert fatigue; I'd like us to delete every alert that nobody acted on in the past month.",
+          "vi": "Chúng ta đang bị mệt mỏi vì cảnh báo; tôi muốn xóa mọi cảnh báo mà không ai xử lý trong tháng qua.",
+          "highlights": [
+            "alert fatigue"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Monitoring design",
+          "en": "Before adding another alert, ask yourself whether it will help or just add to alert fatigue.",
+          "vi": "Trước khi thêm một cảnh báo nữa, hãy tự hỏi nó sẽ giúp ích hay chỉ làm tăng mệt mỏi vì cảnh báo.",
+          "highlights": [
+            "alert fatigue"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you ignored something important",
+          "en": "Because my phone buzzed all day, I had a kind of alert fatigue and I missed an important message from my landlord.",
+          "vi": "Vì điện thoại rung cả ngày, tôi bị một kiểu mệt mỏi vì thông báo và đã bỏ lỡ một tin nhắn quan trọng từ chủ nhà.",
+          "highlights": [
+            "alert fatigue"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and healthcare",
+          "en": "Frequent false alarms can cause alert fatigue among nurses, and this may delay their response to genuine emergencies.",
+          "vi": "Những báo động sai thường xuyên có thể gây mệt mỏi vì cảnh báo ở các y tá, và điều này có thể làm chậm phản ứng của họ với các trường hợp khẩn cấp thật sự.",
+          "highlights": [
+            "alert fatigue"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Smartphone habits",
+          "en": "I turned off most app notifications because the constant pings gave me alert fatigue.",
+          "vi": "Tôi đã tắt hầu hết thông báo ứng dụng vì những tiếng báo liên tục khiến tôi mệt mỏi vì cảnh báo.",
+          "highlights": [
+            "alert fatigue"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "vigilance",
+          "meaningVi": "sự cảnh giác",
+          "note": "Staying alert and ready to react, the opposite effect to alert fatigue."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "alert",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cảnh báo"
+    },
+    {
+      "word": "alert fatigue",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mệt mỏi vì cảnh báo"
+    },
+    {
+      "word": "fatigue",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự mệt mỏi"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "suffer from + alert fatigue",
+      "example": "Teams suffer from alert fatigue.",
+      "exampleVi": "Các nhóm bị mệt mỏi vì cảnh báo."
+    },
+    {
+      "pattern": "alert fatigue + among + people",
+      "example": "alert fatigue among engineers",
+      "exampleVi": "mệt mỏi vì cảnh báo ở các kỹ sư"
+    },
+    {
+      "pattern": "to reduce alert fatigue, + clause",
+      "example": "To reduce alert fatigue, we merged the alerts.",
+      "exampleVi": "Để giảm mệt mỏi vì cảnh báo, chúng tôi đã gộp các cảnh báo."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have many alert fatigues.",
+      "correct": "We have a lot of alert fatigue.",
+      "explanationVi": "Alert fatigue là danh từ không đếm được."
+    },
+    {
+      "incorrect": "I am alert fatigue.",
+      "correct": "I have alert fatigue. / I am suffering from alert fatigue.",
+      "explanationVi": "Đây là danh từ chỉ tình trạng, không dùng sau am như tính từ."
+    },
+    {
+      "incorrect": "Alert fatigue means the alerts are tired.",
+      "correct": "Alert fatigue means the people are tired of alerts.",
+      "explanationVi": "Người mệt mỏi chứ không phải cảnh báo."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "alerting",
+      "explanationVi": "Alerting là hệ thống hoặc quy trình gửi cảnh báo. Alert fatigue là hậu quả tiêu cực khi hệ thống đó gửi quá nhiều hoặc không hữu ích.",
+      "example": "Better alerting rules reduce alert fatigue."
+    },
+    {
+      "word": "burnout",
+      "explanationVi": "Burnout là kiệt sức do căng thẳng kéo dài ở mức tổng thể; alert fatigue là sự chai lì trước một loại tín hiệu cụ thể, dù có thể góp phần gây burnout.",
+      "example": "Constant pages can cause alert fatigue and, eventually, burnout."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ phổ biến trong SRE, DevOps và y tế. Dùng được trong họp kỹ thuật, bài viết về on-call và văn phong học thuật vừa phải.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. Phát âm fatigue: /fəˈtiːɡ/ ở cả hai.",
+  "mnemonic": "Alert = cảnh báo, fatigue = mệt mỏi: nghe chuông báo cháy giả mãi thì đến lúc cháy thật cũng chẳng ai chạy, giống truyện cậu bé chăn cừu kêu sói.",
+  "usageNotes": [
+    "Khi đề xuất dọn cảnh báo: Let's cut the noisy alerts to fight alert fatigue.",
+    "Mỗi cảnh báo nên actionable: ai làm gì ngay bây giờ?",
+    "Dùng thêm từ noisy alerts, false positives, paging."
+  ],
+  "relatedWords": [
+    "alerting",
+    "on-call",
+    "paging",
+    "false positive",
+    "runbook",
+    "burn out"
+  ],
+  "tags": [
+    "monitoring",
+    "on-call",
+    "reliability"
+  ]
+}

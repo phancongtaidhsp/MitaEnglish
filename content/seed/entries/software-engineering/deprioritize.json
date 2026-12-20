@@ -1,0 +1,255 @@
+{
+  "headword": "deprioritize",
+  "lemma": "deprioritize",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Planning",
+  "subtopic": "Deciding what not to do now",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌdiːpraɪˈɒr.ɪ.taɪz/",
+    "us": "/ˌdiːpraɪˈɔːr.ə.taɪz/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "deprioritizes",
+          "pastSimple": "deprioritized",
+          "pastParticiple": "deprioritized",
+          "presentParticiple": "deprioritizing",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in favour of"
+        ],
+        "notesVi": "Ngoại động từ: deprioritize + task/feature/ticket. Bị động hay dùng: The ticket was deprioritized. Chính tả Anh: deprioritise. Danh từ: deprioritization (ít dùng). Thường kèm lý do hoặc việc được ưu tiên hơn: deprioritize X in favour of Y."
+      },
+      "meaningVi": "Hạ mức ưu tiên, đẩy xuống thứ tự sau (deprioritize): quyết định việc gì đó ít quan trọng hơn, sẽ làm sau hoặc chưa làm bây giờ.",
+      "definitionEn": "To decide that a task or goal is less important than before and will be done later, or not at all for now.",
+      "senseNoteVi": "Dùng nhiều trong họp sprint planning, grooming và roadmap. Sắc thái: lịch sự, trung tính, nhấn mạnh đây là quyết định có chủ ý về thứ tự việc, không phải lãng quên. Thường kèm lý do hoặc tên việc được ưu tiên hơn: We deprioritized X in favour of Y.",
+      "synonyms": [
+        {
+          "word": "put on the back burner",
+          "meaningVi": "gác lại, để sau",
+          "partOfSpeech": "IDIOM",
+          "note": "Informal idiom: you are not dropping the task but putting it aside. Deprioritize sounds more formal and professional.",
+          "example": "We put the redesign on the back burner while we fix the payment bugs."
+        },
+        {
+          "word": "downgrade",
+          "meaningVi": "hạ mức, hạ bậc",
+          "partOfSpeech": "VERB",
+          "note": "Downgrade lowers the importance or level of a ticket, a bug or a priority label. It is more about the label than about the planning decision.",
+          "example": "I downgraded the bug from critical to minor after we found a workaround."
+        },
+        {
+          "word": "postpone",
+          "meaningVi": "hoãn lại",
+          "partOfSpeech": "VERB",
+          "note": "Postpone moves something to a later date. Deprioritize says it matters less and may never be done, with no promise of a date.",
+          "example": "We postponed the migration until January."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "deprioritize a ticket",
+          "meaningVi": "hạ ưu tiên một ticket",
+          "example": "We had to deprioritize that ticket because the audit deadline came first.",
+          "exampleVi": "Chúng tôi phải hạ ưu tiên ticket đó vì hạn kiểm toán đến trước.",
+          "highlights": [
+            "deprioritize that ticket"
+          ]
+        },
+        {
+          "phrase": "deprioritize in favour of",
+          "meaningVi": "hạ ưu tiên để nhường cho",
+          "example": "The dark mode work was deprioritized in favour of login reliability.",
+          "exampleVi": "Việc làm dark mode bị hạ ưu tiên để nhường chỗ cho độ ổn định của đăng nhập.",
+          "highlights": [
+            "deprioritized in favour of"
+          ]
+        },
+        {
+          "phrase": "deprioritize for now",
+          "meaningVi": "tạm hạ ưu tiên",
+          "example": "I suggest we deprioritize the nice-to-have features for now.",
+          "exampleVi": "Tôi đề xuất tạm hạ ưu tiên các tính năng nice-to-have.",
+          "highlights": [
+            "deprioritize the nice-to-have features for now"
+          ]
+        },
+        {
+          "phrase": "get deprioritized",
+          "meaningVi": "bị hạ ưu tiên",
+          "example": "Technical debt always gets deprioritized when a launch is near.",
+          "exampleVi": "Nợ kỹ thuật luôn bị hạ ưu tiên khi sắp ra mắt.",
+          "highlights": [
+            "gets deprioritized"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Given that the partner API changes next month, I'd like to deprioritize the old integration fixes and focus on the new one.",
+          "vi": "Vì API của đối tác thay đổi vào tháng tới, tôi muốn hạ ưu tiên các bản sửa tích hợp cũ và tập trung vào bản mới.",
+          "highlights": [
+            "deprioritize"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Message to a stakeholder",
+          "en": "We've deprioritized the export feature this quarter, but it's still on the roadmap for early next year.",
+          "vi": "Chúng tôi đã hạ ưu tiên tính năng xuất dữ liệu trong quý này, nhưng nó vẫn nằm trong roadmap vào đầu năm sau.",
+          "highlights": [
+            "deprioritized"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Backlog grooming",
+          "en": "If everything is urgent, nothing is; we need to deprioritize at least half of these tickets before we commit to the sprint.",
+          "vi": "Nếu cái gì cũng khẩn cấp thì chẳng có gì khẩn cấp; chúng ta cần hạ ưu tiên ít nhất một nửa số ticket này trước khi cam kết cho sprint.",
+          "highlights": [
+            "deprioritize"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Time management",
+          "en": "When I'm very busy, I deprioritize things that nobody will notice, like reorganising my desktop, and focus on what really matters for the deadline.",
+          "vi": "Khi tôi rất bận, tôi hạ ưu tiên những việc không ai để ý, như sắp xếp lại màn hình desktop, và tập trung vào điều thực sự quan trọng cho hạn chót.",
+          "highlights": [
+            "deprioritize"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – balancing priorities",
+          "en": "Employees who learn to deprioritize low-value tasks usually achieve more in a shorter period, which benefits both individuals and employers.",
+          "vi": "Những nhân viên học cách hạ ưu tiên các công việc giá trị thấp thường đạt được nhiều hơn trong thời gian ngắn hơn, điều này có lợi cho cả cá nhân và nhà tuyển dụng.",
+          "highlights": [
+            "deprioritize"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Exam period",
+          "en": "During exam week I deprioritized football and social events so I could revise every evening.",
+          "vi": "Trong tuần thi tôi hạ ưu tiên bóng đá và các buổi gặp gỡ để có thể ôn bài mỗi tối.",
+          "highlights": [
+            "deprioritized"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "prioritize",
+          "meaningVi": "ưu tiên",
+          "note": "To decide something is the most important and do it first."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "deprioritize",
+      "partOfSpeech": "VERB",
+      "meaningVi": "hạ ưu tiên"
+    },
+    {
+      "word": "prioritize",
+      "partOfSpeech": "VERB",
+      "meaningVi": "ưu tiên"
+    },
+    {
+      "word": "priority",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự ưu tiên"
+    },
+    {
+      "word": "deprioritization",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc hạ ưu tiên"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "deprioritize + task + in favour of + task",
+      "example": "We deprioritized refactoring in favour of the release.",
+      "exampleVi": "Chúng tôi hạ ưu tiên việc refactor để nhường chỗ cho bản phát hành."
+    },
+    {
+      "pattern": "be deprioritized",
+      "example": "The report was deprioritized after the incident.",
+      "exampleVi": "Báo cáo bị hạ ưu tiên sau sự cố."
+    },
+    {
+      "pattern": "deprioritize + for now / this quarter",
+      "example": "Let's deprioritize the redesign this quarter.",
+      "exampleVi": "Hãy hạ ưu tiên việc thiết kế lại trong quý này."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have deprioritize the bug.",
+      "correct": "We have deprioritized the bug.",
+      "explanationVi": "Sau have cần phân từ hai: deprioritized."
+    },
+    {
+      "incorrect": "We deprioritized the task for tomorrow.",
+      "correct": "We postponed the task until tomorrow.",
+      "explanationVi": "Deprioritize không nói về mốc thời gian cụ thể; muốn hẹn ngày thì dùng postpone hoặc reschedule."
+    },
+    {
+      "incorrect": "I deprioritize to fix the bug.",
+      "correct": "I deprioritized fixing the bug.",
+      "explanationVi": "Sau deprioritize là danh từ hoặc V-ing, không dùng to + V."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "postpone",
+      "explanationVi": "Postpone: dời sang thời điểm sau có hứa hẹn. Deprioritize: giảm mức quan trọng, có thể không bao giờ làm. Cùng kết quả ngắn hạn nhưng cam kết khác nhau.",
+      "example": "We postponed the audit to May, but we deprioritized the logo update indefinitely."
+    },
+    {
+      "word": "cancel",
+      "explanationVi": "Cancel: dừng hẳn. Deprioritize: vẫn nằm trong backlog nhưng xuống cuối danh sách.",
+      "example": "We didn't cancel the feature; we deprioritized it."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Tiếng Anh công sở hiện đại, rất phổ biến trong công ty công nghệ và quản lý sản phẩm; hơi mang tính biệt ngữ nên ít xuất hiện trong văn trang trọng.",
+  "ukUsNote": "Anh: deprioritise (-ise); Mỹ: deprioritize (-ize). Phát âm UK /ˌdiːpraɪˈɒr.ɪ.taɪz/, US /ˌdiːpraɪˈɔːr.ə.taɪz/.",
+  "mnemonic": "De- (đi xuống, bỏ) + prioritize (ưu tiên) = kéo việc xuống thấp trong danh sách, như 'xuống hạng' trong bảng xếp hạng.",
+  "usageNotes": [
+    "Nên giải thích lý do để không gây hiểu lầm: 'We deprioritized it because...'",
+    "Cách nói lịch sự khi từ chối: 'We'll have to deprioritize that for now.'",
+    "Đối lập tự nhiên với prioritize; đừng nhầm với drop hay cancel."
+  ],
+  "relatedWords": [
+    "prioritize",
+    "backlog",
+    "roadmap",
+    "trade-off",
+    "back burner"
+  ],
+  "tags": [
+    "planning",
+    "agile",
+    "product"
+  ]
+}

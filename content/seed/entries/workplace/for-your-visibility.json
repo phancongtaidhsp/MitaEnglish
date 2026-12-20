@@ -1,0 +1,243 @@
+{
+  "headword": "for your visibility",
+  "lemma": "for your visibility",
+  "type": "EXPRESSION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Email and Slack",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/fə jɔː ˌvɪzɪˈbɪləti/",
+    "us": "/fɚ jʊr ˌvɪzəˈbɪləṭi/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Cụm cố định, thường đứng đầu câu hoặc là dòng chú thích trong email/Slack: 'For your visibility, …' hoặc 'Forwarding this for your visibility.' Không chia, không có động từ chính."
+      },
+      "meaningVi": "Để anh/chị nắm thông tin (không cần hành động gì): lời ghi chú khi chuyển tiếp hoặc chia sẻ thông tin trong email và tin nhắn công việc, gần như 'FYI'.",
+      "definitionEn": "Said when you send information to someone so that they know about it, even though they do not need to answer or do anything.",
+      "senseNoteVi": "Ngôn ngữ công sở, nghe hơi 'corporate'. Dùng khi cc hoặc forward cho người liên quan (sếp, đối tác) để họ biết tình hình. Người nhận thường không phải làm gì. Nhiều người thấy nó hơi sáo rỗng, thay bằng 'just so you know'.",
+      "synonyms": [
+        {
+          "word": "FYI",
+          "meaningVi": "để bạn biết",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Shorter and more casual; FYI is used in all kinds of messages, while for your visibility sounds more formal and managerial.",
+          "example": "FYI, the server maintenance moved to Sunday."
+        },
+        {
+          "word": "for your information",
+          "meaningVi": "để bạn biết",
+          "partOfSpeech": "PHRASE",
+          "note": "Spoken in full it can sound sharp or defensive; in an email it is neutral but plainer than for your visibility.",
+          "example": "For your information, the report is attached below."
+        },
+        {
+          "word": "just so you know",
+          "meaningVi": "để bạn biết thôi",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Friendly and spoken; better in chat with teammates than in an email to senior managers.",
+          "example": "Just so you know, the client has already approved the design."
+        },
+        {
+          "word": "for awareness",
+          "meaningVi": "để nắm thông tin",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Almost the same and common in big companies; slightly flatter in tone.",
+          "example": "Sharing the incident summary for awareness."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "sharing this for your visibility",
+          "meaningVi": "chia sẻ cái này để anh/chị nắm",
+          "example": "Sharing this for your visibility: the vendor will update the API next month.",
+          "exampleVi": "Chia sẻ để anh/chị nắm thông tin: nhà cung cấp sẽ cập nhật API vào tháng sau.",
+          "highlights": [
+            "for your visibility"
+          ]
+        },
+        {
+          "phrase": "adding you for your visibility",
+          "meaningVi": "thêm anh/chị vào để nắm thông tin",
+          "example": "Adding you to this thread for your visibility; no action needed.",
+          "exampleVi": "Thêm anh/chị vào luồng này để nắm thông tin; không cần làm gì cả.",
+          "highlights": [
+            "for your visibility"
+          ]
+        },
+        {
+          "phrase": "forwarding for your visibility",
+          "meaningVi": "chuyển tiếp để nắm thông tin",
+          "example": "Forwarding the customer complaint for your visibility.",
+          "exampleVi": "Chuyển tiếp khiếu nại của khách hàng để anh/chị nắm thông tin.",
+          "highlights": [
+            "for your visibility"
+          ]
+        },
+        {
+          "phrase": "for your visibility only",
+          "meaningVi": "chỉ để biết (không cần xử lý)",
+          "example": "This is for your visibility only, so please do not reply to the client.",
+          "exampleVi": "Chuyện này chỉ để anh/chị biết thôi, vì vậy xin đừng trả lời khách hàng.",
+          "highlights": [
+            "for your visibility only"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a manager",
+          "en": "Hi Linh, forwarding the postmortem draft for your visibility. No action needed on your side yet.",
+          "vi": "Chào Linh, mình chuyển tiếp bản nháp postmortem để bạn nắm thông tin. Hiện bạn chưa cần làm gì.",
+          "highlights": [
+            "for your visibility"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message",
+          "en": "For your visibility, the staging database will be offline between 6 and 7 p.m. today.",
+          "vi": "Để mọi người nắm thông tin, cơ sở dữ liệu staging sẽ ngừng hoạt động từ 6 đến 7 giờ tối hôm nay.",
+          "highlights": [
+            "For your visibility"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer escalation",
+          "en": "Copying the account team for your visibility, since the client mentioned a possible contract change.",
+          "vi": "Mình cc nhóm quản lý tài khoản để họ nắm thông tin, vì khách hàng có nhắc đến khả năng thay đổi hợp đồng.",
+          "highlights": [
+            "for your visibility"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "In my company, people write for your visibility at the top of an email when they only want you to read it and not reply.",
+          "vi": "Ở công ty mình, người ta viết 'for your visibility' ở đầu email khi họ chỉ muốn bạn đọc chứ không cần trả lời.",
+          "highlights": [
+            "for your visibility"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Workplace communication",
+          "en": "Phrases such as for your visibility can reduce unnecessary replies, yet they may also hide the fact that the reader is expected to act.",
+          "vi": "Những cụm như 'for your visibility' có thể giảm bớt những phản hồi không cần thiết, nhưng cũng có thể che giấu việc người đọc thật ra được kỳ vọng phải hành động.",
+          "highlights": [
+            "for your visibility"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Message to a friend",
+          "en": "Sending you the new gym schedule for your visibility, in case you want to join the evening class.",
+          "vi": "Gửi bạn lịch phòng gym mới để bạn biết, phòng khi bạn muốn tham gia lớp buổi tối.",
+          "highlights": [
+            "for your visibility"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "action required",
+          "meaningVi": "cần xử lý",
+          "note": "A label used when the reader must do something."
+        },
+        {
+          "word": "for your approval",
+          "meaningVi": "để anh/chị phê duyệt",
+          "note": "Used when you need a decision from the reader."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "visibility",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khả năng nhìn thấy; mức độ được biết đến"
+    },
+    {
+      "word": "visible",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nhìn thấy được, rõ ràng"
+    },
+    {
+      "word": "visibly",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách rõ rệt"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "[Verb-ing] + something + for your visibility",
+      "example": "Attaching the roadmap for your visibility.",
+      "exampleVi": "Đính kèm lộ trình để anh/chị nắm thông tin."
+    },
+    {
+      "pattern": "For your visibility, + clause",
+      "example": "For your visibility, the release has been postponed.",
+      "exampleVi": "Để anh/chị nắm thông tin, bản phát hành đã bị hoãn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "For your visibility me, the report is attached.",
+      "correct": "For your visibility, the report is attached.",
+      "explanationVi": "Cụm này là câu giới thiệu cố định, không thêm đại từ như me; sau dấu phẩy là mệnh đề đầy đủ."
+    },
+    {
+      "incorrect": "Please see for your visibility and approve.",
+      "correct": "Please see below for your approval.",
+      "explanationVi": "For your visibility nghĩa là không cần hành động; nếu cần phê duyệt thì phải nói rõ 'for your approval'."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "visibility (khả năng quan sát hệ thống)",
+      "explanationVi": "Trong kỹ thuật, 'visibility' là danh từ: mức độ ta thấy được hệ thống đang làm gì (visibility into the system). Còn 'for your visibility' là cụm cố định trong email, ≈ FYI.",
+      "example": "We lack visibility into the queue."
+    },
+    {
+      "word": "for your reference",
+      "explanationVi": "For your reference = để bạn tra cứu sau này (tài liệu, link); for your visibility = để bạn nắm tình hình hiện tại.",
+      "example": "For your reference, the style guide is in the wiki."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Văn phong công sở/corporate, nhất là ở công ty lớn, email gửi quản lý hoặc nhóm khác. Không dùng trong văn nói và hiếm khi ngoài môi trường công việc; với đồng đội thân thiết người ta nói 'FYI' hoặc 'just so you know'.",
+  "ukUsNote": "Cách dùng này phổ biến ở Mỹ trong môi trường công ty; ở Anh người ta hay dùng 'for information' hoặc 'for awareness'.",
+  "mnemonic": "Visibility là 'tầm nhìn': bạn đưa thông tin vào tầm nhìn của người nhận để họ thấy, không đòi họ phải làm gì.",
+  "usageNotes": [
+    "Thường đặt ở đầu câu hoặc đầu email; theo sau là thông tin cần chia sẻ.",
+    "Nếu cần người nhận hành động, hãy nói rõ 'Please review' hoặc 'for your approval' thay vì chỉ ghi for your visibility."
+  ],
+  "relatedWords": [
+    "FYI",
+    "for your reference",
+    "for awareness",
+    "cc",
+    "loop someone in"
+  ],
+  "tags": [
+    "email",
+    "slack",
+    "corporate"
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "headword": "authorization",
+  "lemma": "authorization",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Deciding what someone may do",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌɔː.θə.raɪˈzeɪ.ʃən/",
+    "us": "/ˌɑː.θɚ.əˈzeɪ.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "to"
+        ],
+        "notesVi": "Thường không đếm được: user authorization, without authorization. Có thể đếm được khi nói về một giấy phép cụ thể (an authorization for the payment). Động từ: authorize; tính từ: authorized/unauthorized. Chính tả Anh: authorisation."
+      },
+      "meaningVi": "Phân quyền / sự cho phép truy cập: quá trình hoặc quyết định xem người dùng hay hệ thống đã được xác thực có được phép xem hoặc làm một việc nào đó hay không.",
+      "definitionEn": "The process or decision that determines what an identified person or system is allowed to see or do.",
+      "senseNoteVi": "Authorization diễn ra sau authentication. Hệ thống đã biết bạn là ai, rồi mới kiểm tra role, policy hoặc scope để quyết định cho phép hay chặn. Nghĩa gốc của từ là sự cho phép chính thức (ví dụ: written authorization từ sếp), và nghĩa này cũng xuất hiện trong thanh toán (card authorization). Lỗi hay gặp: gọi mọi chuyện đăng nhập là authorization; thực ra đăng nhập là authentication.",
+      "synonyms": [
+        {
+          "word": "permission",
+          "meaningVi": "quyền, sự cho phép",
+          "partOfSpeech": "NOUN",
+          "note": "Đời thường hơn và nói về quyền cụ thể (permission to edit). Authorization là cơ chế hoặc quyết định cấp quyền.",
+          "example": "The intern only has permission to read the dashboards."
+        },
+        {
+          "word": "access rights",
+          "meaningVi": "quyền truy cập",
+          "partOfSpeech": "NOUN",
+          "note": "Danh sách những gì một tài khoản được làm; đây là kết quả của authorization, không phải quá trình.",
+          "example": "HR reviews everyone's access rights each quarter."
+        },
+        {
+          "word": "clearance",
+          "meaningVi": "mức được phép tiếp cận",
+          "partOfSpeech": "NOUN",
+          "note": "Dùng cho mức độ nhạy cảm của thông tin (security clearance). Trang trọng hơn và gắn với tổ chức, chính phủ.",
+          "example": "Only staff with the right clearance can open the payroll files."
+        },
+        {
+          "word": "approval",
+          "meaningVi": "sự phê duyệt",
+          "partOfSpeech": "NOUN",
+          "note": "Là sự đồng ý của một người cụ thể với một yêu cầu, không phải cơ chế kiểm soát truy cập tự động.",
+          "example": "The change needs manager approval before the release."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "an authorization check",
+          "meaningVi": "kiểm tra phân quyền",
+          "example": "The bug was a missing authorization check on the export endpoint.",
+          "exampleVi": "Lỗi là thiếu bước kiểm tra phân quyền ở endpoint xuất dữ liệu.",
+          "highlights": [
+            "authorization check"
+          ]
+        },
+        {
+          "phrase": "role-based authorization",
+          "meaningVi": "phân quyền theo vai trò",
+          "example": "We moved from hard-coded rules to role-based authorization.",
+          "exampleVi": "Chúng tôi chuyển từ các luật cứng trong code sang phân quyền theo vai trò.",
+          "highlights": [
+            "role-based authorization"
+          ]
+        },
+        {
+          "phrase": "without authorization",
+          "meaningVi": "không có sự cho phép",
+          "example": "Accessing customer records without authorization is a disciplinary offence.",
+          "exampleVi": "Truy cập hồ sơ khách hàng mà không được phép là một vi phạm kỷ luật.",
+          "highlights": [
+            "without authorization"
+          ]
+        },
+        {
+          "phrase": "the authorization header",
+          "meaningVi": "header Authorization (trong HTTP)",
+          "example": "Pass the access token in the authorization header, not in the URL.",
+          "exampleVi": "Hãy truyền access token trong header Authorization, không đặt trong URL.",
+          "highlights": [
+            "authorization header"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Security review",
+          "en": "The login works, but the review found no authorization on the invoice API: any signed-in user could download any invoice by changing the ID.",
+          "vi": "Đăng nhập hoạt động tốt, nhưng đợt review thấy API hóa đơn không có phân quyền: bất kỳ người dùng đã đăng nhập nào cũng tải được mọi hóa đơn bằng cách đổi ID.",
+          "highlights": [
+            "authorization"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design discussion",
+          "en": "Let's keep authorization in one policy layer so that every service asks the same questions about roles and ownership.",
+          "vi": "Hãy giữ phần phân quyền trong một lớp policy để mọi dịch vụ đặt cùng những câu hỏi về vai trò và quyền sở hữu.",
+          "highlights": [
+            "authorization"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Support escalation",
+          "en": "The customer is signed in, so this is an authorization problem: her role does not include billing access.",
+          "vi": "Khách đã đăng nhập, nên đây là vấn đề phân quyền: vai trò của chị ấy không có quyền truy cập thanh toán.",
+          "highlights": [
+            "authorization"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a rule you had to follow at work or school",
+          "en": "At my company nobody can see salary data without written authorization from HR, and I think that's a sensible rule.",
+          "vi": "Ở công ty tôi, không ai được xem dữ liệu lương nếu không có sự cho phép bằng văn bản của bộ phận nhân sự, và tôi nghĩ đó là quy định hợp lý.",
+          "highlights": [
+            "authorization"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society – privacy of medical records",
+          "en": "Hospitals should demand clear authorization before sharing a patient's records, because trust in healthcare depends on confidentiality.",
+          "vi": "Các bệnh viện nên đòi hỏi sự cho phép rõ ràng trước khi chia sẻ hồ sơ của bệnh nhân, vì niềm tin vào y tế phụ thuộc vào sự bảo mật.",
+          "highlights": [
+            "authorization"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At a hotel",
+          "en": "The front desk would not give me the key to my friend's room because I did not have her authorization.",
+          "vi": "Lễ tân không đưa tôi chìa khóa phòng của bạn tôi vì tôi không có sự cho phép của cô ấy.",
+          "highlights": [
+            "authorization"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "prohibition",
+          "meaningVi": "sự cấm",
+          "note": "Quy định cấm một hành động; trong hệ thống tương ứng với việc chặn truy cập."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "authorize",
+      "partOfSpeech": "VERB",
+      "meaningVi": "cấp quyền, ủy quyền"
+    },
+    {
+      "word": "authorization",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự phân quyền, sự cho phép"
+    },
+    {
+      "word": "authorized",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được phép"
+    },
+    {
+      "word": "unauthorized",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "trái phép, không được phép"
+    },
+    {
+      "word": "authority",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thẩm quyền, cơ quan chức năng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "authorization + for + something",
+      "example": "We need authorization for every production database change.",
+      "exampleVi": "Chúng ta cần sự cho phép cho mỗi thay đổi database production."
+    },
+    {
+      "pattern": "be authorized + to + verb",
+      "example": "Only admins are authorized to rotate the signing key.",
+      "exampleVi": "Chỉ quản trị viên được phép xoay vòng khóa ký."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The authorization failed because my password was wrong.",
+      "correct": "The authentication failed because my password was wrong.",
+      "explanationVi": "Sai mật khẩu là lỗi xác thực (authentication). Authorization chỉ thất bại khi bạn đã được nhận diện nhưng không đủ quyền."
+    },
+    {
+      "incorrect": "Anyone with the link can do authorization.",
+      "correct": "Anyone with the link can access the file; there is no authorization check.",
+      "explanationVi": "Authorization không phải thứ \"làm\" bởi người dùng; nó là bước kiểm tra do hệ thống thực hiện."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "authentication",
+      "explanationVi": "Authentication: chứng minh bạn là ai (đăng nhập). Authorization: xác định bạn được làm gì (quyền). Hai bước khác nhau và thường theo thứ tự đó.",
+      "example": "Authentication confirmed that the caller was Linh; authorization then decided that Linh may view, but not delete, the report."
+    },
+    {
+      "word": "permission",
+      "explanationVi": "Permission là một quyền cụ thể (đọc, ghi, xóa); authorization là cơ chế tổng thể quyết định các permission đó được áp dụng thế nào.",
+      "example": "The role grants three permissions, and the authorization layer enforces them on every request."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ kỹ thuật trong IT và cũng là từ trang trọng trong văn bản hành chính, thanh toán. Trong đời thường dùng permission hoặc the go-ahead.",
+  "ukUsNote": "Anh: authorisation (thường gặp), Mỹ: authorization. Phát âm UK /ˌɔː.θə.raɪˈzeɪ.ʃən/, US /ˌɑː.θɚ.əˈzeɪ.ʃən/. Trong ngành phần mềm, chính tả Mỹ được dùng rộng rãi cả ở Anh.",
+  "mnemonic": "Authorization có từ author-, như người có thẩm quyền (authority) đóng dấu cho phép. Authentication là kiểm tra thẻ ID, authorization là tấm vé nói bạn vào được phòng nào.",
+  "usageNotes": [
+    "Phân biệt nhanh qua HTTP: 401 là chưa xác thực, 403 là đã xác thực nhưng không được phép.",
+    "Phân quyền thường dựa trên role (RBAC), thuộc tính (ABAC) hoặc quyền sở hữu tài nguyên.",
+    "Trong thanh toán thẻ, authorization là bước ngân hàng giữ tiền trước khi thu thật."
+  ],
+  "relatedWords": [
+    "authentication",
+    "access control",
+    "permission",
+    "role-based access control",
+    "least privilege"
+  ],
+  "tags": [
+    "security",
+    "access-control",
+    "api"
+  ]
+}

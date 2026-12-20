@@ -1,0 +1,250 @@
+{
+  "headword": "authenticate",
+  "lemma": "authenticate",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Proving who you are",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ɔːˈθen.tɪ.keɪt/",
+    "us": "/ɔːˈθen.t̬ɪ.keɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "authenticates",
+          "pastSimple": "authenticated",
+          "pastParticiple": "authenticated",
+          "presentParticiple": "authenticating",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "with",
+          "against"
+        ],
+        "notesVi": "Ngoại động từ khi có tân ngữ (authenticate a user) và nội động từ khi chủ ngữ là người dùng (users authenticate with a token). Giới từ: authenticate with / against một hệ thống hay nhà cung cấp danh tính. Danh từ: authentication; tính từ: authenticated."
+      },
+      "meaningVi": "Xác thực: kiểm tra xem một người hoặc hệ thống có thật sự là người/hệ thống mà họ tuyên bố hay không, ví dụ bằng mật khẩu, mã OTP hoặc token.",
+      "definitionEn": "To check that a person or a system really is who or what it claims to be, for example by asking for a password, a code or a token.",
+      "senseNoteVi": "Authenticate trả lời câu hỏi \"Bạn là ai?\"; authorize trả lời câu hỏi \"Bạn được làm gì?\". Thứ tự thường là xác thực trước, phân quyền sau. Ví dụ: đăng nhập thành công là authenticated, nhưng vẫn có thể bị từ chối vào trang admin vì thiếu quyền. Ngoài ra authenticate còn có nghĩa kiểm chứng đồ vật là thật (authenticate a painting), nhưng trong ngành IT nghĩa chính là xác thực danh tính.",
+      "synonyms": [
+        {
+          "word": "verify",
+          "meaningVi": "xác minh",
+          "partOfSpeech": "VERB",
+          "note": "Rộng hơn: verify có thể áp dụng cho bất kỳ thông tin nào (verify an email address). Authenticate chỉ riêng danh tính.",
+          "example": "We verify the user's email before the account is activated."
+        },
+        {
+          "word": "validate",
+          "meaningVi": "kiểm tra tính hợp lệ",
+          "partOfSpeech": "VERB",
+          "note": "Validate kiểm tra dữ liệu hoặc token có đúng định dạng và còn hiệu lực; không đồng nghĩa với việc xác nhận danh tính người dùng.",
+          "example": "The gateway validates the token signature on each request."
+        },
+        {
+          "word": "check the identity of",
+          "meaningVi": "kiểm tra danh tính của",
+          "partOfSpeech": "PHRASE",
+          "note": "Cách nói đời thường, dùng khi giải thích cho người không làm kỹ thuật.",
+          "example": "The guard checks the identity of every visitor at the door."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "authenticate a user",
+          "meaningVi": "xác thực một người dùng",
+          "example": "The service authenticates a user by checking a signed token.",
+          "exampleVi": "Dịch vụ xác thực một người dùng bằng cách kiểm tra một token đã ký.",
+          "highlights": [
+            "authenticates a user"
+          ]
+        },
+        {
+          "phrase": "authenticate with a token",
+          "meaningVi": "xác thực bằng token",
+          "example": "Mobile clients authenticate with a token that expires in an hour instead of using a password.",
+          "exampleVi": "Client trên di động xác thực bằng một token hết hạn sau một giờ thay vì dùng mật khẩu.",
+          "highlights": [
+            "authenticate with a token"
+          ]
+        },
+        {
+          "phrase": "fail to authenticate",
+          "meaningVi": "xác thực thất bại",
+          "example": "If the client fails to authenticate, the API returns a 401 response.",
+          "exampleVi": "Nếu client xác thực thất bại, API trả về phản hồi 401.",
+          "highlights": [
+            "fails to authenticate"
+          ]
+        },
+        {
+          "phrase": "authenticate against",
+          "meaningVi": "xác thực dựa trên (một nguồn danh tính)",
+          "example": "Staff authenticate against the company directory when they sign in.",
+          "exampleVi": "Nhân viên xác thực dựa trên thư mục của công ty khi đăng nhập.",
+          "highlights": [
+            "authenticate against"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "The new endpoint does not authenticate the caller, so anyone who knows the URL can read the reports.",
+          "vi": "Endpoint mới không xác thực người gọi, nên ai biết URL cũng đọc được các báo cáo.",
+          "highlights": [
+            "authenticate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Integration with a partner",
+          "en": "Our partner's API requires us to authenticate with a client certificate rather than an API key.",
+          "vi": "API của đối tác yêu cầu chúng tôi xác thực bằng chứng chỉ client chứ không phải API key.",
+          "highlights": [
+            "authenticate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Support ticket",
+          "en": "Users who authenticate through the company's single sign-on page can skip the second password prompt.",
+          "vi": "Người dùng xác thực qua trang đăng nhập một lần của công ty có thể bỏ qua bước nhập mật khẩu thứ hai.",
+          "highlights": [
+            "authenticate"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Mobile phones and apps",
+          "en": "My banking app wants to authenticate me every time with my fingerprint, which is a bit annoying but I know it keeps my money safe.",
+          "vi": "Ứng dụng ngân hàng của tôi muốn xác thực tôi mỗi lần bằng vân tay, hơi phiền nhưng tôi biết nó giữ tiền của tôi an toàn.",
+          "highlights": [
+            "authenticate"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – online banking and fraud",
+          "en": "As fraud grows, banks must find convenient ways to authenticate customers without forcing them to remember dozens of passwords.",
+          "vi": "Khi gian lận gia tăng, các ngân hàng phải tìm cách tiện lợi để xác thực khách hàng mà không buộc họ nhớ hàng chục mật khẩu.",
+          "highlights": [
+            "authenticate"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At an airport",
+          "en": "The officer asked me to look at the camera so the gate could authenticate me against my passport photo.",
+          "vi": "Nhân viên bảo tôi nhìn vào camera để cổng có thể xác thực tôi bằng ảnh trong hộ chiếu.",
+          "highlights": [
+            "authenticate"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "authenticate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "xác thực"
+    },
+    {
+      "word": "authentication",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự xác thực"
+    },
+    {
+      "word": "authenticated",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã được xác thực"
+    },
+    {
+      "word": "authenticator",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "công cụ/ứng dụng xác thực"
+    },
+    {
+      "word": "authentic",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chính hiệu, thật"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "authenticate + someone + with / using + method",
+      "example": "We authenticate admins using hardware keys.",
+      "exampleVi": "Chúng tôi xác thực quản trị viên bằng khóa phần cứng."
+    },
+    {
+      "pattern": "someone authenticates + against / with + system",
+      "example": "Employees authenticate against the identity provider.",
+      "exampleVi": "Nhân viên xác thực với nhà cung cấp danh tính."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The user is authenticated, so he can delete any project.",
+      "correct": "The user is authenticated, but whether they can delete a project depends on authorization.",
+      "explanationVi": "Xác thực chỉ xác nhận danh tính; quyền làm gì là chuyện phân quyền (authorization)."
+    },
+    {
+      "incorrect": "We authentication the user before login.",
+      "correct": "We authenticate the user at login.",
+      "explanationVi": "Authentication là danh từ; động từ là authenticate."
+    },
+    {
+      "incorrect": "This email is not authenticate.",
+      "correct": "This email is not authentic. / This sender could not be authenticated.",
+      "explanationVi": "Authentic là tính từ nghĩa là thật; authenticated là tính từ nghĩa là đã được xác thực."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "authorize",
+      "explanationVi": "Authenticate: kiểm tra bạn là ai. Authorize: quyết định bạn được phép làm gì sau khi biết bạn là ai. Một người có thể đã authenticated nhưng chưa được authorized.",
+      "example": "I authenticated with my badge, but the door still did not open because I was not authorized to enter the server room."
+    },
+    {
+      "word": "authentic",
+      "explanationVi": "Authentic là tính từ nghĩa là thật, chính hiệu. Authenticate là động từ nghĩa là chứng minh hay kiểm tra cái gì đó là thật hoặc ai đó đúng danh tính.",
+      "example": "An expert authenticated the painting and confirmed it was authentic."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ bảo mật dùng hằng ngày trong tài liệu API, design review và phỏng vấn; trong đời thường người ta nói verify who you are hoặc log in.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. Phát âm: UK /ɔːˈθen.tɪ.keɪt/, US /ɔːˈθen.t̬ɪ.keɪt/ (âm t thành âm vỗ). Nhấn âm thứ hai: au-THEN-ti-cate.",
+  "mnemonic": "Authentic = thật. Authenticate = chứng minh \"tôi là thật\". Authenticate là hỏi \"Bạn là ai?\" ở cổng; authorize là hỏi \"Bạn được vào phòng nào?\".",
+  "usageNotes": [
+    "Thứ tự trong hệ thống: authenticate (danh tính) rồi mới authorize (quyền).",
+    "Mã lỗi HTTP 401 nghĩa là chưa xác thực, 403 là đã xác thực nhưng không đủ quyền.",
+    "Trong phỏng vấn thường gặp câu: \"How do you authenticate API clients?\""
+  ],
+  "relatedWords": [
+    "authorization",
+    "authentic",
+    "token",
+    "single sign-on",
+    "multi-factor authentication"
+  ],
+  "tags": [
+    "security",
+    "identity",
+    "api"
+  ]
+}

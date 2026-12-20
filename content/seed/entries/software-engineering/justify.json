@@ -1,0 +1,248 @@
+{
+  "headword": "justify",
+  "lemma": "justify",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Reasoning and decisions",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈdʒʌs.tɪ.faɪ/",
+    "us": "/ˈdʒʌs.tɪ.faɪ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "justifies",
+          "pastSimple": "justified",
+          "pastParticiple": "justified",
+          "presentParticiple": "justifying",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to",
+          "by"
+        ],
+        "notesVi": "Ngoại động từ: justify + noun/V-ing (justify the cost; justify using Kafka). Mẫu: justify X to Y; justify the need for X. Không dùng justify + to V. Danh từ: justification (for sth)."
+      },
+      "meaningVi": "Biện minh, chứng minh là hợp lý (justify): đưa ra lý do chính đáng cho một quyết định, hành động hay chi phí.",
+      "definitionEn": "To give good reasons or evidence to show that a decision, action or cost is right or necessary.",
+      "senseNoteVi": "Rất hay gặp trong design doc, xin ngân sách, trả lời \"why\" của stakeholder: justify the cost, justify the complexity. Nghĩa là bạn có bằng chứng, không chỉ ý kiến. Khi quyết định không đủ lý do, người ta nói It's hard to justify.",
+      "synonyms": [
+        {
+          "word": "defend",
+          "meaningVi": "bảo vệ (quan điểm)",
+          "partOfSpeech": "VERB",
+          "note": "Suggests answering criticism or attack. Justify is more about giving reasons in advance.",
+          "example": "She defended the design in front of the architecture board."
+        },
+        {
+          "word": "warrant",
+          "meaningVi": "đáng để, biện minh cho",
+          "partOfSpeech": "VERB",
+          "note": "Formal: the situation is serious enough to require something. Its subject is usually the situation, not a person.",
+          "example": "The incident warrants a full post-mortem."
+        },
+        {
+          "word": "rationalize",
+          "meaningVi": "hợp lý hóa",
+          "partOfSpeech": "VERB",
+          "note": "Often negative: finding reasons for something that was done for other reasons. Justify is neutral and can be honest.",
+          "example": "He rationalized skipping the tests by saying there was no time."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "justify the cost",
+          "meaningVi": "biện minh cho chi phí",
+          "example": "We can't justify the cost of a new cluster for such a small workload.",
+          "exampleVi": "Chúng ta không thể biện minh cho chi phí của một cluster mới cho khối lượng công việc nhỏ như vậy.",
+          "highlights": [
+            "justify the cost"
+          ]
+        },
+        {
+          "phrase": "justify a decision",
+          "meaningVi": "biện minh cho một quyết định",
+          "example": "The architect had to justify the decision to use a new database.",
+          "exampleVi": "Kiến trúc sư phải biện minh cho quyết định dùng một database mới.",
+          "highlights": [
+            "justify the decision"
+          ]
+        },
+        {
+          "phrase": "hard to justify",
+          "meaningVi": "khó biện minh",
+          "example": "The extra complexity is hard to justify for a feature used once a month.",
+          "exampleVi": "Độ phức tạp thêm khó biện minh cho một tính năng mỗi tháng chỉ dùng một lần.",
+          "highlights": [
+            "hard to justify"
+          ]
+        },
+        {
+          "phrase": "fully justified",
+          "meaningVi": "hoàn toàn có cơ sở",
+          "example": "Her concerns about the deadline were fully justified.",
+          "exampleVi": "Mối lo của cô ấy về hạn chót hoàn toàn có cơ sở.",
+          "highlights": [
+            "fully justified"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Budget request",
+          "en": "To justify the extra servers, I'll attach last month's load graphs showing we reached 90% CPU twice a week.",
+          "vi": "Để biện minh cho các server bổ sung, tôi sẽ đính kèm biểu đồ tải tháng trước cho thấy CPU chạm 90% hai lần mỗi tuần.",
+          "highlights": [
+            "justify"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Can you justify introducing a message queue here? A direct call looks simpler and fast enough.",
+          "vi": "Bạn có thể biện minh cho việc đưa message queue vào đây không? Gọi trực tiếp trông đơn giản hơn và đủ nhanh.",
+          "highlights": [
+            "justify"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "I want to refactor the payment module, but I need data to justify the time it will take away from new features.",
+          "vi": "Tôi muốn refactor module thanh toán, nhưng cần số liệu để biện minh cho thời gian lấy đi từ các tính năng mới.",
+          "highlights": [
+            "justify"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Spending on public projects",
+          "en": "I don't think a city can justify spending millions on a stadium if there are not enough clean water systems.",
+          "vi": "Tôi không nghĩ một thành phố có thể biện minh cho việc chi hàng triệu cho sân vận động nếu chưa đủ hệ thống nước sạch.",
+          "highlights": [
+            "justify"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government – space exploration",
+          "en": "Supporters argue that the scientific benefits justify the high cost of space programmes, but critics prefer to invest in urgent social needs.",
+          "vi": "Những người ủng hộ cho rằng lợi ích khoa học biện minh cho chi phí cao của các chương trình vũ trụ, nhưng người phản đối muốn đầu tư vào nhu cầu xã hội cấp bách.",
+          "highlights": [
+            "justify"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Buying a gadget",
+          "en": "I couldn't justify buying a new phone when the old one still works perfectly.",
+          "vi": "Tôi không thể biện minh cho việc mua điện thoại mới khi cái cũ vẫn chạy tốt.",
+          "highlights": [
+            "justify"
+          ]
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "justify",
+      "partOfSpeech": "VERB",
+      "meaningVi": "biện minh, chứng minh hợp lý"
+    },
+    {
+      "word": "justification",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lý do chính đáng, sự biện minh"
+    },
+    {
+      "word": "justified",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có cơ sở, chính đáng"
+    },
+    {
+      "word": "unjustified",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không có cơ sở"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "justify + noun / V-ing",
+      "example": "We need to justify using a new framework.",
+      "exampleVi": "Chúng ta cần biện minh cho việc dùng một framework mới."
+    },
+    {
+      "pattern": "justify + noun + to + person",
+      "example": "I had to justify the delay to the client.",
+      "exampleVi": "Tôi phải giải thích lý do chậm trễ với khách hàng."
+    },
+    {
+      "pattern": "justification for + noun",
+      "example": "There is no justification for this extra step.",
+      "exampleVi": "Không có lý do chính đáng nào cho bước thêm này."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We justify to use Kafka.",
+      "correct": "We justify using Kafka.",
+      "explanationVi": "Justify đi với danh từ hoặc V-ing, không đi với to V."
+    },
+    {
+      "incorrect": "I need to justify why I choose this.",
+      "correct": "I need to justify my choice.",
+      "explanationVi": "Justify cần tân ngữ trực tiếp (choice), không đi với mệnh đề why trong câu này."
+    },
+    {
+      "incorrect": "This cost is not justify.",
+      "correct": "This cost is not justified.",
+      "explanationVi": "Cần dạng bị động / tính từ justified."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "explain",
+      "explanationVi": "Explain: làm rõ một việc là gì hoặc diễn ra thế nào. Justify: nêu lý do để chứng tỏ việc đó là đúng, hợp lý.",
+      "example": "I explained the new process, then justified why it was worth the extra time."
+    },
+    {
+      "word": "excuse",
+      "explanationVi": "Excuse: lý do để bào chữa cho lỗi, thường không thuyết phục. Justify: lý do chính đáng thật sự.",
+      "example": "He offered an excuse for being late, but no one could justify the delay."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng nhiều trong văn viết và họp; trong IELTS Writing là một động từ học thuật hữu ích.",
+  "ukUsNote": "Anh viết justify (cùng chính tả với Mỹ); phát âm giống nhau.",
+  "mnemonic": "Just = công bằng/đúng; justify = làm cho \"đúng\" trước mắt người khác bằng lý do.",
+  "usageNotes": [
+    "Trong design doc, câu \"The complexity is justified by...\" là mẫu rất hay gặp.",
+    "Người quản lý thường hỏi \"Can you justify the cost?\"; hãy chuẩn bị số liệu.",
+    "Danh từ justification đi với for: justification for the decision."
+  ],
+  "relatedWords": [
+    "rationale",
+    "trade-off",
+    "business case",
+    "warrant",
+    "defend"
+  ],
+  "tags": [
+    "design",
+    "decision-making"
+  ]
+}

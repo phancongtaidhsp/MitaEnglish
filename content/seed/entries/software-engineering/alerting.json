@@ -1,0 +1,245 @@
+{
+  "headword": "alerting",
+  "lemma": "alerting",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Monitoring",
+  "subtopic": "Notifying engineers when something goes wrong",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/əˈlɜː.tɪŋ/",
+    "us": "/əˈlɝː.t̬ɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "for",
+          "on",
+          "through"
+        ],
+        "notesVi": "Danh từ không đếm được, gốc từ động từ alert (cảnh báo). Thường đi với rules, system, tool: alerting rules, an alerting system. Cấu trúc: alerting on + chỉ số (alerting on error rate), alerting for + dịch vụ. Một cảnh báo cụ thể là an alert (đếm được); alerting là hệ thống hoặc cách làm chung. Cũng là dạng V-ing của động từ alert."
+      },
+      "meaningVi": "Việc cảnh báo tự động (alerting): hệ thống hoặc quy trình tự động gửi thông báo cho người phụ trách khi một chỉ số vượt ngưỡng hoặc có sự cố.",
+      "definitionEn": "The system or practice of automatically notifying the right people when something goes wrong or crosses a limit.",
+      "senseNoteVi": "Alerting là phần phản ứng của monitoring: monitoring thu thập và hiển thị số liệu, alerting quyết định khi nào gọi người. Một hệ thống alerting tốt gửi thông báo đúng người, đúng lúc, kèm thông tin để hành động (runbook), và không gửi quá nhiều. Công cụ thường gặp: Prometheus Alertmanager, PagerDuty, Opsgenie. Alerting kém dẫn tới alert fatigue hoặc bỏ sót sự cố.",
+      "synonyms": [
+        {
+          "word": "paging",
+          "meaningVi": "gọi trực (qua pager)",
+          "partOfSpeech": "NOUN",
+          "note": "Narrower: it means sending an urgent notification to the on-call person's phone. Alerting also includes quiet notifications, such as email or chat.",
+          "example": "Paging should be reserved for problems that need action tonight."
+        },
+        {
+          "word": "notification",
+          "meaningVi": "thông báo",
+          "partOfSpeech": "NOUN",
+          "note": "General for any message. Alerting is automatic and linked to a problem; a notification can be about anything.",
+          "example": "The notification arrived in the team channel."
+        },
+        {
+          "word": "early warning",
+          "meaningVi": "cảnh báo sớm",
+          "partOfSpeech": "NOUN",
+          "note": "Stresses warning before a failure becomes serious. It is a general idea, not the name of a system.",
+          "example": "Rising latency gives us an early warning of overload."
+        }
+      ],
+      "synonymException": "Có rất ít từ đồng nghĩa chính xác, vì alerting là thuật ngữ kỹ thuật chỉ cả hệ thống thông báo tự động. Paging, notification và early warning mô tả từng khía cạnh nhưng không đồng nghĩa hoàn toàn.",
+      "collocations": [
+        {
+          "phrase": "set up alerting",
+          "meaningVi": "thiết lập hệ thống cảnh báo",
+          "example": "We need to set up alerting before the service goes to production.",
+          "exampleVi": "Chúng ta cần thiết lập cảnh báo trước khi dịch vụ lên production.",
+          "highlights": [
+            "set up alerting"
+          ]
+        },
+        {
+          "phrase": "alerting rules",
+          "meaningVi": "các quy tắc cảnh báo",
+          "example": "The alerting rules fire when the error rate is above two percent for five minutes.",
+          "exampleVi": "Các quy tắc cảnh báo được kích hoạt khi tỷ lệ lỗi trên hai phần trăm trong năm phút.",
+          "highlights": [
+            "alerting rules"
+          ]
+        },
+        {
+          "phrase": "alerting system",
+          "meaningVi": "hệ thống cảnh báo",
+          "example": "Our alerting system sends critical issues to the on-call phone and minor ones to Slack.",
+          "exampleVi": "Hệ thống cảnh báo của chúng tôi gửi các vấn đề nghiêm trọng đến điện thoại người trực và các vấn đề nhỏ lên Slack.",
+          "highlights": [
+            "alerting system"
+          ]
+        },
+        {
+          "phrase": "alerting on",
+          "meaningVi": "cảnh báo dựa trên",
+          "example": "We're alerting on symptoms customers feel, not on every CPU spike.",
+          "exampleVi": "Chúng tôi cảnh báo dựa trên triệu chứng mà khách hàng cảm nhận được, không phải mọi lần CPU tăng đột biến.",
+          "highlights": [
+            "alerting on symptoms"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Production readiness review",
+          "en": "The service has dashboards, but there's no alerting yet, so nobody would know if it went down at night.",
+          "vi": "Dịch vụ có dashboard nhưng chưa có cảnh báo, nên không ai biết nếu nó sập vào ban đêm.",
+          "highlights": [
+            "alerting"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-incident action items",
+          "en": "Our alerting didn't fire during the outage because the threshold was set too high.",
+          "vi": "Hệ thống cảnh báo của chúng ta đã không kêu trong lúc sự cố vì ngưỡng đặt quá cao.",
+          "highlights": [
+            "alerting"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Let's agree on the alerting for the new queue consumer: we page on a growing backlog and post to Slack for slow messages.",
+          "vi": "Hãy thống nhất cảnh báo cho consumer hàng đợi mới: gọi trực khi backlog tăng và đăng lên Slack khi thông điệp chậm.",
+          "highlights": [
+            "alerting"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "In my job we spend a lot of time on alerting, which basically means making sure the right person gets a message when something breaks.",
+          "vi": "Trong công việc, chúng tôi dành nhiều thời gian cho việc cảnh báo, về cơ bản là đảm bảo đúng người nhận được tin nhắn khi có gì đó hỏng.",
+          "highlights": [
+            "alerting"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and safety",
+          "en": "Reliable alerting in power plants allows technicians to react to small faults before they develop into dangerous failures.",
+          "vi": "Hệ thống cảnh báo đáng tin cậy trong các nhà máy điện cho phép kỹ thuật viên phản ứng với lỗi nhỏ trước khi chúng trở thành sự cố nguy hiểm.",
+          "highlights": [
+            "alerting"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home safety",
+          "en": "Our new smoke detectors have smart alerting, so my phone buzzes if they sense anything while we're away.",
+          "vi": "Các đầu báo khói mới của chúng tôi có cảnh báo thông minh, nên điện thoại tôi rung nếu chúng phát hiện gì khi cả nhà vắng.",
+          "highlights": [
+            "alerting"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "ignorance",
+          "meaningVi": "sự không biết",
+          "note": "Not knowing about a problem. Used loosely as the opposite state when there is no alerting."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "alert",
+      "partOfSpeech": "VERB",
+      "meaningVi": "cảnh báo"
+    },
+    {
+      "word": "alert",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "một cảnh báo"
+    },
+    {
+      "word": "alerting",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "hệ thống/việc cảnh báo"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "alerting + on + metric",
+      "example": "alerting on error rate",
+      "exampleVi": "cảnh báo dựa trên tỷ lệ lỗi"
+    },
+    {
+      "pattern": "set up/improve + alerting",
+      "example": "Improve our alerting.",
+      "exampleVi": "Cải thiện hệ thống cảnh báo của chúng ta."
+    },
+    {
+      "pattern": "alerting + for + service",
+      "example": "alerting for the payment service",
+      "exampleVi": "cảnh báo cho dịch vụ thanh toán"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have many alertings.",
+      "correct": "We have a lot of alerts. / We have good alerting.",
+      "explanationVi": "Alerting không đếm được; một cảnh báo cụ thể là alert."
+    },
+    {
+      "incorrect": "The alerting woke me up twice.",
+      "correct": "An alert woke me up twice. / The alerting system woke me up twice.",
+      "explanationVi": "Một lần cảnh báo là alert; alerting là cả hệ thống hoặc cách làm."
+    },
+    {
+      "incorrect": "alarming system",
+      "correct": "alerting system",
+      "explanationVi": "Alarming nghĩa là đáng báo động (đáng lo), không phải hệ thống gửi cảnh báo."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "alert fatigue",
+      "explanationVi": "Alert fatigue là hậu quả: người trực quá tải cảnh báo. Alerting là hệ thống tạo ra cảnh báo; thiết kế alerting kém gây ra alert fatigue.",
+      "example": "Poorly tuned alerting causes alert fatigue."
+    },
+    {
+      "word": "monitoring",
+      "explanationVi": "Monitoring là thu thập và hiển thị số liệu; alerting là phần tự động báo khi có vấn đề. Có thể có monitoring mà không có alerting.",
+      "example": "We have monitoring dashboards but no alerting."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật phổ biến trong DevOps/SRE. Dùng thoải mái trong họp, tài liệu và phỏng vấn.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. US thường đọc t giữa hai nguyên âm thành âm vỗ /t̬/: /əˈlɝː.t̬ɪŋ/.",
+  "mnemonic": "Alert = báo động, -ing = việc làm: alerting là việc rung chuông báo động tự động mỗi khi có chuyện.",
+  "usageNotes": [
+    "Trong họp thiết kế: What should we page on, and what should only go to Slack?",
+    "Nên đặt tên rõ: alerting rules, alerting channel, alerting policy.",
+    "Cảnh báo tốt là actionable và có runbook đi kèm."
+  ],
+  "relatedWords": [
+    "monitoring",
+    "observability",
+    "alert fatigue",
+    "pager",
+    "runbook",
+    "threshold"
+  ],
+  "tags": [
+    "monitoring",
+    "on-call",
+    "reliability"
+  ]
+}

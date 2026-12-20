@@ -1,0 +1,250 @@
+{
+  "headword": "cache invalidation",
+  "lemma": "cache invalidation",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Keeping cached data correct",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈkæʃ ɪnˌvæl.ɪˈdeɪ.ʃən/",
+    "us": "/ˈkæʃ ɪnˌvæl.əˈdeɪ.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "for"
+        ],
+        "notesVi": "Danh từ ghép không đếm được; động từ tương ứng là invalidate a cache / invalidate cache entries. Mẫu: cache invalidation is hard, a cache invalidation strategy, cache invalidation bug."
+      },
+      "meaningVi": "Vô hiệu hóa cache: việc xóa hoặc đánh dấu dữ liệu đã cache là cũ để lần sau hệ thống lấy lại dữ liệu mới.",
+      "definitionEn": "The process of removing or marking stored copies of data as outdated so that the next request gets the current version.",
+      "senseNoteVi": "Cache giúp nhanh nhưng dữ liệu có thể cũ (stale). Khi dữ liệu gốc đổi, ta phải quyết định lúc nào và xóa cái nào: theo thời gian (TTL), theo sự kiện (xóa khi cập nhật), hay theo phiên bản. Một câu đùa nổi tiếng trong ngành: có hai việc khó trong khoa học máy tính là đặt tên và cache invalidation.",
+      "synonyms": [
+        {
+          "word": "cache eviction",
+          "meaningVi": "đẩy mục ra khỏi cache",
+          "partOfSpeech": "NOUN",
+          "note": "Removes entries because the cache is full or old (for example LRU); invalidation removes them because the data is wrong.",
+          "example": "Memory pressure triggered cache eviction of the least used keys."
+        },
+        {
+          "word": "cache busting",
+          "meaningVi": "phá cache (đổi URL/phiên bản để buộc tải lại)",
+          "partOfSpeech": "NOUN",
+          "note": "Usually for browsers and CDNs, where a new file name forces fresh content; it is not the same as deleting server entries.",
+          "example": "We use hashed file names for cache busting on the CDN."
+        },
+        {
+          "word": "purging",
+          "meaningVi": "xóa sạch (thường trên CDN)",
+          "partOfSpeech": "NOUN",
+          "note": "Often an explicit command to wipe cached objects, especially on a CDN; invalidation may be selective and automatic.",
+          "example": "After the price fix, we purged the product pages from the CDN."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "cache invalidation strategy",
+          "meaningVi": "chiến lược vô hiệu hóa cache",
+          "example": "We need a clear cache invalidation strategy before adding another layer of caching.",
+          "exampleVi": "Chúng ta cần chiến lược cache invalidation rõ ràng trước khi thêm một lớp cache nữa.",
+          "highlights": [
+            "cache invalidation strategy"
+          ]
+        },
+        {
+          "phrase": "cache invalidation bug",
+          "meaningVi": "lỗi cache invalidation",
+          "example": "The customer saw old prices because of a cache invalidation bug.",
+          "exampleVi": "Khách hàng thấy giá cũ vì một lỗi cache invalidation.",
+          "highlights": [
+            "cache invalidation bug"
+          ]
+        },
+        {
+          "phrase": "cache invalidation is hard",
+          "meaningVi": "cache invalidation là việc khó",
+          "example": "Everyone jokes that cache invalidation is hard, and this incident proves it.",
+          "exampleVi": "Ai cũng đùa rằng cache invalidation là việc khó, và sự cố này chứng minh điều đó.",
+          "highlights": [
+            "cache invalidation is hard"
+          ]
+        },
+        {
+          "phrase": "handle cache invalidation",
+          "meaningVi": "xử lý cache invalidation",
+          "example": "We handle cache invalidation with events published whenever a record changes.",
+          "exampleVi": "Chúng tôi xử lý cache invalidation bằng các sự kiện phát ra mỗi khi bản ghi thay đổi.",
+          "highlights": [
+            "handle cache invalidation"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "The update endpoint changes the profile but never clears the cached copy, so cache invalidation is missing here.",
+          "vi": "Endpoint cập nhật thay đổi hồ sơ nhưng không xóa bản sao cache, nên ở đây thiếu cache invalidation.",
+          "highlights": [
+            "cache invalidation"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design discussion",
+          "en": "Instead of complex cache invalidation, can we accept a 30-second TTL? Users won't notice stale data that short.",
+          "vi": "Thay vì cache invalidation phức tạp, mình chấp nhận TTL 30 giây được không? Người dùng sẽ không nhận ra dữ liệu cũ ngắn như vậy.",
+          "highlights": [
+            "cache invalidation"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident",
+          "en": "Redis still held the old feature flags after the rollout, so we need to fix cache invalidation across all regions.",
+          "vi": "Redis vẫn giữ các feature flag cũ sau đợt triển khai, nên chúng ta cần sửa cache invalidation trên mọi region.",
+          "highlights": [
+            "cache invalidation"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a difficult problem you solved",
+          "en": "The hardest bug in my career was a cache invalidation issue, where users sometimes saw old data and I could only reproduce it after midnight.",
+          "vi": "Lỗi khó nhất trong sự nghiệp của tôi là vấn đề cache invalidation, khi người dùng thỉnh thoảng thấy dữ liệu cũ và tôi chỉ tái hiện được sau nửa đêm.",
+          "highlights": [
+            "cache invalidation"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – speed versus accuracy",
+          "en": "Developers who rely heavily on caching must invest in cache invalidation, otherwise faster pages may show outdated information and damage user trust.",
+          "vi": "Các lập trình viên dựa nhiều vào cache phải đầu tư vào cache invalidation, nếu không trang nhanh hơn có thể hiển thị thông tin lỗi thời và làm mất lòng tin người dùng.",
+          "highlights": [
+            "cache invalidation"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone app",
+          "en": "My banking app showed last week's balance until I pulled to refresh, which looks like a cache invalidation problem.",
+          "vi": "Ứng dụng ngân hàng hiện số dư tuần trước cho đến khi tôi kéo để làm mới, có vẻ là vấn đề cache invalidation.",
+          "highlights": [
+            "cache invalidation"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "stale data",
+          "meaningVi": "dữ liệu cũ",
+          "note": "Not an antonym, but the problem invalidation tries to prevent."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "invalidate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "vô hiệu hóa; làm cho cache mất hiệu lực"
+    },
+    {
+      "word": "invalidation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự vô hiệu hóa"
+    },
+    {
+      "word": "invalid",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không hợp lệ, hết hiệu lực"
+    },
+    {
+      "word": "cache",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bộ nhớ đệm"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "invalidate + the cache / a key",
+      "example": "Invalidate the cache after every write.",
+      "exampleVi": "Hãy vô hiệu hóa cache sau mỗi lần ghi."
+    },
+    {
+      "pattern": "cache invalidation + on + event",
+      "example": "We run cache invalidation on every product update.",
+      "exampleVi": "Chúng tôi chạy cache invalidation mỗi khi sản phẩm được cập nhật."
+    },
+    {
+      "pattern": "get + cache invalidation + right",
+      "example": "Getting cache invalidation right takes careful design.",
+      "exampleVi": "Làm đúng cache invalidation cần thiết kế cẩn thận."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to do a cache validation.",
+      "correct": "We need to do cache invalidation.",
+      "explanationVi": "Validation là kiểm tra hợp lệ; invalidation mới là làm cache mất hiệu lực."
+    },
+    {
+      "incorrect": "The cache invalidations is slow.",
+      "correct": "Cache invalidation is slow.",
+      "explanationVi": "Thường dùng như danh từ không đếm được; chia động từ số ít."
+    },
+    {
+      "incorrect": "The cache expired by the cache invalidation of the memory.",
+      "correct": "The cache entries were evicted because memory was full.",
+      "explanationVi": "Khi cache đầy và bị xóa mục cũ thì gọi là eviction, không phải invalidation."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "cache eviction",
+      "explanationVi": "Eviction xóa mục khỏi cache vì hết chỗ hoặc theo chính sách (LRU). Invalidation xóa vì dữ liệu gốc đã đổi nên bản sao sai.",
+      "example": "Eviction frees memory; invalidation restores correctness."
+    },
+    {
+      "word": "TTL expiry",
+      "explanationVi": "TTL expiry là mục hết hạn tự động theo thời gian, một chiến lược invalidation đơn giản. Cache invalidation rộng hơn, gồm cả xóa theo sự kiện.",
+      "example": "TTL expiry is passive, while event-based cache invalidation is active."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ kỹ thuật; thường xuất hiện trong design review, phỏng vấn system design và các câu đùa của lập trình viên.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. Phát âm cache là /kæʃ/ (không phải \"ca-shay\").",
+  "mnemonic": "Invalid (không còn hiệu lực) + -ation: làm cho bản sao trong cache \"hết hiệu lực\". Tưởng tượng dán nhãn \"hết hạn\" lên hộp sữa trong tủ lạnh.",
+  "usageNotes": [
+    "Câu đùa thường gặp: \"There are only two hard things in computer science: cache invalidation and naming things.\"",
+    "Ba cách phổ biến: TTL, xóa khi ghi (write-through/event), và đổi version trong khóa cache.",
+    "Khi phỏng vấn, nên nêu rõ đánh đổi giữa độ mới của dữ liệu (freshness) và hiệu năng."
+  ],
+  "relatedWords": [
+    "cache eviction",
+    "TTL",
+    "stale data",
+    "write-through",
+    "CDN purge"
+  ],
+  "tags": [
+    "performance",
+    "caching",
+    "distributed-systems"
+  ]
+}

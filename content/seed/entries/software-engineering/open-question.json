@@ -1,0 +1,244 @@
+{
+  "headword": "open question",
+  "lemma": "open question",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Decisions and unknowns",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌəʊ.pən ˈkwes.tʃən/",
+    "us": "/ˌoʊ.pən ˈkwes.tʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "about",
+          "whether"
+        ],
+        "notesVi": "Cụm danh từ đếm được: an open question, open questions. Mẫu: remain an open question; leave X as an open question; an open question about / whether ... Trong design doc có mục \"Open Questions\".",
+        "plural": "open questions"
+      },
+      "meaningVi": "Câu hỏi còn bỏ ngỏ (open question): vấn đề chưa có câu trả lời hoặc quyết định cuối cùng.",
+      "definitionEn": "A problem or issue that has not been answered or decided yet.",
+      "senseNoteVi": "Thường nằm ở cuối design doc/RFC (mục Open Questions), hoặc trong họp để đánh dấu những gì cần quyết định sau. Dùng khi chưa ai biết câu trả lời, không phải lúc ai đó quên trả lời. Cũng dùng trong khoa học và đời thường: It's still an open question whether...",
+      "synonyms": [
+        {
+          "word": "unresolved issue",
+          "meaningVi": "vấn đề chưa giải quyết",
+          "partOfSpeech": "NOUN",
+          "note": "Stresses that something is a problem that still needs a solution. An open question may just be missing information.",
+          "example": "The unresolved issues list is down to two items."
+        },
+        {
+          "word": "outstanding question",
+          "meaningVi": "câu hỏi còn tồn đọng",
+          "partOfSpeech": "NOUN",
+          "note": "Slightly formal; suggests that the question has been asked and is still waiting for an answer.",
+          "example": "There are three outstanding questions for the vendor."
+        },
+        {
+          "word": "unanswered question",
+          "meaningVi": "câu hỏi chưa được trả lời",
+          "partOfSpeech": "NOUN",
+          "note": "Close in meaning, but it can be a question that nobody can answer, while an open question is often one the team will decide.",
+          "example": "The report leaves several unanswered questions."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "remain an open question",
+          "meaningVi": "vẫn còn bỏ ngỏ",
+          "example": "How we handle account deletion remains an open question.",
+          "exampleVi": "Cách chúng ta xử lý việc xóa tài khoản vẫn còn bỏ ngỏ.",
+          "highlights": [
+            "remains an open question"
+          ]
+        },
+        {
+          "phrase": "leave something as an open question",
+          "meaningVi": "để lại như một câu hỏi bỏ ngỏ",
+          "example": "Let's leave the pricing model as an open question and decide next week.",
+          "exampleVi": "Hãy để mô hình giá như một câu hỏi bỏ ngỏ và quyết định vào tuần sau.",
+          "highlights": [
+            "leave the pricing model as an open question"
+          ]
+        },
+        {
+          "phrase": "list the open questions",
+          "meaningVi": "liệt kê các câu hỏi bỏ ngỏ",
+          "example": "At the end of the doc, list the open questions for the team.",
+          "exampleVi": "Ở cuối tài liệu, hãy liệt kê các câu hỏi bỏ ngỏ cho nhóm.",
+          "highlights": [
+            "list the open questions"
+          ]
+        },
+        {
+          "phrase": "it is still an open question",
+          "meaningVi": "vẫn là một câu hỏi bỏ ngỏ",
+          "example": "It is still an open question whether the cache will survive a restart.",
+          "exampleVi": "Việc cache có sống sót sau khi khởi động lại hay không vẫn là một câu hỏi bỏ ngỏ.",
+          "highlights": [
+            "still an open question"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Reading a design doc",
+          "en": "The proposal looks solid, but the section on data retention is an open question, so please don't treat it as decided.",
+          "vi": "Đề xuất trông chắc chắn, nhưng phần lưu giữ dữ liệu là một câu hỏi bỏ ngỏ, nên đừng coi nó là đã quyết.",
+          "highlights": [
+            "an open question"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "End of a planning meeting",
+          "en": "Before we wrap up, let me write down the open questions: who owns the alerts, and where do we store the secrets?",
+          "vi": "Trước khi kết thúc, để tôi ghi lại các câu hỏi bỏ ngỏ: ai sở hữu các cảnh báo, và chúng ta lưu secret ở đâu?",
+          "highlights": [
+            "open questions"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Async design discussion",
+          "en": "One open question is whether the batch job should be retried automatically; I'd like Linh's view on it.",
+          "vi": "Một câu hỏi bỏ ngỏ là liệu batch job có nên tự thử lại không; tôi muốn nghe ý kiến của Linh.",
+          "highlights": [
+            "open question"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and the future",
+          "en": "How artificial intelligence will change jobs is still an open question, because nobody knows how fast it will develop.",
+          "vi": "Trí tuệ nhân tạo sẽ thay đổi công việc thế nào vẫn là một câu hỏi bỏ ngỏ, vì không ai biết nó phát triển nhanh đến đâu.",
+          "highlights": [
+            "an open question"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Science – the future of work",
+          "en": "Whether remote work permanently improves productivity remains an open question, since the available studies cover only a short period.",
+          "vi": "Việc làm từ xa có thực sự nâng cao năng suất lâu dài hay không vẫn là một câu hỏi bỏ ngỏ, vì các nghiên cứu hiện có chỉ bao quát khoảng thời gian ngắn.",
+          "highlights": [
+            "an open question"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a weekend",
+          "en": "Where we stay on Saturday night is still an open question, because the hotel hasn't replied.",
+          "vi": "Chỗ chúng tôi ở tối thứ Bảy vẫn còn bỏ ngỏ, vì khách sạn chưa trả lời.",
+          "highlights": [
+            "an open question"
+          ]
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "open",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "mở, bỏ ngỏ"
+    },
+    {
+      "word": "question",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "câu hỏi"
+    },
+    {
+      "word": "open-ended",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không có đáp án cố định"
+    },
+    {
+      "word": "open question",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "câu hỏi bỏ ngỏ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "It is an open question whether / how + clause",
+      "example": "It is an open question whether we need sharding.",
+      "exampleVi": "Việc chúng ta có cần sharding hay không vẫn bỏ ngỏ."
+    },
+    {
+      "pattern": "X remains an open question",
+      "example": "The release date remains an open question.",
+      "exampleVi": "Ngày phát hành vẫn còn bỏ ngỏ."
+    },
+    {
+      "pattern": "an open question about + noun",
+      "example": "There's an open question about ownership.",
+      "exampleVi": "Có một câu hỏi bỏ ngỏ về quyền sở hữu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This is an open question, please answer it.",
+      "correct": "This is a question for the team to answer.",
+      "explanationVi": "Open question nghĩa là chưa có đáp án, không phải câu hỏi mở theo kiểu \"trả lời đi\"."
+    },
+    {
+      "incorrect": "It is open question.",
+      "correct": "It is an open question.",
+      "explanationVi": "Cần mạo từ an trước danh từ đếm được số ít."
+    },
+    {
+      "incorrect": "We have many opened questions.",
+      "correct": "We have many open questions.",
+      "explanationVi": "Dùng tính từ open, không dùng opened."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "open-ended question",
+      "explanationVi": "Open-ended question: câu hỏi cho phép trả lời tự do (trong khảo sát, phỏng vấn). Open question: chưa có đáp án hoặc chưa quyết.",
+      "example": "The interview used open-ended questions, but whether to hire remains an open question."
+    },
+    {
+      "word": "rhetorical question",
+      "explanationVi": "Rhetorical question: câu hỏi chỉ để nhấn mạnh, không cần trả lời. Open question: thật sự cần trả lời nhưng chưa có.",
+      "example": "'Who knows?' is a rhetorical question; the budget is an open question."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được cả trong văn nói trang trọng lẫn văn viết; trong tài liệu kỹ thuật là mục tiêu chuẩn \"Open Questions\".",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Câu hỏi còn \"mở cửa\" (open): chưa đóng lại, vì chưa có đáp án.",
+  "usageNotes": [
+    "Cuối design doc hay RFC thường có mục \"Open Questions\" để nhóm cùng trả lời.",
+    "Trong họp nói \"Let's park that as an open question\" để dời quyết định mà không bỏ quên.",
+    "Cụm \"It remains an open question whether...\" rất hữu ích trong IELTS Writing."
+  ],
+  "relatedWords": [
+    "design doc",
+    "decision",
+    "unresolved",
+    "assumption",
+    "trade-off"
+  ],
+  "tags": [
+    "design",
+    "documentation",
+    "decision-making"
+  ]
+}

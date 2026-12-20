@@ -1,0 +1,246 @@
+{
+  "headword": "harden",
+  "lemma": "harden",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Making systems more secure",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈhɑː.dən/",
+    "us": "/ˈhɑːr.dən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "hardens",
+          "pastSimple": "hardened",
+          "pastParticiple": "hardened",
+          "presentParticiple": "hardening",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "against"
+        ],
+        "notesVi": "Trong bảo mật là ngoại động từ: harden a server, harden the configuration. Giới từ against + mối đe dọa. Tính từ hardened (a hardened image); danh từ hardening (server hardening). Nghĩa thường ngày harden cũng là nội động từ (the glue hardens)."
+      },
+      "meaningVi": "Gia cố, làm cứng (bảo mật): giảm điểm yếu của hệ thống bằng cách tắt thứ không cần, siết cấu hình và vá lỗi để khó bị tấn công hơn.",
+      "definitionEn": "To make a system harder to attack by switching off what is not needed, tightening its settings and fixing known weaknesses.",
+      "senseNoteVi": "Hardening là việc làm chủ động trước khi bị tấn công: tắt dịch vụ thừa, xóa tài khoản mặc định, siết quyền, bật log, cập nhật bản vá. Thường làm theo checklist chuẩn (ví dụ CIS Benchmarks). Nghĩa thường ngày là làm cho cứng hơn (hardened concrete) hoặc trở nên cứng rắn hơn về thái độ.",
+      "synonyms": [
+        {
+          "word": "fortify",
+          "meaningVi": "củng cố, gia cố",
+          "partOfSpeech": "VERB",
+          "note": "Trang trọng hơn và gợi hình ảnh pháo đài; hay dùng nghĩa bóng. Không phải thuật ngữ kỹ thuật chuẩn.",
+          "example": "The team fortified the gateway after the attack."
+        },
+        {
+          "word": "secure",
+          "meaningVi": "bảo mật, làm cho an toàn",
+          "partOfSpeech": "VERB",
+          "note": "Rộng hơn: secure có thể là làm cho an toàn nói chung. Harden chỉ rõ việc giảm điểm yếu của cấu hình hiện có.",
+          "example": "We need to secure the admin panel behind single sign-on."
+        },
+        {
+          "word": "lock down",
+          "meaningVi": "khóa chặt, siết chặt",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Thân mật hơn; nghĩa mạnh về việc hạn chế quyền truy cập tối đa, có thể làm giảm tiện lợi.",
+          "example": "We locked down the production accounts after the audit."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "harden a server",
+          "meaningVi": "gia cố một máy chủ",
+          "example": "Our checklist to harden a server starts with disabling password login over SSH.",
+          "exampleVi": "Checklist của chúng tôi để gia cố một máy chủ bắt đầu bằng việc tắt đăng nhập bằng mật khẩu qua SSH.",
+          "highlights": [
+            "harden a server"
+          ]
+        },
+        {
+          "phrase": "harden against attacks",
+          "meaningVi": "gia cố để chống tấn công",
+          "example": "The login service was hardened against brute-force attacks with rate limiting.",
+          "exampleVi": "Dịch vụ đăng nhập được gia cố để chống tấn công dò mật khẩu bằng giới hạn tần suất.",
+          "highlights": [
+            "hardened against brute-force attacks"
+          ]
+        },
+        {
+          "phrase": "a hardened image",
+          "meaningVi": "một image đã được gia cố",
+          "example": "We build every container from a hardened image that contains only the runtime.",
+          "exampleVi": "Chúng tôi xây mọi container từ một image đã gia cố chỉ chứa runtime.",
+          "highlights": [
+            "a hardened image"
+          ]
+        },
+        {
+          "phrase": "harden the configuration",
+          "meaningVi": "siết cấu hình",
+          "example": "After the scan, we hardened the configuration of the load balancer.",
+          "exampleVi": "Sau lần quét, chúng tôi siết cấu hình của load balancer.",
+          "highlights": [
+            "hardened the configuration"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Next sprint we will harden the staging cluster: remove the default accounts, close unused ports and turn on audit logging.",
+          "vi": "Sprint sau chúng ta sẽ gia cố cluster staging: xóa tài khoản mặc định, đóng các cổng không dùng và bật audit logging.",
+          "highlights": [
+            "harden"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-incident review",
+          "en": "The attackers got in through a test service nobody had hardened, so hardening is now part of our launch checklist.",
+          "vi": "Kẻ tấn công vào qua một dịch vụ test mà không ai gia cố, nên việc gia cố giờ là một phần của checklist ra mắt.",
+          "highlights": [
+            "hardened",
+            "hardening"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security audit",
+          "en": "The auditor praised how well the API gateway was hardened against injection attacks and abusive traffic.",
+          "vi": "Kiểm toán viên khen API gateway được gia cố tốt như thế nào trước tấn công injection và lưu lượng lạm dụng.",
+          "highlights": [
+            "hardened"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you prepared for something",
+          "en": "Before a long trip I hardened my phone by updating it, turning on two-factor authentication and deleting apps that I never use.",
+          "vi": "Trước một chuyến đi dài, tôi đã gia cố điện thoại bằng cách cập nhật nó, bật xác thực hai yếu tố và xóa các ứng dụng tôi không bao giờ dùng.",
+          "highlights": [
+            "hardened"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – critical infrastructure",
+          "en": "Governments should invest in hardening hospitals and power grids against cyber attacks, because failures there put lives at risk.",
+          "vi": "Các chính phủ nên đầu tư vào việc gia cố bệnh viện và lưới điện trước các cuộc tấn công mạng, vì sự cố ở đó đe dọa tính mạng.",
+          "highlights": [
+            "hardening"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home improvement",
+          "en": "We hardened the front door with a metal frame and a second lock after the break-ins in our street.",
+          "vi": "Chúng tôi gia cố cửa trước bằng khung kim loại và một ổ khóa thứ hai sau các vụ đột nhập trên phố nhà mình.",
+          "highlights": [
+            "hardened"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "weaken",
+          "meaningVi": "làm yếu đi",
+          "note": "Làm giảm khả năng chống lại tấn công, ví dụ bằng cách nới cấu hình."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "harden",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gia cố, làm cứng"
+    },
+    {
+      "word": "hardening",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc gia cố (server hardening)"
+    },
+    {
+      "word": "hardened",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã được gia cố; cứng cỏi"
+    },
+    {
+      "word": "hard",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "cứng; khó"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "harden + something + against + threat",
+      "example": "We hardened the API against abuse.",
+      "exampleVi": "Chúng tôi gia cố API để chống lạm dụng."
+    },
+    {
+      "pattern": "a hardened + noun",
+      "example": "Use a hardened base image for every service.",
+      "exampleVi": "Hãy dùng một base image đã gia cố cho mọi dịch vụ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to hard the server.",
+      "correct": "We need to harden the server.",
+      "explanationVi": "Hard là tính từ; động từ là harden (thêm -en)."
+    },
+    {
+      "incorrect": "We hardened the server to attacks.",
+      "correct": "We hardened the server against attacks.",
+      "explanationVi": "Giới từ đúng là against."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "patch",
+      "explanationVi": "Patch là vá một lỗ hổng cụ thể bằng bản cập nhật. Harden là việc rộng hơn: tắt thứ thừa, siết cấu hình, giảm bề mặt tấn công; vá lỗi chỉ là một phần.",
+      "example": "We patched the library last week, but we are still hardening the server image."
+    },
+    {
+      "word": "toughen",
+      "explanationVi": "Toughen là từ đời thường nghĩa làm cho chắc, nghiêm hơn (toughen the rules). Harden là cách nói chuẩn khi nói về bảo mật hệ thống.",
+      "example": "The council toughened the rules, while the engineers hardened the servers."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ kỹ thuật rất phổ biến trong DevOps và bảo mật. Hay xuất hiện ở dạng danh từ hardening và tính từ hardened (hardened image).",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; khác ở phát âm: UK /ˈhɑː.dən/, US /ˈhɑːr.dən/ (có âm r).",
+  "mnemonic": "Hard + -en = làm cho cứng. Server như vỏ trứng; hardening là làm vỏ dày hơn, ít khe nứt hơn.",
+  "usageNotes": [
+    "Checklist hardening thường gồm: tắt dịch vụ thừa, đổi mật khẩu mặc định, siết quyền, bật log, cập nhật phần mềm.",
+    "Hay gặp ở các cụm: server hardening, container hardening, OS hardening.",
+    "Cần cân bằng: hardening quá mức có thể làm hệ thống khó dùng hoặc khó vận hành."
+  ],
+  "relatedWords": [
+    "attack surface",
+    "patch",
+    "least privilege",
+    "baseline",
+    "CIS benchmark"
+  ],
+  "tags": [
+    "security",
+    "devops",
+    "infrastructure"
+  ]
+}

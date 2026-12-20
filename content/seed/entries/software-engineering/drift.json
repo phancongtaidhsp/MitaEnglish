@@ -1,0 +1,354 @@
+{
+  "headword": "drift",
+  "lemma": "drift",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Deployment",
+  "subtopic": "Configuration and schema drift",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/drɪft/",
+    "us": "/drɪft/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "between",
+          "from"
+        ],
+        "notesVi": "Danh từ không đếm được trong nghĩa kỹ thuật (configuration drift, schema drift); đôi khi đếm được: small drifts. Mẫu: drift between A and B; drift from the baseline."
+      },
+      "meaningVi": "Sự lệch dần (drift): tình trạng cấu hình, schema hay dữ liệu thực tế của hệ thống dần khác đi so với trạng thái mong muốn hoặc đã được ghi lại.",
+      "definitionEn": "A slow, unplanned change that makes a system's real state different from the state it was designed or documented to have.",
+      "senseNoteVi": "Dùng nhiều trong DevOps và dữ liệu: configuration drift (ai đó sửa server bằng tay), schema drift (database mỗi môi trường một khác), data drift / model drift trong ML. Điểm đặc trưng là thay đổi diễn ra từ từ, không ai chủ ý, thường chỉ phát hiện khi có sự cố hoặc khi chạy công cụ so sánh.",
+      "synonyms": [
+        {
+          "word": "divergence",
+          "meaningVi": "sự khác biệt dần",
+          "partOfSpeech": "NOUN",
+          "note": "Neutral and broader. Divergence can be deliberate (two branches diverging); drift is slow and unplanned.",
+          "example": "The divergence between the two branches made the merge painful."
+        },
+        {
+          "word": "deviation",
+          "meaningVi": "sự sai lệch",
+          "partOfSpeech": "NOUN",
+          "note": "Describes any difference from a standard, often a single measurable one. Drift implies it grows over time.",
+          "example": "Any deviation from the approved template triggers a review."
+        },
+        {
+          "word": "mismatch",
+          "meaningVi": "sự không khớp",
+          "partOfSpeech": "NOUN",
+          "note": "Describes the result at one moment, not the gradual process that caused it.",
+          "example": "There is a version mismatch between the client and the server."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "configuration drift",
+          "meaningVi": "sự lệch cấu hình",
+          "example": "Manual hotfixes on the servers caused configuration drift, so no two machines behaved the same.",
+          "exampleVi": "Các bản hotfix thủ công trên server gây ra configuration drift, nên không hai máy nào hoạt động giống nhau.",
+          "highlights": [
+            "configuration drift"
+          ]
+        },
+        {
+          "phrase": "schema drift",
+          "meaningVi": "sự lệch schema",
+          "example": "Schema drift between staging and production is one reason our migrations fail.",
+          "exampleVi": "Schema drift giữa staging và production là một lý do khiến migration của chúng tôi thất bại.",
+          "highlights": [
+            "Schema drift"
+          ]
+        },
+        {
+          "phrase": "detect drift",
+          "meaningVi": "phát hiện sự lệch",
+          "example": "The pipeline runs nightly to detect drift in our cloud resources.",
+          "exampleVi": "Pipeline chạy hằng đêm để phát hiện drift trong các tài nguyên cloud của chúng tôi.",
+          "highlights": [
+            "detect drift"
+          ]
+        },
+        {
+          "phrase": "data drift",
+          "meaningVi": "sự lệch dữ liệu (ML)",
+          "example": "Data drift made the model less accurate after the new app release.",
+          "exampleVi": "Data drift khiến mô hình kém chính xác hơn sau bản phát hành app mới.",
+          "highlights": [
+            "Data drift"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Infrastructure review",
+          "en": "Terraform shows that someone edited a security group in the console, which is classic configuration drift.",
+          "vi": "Terraform cho thấy ai đó đã sửa một security group trên console, đây là configuration drift điển hình.",
+          "highlights": [
+            "configuration drift"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pre-deployment check",
+          "en": "Before we deploy, let's check for schema drift, because the staging database has two columns that production doesn't.",
+          "vi": "Trước khi deploy, hãy kiểm tra schema drift, vì database staging có hai cột mà production không có.",
+          "highlights": [
+            "schema drift"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design doc discussion",
+          "en": "The main reason to move to infrastructure as code is to stop drift: the repository becomes the single source of truth.",
+          "vi": "Lý do chính để chuyển sang infrastructure as code là chấm dứt drift: repository trở thành nguồn sự thật duy nhất.",
+          "highlights": [
+            "drift"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "consistency",
+          "meaningVi": "sự nhất quán",
+          "note": "The state where environments stay the same as the declared configuration."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "drifts",
+          "pastSimple": "drifted",
+          "pastParticiple": "drifted",
+          "presentParticiple": "drifting",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "away from",
+          "towards",
+          "into",
+          "off"
+        ],
+        "notesVi": "Nội động từ, thường đi với giới từ chỉ hướng: drift away from, drift towards, drift into. Có thể mang nghĩa tiêu cực (đi chệch) hoặc trung tính (trôi dần)."
+      },
+      "meaningVi": "Trôi dần, dần dần lệch đi (drift): thay đổi hoặc di chuyển chậm, không có chủ ý rõ ràng.",
+      "definitionEn": "To move or change slowly and gradually without a clear plan or control.",
+      "senseNoteVi": "Nghĩa chung, thường chỉ sự việc đi chệch hướng từ từ mà không ai để ý: dự án trôi khỏi mục tiêu, cuộc họp lạc đề, hai bên xa dần nhau. Nhớ phân biệt với cụm drift apart (xa cách dần) và drift off (ngủ thiếp đi) đã có mục riêng.",
+      "synonyms": [
+        {
+          "word": "stray",
+          "meaningVi": "đi lạc, chệch",
+          "partOfSpeech": "VERB",
+          "note": "Often suggests leaving the right path or topic, sometimes by choice. Drift is slower and has no clear moment of leaving.",
+          "example": "Let's not stray from the agenda."
+        },
+        {
+          "word": "wander",
+          "meaningVi": "đi lang thang, lạc",
+          "partOfSpeech": "VERB",
+          "note": "Moves without a fixed direction. It is more physical or about attention, less about gradual change.",
+          "example": "My mind wandered during the long demo."
+        },
+        {
+          "word": "diverge",
+          "meaningVi": "tách ra, rẽ khác",
+          "partOfSpeech": "VERB",
+          "note": "More formal and neutral. It is a plain difference in paths, without the idea of passive, slow movement.",
+          "example": "The two services diverged after the team split."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "drift away from",
+          "meaningVi": "dần xa rời",
+          "example": "Over six months the project drifted away from its original goals.",
+          "exampleVi": "Trong sáu tháng, dự án dần xa rời các mục tiêu ban đầu.",
+          "highlights": [
+            "drifted away from"
+          ]
+        },
+        {
+          "phrase": "drift off topic",
+          "meaningVi": "lạc đề dần",
+          "example": "The design review kept drifting off topic into naming arguments.",
+          "exampleVi": "Buổi design review cứ lạc đề dần sang những tranh cãi về cách đặt tên.",
+          "highlights": [
+            "drifting off topic"
+          ]
+        },
+        {
+          "phrase": "drift out of sync",
+          "meaningVi": "dần mất đồng bộ",
+          "example": "The clocks on the two nodes drifted out of sync.",
+          "exampleVi": "Đồng hồ của hai node dần mất đồng bộ.",
+          "highlights": [
+            "drifted out of sync"
+          ]
+        },
+        {
+          "phrase": "let something drift",
+          "meaningVi": "để cái gì trôi đi",
+          "example": "If we let the scope drift, we will miss the release date.",
+          "exampleVi": "Nếu để phạm vi trôi đi, chúng ta sẽ trễ ngày phát hành.",
+          "highlights": [
+            "let the scope drift"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint retrospective",
+          "en": "Looking back, our sprint goal slowly drifted away from the customer problem and became a technical clean-up.",
+          "vi": "Nhìn lại, mục tiêu sprint của chúng ta dần xa vấn đề của khách hàng và trở thành một đợt dọn dẹp kỹ thuật.",
+          "highlights": [
+            "drifted away from"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily meeting",
+          "en": "Sorry to interrupt, but we're drifting off topic, and I'd like to finish the incident review first.",
+          "vi": "Xin lỗi vì ngắt lời, nhưng chúng ta đang lạc đề dần và tôi muốn xong phần incident review trước.",
+          "highlights": [
+            "drifting off topic"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a goal you gave up",
+          "en": "I wanted to learn Japanese, but I didn't make a firm plan, so I just drifted away from it after a few months.",
+          "vi": "Tôi muốn học tiếng Nhật, nhưng không lập kế hoạch rõ ràng, nên chỉ vài tháng sau tôi dần bỏ nó.",
+          "highlights": [
+            "drifted away from"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society – online communication",
+          "en": "Without a shared set of facts, public debate can drift towards extreme positions, because people mostly read opinions that match their own.",
+          "vi": "Khi thiếu một nền tảng sự thật chung, tranh luận công chúng có thể dần nghiêng về các quan điểm cực đoan, vì người ta chủ yếu đọc những ý kiến giống mình.",
+          "highlights": [
+            "drift towards"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weekend by the lake",
+          "en": "The boat drifted slowly across the lake while we ate our lunch.",
+          "vi": "Chiếc thuyền trôi chậm trên hồ trong lúc chúng tôi ăn trưa.",
+          "highlights": [
+            "drifted"
+          ]
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "drift",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự lệch dần; sự trôi"
+    },
+    {
+      "word": "drift",
+      "partOfSpeech": "VERB",
+      "meaningVi": "trôi dần, lệch dần"
+    },
+    {
+      "word": "drifting",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đang trôi"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "drift between X and Y",
+      "example": "There is drift between the Terraform code and the real cloud account.",
+      "exampleVi": "Có drift giữa code Terraform và tài khoản cloud thật."
+    },
+    {
+      "pattern": "drift away from + noun",
+      "example": "The API has drifted away from its documentation.",
+      "exampleVi": "API đã dần xa rời tài liệu của nó."
+    },
+    {
+      "pattern": "detect / prevent drift",
+      "example": "We use a nightly job to detect drift.",
+      "exampleVi": "Chúng tôi dùng một job hằng đêm để phát hiện drift."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have a drift in our servers.",
+      "correct": "We have configuration drift in our servers.",
+      "explanationVi": "Trong nghĩa kỹ thuật nên dùng cụm cố định configuration drift / schema drift và thường là danh từ không đếm được."
+    },
+    {
+      "incorrect": "The project drifted to the original goal.",
+      "correct": "The project drifted away from the original goal.",
+      "explanationVi": "Drift cần giới từ chỉ hướng phù hợp: away from (xa khỏi), towards (về phía)."
+    },
+    {
+      "incorrect": "The environments are drifting apart each other.",
+      "correct": "The environments are drifting apart.",
+      "explanationVi": "Drift apart không đi với tân ngữ; hai bên xa nhau là chủ ngữ số nhiều."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "drift apart",
+      "explanationVi": "Drift apart: hai người hoặc hai thứ xa cách dần (quan hệ, nhóm). Drift (kỹ thuật): thực tế lệch dần khỏi trạng thái chuẩn.",
+      "example": "The two friends drifted apart; the two environments drifted from the baseline."
+    },
+    {
+      "word": "drift off",
+      "explanationVi": "Drift off: dần chìm vào giấc ngủ. Không liên quan đến cấu hình hệ thống.",
+      "example": "I drifted off during the long meeting."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Nghĩa kỹ thuật (configuration drift, schema drift) là thuật ngữ DevOps/dữ liệu; nghĩa chung dùng được trong cả văn nói và văn viết.",
+  "ukUsNote": "Cách viết và phát âm giống nhau ở Anh và Mỹ.",
+  "mnemonic": "Drift = trôi dạt như chiếc thuyền không neo: server không được \"neo\" bằng code nên cứ trôi khỏi cấu hình chuẩn.",
+  "usageNotes": [
+    "Trong DevOps hãy nói \"configuration drift\" khi thực tế khác với code định nghĩa hạ tầng (infrastructure as code).",
+    "Công cụ như Terraform plan có thể giúp phát hiện drift; cách phòng tránh là hạn chế sửa tay trên production.",
+    "Trong ML, data drift và model drift nói về dữ liệu hoặc hiệu năng mô hình thay đổi theo thời gian."
+  ],
+  "relatedWords": [
+    "configuration drift",
+    "infrastructure as code",
+    "baseline",
+    "source of truth",
+    "rollback"
+  ],
+  "tags": [
+    "devops",
+    "infrastructure",
+    "reliability"
+  ]
+}

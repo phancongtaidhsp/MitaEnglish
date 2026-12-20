@@ -1,0 +1,246 @@
+{
+  "headword": "cutover",
+  "lemma": "cutover",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Migration",
+  "subtopic": "Switching from an old system to a new one",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈkʌt.əʊ.və/",
+    "us": "/ˈkʌt.oʊ.vɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "BOTH",
+        "verbForms": null,
+        "prepositions": [
+          "to",
+          "from",
+          "of"
+        ],
+        "notesVi": "Danh từ, đếm được khi nói một lần chuyển đổi cụ thể (the cutover is on Saturday; two cutovers) và không đếm được khi nói chung. Viết liền một từ. Động từ cụm tương ứng là cut over (tách hai từ): we will cut over to the new database at midnight. Giới từ: cut over to + hệ thống mới, cutover from A to B. Tính từ ghép: a cutover plan, cutover window."
+      },
+      "meaningVi": "Thời điểm chuyển đổi (cutover): lúc chính thức ngừng dùng hệ thống cũ và bắt đầu dùng hệ thống mới, thường theo kế hoạch chi tiết.",
+      "definitionEn": "The planned moment or process when people stop using an old system and start using a new one.",
+      "senseNoteVi": "Cutover là bước quyết định của một dự án di chuyển: sau khi dữ liệu đã được sao chép và hệ thống mới đã được kiểm thử, ta chuyển lưu lượng sang hệ thống mới. Thường có cutover plan, cutover window (khung giờ chuyển đổi), rollback plan và đội trực. Phân biệt với động từ cụm cut over: cutover là danh từ liền, cut over là động từ tách (we cut over to the new cluster). Ngoài IT, cutover còn dùng trong sản xuất, xây dựng.",
+      "synonyms": [
+        {
+          "word": "switchover",
+          "meaningVi": "sự chuyển đổi",
+          "partOfSpeech": "NOUN",
+          "note": "Almost the same and very common. Switchover may also mean a planned swap between two working systems, like a database failover test.",
+          "example": "The switchover to the new database took eleven minutes."
+        },
+        {
+          "word": "changeover",
+          "meaningVi": "sự chuyển đổi",
+          "partOfSpeech": "NOUN",
+          "note": "Less technical and used in many fields, for example a changeover to a new work shift or timetable.",
+          "example": "The changeover to the new payroll system happens at the end of the month."
+        },
+        {
+          "word": "go-live",
+          "meaningVi": "thời điểm đưa vào hoạt động",
+          "partOfSpeech": "NOUN",
+          "note": "The moment the new system opens to real users. A cutover is the switch itself; go-live is the result seen by users.",
+          "example": "Go-live is planned for next Monday."
+        },
+        {
+          "word": "migration",
+          "meaningVi": "di chuyển hệ thống",
+          "partOfSpeech": "NOUN",
+          "note": "Migration is the whole project of moving data and services; cutover is one step in it.",
+          "example": "The migration lasted three months, but the cutover took only one night."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "plan the cutover",
+          "meaningVi": "lập kế hoạch cutover",
+          "example": "We need to plan the cutover carefully, because the old system will be switched off.",
+          "exampleVi": "Chúng ta cần lập kế hoạch cutover cẩn thận, vì hệ thống cũ sẽ bị tắt.",
+          "highlights": [
+            "plan the cutover"
+          ]
+        },
+        {
+          "phrase": "a cutover window",
+          "meaningVi": "khung giờ cutover",
+          "example": "The cutover window is Sunday from 2 a.m. to 5 a.m. Vietnam time.",
+          "exampleVi": "Khung giờ cutover là Chủ nhật từ 2 đến 5 giờ sáng giờ Việt Nam.",
+          "highlights": [
+            "cutover window"
+          ]
+        },
+        {
+          "phrase": "the cutover to the new platform",
+          "meaningVi": "cutover sang nền tảng mới",
+          "example": "The cutover to the new platform went without a single failed request.",
+          "exampleVi": "Việc cutover sang nền tảng mới diễn ra mà không có một request nào thất bại.",
+          "highlights": [
+            "cutover to the new platform"
+          ]
+        },
+        {
+          "phrase": "a cutover plan",
+          "meaningVi": "kế hoạch cutover",
+          "example": "Please review the cutover plan and add the missing rollback steps.",
+          "exampleVi": "Vui lòng xem lại kế hoạch cutover và bổ sung các bước rollback còn thiếu.",
+          "highlights": [
+            "cutover plan"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Migration planning",
+          "en": "The cutover is scheduled for Saturday night, and every service owner must be on call during the window.",
+          "vi": "Việc cutover được lên lịch vào tối thứ Bảy, và mọi chủ sở hữu dịch vụ phải trực trong suốt khung giờ đó.",
+          "highlights": [
+            "cutover"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Go/no-go meeting",
+          "en": "Before we approve the cutover, can someone confirm the data in both databases matches?",
+          "vi": "Trước khi chúng ta duyệt cutover, ai đó có thể xác nhận dữ liệu trong hai cơ sở dữ liệu khớp nhau không?",
+          "highlights": [
+            "cutover"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-migration review",
+          "en": "During the cutover we paused writes for four minutes, then pointed all traffic to the new cluster.",
+          "vi": "Trong lúc cutover, chúng tôi tạm dừng việc ghi trong bốn phút, sau đó chuyển toàn bộ lưu lượng sang cụm mới.",
+          "highlights": [
+            "cutover"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a project you are proud of",
+          "en": "The hardest part was the cutover, because we had to move millions of records overnight without anyone noticing.",
+          "vi": "Phần khó nhất là cutover, vì chúng tôi phải chuyển hàng triệu bản ghi qua đêm mà không ai nhận ra.",
+          "highlights": [
+            "cutover"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Digital transformation in business",
+          "en": "A poorly planned cutover from legacy software to a modern system can interrupt services, so careful testing is essential before any switch.",
+          "vi": "Một cutover được lên kế hoạch kém từ phần mềm cũ sang hệ thống hiện đại có thể làm gián đoạn dịch vụ, nên việc kiểm thử cẩn thận là cần thiết trước bất kỳ lần chuyển đổi nào.",
+          "highlights": [
+            "cutover"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home internet",
+          "en": "The cutover to the new fibre line was supposed to take an hour, but we had no internet for the whole afternoon.",
+          "vi": "Việc chuyển sang đường cáp quang mới lẽ ra mất một giờ, nhưng chúng tôi mất mạng cả buổi chiều.",
+          "highlights": [
+            "cutover"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "cutover",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thời điểm/quá trình chuyển đổi"
+    },
+    {
+      "word": "cut over",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chuyển sang (hệ thống mới)"
+    },
+    {
+      "word": "cut-over",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "dùng khi viết có gạch nối ở một số văn bản"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "cut over + to + new system",
+      "example": "We will cut over to the new cluster at midnight.",
+      "exampleVi": "Chúng tôi sẽ chuyển sang cụm mới lúc nửa đêm."
+    },
+    {
+      "pattern": "the cutover + from A + to B",
+      "example": "The cutover from on-premise to the cloud",
+      "exampleVi": "Quá trình chuyển từ hạ tầng tại chỗ lên đám mây"
+    },
+    {
+      "pattern": "cutover + window/plan/date",
+      "example": "The cutover date is fixed.",
+      "exampleVi": "Ngày cutover đã được ấn định."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We will cutover tonight.",
+      "correct": "We will cut over tonight. (verb) / The cutover is tonight. (noun)",
+      "explanationVi": "Động từ viết tách hai từ cut over; cutover liền là danh từ."
+    },
+    {
+      "incorrect": "The cutover of the system was seamless to the new one.",
+      "correct": "The cutover to the new system was seamless.",
+      "explanationVi": "Dùng cutover to + hệ thống mới, không dùng to ở cuối câu như vậy."
+    },
+    {
+      "incorrect": "We cut over from the traffic.",
+      "correct": "We cut over the traffic to the new service.",
+      "explanationVi": "Cut over có thể có tân ngữ: cut over the traffic (to ...). Cần nêu hệ thống đích."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "migration",
+      "explanationVi": "Migration là toàn bộ quá trình (copy dữ liệu, kiểm thử, chuyển đổi). Cutover chỉ là khoảnh khắc chuyển chính thức.",
+      "example": "The migration took months; the cutover took an hour."
+    },
+    {
+      "word": "go-live",
+      "explanationVi": "Go-live nói đến lúc người dùng thật bắt đầu dùng, nhìn từ phía người dùng; cutover nhìn từ phía kỹ thuật là công đoạn chuyển.",
+      "example": "Cutover happens first, then we announce go-live."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật phổ biến trong IT, vận hành, ngân hàng và xây dựng. Dùng nhiều trong họp lập kế hoạch và tài liệu dự án.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; phát âm cuối khác nhau: UK /ˈkʌt.əʊ.və/, US /ˈkʌt.oʊ.vɚ/. Cả hai cùng dùng cut over cho động từ.",
+  "mnemonic": "Cut = cắt, over = sang: cắt dây nối hệ thống cũ rồi nối sang hệ thống mới, giống như chuyển điện từ nguồn này sang nguồn khác.",
+  "usageNotes": [
+    "Trong họp kế hoạch: Let's agree on the cutover window and the rollback criteria.",
+    "Nhớ cut over (động từ tách) và cutover (danh từ liền).",
+    "Hay đi cùng go/no-go decision và rollback plan."
+  ],
+  "relatedWords": [
+    "migration",
+    "go-live",
+    "rollback",
+    "freeze",
+    "downtime",
+    "switchover"
+  ],
+  "tags": [
+    "migration",
+    "release",
+    "planning"
+  ]
+}

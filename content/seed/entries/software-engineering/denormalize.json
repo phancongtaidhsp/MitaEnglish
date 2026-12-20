@@ -1,0 +1,247 @@
+{
+  "headword": "denormalize",
+  "lemma": "denormalize",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Data",
+  "subtopic": "Database design trade-offs",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/diːˈnɔː.mə.laɪz/",
+    "us": "/diːˈnɔːr.mə.laɪz/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "denormalizes",
+          "pastSimple": "denormalized",
+          "pastParticiple": "denormalized",
+          "presentParticiple": "denormalizing",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "into"
+        ],
+        "notesVi": "Ngoại động từ: denormalize + bảng/dữ liệu (denormalize the table). Thường đi với for + mục đích (denormalize for read performance) hoặc into (denormalize into one table). Danh từ: denormalization. Trọng âm: de-NOR-ma-lize."
+      },
+      "meaningVi": "Denormalize (phi chuẩn hóa): cố ý lặp lại hoặc gộp dữ liệu vào cùng một bảng/tài liệu để đọc nhanh hơn, đánh đổi bằng việc dữ liệu bị trùng.",
+      "definitionEn": "To store the same data in more than one place, or join tables together, on purpose so that reads are faster and queries are simpler.",
+      "senseNoteVi": "Dùng khi thiết kế database và data warehouse. Cơ sở dữ liệu quan hệ thường được chuẩn hóa để tránh trùng lặp; denormalize là bước ngược lại, thường để tăng tốc đọc hoặc đơn giản hóa truy vấn. Cái giá phải trả là ghi phức tạp hơn và dữ liệu dễ lệch nhau.",
+      "synonyms": [
+        {
+          "word": "flatten",
+          "meaningVi": "làm phẳng",
+          "partOfSpeech": "VERB",
+          "note": "Describes removing nesting or joins so data sits in one structure. It is less precise than denormalize, which also stresses copying data on purpose.",
+          "example": "We flattened the order and customer tables into one reporting table."
+        },
+        {
+          "word": "pre-join",
+          "meaningVi": "kết nối trước",
+          "partOfSpeech": "VERB",
+          "note": "Means to do the join ahead of time and save the result. It is one technique of denormalizing, not a full synonym.",
+          "example": "The nightly job pre-joins users and subscriptions to speed up the dashboard."
+        },
+        {
+          "word": "duplicate",
+          "meaningVi": "sao chép, lặp lại",
+          "partOfSpeech": "VERB",
+          "note": "General word for making a copy. Only denormalize suggests a deliberate database design choice.",
+          "example": "We duplicate the product name in each order line so history does not change."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "denormalize a table",
+          "meaningVi": "phi chuẩn hóa một bảng",
+          "example": "We decided to denormalize the orders table to avoid four joins on every request.",
+          "exampleVi": "Chúng tôi quyết định phi chuẩn hóa bảng orders để tránh bốn lần join trong mỗi request.",
+          "highlights": [
+            "denormalize the orders table"
+          ]
+        },
+        {
+          "phrase": "denormalize for performance",
+          "meaningVi": "phi chuẩn hóa để tăng hiệu năng",
+          "example": "Denormalizing for read performance is common in analytics systems.",
+          "exampleVi": "Phi chuẩn hóa để tăng hiệu năng đọc là điều phổ biến trong các hệ thống phân tích.",
+          "highlights": [
+            "Denormalizing for read performance"
+          ]
+        },
+        {
+          "phrase": "denormalized data",
+          "meaningVi": "dữ liệu đã phi chuẩn hóa",
+          "example": "Denormalized data is fast to query but harder to keep consistent.",
+          "exampleVi": "Dữ liệu phi chuẩn hóa thì truy vấn nhanh nhưng khó giữ nhất quán hơn.",
+          "highlights": [
+            "Denormalized data"
+          ]
+        },
+        {
+          "phrase": "denormalize the schema",
+          "meaningVi": "phi chuẩn hóa schema",
+          "example": "They denormalized the schema after load tests showed the joins were too slow.",
+          "exampleVi": "Họ phi chuẩn hóa schema sau khi load test cho thấy các phép join quá chậm.",
+          "highlights": [
+            "denormalized the schema"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Database design review",
+          "en": "Our product page needs the seller name, so I suggest we denormalize it into the listing table instead of joining the sellers table every time.",
+          "vi": "Trang sản phẩm cần tên người bán, nên tôi đề xuất denormalize nó vào bảng listing thay vì join bảng sellers mỗi lần.",
+          "highlights": [
+            "denormalize"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance investigation",
+          "en": "The query is slow because of five joins, so one option is to denormalize a few fields, but then we must update them in two places.",
+          "vi": "Truy vấn chậm vì có năm phép join, nên một lựa chọn là denormalize vài trường, nhưng khi đó chúng ta phải cập nhật chúng ở hai nơi.",
+          "highlights": [
+            "denormalize"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a decision you made at work",
+          "en": "I once chose to denormalize a database table, which sounds like going backwards, but it made our reports load in two seconds instead of twenty.",
+          "vi": "Có lần tôi chọn denormalize một bảng database, nghe như đi lùi, nhưng nó giúp các báo cáo tải trong hai giây thay vì hai mươi giây.",
+          "highlights": [
+            "denormalize"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – efficiency and trade-offs",
+          "en": "Organisations sometimes choose to denormalize their data deliberately, accepting duplication in return for faster access, which shows that efficiency often involves compromise.",
+          "vi": "Các tổ chức đôi khi cố ý phi chuẩn hóa dữ liệu, chấp nhận trùng lặp để đổi lấy truy cập nhanh hơn, cho thấy hiệu quả thường đi kèm sự thỏa hiệp.",
+          "highlights": [
+            "denormalize"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Organising a notebook",
+          "en": "I used to keep one address in a single place, but now I denormalize it and write it on every contact card because looking it up is quicker.",
+          "vi": "Trước đây tôi chỉ ghi một địa chỉ ở một chỗ, nhưng giờ tôi ghi nó lên mọi thẻ liên hệ vì tra cứu nhanh hơn.",
+          "highlights": [
+            "denormalize"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "normalize",
+          "meaningVi": "chuẩn hóa",
+          "note": "To organise data so each fact is stored once, usually by splitting it into related tables."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "denormalize",
+      "partOfSpeech": "VERB",
+      "meaningVi": "phi chuẩn hóa"
+    },
+    {
+      "word": "denormalization",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự phi chuẩn hóa"
+    },
+    {
+      "word": "denormalized",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã phi chuẩn hóa"
+    },
+    {
+      "word": "normalize",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chuẩn hóa"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "denormalize + something + for + purpose",
+      "example": "We denormalized the table for faster reporting.",
+      "exampleVi": "Chúng tôi phi chuẩn hóa bảng để báo cáo nhanh hơn."
+    },
+    {
+      "pattern": "denormalize + A + into + B",
+      "example": "Let's denormalize the tags into the posts table.",
+      "exampleVi": "Hãy denormalize các tag vào bảng posts."
+    },
+    {
+      "pattern": "be denormalized",
+      "example": "The reporting database is heavily denormalized.",
+      "exampleVi": "Database báo cáo được phi chuẩn hóa rất nhiều."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We should denormalize the data to remove duplication.",
+      "correct": "We should normalize the data to remove duplication.",
+      "explanationVi": "Normalize giảm trùng lặp. Denormalize cố ý thêm trùng lặp để đọc nhanh hơn."
+    },
+    {
+      "incorrect": "Denormalization is a bug in the design.",
+      "correct": "Denormalization is a deliberate trade-off in the design.",
+      "explanationVi": "Denormalize là quyết định có chủ ý, không phải lỗi thiết kế."
+    },
+    {
+      "incorrect": "We denormalised the table (in a US team document).",
+      "correct": "We denormalized the table. (US) / We denormalised the table. (UK)",
+      "explanationVi": "Hai cách viết đều đúng; chọn một kiểu và dùng nhất quán trong tài liệu."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "normalize",
+      "explanationVi": "Normalize và denormalize là hai chiều ngược nhau. Ngoài ra normalize còn có nghĩa khác: đưa dữ liệu về dạng chuẩn (ví dụ chuỗi viết thường, thang 0-1) hoặc coi điều gì đó là bình thường.",
+      "example": "We normalize emails to lowercase, but we denormalize the user's country into every order."
+    },
+    {
+      "word": "cache",
+      "explanationVi": "Cache là một bản sao tạm thời, thường có hạn dùng. Denormalize là cấu trúc lưu trữ chính thức mang dữ liệu trùng lặp, không tự hết hạn.",
+      "example": "A cache can be cleared safely, but a denormalized column is part of the schema."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ kỹ thuật về cơ sở dữ liệu; dùng trong design review, tài liệu và phỏng vấn. Trò chuyện thường ngày thì giải thích là store a copy of the data.",
+  "ukUsNote": "British English prefers denormalise, American English denormalize. Pronunciation: UK /diːˈnɔː.mə.laɪz/, US /diːˈnɔːr.mə.laɪz/ with a pronounced r.",
+  "mnemonic": "De- (ngược lại) + normalize (chuẩn hóa): đi ngược việc chuẩn hóa, cố ý để dữ liệu lặp lại cho đọc nhanh.",
+  "usageNotes": [
+    "Nên denormalize sau khi đo được vấn đề hiệu năng, không phải ngay từ đầu.",
+    "Mỗi trường được denormalize cần có kế hoạch giữ nhất quán: cập nhật bằng event, job định kỳ hoặc trigger.",
+    "Trong NoSQL (MongoDB, DynamoDB) denormalize là cách thiết kế thông thường."
+  ],
+  "relatedWords": [
+    "normalize",
+    "join",
+    "read-heavy",
+    "data warehouse",
+    "consistency"
+  ],
+  "tags": [
+    "database",
+    "performance",
+    "design"
+  ]
+}

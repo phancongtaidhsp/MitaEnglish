@@ -1,0 +1,253 @@
+{
+  "headword": "canary release",
+  "lemma": "canary release",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Deployment",
+  "subtopic": "Gradual and safe rollouts",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/kəˈneə.ri rɪˌliːs/",
+    "us": "/kəˈner.i rɪˌliːs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "to"
+        ],
+        "notesVi": "Danh từ ghép đếm được: a canary release / canary releases. Cũng nói canary deployment, canary rollout, hoặc chỉ \"a canary\" (nhóm máy/người dùng thử đầu tiên). Đi với giới từ: a canary release of v2.4 to 5% of users. Động từ thường dùng: start, run, do, promote a canary release."
+      },
+      "meaningVi": "Canary release (phát hành thử nghiệm giới hạn): đưa bản mới đến một nhóm nhỏ người dùng hoặc máy chủ trước, theo dõi chỉ số, rồi mới mở rộng cho tất cả nếu ổn.",
+      "definitionEn": "A way of releasing new software to a small group of users or servers first, so that problems are found before everyone is affected.",
+      "senseNoteVi": "Tên gọi xuất phát từ hình ảnh chim hoàng yến trong hầm mỏ: thợ mỏ mang chim vào hầm để phát hiện khí độc sớm. Tương tự, nhóm người dùng nhỏ \"báo động\" khi bản mới có lỗi. Quy trình điển hình: 1% → 5% → 25% → 100% lưu lượng, vừa đi vừa xem tỷ lệ lỗi và độ trễ; nếu xấu thì rollback. Khác blue-green (chuyển toàn bộ lưu lượng một lần) và rolling update (thay từng máy, không nhất thiết kiểm tra theo nhóm người dùng).",
+      "synonyms": [
+        {
+          "word": "canary deployment",
+          "meaningVi": "triển khai canary",
+          "partOfSpeech": "NOUN",
+          "note": "Almost identical and equally common. Release stresses the product reaching users; deployment stresses the technical act of putting it on servers.",
+          "example": "Our canary deployment starts with one pod in each region."
+        },
+        {
+          "word": "staged rollout",
+          "meaningVi": "phát hành theo từng giai đoạn",
+          "partOfSpeech": "NOUN",
+          "note": "Broader: any release in stages. A canary release is a staged rollout in which the first stage is deliberately small and watched closely.",
+          "example": "The mobile team uses a staged rollout through the app store."
+        },
+        {
+          "word": "progressive delivery",
+          "meaningVi": "phân phối tiến dần",
+          "partOfSpeech": "NOUN",
+          "note": "A wider approach that includes canary releases, feature flags and experiments. It is more of a strategy than one release.",
+          "example": "Progressive delivery lets us expose features to a few customers first."
+        },
+        {
+          "word": "phased release",
+          "meaningVi": "phát hành theo từng đợt",
+          "partOfSpeech": "NOUN",
+          "note": "Plain-English and common outside engineering. It does not imply monitoring the first group for failures.",
+          "example": "The vendor announced a phased release of the update over two weeks."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "run a canary release",
+          "meaningVi": "chạy một đợt canary release",
+          "example": "We run a canary release for every change that touches the payment flow.",
+          "exampleVi": "Chúng tôi chạy canary release cho mọi thay đổi liên quan đến luồng thanh toán.",
+          "highlights": [
+            "run a canary release"
+          ]
+        },
+        {
+          "phrase": "promote the canary",
+          "meaningVi": "nâng canary lên toàn bộ",
+          "example": "Once the error rate stayed flat for an hour, we promoted the canary to all regions.",
+          "exampleVi": "Khi tỷ lệ lỗi giữ nguyên trong một giờ, chúng tôi nâng canary lên tất cả các vùng.",
+          "highlights": [
+            "promoted the canary"
+          ]
+        },
+        {
+          "phrase": "a canary release to 5% of users",
+          "meaningVi": "canary release cho 5% người dùng",
+          "example": "Let's start with a canary release to 5% of users on Tuesday morning.",
+          "exampleVi": "Hãy bắt đầu bằng một canary release cho 5% người dùng vào sáng thứ Ba.",
+          "highlights": [
+            "a canary release to 5% of users"
+          ]
+        },
+        {
+          "phrase": "canary release fails / is aborted",
+          "meaningVi": "canary release thất bại / bị hủy",
+          "example": "The canary release was aborted automatically when latency doubled.",
+          "exampleVi": "Canary release đã tự động bị hủy khi độ trễ tăng gấp đôi.",
+          "highlights": [
+            "canary release was aborted"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "Instead of deploying to everyone on Friday, let's do a canary release to 2% of traffic and watch the dashboards over the weekend.",
+          "vi": "Thay vì deploy cho tất cả vào thứ Sáu, hãy làm canary release cho 2% lưu lượng và theo dõi dashboard suốt cuối tuần.",
+          "highlights": [
+            "canary release"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "The canary release caught the bug in ten minutes, so only a few thousand users saw the error instead of millions.",
+          "vi": "Canary release đã phát hiện lỗi trong mười phút, nên chỉ vài nghìn người dùng gặp lỗi thay vì hàng triệu.",
+          "highlights": [
+            "canary release"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack thread about the pipeline",
+          "en": "Can we add an automatic rollback to the canary release if the 500 error rate goes above one percent?",
+          "vi": "Chúng ta có thể thêm cơ chế tự động rollback cho canary release nếu tỷ lệ lỗi 500 vượt quá một phần trăm không?",
+          "highlights": [
+            "canary release"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and risk",
+          "en": "Many companies test new apps with a canary release, which means a small group tries it first, and I think that is sensible because mistakes are cheaper to fix early.",
+          "vi": "Nhiều công ty thử ứng dụng mới bằng canary release, nghĩa là một nhóm nhỏ dùng trước, và tôi nghĩ điều đó hợp lý vì sửa sai sớm thì rẻ hơn.",
+          "highlights": [
+            "canary release"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – testing new products safely",
+          "en": "Introducing new medical software through a canary release in a single hospital, rather than nationwide, would reduce the risk of serious errors.",
+          "vi": "Đưa phần mềm y tế mới vào sử dụng bằng canary release ở một bệnh viện, thay vì trên toàn quốc, sẽ giảm nguy cơ xảy ra sai sót nghiêm trọng.",
+          "highlights": [
+            "canary release"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Trying a new recipe",
+          "en": "I made a canary release of my new pasta sauce: my brother tasted it first, and only then did I cook for the whole family.",
+          "vi": "Tôi làm một \"canary release\" cho món sốt mì mới: anh trai nếm thử trước, rồi tôi mới nấu cho cả nhà.",
+          "highlights": [
+            "canary release"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "big-bang release",
+          "meaningVi": "phát hành đồng loạt",
+          "note": "Everything goes to every user at the same time, with no small first step."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "canary release",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phát hành canary"
+    },
+    {
+      "word": "canary",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "nhóm/máy chạy bản thử trước"
+    },
+    {
+      "word": "canary deployment",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "triển khai canary"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a canary release of + version / change",
+      "example": "We planned a canary release of the new search service.",
+      "exampleVi": "Chúng tôi lên kế hoạch canary release cho dịch vụ tìm kiếm mới."
+    },
+    {
+      "pattern": "do / run / start + a canary release",
+      "example": "Start a canary release before touching the database schema.",
+      "exampleVi": "Hãy bắt đầu canary release trước khi động đến schema cơ sở dữ liệu."
+    },
+    {
+      "pattern": "canary release + to + percentage / group",
+      "example": "The canary release to internal staff went smoothly.",
+      "exampleVi": "Canary release cho nhân viên nội bộ diễn ra suôn sẻ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We canaried the release to all users.",
+      "correct": "We did a canary release to a small group of users first.",
+      "explanationVi": "Canary là cho một nhóm nhỏ; không thể canary \"tất cả người dùng\". Dùng \"to canary\" như động từ là rất không trang trọng."
+    },
+    {
+      "incorrect": "We used a canary release for update the app.",
+      "correct": "We used a canary release to update the app.",
+      "explanationVi": "Mục đích dùng to + động từ nguyên mẫu, không dùng for + động từ nguyên mẫu."
+    },
+    {
+      "incorrect": "The canary release means releasing to everyone slowly in one hour.",
+      "correct": "A canary release means releasing to a small group first and checking the results.",
+      "explanationVi": "Điểm chính là nhóm nhỏ và kiểm tra kết quả, chứ không chỉ chậm hay nhanh."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "blue-green deployment",
+      "explanationVi": "Blue-green có hai môi trường giống nhau và chuyển toàn bộ lưu lượng từ cũ sang mới cùng lúc (dễ rollback). Canary chuyển một phần lưu lượng, tăng dần.",
+      "example": "Blue-green switches everyone at once, while a canary release sends only a slice of traffic to the new version."
+    },
+    {
+      "word": "feature flag",
+      "explanationVi": "Feature flag bật/tắt một tính năng trong cùng một bản deploy, không cần deploy lại. Canary release đưa một phiên bản mã mới đến một phần máy chủ/người dùng. Hai kỹ thuật thường kết hợp.",
+      "example": "We shipped the code with a feature flag, and then did a canary release of the new build."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard DevOps vocabulary in release planning, postmortems and job interviews. In everyday speech, people say \"try it on a small group first\".",
+  "ukUsNote": "Same in British and American English. Pronunciation of canary: UK /kəˈneə.ri/, US /kəˈner.i/; stress the second syllable.",
+  "mnemonic": "Canary = chim hoàng yến trong hầm mỏ: chim yếu hơn người, gặp khí độc là ngất trước, báo động cho thợ. Nhóm người dùng nhỏ chính là \"con chim\" cho bản phát hành.",
+  "usageNotes": [
+    "Luôn xác định trước chỉ số thành công và ngưỡng rollback (error rate, latency) trước khi bắt đầu canary release.",
+    "Canary release hay đi cùng monitoring và tự động rollback; nếu không có theo dõi thì canary mất tác dụng.",
+    "Phỏng vấn thiết kế hệ thống hay hỏi: \"How would you roll this out safely?\" – canary release là một câu trả lời tốt."
+  ],
+  "relatedWords": [
+    "blue-green deployment",
+    "feature flag",
+    "rolling update",
+    "roll out",
+    "roll back",
+    "blast radius"
+  ],
+  "tags": [
+    "deployment",
+    "release",
+    "reliability"
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "headword": "keep it simple",
+  "lemma": "keep it simple",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Design principles",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌkiːp ɪt ˈsɪm.pəl/",
+    "us": "/ˌkiːp ɪt ˈsɪm.pəl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "keeps",
+          "pastSimple": "kept",
+          "pastParticiple": "kept",
+          "presentParticiple": "keeping",
+          "irregular": true
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Câu mệnh lệnh cố định. Dạng đầy đủ: Keep it simple, stupid (KISS), chỉ dùng thân mật vì stupid có thể thô. Biến thể: keep things simple; keep it simple and clear. Danh từ: simplicity."
+      },
+      "meaningVi": "Hãy giữ cho đơn giản (keep it simple): lời khuyên nên chọn cách đơn giản nhất, không làm phức tạp thêm.",
+      "definitionEn": "A piece of advice to choose the plainest way of doing something and not add extra complications.",
+      "senseNoteVi": "Câu quen thuộc trong engineering (nguyên tắc KISS). Dùng khi có người đề xuất giải pháp quá phức tạp: Let's keep it simple. Cũng dùng trong thuyết trình, viết lách. Không có nghĩa là làm ẩu; nghĩa là mức phức tạp phải tương xứng với bài toán.",
+      "synonyms": [
+        {
+          "word": "don't overcomplicate it",
+          "meaningVi": "đừng làm phức tạp lên",
+          "partOfSpeech": "EXPRESSION",
+          "note": "More direct and slightly critical. Keep it simple is a general guideline.",
+          "example": "Don't overcomplicate it; a cron job is enough."
+        },
+        {
+          "word": "less is more",
+          "meaningVi": "ít mà chất",
+          "partOfSpeech": "EXPRESSION",
+          "note": "About the value of using less, not only about complexity. It can apply to design or style.",
+          "example": "In API design, less is more."
+        },
+        {
+          "word": "keep it short and sweet",
+          "meaningVi": "ngắn gọn dễ hiểu",
+          "partOfSpeech": "EXPRESSION",
+          "note": "About length, mostly for speeches or messages, not about system design.",
+          "example": "Keep it short and sweet in the update email."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "keep it simple, stupid (KISS)",
+          "meaningVi": "nguyên tắc KISS",
+          "example": "We follow the KISS principle: keep it simple, stupid.",
+          "exampleVi": "Chúng tôi theo nguyên tắc KISS: giữ cho đơn giản.",
+          "highlights": [
+            "keep it simple, stupid"
+          ]
+        },
+        {
+          "phrase": "keep things simple",
+          "meaningVi": "giữ mọi thứ đơn giản",
+          "example": "For the first release, let's keep things simple and use a single database.",
+          "exampleVi": "Cho bản phát hành đầu tiên, hãy giữ mọi thứ đơn giản và dùng một database duy nhất.",
+          "highlights": [
+            "keep things simple"
+          ]
+        },
+        {
+          "phrase": "the KISS principle",
+          "meaningVi": "nguyên tắc KISS",
+          "example": "The KISS principle reminds us to avoid unnecessary abstractions.",
+          "exampleVi": "Nguyên tắc KISS nhắc chúng ta tránh những lớp trừu tượng không cần thiết.",
+          "highlights": [
+            "The KISS principle"
+          ]
+        },
+        {
+          "phrase": "try to keep it simple",
+          "meaningVi": "cố gắng giữ đơn giản",
+          "example": "When you write the docs, try to keep it simple for new hires.",
+          "exampleVi": "Khi viết tài liệu, hãy cố giữ đơn giản cho nhân viên mới.",
+          "highlights": [
+            "try to keep it simple"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design discussion",
+          "en": "We don't need a service mesh for three services. Let's keep it simple and revisit it when we grow.",
+          "vi": "Chúng ta không cần service mesh cho ba service. Hãy giữ nó đơn giản và xem lại khi lớn hơn.",
+          "highlights": [
+            "keep it simple"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Presenting to a client",
+          "en": "When you present to the business team, keep it simple: one slide for the problem, one for the fix, one for the date.",
+          "vi": "Khi trình bày với bên kinh doanh, hãy giữ cho đơn giản: một slide cho vấn đề, một cho cách sửa, một cho ngày hoàn thành.",
+          "highlights": [
+            "keep it simple"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a piece of advice you received",
+          "en": "My first manager told me to keep it simple, and I still use that when I plan a project or write an email.",
+          "vi": "Người quản lý đầu tiên của tôi bảo tôi giữ cho đơn giản, và tôi vẫn áp dụng khi lên kế hoạch dự án hay viết email.",
+          "highlights": [
+            "keep it simple"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – teaching methods",
+          "en": "Good teachers know that, when explaining a difficult idea to beginners, it is better to keep it simple and add detail gradually.",
+          "vi": "Giáo viên giỏi biết rằng khi giải thích một ý khó cho người mới, tốt hơn là giữ đơn giản và bổ sung chi tiết dần dần.",
+          "highlights": [
+            "keep it simple"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a dinner",
+          "en": "We're only five people, so let's keep it simple: noodles and a salad.",
+          "vi": "Chỉ có năm người thôi, nên hãy làm đơn giản: mì và một đĩa salad.",
+          "highlights": [
+            "keep it simple"
+          ]
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "simple",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đơn giản"
+    },
+    {
+      "word": "simplicity",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự đơn giản"
+    },
+    {
+      "word": "simplify",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đơn giản hóa"
+    },
+    {
+      "word": "simply",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách đơn giản; chỉ đơn giản là"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "Keep it simple.",
+      "example": "Keep it simple; we can optimize later.",
+      "exampleVi": "Hãy giữ đơn giản; chúng ta có thể tối ưu sau."
+    },
+    {
+      "pattern": "keep + object + simple",
+      "example": "Keep the API simple.",
+      "exampleVi": "Giữ API đơn giản."
+    },
+    {
+      "pattern": "for the sake of simplicity",
+      "example": "For the sake of simplicity, I left out error handling.",
+      "exampleVi": "Cho đơn giản, tôi bỏ qua phần xử lý lỗi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Keep simple it.",
+      "correct": "Keep it simple.",
+      "explanationVi": "Đại từ it đứng giữa keep và tính từ."
+    },
+    {
+      "incorrect": "Keep simply.",
+      "correct": "Keep it simple.",
+      "explanationVi": "Sau keep it cần tính từ simple, không dùng trạng từ."
+    },
+    {
+      "incorrect": "We should keeping it simple.",
+      "correct": "We should keep it simple.",
+      "explanationVi": "Sau should dùng động từ nguyên mẫu."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "less is more",
+      "explanationVi": "Less is more: dùng ít hơn lại hiệu quả hơn (thẩm mỹ, thiết kế). Keep it simple: tránh phức tạp không cần thiết.",
+      "example": "The minimalist page follows \"less is more\" and keeps it simple."
+    },
+    {
+      "word": "oversimplify",
+      "explanationVi": "Oversimplify: đơn giản hóa quá đà làm mất ý quan trọng. Keep it simple không có nghĩa là bỏ qua sự thật.",
+      "example": "Don't oversimplify the risks while you try to keep it simple."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Cụm quen thuộc, hơi thân mật; KISS đầy đủ (\"stupid\") chỉ dùng thân mật giữa đồng nghiệp quen, trong văn bản chính thức nên viết \"the KISS principle\".",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ.",
+  "mnemonic": "KISS = Keep It Simple, Stupid. Nhớ nụ hôn \"kiss\": ngắn, đơn giản và dễ nhớ.",
+  "usageNotes": [
+    "Trong design review, \"Let's keep it simple\" là cách nhẹ nhàng ngăn over-engineering.",
+    "Đừng dùng cả cụm \"stupid\" với người lạ vì có thể bị coi là thô.",
+    "Đơn giản không có nghĩa là thiếu tính năng cần thiết."
+  ],
+  "relatedWords": [
+    "over-engineering",
+    "YAGNI",
+    "simplicity",
+    "minimalist",
+    "trade-off"
+  ],
+  "tags": [
+    "design",
+    "principles"
+  ]
+}

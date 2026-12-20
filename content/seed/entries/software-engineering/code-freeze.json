@@ -1,0 +1,269 @@
+{
+  "headword": "code freeze",
+  "lemma": "code freeze",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Deployment",
+  "subtopic": "Release schedules",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈkəʊd friːz/",
+    "us": "/ˈkoʊd friːz/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": {
+          "thirdPerson": "freezes",
+          "pastSimple": "froze",
+          "pastParticiple": "frozen",
+          "presentParticiple": "freezing",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "during"
+        ],
+        "notesVi": "Danh từ ghép đếm được: a code freeze / the code freeze. Động từ đi kèm: announce, start, lift, enter, be under a code freeze. Cấu trúc: a code freeze for the release / during the holidays; be in code freeze. Gốc động từ freeze là bất quy tắc: freeze – froze – frozen. Nói \"freeze the code\" hoặc \"freeze the branch\" (động từ), danh từ là \"a freeze\"."
+      },
+      "meaningVi": "Code freeze (đóng băng mã nguồn): khoảng thời gian cấm đưa thêm thay đổi mã vào nhánh phát hành hoặc production, thường trước một bản phát hành lớn hoặc dịp cao điểm, chỉ cho phép sửa lỗi nghiêm trọng.",
+      "definitionEn": "A period of time when developers are not allowed to add new changes to the software, so that it stays stable before a release or a busy period.",
+      "senseNoteVi": "Code freeze thường áp dụng vài ngày trước một bản phát hành lớn hoặc quanh dịp lễ, Black Friday, Tết. Trong thời gian này chỉ merge hotfix đã được duyệt. Cũng có \"feature freeze\" (không thêm tính năng mới nhưng vẫn sửa lỗi) và \"hard freeze\" (gần như không merge gì). Về động từ chung \"freeze\": nghĩa gốc là đông lại (nước đóng băng); nghĩa bóng là giữ nguyên, ngừng thay đổi (freeze prices, a hiring freeze, freeze a bank account); và trong máy tính là bị treo (my laptop froze). Mọi nghĩa bóng đều có ý \"không cho thay đổi/di chuyển\", nên code freeze = đóng băng thay đổi trong mã.",
+      "synonyms": [
+        {
+          "word": "feature freeze",
+          "meaningVi": "đóng băng tính năng",
+          "partOfSpeech": "NOUN",
+          "note": "Narrower: no new features may be added, but bug fixes are still allowed. A code freeze normally blocks almost all changes.",
+          "example": "After the feature freeze, we only fixed bugs for two weeks."
+        },
+        {
+          "word": "merge freeze",
+          "meaningVi": "đóng băng merge",
+          "partOfSpeech": "NOUN",
+          "note": "Almost the same in practice: nobody may merge into the main branch. Merge freeze names the action blocked; code freeze names the thing protected.",
+          "example": "There is a merge freeze on main until the audit is finished."
+        },
+        {
+          "word": "change freeze",
+          "meaningVi": "đóng băng thay đổi",
+          "partOfSpeech": "NOUN",
+          "note": "Broader: covers any change to production, including configuration and infrastructure, not only code. Often used by operations teams.",
+          "example": "The operations team announced a change freeze for the holiday weekend."
+        },
+        {
+          "word": "deployment freeze",
+          "meaningVi": "đóng băng triển khai",
+          "partOfSpeech": "NOUN",
+          "note": "Blocks deploys to production, but developers may still merge code into branches. A code freeze blocks the merging.",
+          "example": "During the deployment freeze, we kept merging code but did not release it."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "announce a code freeze",
+          "meaningVi": "thông báo đóng băng mã nguồn",
+          "example": "The release manager announced a code freeze starting Thursday at noon.",
+          "exampleVi": "Quản lý phát hành thông báo đóng băng mã nguồn bắt đầu từ trưa thứ Năm.",
+          "highlights": [
+            "announced a code freeze"
+          ]
+        },
+        {
+          "phrase": "lift the code freeze",
+          "meaningVi": "dỡ bỏ đóng băng mã nguồn",
+          "example": "We'll lift the code freeze as soon as the release is stable.",
+          "exampleVi": "Chúng ta sẽ dỡ bỏ đóng băng mã nguồn ngay khi bản phát hành ổn định.",
+          "highlights": [
+            "lift the code freeze"
+          ]
+        },
+        {
+          "phrase": "be under a code freeze",
+          "meaningVi": "đang trong thời gian đóng băng mã nguồn",
+          "example": "The whole platform is under a code freeze until the end of January.",
+          "exampleVi": "Toàn bộ nền tảng đang trong thời gian đóng băng mã nguồn đến hết tháng Một.",
+          "highlights": [
+            "under a code freeze"
+          ]
+        },
+        {
+          "phrase": "a code freeze during the holidays",
+          "meaningVi": "đóng băng mã nguồn trong kỳ nghỉ lễ",
+          "example": "Our code freeze during the holidays protects the on-call team from surprises.",
+          "exampleVi": "Đợt đóng băng mã nguồn trong kỳ nghỉ lễ bảo vệ đội trực khỏi những bất ngờ.",
+          "highlights": [
+            "code freeze during the holidays"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning meeting",
+          "en": "We are going into code freeze next Monday, so please merge your pull requests before Friday evening.",
+          "vi": "Chúng ta sẽ vào giai đoạn đóng băng mã nguồn từ thứ Hai tới, nên hãy merge pull request của các bạn trước tối thứ Sáu.",
+          "highlights": [
+            "code freeze"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message from a tech lead",
+          "en": "The code freeze is on, so only critical hotfixes with two approvals can be merged.",
+          "vi": "Đang trong thời gian đóng băng mã nguồn, nên chỉ những hotfix quan trọng có hai lượt duyệt mới được merge.",
+          "highlights": [
+            "code freeze"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Quarterly planning",
+          "en": "If we freeze the code three days earlier, QA will have enough time to test the whole payment flow.",
+          "vi": "Nếu chúng ta đóng băng mã nguồn sớm hơn ba ngày, đội QA sẽ có đủ thời gian kiểm thử toàn bộ luồng thanh toán.",
+          "highlights": [
+            "freeze the code"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "Before big shopping festivals, my company has a code freeze, which means we stop adding new features so the website does not crash.",
+          "vi": "Trước các lễ hội mua sắm lớn, công ty tôi có đợt đóng băng mã nguồn, nghĩa là chúng tôi ngừng thêm tính năng mới để trang web không bị sập.",
+          "highlights": [
+            "code freeze"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business – managing risk in organisations",
+          "en": "A temporary freeze on changes during peak periods, such as a code freeze before a major sale, helps organisations avoid costly failures.",
+          "vi": "Một đợt tạm ngừng thay đổi trong giai đoạn cao điểm, chẳng hạn đóng băng mã nguồn trước đợt giảm giá lớn, giúp các tổ chức tránh những sự cố tốn kém.",
+          "highlights": [
+            "code freeze"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a holiday trip",
+          "en": "The government froze petrol prices for the holiday month, so we could plan the road trip without worrying about costs.",
+          "vi": "Chính phủ đã giữ nguyên giá xăng trong tháng nghỉ lễ, nên chúng tôi có thể lên kế hoạch cho chuyến đi mà không lo chi phí.",
+          "highlights": [
+            "froze"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "code thaw",
+          "meaningVi": "dỡ bỏ đóng băng",
+          "note": "Informal word for the end of a freeze, when merging is allowed again."
+        },
+        {
+          "word": "open for merging",
+          "meaningVi": "mở lại để merge",
+          "note": "Describes a branch that accepts changes normally."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "code freeze",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đóng băng mã nguồn"
+    },
+    {
+      "word": "freeze",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đóng băng, giữ nguyên"
+    },
+    {
+      "word": "frozen",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã bị đóng băng / giữ nguyên"
+    },
+    {
+      "word": "freezing",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "rất lạnh; đang đóng băng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be in / under a code freeze",
+      "example": "The repo is under a code freeze until Wednesday.",
+      "exampleVi": "Kho mã đang trong thời gian đóng băng đến thứ Tư."
+    },
+    {
+      "pattern": "freeze + the code / branch / scope",
+      "example": "We froze the release branch yesterday.",
+      "exampleVi": "Hôm qua chúng tôi đã đóng băng nhánh phát hành."
+    },
+    {
+      "pattern": "a code freeze + for + event / during + period",
+      "example": "A code freeze for the product launch begins next week.",
+      "exampleVi": "Đợt đóng băng mã nguồn cho buổi ra mắt sản phẩm bắt đầu vào tuần sau."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We freezed the code yesterday.",
+      "correct": "We froze the code yesterday.",
+      "explanationVi": "Freeze là động từ bất quy tắc: freeze – froze – frozen."
+    },
+    {
+      "incorrect": "The code freezes starts Monday.",
+      "correct": "The code freeze starts Monday.",
+      "explanationVi": "Trong \"code freeze\", freeze là danh từ và đứng sau code; chủ ngữ số ít nên động từ là starts."
+    },
+    {
+      "incorrect": "We are in freeze code now.",
+      "correct": "We are in code freeze now.",
+      "explanationVi": "Trật tự từ tiếng Anh: danh từ bổ nghĩa đứng trước (code freeze), không đảo như tiếng Việt \"đóng băng mã\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "feature freeze",
+      "explanationVi": "Feature freeze chỉ cấm thêm tính năng mới, vẫn sửa lỗi được. Code freeze cấm gần như mọi thay đổi mã.",
+      "example": "After the feature freeze we still fixed bugs, but the code freeze allowed only emergency patches."
+    },
+    {
+      "word": "freeze (động từ) vs. frozen",
+      "explanationVi": "Freeze là hành động đóng băng; frozen là kết quả (đã bị giữ nguyên). \"The system froze\" nghĩa là hệ thống bị treo, không liên quan đến code freeze.",
+      "example": "My IDE froze while the pipeline was frozen."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Everyday project-management and release vocabulary in engineering teams; clear in meetings, emails and release notes. The general verb freeze also appears in news and finance (freeze wages, freeze an account).",
+  "ukUsNote": "Same in British and American English. Freeze is /friːz/ in both.",
+  "mnemonic": "Freeze = làm đông. Hãy tưởng tượng bỏ cả kho mã vào tủ đông: không ai sửa được cho đến khi \"rã đông\" (lift the freeze).",
+  "usageNotes": [
+    "Một code freeze thường có ngày bắt đầu, ngày kết thúc và danh sách ngoại lệ được duyệt (ví dụ sự cố mức nghiêm trọng cao).",
+    "Nói \"We're in code freeze\" để giải thích tại sao chưa thể merge một thay đổi.",
+    "Từ freeze còn dùng cho giá cả, tuyển dụng, tài khoản: a hiring freeze, a price freeze, freeze an account."
+  ],
+  "relatedWords": [
+    "feature freeze",
+    "merge freeze",
+    "hot fix",
+    "release branch",
+    "hiring freeze",
+    "thaw"
+  ],
+  "tags": [
+    "deployment",
+    "release",
+    "process"
+  ]
+}

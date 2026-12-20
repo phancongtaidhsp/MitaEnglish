@@ -1,0 +1,252 @@
+{
+  "headword": "silently fail",
+  "lemma": "silently fail",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "subtopic": "Failures nobody notices",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌsaɪ.lənt.li ˈfeɪl/",
+    "us": "/ˌsaɪ.lənt.li ˈfeɪl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "silently fails",
+          "pastSimple": "silently failed",
+          "pastParticiple": "silently failed",
+          "presentParticiple": "silently failing",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "when",
+          "on"
+        ],
+        "notesVi": "Kết hợp động từ + trạng từ. Trong thực tế thứ tự tự nhiên nhất là fail silently (The job failed silently). Silently fail dùng được khi nhấn mạnh ví dụ như a function that will silently fail. Fail là nội động từ: không có tân ngữ trực tiếp (không nói fail the job theo nghĩa này)."
+      },
+      "meaningVi": "Hỏng/thất bại mà không có cảnh báo, thông báo lỗi hay log nào, nên không ai biết.",
+      "definitionEn": "To stop working, or to not finish a task, without giving any warning, message or visible sign that something went wrong.",
+      "senseNoteVi": "Là cơn ác mộng của kỹ sư vì lỗi âm thầm khó phát hiện hơn lỗi ồn ào: dữ liệu mất, email không gửi, job không chạy mà dashboard vẫn xanh. Thường nói fail silently; nguyên tắc ngược lại là fail loudly hoặc fail fast. Nguyên nhân thường gặp: nuốt exception (swallow an error), thiếu log, thiếu monitoring.",
+      "synonyms": [
+        {
+          "word": "fail quietly",
+          "meaningVi": "hỏng một cách lặng lẽ",
+          "partOfSpeech": "PHRASE",
+          "note": "Almost the same meaning, but a little less technical and less common in documentation.",
+          "example": "The sync job can fail quietly if the token has expired."
+        },
+        {
+          "word": "fail without warning",
+          "meaningVi": "hỏng mà không báo trước",
+          "partOfSpeech": "PHRASE",
+          "note": "Stresses that nobody was warned in advance. It does not always mean there was no error message afterwards.",
+          "example": "Disks sometimes fail without warning, so we keep backups."
+        },
+        {
+          "word": "go unnoticed",
+          "meaningVi": "không bị phát hiện",
+          "partOfSpeech": "PHRASE",
+          "note": "Describes the result, not the failure itself: the problem exists but nobody sees it.",
+          "example": "The bug went unnoticed for months because no alert covered it."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "fail silently",
+          "meaningVi": "hỏng âm thầm",
+          "example": "If the webhook fails silently, customers never get their receipts.",
+          "exampleVi": "Nếu webhook hỏng âm thầm, khách hàng sẽ không bao giờ nhận được biên lai.",
+          "highlights": [
+            "fails silently"
+          ]
+        },
+        {
+          "phrase": "silently fail and return null",
+          "meaningVi": "hỏng âm thầm rồi trả về null",
+          "example": "The parser will silently fail and return null instead of raising an exception.",
+          "exampleVi": "Parser sẽ hỏng âm thầm rồi trả về null thay vì ném exception.",
+          "highlights": [
+            "silently fail and return null"
+          ]
+        },
+        {
+          "phrase": "fail silently in production",
+          "meaningVi": "hỏng âm thầm trên production",
+          "example": "The feature worked in staging but failed silently in production.",
+          "exampleVi": "Tính năng chạy được trên staging nhưng hỏng âm thầm trên production.",
+          "highlights": [
+            "failed silently in production"
+          ]
+        },
+        {
+          "phrase": "a silent failure",
+          "meaningVi": "một lỗi thầm lặng",
+          "example": "A silent failure in the billing job is worse than a crash.",
+          "exampleVi": "Một lỗi thầm lặng trong job tính tiền còn tệ hơn một lần crash.",
+          "highlights": [
+            "A silent failure"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident retrospective",
+          "en": "The cron job had been failing silently for two weeks, because the error went only to an inbox nobody checked.",
+          "vi": "Cron job đã hỏng âm thầm suốt hai tuần, vì lỗi chỉ được gửi đến một hộp thư không ai kiểm tra.",
+          "highlights": [
+            "failing silently"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I'm worried this call might silently fail when the API rate-limits us. Can we at least log a warning?",
+          "vi": "Tôi lo lời gọi này có thể hỏng âm thầm khi API giới hạn tốc độ của chúng ta. Ít nhất mình ghi một cảnh báo được không?",
+          "highlights": [
+            "silently fail"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem you had with technology",
+          "en": "My phone's alarm once failed silently: no sound and no message, so I overslept and missed an important meeting.",
+          "vi": "Báo thức điện thoại của tôi từng hỏng âm thầm: không có âm thanh hay thông báo nào, nên tôi ngủ quên và lỡ một cuộc họp quan trọng.",
+          "highlights": [
+            "failed silently"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – safety of automated systems",
+          "en": "Automated systems that fail silently are more dangerous than those that fail visibly, because the people responsible cannot correct a problem they do not know exists.",
+          "vi": "Các hệ thống tự động hỏng âm thầm nguy hiểm hơn những hệ thống hỏng một cách rõ ràng, vì người chịu trách nhiệm không thể sửa một vấn đề mà họ không biết đang tồn tại.",
+          "highlights": [
+            "fail silently"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At home",
+          "en": "The smoke detector in my flat seems to have failed silently; the battery died and it never beeped.",
+          "vi": "Máy báo khói trong căn hộ của tôi dường như đã hỏng âm thầm; pin hết mà nó không hề kêu bíp.",
+          "highlights": [
+            "failed silently"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fail loudly",
+          "meaningVi": "hỏng một cách rõ ràng",
+          "note": "To stop with a clear error and message, so the problem is seen at once. Also fail fast."
+        },
+        {
+          "word": "fail fast",
+          "meaningVi": "hỏng nhanh, báo lỗi sớm",
+          "note": "To detect and report a problem as early as possible instead of continuing in a bad state."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "silent",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "im lặng, thầm lặng"
+    },
+    {
+      "word": "silently",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách âm thầm"
+    },
+    {
+      "word": "failure",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự thất bại, lỗi"
+    },
+    {
+      "word": "silent failure",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lỗi âm thầm"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "fail silently + when / if",
+      "example": "The upload fails silently when the file is too large.",
+      "exampleVi": "Upload hỏng âm thầm khi file quá lớn."
+    },
+    {
+      "pattern": "silently fail + to + verb",
+      "example": "The migration silently failed to create the index.",
+      "exampleVi": "Migration đã âm thầm không tạo được index."
+    },
+    {
+      "pattern": "should not fail silently",
+      "example": "Configuration errors should not fail silently.",
+      "exampleVi": "Lỗi cấu hình không nên hỏng âm thầm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The script failed silent.",
+      "correct": "The script failed silently.",
+      "explanationVi": "Bổ nghĩa cho động từ cần trạng từ silently, không dùng tính từ silent."
+    },
+    {
+      "incorrect": "The script silently failed the job.",
+      "correct": "The script failed silently. / The job silently failed.",
+      "explanationVi": "Fail trong nghĩa này là nội động từ, không có tân ngữ."
+    },
+    {
+      "incorrect": "We want the system to silently fail, so users are not scared.",
+      "correct": "We want the system to degrade gracefully and still log the problem.",
+      "explanationVi": "Silently fail mang nghĩa xấu trong kỹ thuật vì không ai biết; nếu muốn che lỗi khỏi người dùng, vẫn phải ghi log và cảnh báo nội bộ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "swallow an error",
+      "explanationVi": "Swallow an error là nguyên nhân thường gặp (code bắt lỗi rồi bỏ qua); silently fail là kết quả (hệ thống hỏng mà không báo). Một lỗi bị nuốt thường dẫn đến việc hỏng âm thầm.",
+      "example": "Swallowing the exception made the job fail silently."
+    },
+    {
+      "word": "crash",
+      "explanationVi": "Crash là dừng đột ngột và thường rất rõ. Silently fail thì chương trình vẫn chạy bình thường, chỉ là kết quả sai hoặc thiếu.",
+      "example": "A crash wakes the on-call engineer; a silent failure lets the data rot for weeks."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thông dụng trong kỹ thuật phần mềm, post-mortem và code review. Thứ tự fail silently tự nhiên hơn silently fail nhưng cả hai đều hiểu được.",
+  "ukUsNote": "No difference between British and American English in spelling, meaning or pronunciation of the stress pattern.",
+  "mnemonic": "Silent (im lặng) + fail (hỏng): hỏng mà không phát ra tiếng kêu nào, như chuông báo cháy hết pin.",
+  "usageNotes": [
+    "Nguyên tắc vàng: fail loudly, not silently. Nếu không thể xử lý lỗi, hãy ghi log và ném lỗi lên trên.",
+    "Thêm monitoring và alert cho kết quả mong đợi (ví dụ số email đã gửi), không chỉ cho lỗi.",
+    "Trong post-mortem, câu hay gặp là It failed silently, so we only found out from a customer."
+  ],
+  "relatedWords": [
+    "swallow an error",
+    "fail fast",
+    "monitoring",
+    "alert",
+    "logging"
+  ],
+  "tags": [
+    "debugging",
+    "reliability",
+    "observability"
+  ]
+}

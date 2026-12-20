@@ -1,0 +1,251 @@
+{
+  "headword": "zero downtime",
+  "lemma": "zero downtime",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Migration",
+  "subtopic": "Deploying or migrating without stopping the service",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌzɪə.rəʊ ˈdaʊn.taɪm/",
+    "us": "/ˌzɪr.oʊ ˈdaʊn.taɪm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "during",
+          "for"
+        ],
+        "notesVi": "Cụm danh từ không đếm được: achieve zero downtime. Khi đứng trước danh từ khác thì thường viết có gạch nối và bỏ s: a zero-downtime deployment, a zero-downtime migration. Có thể dùng như tính từ ghép sau be: The process is zero-downtime. Không nói zero downtimes."
+      },
+      "meaningVi": "Không có thời gian ngừng dịch vụ (zero downtime): hệ thống tiếp tục hoạt động cho người dùng trong lúc triển khai, nâng cấp hoặc di chuyển.",
+      "definitionEn": "A state in which a service stays available to users during a change, with no period when it is off or unusable.",
+      "senseNoteVi": "Zero downtime là mục tiêu của các đợt triển khai và di chuyển hiện đại: dùng rolling update, blue-green, canary, hoặc chạy song song hai hệ thống. Nghĩa chặt chẽ là không có phút nào người dùng không truy cập được; trong thực tế nhiều đội dùng nó để nói gần như không có gián đoạn. Khác với downtime (thời gian ngừng, danh từ chung), zero downtime là mục tiêu hay cam kết cụ thể. Nên nói rõ cách đạt được và kiểm chứng bằng số liệu.",
+      "synonyms": [
+        {
+          "word": "continuous availability",
+          "meaningVi": "khả dụng liên tục",
+          "partOfSpeech": "NOUN",
+          "note": "A formal, general term for a system that is always up. It describes the state, not a specific deployment goal.",
+          "example": "The bank promises continuous availability of its online services."
+        },
+        {
+          "word": "always-on",
+          "meaningVi": "luôn hoạt động",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Informal marketing wording for services that never stop. It does not say anything about a change or migration.",
+          "example": "We built an always-on platform with three regions."
+        },
+        {
+          "word": "uninterrupted service",
+          "meaningVi": "dịch vụ không gián đoạn",
+          "partOfSpeech": "NOUN",
+          "note": "Plain English for the same result. It sounds more natural when talking to customers.",
+          "example": "The upgrade guarantees uninterrupted service for all accounts."
+        },
+        {
+          "word": "no-downtime",
+          "meaningVi": "không ngừng hoạt động",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "A looser variant used before nouns. Teams use it as often as zero-downtime, with the same meaning.",
+          "example": "We shipped a no-downtime schema change."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "achieve zero downtime",
+          "meaningVi": "đạt được không có thời gian ngừng",
+          "example": "Using blue-green releases, we achieved zero downtime during the last three launches.",
+          "exampleVi": "Nhờ dùng blue-green, chúng tôi đạt được zero downtime trong ba lần ra mắt gần nhất.",
+          "highlights": [
+            "achieved zero downtime"
+          ]
+        },
+        {
+          "phrase": "zero-downtime deployment",
+          "meaningVi": "triển khai không ngừng dịch vụ",
+          "example": "A zero-downtime deployment needs backward-compatible database changes.",
+          "exampleVi": "Một lần triển khai không ngừng dịch vụ cần những thay đổi cơ sở dữ liệu tương thích ngược.",
+          "highlights": [
+            "zero-downtime deployment"
+          ]
+        },
+        {
+          "phrase": "a zero-downtime migration",
+          "meaningVi": "di chuyển không ngừng dịch vụ",
+          "example": "The client asked for a zero-downtime migration to the new data centre.",
+          "exampleVi": "Khách hàng yêu cầu một cuộc di chuyển không ngừng dịch vụ sang trung tâm dữ liệu mới.",
+          "highlights": [
+            "zero-downtime migration"
+          ]
+        },
+        {
+          "phrase": "with zero downtime",
+          "meaningVi": "mà không ngừng dịch vụ",
+          "example": "We upgraded Kubernetes with zero downtime by draining nodes one at a time.",
+          "exampleVi": "Chúng tôi nâng cấp Kubernetes mà không ngừng dịch vụ bằng cách rút từng node một.",
+          "highlights": [
+            "with zero downtime"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "The requirement is zero downtime, so we'll roll out the new version to a few pods first and watch the error rate.",
+          "vi": "Yêu cầu là không ngừng dịch vụ, nên chúng ta sẽ triển khai phiên bản mới cho vài pod trước và theo dõi tỷ lệ lỗi.",
+          "highlights": [
+            "zero downtime"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Database change review",
+          "en": "For a zero-downtime schema change, we add the new column first and only drop the old one after the release.",
+          "vi": "Để thay đổi schema không ngừng dịch vụ, chúng ta thêm cột mới trước và chỉ xóa cột cũ sau khi phát hành.",
+          "highlights": [
+            "zero-downtime"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer call",
+          "en": "We cannot honestly promise zero downtime, but we can promise a maintenance window shorter than five minutes.",
+          "vi": "Chúng tôi không thể hứa một cách trung thực là không có thời gian ngừng, nhưng có thể hứa một khung bảo trì ngắn hơn năm phút.",
+          "highlights": [
+            "zero downtime"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a technical achievement",
+          "en": "I was proud that we moved the whole system to the cloud with zero downtime, and the customers never realised anything had changed.",
+          "vi": "Tôi tự hào vì chúng tôi chuyển toàn bộ hệ thống lên đám mây mà không ngừng dịch vụ, và khách hàng không hề nhận ra có gì thay đổi.",
+          "highlights": [
+            "zero downtime"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and public services",
+          "en": "Hospitals and banks increasingly demand zero downtime from their software providers, because even a short outage can endanger lives or savings.",
+          "vi": "Bệnh viện và ngân hàng ngày càng đòi hỏi không có gián đoạn từ các nhà cung cấp phần mềm, vì ngay cả một sự cố ngắn cũng có thể gây nguy hiểm cho tính mạng hoặc tiền tiết kiệm.",
+          "highlights": [
+            "zero downtime"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Everyday comparison",
+          "en": "My favourite street food stall works with zero downtime: when one cook takes a break, another one takes over the grill at once.",
+          "vi": "Quầy ăn vặt yêu thích của tôi hoạt động không ngừng: khi một đầu bếp nghỉ, người khác tiếp quản bếp nướng ngay lập tức.",
+          "highlights": [
+            "zero downtime"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "downtime",
+          "meaningVi": "thời gian ngừng hoạt động",
+          "note": "The period when the service is not available."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "zero downtime",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "không có thời gian ngừng"
+    },
+    {
+      "word": "zero-downtime",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không ngừng dịch vụ (đứng trước danh từ)"
+    },
+    {
+      "word": "downtime",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thời gian ngừng hoạt động"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "zero-downtime + N",
+      "example": "a zero-downtime release",
+      "exampleVi": "một bản phát hành không ngừng dịch vụ"
+    },
+    {
+      "pattern": "achieve/aim for + zero downtime",
+      "example": "We aim for zero downtime.",
+      "exampleVi": "Chúng tôi hướng đến không ngừng dịch vụ."
+    },
+    {
+      "pattern": "with zero downtime",
+      "example": "Deploy with zero downtime.",
+      "exampleVi": "Triển khai mà không ngừng dịch vụ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We want zero downtimes.",
+      "correct": "We want zero downtime.",
+      "explanationVi": "Downtime là danh từ không đếm được trong nghĩa này; không thêm s."
+    },
+    {
+      "incorrect": "a zero downtime deployment",
+      "correct": "a zero-downtime deployment",
+      "explanationVi": "Khi đứng trước danh từ nên có gạch nối, và không dùng downtimes."
+    },
+    {
+      "incorrect": "We had zero downtime, so no users noticed anything slow.",
+      "correct": "We had zero downtime, but performance may still have been slower.",
+      "explanationVi": "Zero downtime không có nghĩa là không chậm hơn; dịch vụ vẫn chạy nhưng có thể giảm hiệu năng."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "downtime",
+      "explanationVi": "Downtime là danh từ chung: khoảng thời gian dịch vụ không dùng được (we had two hours of downtime). Zero downtime là mục tiêu hoặc kết quả: không có khoảng thời gian đó.",
+      "example": "We had ten minutes of downtime, so it wasn't a zero-downtime release."
+    },
+    {
+      "word": "seamless",
+      "explanationVi": "Seamless nói về trải nghiệm không bị gián đoạn hoặc lộ chỗ nối; zero downtime là cam kết kỹ thuật cụ thể về tính sẵn sàng.",
+      "example": "The release had zero downtime but the UI looked different, so it wasn't entirely seamless."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ vận hành thông dụng trong họp kỹ thuật, tài liệu thiết kế và hợp đồng dịch vụ. Với khách hàng, cẩn thận khi hứa vì zero downtime rất khó đạt được tuyệt đối.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. Phát âm zero: UK /ˈzɪə.rəʊ/, US /ˈzɪr.oʊ/.",
+  "mnemonic": "Zero = số không, downtime = thời gian sập: số phút sập bằng 0, như cầu vẫn thông xe trong lúc sửa từng làn.",
+  "usageNotes": [
+    "Khi đặt yêu cầu: What does zero downtime mean for this service?",
+    "Cụm hay gặp: rolling update, blue-green, canary.",
+    "Viết gạch nối khi làm tính từ: zero-downtime deployment."
+  ],
+  "relatedWords": [
+    "downtime",
+    "blue-green",
+    "rolling update",
+    "canary",
+    "maintenance window",
+    "availability"
+  ],
+  "tags": [
+    "deployment",
+    "migration",
+    "reliability"
+  ]
+}

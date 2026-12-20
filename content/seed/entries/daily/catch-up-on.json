@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "priority": 4,
+  "headword": "catch up on",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "topic": "Home and chores",
+  "subtopic": "Getting things done",
+  "pronunciation": {
+    "uk": "/ˌkætʃ ˈʌp ɒn/",
+    "us": "/ˌkætʃ ˈʌp ɑːn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "catches up on",
+          "pastSimple": "caught up on",
+          "pastParticiple": "caught up on",
+          "presentParticiple": "catching up on",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "on"
+        ],
+        "notesVi": "Theo sau là thứ bạn bị bỏ lỡ/chưa kịp làm: catch up on sleep, housework, emails, news. Không dùng với người (người thì dùng \"catch up with\")."
+      },
+      "meaningVi": "Bù lại, làm bù (việc/giấc ngủ/tin tức bị bỏ lỡ hoặc chưa kịp làm).",
+      "definitionEn": "To do something that you did not have time to do earlier, or to learn about things you missed.",
+      "senseNoteVi": "Dùng khi bạn có thời gian rảnh để làm nốt việc dồn lại: ngủ bù, làm việc nhà, đọc email, xem phim đã bỏ lỡ, cập nhật tin tức. Khác với \"catch up with\" (gặp ai đó hoặc đuổi kịp ai).",
+      "synonyms": [
+        {
+          "word": "make up for",
+          "meaningVi": "bù đắp",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used for compensating for a loss or mistake (make up for lost time); not always about doing a delayed task.",
+          "example": "I'll make up for the lost sleep this weekend."
+        },
+        {
+          "word": "get through",
+          "meaningVi": "xử lý hết, làm xong",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Focuses on finishing a large amount of work; it does not say you were behind.",
+          "example": "I got through a lot of emails on the train."
+        },
+        {
+          "word": "clear the backlog",
+          "meaningVi": "xử lý hết việc tồn đọng",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Common at work for a pile of tasks that have built up; more formal and specific.",
+          "example": "The team worked all day to clear the backlog of tickets."
+        },
+        {
+          "word": "get up to date with",
+          "meaningVi": "cập nhật",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Mostly for information or news; less natural for sleep and chores.",
+          "example": "I need to get up to date with the project notes."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "catch up on sleep",
+          "meaningVi": "ngủ bù",
+          "example": "I plan to catch up on sleep this weekend.",
+          "exampleVi": "Tôi định ngủ bù vào cuối tuần này.",
+          "highlights": [
+            "catch up on sleep"
+          ]
+        },
+        {
+          "phrase": "catch up on housework",
+          "meaningVi": "làm bù việc nhà",
+          "example": "On Saturday morning I catch up on housework before going out.",
+          "exampleVi": "Sáng thứ Bảy tôi làm bù việc nhà trước khi ra ngoài.",
+          "highlights": [
+            "catch up on housework"
+          ]
+        },
+        {
+          "phrase": "catch up on emails",
+          "meaningVi": "xử lý email tồn đọng",
+          "example": "I use the flight to catch up on emails.",
+          "exampleVi": "Tôi tận dụng chuyến bay để xử lý email tồn đọng.",
+          "highlights": [
+            "catch up on emails"
+          ]
+        },
+        {
+          "phrase": "catch up on the news",
+          "meaningVi": "cập nhật tin tức",
+          "example": "I read the headlines to catch up on the news after a week offline.",
+          "exampleVi": "Tôi đọc các tiêu đề để cập nhật tin tức sau một tuần không online.",
+          "highlights": [
+            "catch up on the news"
+          ]
+        },
+        {
+          "phrase": "catch up on a series",
+          "meaningVi": "xem bù một bộ phim",
+          "example": "We're catching up on a series that everyone talked about last month.",
+          "exampleVi": "Chúng tôi đang xem bù một bộ phim mà tháng trước ai cũng nhắc đến.",
+          "highlights": [
+            "catching up on a series"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "After a conference",
+          "en": "I'll block the morning to catch up on emails and messages from last week.",
+          "vi": "Tôi sẽ dành buổi sáng để xử lý email và tin nhắn tồn đọng của tuần trước.",
+          "highlights": [
+            "catch up on"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Returning from leave",
+          "en": "Can you send me the meeting notes? I need to catch up on what I missed while I was away.",
+          "vi": "Bạn gửi tôi biên bản họp được không? Tôi cần nắm lại những gì mình bỏ lỡ khi nghỉ phép.",
+          "highlights": [
+            "catch up on"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Friday afternoon",
+          "en": "I'm staying late to catch up on documentation that I kept postponing.",
+          "vi": "Tôi ở lại muộn để làm bù phần tài liệu mà tôi cứ trì hoãn.",
+          "highlights": [
+            "catch up on"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Weekends",
+          "en": "At weekends I usually catch up on housework in the morning and play badminton in the evening.",
+          "vi": "Vào cuối tuần tôi thường làm bù việc nhà vào buổi sáng và chơi cầu lông vào buổi tối.",
+          "highlights": [
+            "catch up on"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work and rest",
+          "en": "Many employees use holidays to catch up on sleep, which suggests that their weekday schedules are unsustainable.",
+          "vi": "Nhiều nhân viên tận dụng ngày nghỉ để ngủ bù, cho thấy lịch làm việc trong tuần của họ không bền vững.",
+          "highlights": [
+            "catch up on"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Texting a friend",
+          "en": "I can't go out tonight. I need to catch up on laundry and sleep.",
+          "vi": "Tối nay mình không đi chơi được. Mình cần giặt đồ và ngủ bù.",
+          "highlights": [
+            "catch up on"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fall behind on",
+          "meaningVi": "bị tụt lại, chậm trễ",
+          "note": "To not do something on time so that work builds up."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "catch up",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "đuổi kịp, bắt kịp"
+    },
+    {
+      "word": "catch-up",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "buổi cập nhật; sự bắt kịp"
+    },
+    {
+      "word": "backlog",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc tồn đọng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "catch up on + something missed",
+      "example": "I'm catching up on my reading.",
+      "exampleVi": "Tôi đang đọc bù những thứ còn dang dở."
+    },
+    {
+      "pattern": "catch up on + sleep/work/news",
+      "example": "He stayed in bed to catch up on sleep.",
+      "exampleVi": "Anh ấy nằm trên giường để ngủ bù."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I want to catch up on my old friend.",
+      "correct": "I want to catch up with my old friend.",
+      "explanationVi": "Với người dùng \"catch up with\". \"Catch up on\" chỉ dùng với việc, giấc ngủ, tin tức."
+    },
+    {
+      "incorrect": "I'll catch up my sleep.",
+      "correct": "I'll catch up on my sleep.",
+      "explanationVi": "Cần giới từ \"on\" sau \"catch up\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "catch up with",
+      "explanationVi": "\"Catch up on\" = làm bù thứ bỏ lỡ (việc, giấc ngủ, tin tức). \"Catch up with\" = gặp lại, hàn huyên với ai, hoặc đuổi kịp một người đi trước.",
+      "example": "I need to catch up on sleep, and tomorrow I'll catch up with Linh over coffee."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Natural in speech and in work emails; fine for neutral writing.",
+  "ukUsNote": "Used in both varieties without difference.",
+  "mnemonic": "\"Catch up\" = đuổi kịp; \"on\" + thứ bị bỏ lỡ: đuổi kịp những việc đã chạy trước mình.",
+  "usageNotes": [
+    "Không dùng với người: người thì \"catch up with\".",
+    "Thường xuất hiện khi nói về kế hoạch cuối tuần hoặc kỳ nghỉ."
+  ],
+  "relatedWords": [
+    "catch up with",
+    "backlog",
+    "make up for",
+    "fall behind"
+  ],
+  "tags": [
+    "home",
+    "chores",
+    "time management"
+  ],
+  "lemma": "catch up on"
+}

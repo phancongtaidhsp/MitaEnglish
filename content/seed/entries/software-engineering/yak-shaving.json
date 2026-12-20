@@ -1,0 +1,240 @@
+{
+  "headword": "yak shaving",
+  "lemma": "yak shaving",
+  "type": "EXPRESSION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Process",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈjæk ˌʃeɪ.vɪŋ/",
+    "us": "/ˈjæk ˌʃeɪ.vɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to"
+        ],
+        "notesVi": "Danh từ không đếm được: I'm yak shaving. Dùng như thành phần của động từ: be yak shaving, spend the day yak shaving. Cũng nói 'a yak-shaving exercise/session' hoặc 'to shave a yak'."
+      },
+      "meaningVi": "Chuỗi việc phụ không liên quan bắt buộc phải làm hết trước khi bạn làm được việc thật sự cần làm.",
+      "definitionEn": "A series of small, unplanned jobs that you must do, one after another, before you can finally do the job you first wanted to do.",
+      "senseNoteVi": "Tiếng lóng dân lập trình: bạn muốn sửa bug A, nhưng cần nâng cấp thư viện B, rồi lại phải cập nhật công cụ C... và hết cả ngày mà chưa động đến A. Thường dùng hài hước, hơi than phiền về sự phụ thuộc lòng vòng.",
+      "synonyms": [
+        {
+          "word": "side quest",
+          "meaningVi": "nhiệm vụ phụ",
+          "partOfSpeech": "NOUN",
+          "note": "Gaming slang for a separate task; it may be a choice, while yak shaving is a chain you must complete.",
+          "example": "I got caught up in a side quest and forgot the main task."
+        },
+        {
+          "word": "rabbit hole",
+          "meaningVi": "cái hố thỏ (sa đà)",
+          "partOfSpeech": "NOUN",
+          "note": "Used for a topic or search that keeps getting deeper; yak shaving is specific about prerequisite tasks.",
+          "example": "I went down a rabbit hole reading about compilers."
+        },
+        {
+          "word": "tangent",
+          "meaningVi": "chuyện lạc đề",
+          "partOfSpeech": "NOUN",
+          "note": "A different topic that you follow by choice or by accident, often in conversation.",
+          "example": "The meeting went off on a tangent about office chairs."
+        },
+        {
+          "word": "busywork",
+          "meaningVi": "việc vặt, việc lặt vặt",
+          "partOfSpeech": "NOUN",
+          "note": "Tasks that keep you occupied but have little value; yak shaving does lead to the goal in the end.",
+          "example": "Filling in the same form every day is pure busywork."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "do some yak shaving",
+          "meaningVi": "làm mấy việc phụ lòng vòng",
+          "example": "I need to do some yak shaving before I can run the tests locally.",
+          "exampleVi": "Mình phải làm mấy việc phụ trước khi chạy test được trên máy.",
+          "highlights": [
+            "do some yak shaving"
+          ]
+        },
+        {
+          "phrase": "a yak-shaving exercise",
+          "meaningVi": "một chuỗi việc phụ lòng vòng",
+          "example": "Getting this project to compile became a yak-shaving exercise.",
+          "exampleVi": "Việc làm cho dự án này biên dịch được hoá thành một chuỗi việc phụ lòng vòng.",
+          "highlights": [
+            "yak-shaving exercise"
+          ]
+        },
+        {
+          "phrase": "spend the day yak shaving",
+          "meaningVi": "dành cả ngày làm việc phụ",
+          "example": "I spent the whole day yak shaving and still have no new feature.",
+          "exampleVi": "Mình dành cả ngày làm việc phụ mà vẫn chưa có tính năng mới nào.",
+          "highlights": [
+            "yak shaving"
+          ]
+        },
+        {
+          "phrase": "get stuck in yak shaving",
+          "meaningVi": "sa lầy vào việc phụ",
+          "example": "Don't get stuck in yak shaving; ask for help early.",
+          "exampleVi": "Đừng sa lầy vào việc phụ; hãy nhờ giúp sớm.",
+          "highlights": [
+            "yak shaving"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "Yesterday was pure yak shaving: I wanted to fix a typo, but I ended up upgrading the build tool.",
+          "vi": "Hôm qua toàn là việc phụ lòng vòng: mình chỉ muốn sửa một lỗi chính tả mà cuối cùng phải nâng cấp cả công cụ build.",
+          "highlights": [
+            "yak shaving"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding a new machine",
+          "en": "Setting up the old project is a yak-shaving exercise: every missing package needs another one.",
+          "vi": "Dựng dự án cũ là cả một chuỗi việc phụ: mỗi gói thiếu lại kéo theo một gói khác.",
+          "highlights": [
+            "yak-shaving"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Planning",
+          "en": "Let's not turn the migration into yak shaving; we will only fix what blocks the release.",
+          "vi": "Đừng biến việc di chuyển dữ liệu thành chuỗi việc phụ; chúng ta chỉ sửa những gì chặn việc phát hành.",
+          "highlights": [
+            "yak shaving"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a frustrating task",
+          "en": "I wanted to print a photo, but I had to update the driver, then buy a cable, and it was a real case of yak shaving.",
+          "vi": "Mình chỉ muốn in một bức ảnh, nhưng phải cập nhật driver rồi lại mua dây cáp, đúng là một chuỗi việc phụ lòng vòng.",
+          "highlights": [
+            "yak shaving"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Productivity",
+          "en": "Employees can lose hours to yak shaving when systems depend on many small tools that must be updated first.",
+          "vi": "Nhân viên có thể mất hàng giờ cho những việc phụ nối tiếp khi hệ thống phụ thuộc vào nhiều công cụ nhỏ phải được cập nhật trước.",
+          "highlights": [
+            "yak shaving"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home repair",
+          "en": "I wanted to hang a shelf, but I needed a drill, so I had to borrow one and fix the wall first. Classic yak shaving.",
+          "vi": "Mình chỉ muốn treo một cái kệ, nhưng cần máy khoan, nên phải đi mượn rồi sửa bức tường trước. Đúng là chuỗi việc phụ điển hình.",
+          "highlights": [
+            "yak shaving"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "staying on task",
+          "meaningVi": "tập trung vào việc chính",
+          "note": "Continuing with the main job without being distracted."
+        },
+        {
+          "word": "going straight to the point",
+          "meaningVi": "đi thẳng vào vấn đề",
+          "note": "Doing what matters without extra steps."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "yak",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "con bò Tây Tạng"
+    },
+    {
+      "word": "shave",
+      "partOfSpeech": "VERB",
+      "meaningVi": "cạo"
+    },
+    {
+      "word": "yak-shaving",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "(thuộc) việc phụ lòng vòng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be + yak shaving",
+      "example": "I'm yak shaving today.",
+      "exampleVi": "Hôm nay mình toàn làm việc phụ."
+    },
+    {
+      "pattern": "a bit of / some + yak shaving",
+      "example": "There was some yak shaving before the release.",
+      "exampleVi": "Có một số việc phụ phải làm trước khi phát hành."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I was doing a yak shaving.",
+      "correct": "I was yak shaving. / I was doing some yak shaving.",
+      "explanationVi": "Là danh từ không đếm được nên không dùng a; có thể dùng 'some yak shaving'."
+    },
+    {
+      "incorrect": "Yak shaving means to shave an animal.",
+      "correct": "Yak shaving không liên quan cạo lông thật; đây là cách nói ẩn dụ cho chuỗi việc phụ.",
+      "explanationVi": "Người học dễ hiểu nghĩa đen; thành ngữ này chỉ dùng theo nghĩa bóng."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "bikeshedding",
+      "explanationVi": "Bikeshedding là tranh cãi mất thời gian về chuyện nhỏ; yak shaving là chuỗi việc phụ phải làm để đến được việc chính. Xem mục 'bikeshedding'.",
+      "example": "We lost an hour bikeshedding over the colour."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Tiếng lóng ngành công nghệ, hài hước, dùng giữa đồng nghiệp ở standup, Slack hoặc blog kỹ thuật. Không hợp trong văn bản trang trọng.",
+  "ukUsNote": "Dùng như nhau ở Anh và Mỹ; cụm này bắt nguồn từ cộng đồng công nghệ Mỹ nhưng đã phổ biến toàn cầu.",
+  "mnemonic": "Hình dung bạn chỉ muốn rửa xe nhưng cần xin phép, mua ống nước, rồi phải đi cạo lông một con yak để đổi lấy ống đó: một chuỗi việc phụ kỳ cục.",
+  "usageNotes": [
+    "Thường dùng khi tự nhận định công việc đang bị lệch hướng: 'This is yak shaving.'",
+    "Nghĩa đen vô lý nên mang chút hài hước; đừng dùng khi nói về việc phụ nghiêm trọng như sự cố."
+  ],
+  "relatedWords": [
+    "rabbit hole",
+    "side quest",
+    "bikeshedding",
+    "scope creep",
+    "tangent"
+  ],
+  "tags": [
+    "jargon",
+    "productivity",
+    "humour"
+  ]
+}

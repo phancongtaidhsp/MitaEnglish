@@ -1,0 +1,240 @@
+{
+  "headword": "cryptic",
+  "lemma": "cryptic",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "subtopic": "Unclear messages and logs",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈkrɪp.tɪk/",
+    "us": "/ˈkrɪp.tɪk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": "more cryptic",
+        "superlative": "most cryptic",
+        "prepositions": [
+          "about"
+        ],
+        "notesVi": "Tính từ, có thể so sánh: more cryptic, most cryptic. Dùng trước danh từ (a cryptic message) hoặc sau be (The log was cryptic). Trạng từ: cryptically. Không phải encrypted: cryptic nói về ý nghĩa khó hiểu, không liên quan đến mã hóa."
+      },
+      "meaningVi": "Khó hiểu, mơ hồ vì ý nghĩa bị giấu hoặc diễn đạt quá ngắn; thường dùng cho thông báo lỗi, ghi chú, câu trả lời.",
+      "definitionEn": "Hard to understand because the meaning is hidden, too short, or only clear to people who already know the background.",
+      "senseNoteVi": "Rất hay dùng khi phàn nàn về error message, log, commit message hoặc comment trong code: một dòng như Error 0x80004005 là cryptic vì không nói rõ chuyện gì và cách sửa. Ngoài tech, cryptic dùng cho câu trả lời úp mở, lời nhắn bí ẩn, ô chữ cryptic crossword. Sắc thái hơi tiêu cực khi nói về tài liệu hoặc thông báo.",
+      "synonyms": [
+        {
+          "word": "obscure",
+          "meaningVi": "tối nghĩa",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Means hard to understand or little known. Obscure can also describe unknown things, such as an obscure band, but cryptic is about messages.",
+          "example": "The documentation is obscure on how retries work."
+        },
+        {
+          "word": "puzzling",
+          "meaningVi": "khó hiểu, gây bối rối",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Emphasises the confusion you feel. A puzzling error may be clear in words but strange in cause.",
+          "example": "Why the job stops after exactly ten minutes is puzzling."
+        },
+        {
+          "word": "enigmatic",
+          "meaningVi": "bí ẩn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "More literary. An enigmatic smile or remark has a mysterious quality, whereas cryptic is more common for technical text.",
+          "example": "The manager gave an enigmatic answer and changed the subject."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a cryptic error message",
+          "meaningVi": "một thông báo lỗi khó hiểu",
+          "example": "The installer failed with a cryptic error message and no suggestion for a fix.",
+          "exampleVi": "Trình cài đặt báo lỗi bằng một thông báo khó hiểu và không gợi ý cách sửa.",
+          "highlights": [
+            "a cryptic error message"
+          ]
+        },
+        {
+          "phrase": "a cryptic comment",
+          "meaningVi": "một comment khó hiểu",
+          "example": "There's a cryptic comment above the function that just says do not touch.",
+          "exampleVi": "Có một comment khó hiểu phía trên hàm chỉ ghi là đừng đụng vào.",
+          "highlights": [
+            "a cryptic comment"
+          ]
+        },
+        {
+          "phrase": "cryptic reply",
+          "meaningVi": "câu trả lời úp mở",
+          "example": "Her cryptic reply, see ticket, left us with more questions.",
+          "exampleVi": "Câu trả lời úp mở của cô ấy, xem ticket, khiến chúng tôi càng thêm thắc mắc.",
+          "highlights": [
+            "cryptic reply"
+          ]
+        },
+        {
+          "phrase": "cryptic clue",
+          "meaningVi": "manh mối khó hiểu",
+          "example": "Solving a cryptic clue in a crossword can take me half an hour.",
+          "exampleVi": "Giải một manh mối khó hiểu trong ô chữ có thể mất tôi nửa tiếng.",
+          "highlights": [
+            "cryptic clue"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "The commit message just says fix stuff, which is too cryptic for anyone reading the history next year.",
+          "vi": "Commit message chỉ ghi fix stuff, quá khó hiểu với bất kỳ ai đọc lịch sử vào năm sau.",
+          "highlights": [
+            "cryptic"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging session",
+          "en": "The stack just ends in a cryptic error from the driver, so I'm searching the issue tracker for the error code.",
+          "vi": "Stack kết thúc bằng một lỗi khó hiểu từ driver, nên tôi đang tìm mã lỗi trong issue tracker.",
+          "highlights": [
+            "cryptic"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Technology",
+          "en": "Sometimes my phone shows a cryptic message like an unknown error occurred, and I never know what I'm supposed to do next.",
+          "vi": "Đôi khi điện thoại của tôi hiện một thông báo khó hiểu kiểu có lỗi không xác định xảy ra, và tôi không bao giờ biết phải làm gì tiếp.",
+          "highlights": [
+            "cryptic"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – usability of software",
+          "en": "Software designers should avoid cryptic warnings, because users who cannot understand a message are more likely to ignore it or to make an expensive mistake.",
+          "vi": "Nhà thiết kế phần mềm nên tránh các cảnh báo khó hiểu, vì người dùng không hiểu thông báo thường bỏ qua nó hoặc mắc một sai lầm tốn kém.",
+          "highlights": [
+            "cryptic"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Texting a friend",
+          "en": "My grandfather left a cryptic note on the fridge, just two words and an arrow, and we still don't know what it meant.",
+          "vi": "Ông tôi để lại một ghi chú khó hiểu trên tủ lạnh, chỉ hai từ và một mũi tên, và chúng tôi vẫn không biết nó nghĩa là gì.",
+          "highlights": [
+            "cryptic"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "clear",
+          "meaningVi": "rõ ràng",
+          "note": "Easy to understand because it says plainly what happened or what to do."
+        },
+        {
+          "word": "self-explanatory",
+          "meaningVi": "tự giải thích",
+          "note": "So obvious that no extra explanation is needed."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "cryptic",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "khó hiểu, bí ẩn"
+    },
+    {
+      "word": "cryptically",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách khó hiểu"
+    },
+    {
+      "word": "crypt",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "hầm mộ (gốc từ Hy Lạp: ẩn giấu)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be + cryptic (about + something)",
+      "example": "The release notes were cryptic about the breaking change.",
+      "exampleVi": "Release notes khá mơ hồ về breaking change."
+    },
+    {
+      "pattern": "a cryptic + message / comment / note",
+      "example": "He left a cryptic comment in the config file.",
+      "exampleVi": "Anh ấy để lại một comment khó hiểu trong file config."
+    },
+    {
+      "pattern": "cryptically + say / reply",
+      "example": "She cryptically replied that it depends.",
+      "exampleVi": "Cô ấy trả lời úp mở là còn tùy."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The file is cryptic, so nobody can open it.",
+      "correct": "The file is encrypted, so nobody can open it.",
+      "explanationVi": "Cryptic là khó hiểu, không phải mã hóa. Mã hóa là encrypted."
+    },
+    {
+      "incorrect": "The error message is very cryptical.",
+      "correct": "The error message is very cryptic.",
+      "explanationVi": "Tính từ là cryptic (cryptical rất hiếm dùng); trạng từ là cryptically."
+    },
+    {
+      "incorrect": "This function name is cryptic, so it is short and clean.",
+      "correct": "This function name is cryptic, so it is hard to understand.",
+      "explanationVi": "Cryptic mang nghĩa tiêu cực: khó hiểu, không phải ngắn gọn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "encrypted",
+      "explanationVi": "Encrypted là dữ liệu đã được mã hóa bằng thuật toán để người khác không đọc được. Cryptic chỉ là diễn đạt khó hiểu, ai cũng đọc được nhưng không hiểu.",
+      "example": "The password is encrypted in the database, but the error you saw was just cryptic."
+    },
+    {
+      "word": "vague",
+      "explanationVi": "Vague là chung chung, thiếu chi tiết. Cryptic có thể rất ngắn và chính xác với người biết nội dung, nhưng khó hiểu với người ngoài.",
+      "example": "A vague reply says almost nothing; a cryptic one says something, but you cannot decode it."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được trong cả văn nói và viết. Trong kỹ thuật, nhận xét a cryptic error message là lời phàn nàn lịch sự, nhẹ hơn useless hoặc terrible.",
+  "ukUsNote": "No difference in spelling or meaning between British and American English. In British culture cryptic crosswords are a popular pastime.",
+  "mnemonic": "Cryptic gợi nhớ crypt (hầm kín): thông điệp như bị giấu dưới hầm, đọc xong vẫn không hiểu.",
+  "usageNotes": [
+    "Khi phản hồi trong code review, nói The error message is a bit cryptic. Could we make it clearer? nghe lịch sự và mang tính xây dựng.",
+    "Một thông báo lỗi tốt nên nói rõ điều gì sai, vì sao, và người dùng nên làm gì.",
+    "Đừng nhầm cryptic với crypto: crypto là viết tắt của cryptocurrency hoặc cryptography."
+  ],
+  "relatedWords": [
+    "ambiguous",
+    "obscure",
+    "error message",
+    "self-explanatory",
+    "opaque"
+  ],
+  "tags": [
+    "debugging",
+    "logging",
+    "communication"
+  ]
+}

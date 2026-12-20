@@ -1,0 +1,244 @@
+{
+  "headword": "stack trace",
+  "lemma": "stack trace",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "subtopic": "Reading crash reports",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈstæk ˌtreɪs/",
+    "us": "/ˈstæk ˌtreɪs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "from",
+          "of"
+        ],
+        "notesVi": "Danh từ ghép đếm được: a stack trace, two stack traces. Thường đi với from/of + lỗi (the stack trace from the crash). Động từ đi kèm: print, read, paste, attach, share. Không nói stack track."
+      },
+      "meaningVi": "Stack trace (dấu vết ngăn xếp): danh sách các hàm đang được gọi, theo thứ tự, tại thời điểm chương trình gặp lỗi.",
+      "definitionEn": "A list of the function calls that were active, in order, at the moment a program crashed or reported a problem.",
+      "senseNoteVi": "Là công cụ debug quan trọng nhất khi gặp exception. Đọc từ dòng đầu (loại lỗi và thông điệp) và tìm dòng đầu tiên thuộc code của mình để biết lỗi bắt nguồn từ đâu. Khi hỏi đồng nghiệp, hãy dán đầy đủ stack trace thay vì chỉ ghi lại tên lỗi. Python gọi là traceback, một số công cụ gọi là backtrace.",
+      "synonyms": [
+        {
+          "word": "traceback",
+          "meaningVi": "dấu vết lỗi",
+          "partOfSpeech": "NOUN",
+          "note": "The name used in Python. It means the same thing as stack trace and is common in Python teams.",
+          "example": "The traceback shows the error started in the parser."
+        },
+        {
+          "word": "backtrace",
+          "meaningVi": "dấu vết ngược",
+          "partOfSpeech": "NOUN",
+          "note": "Used by debuggers such as gdb and in Rust and C. In practice it means the same thing as stack trace.",
+          "example": "Run the program with RUST_BACKTRACE=1 to print a backtrace."
+        },
+        {
+          "word": "call stack",
+          "meaningVi": "ngăn xếp lời gọi",
+          "partOfSpeech": "NOUN",
+          "note": "Not exactly the same: the call stack is the live structure in memory, while a stack trace is a printed copy of it taken at one moment.",
+          "example": "In the debugger you can inspect the call stack at the breakpoint."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "print the stack trace",
+          "meaningVi": "in stack trace",
+          "example": "In the catch block, print the stack trace so we can see where it failed.",
+          "exampleVi": "Trong khối catch, hãy in stack trace để chúng ta thấy lỗi xảy ra ở đâu.",
+          "highlights": [
+            "print the stack trace"
+          ]
+        },
+        {
+          "phrase": "read the stack trace",
+          "meaningVi": "đọc stack trace",
+          "example": "Read the stack trace from the top, and look for the first line from our own code.",
+          "exampleVi": "Hãy đọc stack trace từ trên xuống và tìm dòng đầu tiên thuộc code của chúng ta.",
+          "highlights": [
+            "Read the stack trace"
+          ]
+        },
+        {
+          "phrase": "paste the full stack trace",
+          "meaningVi": "dán toàn bộ stack trace",
+          "example": "Could you paste the full stack trace in the ticket, not just the last line?",
+          "exampleVi": "Bạn dán toàn bộ stack trace vào ticket được không, đừng chỉ dòng cuối?",
+          "highlights": [
+            "paste the full stack trace"
+          ]
+        },
+        {
+          "phrase": "a stack trace of the exception",
+          "meaningVi": "stack trace của exception",
+          "example": "The logs include a stack trace of the exception, but the user data was redacted.",
+          "exampleVi": "Log có stack trace của exception, nhưng dữ liệu người dùng đã bị che.",
+          "highlights": [
+            "a stack trace of the exception"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Asking for help on Slack",
+          "en": "Sorry to bother you, Hung. I'm getting a null pointer error in the order service; here's the stack trace, and it points at line 84.",
+          "vi": "Xin lỗi làm phiền anh Hùng. Em gặp lỗi null pointer trong order service; đây là stack trace, nó chỉ đến dòng 84.",
+          "highlights": [
+            "stack trace"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident analysis",
+          "en": "The stack trace goes through three libraries, but only the second frame belongs to our code, so that's where the fix should be.",
+          "vi": "Stack trace đi qua ba thư viện, nhưng chỉ frame thứ hai thuộc code của chúng ta, nên chỗ sửa phải ở đó.",
+          "highlights": [
+            "stack trace"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Logging standards discussion",
+          "en": "Never log a stack trace together with the user's request body, because it can leak personal data.",
+          "vi": "Đừng bao giờ ghi stack trace cùng với body request của người dùng, vì nó có thể làm lộ dữ liệu cá nhân.",
+          "highlights": [
+            "stack trace"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a skill you learned",
+          "en": "When I started my career, a stack trace looked like nonsense, but now I can read it like a map that shows exactly where the program lost its way.",
+          "vi": "Khi mới bắt đầu sự nghiệp, stack trace trông như vô nghĩa, nhưng giờ tôi đọc nó như một tấm bản đồ chỉ chính xác nơi chương trình bị lạc.",
+          "highlights": [
+            "stack trace"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – teaching practical skills",
+          "en": "Schools that teach programming should show students how to read a stack trace, since diagnosing failures is as valuable as writing code that works.",
+          "vi": "Các trường dạy lập trình nên chỉ cho học sinh cách đọc stack trace, vì chẩn đoán lỗi quý giá không kém việc viết code chạy được.",
+          "highlights": [
+            "stack trace"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Helping a friend",
+          "en": "My friend's app crashed, so I told him to copy the stack trace instead of sending me a screenshot of the whole screen.",
+          "vi": "Ứng dụng của bạn tôi bị crash, nên tôi bảo cậu ấy sao chép stack trace thay vì gửi ảnh chụp toàn màn hình.",
+          "highlights": [
+            "stack trace"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "stack",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "ngăn xếp"
+    },
+    {
+      "word": "trace",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "dấu vết"
+    },
+    {
+      "word": "trace",
+      "partOfSpeech": "VERB",
+      "meaningVi": "lần theo dấu vết"
+    },
+    {
+      "word": "stack frame",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "một khung trong ngăn xếp (một lời gọi hàm)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "stack trace + from + error",
+      "example": "The stack trace from the timeout is very long.",
+      "exampleVi": "Stack trace từ lỗi timeout rất dài."
+    },
+    {
+      "pattern": "verb + the stack trace",
+      "example": "Please attach the stack trace to the bug report.",
+      "exampleVi": "Vui lòng đính kèm stack trace vào báo cáo lỗi."
+    },
+    {
+      "pattern": "the stack trace shows / points to + something",
+      "example": "The stack trace points to the serializer.",
+      "exampleVi": "Stack trace chỉ đến serializer."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please send me the stack track.",
+      "correct": "Please send me the stack trace.",
+      "explanationVi": "Từ đúng là trace (dấu vết), không phải track."
+    },
+    {
+      "incorrect": "Here is the stack trace: NullPointerException.",
+      "correct": "Here is the full stack trace, starting with NullPointerException.",
+      "explanationVi": "Một tên lỗi chưa phải stack trace; stack trace là cả danh sách các lời gọi hàm."
+    },
+    {
+      "incorrect": "The stack trace is in the stack of the function.",
+      "correct": "The stack trace lists the functions that were on the call stack.",
+      "explanationVi": "Stack trace là bản in của call stack tại một thời điểm, không phải một thứ nằm trong hàm."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "call stack",
+      "explanationVi": "Call stack là cấu trúc dữ liệu sống trong bộ nhớ khi chương trình chạy. Stack trace là bản ghi (văn bản) chụp lại call stack tại thời điểm xảy ra lỗi.",
+      "example": "The debugger shows the live call stack, and the log file stores the stack trace."
+    },
+    {
+      "word": "error message",
+      "explanationVi": "Error message là một câu mô tả lỗi. Stack trace là danh sách các lời gọi hàm đi kèm cho biết lỗi xảy ra ở đâu.",
+      "example": "The error message says what failed, and the stack trace tells you where."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ thông dụng hằng ngày của lập trình viên, dùng trong Slack, ticket, code review và tài liệu. Có thể nói tắt là the trace.",
+  "ukUsNote": "No difference in spelling or meaning. Stress falls on the first word in both varieties.",
+  "mnemonic": "Stack (chồng) + trace (dấu vết): dấu vết của chồng lời gọi hàm, như theo dõi dấu chân từ chỗ lỗi ngược về hàm gọi nó.",
+  "usageNotes": [
+    "Khi nhờ giúp, luôn gửi full stack trace kèm phiên bản và các bước tái hiện.",
+    "Che dữ liệu nhạy cảm (token, email) trước khi dán stack trace vào nơi công khai.",
+    "Trong Python gọi là traceback, trong Rust có thể bật backtrace bằng biến môi trường RUST_BACKTRACE."
+  ],
+  "relatedWords": [
+    "exception",
+    "traceback",
+    "debugger",
+    "breakpoint",
+    "call stack"
+  ],
+  "tags": [
+    "debugging",
+    "exceptions",
+    "logging"
+  ]
+}

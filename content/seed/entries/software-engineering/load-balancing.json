@@ -1,0 +1,250 @@
+{
+  "headword": "load balancing",
+  "lemma": "load balancing",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Spreading requests across servers",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈləʊd ˌbæl.ən.sɪŋ/",
+    "us": "/ˈloʊd ˌbæl.ən.sɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "across",
+          "between"
+        ],
+        "notesVi": "Danh từ ghép không đếm được. Thiết bị/dịch vụ là a load balancer. Động từ: balance the load across servers. Mẫu: load balancing across / between servers."
+      },
+      "meaningVi": "Cân bằng tải (load balancing): chia đều các yêu cầu hoặc công việc cho nhiều máy chủ để không máy nào bị quá tải.",
+      "definitionEn": "The practice of sharing incoming requests or work among several servers so that no single one is overloaded.",
+      "senseNoteVi": "Load balancer đứng trước các server và chọn server nhận mỗi request theo thuật toán: round robin (lần lượt), least connections (ít kết nối nhất), IP hash... Thường kèm health check để loại server lỗi. Có thể ở tầng 4 (TCP) hoặc tầng 7 (HTTP). Ví dụ trên AWS: Elastic Load Balancing (ALB/NLB). Cũng dùng nghĩa rộng: chia việc cho nhiều người.",
+      "synonyms": [
+        {
+          "word": "traffic distribution",
+          "meaningVi": "phân phối lưu lượng",
+          "partOfSpeech": "NOUN",
+          "note": "Plain description of the result; it does not mention health checks or algorithms.",
+          "example": "Traffic distribution between the two zones looks uneven."
+        },
+        {
+          "word": "request routing",
+          "meaningVi": "định tuyến request",
+          "partOfSpeech": "NOUN",
+          "note": "Broader: choosing where each request goes for any reason (version, region), not only to spread load.",
+          "example": "Request routing sends mobile clients to the new API version."
+        },
+        {
+          "word": "workload distribution",
+          "meaningVi": "phân chia khối lượng công việc",
+          "partOfSpeech": "NOUN",
+          "note": "Can refer to people or jobs, not just network requests.",
+          "example": "Better workload distribution reduced the queue time."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a load balancing algorithm",
+          "meaningVi": "thuật toán cân bằng tải",
+          "example": "Round robin is the simplest load balancing algorithm.",
+          "exampleVi": "Round robin là thuật toán cân bằng tải đơn giản nhất.",
+          "highlights": [
+            "load balancing algorithm"
+          ]
+        },
+        {
+          "phrase": "load balancing across servers",
+          "meaningVi": "cân bằng tải giữa các server",
+          "example": "Load balancing across three servers kept response time low.",
+          "exampleVi": "Cân bằng tải giữa ba server giữ thời gian phản hồi thấp.",
+          "highlights": [
+            "Load balancing across three servers"
+          ]
+        },
+        {
+          "phrase": "set up load balancing",
+          "meaningVi": "thiết lập cân bằng tải",
+          "example": "We set up load balancing in front of the API cluster last week.",
+          "exampleVi": "Tuần trước chúng tôi thiết lập cân bằng tải phía trước cụm API.",
+          "highlights": [
+            "set up load balancing"
+          ]
+        },
+        {
+          "phrase": "a load balancing layer",
+          "meaningVi": "tầng cân bằng tải",
+          "example": "The load balancing layer also terminates TLS.",
+          "exampleVi": "Tầng cân bằng tải cũng kết thúc TLS.",
+          "highlights": [
+            "load balancing layer"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Deployment planning",
+          "en": "With load balancing in front of the API, we can drain one node at a time and deploy without downtime.",
+          "vi": "Với load balancing đứng trước API, chúng ta có thể rút từng node và triển khai mà không downtime.",
+          "highlights": [
+            "load balancing"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident analysis",
+          "en": "One pod got twice the traffic of the others because load balancing used IP hash and a big office shared one address.",
+          "vi": "Một pod nhận lưu lượng gấp đôi các pod khác vì load balancing dùng IP hash và một văn phòng lớn dùng chung một địa chỉ.",
+          "highlights": [
+            "load balancing"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "Do we need Layer 7 load balancing, or is simple TCP balancing enough for the gRPC services?",
+          "vi": "Chúng ta cần load balancing tầng 7 hay cân bằng TCP đơn giản là đủ cho các dịch vụ gRPC?",
+          "highlights": [
+            "load balancing"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Work and teamwork",
+          "en": "In big teams, load balancing is as important as in servers; if one person gets all the tasks, they burn out.",
+          "vi": "Trong các nhóm lớn, cân bằng tải quan trọng không kém ở máy chủ; nếu một người nhận mọi việc thì họ sẽ kiệt sức.",
+          "highlights": [
+            "load balancing"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – reliable online services",
+          "en": "Reliable online banking depends on load balancing, which spreads millions of requests across many servers so that a single failure goes unnoticed.",
+          "vi": "Ngân hàng trực tuyến đáng tin cậy phụ thuộc vào load balancing, vốn chia hàng triệu yêu cầu cho nhiều máy chủ để một lỗi đơn lẻ không bị phát hiện.",
+          "highlights": [
+            "load balancing"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Supermarket",
+          "en": "The supermarket opens more checkouts when queues grow, which is a kind of load balancing for shoppers.",
+          "vi": "Siêu thị mở thêm quầy thanh toán khi hàng dài ra, đó là một dạng cân bằng tải cho người mua.",
+          "highlights": [
+            "load balancing"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "a single point of failure",
+          "meaningVi": "điểm lỗi duy nhất",
+          "note": "A design where one server handles everything and cannot be replaced; load balancing helps remove it."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "load balancer",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bộ cân bằng tải"
+    },
+    {
+      "word": "balance",
+      "partOfSpeech": "VERB",
+      "meaningVi": "cân bằng, chia đều"
+    },
+    {
+      "word": "load-balanced",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã được cân bằng tải"
+    },
+    {
+      "word": "load",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tải, khối lượng công việc"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "balance the load + across/between + servers",
+      "example": "The router balances the load across four nodes.",
+      "exampleVi": "Bộ định tuyến cân bằng tải giữa bốn node."
+    },
+    {
+      "pattern": "put + a load balancer + in front of + service",
+      "example": "We put a load balancer in front of the web servers.",
+      "exampleVi": "Chúng tôi đặt một load balancer phía trước các web server."
+    },
+    {
+      "pattern": "load balancing + based on + rule",
+      "example": "Load balancing based on least connections works well for long requests.",
+      "exampleVi": "Cân bằng tải dựa trên số kết nối ít nhất hoạt động tốt cho các request dài."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We use a load balancing in front of the servers.",
+      "correct": "We use load balancing in front of the servers. / We use a load balancer in front of the servers.",
+      "explanationVi": "Load balancing là danh từ không đếm được; vật thể là a load balancer."
+    },
+    {
+      "incorrect": "Load balancer makes the application faster for one user.",
+      "correct": "Load balancing helps the system handle more users and stay available.",
+      "explanationVi": "Load balancing tăng sức chịu tải và độ sẵn sàng; nó không làm một request đơn lẻ nhanh hơn."
+    },
+    {
+      "incorrect": "The traffic is balanced load between servers.",
+      "correct": "The load is balanced between servers.",
+      "explanationVi": "Thứ tự: balance the load, hoặc load is balanced."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "horizontal scaling",
+      "explanationVi": "Horizontal scaling là thêm máy. Load balancing là cách chia request cho các máy đó; hai thứ đi cùng nhau nhưng không giống nhau.",
+      "example": "We added servers for horizontal scaling and a load balancer to share the traffic."
+    },
+    {
+      "word": "failover",
+      "explanationVi": "Failover là chuyển sang máy dự phòng khi máy chính hỏng. Load balancing chia tải liên tục cho nhiều máy đang hoạt động.",
+      "example": "With failover, the standby only works after a crash; with load balancing, all nodes work."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ hạ tầng phổ biến, dễ hiểu; dùng được cả với người không chuyên.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. Nghĩa rộng \"balancing the workload\" cũng dùng chung.",
+  "mnemonic": "Load = hàng hóa, balancing = giữ thăng bằng: như người gánh hai thúng, chia đều để không bị nghiêng.",
+  "usageNotes": [
+    "Các thuật toán nên biết: round robin, least connections, weighted, IP hash.",
+    "Load balancer thường làm health check và loại bỏ server lỗi khỏi vòng quay.",
+    "Trên AWS: Application Load Balancer (ALB) cho HTTP, Network Load Balancer (NLB) cho TCP."
+  ],
+  "relatedWords": [
+    "load balancer",
+    "round robin",
+    "health check",
+    "horizontal scaling",
+    "failover"
+  ],
+  "tags": [
+    "performance",
+    "infrastructure",
+    "availability"
+  ]
+}

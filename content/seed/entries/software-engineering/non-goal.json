@@ -1,0 +1,247 @@
+{
+  "headword": "non-goal",
+  "lemma": "non-goal",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Scoping and design docs",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌnɒn ˈɡəʊl/",
+    "us": "/ˌnɑːn ˈɡoʊl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "for"
+        ],
+        "notesVi": "Danh từ đếm được: a non-goal, non-goals. Thường viết có gạch nối, nhiều tài liệu dùng cả mục \"Non-goals\" cùng với \"Goals\". Mẫu: X is a non-goal; a non-goal of this project.",
+        "plural": "non-goals"
+      },
+      "meaningVi": "Điều không nằm trong mục tiêu (non-goal): việc mà dự án hay thiết kế cố ý không giải quyết, được ghi rõ để tránh hiểu nhầm.",
+      "definitionEn": "Something that a project or design clearly does not try to achieve, written down so nobody expects it.",
+      "senseNoteVi": "Thuật ngữ trong design doc/RFC: mục \"Non-goals\" đi sau \"Goals\". Non-goal không phải là thứ \"quên làm\" mà là phạm vi bị loại ra có chủ ý, thường vì tốn kém, làm sau, hoặc thuộc nhóm khác. Giúp quản lý kỳ vọng và tránh scope creep.",
+      "synonyms": [
+        {
+          "word": "out of scope item",
+          "meaningVi": "hạng mục ngoài phạm vi",
+          "partOfSpeech": "NOUN",
+          "note": "Plain and common in project management. It is the same idea but is used for any list of excluded work, while non-goal belongs to design docs.",
+          "example": "Mobile support is an out-of-scope item for this release."
+        },
+        {
+          "word": "exclusion",
+          "meaningVi": "phần bị loại trừ",
+          "partOfSpeech": "NOUN",
+          "note": "Neutral and general, often used in contracts. It does not suggest a design decision.",
+          "example": "The contract lists three exclusions."
+        },
+        {
+          "word": "anti-goal",
+          "meaningVi": "điều muốn tránh",
+          "partOfSpeech": "NOUN",
+          "note": "Rare; a thing you actively want to avoid. A non-goal is neutral: you just are not trying to do it.",
+          "example": "Vendor lock-in is an anti-goal for this team."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "list the non-goals",
+          "meaningVi": "liệt kê các non-goal",
+          "example": "Please list the non-goals so reviewers know what we are not solving.",
+          "exampleVi": "Hãy liệt kê các non-goal để người review biết chúng ta không giải quyết điều gì.",
+          "highlights": [
+            "list the non-goals"
+          ]
+        },
+        {
+          "phrase": "an explicit non-goal",
+          "meaningVi": "một non-goal được nêu rõ",
+          "example": "Multi-region failover is an explicit non-goal for the first version.",
+          "exampleVi": "Failover đa vùng là một non-goal được nêu rõ cho phiên bản đầu.",
+          "highlights": [
+            "an explicit non-goal"
+          ]
+        },
+        {
+          "phrase": "goals and non-goals",
+          "meaningVi": "mục tiêu và non-goal",
+          "example": "The RFC template has sections for goals and non-goals.",
+          "exampleVi": "Mẫu RFC có các mục cho mục tiêu và non-goal.",
+          "highlights": [
+            "goals and non-goals"
+          ]
+        },
+        {
+          "phrase": "a non-goal of the project",
+          "meaningVi": "non-goal của dự án",
+          "example": "Backward compatibility with v1 is a non-goal of the project.",
+          "exampleVi": "Tương thích ngược với v1 là non-goal của dự án.",
+          "highlights": [
+            "a non-goal of the project"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Writing a design doc",
+          "en": "I added a non-goals section: we won't support offline mode in this phase, so nobody expects it in the demo.",
+          "vi": "Tôi đã thêm mục non-goals: chúng ta sẽ không hỗ trợ chế độ offline trong giai đoạn này, để không ai kỳ vọng nó có trong demo.",
+          "highlights": [
+            "non-goals"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Reviewer: I see you want to rebuild the permissions model too. Is that a goal or a non-goal of this proposal?",
+          "vi": "Người review: tôi thấy bạn cũng muốn xây lại mô hình phân quyền. Đó là mục tiêu hay non-goal của đề xuất này?",
+          "highlights": [
+            "non-goal"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a project you planned",
+          "en": "Before we started, we agreed that fancy animations were a non-goal for our school app, so we could focus on the booking function.",
+          "vi": "Trước khi bắt đầu, chúng tôi thống nhất hiệu ứng hoạt họa cầu kỳ là non-goal cho ứng dụng của trường, để tập trung vào chức năng đặt lịch.",
+          "highlights": [
+            "non-goal"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government – city planning",
+          "en": "A clear statement of the non-goals of an urban plan, such as not expanding the airport, helps citizens understand what the council has deliberately left out.",
+          "vi": "Một tuyên bố rõ ràng về các non-goal của một quy hoạch đô thị, chẳng hạn không mở rộng sân bay, giúp người dân hiểu hội đồng đã cố ý loại bỏ điều gì.",
+          "highlights": [
+            "non-goals"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a trip",
+          "en": "For this trip, seeing every museum is a non-goal; we just want to rest and eat well.",
+          "vi": "Với chuyến đi này, xem hết mọi bảo tàng là non-goal; chúng tôi chỉ muốn nghỉ ngơi và ăn ngon.",
+          "highlights": [
+            "non-goal"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "goal",
+          "meaningVi": "mục tiêu",
+          "note": "Something the project is trying to achieve."
+        },
+        {
+          "word": "requirement",
+          "meaningVi": "yêu cầu",
+          "note": "Something the system must do."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "goal",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mục tiêu"
+    },
+    {
+      "word": "non-goal",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điều không phải mục tiêu"
+    },
+    {
+      "word": "scope",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phạm vi"
+    },
+    {
+      "word": "out of scope",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "ngoài phạm vi"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X is a non-goal (for / of Y)",
+      "example": "Perfect latency is a non-goal for this batch job.",
+      "exampleVi": "Độ trễ hoàn hảo là non-goal của job batch này."
+    },
+    {
+      "pattern": "explicitly state the non-goals",
+      "example": "Explicitly state the non-goals in the RFC.",
+      "exampleVi": "Nêu rõ các non-goal trong RFC."
+    },
+    {
+      "pattern": "goals vs non-goals",
+      "example": "Review the goals and non-goals first.",
+      "exampleVi": "Xem mục tiêu và non-goal trước."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The non-goals of this project is a long list.",
+      "correct": "The non-goals of this project are a long list.",
+      "explanationVi": "Non-goals là số nhiều nên dùng are."
+    },
+    {
+      "incorrect": "It is a non goal.",
+      "correct": "It is a non-goal.",
+      "explanationVi": "Cần gạch nối giữa non và goal."
+    },
+    {
+      "incorrect": "This is not the goal, so it's non-goal.",
+      "correct": "This is not a goal; it is a non-goal.",
+      "explanationVi": "Non-goal là danh từ đếm được cần mạo từ a; và nó là điều được chủ ý nêu ra, không chỉ là \"không phải mục tiêu\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "out of scope",
+      "explanationVi": "Out of scope: nằm ngoài phạm vi công việc hiện tại, thường được nói trong họp. Non-goal: mục được ghi chủ ý trong tài liệu để nói rõ không nhắm tới.",
+      "example": "The reviewer said migrating old data is out of scope; the doc lists it as a non-goal."
+    },
+    {
+      "word": "anti-requirement",
+      "explanationVi": "Anti-requirement: thứ hệ thống tuyệt đối không được làm (ví dụ không lưu mật khẩu rõ). Non-goal chỉ là điều không cố đạt được.",
+      "example": "Storing passwords in plain text is an anti-requirement, not just a non-goal."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ trong design doc, RFC và tài liệu sản phẩm; ít gặp trong hội thoại thường ngày.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; dùng gạch nối (non-goal), một số tài liệu viết \"non goal\" hoặc \"nongoal\" nhưng không chuẩn.",
+  "mnemonic": "Non = không; goal = mục tiêu. Non-goal là \"không nhắm tới\", viết rõ để không ai hiểu nhầm.",
+  "usageNotes": [
+    "Mục Goals/Non-goals thường nằm ngay sau Summary trong design doc hoặc RFC.",
+    "Non-goal giúp từ chối yêu cầu thêm một cách lịch sự: \"That's a non-goal for this phase\".",
+    "Viết non-goal là cách đơn giản nhất để chống scope creep."
+  ],
+  "relatedWords": [
+    "scope creep",
+    "out of scope",
+    "requirement",
+    "design doc",
+    "RFC"
+  ],
+  "tags": [
+    "design",
+    "documentation",
+    "scope"
+  ]
+}

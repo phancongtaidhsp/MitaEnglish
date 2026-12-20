@@ -1,0 +1,246 @@
+{
+  "headword": "leak",
+  "lemma": "leak",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Information escaping by accident",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/liːk/",
+    "us": "/liːk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "leaks",
+          "pastSimple": "leaked",
+          "pastParticiple": "leaked",
+          "presentParticiple": "leaking",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to",
+          "from"
+        ],
+        "notesVi": "Vừa ngoại động từ (leak a document) vừa nội động từ (the key leaked). Giới từ: leak to + người nhận, leak from + nguồn. Danh từ: a leak, a data leak. Tính từ: leaked (a leaked password)."
+      },
+      "meaningVi": "Rò rỉ, làm lộ: để cho thông tin bí mật, nhạy cảm (khóa API, mật khẩu, dữ liệu) thoát ra ngoài những người được phép biết, thường là vô ý, nhưng đôi khi cố ý như tiết lộ cho báo chí.",
+      "definitionEn": "To let secret or private information get out to people who should not have it, either by mistake or on purpose.",
+      "senseNoteVi": "Trong bảo mật, leak thường chỉ việc vô ý: commit nhầm API key lên GitHub, log in ra token, thông báo lỗi để lộ đường dẫn. Khi nói về báo chí hay chính trị, leak có thể là cố ý (leak a memo to the press). Khác nghĩa memory leak (rò rỉ bộ nhớ) là lỗi tài nguyên chứ không phải lộ bí mật.",
+      "synonyms": [
+        {
+          "word": "disclose",
+          "meaningVi": "công bố, tiết lộ",
+          "partOfSpeech": "VERB",
+          "note": "Trang trọng và trung tính, thường có chủ ý hoặc do quy định; leak mang nghĩa lén lút hoặc vô ý.",
+          "example": "The firm had to disclose that customer emails were affected."
+        },
+        {
+          "word": "divulge",
+          "meaningVi": "tiết lộ (điều bí mật)",
+          "partOfSpeech": "VERB",
+          "note": "Trang trọng, luôn là hành động cố ý nói ra điều bí mật; leak có thể là tai nạn.",
+          "example": "Employees must not divulge client details to outsiders."
+        },
+        {
+          "word": "spill",
+          "meaningVi": "buột miệng, làm lộ",
+          "partOfSpeech": "VERB",
+          "note": "Thân mật, hay dùng trong spill the beans hoặc spill the secret; không dùng trong tài liệu kỹ thuật.",
+          "example": "Someone spilled the launch date before the announcement."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "leak credentials",
+          "meaningVi": "làm lộ thông tin đăng nhập",
+          "example": "The script leaked credentials by printing them to the build log.",
+          "exampleVi": "Script đã làm lộ thông tin đăng nhập khi in chúng ra build log.",
+          "highlights": [
+            "leaked credentials"
+          ]
+        },
+        {
+          "phrase": "leak sensitive data",
+          "meaningVi": "làm lộ dữ liệu nhạy cảm",
+          "example": "A misconfigured proxy was leaking sensitive data in the response headers.",
+          "exampleVi": "Một proxy cấu hình sai đang làm lộ dữ liệu nhạy cảm trong response header.",
+          "highlights": [
+            "leaking sensitive data"
+          ]
+        },
+        {
+          "phrase": "a leaked API key",
+          "meaningVi": "một API key bị lộ",
+          "example": "Revoke a leaked API key at once, even if you are not sure that anyone used it.",
+          "exampleVi": "Hãy thu hồi API key bị lộ ngay lập tức, kể cả khi bạn chưa chắc có ai dùng nó.",
+          "highlights": [
+            "leaked API key"
+          ]
+        },
+        {
+          "phrase": "leak to the press",
+          "meaningVi": "tuồn cho báo chí",
+          "example": "Someone leaked the internal report to the press before the board had seen it.",
+          "exampleVi": "Có người đã tuồn báo cáo nội bộ cho báo chí trước khi hội đồng quản trị kịp xem.",
+          "highlights": [
+            "leaked the internal report to the press"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel",
+          "en": "Our error pages were leaking stack traces, which told attackers exactly which framework version we were running.",
+          "vi": "Các trang lỗi của chúng ta đã làm lộ stack trace, cho kẻ tấn công biết chính xác phiên bản framework đang chạy.",
+          "highlights": [
+            "leaking"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Please don't log the full request body, because it may leak customers' phone numbers into our monitoring tool.",
+          "vi": "Đừng log toàn bộ request body, vì nó có thể làm lộ số điện thoại khách hàng vào công cụ giám sát.",
+          "highlights": [
+            "leak"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security training",
+          "en": "The most common way keys leak is a developer committing a .env file to a public repository by mistake.",
+          "vi": "Cách phổ biến nhất khiến khóa bị lộ là lập trình viên vô tình commit tệp .env lên một repository công khai.",
+          "highlights": [
+            "leak"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Secrets and trust",
+          "en": "If a friend tells me a secret, I never leak it, because trust is hard to rebuild once it's broken.",
+          "vi": "Nếu một người bạn kể cho tôi một bí mật, tôi không bao giờ làm lộ nó, vì lòng tin rất khó xây lại khi đã mất.",
+          "highlights": [
+            "leak"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society – whistleblowing and the media",
+          "en": "Although some argue that officials who leak documents betray their employers, others believe that it is sometimes the only way to reveal serious wrongdoing.",
+          "vi": "Mặc dù một số người cho rằng các quan chức tuồn tài liệu đã phản bội người tuyển dụng, những người khác tin rằng đôi khi đó là cách duy nhất để vạch trần hành vi sai trái nghiêm trọng.",
+          "highlights": [
+            "leak"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Group chat",
+          "en": "My sister leaked the surprise party plan to my mum by accident, so we had to change the date.",
+          "vi": "Em gái tôi lỡ làm lộ kế hoạch tiệc bất ngờ cho mẹ, nên chúng tôi phải đổi ngày.",
+          "highlights": [
+            "leaked"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "keep secret",
+          "meaningVi": "giữ bí mật",
+          "note": "Không để thông tin đến người không được phép."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "leak",
+      "partOfSpeech": "VERB",
+      "meaningVi": "làm lộ, rò rỉ"
+    },
+    {
+      "word": "leak",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự rò rỉ, chỗ rò"
+    },
+    {
+      "word": "leaky",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "hay rò rỉ"
+    },
+    {
+      "word": "leakage",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự rò rỉ (trang trọng, hay dùng với dữ liệu)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "leak + something + to + someone",
+      "example": "Don't leak the roadmap to competitors.",
+      "exampleVi": "Đừng tuồn lộ trình sản phẩm cho đối thủ."
+    },
+    {
+      "pattern": "something + leaks + from + source",
+      "example": "Tokens were leaking from an old debug endpoint.",
+      "exampleVi": "Token đang bị lộ từ một endpoint debug cũ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The database leaked out the password.",
+      "correct": "The database leaked the password. / The password leaked from the database.",
+      "explanationVi": "Khi dùng ngoại động từ, không cần thêm out; khi nội động từ, chủ ngữ là thứ bị lộ."
+    },
+    {
+      "incorrect": "We have a memory leak of customer data.",
+      "correct": "We have a data leak of customer data.",
+      "explanationVi": "Memory leak là lỗi không giải phóng bộ nhớ; lộ dữ liệu khách hàng là data leak."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "memory leak",
+      "explanationVi": "Memory leak: chương trình giữ bộ nhớ không dùng nữa nên dần cạn tài nguyên, không liên quan đến lộ bí mật. Leak (thông tin): bí mật thoát ra ngoài.",
+      "example": "A memory leak crashed the pod, while a leaked token let a stranger into the repository."
+    },
+    {
+      "word": "breach",
+      "explanationVi": "Breach là sự xâm nhập hay vi phạm an ninh (kẻ tấn công đột nhập thành công). Leak là thông tin thoát ra, có thể do lỗi vô ý, không cần kẻ tấn công.",
+      "example": "The leak was our mistake; the breach happened when an attacker used the leaked password."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ thông dụng, cả đời thường lẫn kỹ thuật. Trong báo cáo sự cố nên mô tả cụ thể cái gì bị lộ, lộ cho ai và trong bao lâu.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ, phát âm /liːk/. Lưu ý: nhầm lẫn thường gặp với leek (củ tỏi tây) cùng cách phát âm.",
+  "mnemonic": "Leak giống nước rỉ qua một vết nứt trên mái nhà: nhỏ giọt, không ai chú ý, đến khi ướt hết sàn mới biết. Bí mật cũng rò rỉ như vậy.",
+  "usageNotes": [
+    "Tai nạn phổ biến: API key nằm trong repository công khai, log chứa token, thông báo lỗi để lộ cấu trúc nội bộ.",
+    "Khi một secret bị lộ, quy tắc là coi như đã bị dùng: revoke và rotate ngay.",
+    "Leak to the press là nghĩa tiết lộ có chủ ý cho báo chí, rất hay gặp trong tin tức."
+  ],
+  "relatedWords": [
+    "expose",
+    "breach",
+    "memory leak",
+    "revoke",
+    "sensitive data"
+  ],
+  "tags": [
+    "security",
+    "incident",
+    "data-protection"
+  ]
+}

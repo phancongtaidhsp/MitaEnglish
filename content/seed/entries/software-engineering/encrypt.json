@@ -1,0 +1,246 @@
+{
+  "headword": "encrypt",
+  "lemma": "encrypt",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Protecting data with cryptography",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ɪnˈkrɪpt/",
+    "us": "/ɪnˈkrɪpt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "encrypts",
+          "pastSimple": "encrypted",
+          "pastParticiple": "encrypted",
+          "presentParticiple": "encrypting",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "with",
+          "using"
+        ],
+        "notesVi": "Ngoại động từ: encrypt + dữ liệu (encrypt a file). Hay đi với with/using + thuật toán hoặc khóa (encrypt with AES-256). Dạng bị động rất phổ biến: The data is encrypted at rest. Danh từ: encryption; tính từ: encrypted."
+      },
+      "meaningVi": "Mã hóa: biến dữ liệu thành dạng không đọc được bằng một thuật toán và khóa, để chỉ người có khóa phù hợp mới đọc lại được.",
+      "definitionEn": "To change information into a secret code, using a key, so that only someone with the right key can read it.",
+      "senseNoteVi": "Encrypt là mã hóa hai chiều: có khóa thì giải mã (decrypt) được. Cần phân biệt với hash là một chiều: mật khẩu nên được hash, không nên encrypt. Hai tình huống quen thuộc: at rest (khi lưu trữ) và in transit (khi truyền qua mạng, ví dụ TLS).",
+      "synonyms": [
+        {
+          "word": "encipher",
+          "meaningVi": "mã hóa (từ trang trọng)",
+          "partOfSpeech": "VERB",
+          "note": "Từ cổ điển trong mật mã học; hiếm gặp trong công việc hằng ngày, engineer gần như luôn nói encrypt.",
+          "example": "The cipher machine was used to encipher military messages."
+        },
+        {
+          "word": "scramble",
+          "meaningVi": "xáo trộn, làm rối",
+          "partOfSpeech": "VERB",
+          "note": "Nói đời thường, nghĩa bóng; scramble không bảo đảm an toàn bằng thuật toán mã hóa thật sự và không dùng trong tài liệu kỹ thuật.",
+          "example": "The old TV scrambled the signal so only paying customers could watch."
+        },
+        {
+          "word": "encode",
+          "meaningVi": "mã hóa (chuyển định dạng)",
+          "partOfSpeech": "VERB",
+          "note": "Không thay thế được encrypt. Encode chỉ đổi dạng biểu diễn (Base64, UTF-8) mà không cần khóa; ai cũng đảo ngược được.",
+          "example": "We encode the image as Base64 before embedding it in JSON."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "encrypt data at rest",
+          "meaningVi": "mã hóa dữ liệu khi lưu trữ",
+          "example": "The storage bucket is configured to encrypt data at rest by default.",
+          "exampleVi": "Bucket lưu trữ được cấu hình để mã hóa dữ liệu khi lưu theo mặc định.",
+          "highlights": [
+            "encrypt data at rest"
+          ]
+        },
+        {
+          "phrase": "encrypted in transit",
+          "meaningVi": "được mã hóa khi truyền",
+          "example": "All traffic between the services is encrypted in transit with mutual TLS.",
+          "exampleVi": "Toàn bộ lưu lượng giữa các dịch vụ được mã hóa khi truyền bằng mutual TLS.",
+          "highlights": [
+            "encrypted in transit"
+          ]
+        },
+        {
+          "phrase": "encrypt with a key",
+          "meaningVi": "mã hóa bằng một khóa",
+          "example": "Each backup is encrypted with a key that is stored in a separate vault.",
+          "exampleVi": "Mỗi bản sao lưu được mã hóa bằng một khóa lưu trong một kho riêng.",
+          "highlights": [
+            "encrypted with a key"
+          ]
+        },
+        {
+          "phrase": "end-to-end encrypted",
+          "meaningVi": "mã hóa đầu cuối",
+          "example": "The chat app is end-to-end encrypted, so even the provider cannot read the messages.",
+          "exampleVi": "Ứng dụng chat được mã hóa đầu cuối, nên ngay cả nhà cung cấp cũng không đọc được tin nhắn.",
+          "highlights": [
+            "end-to-end encrypted"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Security checklist",
+          "en": "Before we go live, the laptops must be encrypted and the database volumes must be encrypted as well.",
+          "vi": "Trước khi go live, các laptop phải được mã hóa và các volume database cũng phải được mã hóa.",
+          "highlights": [
+            "encrypted"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Please don't encrypt the user passwords; hash them with a slow algorithm such as bcrypt instead.",
+          "vi": "Đừng mã hóa mật khẩu người dùng; hãy hash chúng bằng một thuật toán chậm như bcrypt.",
+          "highlights": [
+            "encrypt"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking with a client",
+          "en": "We encrypt every uploaded file before it leaves your browser, so our servers only ever store unreadable data.",
+          "vi": "Chúng tôi mã hóa mọi tệp tải lên trước khi nó rời khỏi trình duyệt của bạn, nên máy chủ của chúng tôi chỉ lưu dữ liệu không đọc được.",
+          "highlights": [
+            "encrypt"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Technology and privacy",
+          "en": "I always encrypt my laptop's hard drive, so if it gets stolen on a trip, the thief can't read my photos or work files.",
+          "vi": "Tôi luôn mã hóa ổ cứng laptop, nên nếu nó bị trộm khi đi du lịch, kẻ trộm không đọc được ảnh hay tệp công việc của tôi.",
+          "highlights": [
+            "encrypt"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – privacy versus national security",
+          "en": "Some governments argue that companies should not encrypt private messages, but doing so would weaken everyone's protection against criminals.",
+          "vi": "Một số chính phủ cho rằng các công ty không nên mã hóa tin nhắn riêng tư, nhưng làm vậy sẽ làm yếu sự bảo vệ của mọi người trước tội phạm.",
+          "highlights": [
+            "encrypt"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Online shopping",
+          "en": "That shop's website encrypts my card details, which is why I always check for the padlock icon before I pay.",
+          "vi": "Trang web của cửa hàng đó mã hóa thông tin thẻ của tôi, nên tôi luôn kiểm tra biểu tượng ổ khóa trước khi thanh toán.",
+          "highlights": [
+            "encrypts"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "decrypt",
+          "meaningVi": "giải mã",
+          "note": "Chuyển dữ liệu đã mã hóa về dạng đọc được, cần khóa đúng."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "encrypt",
+      "partOfSpeech": "VERB",
+      "meaningVi": "mã hóa"
+    },
+    {
+      "word": "encryption",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự mã hóa"
+    },
+    {
+      "word": "encrypted",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã được mã hóa"
+    },
+    {
+      "word": "decrypt",
+      "partOfSpeech": "VERB",
+      "meaningVi": "giải mã"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "encrypt + something + with / using + key or algorithm",
+      "example": "We encrypt each tenant's data using its own key.",
+      "exampleVi": "Chúng tôi mã hóa dữ liệu của mỗi tenant bằng khóa riêng của nó."
+    },
+    {
+      "pattern": "be encrypted + at rest / in transit",
+      "example": "Backups must be encrypted at rest.",
+      "exampleVi": "Bản sao lưu phải được mã hóa khi lưu trữ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We encrypt the password with SHA-256.",
+      "correct": "We hash the password with a password-hashing algorithm; we encrypt data that we need to read again.",
+      "explanationVi": "SHA-256 là hash, không phải mã hóa. Mật khẩu nên được hash (và salt), còn encrypt dùng cho dữ liệu cần đọc lại sau."
+    },
+    {
+      "incorrect": "The data is encode, so it's secure.",
+      "correct": "The data is encoded, which is not the same as encrypted, so it is not secure.",
+      "explanationVi": "Encode chỉ đổi định dạng và ai cũng đảo ngược được; encrypt mới cần khóa. Chú ý thêm -ed khi dùng bị động."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "hash",
+      "explanationVi": "Encrypt có thể đảo ngược nếu có khóa. Hash là một chiều, không giải ngược lại được, nên dùng cho mật khẩu.",
+      "example": "We encrypt the invoice PDFs so staff can open them later, but we hash the passwords because nobody should ever read them."
+    },
+    {
+      "word": "encode",
+      "explanationVi": "Encode đổi dạng dữ liệu (Base64, UTF-8) và không cần khóa, không bảo vệ gì. Encrypt bảo vệ nội dung bằng khóa.",
+      "example": "Base64 is encoding, not encryption: anyone can decode it in a second."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ phổ thông, người không làm IT cũng hiểu (đặc biệt với tin nhắn và thanh toán). Trong tài liệu kỹ thuật, luôn chỉ rõ thuật toán và trạng thái: at rest hoặc in transit.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ, phát âm /ɪnˈkrɪpt/. Nhấn vào âm thứ hai: en-CRYPT.",
+  "mnemonic": "En- (đưa vào) + crypt (hầm, bí mật): cho dữ liệu vào \"hầm\" bí mật cần chìa khóa mới mở được.",
+  "usageNotes": [
+    "Hai câu hỏi quen thuộc trong audit: \"Is it encrypted at rest? Is it encrypted in transit?\"",
+    "Cụm end-to-end encrypted nghĩa là chỉ hai đầu giao tiếp đọc được nội dung, trung gian thì không.",
+    "Mã hóa chỉ an toàn khi quản lý khóa tốt; khóa lộ thì mã hóa vô nghĩa."
+  ],
+  "relatedWords": [
+    "decrypt",
+    "hash",
+    "key management",
+    "TLS",
+    "ciphertext"
+  ],
+  "tags": [
+    "security",
+    "cryptography",
+    "data-protection"
+  ]
+}

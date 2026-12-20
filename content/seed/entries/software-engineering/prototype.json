@@ -1,0 +1,340 @@
+{
+  "headword": "prototype",
+  "lemma": "prototype",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Planning",
+  "subtopic": "Testing ideas before building",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈprəʊ.tə.taɪp/",
+    "us": "/ˈproʊ.t̬ə.taɪp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "for"
+        ],
+        "notesVi": "Danh từ đếm được: a prototype, prototypes. Đi với giới từ of/for: a prototype of the app, a prototype for the new checkout. Tính từ: prototypical (điển hình, ít dùng trong công việc). Phát âm nhấn âm 1: /ˈprəʊ.tə.taɪp/."
+      },
+      "meaningVi": "Bản mẫu, nguyên mẫu (prototype): phiên bản đầu tiên, làm nhanh và chưa hoàn chỉnh của một sản phẩm hoặc tính năng, dùng để thử ý tưởng và lấy phản hồi.",
+      "definitionEn": "An early, simple version of a product or feature that is built to test an idea before the final version is made.",
+      "senseNoteVi": "Trong phát triển phần mềm, prototype có thể là mockup bấm được trong Figma hoặc một bản code chạy tạm. Mục đích là học hỏi và trả lời câu hỏi (người dùng có cần không? làm được không?), nên thường bị bỏ đi sau đó (throwaway prototype) và không đưa lên production. Khác proof of concept (chỉ chứng minh khả thi về kỹ thuật) và MVP (bản đầu đủ dùng để bán/ra thị trường).",
+      "synonyms": [
+        {
+          "word": "mock-up",
+          "meaningVi": "bản dựng thử, mô hình giả",
+          "partOfSpeech": "NOUN",
+          "note": "A mock-up shows how something will look, but it usually does not work. A prototype normally has some real behaviour that people can try.",
+          "example": "The designer shared a mock-up of the new dashboard."
+        },
+        {
+          "word": "draft",
+          "meaningVi": "bản nháp",
+          "partOfSpeech": "NOUN",
+          "note": "Draft is more general and is used for text, plans and designs. For a working product people use prototype.",
+          "example": "I wrote a first draft of the architecture proposal."
+        },
+        {
+          "word": "early version",
+          "meaningVi": "phiên bản đầu",
+          "partOfSpeech": "NOUN",
+          "note": "A plain, everyday description. Unlike prototype, it does not say the purpose is to test an idea.",
+          "example": "The early version only supported English."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "build a prototype",
+          "meaningVi": "dựng một bản mẫu",
+          "example": "We built a prototype in two days to show the client how the search would feel.",
+          "exampleVi": "Chúng tôi dựng một bản mẫu trong hai ngày để cho khách xem phần tìm kiếm sẽ cho cảm giác thế nào.",
+          "highlights": [
+            "built a prototype"
+          ]
+        },
+        {
+          "phrase": "a working prototype",
+          "meaningVi": "bản mẫu chạy được",
+          "example": "The team demoed a working prototype at the end of the sprint.",
+          "exampleVi": "Nhóm đã demo một bản mẫu chạy được vào cuối sprint.",
+          "highlights": [
+            "working prototype"
+          ]
+        },
+        {
+          "phrase": "a throwaway prototype",
+          "meaningVi": "bản mẫu dùng xong bỏ",
+          "example": "Treat it as a throwaway prototype; we will rewrite it properly if the idea works.",
+          "exampleVi": "Hãy coi nó là bản mẫu dùng xong bỏ; chúng ta sẽ viết lại đàng hoàng nếu ý tưởng hiệu quả.",
+          "highlights": [
+            "throwaway prototype"
+          ]
+        },
+        {
+          "phrase": "test a prototype",
+          "meaningVi": "thử bản mẫu",
+          "example": "We tested the prototype with five customers before writing any real code.",
+          "exampleVi": "Chúng tôi thử bản mẫu với năm khách hàng trước khi viết bất kỳ code thật nào.",
+          "highlights": [
+            "tested the prototype"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint review",
+          "en": "This is only a prototype, so please ignore the missing validation; what I want to know is whether the flow makes sense.",
+          "vi": "Đây chỉ là bản mẫu, nên xin bỏ qua phần thiếu validation; điều tôi muốn biết là luồng này có hợp lý không.",
+          "highlights": [
+            "prototype"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Message to a designer",
+          "en": "Can you give me a clickable prototype of the onboarding screens by Wednesday? I'd like to test it with a few users on Thursday.",
+          "vi": "Bạn đưa cho tôi một bản mẫu bấm được của các màn hình onboarding trước thứ Tư được không? Tôi muốn thử với vài người dùng vào thứ Năm.",
+          "highlights": [
+            "prototype"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Technical planning",
+          "en": "Please don't merge the prototype into main; it skips tests and error handling on purpose.",
+          "vi": "Đừng merge bản mẫu vào main; nó cố ý bỏ qua test và xử lý lỗi.",
+          "highlights": [
+            "prototype"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe something you made",
+          "en": "Before I built my first mobile app, I made a paper prototype with drawings, and showing it to friends helped me find problems very early.",
+          "vi": "Trước khi làm ứng dụng di động đầu tiên, tôi làm một bản mẫu bằng giấy với các hình vẽ, và việc cho bạn bè xem giúp tôi tìm ra vấn đề rất sớm.",
+          "highlights": [
+            "prototype"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – innovation and product development",
+          "en": "Building a prototype allows companies to test public reaction at a low cost, thereby reducing the risk of investing heavily in a product nobody wants.",
+          "vi": "Làm bản mẫu cho phép các công ty thử phản ứng của công chúng với chi phí thấp, nhờ đó giảm rủi ro đầu tư lớn vào một sản phẩm không ai cần.",
+          "highlights": [
+            "prototype"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Hobby",
+          "en": "My cousin made a cardboard prototype of his camera bag before ordering the leather version.",
+          "vi": "Anh họ tôi làm một bản mẫu bằng bìa cứng cho chiếc túi máy ảnh trước khi đặt bản da.",
+          "highlights": [
+            "prototype"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "prototypes",
+          "pastSimple": "prototyped",
+          "pastParticiple": "prototyped",
+          "presentParticiple": "prototyping",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Vừa ngoại động vừa nội động nhưng chủ yếu ngoại động: prototype a feature. Nghĩa là 'làm bản mẫu'. Trong động từ, trọng âm vẫn ở âm 1: /ˈprəʊ.tə.taɪp/. Danh động từ prototyping dùng như danh từ: rapid prototyping."
+      },
+      "meaningVi": "Làm bản mẫu, dựng nhanh một bản thử (prototype): xây một phiên bản thử đơn giản của một tính năng hay ý tưởng.",
+      "definitionEn": "To build a quick, simple first version of something in order to test it.",
+      "senseNoteVi": "Động từ dùng trong thảo luận kế hoạch: 'Let's prototype it first' nghĩa là làm nhanh một bản thử trước khi cam kết. Rapid prototyping là quy trình làm bản mẫu nhanh nhiều vòng. Thường đi kèm với cụm 'in a day / in a week'.",
+      "synonyms": [
+        {
+          "word": "mock up",
+          "meaningVi": "dựng bản giả/ thử",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Mock up often means producing the look of something, not working behaviour. It is also used for design, not only code.",
+          "example": "I mocked up the settings page in Figma this morning."
+        },
+        {
+          "word": "sketch out",
+          "meaningVi": "phác thảo",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Sketch out is a rough first idea, often on paper or on a whiteboard. It does not necessarily produce something runnable.",
+          "example": "Let's sketch out the data flow on the whiteboard first."
+        },
+        {
+          "word": "hack together",
+          "meaningVi": "ghép nhanh (làm cẩu thả cho chạy được)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal. It means building something fast and without care. Prototype is more professional and implies a purpose.",
+          "example": "I hacked together a script to check the numbers."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "prototype a feature",
+          "meaningVi": "làm bản mẫu một tính năng",
+          "example": "Let's prototype the feature before we commit three engineers to it.",
+          "exampleVi": "Hãy làm bản mẫu tính năng này trước khi cam kết ba kỹ sư cho nó.",
+          "highlights": [
+            "prototype the feature"
+          ]
+        },
+        {
+          "phrase": "prototype quickly",
+          "meaningVi": "làm bản mẫu nhanh",
+          "example": "With this framework we can prototype quickly and throw the code away if it fails.",
+          "exampleVi": "Với framework này chúng ta có thể làm bản mẫu nhanh và bỏ code nếu thất bại.",
+          "highlights": [
+            "prototype quickly"
+          ]
+        },
+        {
+          "phrase": "prototype an idea",
+          "meaningVi": "thử một ý tưởng bằng bản mẫu",
+          "example": "She prototyped the idea over a weekend and brought a demo on Monday.",
+          "exampleVi": "Cô ấy làm bản mẫu cho ý tưởng trong một cuối tuần và mang bản demo đến vào thứ Hai.",
+          "highlights": [
+            "prototyped the idea"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Planning meeting",
+          "en": "Before we commit to Kafka for this, I'll prototype the consumer in a day and see how it behaves under load.",
+          "vi": "Trước khi cam kết dùng Kafka cho việc này, tôi sẽ làm bản mẫu cho consumer trong một ngày và xem nó hoạt động thế nào dưới tải.",
+          "highlights": [
+            "prototype"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "I prototyped two approaches for the ranking logic yesterday, and the second one is clearly simpler.",
+          "vi": "Hôm qua tôi đã làm bản mẫu cho hai cách tiếp cận của logic xếp hạng, và cách thứ hai rõ ràng đơn giản hơn.",
+          "highlights": [
+            "prototyped"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "prototype",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bản mẫu, nguyên mẫu"
+    },
+    {
+      "word": "prototype",
+      "partOfSpeech": "VERB",
+      "meaningVi": "làm bản mẫu"
+    },
+    {
+      "word": "prototyping",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc làm bản mẫu"
+    },
+    {
+      "word": "prototypical",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "điển hình, tiêu biểu"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "build / create + a prototype + of / for + something",
+      "example": "We built a prototype for the new payment flow.",
+      "exampleVi": "Chúng tôi dựng một bản mẫu cho luồng thanh toán mới."
+    },
+    {
+      "pattern": "prototype + something + in + time",
+      "example": "I can prototype it in a day.",
+      "exampleVi": "Tôi có thể làm bản mẫu trong một ngày."
+    },
+    {
+      "pattern": "rapid prototyping",
+      "example": "Rapid prototyping helped us reject bad ideas early.",
+      "exampleVi": "Làm bản mẫu nhanh giúp chúng tôi loại ý tưởng tồi từ sớm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We deployed the prototype to production for all users.",
+      "correct": "We showed the prototype to a few test users.",
+      "explanationVi": "Prototype dùng để thử ý tưởng, thường không đưa lên production. Bản dành cho mọi người dùng là MVP hoặc phiên bản chính thức."
+    },
+    {
+      "incorrect": "I will make a prototype the feature.",
+      "correct": "I will prototype the feature. / I will make a prototype of the feature.",
+      "explanationVi": "Khi dùng danh từ cần giới từ of; khi dùng động từ thì không cần make."
+    },
+    {
+      "incorrect": "Please pro-TOtype it.",
+      "correct": "Please PRO-to-type it.",
+      "explanationVi": "Trọng âm rơi vào âm 1 (PRO-), cả danh từ lẫn động từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "proof of concept",
+      "explanationVi": "Proof of concept chứng minh một điều có khả thi về mặt kỹ thuật (có làm được không); prototype cho thấy sản phẩm sẽ như thế nào và được dùng để lấy phản hồi (có đáng làm không, dùng có tiện không). Hai thứ hay chồng lấn nhưng mục đích khác nhau.",
+      "example": "The proof of concept showed that the model could run on a phone; the prototype showed how users would interact with it."
+    },
+    {
+      "word": "MVP",
+      "explanationVi": "MVP (minimum viable product) là bản đủ dùng thật, được phát hành cho người dùng thật. Prototype thường bỏ đi sau khi học xong.",
+      "example": "We dropped the prototype after the tests and built the MVP from scratch."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được ở cả văn nói và văn viết; phổ biến trong công nghệ, thiết kế và sản xuất.",
+  "ukUsNote": "Phát âm UK /ˈprəʊ.tə.taɪp/, US /ˈproʊ.t̬ə.taɪp/ (âm t nhẹ). Chính tả giống nhau.",
+  "mnemonic": "Proto- (Hy Lạp) = đầu tiên, type = kiểu mẫu. Prototype là 'kiểu mẫu đầu tiên', như bản vẽ nháp trước khi đúc khuôn.",
+  "usageNotes": [
+    "Nói rõ trạng thái: 'This is a prototype, not production-ready.'",
+    "Khi trình bày với khách: 'Here's a clickable prototype' (Figma, v.v.).",
+    "Động từ 'prototype' phổ biến trong các cuộc họp lên kế hoạch: 'Let's prototype it first.'"
+  ],
+  "relatedWords": [
+    "proof of concept",
+    "mock-up",
+    "MVP",
+    "wireframe",
+    "iteration"
+  ],
+  "tags": [
+    "planning",
+    "product",
+    "design"
+  ]
+}

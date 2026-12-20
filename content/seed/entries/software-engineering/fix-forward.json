@@ -1,0 +1,250 @@
+{
+  "headword": "fix forward",
+  "lemma": "fix forward",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "subtopic": "Deciding how to recover from a bad release",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌfɪks ˈfɔː.wəd/",
+    "us": "/ˌfɪks ˈfɔːr.wɚd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "fixes forward",
+          "pastSimple": "fixed forward",
+          "pastParticiple": "fixed forward",
+          "presentParticiple": "fixing forward",
+          "irregular": false
+        },
+        "prepositions": [
+          "with",
+          "instead of"
+        ],
+        "notesVi": "Là cụm động từ không có tân ngữ trực tiếp: we decided to fix forward. Khi nói đến cách sửa thì dùng with: fix forward with a hotfix. Đối lập thường gặp: fix forward instead of rolling back. Cũng dùng như danh từ ghép/tính từ có gạch nối: a fix-forward approach, a fix-forward strategy."
+      },
+      "meaningVi": "Sửa tiếp tiến (fix forward): xử lý sự cố sau khi phát hành bằng cách đẩy ngay một bản sửa mới lên production, thay vì quay lại phiên bản cũ.",
+      "definitionEn": "To deal with a problem in a live system by quickly releasing a new correction on top of the current version, instead of going back to an earlier version.",
+      "senseNoteVi": "Thuật ngữ trong quy trình triển khai và xử lý sự cố. Chọn fix forward khi lỗi nhỏ, nguyên nhân rõ, bản sửa nhanh và an toàn, hoặc khi quay lại không an toàn (ví dụ migration cơ sở dữ liệu đã chạy một chiều). Chọn roll back khi chưa rõ nguyên nhân hoặc ảnh hưởng người dùng lớn. Quyết định này hay được nêu ở incident channel và trong postmortem.",
+      "synonyms": [
+        {
+          "word": "hotfix",
+          "meaningVi": "bản vá nóng",
+          "partOfSpeech": "VERB",
+          "note": "Hotfix (as a verb or noun) is the quick patch itself. Fix forward is the strategy of choosing a patch over going back.",
+          "example": "We hotfixed the null check within twenty minutes."
+        },
+        {
+          "word": "patch forward",
+          "meaningVi": "vá tiếp tiến",
+          "partOfSpeech": "PHRASE",
+          "note": "Rarer, but understood in some teams. It means the same, though fix forward is the standard wording.",
+          "example": "Rolling back was risky, so we patched forward."
+        },
+        {
+          "word": "roll forward",
+          "meaningVi": "chạy tiếp lên phiên bản mới",
+          "partOfSpeech": "PHRASE",
+          "note": "Used almost the same way, especially with databases and infrastructure. Roll forward stresses moving to a newer version; fix forward stresses the act of correcting.",
+          "example": "Because the schema change was one-way, we had to roll forward."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "decide to fix forward",
+          "meaningVi": "quyết định sửa tiếp tiến",
+          "example": "We decided to fix forward because the bug was a single missing condition.",
+          "exampleVi": "Chúng tôi quyết định sửa tiếp tiến vì lỗi chỉ là thiếu một điều kiện.",
+          "highlights": [
+            "fix forward"
+          ]
+        },
+        {
+          "phrase": "a fix-forward approach",
+          "meaningVi": "hướng tiếp cận sửa tiếp tiến",
+          "example": "A fix-forward approach works well when you deploy many small changes a day.",
+          "exampleVi": "Hướng tiếp cận sửa tiếp tiến hoạt động tốt khi bạn triển khai nhiều thay đổi nhỏ mỗi ngày.",
+          "highlights": [
+            "fix-forward approach"
+          ]
+        },
+        {
+          "phrase": "fix forward instead of rolling back",
+          "meaningVi": "sửa tiếp tiến thay vì quay lại",
+          "example": "Should we fix forward instead of rolling back, given the migration already ran?",
+          "exampleVi": "Chúng ta nên sửa tiếp tiến thay vì quay lại, khi mà migration đã chạy rồi?",
+          "highlights": [
+            "fix forward instead of rolling back"
+          ]
+        },
+        {
+          "phrase": "fix forward with a hotfix",
+          "meaningVi": "sửa tiếp tiến bằng hotfix",
+          "example": "Let's fix forward with a hotfix and keep the new feature live.",
+          "exampleVi": "Hãy sửa tiếp tiến bằng một hotfix và giữ tính năng mới đang chạy.",
+          "highlights": [
+            "fix forward with a hotfix"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel",
+          "en": "The rollback would undo the payment migration too, so I suggest we fix forward and ship the one-line change now.",
+          "vi": "Việc rollback cũng sẽ hoàn tác cả migration thanh toán, nên tôi đề nghị chúng ta sửa tiếp tiến và đẩy ngay thay đổi một dòng.",
+          "highlights": [
+            "fix forward"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem",
+          "en": "We chose to fix forward, but in hindsight a rollback would have restored service ten minutes sooner.",
+          "vi": "Chúng tôi đã chọn sửa tiếp tiến, nhưng nhìn lại thì rollback có thể khôi phục dịch vụ sớm hơn mười phút.",
+          "highlights": [
+            "fix forward"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Deployment policy discussion",
+          "en": "Our rule is simple: if we can't explain the bug in five minutes, we roll back; otherwise we can fix forward.",
+          "vi": "Quy tắc của chúng tôi đơn giản: nếu không giải thích được lỗi trong năm phút thì rollback; ngược lại ta có thể sửa tiếp tiến.",
+          "highlights": [
+            "fix forward"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem you solved at work",
+          "en": "Once a release broke the login page, and instead of going back I suggested we fix forward, because I already knew which line was wrong.",
+          "vi": "Có lần một bản phát hành làm hỏng trang đăng nhập, và thay vì quay lại tôi đề nghị sửa tiếp tiến, vì tôi đã biết dòng nào sai.",
+          "highlights": [
+            "fix forward"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and risk management",
+          "en": "Organisations that release software frequently tend to fix forward when errors appear, because small and fast corrections carry less risk than reversing a large change.",
+          "vi": "Các tổ chức phát hành phần mềm thường xuyên có xu hướng sửa tiếp tiến khi lỗi xuất hiện, vì những sửa chữa nhỏ và nhanh ít rủi ro hơn việc đảo ngược một thay đổi lớn.",
+          "highlights": [
+            "fix forward"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home renovation",
+          "en": "The tiler laid a few crooked tiles, and we chose to fix forward by adding a border instead of tearing everything up.",
+          "vi": "Thợ ốp lát đặt lệch vài viên gạch, và chúng tôi chọn sửa tiếp bằng cách thêm viền thay vì phá hết làm lại.",
+          "highlights": [
+            "fix forward"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "roll back",
+          "meaningVi": "quay lại phiên bản cũ",
+          "note": "Going back to the previous working version. The classic opposite of fix forward."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "fix",
+      "partOfSpeech": "VERB",
+      "meaningVi": "sửa"
+    },
+    {
+      "word": "fix-forward",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "kiểu sửa tiếp tiến"
+    },
+    {
+      "word": "forward",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "về phía trước"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "fix forward + (with + a patch)",
+      "example": "We fixed forward with a config change.",
+      "exampleVi": "Chúng tôi sửa tiếp tiến bằng một thay đổi cấu hình."
+    },
+    {
+      "pattern": "fix forward + instead of + V-ing",
+      "example": "Fix forward instead of reverting the commit.",
+      "exampleVi": "Sửa tiếp tiến thay vì revert commit."
+    },
+    {
+      "pattern": "a fix-forward + N",
+      "example": "a fix-forward strategy",
+      "exampleVi": "một chiến lược sửa tiếp tiến"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We fixed forwardly the bug.",
+      "correct": "We fixed the bug forward. / We fixed forward.",
+      "explanationVi": "Fix forward là cụm cố định, forward là phó từ; không thêm đuôi -ly."
+    },
+    {
+      "incorrect": "Let's fix forward to the old version.",
+      "correct": "Let's roll back to the old version.",
+      "explanationVi": "Quay về phiên bản cũ là roll back; fix forward nghĩa là đi tiếp bằng bản sửa mới."
+    },
+    {
+      "incorrect": "We fix forward the bug.",
+      "correct": "We fix the bug forward. / We fix forward with a patch.",
+      "explanationVi": "Cụm này không dùng với tân ngữ ngay sau fix forward theo nghĩa chuẩn; dùng with để nêu bản sửa."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "roll back",
+      "explanationVi": "Roll back: quay lại bản trước đã chạy tốt. Fix forward: giữ bản hiện tại và đẩy thêm bản sửa. Roll back thường nhanh và an toàn khi nguyên nhân chưa rõ; fix forward hợp khi lỗi nhỏ hoặc không thể quay lại.",
+      "example": "We rolled back the API, but we fixed forward the typo in the UI."
+    },
+    {
+      "word": "hotfix",
+      "explanationVi": "Hotfix là bản vá cụ thể; fix forward là quyết định chiến lược dùng bản vá thay vì rollback.",
+      "example": "The hotfix is how we fixed forward."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ nội bộ của ngành, phổ biến trong DevOps, SRE và các nhóm phát hành liên tục. Trong họp với người ngoài ngành, giải thích: fix forward means we correct the problem with a new release.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. Cách phát âm forward khác nhau: UK /ˈfɔː.wəd/, US /ˈfɔːr.wɚd/.",
+  "mnemonic": "Forward = tiến lên. Gặp sự cố, bạn không lùi (roll back) mà tiến lên bằng một bản sửa mới, như xe máy bị thủng lốp giữa đường mà chọn vá rồi đi tiếp thay vì quay về nhà.",
+  "usageNotes": [
+    "Dùng trong thread sự cố: Proposal: fix forward with PR #123, rollback as plan B.",
+    "Nên nêu điều kiện chọn: root cause is known, fix is tested, blast radius is small.",
+    "Trong postmortem, ghi lại vì sao chọn fix forward thay vì roll back."
+  ],
+  "relatedWords": [
+    "roll back",
+    "hotfix",
+    "rollback",
+    "incident",
+    "blast radius",
+    "postmortem"
+  ],
+  "tags": [
+    "incident",
+    "release",
+    "deployment"
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "headword": "profile",
+  "lemma": "profile",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Finding slow code before optimising",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈprəʊ.faɪl/",
+    "us": "/ˈproʊ.faɪl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "profiles",
+          "pastSimple": "profiled",
+          "pastParticiple": "profiled",
+          "presentParticiple": "profiling",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Ngoại động từ: profile + code/service/endpoint (không có giới từ: profile the app, không phải profile to the app). Danh động từ profiling dùng như danh từ: profiling tools, a profiling session. Nghĩa này khác 'profile' là danh từ (hồ sơ). Danh từ chỉ kết quả: a CPU profile, a flame graph."
+      },
+      "meaningVi": "Profile (phân tích hiệu năng): đo xem chương trình tốn thời gian hoặc bộ nhớ ở đâu khi chạy, để tìm đúng chỗ gây chậm.",
+      "definitionEn": "To measure which parts of a program use the most time or memory while it runs, so you can find what makes it slow.",
+      "senseNoteVi": "Nghĩa kỹ thuật quan trọng nhất với kỹ sư: trước khi tối ưu, hãy profile để biết nút thắt thật sự ở đâu thay vì đoán. Thường dùng với công cụ như CPU profiler, flame graph, py-spy, perf, Chrome DevTools. Khác benchmark (so sánh tốc độ tổng thể) và trace (theo dõi một request qua nhiều service).",
+      "synonyms": [
+        {
+          "word": "benchmark",
+          "meaningVi": "đo chuẩn, so sánh hiệu năng",
+          "partOfSpeech": "VERB",
+          "note": "Benchmark compares the speed of whole pieces of code or systems with each other. Profile looks inside one program to find the slow parts. Not interchangeable.",
+          "example": "We benchmarked both JSON parsers on the same 2 GB log file and picked the faster one."
+        },
+        {
+          "word": "instrument",
+          "meaningVi": "gắn công cụ đo (timer, trace) vào code",
+          "partOfSpeech": "VERB",
+          "note": "Narrower: it means adding measuring code or tracing to software. You instrument first, then analyse the data. It does not by itself find the slow part.",
+          "example": "We instrumented the checkout service with tracing so we could see which calls were slow."
+        },
+        {
+          "word": "trace",
+          "meaningVi": "theo dõi dấu vết một request",
+          "partOfSpeech": "VERB",
+          "note": "Trace follows one request across services, whereas profile shows resource use inside one process. Use trace for distributed systems and profile for a single hot service.",
+          "example": "The team traced a single slow order through five microservices to see where it waited."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "profile the application",
+          "meaningVi": "profile ứng dụng",
+          "example": "Let's profile the application on a copy of production data instead of guessing.",
+          "exampleVi": "Hãy profile ứng dụng trên bản sao dữ liệu production thay vì đoán mò.",
+          "highlights": [
+            "profile the application"
+          ]
+        },
+        {
+          "phrase": "profile under load",
+          "meaningVi": "profile khi hệ thống đang chịu tải",
+          "example": "The bug only shows up when we profile under load, so a quick local run tells us nothing.",
+          "exampleVi": "Lỗi chỉ lộ ra khi chúng ta profile dưới tải, nên chạy nhanh trên máy local chẳng cho biết gì.",
+          "highlights": [
+            "profile under load"
+          ]
+        },
+        {
+          "phrase": "profile before you optimise",
+          "meaningVi": "profile trước khi tối ưu",
+          "example": "My rule is to profile before you optimise, because the slow part is rarely the one you suspect.",
+          "exampleVi": "Quy tắc của tôi là profile trước khi tối ưu, vì chỗ chậm hiếm khi là chỗ bạn nghi ngờ.",
+          "highlights": [
+            "profile before you optimise"
+          ]
+        },
+        {
+          "phrase": "a profiling session",
+          "meaningVi": "một phiên profiling",
+          "example": "After a short profiling session, we found one regular expression eating most of the CPU.",
+          "exampleVi": "Sau một phiên profiling ngắn, chúng tôi thấy một biểu thức chính quy ngốn gần hết CPU.",
+          "highlights": [
+            "profiling session"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning – performance ticket",
+          "en": "Before anyone rewrites the query layer, let's profile the endpoint and see where those 800 milliseconds actually go.",
+          "vi": "Trước khi ai đó viết lại tầng truy vấn, hãy profile endpoint này và xem 800 mili giây đó thực sự đi đâu.",
+          "highlights": [
+            "profile"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "I profiled the importer on staging yesterday and found that seventy percent of the time goes on parsing dates.",
+          "vi": "Hôm qua tôi đã profile importer trên staging và thấy bảy mươi phần trăm thời gian dành cho việc parse ngày tháng.",
+          "highlights": [
+            "profiled"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Could you profile this change with sampling switched on? Your laptop doesn't have the same data volume as production.",
+          "vi": "Bạn profile thay đổi này với sampling bật được không? Máy bạn không có lượng dữ liệu như production.",
+          "highlights": [
+            "profile"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem you solved",
+          "en": "Our app was really slow, and instead of guessing I profiled it, which basically means measuring where the time goes, and it turned out one small loop was the problem.",
+          "vi": "Ứng dụng của chúng tôi rất chậm, và thay vì đoán tôi đã profile nó, nghĩa là đo xem thời gian đi đâu, và hóa ra chỉ một vòng lặp nhỏ là nguyên nhân.",
+          "highlights": [
+            "profiled"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – efficiency of software",
+          "en": "Rather than relying on intuition, developers should profile software to locate genuine bottlenecks, since optimising the wrong component wastes both time and resources.",
+          "vi": "Thay vì dựa vào trực giác, lập trình viên nên profile phần mềm để xác định các nút thắt thực sự, vì tối ưu sai thành phần làm lãng phí cả thời gian lẫn tài nguyên.",
+          "highlights": [
+            "profile"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Everyday analogy",
+          "en": "I profiled my morning routine for a week and discovered that I lose forty minutes scrolling on my phone.",
+          "vi": "Tôi đã “profile” thói quen buổi sáng của mình trong một tuần và phát hiện mình mất bốn mươi phút lướt điện thoại.",
+          "highlights": [
+            "profiled"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Danh từ đếm được: a profile, profiles. Cụm hay gặp: user profile, risk profile, high-profile (adj), keep a low profile, raise the profile of. Phát âm nhấn âm 1: /ˈprəʊ.faɪl/ (không đọc là 'pro-fi-ly')."
+      },
+      "meaningVi": "Hồ sơ; bản mô tả tóm lược (về một người, nhóm hoặc sản phẩm); mức độ được chú ý (profile).",
+      "definitionEn": "A short description of a person, group or thing that shows its main features, or the amount of public attention it gets.",
+      "senseNoteVi": "Nghĩa phổ biến ngoài chuyên môn. Trong sản phẩm: user profile (hồ sơ người dùng). Trong kinh doanh: risk profile (mức độ rủi ro), customer profile (chân dung khách hàng). Nghĩa 'mức độ chú ý': a high-profile case, keep a low profile.",
+      "synonyms": [
+        {
+          "word": "outline",
+          "meaningVi": "bản phác thảo",
+          "partOfSpeech": "NOUN",
+          "note": "An outline gives only the main points of something. A profile adds details about the character or features of one specific person or thing.",
+          "example": "The recruiter sent me an outline of the role before the call."
+        },
+        {
+          "word": "overview",
+          "meaningVi": "cái nhìn tổng quan",
+          "partOfSpeech": "NOUN",
+          "note": "An overview summarises a topic or situation. A profile is about one person, company or user and shows what makes them distinctive.",
+          "example": "The wiki page gives a short overview of how the billing service works."
+        },
+        {
+          "word": "portrait",
+          "meaningVi": "chân dung, bức mô tả",
+          "partOfSpeech": "NOUN",
+          "note": "Used for a detailed description in writing, often in journalism, of how a person or place really is. More literary than profile.",
+          "example": "The article paints a vivid portrait of a startup founder in Da Nang."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "user profile",
+          "meaningVi": "hồ sơ người dùng",
+          "example": "Each user profile stores a display name, a time zone and notification settings.",
+          "exampleVi": "Mỗi hồ sơ người dùng lưu tên hiển thị, múi giờ và cài đặt thông báo.",
+          "highlights": [
+            "user profile"
+          ]
+        },
+        {
+          "phrase": "risk profile",
+          "meaningVi": "hồ sơ rủi ro",
+          "example": "The customer's risk profile changed after the acquisition, so legal asked us to review the data we store.",
+          "exampleVi": "Hồ sơ rủi ro của khách hàng thay đổi sau vụ thâu tóm, nên pháp lý yêu cầu chúng tôi rà soát dữ liệu đang lưu.",
+          "highlights": [
+            "risk profile"
+          ]
+        },
+        {
+          "phrase": "keep a low profile",
+          "meaningVi": "giữ thái độ kín tiếng, không gây chú ý",
+          "example": "After the outage, the vendor kept a low profile and avoided the press.",
+          "exampleVi": "Sau sự cố ngừng dịch vụ, nhà cung cấp giữ thái độ kín tiếng và tránh báo chí.",
+          "highlights": [
+            "kept a low profile"
+          ]
+        },
+        {
+          "phrase": "raise the profile of",
+          "meaningVi": "nâng mức độ chú ý đến",
+          "example": "The talk helped raise the profile of our open-source library.",
+          "exampleVi": "Bài nói đã giúp nâng mức độ chú ý đến thư viện mã nguồn mở của chúng tôi.",
+          "highlights": [
+            "raise the profile of"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Product requirements",
+          "en": "Please add a field for job title to the user profile, because sales wants to filter accounts by role.",
+          "vi": "Hãy thêm trường chức danh vào hồ sơ người dùng, vì bên sales muốn lọc tài khoản theo vai trò.",
+          "highlights": [
+            "user profile"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Client call",
+          "en": "Their risk profile is quite conservative, so they will want an audit log for every change.",
+          "vi": "Hồ sơ rủi ro của họ khá thận trọng, nên họ sẽ muốn có nhật ký kiểm toán cho mọi thay đổi.",
+          "highlights": [
+            "risk profile"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Social media",
+          "en": "She keeps a low profile online and rarely posts photos of her family.",
+          "vi": "Cô ấy sống kín tiếng trên mạng và hiếm khi đăng ảnh gia đình.",
+          "highlights": [
+            "keeps a low profile"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "profile",
+      "partOfSpeech": "VERB",
+      "meaningVi": "phân tích hiệu năng"
+    },
+    {
+      "word": "profiler",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "công cụ profile (đo hiệu năng)"
+    },
+    {
+      "word": "profiling",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc phân tích hiệu năng"
+    },
+    {
+      "word": "high-profile",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được nhiều người chú ý"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "profile + the code / service / endpoint",
+      "example": "We profiled the search endpoint last week.",
+      "exampleVi": "Tuần trước chúng tôi đã profile endpoint tìm kiếm."
+    },
+    {
+      "pattern": "profile + something + under + condition",
+      "example": "Profile the job under realistic load.",
+      "exampleVi": "Hãy profile job này dưới tải thực tế."
+    },
+    {
+      "pattern": "keep a low / high profile",
+      "example": "The team kept a low profile during the migration.",
+      "exampleVi": "Nhóm giữ thái độ kín tiếng trong suốt quá trình migration."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We profile to the code to find the slow function.",
+      "correct": "We profile the code to find the slow function.",
+      "explanationVi": "Profile là ngoại động từ, đi thẳng với tân ngữ, không thêm giới từ to."
+    },
+    {
+      "incorrect": "Yesterday I profile the importer and find a slow loop.",
+      "correct": "Yesterday I profiled the importer and found a slow loop.",
+      "explanationVi": "Kể việc đã xảy ra phải dùng quá khứ: profiled (thêm -ed, không nhân đôi phụ âm)."
+    },
+    {
+      "incorrect": "He keeps low profile in meetings.",
+      "correct": "He keeps a low profile in meetings.",
+      "explanationVi": "Cần mạo từ a: keep a low profile."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "benchmark",
+      "explanationVi": "Benchmark so sánh tốc độ tổng thể giữa các phiên bản hay công cụ; profile nhìn vào bên trong một chương trình để tìm chỗ chậm. Thường benchmark để xác nhận kết quả sau khi tối ưu.",
+      "example": "We profiled the service to find the hot function, then benchmarked the fix against the old version."
+    },
+    {
+      "word": "trace",
+      "explanationVi": "Trace theo dõi một request đi qua nhiều service; profile cho biết tài nguyên được dùng ở đâu trong một tiến trình.",
+      "example": "Tracing showed the delay was in the payment call, and profiling that service showed why."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Nghĩa profile code là thuật ngữ kỹ thuật thông dụng giữa các kỹ sư. Nghĩa 'hồ sơ' phù hợp cả văn nói lẫn viết.",
+  "ukUsNote": "Cùng chính tả. Phát âm UK /ˈprəʊ.faɪl/, US /ˈproʊ.faɪl/. Lưu ý optimise (UK) và optimize (US) khi nói về tối ưu.",
+  "mnemonic": "Pro-file: 'hồ sơ' về chương trình. Một profile cho bạn 'chân dung' của code: hàm nào chiếm bao nhiêu thời gian, như chiếu X-quang trước khi mổ.",
+  "usageNotes": [
+    "Câu thần chú: profile, don't guess. Đo trước, tối ưu sau.",
+    "Kết quả profile thường vẽ thành flame graph; nói 'Here's the flame graph from the profile'.",
+    "Tránh nhầm với profit (lợi nhuận) khi phát âm: profile /ˈproʊ.faɪl/ có âm cuối /faɪl/."
+  ],
+  "relatedWords": [
+    "bottleneck",
+    "latency",
+    "flame graph",
+    "benchmark",
+    "hot path"
+  ],
+  "tags": [
+    "performance",
+    "debugging",
+    "tooling"
+  ]
+}

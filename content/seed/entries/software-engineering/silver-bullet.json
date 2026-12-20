@@ -1,0 +1,225 @@
+{
+  "headword": "silver bullet",
+  "lemma": "silver bullet",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Realistic expectations about tools and solutions",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌsɪl.və ˈbʊl.ɪt/",
+    "us": "/ˌsɪl.vɚ ˈbʊl.ɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "to"
+        ],
+        "notesVi": "Danh từ đếm được: a silver bullet. Hầu như luôn dùng trong câu phủ định hoặc cảnh báo: There is no silver bullet. Giới từ: a silver bullet for/to + vấn đề (a silver bullet for performance). Thường đi với no, not, a, the.",
+        "plural": "silver bullets"
+      },
+      "meaningVi": "Viên đạn bạc, giải pháp thần kỳ: một giải pháp đơn giản được kỳ vọng sẽ giải quyết ngay một vấn đề phức tạp.",
+      "definitionEn": "A single simple solution that people hope will solve a difficult problem completely and quickly.",
+      "senseNoteVi": "Gốc từ truyền thuyết rằng chỉ đạn bạc mới giết được ma sói. Trong kỹ thuật phần mềm, cụm từ nổi tiếng nhờ bài luận \"No Silver Bullet\" của Fred Brooks. Dân kỹ thuật hay dùng để nhắc rằng không có công cụ, framework hay ngôn ngữ nào tự nó giải quyết mọi vấn đề (microservices, AI, Kubernetes không phải silver bullet).",
+      "synonyms": [
+        {
+          "word": "magic bullet",
+          "meaningVi": "viên đạn thần kỳ",
+          "partOfSpeech": "NOUN",
+          "note": "Very close in meaning, especially in medicine and business. Silver bullet is more common in tech.",
+          "example": "Nobody believes a magic bullet will fix our flaky tests."
+        },
+        {
+          "word": "panacea",
+          "meaningVi": "thần dược, giải pháp cho mọi bệnh",
+          "partOfSpeech": "NOUN",
+          "note": "More formal and literary. It means a cure for all problems, not only a simple fix.",
+          "example": "Cloud migration is not a panacea for poor architecture."
+        },
+        {
+          "word": "quick fix",
+          "meaningVi": "giải pháp nhanh",
+          "partOfSpeech": "NOUN",
+          "note": "Suggests a fast, often temporary and shallow solution. A silver bullet is imagined to be a complete answer.",
+          "example": "Adding more servers was only a quick fix for the memory leak."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "no silver bullet",
+          "meaningVi": "không có giải pháp thần kỳ",
+          "example": "There is no silver bullet for legacy code; you have to improve it step by step.",
+          "exampleVi": "Không có giải pháp thần kỳ nào cho legacy code; bạn phải cải thiện từng bước.",
+          "highlights": [
+            "no silver bullet"
+          ]
+        },
+        {
+          "phrase": "look for a silver bullet",
+          "meaningVi": "tìm giải pháp thần kỳ",
+          "example": "We keep looking for a silver bullet instead of fixing our release process.",
+          "exampleVi": "Chúng ta cứ tìm giải pháp thần kỳ thay vì sửa quy trình phát hành.",
+          "highlights": [
+            "looking for a silver bullet"
+          ]
+        },
+        {
+          "phrase": "a silver bullet for something",
+          "meaningVi": "giải pháp thần kỳ cho việc gì",
+          "example": "Microservices are not a silver bullet for slow delivery.",
+          "exampleVi": "Microservices không phải giải pháp thần kỳ cho việc giao hàng chậm.",
+          "highlights": [
+            "a silver bullet for slow delivery"
+          ]
+        },
+        {
+          "phrase": "not a silver bullet",
+          "meaningVi": "không phải giải pháp thần kỳ",
+          "example": "Caching is useful, but it is not a silver bullet.",
+          "exampleVi": "Caching hữu ích, nhưng không phải giải pháp thần kỳ.",
+          "highlights": [
+            "not a silver bullet"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "I'm excited about the new framework, but let's not treat it as a silver bullet; our real problem is unclear ownership of services.",
+          "vi": "Tôi hào hứng với framework mới, nhưng đừng coi nó là giải pháp thần kỳ; vấn đề thật của chúng ta là việc không rõ ai sở hữu service nào.",
+          "highlights": [
+            "silver bullet"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "Someone suggested that an AI code reviewer would be a silver bullet, but it can't replace clear coding standards and good tests.",
+          "vi": "Có người đề xuất một AI code reviewer sẽ là giải pháp thần kỳ, nhưng nó không thể thay thế chuẩn code rõ ràng và test tốt.",
+          "highlights": [
+            "silver bullet"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "I know you want one fix for the slow release cycle, but unfortunately there is no silver bullet; we need to improve testing, reviews and deployment together.",
+          "vi": "Tôi biết anh muốn một cách sửa duy nhất cho chu kỳ phát hành chậm, nhưng tiếc là không có giải pháp thần kỳ; chúng ta cần cải thiện cả testing, review và deployment cùng lúc.",
+          "highlights": [
+            "silver bullet"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and problem solving",
+          "en": "People often think a new app will solve everything, but in my experience there's no silver bullet; you still need good habits.",
+          "vi": "Mọi người thường nghĩ một ứng dụng mới sẽ giải quyết mọi thứ, nhưng theo kinh nghiệm của tôi thì không có giải pháp thần kỳ; bạn vẫn cần thói quen tốt.",
+          "highlights": [
+            "silver bullet"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health – obesity",
+          "en": "Governments often search for a silver bullet against obesity, yet research suggests that only a combination of education, regulation and urban planning can bring lasting change.",
+          "vi": "Các chính phủ thường tìm giải pháp thần kỳ chống béo phì, nhưng nghiên cứu cho thấy chỉ sự kết hợp giữa giáo dục, quy định và quy hoạch đô thị mới tạo ra thay đổi lâu dài.",
+          "highlights": [
+            "silver bullet"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Study habits",
+          "en": "My friend wants a silver bullet for learning English in a month, but I told her that daily practice is the only real answer.",
+          "vi": "Bạn tôi muốn một giải pháp thần kỳ để học tiếng Anh trong một tháng, nhưng tôi bảo cô ấy chỉ có luyện tập mỗi ngày mới là câu trả lời thật sự.",
+          "highlights": [
+            "silver bullet"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "silver bullet",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "giải pháp thần kỳ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "there is no silver bullet for + noun",
+      "example": "There is no silver bullet for technical debt.",
+      "exampleVi": "Không có giải pháp thần kỳ nào cho nợ kỹ thuật."
+    },
+    {
+      "pattern": "X is not a silver bullet",
+      "example": "Automation is not a silver bullet.",
+      "exampleVi": "Tự động hóa không phải giải pháp thần kỳ."
+    },
+    {
+      "pattern": "look for / search for a silver bullet",
+      "example": "Don't wait for a silver bullet.",
+      "exampleVi": "Đừng chờ một giải pháp thần kỳ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "There is no silver bullet to solve this problem, it will be solved easily.",
+      "correct": "There is no silver bullet for this problem; it will take sustained effort.",
+      "explanationVi": "Silver bullet dùng để nói rằng không có giải pháp dễ dàng; không dùng để nói vấn đề dễ giải quyết."
+    },
+    {
+      "incorrect": "It is a silver bullet bug.",
+      "correct": "It is a nasty bug.",
+      "explanationVi": "Silver bullet là một giải pháp, không phải mô tả lỗi."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "quick fix",
+      "explanationVi": "Quick fix là cách sửa nhanh, thường tạm thời và có thể gây nợ kỹ thuật. Silver bullet là giải pháp mà người ta mong đợi sẽ giải quyết tận gốc nhưng thường không có thật.",
+      "example": "The quick fix helped tonight, but the root cause remains."
+    },
+    {
+      "word": "workaround",
+      "explanationVi": "Workaround là cách vòng qua một vấn đề chưa sửa được; không mang kỳ vọng thần kỳ như silver bullet.",
+      "example": "Restarting the worker is a workaround until we fix the leak."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Cụm thành ngữ phổ biến trong họp kỹ thuật, bài viết quản lý và báo chí. Phù hợp cả văn nói lẫn văn viết bán trang trọng.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Viên đạn bạc giết ma sói — nghe như phép màu. Trong công việc, hãy nghi ngờ mọi thứ nghe như phép màu.",
+  "usageNotes": [
+    "Dùng chủ yếu để cảnh báo: \"X is not a silver bullet\".",
+    "Thường xuất hiện cùng cụm \"No Silver Bullet\" của Fred Brooks trong bài luận nổi tiếng về kỹ thuật phần mềm.",
+    "Khi thuyết phục sếp, bạn có thể nói: \"There's no silver bullet, but here is a realistic plan.\""
+  ],
+  "relatedWords": [
+    "quick fix",
+    "magic bullet",
+    "panacea",
+    "hype",
+    "trade-off"
+  ],
+  "tags": [
+    "idiom",
+    "design",
+    "expectations"
+  ]
+}

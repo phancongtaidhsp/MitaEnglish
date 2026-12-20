@@ -1,0 +1,249 @@
+{
+  "headword": "swallow an error",
+  "lemma": "swallow an error",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "subtopic": "Hidden exceptions",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌswɒl.əʊ ən ˈer.ə/",
+    "us": "/ˌswɑː.loʊ ən ˈer.ɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "swallows an error",
+          "pastSimple": "swallowed an error",
+          "pastParticiple": "swallowed an error",
+          "presentParticiple": "swallowing an error",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Verb-based collocation: swallow + error/exception/failure. Swallow là ngoại động từ, có tân ngữ: swallow the exception, swallow errors. Dạng bị động hoặc phân từ làm định ngữ: a swallowed exception. Cũng thường nói swallow exceptions (số nhiều)."
+      },
+      "meaningVi": "Nuốt lỗi: bắt một lỗi/exception rồi bỏ qua mà không ghi log, không xử lý và không ném lên tiếp.",
+      "definitionEn": "To catch a problem in code and then ignore it, without recording it, handling it or passing it on, so nobody learns it happened.",
+      "senseNoteVi": "Là một anti-pattern rất hay bị chỉ ra trong code review, thường là catch trống (empty catch block). Hậu quả: chương trình tiếp tục chạy với trạng thái sai, và lỗi sau đó xuất hiện ở chỗ khác khó tìm nguồn gốc. Cách sửa: ghi log, xử lý cụ thể, hoặc rethrow.",
+      "synonyms": [
+        {
+          "word": "ignore an error",
+          "meaningVi": "bỏ qua lỗi",
+          "partOfSpeech": "PHRASE",
+          "note": "A plain, general phrase. You can ignore an error on purpose and openly; swallow suggests it was hidden by the code and usually a mistake.",
+          "example": "The script ignores an error when the folder already exists, and it logs that choice."
+        },
+        {
+          "word": "suppress an error",
+          "meaningVi": "chặn không cho lỗi hiện ra",
+          "partOfSpeech": "PHRASE",
+          "note": "More formal and sometimes intentional, for example to hide a harmless warning. Swallow is more negative and means the error is lost.",
+          "example": "We suppress the warning in tests because the library is noisy."
+        },
+        {
+          "word": "eat an exception",
+          "meaningVi": "nuốt exception",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal slang among developers; it means exactly the same thing and is used in speech.",
+          "example": "Whoever wrote this code ate the exception, and now we can't see why it fails."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "swallow the exception",
+          "meaningVi": "nuốt exception",
+          "example": "The handler swallows the exception and returns an empty list.",
+          "exampleVi": "Handler nuốt exception và trả về một danh sách rỗng.",
+          "highlights": [
+            "swallows the exception"
+          ]
+        },
+        {
+          "phrase": "swallow errors",
+          "meaningVi": "nuốt các lỗi",
+          "example": "Don't swallow errors in the background worker; at least log them.",
+          "exampleVi": "Đừng nuốt các lỗi trong background worker; ít nhất hãy ghi log chúng.",
+          "highlights": [
+            "swallow errors"
+          ]
+        },
+        {
+          "phrase": "a swallowed exception",
+          "meaningVi": "một exception bị nuốt",
+          "example": "A swallowed exception hid the real cause of the outage for hours.",
+          "exampleVi": "Một exception bị nuốt đã che giấu nguyên nhân thật của sự cố trong nhiều giờ.",
+          "highlights": [
+            "A swallowed exception"
+          ]
+        },
+        {
+          "phrase": "an empty catch block",
+          "meaningVi": "khối catch trống",
+          "example": "An empty catch block will swallow every error that passes through it.",
+          "exampleVi": "Một khối catch trống sẽ nuốt mọi lỗi đi qua nó.",
+          "highlights": [
+            "swallow every error"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This try/catch swallows the error, so if the database write fails the user still sees a success page.",
+          "vi": "Khối try/catch này nuốt lỗi, nên nếu ghi database thất bại thì người dùng vẫn thấy trang thành công.",
+          "highlights": [
+            "swallows the error"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Root-cause analysis",
+          "en": "We found it: a retry wrapper was swallowing the timeout error, which is why no alert ever fired.",
+          "vi": "Tìm ra rồi: một retry wrapper đã nuốt lỗi timeout, đó là lý do không có alert nào được kích hoạt.",
+          "highlights": [
+            "swallowing the timeout error"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a mistake you learned from",
+          "en": "Early in my career I swallowed an error to keep the logs clean, and the bug it hid cost us a whole weekend, so I never do that now.",
+          "vi": "Hồi mới đi làm, tôi đã nuốt một lỗi để log gọn gàng, và lỗi bị giấu đó khiến chúng tôi mất cả một cuối tuần, nên giờ tôi không bao giờ làm vậy.",
+          "highlights": [
+            "swallowed an error"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society – transparency and accountability",
+          "en": "Just as a programmer who swallows an error leaves a system in an unknown state, an organisation that hides its mistakes makes future failures more likely.",
+          "vi": "Cũng như một lập trình viên nuốt lỗi khiến hệ thống ở trạng thái không rõ, một tổ chức che giấu sai lầm của mình khiến những thất bại sau này dễ xảy ra hơn.",
+          "highlights": [
+            "swallows an error"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Talking about teamwork",
+          "en": "Our group chat has a rule: nobody swallows a problem, so even small mistakes get mentioned straight away.",
+          "vi": "Nhóm chat của chúng tôi có một quy tắc: không ai nuốt một vấn đề, nên ngay cả lỗi nhỏ cũng được nói ra ngay.",
+          "highlights": [
+            "swallows a problem"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "propagate the error",
+          "meaningVi": "truyền lỗi lên trên",
+          "note": "To pass the problem to the caller so it can be handled at the right level."
+        },
+        {
+          "word": "rethrow",
+          "meaningVi": "ném lại lỗi",
+          "note": "To throw the same error again after logging or wrapping it."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "swallow",
+      "partOfSpeech": "VERB",
+      "meaningVi": "nuốt"
+    },
+    {
+      "word": "swallowed",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị nuốt (a swallowed exception)"
+    },
+    {
+      "word": "error",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lỗi"
+    },
+    {
+      "word": "exception",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "ngoại lệ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "swallow + error / exception",
+      "example": "The library swallows exceptions thrown by listeners.",
+      "exampleVi": "Thư viện nuốt các exception do listener ném ra."
+    },
+    {
+      "pattern": "be swallowed (passive)",
+      "example": "The error is swallowed before it reaches the logger.",
+      "exampleVi": "Lỗi bị nuốt trước khi đến logger."
+    },
+    {
+      "pattern": "swallow + error + and + verb",
+      "example": "It swallows the error and moves on.",
+      "exampleVi": "Nó nuốt lỗi rồi chạy tiếp."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The function swallows to the error.",
+      "correct": "The function swallows the error.",
+      "explanationVi": "Swallow là ngoại động từ, không cần giới từ to."
+    },
+    {
+      "incorrect": "Swallowing an error means fixing it quietly.",
+      "correct": "Swallowing an error means ignoring it, so it is neither fixed nor visible.",
+      "explanationVi": "Nuốt lỗi không phải sửa lỗi; lỗi vẫn còn nhưng bị che."
+    },
+    {
+      "incorrect": "We should swallow all exceptions to keep the app stable.",
+      "correct": "We should handle expected exceptions and log or rethrow the rest.",
+      "explanationVi": "Nuốt mọi exception che giấu lỗi và làm app không ổn định theo cách khó tìm."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "silently fail",
+      "explanationVi": "Swallow an error là hành động trong code (bắt rồi bỏ qua). Silently fail là kết quả quan sát được: hệ thống hỏng mà không có tín hiệu. Nuốt lỗi thường gây ra hỏng âm thầm.",
+      "example": "By swallowing the error, the code made the whole job fail silently."
+    },
+    {
+      "word": "handle an error",
+      "explanationVi": "Handle an error nghĩa là có phản ứng đúng (thử lại, báo, dọn dẹp). Swallow thì không làm gì cả và cũng không để ai biết.",
+      "example": "Retrying and logging handles the error; an empty catch merely swallows it."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Cách nói thông dụng giữa các kỹ sư, dùng được trong code review, tài liệu và họp. Eat an exception thân mật hơn.",
+  "ukUsNote": "Same usage in British and American English. Pronunciation: UK /ˈswɒl.əʊ/ and US /ˈswɑː.loʊ/.",
+  "mnemonic": "Swallow (nuốt) một thứ gì đó thì nó biến mất khỏi tầm nhìn: lỗi bị nuốt cũng biến mất khỏi log.",
+  "usageNotes": [
+    "Quy tắc: nếu catch một lỗi thì phải làm một trong ba việc: xử lý, ghi log, hoặc ném lại.",
+    "Linter có thể cảnh báo empty catch block; hãy bật quy tắc đó.",
+    "Trong code review nói lịch sự: I think this might swallow the error. Could we log it at least?"
+  ],
+  "relatedWords": [
+    "silently fail",
+    "exception",
+    "catch block",
+    "logging",
+    "anti-pattern"
+  ],
+  "tags": [
+    "debugging",
+    "exceptions",
+    "code-review"
+  ]
+}

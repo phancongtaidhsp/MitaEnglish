@@ -1,0 +1,238 @@
+{
+  "headword": "integration test",
+  "lemma": "integration test",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Testing",
+  "subtopic": "Checking that parts work together",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌɪn.tɪˈɡreɪ.ʃən ˌtest/",
+    "us": "/ˌɪn.t̬əˈɡreɪ.ʃən ˌtest/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "of",
+          "between"
+        ],
+        "notesVi": "Danh từ đếm được: an integration test, integration tests. Dạng không đếm được integration testing nói về hoạt động kiểm thử. Dùng giới từ for/of: an integration test for the payment flow. Động từ đi kèm: write, add, run an integration test; a test passes / fails."
+      },
+      "meaningVi": "Kiểm thử tích hợp: bài test tự động kiểm tra nhiều phần của hệ thống (code, database, service khác) hoạt động đúng khi kết hợp với nhau.",
+      "definitionEn": "An automated check that several parts of a system, such as code and a database, work correctly together.",
+      "senseNoteVi": "Nằm giữa unit test (một đơn vị nhỏ, thường có mock) và end-to-end test (toàn bộ luồng từ giao diện). Integration test chậm hơn unit test nhưng bắt được lỗi ở ranh giới giữa các thành phần: sai định dạng dữ liệu, sai schema, sai cấu hình. Khác smoke test: smoke test nông và nhanh, còn integration test đi sâu vào tương tác.",
+      "synonyms": [
+        {
+          "word": "integration testing",
+          "meaningVi": "kiểm thử tích hợp (hoạt động)",
+          "partOfSpeech": "NOUN",
+          "note": "The activity or practice, not a single test; it is usually uncountable.",
+          "example": "Integration testing found the schema mismatch before release."
+        },
+        {
+          "word": "service-level test",
+          "meaningVi": "test cấp service",
+          "partOfSpeech": "NOUN",
+          "note": "Less common; it describes tests of a whole service through its API, which is often a kind of integration test but not always.",
+          "example": "The service-level tests call the real HTTP endpoints."
+        },
+        {
+          "word": "component test",
+          "meaningVi": "test thành phần",
+          "partOfSpeech": "NOUN",
+          "note": "Checks one component with its collaborators faked; narrower than an integration test.",
+          "example": "The component test runs the module with an in-memory database."
+        }
+      ],
+      "synonymException": "There is no perfect everyday synonym, because integration test is a precise testing term. Integration testing is the activity, and service-level and component tests are neighbouring kinds of test, not exact equivalents.",
+      "collocations": [
+        {
+          "phrase": "write an integration test",
+          "meaningVi": "viết một integration test",
+          "example": "I'll write an integration test that sends a real request through the queue.",
+          "exampleVi": "Tôi sẽ viết một integration test gửi một request thật qua hàng đợi.",
+          "highlights": [
+            "write an integration test"
+          ]
+        },
+        {
+          "phrase": "run the integration tests",
+          "meaningVi": "chạy các integration test",
+          "example": "The integration tests run on every pull request against a disposable database.",
+          "exampleVi": "Các integration test chạy trên mỗi pull request với một database dùng một lần.",
+          "highlights": [
+            "integration tests"
+          ]
+        },
+        {
+          "phrase": "an integration test fails",
+          "meaningVi": "một integration test thất bại",
+          "example": "An integration test fails whenever the staging API changes its response format.",
+          "exampleVi": "Một integration test thất bại mỗi khi API staging đổi định dạng phản hồi.",
+          "highlights": [
+            "integration test fails"
+          ]
+        },
+        {
+          "phrase": "integration test coverage",
+          "meaningVi": "độ bao phủ của integration test",
+          "example": "Our integration test coverage of the billing flow is still too low.",
+          "exampleVi": "Độ bao phủ integration test của luồng thanh toán vẫn còn quá thấp.",
+          "highlights": [
+            "integration test coverage"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging a CI failure",
+          "en": "The unit tests pass, but the integration test fails because the payment service sends dates in a different format.",
+          "vi": "Các unit test đều qua, nhưng integration test thất bại vì service thanh toán gửi ngày theo một định dạng khác.",
+          "highlights": [
+            "integration test"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request description",
+          "en": "I added an integration test that runs the checkout flow against a real database instead of a mock.",
+          "vi": "Tôi thêm một integration test chạy luồng checkout trên database thật thay vì mock.",
+          "highlights": [
+            "integration test"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you worked in a team",
+          "en": "In my last project each part worked fine alone, but the integration test showed they didn't fit together, a bit like four people cooking dishes without a shared menu.",
+          "vi": "Trong dự án gần nhất, từng phần đều chạy tốt khi đứng riêng, nhưng integration test cho thấy chúng không khớp nhau, giống như bốn người nấu món mà không có thực đơn chung.",
+          "highlights": [
+            "integration test"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government – digital services",
+          "en": "Before new digital public services go live, authorities should carry out an integration test with existing systems; otherwise citizens may face failed logins and lost records.",
+          "vi": "Trước khi các dịch vụ công trực tuyến mới đi vào hoạt động, cơ quan chức năng nên thực hiện một integration test với các hệ thống hiện có; nếu không, người dân có thể gặp lỗi đăng nhập và mất hồ sơ.",
+          "highlights": [
+            "integration test"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Event planning",
+          "en": "Before the wedding, the band played a full rehearsal with the sound system, a kind of integration test for the whole evening.",
+          "vi": "Trước đám cưới, ban nhạc tập dượt trọn vẹn cùng hệ thống âm thanh, giống như một integration test cho cả buổi tối.",
+          "highlights": [
+            "integration test"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "unit test",
+          "meaningVi": "unit test",
+          "note": "Tests one small piece of code alone, usually with its dependencies replaced by fakes."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "integration test",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "kiểm thử tích hợp"
+    },
+    {
+      "word": "integrate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tích hợp"
+    },
+    {
+      "word": "integration",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tích hợp"
+    },
+    {
+      "word": "integrated",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được tích hợp"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "an integration test + for / of + feature",
+      "example": "We need an integration test for the refund flow.",
+      "exampleVi": "Chúng ta cần một integration test cho luồng hoàn tiền."
+    },
+    {
+      "pattern": "integration test + against + dependency",
+      "example": "The suite includes an integration test against a real queue.",
+      "exampleVi": "Bộ test có một integration test chạy với hàng đợi thật."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We did an integrate test.",
+      "correct": "We did an integration test.",
+      "explanationVi": "Phải dùng danh từ integration làm bổ nghĩa, không dùng động từ integrate."
+    },
+    {
+      "incorrect": "An integration test checks one function.",
+      "correct": "A unit test checks one function; an integration test checks several parts together.",
+      "explanationVi": "Kiểm tra một hàm đơn lẻ là unit test."
+    },
+    {
+      "incorrect": "Integration tests are the same as end-to-end tests.",
+      "correct": "End-to-end tests cover the whole path, often through the UI; integration tests cover how selected parts interact.",
+      "explanationVi": "End-to-end rộng và thường chậm hơn; integration tập trung vào tương tác giữa vài thành phần."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "smoke test",
+      "explanationVi": "Smoke test là kiểm tra nhanh và nông xem các chức năng chính còn chạy không sau khi build hoặc deploy. Integration test đi sâu vào cách các thành phần tương tác.",
+      "example": "The smoke test only checks that the login page opens; the integration test checks the full sign-in flow."
+    },
+    {
+      "word": "unit test",
+      "explanationVi": "Unit test kiểm tra một đơn vị nhỏ riêng lẻ, chạy rất nhanh. Integration test kết hợp nhiều thành phần nên chậm hơn nhưng bắt lỗi ở ranh giới.",
+      "example": "A unit test covers the tax function; an integration test checks the tax service with the database."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard engineering vocabulary in standups, PRs, documentation and interviews. Plain enough for spoken English.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Integration = ghép lại. Integration test: thử khi các mảnh ghép đã được ghép với nhau, xem có vừa khít không.",
+  "usageNotes": [
+    "Mô hình tháp test: nhiều unit test, vừa phải integration test, ít end-to-end test.",
+    "Trong PR, ghi rõ integration test chạy với dependency nào (database thật, queue thật, mock).",
+    "Câu hỏi phỏng vấn: \"What is the difference between a unit test and an integration test?\""
+  ],
+  "relatedWords": [
+    "unit test",
+    "smoke test",
+    "end-to-end test",
+    "test suite",
+    "mock",
+    "test coverage"
+  ],
+  "tags": [
+    "testing",
+    "ci",
+    "quality"
+  ]
+}

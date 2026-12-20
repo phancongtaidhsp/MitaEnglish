@@ -1,0 +1,364 @@
+{
+  "headword": "degrade",
+  "lemma": "degrade",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "When service quality gets worse",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/dɪˈɡreɪd/",
+    "us": "/dɪˈɡreɪd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "degrades",
+          "pastSimple": "degraded",
+          "pastParticiple": "degraded",
+          "presentParticiple": "degrading",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "under",
+          "over time"
+        ],
+        "notesVi": "Dùng cả hai cách: nội động từ (performance degrades) và ngoại động từ (the bug degrades performance). Danh từ: degradation. Tính từ: degraded (a degraded service). Phân từ hiện tại degrading cũng mang nghĩa sỉ nhục (sense 2)."
+      },
+      "meaningVi": "Suy giảm (chất lượng, hiệu năng): trở nên kém hơn hoặc làm cho kém hơn nhưng chưa hỏng hẳn.",
+      "definitionEn": "To become worse, or to make something worse, in quality or performance, without stopping completely.",
+      "senseNoteVi": "Trong vận hành hệ thống: dịch vụ degrade nghĩa là chậm, lỗi một phần, thiếu tính năng nhưng vẫn chạy. Khác với fail/crash (ngừng hẳn). Hay gặp ở status page: \"degraded performance\". Có khi dùng nghĩa vật lý/hoá học: vật liệu phân huỷ dần theo thời gian.",
+      "synonyms": [
+        {
+          "word": "deteriorate",
+          "meaningVi": "xấu đi",
+          "partOfSpeech": "VERB",
+          "note": "Usually intransitive and used for health, weather, relationships and conditions. It is not common in the transitive form.",
+          "example": "Response times deteriorated as the table grew."
+        },
+        {
+          "word": "worsen",
+          "meaningVi": "tồi đi",
+          "partOfSpeech": "VERB",
+          "note": "Simple and neutral. It does not imply a technical term and does not suggest slow, steady decline.",
+          "example": "The situation worsened when the second node failed."
+        },
+        {
+          "word": "decline",
+          "meaningVi": "giảm sút",
+          "partOfSpeech": "VERB",
+          "note": "Mostly intransitive and used for numbers and quality: sales declined. It does not take an object in this sense.",
+          "example": "Query performance has declined since the last release."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "degrade performance",
+          "meaningVi": "làm giảm hiệu năng",
+          "example": "Running the backup during working hours can degrade performance for everyone.",
+          "exampleVi": "Chạy backup trong giờ làm việc có thể làm giảm hiệu năng của mọi người.",
+          "highlights": [
+            "degrade performance"
+          ]
+        },
+        {
+          "phrase": "degrade under load",
+          "meaningVi": "suy giảm khi tải cao",
+          "example": "The service degrades under load because the connection pool is too small.",
+          "exampleVi": "Dịch vụ suy giảm khi tải cao vì connection pool quá nhỏ.",
+          "highlights": [
+            "degrades under load"
+          ]
+        },
+        {
+          "phrase": "degrade gradually",
+          "meaningVi": "suy giảm dần dần",
+          "example": "The model quality degrades gradually as the data changes.",
+          "exampleVi": "Chất lượng mô hình suy giảm dần khi dữ liệu thay đổi.",
+          "highlights": [
+            "degrades gradually"
+          ]
+        },
+        {
+          "phrase": "degraded service",
+          "meaningVi": "dịch vụ bị suy giảm",
+          "example": "The status page showed degraded service in the Singapore region.",
+          "exampleVi": "Trang trạng thái cho thấy dịch vụ bị suy giảm ở vùng Singapore.",
+          "highlights": [
+            "degraded service"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel",
+          "en": "Search is degraded, not down: results work, but they take about eight seconds, so please keep the status page updated.",
+          "vi": "Tìm kiếm đang bị suy giảm chứ không sập: kết quả vẫn có nhưng mất khoảng tám giây, nên hãy cập nhật status page.",
+          "highlights": [
+            "degraded"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Load-test review",
+          "en": "The API starts to degrade at around two thousand requests per second, long before the CPU is full.",
+          "vi": "API bắt đầu suy giảm ở khoảng hai nghìn request mỗi giây, lâu trước khi CPU đầy.",
+          "highlights": [
+            "degrade"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design discussion",
+          "en": "If the recommendation service is slow, the home page should degrade by hiding that block instead of failing completely.",
+          "vi": "Nếu dịch vụ gợi ý chậm, trang chủ nên suy giảm bằng cách ẩn khối đó thay vì lỗi hoàn toàn.",
+          "highlights": [
+            "degrade"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a piece of technology you use",
+          "en": "My old phone's battery has degraded so much that it now dies after a couple of hours.",
+          "vi": "Pin của chiếc điện thoại cũ của tôi đã chai đến mức giờ chỉ dùng được vài tiếng.",
+          "highlights": [
+            "degraded"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – pollution",
+          "en": "Plastic waste can degrade very slowly in the ocean, so its effects on marine life last for decades.",
+          "vi": "Rác thải nhựa có thể phân huỷ rất chậm trong đại dương, nên tác động lên sinh vật biển kéo dài hàng thập kỷ.",
+          "highlights": [
+            "degrade"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "improve",
+          "meaningVi": "cải thiện",
+          "note": "The normal opposite: to become or make better."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "degrades",
+          "pastSimple": "degraded",
+          "pastParticiple": "degraded",
+          "presentParticiple": "degrading",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Ngoại động từ: degrade + person/group. Thường dùng dạng tính từ degrading (a degrading job, degrading treatment). Trang trọng, mang sắc thái mạnh."
+      },
+      "meaningVi": "Hạ thấp phẩm giá, làm nhục: đối xử với ai đó thiếu tôn trọng khiến họ mất lòng tự trọng.",
+      "definitionEn": "To treat someone in a way that makes them lose their dignity or other people's respect.",
+      "senseNoteVi": "Nghĩa chung, nặng và trang trọng; thường xuất hiện trong tin tức, luật và thảo luận xã hội (degrading treatment). Khi nói đùa hoặc nhẹ, người bản xứ hay dùng demean hoặc humiliate. Cẩn thận: dùng với đồng nghiệp là rất nặng.",
+      "synonyms": [
+        {
+          "word": "humiliate",
+          "meaningVi": "làm bẽ mặt",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on making someone feel ashamed, often in public. Degrade is more about lowering dignity in general.",
+          "example": "He humiliated the intern in front of the whole team."
+        },
+        {
+          "word": "demean",
+          "meaningVi": "hạ thấp",
+          "partOfSpeech": "VERB",
+          "note": "Very close in meaning. Demean is a little more common in everyday speech.",
+          "example": "Jokes that demean women have no place in our team."
+        },
+        {
+          "word": "debase",
+          "meaningVi": "làm mất giá trị",
+          "partOfSpeech": "VERB",
+          "note": "Formal and literary; it can also apply to value, such as debasing a currency.",
+          "example": "The advertisement debases ordinary working people."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "degrading treatment",
+          "meaningVi": "sự đối xử hạ nhục",
+          "example": "The report described degrading treatment of workers at the factory.",
+          "exampleVi": "Báo cáo mô tả sự đối xử hạ nhục công nhân ở nhà máy.",
+          "highlights": [
+            "degrading treatment"
+          ]
+        },
+        {
+          "phrase": "feel degraded",
+          "meaningVi": "cảm thấy bị hạ thấp",
+          "example": "Nobody should feel degraded because of their accent or background.",
+          "exampleVi": "Không ai nên cảm thấy bị hạ thấp vì giọng nói hay xuất thân của mình.",
+          "highlights": [
+            "feel degraded"
+          ]
+        },
+        {
+          "phrase": "degrade someone",
+          "meaningVi": "hạ nhục ai đó",
+          "example": "The show was criticised for trying to degrade its guests for entertainment.",
+          "exampleVi": "Chương trình bị chỉ trích vì cố hạ nhục khách mời để giải trí.",
+          "highlights": [
+            "degrade its guests"
+          ]
+        },
+        {
+          "phrase": "a degrading job",
+          "meaningVi": "một công việc hạ thấp phẩm giá",
+          "example": "He refused to do what he saw as a degrading job.",
+          "exampleVi": "Anh ấy từ chối làm công việc mà anh coi là hạ thấp phẩm giá.",
+          "highlights": [
+            "a degrading job"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "HR code of conduct",
+          "en": "Our code of conduct states that any behaviour that degrades colleagues, even as a joke, will be taken seriously.",
+          "vi": "Quy tắc ứng xử của chúng tôi nêu rõ mọi hành vi hạ nhục đồng nghiệp, kể cả đùa, đều bị xử lý nghiêm.",
+          "highlights": [
+            "degrades"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review culture",
+          "en": "Comments like \"only a junior would write this\" degrade people and make them afraid to ask questions.",
+          "vi": "Những bình luận kiểu \"chỉ người mới mới viết thế này\" hạ thấp con người và khiến họ sợ đặt câu hỏi.",
+          "highlights": [
+            "degrade"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Talking about a film",
+          "en": "I stopped watching the programme because I found it degrading to the contestants.",
+          "vi": "Tôi ngừng xem chương trình đó vì thấy nó hạ nhục các thí sinh.",
+          "highlights": [
+            "degrading"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "honour",
+          "meaningVi": "tôn vinh",
+          "note": "To treat someone with respect and dignity."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "degrade",
+      "partOfSpeech": "VERB",
+      "meaningVi": "suy giảm; hạ nhục"
+    },
+    {
+      "word": "degradation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự suy giảm, sự hạ nhục"
+    },
+    {
+      "word": "degraded",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị suy giảm"
+    },
+    {
+      "word": "degrading",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "hạ nhục"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "degrade + performance/quality",
+      "example": "Bad queries degrade performance.",
+      "exampleVi": "Các truy vấn xấu làm giảm hiệu năng."
+    },
+    {
+      "pattern": "degrade + under + load",
+      "example": "The API degrades under heavy load.",
+      "exampleVi": "API suy giảm khi tải nặng."
+    },
+    {
+      "pattern": "be degraded to + state",
+      "example": "Service was degraded to read-only mode.",
+      "exampleVi": "Dịch vụ bị hạ xuống chế độ chỉ đọc."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The server was degraded down for two hours.",
+      "correct": "The server was down for two hours. / The service was degraded for two hours.",
+      "explanationVi": "Degraded nghĩa là vẫn chạy nhưng kém, không phải \"sập\". Phân biệt với down."
+    },
+    {
+      "incorrect": "Latency degradation the service.",
+      "correct": "Latency degrades the service.",
+      "explanationVi": "Degrade là động từ; degradation là danh từ. Đừng dùng danh từ như động từ."
+    },
+    {
+      "incorrect": "It is a degrading performance.",
+      "correct": "It is degraded performance.",
+      "explanationVi": "Degrading nghĩa là hạ nhục; cho hiệu năng dùng degraded."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "fail",
+      "explanationVi": "Fail nghĩa là ngừng hoạt động hoặc không thực hiện được. Degrade nghĩa là chất lượng giảm nhưng vẫn hoạt động một phần.",
+      "example": "The search feature degraded at noon and failed completely at one o'clock."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Nghĩa kỹ thuật (hiệu năng giảm) dùng rộng rãi trong vận hành hệ thống. Nghĩa \"hạ nhục\" trang trọng và nặng, hay thấy trong tin tức, pháp lý và xã hội.",
+  "ukUsNote": "Same in British and American English; both are /dɪˈɡreɪd/. Do not confuse with the noun \"degree\" (/dɪˈɡriː/).",
+  "mnemonic": "De- (xuống) + grade (bậc) = degrade: tụt xuống một bậc thấp hơn. Máy chạy kém đi hay phẩm giá bị tụt xuống.",
+  "usageNotes": [
+    "Trên status page: \"degraded performance\" nhẹ hơn \"outage\".",
+    "Thiết kế tốt cho phép dịch vụ degrade gracefully (xem graceful degradation).",
+    "Khi nói về người, cân nhắc dùng demean hoặc humiliate nếu muốn nhẹ hơn."
+  ],
+  "relatedWords": [
+    "degradation",
+    "graceful degradation",
+    "deteriorate",
+    "outage",
+    "latency"
+  ],
+  "tags": [
+    "reliability",
+    "incident",
+    "performance"
+  ]
+}

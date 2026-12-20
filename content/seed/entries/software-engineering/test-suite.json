@@ -1,0 +1,240 @@
+{
+  "headword": "test suite",
+  "lemma": "test suite",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Testing",
+  "subtopic": "Groups of automated tests",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈtest ˌswiːt/",
+    "us": "/ˈtest ˌswiːt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "of"
+        ],
+        "notesVi": "Danh từ đếm được: a test suite, test suites. Phát âm suite giống sweet /swiːt/ (không phải suit). Giới từ for: the test suite for the API. Động từ thường đi kèm: run, add to, speed up, break the test suite."
+      },
+      "meaningVi": "Bộ test: tập hợp các bài test tự động được chạy cùng nhau để kiểm tra chương trình hoạt động đúng.",
+      "definitionEn": "A collection of automated tests that are run together to check that a program works correctly.",
+      "senseNoteVi": "Test suite thường chạy trong CI trên mỗi commit. Chất lượng một test suite nằm ở độ nhanh, độ ổn định và mức bao phủ. Khi nói a test là một bài; test case là một kịch bản; test suite là cả nhóm. Từ suite phát âm /swiːt/.",
+      "synonyms": [
+        {
+          "word": "suite of tests",
+          "meaningVi": "bộ các bài test",
+          "partOfSpeech": "NOUN",
+          "note": "Exactly the same meaning with a more descriptive structure; also common in documentation.",
+          "example": "The library ships with a suite of tests that covers all public functions."
+        },
+        {
+          "word": "regression suite",
+          "meaningVi": "bộ test hồi quy",
+          "partOfSpeech": "NOUN",
+          "note": "A narrower kind of test suite: the tests that check old features still work after a change.",
+          "example": "The regression suite runs overnight on the main branch."
+        },
+        {
+          "word": "tests",
+          "meaningVi": "các bài test",
+          "partOfSpeech": "NOUN",
+          "note": "Informal and the shortest; people say \"run the tests\" when everybody knows which suite they mean.",
+          "example": "Run the tests before you push."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "run the test suite",
+          "meaningVi": "chạy bộ test",
+          "example": "Run the test suite locally before you open a pull request.",
+          "exampleVi": "Hãy chạy bộ test trên máy trước khi mở pull request.",
+          "highlights": [
+            "Run the test suite"
+          ]
+        },
+        {
+          "phrase": "the test suite passes",
+          "meaningVi": "bộ test đã qua",
+          "example": "We only merge when the test suite passes.",
+          "exampleVi": "Chúng tôi chỉ merge khi bộ test đã qua.",
+          "highlights": [
+            "test suite passes"
+          ]
+        },
+        {
+          "phrase": "a comprehensive test suite",
+          "meaningVi": "bộ test toàn diện",
+          "example": "A comprehensive test suite gives us confidence to refactor.",
+          "exampleVi": "Một bộ test toàn diện cho chúng tôi sự tự tin để refactor.",
+          "highlights": [
+            "comprehensive test suite"
+          ]
+        },
+        {
+          "phrase": "a slow test suite",
+          "meaningVi": "bộ test chạy chậm",
+          "example": "A slow test suite makes developers skip testing.",
+          "exampleVi": "Bộ test chạy chậm khiến lập trình viên bỏ qua việc test.",
+          "highlights": [
+            "slow test suite"
+          ]
+        },
+        {
+          "phrase": "add a test to the suite",
+          "meaningVi": "thêm một test vào bộ test",
+          "example": "Add a test to the suite that reproduces the crash first.",
+          "exampleVi": "Hãy thêm vào bộ test một bài tái hiện sự cố trước tiên.",
+          "highlights": [
+            "add a test to the suite"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint retrospective",
+          "en": "The full test suite takes forty minutes, so developers stop running it locally and bugs reach the pull request.",
+          "vi": "Bộ test đầy đủ mất bốn mươi phút nên lập trình viên không chạy trên máy nữa và lỗi lọt đến pull request.",
+          "highlights": [
+            "test suite"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request",
+          "en": "Please run the whole test suite before requesting a review; two tests in the billing module broke.",
+          "vi": "Vui lòng chạy toàn bộ bộ test trước khi xin review; hai test trong module billing đã hỏng.",
+          "highlights": [
+            "test suite"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "My team keeps a big test suite, so I sleep well after changing code: if I break something, the tests shout immediately.",
+          "vi": "Đội tôi có một bộ test lớn nên tôi ngủ ngon sau khi sửa code: nếu tôi làm hỏng gì đó, các test báo ngay lập tức.",
+          "highlights": [
+            "test suite"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – assessment",
+          "en": "Just as developers rely on a comprehensive test suite to catch faults early, schools should use frequent small assessments to identify learning problems before final exams.",
+          "vi": "Cũng như lập trình viên dựa vào một bộ test toàn diện để bắt lỗi sớm, trường học nên dùng các bài đánh giá nhỏ thường xuyên để phát hiện vấn đề học tập trước kỳ thi cuối.",
+          "highlights": [
+            "test suite"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Car repair",
+          "en": "The mechanic ran a full diagnostic test suite on my motorbike and found the fault in ten minutes.",
+          "vi": "Thợ máy chạy một bộ kiểm tra chẩn đoán đầy đủ trên xe máy của tôi và tìm ra lỗi trong mười phút.",
+          "highlights": [
+            "test suite"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "test suite",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bộ test"
+    },
+    {
+      "word": "test case",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "ca kiểm thử"
+    },
+    {
+      "word": "test runner",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "công cụ chạy test"
+    },
+    {
+      "word": "suite",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bộ, tập hợp"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the test suite + for + project",
+      "example": "The test suite for the API runs in two minutes.",
+      "exampleVi": "Bộ test cho API chạy trong hai phút."
+    },
+    {
+      "pattern": "add + test + to the test suite",
+      "example": "Add a regression test to the test suite.",
+      "exampleVi": "Thêm một test hồi quy vào bộ test."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have a big test suit.",
+      "correct": "We have a big test suite.",
+      "explanationVi": "Suite (bộ) phát âm /swiːt/ khác suit (com-lê)."
+    },
+    {
+      "incorrect": "The test suite failed because one test suite case failed.",
+      "correct": "The test suite failed because one test case failed.",
+      "explanationVi": "Test case là một ca; test suite là cả nhóm."
+    },
+    {
+      "incorrect": "A test suite is one single test.",
+      "correct": "A test suite is a group of tests.",
+      "explanationVi": "Suite là một tập nhiều test."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "test case",
+      "explanationVi": "Test case là một kịch bản kiểm thử riêng lẻ. Test suite là một nhóm test case.",
+      "example": "One failing test case makes the whole test suite red."
+    },
+    {
+      "word": "test plan",
+      "explanationVi": "Test plan là tài liệu mô tả phạm vi và cách kiểm thử, không phải mã test chạy được.",
+      "example": "The test plan lists risks; the test suite is the code that checks them."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Very common in code reviews, CI discussions and documentation; understood by every developer.",
+  "ukUsNote": "Same in British and American English. Suite is pronounced /swiːt/, like sweet.",
+  "mnemonic": "Suite (/swiːt/) = bộ, như \"phòng suite\" gồm nhiều phòng nhỏ. Test suite là bộ gồm nhiều bài test nhỏ.",
+  "usageNotes": [
+    "Nói \"The test suite is green/red\" để báo trạng thái CI.",
+    "Một test suite tốt phải nhanh, ổn định (ít flaky) và bao phủ các đường dẫn quan trọng.",
+    "Với lỗi mới, hãy thêm một test tái hiện lỗi vào test suite trước khi sửa."
+  ],
+  "relatedWords": [
+    "test case",
+    "test coverage",
+    "flaky",
+    "regression",
+    "integration test",
+    "CI pipeline"
+  ],
+  "tags": [
+    "testing",
+    "ci",
+    "quality"
+  ]
+}

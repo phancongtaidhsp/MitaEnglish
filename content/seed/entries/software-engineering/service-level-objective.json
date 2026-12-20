@@ -1,0 +1,231 @@
+{
+  "headword": "service level objective",
+  "lemma": "service level objective",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "Reliability targets for a service",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌsɜː.vɪs ˈlev.əl əbˈdʒek.tɪv/",
+    "us": "/ˌsɝː.vɪs ˈlev.əl əbˈdʒek.tɪv/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "service level objectives",
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "on"
+        ],
+        "notesVi": "Danh từ đếm được: a service level objective, service level objectives. Viết tắt SLO (đọc từng chữ cái S-L-O, số nhiều SLOs). Đi với giới từ for: an SLO for the API. Đây là mục tiêu nội bộ, khác SLA (hợp đồng)."
+      },
+      "meaningVi": "Mục tiêu mức độ dịch vụ (service level objective, SLO): chỉ tiêu đo được mà nhóm đặt cho độ tin cậy của một dịch vụ, ví dụ 99,9% request thành công trong 30 ngày.",
+      "definitionEn": "A target that a team sets for how well a service should work, using a measurable number such as success rate or response time over a period.",
+      "senseNoteVi": "SLO dựa trên SLI (service level indicator: số đo thực tế, ví dụ tỷ lệ request thành công). Nếu SLO là 99,9% thì error budget là 0,1% còn lại: lượng lỗi được phép. Khi hết error budget, nhóm thường dừng ra tính năng mới để sửa độ tin cậy. SLA là cam kết có thể kèm phạt với khách hàng.",
+      "synonyms": [
+        {
+          "word": "SLO",
+          "meaningVi": "viết tắt SLO",
+          "partOfSpeech": "NOUN",
+          "note": "The normal short form, used in nearly every conversation and document.",
+          "example": "What is the SLO for login latency?"
+        },
+        {
+          "word": "reliability target",
+          "meaningVi": "mục tiêu độ tin cậy",
+          "partOfSpeech": "NOUN",
+          "note": "A plain-English phrase. It is less exact because it does not say that the target is measured over time.",
+          "example": "Our reliability target for the API is 99.9 percent."
+        },
+        {
+          "word": "performance goal",
+          "meaningVi": "mục tiêu hiệu năng",
+          "partOfSpeech": "NOUN",
+          "note": "Broader and informal: it can be about speed, cost or anything else, and it does not need a time window.",
+          "example": "The performance goal is to keep page loads under two seconds."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "meet the service level objective",
+          "meaningVi": "đạt mục tiêu mức độ dịch vụ",
+          "example": "We met our service level objective every month this quarter.",
+          "exampleVi": "Chúng tôi đạt mục tiêu mức độ dịch vụ mỗi tháng trong quý này.",
+          "highlights": [
+            "met our service level objective"
+          ]
+        },
+        {
+          "phrase": "miss an SLO",
+          "meaningVi": "không đạt SLO",
+          "example": "If we miss an SLO twice in a row, we pause new releases for that service.",
+          "exampleVi": "Nếu chúng tôi không đạt SLO hai lần liên tiếp, chúng tôi tạm dừng các bản phát hành mới cho dịch vụ đó.",
+          "highlights": [
+            "miss an SLO"
+          ]
+        },
+        {
+          "phrase": "define an SLO",
+          "meaningVi": "xác định SLO",
+          "example": "Product and engineering sat together to define an SLO for checkout.",
+          "exampleVi": "Nhóm sản phẩm và kỹ thuật ngồi cùng nhau để xác định SLO cho thanh toán.",
+          "highlights": [
+            "define an SLO"
+          ]
+        },
+        {
+          "phrase": "an SLO of 99.9%",
+          "meaningVi": "SLO là 99,9%",
+          "example": "We chose an SLO of 99.9 percent because 99.99 would cost too much.",
+          "exampleVi": "Chúng tôi chọn SLO 99,9 phần trăm vì 99,99 sẽ quá tốn kém.",
+          "highlights": [
+            "an SLO of 99.9 percent"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Reliability planning",
+          "en": "Before we add alerts, let's agree on a service level objective for the search API, so we know what counts as bad.",
+          "vi": "Trước khi thêm cảnh báo, hãy thống nhất một service level objective cho API tìm kiếm, để biết thế nào là tệ.",
+          "highlights": [
+            "service level objective"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "We have burned most of the error budget this month, so the SLO says we should focus on stability instead of features.",
+          "vi": "Chúng ta đã dùng gần hết error budget tháng này, nên theo SLO chúng ta nên tập trung vào ổn định thay vì tính năng.",
+          "highlights": [
+            "SLO"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer call",
+          "en": "Our internal SLO is stricter than the SLA we promised you, so we should notice problems long before you do.",
+          "vi": "SLO nội bộ của chúng tôi chặt hơn SLA đã cam kết với bạn, nên chúng tôi phải nhận ra vấn đề từ rất lâu trước bạn.",
+          "highlights": [
+            "SLO"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Customer service",
+          "en": "Companies should set clear service targets, like a service level objective, so customers know how fast they can expect help.",
+          "vi": "Các công ty nên đặt mục tiêu dịch vụ rõ ràng, như một service level objective, để khách hàng biết họ có thể mong được hỗ trợ nhanh đến đâu.",
+          "highlights": [
+            "service level objective"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business – measuring quality",
+          "en": "A measurable service level objective, such as a maximum response time, allows organisations to judge quality objectively rather than rely on opinion.",
+          "vi": "Một service level objective đo được, chẳng hạn thời gian phản hồi tối đa, cho phép tổ chức đánh giá chất lượng một cách khách quan thay vì dựa vào ý kiến.",
+          "highlights": [
+            "service level objective"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "service level objective",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mục tiêu mức độ dịch vụ"
+    },
+    {
+      "word": "SLO",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "viết tắt của service level objective"
+    },
+    {
+      "word": "SLI",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "service level indicator, chỉ số đo"
+    },
+    {
+      "word": "SLA",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "service level agreement, thỏa thuận mức dịch vụ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "an SLO for + service",
+      "example": "We defined an SLO for the checkout API.",
+      "exampleVi": "Chúng tôi xác định một SLO cho API thanh toán."
+    },
+    {
+      "pattern": "meet/miss + SLO",
+      "example": "We met the SLO this month.",
+      "exampleVi": "Tháng này chúng tôi đạt SLO."
+    },
+    {
+      "pattern": "SLO of + number",
+      "example": "An SLO of 99.9 percent allows about 43 minutes of failure a month.",
+      "exampleVi": "SLO 99,9% cho phép khoảng 43 phút lỗi mỗi tháng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have a service level objectives.",
+      "correct": "We have a service level objective. / We have service level objectives.",
+      "explanationVi": "Số ít đi với a, số nhiều thêm s ở objective."
+    },
+    {
+      "incorrect": "SLO is the contract with customers.",
+      "correct": "An SLA is the contract with customers; an SLO is an internal target.",
+      "explanationVi": "SLA là cam kết (có thể phạt), SLO là mục tiêu nội bộ."
+    },
+    {
+      "incorrect": "We always need 100% SLO.",
+      "correct": "A 100 percent SLO is unrealistic.",
+      "explanationVi": "100% gần như không đạt được và rất tốn kém; SLO thường dưới 100%."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "SLA",
+      "explanationVi": "SLA (service level agreement) là hợp đồng với khách hàng, thường kèm bồi thường nếu vi phạm. SLO là mục tiêu nội bộ, thường chặt hơn SLA, để nhóm có thời gian xử lý trước khi vi phạm hợp đồng.",
+      "example": "Our SLA promises 99.5 percent, but our SLO is 99.9 percent."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ chuyên môn của SRE và vận hành, dùng trong tài liệu, họp thiết kế và phỏng vấn. Trong nói chuyện nhanh, gần như luôn dùng SLO.",
+  "ukUsNote": "Same in British and American English. Say the letters S-L-O; the plural SLOs is also spoken letter by letter.",
+  "mnemonic": "Service level (mức dịch vụ) + objective (mục tiêu): mục tiêu chất lượng của dịch vụ. SLO là \"điểm chuẩn nội bộ\"; vượt qua thì yên tâm.",
+  "usageNotes": [
+    "Cặp từ hay đi cùng: SLI (đo), SLO (mục tiêu), SLA (cam kết).",
+    "Câu hay dùng: \"Are we within our error budget?\"",
+    "Đặt SLO dựa trên điều người dùng quan tâm, không phải mọi chỉ số kỹ thuật."
+  ],
+  "relatedWords": [
+    "SLI",
+    "SLA",
+    "error budget",
+    "availability",
+    "reliability"
+  ],
+  "tags": [
+    "sre",
+    "reliability",
+    "metrics"
+  ]
+}

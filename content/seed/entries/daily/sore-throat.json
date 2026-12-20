@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "priority": 4,
+  "headword": "sore throat",
+  "type": "COLLOCATION",
+  "cefr": "B1",
+  "topic": "Health",
+  "subtopic": "Symptoms",
+  "pronunciation": {
+    "uk": "/ˌsɔː ˈθrəʊt/",
+    "us": "/ˌsɔːr ˈθroʊt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "sore throats",
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Thường nói \"have a sore throat\" hoặc \"get a sore throat\". Không nói \"pain throat\". \"Sore\" mô tả cảm giác rát, ê; \"painful\" trang trọng hơn."
+      },
+      "meaningVi": "Đau họng, rát họng.",
+      "definitionEn": "A feeling of pain or rawness in the back of your mouth that makes swallowing uncomfortable.",
+      "senseNoteVi": "Triệu chứng rất phổ biến của cảm lạnh, cúm, nói quá nhiều hoặc không khí khô. Dùng để nói lý do nghỉ làm hoặc xin thuốc ở hiệu thuốc.",
+      "synonyms": [
+        {
+          "word": "throat pain",
+          "meaningVi": "cơn đau họng",
+          "partOfSpeech": "NOUN",
+          "note": "More clinical and less common in speech; it sounds like a description from a medical form.",
+          "example": "The patient reported throat pain and a mild cough."
+        },
+        {
+          "word": "scratchy throat",
+          "meaningVi": "họng ngứa, rát nhẹ",
+          "partOfSpeech": "NOUN",
+          "note": "Describes a mild, irritated feeling, often the first sign of a cold; weaker than a sore throat.",
+          "example": "I woke up with a scratchy throat but felt fine otherwise."
+        },
+        {
+          "word": "tonsillitis",
+          "meaningVi": "viêm amidan",
+          "partOfSpeech": "NOUN",
+          "note": "A specific illness (swollen tonsils) that causes a very painful throat; not a general synonym.",
+          "example": "He missed a week of school because of tonsillitis."
+        },
+        {
+          "word": "pharyngitis",
+          "meaningVi": "viêm họng",
+          "partOfSpeech": "NOUN",
+          "note": "Medical term for inflammation of the throat; used by doctors, not in everyday talk.",
+          "example": "The doctor said it was pharyngitis and prescribed rest."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "have a sore throat",
+          "meaningVi": "bị đau họng",
+          "example": "I have a sore throat, so I'm going to drink some warm honey tea.",
+          "exampleVi": "Tôi bị đau họng nên sẽ uống chút trà mật ong ấm.",
+          "highlights": [
+            "have a sore throat"
+          ]
+        },
+        {
+          "phrase": "get a sore throat",
+          "meaningVi": "bị đau họng",
+          "example": "I always get a sore throat after a night of karaoke.",
+          "exampleVi": "Tôi luôn bị đau họng sau một đêm hát karaoke.",
+          "highlights": [
+            "get a sore throat"
+          ]
+        },
+        {
+          "phrase": "a sore throat and a cough",
+          "meaningVi": "đau họng và ho",
+          "example": "He came to work with a sore throat and a cough.",
+          "exampleVi": "Anh ấy đến làm với tình trạng đau họng và ho.",
+          "highlights": [
+            "a sore throat and a cough"
+          ]
+        },
+        {
+          "phrase": "soothe a sore throat",
+          "meaningVi": "làm dịu cơn đau họng",
+          "example": "Warm water with salt can help soothe a sore throat.",
+          "exampleVi": "Nước muối ấm có thể giúp làm dịu cơn đau họng.",
+          "highlights": [
+            "soothe a sore throat"
+          ]
+        },
+        {
+          "phrase": "a sore throat lozenge",
+          "meaningVi": "viên ngậm trị đau họng",
+          "example": "I bought a box of sore throat lozenges at the pharmacy.",
+          "exampleVi": "Tôi mua một hộp viên ngậm trị đau họng ở hiệu thuốc.",
+          "highlights": [
+            "sore throat lozenges"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Before a presentation",
+          "en": "I have a sore throat today, so I might ask Linh to present the first half of the demo.",
+          "vi": "Hôm nay tôi bị đau họng nên có thể nhờ Linh trình bày nửa đầu của buổi demo.",
+          "highlights": [
+            "sore throat"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Messaging the team",
+          "en": "Can we keep the call short? I've got a sore throat from talking all day yesterday.",
+          "vi": "Chúng ta họp ngắn thôi được không? Tôi bị đau họng vì hôm qua nói cả ngày.",
+          "highlights": [
+            "sore throat"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Asking for sick leave",
+          "en": "I woke up with a sore throat and a headache, so I'd like to take the day off.",
+          "vi": "Sáng nay tôi thức dậy với tình trạng đau họng và nhức đầu nên tôi muốn xin nghỉ một ngày.",
+          "highlights": [
+            "sore throat"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Health",
+          "en": "Whenever the weather changes suddenly, I get a sore throat first, then a cold a few days later.",
+          "vi": "Mỗi khi thời tiết đổi đột ngột, tôi bị đau họng trước, vài ngày sau thì cảm.",
+          "highlights": [
+            "sore throat"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Air quality and health",
+          "en": "Long-term exposure to air pollution can cause a persistent cough and a sore throat among city residents.",
+          "vi": "Tiếp xúc lâu dài với ô nhiễm không khí có thể gây ho kéo dài và đau họng ở người dân thành phố.",
+          "highlights": [
+            "sore throat"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At the pharmacy",
+          "en": "Do you have anything for a sore throat? It hurts every time I swallow.",
+          "vi": "Bên chị có thuốc gì cho đau họng không? Em nuốt là đau.",
+          "highlights": [
+            "sore throat"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "sore",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đau, ê"
+    },
+    {
+      "word": "throat",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cổ họng"
+    },
+    {
+      "word": "soreness",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự đau nhức"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "have/get + a sore throat",
+      "example": "She has a sore throat and can't speak much.",
+      "exampleVi": "Cô ấy bị đau họng và không nói nhiều được."
+    },
+    {
+      "pattern": "my throat + is + sore",
+      "example": "My throat is sore from shouting at the match.",
+      "exampleVi": "Họng tôi đau vì hò hét ở trận đấu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I have a pain throat.",
+      "correct": "I have a sore throat.",
+      "explanationVi": "Dùng \"sore\" (tính từ) trước \"throat\", không dùng \"pain\" như tính từ."
+    },
+    {
+      "incorrect": "I have sore throat.",
+      "correct": "I have a sore throat.",
+      "explanationVi": "Cụm này là danh từ đếm được, cần mạo từ \"a\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "a hoarse voice",
+      "explanationVi": "\"Sore throat\" là đau họng; \"hoarse\" mô tả giọng khàn. Bạn có thể bị cả hai cùng lúc nhưng chúng là hai triệu chứng khác nhau.",
+      "example": "I shouted so much that I now have a hoarse voice and a sore throat."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Everyday and neutral; suitable in conversation, messages to colleagues and at the doctor's.",
+  "ukUsNote": "Same in both varieties. The US pronounces \"sore\" with an /r/.",
+  "mnemonic": "\"Sore\" nghe giống \"sờ\" — chạm vào là đau, nên nhớ \"sore\" = đau, ê.",
+  "usageNotes": [
+    "Dạng \"sore + bộ phận cơ thể\" còn gặp trong sore eyes, sore muscles, sore back.",
+    "Bác sĩ có thể hỏi \"Is it painful to swallow?\" để biết mức độ."
+  ],
+  "relatedWords": [
+    "cough",
+    "lozenge",
+    "tonsils",
+    "swallow",
+    "hoarse"
+  ],
+  "tags": [
+    "health",
+    "symptom"
+  ],
+  "lemma": "sore throat"
+}

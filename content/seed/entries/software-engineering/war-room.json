@@ -1,0 +1,245 @@
+{
+  "headword": "war room",
+  "lemma": "war room",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "subtopic": "Coordinating a major incident",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈwɔː ruːm/",
+    "us": "/ˈwɔːr ruːm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "in",
+          "for"
+        ],
+        "notesVi": "Danh từ ghép đếm được: a war room, two war rooms. Dùng giới từ in: in the war room; for + sự kiện: a war room for the launch. Có thể là phòng thật hoặc kênh/cuộc gọi ảo (a virtual war room, a war-room call). Cũng dùng như tính từ ghép: a war-room meeting."
+      },
+      "meaningVi": "Phòng điều phối khẩn (war room): nơi hoặc kênh tập trung đúng những người cần thiết để cùng xử lý một sự cố hay một đợt phát hành quan trọng trong thời gian ngắn.",
+      "definitionEn": "A room, or an online channel or call, where the people needed to solve an urgent problem work together until it is resolved.",
+      "senseNoteVi": "Trong công nghệ, war room được mở khi có sự cố nghiêm trọng (outage, rò rỉ dữ liệu) hoặc sự kiện lớn như ra mắt sản phẩm, đợt di chuyển hệ thống. Thường có incident commander, người ghi chép và các kỹ sư liên quan; người ngoài nhận cập nhật qua một kênh riêng. Với nhóm ở nhiều múi giờ thường là virtual war room (cuộc gọi hoặc kênh Slack). Từ này nghe hơi kịch tính, nên chỉ dùng cho tình huống thật sự khẩn.",
+      "synonyms": [
+        {
+          "word": "command centre",
+          "meaningVi": "trung tâm chỉ huy",
+          "partOfSpeech": "NOUN",
+          "note": "More general and permanent, such as a monitoring centre. A war room is temporary and set up for one event.",
+          "example": "The ops team watched the dashboards from the command centre."
+        },
+        {
+          "word": "incident room",
+          "meaningVi": "phòng xử lý sự cố",
+          "partOfSpeech": "NOUN",
+          "note": "Plainer wording for an IT incident. It is neutral and does not sound dramatic.",
+          "example": "Join the incident room and wait for the incident commander."
+        },
+        {
+          "word": "crisis centre",
+          "meaningVi": "trung tâm xử lý khủng hoảng",
+          "partOfSpeech": "NOUN",
+          "note": "Used for large emergencies in business or government, rarely for a normal software bug.",
+          "example": "The company opened a crisis centre after the data leak."
+        },
+        {
+          "word": "situation room",
+          "meaningVi": "phòng tình huống",
+          "partOfSpeech": "NOUN",
+          "note": "Associated with government and politics. In tech it is understood, but less common than war room.",
+          "example": "Executives gathered in the situation room."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "set up a war room",
+          "meaningVi": "lập một war room",
+          "example": "We set up a war room in Slack as soon as checkout started failing.",
+          "exampleVi": "Chúng tôi lập một war room trên Slack ngay khi chức năng thanh toán bắt đầu lỗi.",
+          "highlights": [
+            "set up a war room"
+          ]
+        },
+        {
+          "phrase": "join the war room",
+          "meaningVi": "tham gia war room",
+          "example": "Please join the war room if you own the payment or notification service.",
+          "exampleVi": "Hãy tham gia war room nếu bạn phụ trách dịch vụ thanh toán hoặc thông báo.",
+          "highlights": [
+            "join the war room"
+          ]
+        },
+        {
+          "phrase": "a virtual war room",
+          "meaningVi": "war room trực tuyến",
+          "example": "With engineers in Da Nang and Berlin, a virtual war room was our only option.",
+          "exampleVi": "Với kỹ sư ở Đà Nẵng và Berlin, một war room trực tuyến là lựa chọn duy nhất của chúng tôi.",
+          "highlights": [
+            "virtual war room"
+          ]
+        },
+        {
+          "phrase": "run a war room",
+          "meaningVi": "điều hành một war room",
+          "example": "Mai ran the war room during the Black Friday sale and kept everyone calm.",
+          "exampleVi": "Mai điều hành war room trong đợt sale Black Friday và giữ cho mọi người bình tĩnh.",
+          "highlights": [
+            "ran the war room"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Major incident",
+          "en": "I've opened a war room on Zoom for the database failover; please bring only the people who can help fix it.",
+          "vi": "Tôi đã mở một war room trên Zoom cho sự cố failover cơ sở dữ liệu; vui lòng chỉ đưa người có thể giúp sửa vào.",
+          "highlights": [
+            "war room"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Launch preparation",
+          "en": "For the migration weekend we'll keep a war room open from Friday night until the traffic is stable.",
+          "vi": "Trong cuối tuần di chuyển, chúng ta sẽ giữ một war room mở từ tối thứ Sáu cho đến khi lưu lượng ổn định.",
+          "highlights": [
+            "war room"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Status update to stakeholders",
+          "en": "Product managers, please don't ask for updates in the war room; Linh will post summaries every thirty minutes.",
+          "vi": "Các bạn product manager vui lòng đừng hỏi cập nhật trong war room; Linh sẽ đăng bản tóm tắt mỗi ba mươi phút.",
+          "highlights": [
+            "war room"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a stressful day at work",
+          "en": "On that day we sat in a war room for six hours with our laptops and cold coffee, trying to bring the website back online.",
+          "vi": "Hôm đó chúng tôi ngồi trong một war room sáu tiếng với laptop và cà phê nguội, cố gắng đưa website hoạt động trở lại.",
+          "highlights": [
+            "war room"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Crisis management in business",
+          "en": "When a serious failure occurs, companies that establish a war room with clear roles usually restore services faster than those that rely on scattered messages.",
+          "vi": "Khi xảy ra một thất bại nghiêm trọng, các công ty lập war room với vai trò rõ ràng thường khôi phục dịch vụ nhanh hơn những công ty dựa vào tin nhắn rời rạc.",
+          "highlights": [
+            "war room"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Wedding planning",
+          "en": "The week before my cousin's wedding, our living room turned into a war room, with lists on every wall.",
+          "vi": "Tuần trước đám cưới của em họ tôi, phòng khách nhà tôi biến thành một war room, với danh sách dán khắp tường.",
+          "highlights": [
+            "war room"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "business as usual",
+          "meaningVi": "hoạt động bình thường",
+          "note": "The calm state when no urgent coordination is needed."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "war room",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phòng điều phối khẩn"
+    },
+    {
+      "word": "war-room",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thuộc phòng điều phối khẩn (war-room call)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a war room + for + event",
+      "example": "a war room for the release",
+      "exampleVi": "một war room cho đợt phát hành"
+    },
+    {
+      "pattern": "open/set up/run + a war room",
+      "example": "Open a war room for the outage.",
+      "exampleVi": "Mở một war room cho sự cố."
+    },
+    {
+      "pattern": "in the war room",
+      "example": "Everyone in the war room agreed.",
+      "exampleVi": "Mọi người trong war room đều đồng ý."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We made a war room for discussing the new logo.",
+      "correct": "We held a brainstorming session for the new logo.",
+      "explanationVi": "War room chỉ dùng cho tình huống khẩn cấp; việc bình thường dùng meeting hoặc brainstorm."
+    },
+    {
+      "incorrect": "We are in war.",
+      "correct": "We are in the war room.",
+      "explanationVi": "Không nói in war vì nghĩa khác; war room là một danh từ ghép."
+    },
+    {
+      "incorrect": "We opened a war-room.",
+      "correct": "We opened a war room.",
+      "explanationVi": "Danh từ thường viết hai từ; chỉ dùng dấu gạch nối khi nó đóng vai tính từ: a war-room call."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "incident",
+      "explanationVi": "Incident là bản thân sự cố. War room là nơi hoặc kênh dùng để xử lý nó.",
+      "example": "We opened a war room for the incident."
+    },
+    {
+      "word": "stand-up",
+      "explanationVi": "Stand-up là họp ngắn định kỳ mỗi ngày, còn war room là họp khẩn kéo dài đến khi giải quyết xong.",
+      "example": "We skipped stand-up because everyone was already in the war room."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ quen thuộc ở công ty công nghệ, tài chính, chính trị. Có thể nghe hơi kịch tính; trong văn bản chính thức có thể dùng incident room hoặc incident call.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. UK /ˈwɔː ruːm/, US /ˈwɔːr ruːm/. Người Anh có thể nói thêm crisis room ở bối cảnh chính phủ.",
+  "mnemonic": "War = chiến tranh, room = phòng: phòng họp thời chiến, nơi mọi người dồn sức để thắng một sự cố, như phòng chỉ huy giữa trận.",
+  "usageNotes": [
+    "Dùng khi nhiều đội phải phối hợp: Let's spin up a war room.",
+    "Nên chỉ định incident commander và người ghi chú ngay từ đầu.",
+    "Giữ war room nhỏ gọn; cập nhật cho người ngoài qua một kênh khác."
+  ],
+  "relatedWords": [
+    "incident commander",
+    "postmortem",
+    "outage",
+    "escalate",
+    "on-call"
+  ],
+  "tags": [
+    "incident",
+    "coordination",
+    "teamwork"
+  ]
+}

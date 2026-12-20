@@ -1,0 +1,245 @@
+{
+  "headword": "expose",
+  "lemma": "expose",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Making a service or data reachable",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ɪkˈspəʊz/",
+    "us": "/ɪkˈspoʊz/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "exposes",
+          "pastSimple": "exposed",
+          "pastParticiple": "exposed",
+          "presentParticiple": "exposing",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to"
+        ],
+        "notesVi": "Ngoại động từ: expose + đối tượng (expose a port, expose an API). Hay đi với to + người/mạng ngoài (expose it to the internet). Dạng bị động và tính từ exposed rất phổ biến: an exposed database. Danh từ: exposure."
+      },
+      "meaningVi": "Để lộ ra / mở ra: làm cho một dịch vụ, cổng, dữ liệu hay khóa có thể bị người khác (nhất là người ngoài mạng nội bộ) truy cập được, nhiều khi là ngoài ý muốn.",
+      "definitionEn": "To make something such as a service, a port or a piece of data reachable by other people or systems, often without meaning to.",
+      "senseNoteVi": "Trong kỹ thuật, expose có hai sắc thái. Có chủ ý: expose an API cho client dùng. Ngoài ý muốn (đáng lo): expose a database, expose a secret, nghĩa là ai đó có thể thấy hoặc truy cập thứ lẽ ra phải riêng tư. Nghĩa chung hơn là vạch trần (expose a scandal), nhưng trong bảo mật hãy chú ý nghĩa \"để lộ\".",
+      "synonyms": [
+        {
+          "word": "reveal",
+          "meaningVi": "tiết lộ, để lộ",
+          "partOfSpeech": "VERB",
+          "note": "Chung chung hơn, thường nói về thông tin; reveal không nhất thiết liên quan đến cổng hay dịch vụ bị mở ra mạng.",
+          "example": "The error page revealed the full path of the server's config file."
+        },
+        {
+          "word": "disclose",
+          "meaningVi": "công bố, tiết lộ",
+          "partOfSpeech": "VERB",
+          "note": "Trang trọng, thường là hành động có chủ ý hoặc theo quy định (disclose a vulnerability). Expose thường là vô ý.",
+          "example": "The company must disclose the breach to its customers within 72 hours."
+        },
+        {
+          "word": "make accessible",
+          "meaningVi": "làm cho truy cập được",
+          "partOfSpeech": "PHRASE",
+          "note": "Trung tính hơn expose; không mang sắc thái nguy hiểm.",
+          "example": "We made the metrics accessible to the whole team through a dashboard."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "expose an endpoint",
+          "meaningVi": "mở một endpoint ra ngoài",
+          "example": "The service exposes an endpoint for health checks on port 8080.",
+          "exampleVi": "Dịch vụ mở một endpoint để kiểm tra sức khỏe trên cổng 8080.",
+          "highlights": [
+            "exposes an endpoint"
+          ]
+        },
+        {
+          "phrase": "expose a port",
+          "meaningVi": "mở một cổng ra ngoài",
+          "example": "Never expose a port that serves a database to the internet.",
+          "exampleVi": "Đừng bao giờ mở ra internet một cổng phục vụ database.",
+          "highlights": [
+            "expose a port"
+          ]
+        },
+        {
+          "phrase": "expose sensitive data",
+          "meaningVi": "làm lộ dữ liệu nhạy cảm",
+          "example": "A verbose error message can expose sensitive data to anyone who triggers it.",
+          "exampleVi": "Một thông báo lỗi quá chi tiết có thể làm lộ dữ liệu nhạy cảm cho bất kỳ ai gây ra lỗi đó.",
+          "highlights": [
+            "expose sensitive data"
+          ]
+        },
+        {
+          "phrase": "publicly exposed",
+          "meaningVi": "bị lộ công khai",
+          "example": "A publicly exposed storage bucket was the cause of the incident.",
+          "exampleVi": "Một bucket lưu trữ bị lộ công khai là nguyên nhân của sự cố.",
+          "highlights": [
+            "publicly exposed"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Kubernetes review",
+          "en": "This Service type exposes the admin dashboard to the whole internet, so we should switch it to a cluster-internal address.",
+          "vi": "Loại Service này mở dashboard quản trị ra toàn bộ internet, nên chúng ta cần chuyển sang địa chỉ nội bộ cluster.",
+          "highlights": [
+            "exposes"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident postmortem",
+          "en": "The debug route exposed the API keys of every tenant for about six hours before the alert fired.",
+          "vi": "Route debug đã làm lộ API key của mọi tenant trong khoảng sáu giờ trước khi cảnh báo kích hoạt.",
+          "highlights": [
+            "exposed"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "API design",
+          "en": "We only want to expose the fields that the mobile app needs, not the whole database row.",
+          "vi": "Chúng ta chỉ muốn đưa ra những trường mà ứng dụng di động cần, chứ không phải toàn bộ dòng trong database.",
+          "highlights": [
+            "expose"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Social media and privacy",
+          "en": "I never post my home address, because it would expose my family to people we don't know.",
+          "vi": "Tôi không bao giờ đăng địa chỉ nhà, vì nó sẽ khiến gia đình tôi bị bày ra trước những người mình không quen.",
+          "highlights": [
+            "expose"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – personal data and companies",
+          "en": "Companies that store huge amounts of personal data should be fined heavily when poor security exposes that data to criminals.",
+          "vi": "Các công ty lưu trữ lượng lớn dữ liệu cá nhân nên bị phạt nặng khi an ninh kém làm lộ dữ liệu đó cho tội phạm.",
+          "highlights": [
+            "exposes"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Photography trip",
+          "en": "I was careful not to expose my camera to the sea spray, because salt water would ruin it.",
+          "vi": "Tôi cẩn thận không để máy ảnh tiếp xúc với nước biển bắn lên, vì nước mặn sẽ làm hỏng nó.",
+          "highlights": [
+            "expose"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "protect",
+          "meaningVi": "bảo vệ",
+          "note": "Giữ cho thứ gì đó không bị truy cập hoặc làm hại."
+        },
+        {
+          "word": "conceal",
+          "meaningVi": "che giấu",
+          "note": "Giấu để người khác không thấy; thường nói về thông tin hay vật thể."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "expose",
+      "partOfSpeech": "VERB",
+      "meaningVi": "để lộ, mở ra"
+    },
+    {
+      "word": "exposure",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự phơi bày, mức độ tiếp xúc"
+    },
+    {
+      "word": "exposed",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị lộ, không được che chắn"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "expose + something + to + someone / something",
+      "example": "Don't expose the internal API to the public network.",
+      "exampleVi": "Đừng mở API nội bộ ra mạng công cộng."
+    },
+    {
+      "pattern": "be exposed + to the internet / publicly",
+      "example": "The staging site was accidentally exposed to the internet.",
+      "exampleVi": "Trang staging vô tình bị mở ra internet."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The service exposes to the internet.",
+      "correct": "The service is exposed to the internet. / We expose the service to the internet.",
+      "explanationVi": "Expose là ngoại động từ, cần tân ngữ hoặc dạng bị động."
+    },
+    {
+      "incorrect": "Our API is exposure on port 443.",
+      "correct": "Our API is exposed on port 443.",
+      "explanationVi": "Exposure là danh từ; tính từ/phân từ là exposed."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "leak",
+      "explanationVi": "Expose: dữ liệu hay dịch vụ ở trạng thái ai đó có thể truy cập, dù chưa chắc đã bị lấy. Leak: thông tin đã thật sự thoát ra ngoài.",
+      "example": "An open bucket exposes our files; once someone copies them and posts them online, the files have leaked."
+    },
+    {
+      "word": "reveal",
+      "explanationVi": "Reveal nhấn vào hành động tiết lộ thông tin; expose nhấn vào việc mở cửa cho truy cập hoặc tấn công, hay vạch trần điều xấu.",
+      "example": "The log line reveals a customer's email, and the open port exposes the service."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng trong cả đời thường (expose a scandal) lẫn kỹ thuật (expose an API). Trong báo cáo sự cố, hãy nêu rõ ai có thể truy cập và trong bao lâu.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. UK /ɪkˈspəʊz/, US /ɪkˈspoʊz/.",
+  "mnemonic": "Ex- (ra ngoài) + pose (đặt): đặt thứ gì đó ra ngoài, nơi ai cũng thấy được, như phơi đồ giữa trời.",
+  "usageNotes": [
+    "Trong tài liệu hạ tầng, expose thường đi với port, service, endpoint; nghĩa trung tính khi là chủ ý.",
+    "Khi nói về sự cố, hay dùng thể bị động: The key was exposed in a public repository.",
+    "Danh từ exposure dùng cho cả mức độ rủi ro: reduce our exposure to supply-chain attacks."
+  ],
+  "relatedWords": [
+    "attack surface",
+    "leak",
+    "public endpoint",
+    "least privilege",
+    "harden"
+  ],
+  "tags": [
+    "security",
+    "networking",
+    "api"
+  ]
+}

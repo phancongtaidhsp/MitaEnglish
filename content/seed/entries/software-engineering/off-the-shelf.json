@@ -1,0 +1,248 @@
+{
+  "headword": "off the shelf",
+  "lemma": "off the shelf",
+  "type": "IDIOM",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Build versus buy",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌɒf ðə ˈʃelf/",
+    "us": "/ˌɔːf ðə ˈʃelf/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "off"
+        ],
+        "notesVi": "Cụm tính từ/trạng từ. Trước danh từ viết có gạch nối: an off-the-shelf solution. Sau động từ: buy it off the shelf. Mẫu: off-the-shelf software / components. Ngược nghĩa: custom-built, bespoke."
+      },
+      "meaningVi": "Có sẵn, mua về dùng (off the shelf): sản phẩm làm sẵn, bán đại trà, dùng ngay mà không phải thiết kế riêng.",
+      "definitionEn": "Already made and sold to many customers, so you can use it immediately instead of having something built for you.",
+      "senseNoteVi": "Trong công nghệ: off-the-shelf software, off-the-shelf components, \"build vs buy\". Ý chính là nhanh, rẻ hơn và đã được kiểm chứng, nhưng ít tùy biến được. Cũng dùng trong đời thường (off-the-shelf clothes) hoặc nghĩa bóng (an off-the-shelf answer, một câu trả lời rập khuôn).",
+      "synonyms": [
+        {
+          "word": "ready-made",
+          "meaningVi": "làm sẵn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Very close, and common for any product made in advance, from clothes to code. Off the shelf is more business-like.",
+          "example": "The team used a ready-made component library."
+        },
+        {
+          "word": "pre-built",
+          "meaningVi": "dựng sẵn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Common in tech for parts that are assembled before you receive them. It does not say how widely the product is sold.",
+          "example": "We use pre-built images for the CI runners."
+        },
+        {
+          "word": "commercial off-the-shelf",
+          "meaningVi": "sản phẩm thương mại có sẵn",
+          "partOfSpeech": "PHRASE",
+          "note": "Often shortened to COTS; formal term in procurement and government contracts.",
+          "example": "The agency prefers a commercial off-the-shelf system."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "an off-the-shelf solution",
+          "meaningVi": "một giải pháp có sẵn",
+          "example": "An off-the-shelf solution would save us three months of development.",
+          "exampleVi": "Một giải pháp có sẵn sẽ giúp chúng ta tiết kiệm ba tháng phát triển.",
+          "highlights": [
+            "an off-the-shelf solution"
+          ]
+        },
+        {
+          "phrase": "off-the-shelf software",
+          "meaningVi": "phần mềm đóng gói sẵn",
+          "example": "Off-the-shelf software is cheaper, but it rarely fits every workflow.",
+          "exampleVi": "Phần mềm đóng gói sẵn rẻ hơn, nhưng hiếm khi vừa với mọi quy trình.",
+          "highlights": [
+            "Off-the-shelf software"
+          ]
+        },
+        {
+          "phrase": "buy something off the shelf",
+          "meaningVi": "mua cái gì có sẵn",
+          "example": "Payroll is not our core business, so we should buy it off the shelf.",
+          "exampleVi": "Trả lương không phải nghiệp vụ cốt lõi của chúng ta, nên hãy mua sản phẩm có sẵn.",
+          "highlights": [
+            "buy it off the shelf"
+          ]
+        },
+        {
+          "phrase": "off-the-shelf components",
+          "meaningVi": "linh kiện có sẵn",
+          "example": "The prototype uses off-the-shelf components, so it was cheap to build.",
+          "exampleVi": "Nguyên mẫu dùng linh kiện có sẵn, nên chi phí làm thấp.",
+          "highlights": [
+            "off-the-shelf components"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Build vs buy decision",
+          "en": "For search, I'd go off the shelf with an existing service rather than spend half a year building our own.",
+          "vi": "Với phần tìm kiếm, tôi sẽ chọn giải pháp có sẵn từ một dịch vụ hiện có thay vì mất nửa năm tự xây.",
+          "highlights": [
+            "off the shelf"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Vendor evaluation",
+          "en": "The off-the-shelf tool covers 80% of our needs; the question is whether the remaining 20% justifies custom code.",
+          "vi": "Công cụ có sẵn đáp ứng 80% nhu cầu; câu hỏi là 20% còn lại có đáng để viết code riêng không.",
+          "highlights": [
+            "off-the-shelf"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Let's use an off-the-shelf login component for the prototype; we can replace it before the public launch.",
+          "vi": "Hãy dùng một component đăng nhập có sẵn cho bản prototype; chúng ta có thể thay trước khi ra mắt công khai.",
+          "highlights": [
+            "off-the-shelf"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Clothes and shopping",
+          "en": "Most people buy off-the-shelf clothes because they are cheaper, although a tailor can make something that fits you better.",
+          "vi": "Phần lớn mọi người mua quần áo may sẵn vì rẻ hơn, dù thợ may có thể làm vừa người hơn.",
+          "highlights": [
+            "off-the-shelf"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business – small companies and technology",
+          "en": "Small firms with limited budgets often adopt off-the-shelf software, which lowers costs, though it may restrict how much they can customise their processes.",
+          "vi": "Các công ty nhỏ ngân sách hạn chế thường dùng phần mềm có sẵn, giúp giảm chi phí, dù có thể hạn chế khả năng tùy chỉnh quy trình.",
+          "highlights": [
+            "off-the-shelf"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Buying a computer",
+          "en": "I didn't want to build my own PC, so I bought an off-the-shelf model with the same specs.",
+          "vi": "Tôi không muốn tự lắp PC nên mua một mẫu bán sẵn có cấu hình tương đương.",
+          "highlights": [
+            "off-the-shelf"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "custom-built",
+          "meaningVi": "làm theo yêu cầu riêng",
+          "note": "Designed and made specially for one customer."
+        },
+        {
+          "word": "bespoke",
+          "meaningVi": "đặt làm riêng",
+          "note": "British term for something made to a customer's exact needs."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "off-the-shelf",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có sẵn, đóng gói sẵn"
+    },
+    {
+      "word": "shelf",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "kệ, giá"
+    },
+    {
+      "word": "shelve",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gác lại (nghĩa khác)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "an off-the-shelf + noun",
+      "example": "We chose an off-the-shelf CRM.",
+      "exampleVi": "Chúng tôi chọn một CRM có sẵn."
+    },
+    {
+      "pattern": "buy / use + object + off the shelf",
+      "example": "You can buy this sensor off the shelf.",
+      "exampleVi": "Bạn có thể mua cảm biến này có sẵn."
+    },
+    {
+      "pattern": "go off the shelf",
+      "example": "We decided to go off the shelf for billing.",
+      "exampleVi": "Chúng tôi quyết định dùng giải pháp có sẵn cho billing."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We used an off the shelf tool.",
+      "correct": "We used an off-the-shelf tool.",
+      "explanationVi": "Trước danh từ, cụm này cần gạch nối để làm tính từ ghép."
+    },
+    {
+      "incorrect": "The tool is off the shelves.",
+      "correct": "The tool is off the shelf.",
+      "explanationVi": "Cụm cố định dùng shelf số ít."
+    },
+    {
+      "incorrect": "We bought it from the shelf.",
+      "correct": "We bought it off the shelf.",
+      "explanationVi": "Giới từ đúng là off, không phải from."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "from scratch",
+      "explanationVi": "Off the shelf: dùng đồ có sẵn. From scratch: tự làm hoàn toàn từ đầu. Hai cách đối lập trong quyết định build vs buy.",
+      "example": "We built the dashboard from scratch because no off-the-shelf tool fit our data."
+    },
+    {
+      "word": "open source",
+      "explanationVi": "Open source: mã nguồn mở, ai cũng xem/sửa; off the shelf: sản phẩm làm sẵn để mua dùng. Một sản phẩm có thể vừa open source vừa off the shelf, nhưng hai khái niệm khác nhau.",
+      "example": "The library is open source, and many teams use it as an off-the-shelf component."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong kinh doanh và kỹ thuật; nghĩa bóng (câu trả lời rập khuôn) có thể hơi chê.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ về nghĩa; phát âm of/off khác nhau nhẹ: UK /ɒf/, US /ɔːf/.",
+  "mnemonic": "Nhấc thẳng khỏi kệ (shelf) trong cửa hàng và dùng ngay, không cần đặt làm riêng.",
+  "usageNotes": [
+    "Trong thảo luận kiến trúc: \"Should we build it or buy it off the shelf?\".",
+    "Ưu điểm: nhanh, rẻ, đã kiểm chứng; nhược điểm: khó tùy biến, phụ thuộc nhà cung cấp.",
+    "Dạng viết tắt COTS (commercial off-the-shelf) thường thấy trong hợp đồng và tài liệu đấu thầu."
+  ],
+  "relatedWords": [
+    "from scratch",
+    "build vs buy",
+    "vendor lock-in",
+    "custom-built",
+    "commodity"
+  ],
+  "tags": [
+    "design",
+    "build-vs-buy"
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "headword": "opinionated",
+  "lemma": "opinionated",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Framework design",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/əˈpɪn.jə.neɪ.tɪd/",
+    "us": "/əˈpɪn.jə.neɪ.t̬ɪd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": "more opinionated",
+        "superlative": "most opinionated",
+        "prepositions": [
+          "about"
+        ],
+        "notesVi": "Tính từ. Với người: có quan điểm mạnh, hay áp đặt (hơi tiêu cực). Với phần mềm/framework: \"có chủ kiến\", tức đã chọn sẵn cách làm và khuyến khích bạn theo (trung tính hoặc tích cực). Mẫu: an opinionated framework / about + noun."
+      },
+      "meaningVi": "Có chủ kiến riêng (opinionated): trong phần mềm, một công cụ hay framework đã chọn sẵn một cách làm và hướng bạn theo nó thay vì để bạn tự chọn mọi thứ.",
+      "definitionEn": "Describes a tool or framework that has already chosen one way of doing things and expects you to follow it.",
+      "senseNoteVi": "Trong kỹ thuật, opinionated thường là ưu điểm: ít phải quyết định, cùng quy ước (convention over configuration), như Rails hay Next.js. Ngược lại là unopinionated, linh hoạt nhưng cần tự chọn nhiều. Khi nói về người (an opinionated colleague) mang sắc thái \"cứng đầu, ý kiến mạnh\" nên dùng cẩn thận.",
+      "synonyms": [
+        {
+          "word": "prescriptive",
+          "meaningVi": "có tính áp đặt quy chuẩn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stresses rules that tell you exactly what to do. Opinionated sounds a little softer and can describe defaults.",
+          "example": "The style guide is very prescriptive."
+        },
+        {
+          "word": "dogmatic",
+          "meaningVi": "giáo điều",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Negative: refuses to consider other ideas. Opinionated tools may still allow exceptions.",
+          "example": "He was dogmatic about code formatting."
+        },
+        {
+          "word": "strongly-held",
+          "meaningVi": "có quan điểm mạnh",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes how firmly people believe something. It is not used for tools.",
+          "example": "Teams often have strongly-held views about tabs and spaces."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "an opinionated framework",
+          "meaningVi": "một framework có chủ kiến",
+          "example": "Rails is an opinionated framework: it decides the folder structure for you.",
+          "exampleVi": "Rails là một framework có chủ kiến: nó quyết định giúp bạn cấu trúc thư mục.",
+          "highlights": [
+            "an opinionated framework"
+          ]
+        },
+        {
+          "phrase": "deliberately opinionated",
+          "meaningVi": "cố tình có chủ kiến",
+          "example": "The tool is deliberately opinionated about formatting, so there is no config to argue over.",
+          "exampleVi": "Công cụ này cố tình có chủ kiến về định dạng, nên không có cấu hình để tranh cãi.",
+          "highlights": [
+            "deliberately opinionated"
+          ]
+        },
+        {
+          "phrase": "opinionated defaults",
+          "meaningVi": "các giá trị mặc định có chủ kiến",
+          "example": "We like the opinionated defaults because new projects start in a good place.",
+          "exampleVi": "Chúng tôi thích các giá trị mặc định có chủ kiến vì dự án mới bắt đầu ở một chỗ tốt.",
+          "highlights": [
+            "opinionated defaults"
+          ]
+        },
+        {
+          "phrase": "an opinionated person",
+          "meaningVi": "người có ý kiến mạnh",
+          "example": "My manager is opinionated, but she listens when you bring evidence.",
+          "exampleVi": "Quản lý của tôi có ý kiến mạnh, nhưng chị ấy lắng nghe khi bạn đưa ra bằng chứng.",
+          "highlights": [
+            "opinionated"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Choosing a framework",
+          "en": "I'd pick the more opinionated option: with fewer choices, the junior engineers will follow the same structure.",
+          "vi": "Tôi sẽ chọn phương án có chủ kiến hơn: ít lựa chọn hơn thì các kỹ sư junior sẽ theo cùng một cấu trúc.",
+          "highlights": [
+            "opinionated"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "The formatter is opinionated, so please don't try to override it; just run it before you commit.",
+          "vi": "Công cụ format có chủ kiến riêng, nên đừng cố ghi đè nó; chỉ cần chạy trước khi commit.",
+          "highlights": [
+            "opinionated"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Tech lead discussion",
+          "en": "The library is very opinionated about error handling, which is great for consistency but awkward for our legacy code.",
+          "vi": "Thư viện này rất có chủ kiến về xử lý lỗi, rất tốt cho tính nhất quán nhưng khó chịu với code cũ của chúng tôi.",
+          "highlights": [
+            "opinionated"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a person you admire",
+          "en": "My uncle is quite opinionated about food, but his strong views are the reason his restaurant is so good.",
+          "vi": "Chú tôi khá có ý kiến mạnh về đồ ăn, nhưng chính quan điểm mạnh đó làm nhà hàng của chú rất ngon.",
+          "highlights": [
+            "opinionated"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Workplace – leadership",
+          "en": "Leaders who are overly opinionated may discourage new ideas, so organisations should train managers to ask questions before offering solutions.",
+          "vi": "Những nhà lãnh đạo quá áp đặt ý kiến có thể làm nản các ý tưởng mới, vì vậy các tổ chức nên đào tạo quản lý biết hỏi trước khi đưa giải pháp.",
+          "highlights": [
+            "opinionated"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family dinner",
+          "en": "My grandmother is very opinionated about how to cook rice, and nobody dares to disagree.",
+          "vi": "Bà tôi rất có ý kiến về cách nấu cơm, và không ai dám cãi.",
+          "highlights": [
+            "opinionated"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "unopinionated",
+          "meaningVi": "không áp đặt, trung lập",
+          "note": "Gives you freedom to choose the structure yourself."
+        },
+        {
+          "word": "flexible",
+          "meaningVi": "linh hoạt",
+          "note": "Easy to adapt to different ways of working."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "opinionated",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có chủ kiến, nhiều ý kiến"
+    },
+    {
+      "word": "opinion",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "ý kiến"
+    },
+    {
+      "word": "opinionatedly",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách áp đặt (hiếm)"
+    },
+    {
+      "word": "unopinionated",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không áp đặt"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be opinionated about + noun",
+      "example": "The tool is opinionated about project layout.",
+      "exampleVi": "Công cụ này có chủ kiến về cấu trúc dự án."
+    },
+    {
+      "pattern": "an opinionated + noun",
+      "example": "We adopted an opinionated style guide.",
+      "exampleVi": "Chúng tôi áp dụng một hướng dẫn phong cách có chủ kiến."
+    },
+    {
+      "pattern": "somewhat / very / highly opinionated",
+      "example": "The framework is highly opinionated.",
+      "exampleVi": "Framework này rất có chủ kiến."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "He is opinionate.",
+      "correct": "He is opinionated.",
+      "explanationVi": "Tính từ là opinionated, không phải opinionate."
+    },
+    {
+      "incorrect": "The framework has many opinions.",
+      "correct": "The framework is opinionated.",
+      "explanationVi": "Trong kỹ thuật, nói \"is opinionated\" thay vì \"has opinions\"."
+    },
+    {
+      "incorrect": "She is very opinioned.",
+      "correct": "She is very opinionated.",
+      "explanationVi": "Không có từ opinioned trong nghĩa này."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "stubborn",
+      "explanationVi": "Stubborn: cứng đầu, không chịu thay đổi dù có lý do tốt. Opinionated: có quan điểm mạnh, có thể sẵn sàng lắng nghe.",
+      "example": "He's opinionated, but not stubborn; he changed his mind after seeing the benchmark."
+    },
+    {
+      "word": "flexible",
+      "explanationVi": "Flexible: dễ thích ứng, ít ràng buộc. Opinionated: đưa ra quy ước rõ ràng cho bạn theo.",
+      "example": "A flexible tool gives you options; an opinionated one gives you defaults."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Về công cụ/framework là thuật ngữ trung tính hoặc tích cực; về người thì hơi tiêu cực, nên dùng cẩn thận trước mặt đồng nghiệp.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; phát âm US /əˈpɪn.jə.neɪ.t̬ɪd/ với t nhẹ.",
+  "mnemonic": "Opinion + ated = \"đầy ý kiến\". Một framework opinionated đã có sẵn ý kiến về mọi thứ, bạn chỉ việc theo.",
+  "usageNotes": [
+    "Nói \"This framework is opinionated\" để mô tả công cụ ít cho tự chọn, nhiều quy ước.",
+    "Với người, thay bằng \"has strong views\" để lịch sự hơn.",
+    "Đối lập thường dùng: unopinionated hoặc flexible."
+  ],
+  "relatedWords": [
+    "convention over configuration",
+    "framework",
+    "default",
+    "prescriptive",
+    "flexible"
+  ],
+  "tags": [
+    "design",
+    "frameworks"
+  ]
+}

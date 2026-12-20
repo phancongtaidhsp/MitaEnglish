@@ -1,0 +1,243 @@
+{
+  "headword": "double-check",
+  "lemma": "double-check",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Testing",
+  "subtopic": "Verifying before you act",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌdʌb.əl ˈtʃek/",
+    "us": "/ˌdʌb.əl ˈtʃek/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "double-checks",
+          "pastSimple": "double-checked",
+          "pastParticiple": "double-checked",
+          "presentParticiple": "double-checking",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "with",
+          "for"
+        ],
+        "notesVi": "Động từ có thể có tân ngữ (double-check the config) hoặc mệnh đề that/whether (double-check that…). Giới từ with + người: double-check with finance. Viết có gạch nối; danh từ a double-check cũng có. Có quy tắc."
+      },
+      "meaningVi": "Kiểm tra lại lần nữa cho chắc là đúng hoặc an toàn.",
+      "definitionEn": "To look at something a second time to be sure that it is correct, safe or complete.",
+      "senseNoteVi": "Rất thường dùng trong công việc trước khi deploy, gửi email, chạy script quan trọng. Nhẹ nhàng, lịch sự, không ngụ ý người khác làm sai. Đừng thêm \"again\" vì double đã có ý lặp lại.",
+      "synonyms": [
+        {
+          "word": "re-check",
+          "meaningVi": "kiểm tra lại",
+          "partOfSpeech": "VERB",
+          "note": "Nearly the same; re-check is a little plainer and can mean checking more than twice.",
+          "example": "I re-checked the logs, but the error had gone."
+        },
+        {
+          "word": "verify",
+          "meaningVi": "xác minh",
+          "partOfSpeech": "VERB",
+          "note": "More formal and can mean checking against an official source or evidence, not just looking again.",
+          "example": "Please verify the customer's identity before changing the email."
+        },
+        {
+          "word": "cross-check",
+          "meaningVi": "đối chiếu chéo",
+          "partOfSpeech": "VERB",
+          "note": "Compare information with another source, rather than simply look a second time.",
+          "example": "I cross-checked the totals against the finance report."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "double-check the details",
+          "meaningVi": "kiểm tra lại các chi tiết",
+          "example": "Double-check the details of the invoice before you send it.",
+          "exampleVi": "Hãy kiểm tra lại các chi tiết trên hóa đơn trước khi gửi.",
+          "highlights": [
+            "Double-check the details"
+          ]
+        },
+        {
+          "phrase": "double-check your work",
+          "meaningVi": "kiểm tra lại bài làm",
+          "example": "Always double-check your work, especially when you copy a command from the internet.",
+          "exampleVi": "Hãy luôn kiểm tra lại việc mình làm, đặc biệt khi bạn chép lệnh từ internet.",
+          "highlights": [
+            "double-check your work"
+          ]
+        },
+        {
+          "phrase": "double-check that",
+          "meaningVi": "kiểm tra lại xem… có đúng không",
+          "example": "Could you double-check that the backup finished before we start the upgrade?",
+          "exampleVi": "Bạn kiểm tra lại xem bản sao lưu đã hoàn tất chưa trước khi ta bắt đầu nâng cấp nhé?",
+          "highlights": [
+            "double-check that"
+          ]
+        },
+        {
+          "phrase": "double-check with someone",
+          "meaningVi": "hỏi lại ai để xác nhận",
+          "example": "I'll double-check with the product owner before I change the rule.",
+          "exampleVi": "Tôi sẽ hỏi lại chủ sản phẩm để xác nhận trước khi đổi quy tắc.",
+          "highlights": [
+            "double-check with"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Before running a production script",
+          "en": "Let me double-check the migration script before I run it on production; one wrong WHERE clause could delete real data.",
+          "vi": "Để tôi kiểm tra lại script migration trước khi chạy trên production; chỉ một mệnh đề WHERE sai cũng có thể xóa dữ liệu thật.",
+          "highlights": [
+            "double-check"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to finance",
+          "en": "Could you double-check the invoice amount with finance? The number in the ticket looks different from the contract.",
+          "vi": "Bạn kiểm tra lại số tiền hóa đơn với bên tài chính được không? Con số trong ticket có vẻ khác với hợp đồng.",
+          "highlights": [
+            "double-check"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Travel",
+          "en": "Before every trip I double-check my passport and booking emails, because I once nearly missed a flight.",
+          "vi": "Trước mỗi chuyến đi tôi đều kiểm tra lại hộ chiếu và email đặt chỗ, vì có lần tôi suýt lỡ chuyến bay.",
+          "highlights": [
+            "double-check"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Media – fake news",
+          "en": "Journalists should double-check their sources before publishing, since false information spreads quickly and is hard to correct.",
+          "vi": "Nhà báo nên kiểm tra lại nguồn tin trước khi đăng, vì thông tin sai lan truyền nhanh và khó đính chính.",
+          "highlights": [
+            "double-check"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At home",
+          "en": "I double-checked the stove before we left the house, and it was still on.",
+          "vi": "Tôi kiểm tra lại bếp trước khi ra khỏi nhà, và nó vẫn đang bật.",
+          "highlights": [
+            "double-checked"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "assume",
+          "meaningVi": "cho là đúng, không kiểm tra",
+          "note": "To accept that something is true without looking at it."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "double-check",
+      "partOfSpeech": "VERB",
+      "meaningVi": "kiểm tra lại"
+    },
+    {
+      "word": "double-check",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lần kiểm tra lại"
+    },
+    {
+      "word": "check",
+      "partOfSpeech": "VERB",
+      "meaningVi": "kiểm tra"
+    },
+    {
+      "word": "checklist",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "danh sách kiểm tra"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "double-check + that / whether + clause",
+      "example": "Double-check whether the flag is enabled in staging.",
+      "exampleVi": "Kiểm tra lại xem cờ đó đã bật ở staging chưa."
+    },
+    {
+      "pattern": "double-check + noun + with + person",
+      "example": "I'll double-check the deadline with our client.",
+      "exampleVi": "Tôi sẽ xác nhận lại hạn chót với khách hàng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Let me double-check again.",
+      "correct": "Let me double-check.",
+      "explanationVi": "Double đã mang nghĩa kiểm tra lần nữa, thêm again là thừa."
+    },
+    {
+      "incorrect": "I will double check about the date.",
+      "correct": "I will double-check the date.",
+      "explanationVi": "Double-check là ngoại động từ, không cần about; nên viết có gạch nối."
+    },
+    {
+      "incorrect": "Please double-checking the config.",
+      "correct": "Please double-check the config.",
+      "explanationVi": "Sau please dùng động từ nguyên mẫu."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "verify",
+      "explanationVi": "Verify trang trọng hơn và có thể là xác minh với nguồn chính thức. Double-check là xem lại một lần nữa, đời thường hơn.",
+      "example": "Please verify the account number with the bank, and double-check the digits before sending."
+    },
+    {
+      "word": "cross-check",
+      "explanationVi": "Cross-check là đối chiếu với nguồn khác. Double-check chỉ cần xem lại.",
+      "example": "I cross-checked the report against the database, then double-checked the totals."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Natural in speech, chat and emails at work. Safe in most professional writing; for formal documents use verify or confirm.",
+  "ukUsNote": "Same in British and American English; spelled with a hyphen in both.",
+  "mnemonic": "Double = gấp đôi, check = kiểm tra. Double-check: kiểm tra hai lần, như bấm khóa xe rồi giật tay nắm thử lại.",
+  "usageNotes": [
+    "Trước thao tác không hoàn tác được (xóa dữ liệu, deploy), nói \"Let me double-check\" là thói quen tốt và nghe chuyên nghiệp.",
+    "Dùng để hỏi lịch sự: \"Could you double-check…?\" thay vì \"Are you sure?\".",
+    "Danh từ: \"a quick double-check\" = một lần kiểm tra nhanh."
+  ],
+  "relatedWords": [
+    "verify",
+    "re-check",
+    "cross-check",
+    "sanity check",
+    "checklist",
+    "peer review"
+  ],
+  "tags": [
+    "testing",
+    "quality",
+    "communication"
+  ]
+}

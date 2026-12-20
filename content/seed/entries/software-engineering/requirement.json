@@ -1,0 +1,249 @@
+{
+  "headword": "requirement",
+  "lemma": "requirement",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Clarifying what to build",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/rɪˈkwaɪə.mənt/",
+    "us": "/rɪˈkwaɪr.mənt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "of"
+        ],
+        "notesVi": "Đếm được: a requirement, the requirements. Trong phần mềm thường dùng số nhiều (gather requirements, the requirements are unclear). Giới từ: a requirement for/of + cái gì; a requirement that + mệnh đề (a requirement that all data stays in the EU). Động từ: require.",
+        "plural": "requirements"
+      },
+      "meaningVi": "Yêu cầu: điều mà một sản phẩm, hệ thống hay người dùng bắt buộc phải có hoặc phải làm được để đạt mục tiêu.",
+      "definitionEn": "Something that is needed or demanded, for example a feature a system must have or a condition that must be met.",
+      "senseNoteVi": "Trong phát triển phần mềm, requirement là điều khách hàng hoặc business cần hệ thống làm được. Phân biệt functional requirement (hệ thống làm gì) và non-functional requirement (nhanh, bảo mật, ổn định thế nào). Requirement thường thay đổi, nên kỹ sư hay nói \"clarify the requirements\" trước khi ước tính.",
+      "synonyms": [
+        {
+          "word": "need",
+          "meaningVi": "nhu cầu",
+          "partOfSpeech": "NOUN",
+          "note": "Broader and more human. A need is why someone wants a feature; a requirement is the written condition the system must satisfy.",
+          "example": "The users' need is faster checkout, and that became a clear requirement."
+        },
+        {
+          "word": "condition",
+          "meaningVi": "điều kiện",
+          "partOfSpeech": "NOUN",
+          "note": "Something that must be true for an agreement or a release to go ahead. Less specific to features than requirement.",
+          "example": "One condition of the launch is that the security review has passed."
+        },
+        {
+          "word": "prerequisite",
+          "meaningVi": "điều kiện tiên quyết",
+          "partOfSpeech": "NOUN",
+          "note": "Something that must be done or exist first. A prerequisite comes before the work; a requirement describes what the result must do.",
+          "example": "A working test environment is a prerequisite for the load test."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "gather requirements",
+          "meaningVi": "thu thập yêu cầu",
+          "example": "We spent the first week gathering requirements from the support and finance teams.",
+          "exampleVi": "Chúng tôi dành tuần đầu để thu thập yêu cầu từ đội hỗ trợ và đội tài chính.",
+          "highlights": [
+            "gathering requirements"
+          ]
+        },
+        {
+          "phrase": "meet the requirements",
+          "meaningVi": "đáp ứng các yêu cầu",
+          "example": "The new login flow has to meet the requirements of our security team.",
+          "exampleVi": "Luồng đăng nhập mới phải đáp ứng các yêu cầu của đội bảo mật.",
+          "highlights": [
+            "meet the requirements"
+          ]
+        },
+        {
+          "phrase": "a functional requirement",
+          "meaningVi": "yêu cầu chức năng",
+          "example": "Exporting a report to CSV is a functional requirement for the finance dashboard.",
+          "exampleVi": "Xuất báo cáo ra CSV là một yêu cầu chức năng của dashboard tài chính.",
+          "highlights": [
+            "a functional requirement"
+          ]
+        },
+        {
+          "phrase": "a non-functional requirement",
+          "meaningVi": "yêu cầu phi chức năng",
+          "example": "Response time under 200 ms is a non-functional requirement that affects the whole design.",
+          "exampleVi": "Thời gian phản hồi dưới 200 ms là một yêu cầu phi chức năng ảnh hưởng đến toàn bộ thiết kế.",
+          "highlights": [
+            "a non-functional requirement"
+          ]
+        },
+        {
+          "phrase": "the requirements change",
+          "meaningVi": "yêu cầu thay đổi",
+          "example": "If the requirements change again, we will need to re-estimate the whole project.",
+          "exampleVi": "Nếu yêu cầu lại thay đổi, chúng ta sẽ phải ước tính lại cả dự án.",
+          "highlights": [
+            "requirements change"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement clarification",
+          "en": "Before I estimate this, I need to understand the requirement: should refunds be instant, or is a daily batch acceptable?",
+          "vi": "Trước khi ước tính, tôi cần hiểu yêu cầu: hoàn tiền phải tức thì hay chạy batch hằng ngày cũng được?",
+          "highlights": [
+            "requirement"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "The requirements for the notification feature are still vague, so I suggest we move it out of this sprint.",
+          "vi": "Các yêu cầu của tính năng thông báo vẫn còn mơ hồ, nên tôi đề nghị dời nó ra khỏi sprint này.",
+          "highlights": [
+            "requirements"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design doc review",
+          "en": "One hard requirement is that customer data from Germany must stay in a Frankfurt region, which rules out the cheaper option.",
+          "vi": "Một yêu cầu cứng là dữ liệu khách hàng từ Đức phải nằm ở region Frankfurt, nên phương án rẻ hơn bị loại.",
+          "highlights": [
+            "requirement"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Skills needed for a job",
+          "en": "I think a basic requirement for any job today is the ability to learn quickly, because tools and processes change all the time.",
+          "vi": "Tôi nghĩ một yêu cầu cơ bản cho bất kỳ công việc nào hiện nay là khả năng học nhanh, vì công cụ và quy trình thay đổi liên tục.",
+          "highlights": [
+            "requirement"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – university admission",
+          "en": "Strict entry requirements can make universities more selective, but they may also exclude talented students from poorer backgrounds.",
+          "vi": "Các yêu cầu đầu vào nghiêm ngặt có thể khiến đại học chọn lọc hơn, nhưng cũng có thể loại bỏ những sinh viên tài năng từ hoàn cảnh nghèo hơn.",
+          "highlights": [
+            "requirements"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travelling abroad",
+          "en": "One requirement for the visa is a bank statement from the last three months, so I'm collecting my documents this week.",
+          "vi": "Một yêu cầu để xin visa là sao kê ngân hàng ba tháng gần nhất, nên tuần này tôi đang gom giấy tờ.",
+          "highlights": [
+            "requirement"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "requirement",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "yêu cầu"
+    },
+    {
+      "word": "require",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đòi hỏi, yêu cầu"
+    },
+    {
+      "word": "required",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bắt buộc"
+    },
+    {
+      "word": "requisite",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điều kiện cần (từ trang trọng)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a requirement for + noun",
+      "example": "What is the requirement for password length?",
+      "exampleVi": "Yêu cầu về độ dài mật khẩu là gì?"
+    },
+    {
+      "pattern": "a requirement that + clause",
+      "example": "There is a requirement that every release is signed off by QA.",
+      "exampleVi": "Có yêu cầu là mọi bản phát hành phải được QA duyệt."
+    },
+    {
+      "pattern": "meet / fulfil / satisfy + a requirement",
+      "example": "The design fulfils all the requirements.",
+      "exampleVi": "Thiết kế đáp ứng mọi yêu cầu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The requirement is not clear, can you require it again?",
+      "correct": "The requirement is not clear; can you clarify it?",
+      "explanationVi": "Require là động từ có nghĩa đòi hỏi, không có nghĩa là hỏi lại. Muốn hỏi lại hãy dùng clarify hoặc ask again."
+    },
+    {
+      "incorrect": "We have many requirement from the client.",
+      "correct": "We have many requirements from the client.",
+      "explanationVi": "Requirement là danh từ đếm được, cần thêm -s khi có nhiều."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "requisition",
+      "explanationVi": "Requisition là phiếu đề nghị cấp hàng hóa hoặc nhân sự (a purchase requisition), không phải yêu cầu về tính năng.",
+      "example": "HR opened a requisition for two backend engineers."
+    },
+    {
+      "word": "specification",
+      "explanationVi": "Requirement nói hệ thống cần làm gì và vì sao; specification mô tả chi tiết kỹ thuật cách nó phải hoạt động, thường được viết sau.",
+      "example": "The requirement is to export data; the specification defines the exact CSV columns."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ phổ biến trong cả văn nói lẫn tài liệu. Ở công ty phần mềm, người ta hay viết tắt là reqs trong chat.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Re- (lại) + quire (hỏi, cần): điều mà ta luôn \"cần\" phải có.",
+  "usageNotes": [
+    "Dùng requirements (số nhiều) khi nói chung về một dự án: \"The requirements are changing.\"",
+    "Hỏi lại cho rõ: \"Could you clarify the requirement?\" lịch sự hơn \"I don't understand.\"",
+    "Phân biệt hard requirement (bắt buộc) và nice-to-have (có thì tốt)."
+  ],
+  "relatedWords": [
+    "specification",
+    "user story",
+    "acceptance criteria",
+    "scope",
+    "stakeholder"
+  ],
+  "tags": [
+    "design",
+    "requirements",
+    "planning"
+  ]
+}

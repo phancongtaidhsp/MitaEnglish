@@ -1,0 +1,377 @@
+{
+  "headword": "recover from",
+  "lemma": "recover from",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "subtopic": "Restoring service after failure",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/rɪˈkʌv.ə frɒm/",
+    "us": "/rɪˈkʌv.ɚ frʌm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "recovers from",
+          "pastSimple": "recovered from",
+          "pastParticiple": "recovered from",
+          "presentParticiple": "recovering from",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "from"
+        ],
+        "notesVi": "Cụm gồm động từ recover + giới từ from; tân ngữ đứng sau from (recover from a failure). Không tách rời. Động từ recover chia đều: recovers, recovered, recovering. Danh từ: recovery. Trong kỹ thuật chủ ngữ thường là hệ thống, dịch vụ, tiến trình (the service recovered from the crash)."
+      },
+      "meaningVi": "Phục hồi sau lỗi: (hệ thống hoặc dịch vụ) trở lại hoạt động bình thường sau khi bị lỗi, sập hoặc gián đoạn.",
+      "definitionEn": "To return to normal operation after a failure, crash or interruption.",
+      "senseNoteVi": "Trong vận hành, câu hỏi hay gặp là \"Can the system recover from a database failure automatically?\" Recover from nhấn vào việc tự trở lại bình thường, không nhất thiết là sửa nguyên nhân. Dùng khi nói về khả năng chịu lỗi: recover from a crash, from a network partition, from data loss. Có thể thêm gracefully / automatically / quickly.",
+      "synonyms": [
+        {
+          "word": "bounce back",
+          "meaningVi": "hồi phục nhanh",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and suggests a quick return to normal, often after a drop. Recover from is neutral and can be slow.",
+          "example": "The service bounced back within a minute of the restart."
+        },
+        {
+          "word": "come back up",
+          "meaningVi": "chạy trở lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Describes a server or service starting working again. Does not name the problem it came back from.",
+          "example": "The node came back up after the reboot."
+        },
+        {
+          "word": "restore",
+          "meaningVi": "khôi phục",
+          "partOfSpeech": "VERB",
+          "note": "Transitive: you restore a service or data. Recover from is intransitive for the system itself.",
+          "example": "We restored the database from last night's backup."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "recover from a failure",
+          "meaningVi": "phục hồi sau một sự cố lỗi",
+          "example": "The system should recover from a single node failure without any manual action.",
+          "exampleVi": "Hệ thống nên phục hồi sau sự cố của một node mà không cần can thiệp thủ công.",
+          "highlights": [
+            "recover from a single node failure"
+          ]
+        },
+        {
+          "phrase": "recover from a crash",
+          "meaningVi": "phục hồi sau khi sập",
+          "example": "The application can recover from a crash by replaying the last transactions.",
+          "exampleVi": "Ứng dụng có thể phục hồi sau khi sập bằng cách phát lại các giao dịch cuối cùng.",
+          "highlights": [
+            "recover from a crash"
+          ]
+        },
+        {
+          "phrase": "recover from an outage",
+          "meaningVi": "phục hồi sau sự cố ngừng hoạt động",
+          "example": "It took the platform almost two hours to recover from the outage.",
+          "exampleVi": "Nền tảng mất gần hai giờ để phục hồi sau sự cố ngừng hoạt động.",
+          "highlights": [
+            "recover from the outage"
+          ]
+        },
+        {
+          "phrase": "recover gracefully from",
+          "meaningVi": "phục hồi một cách êm thấm",
+          "example": "A good client should recover gracefully from a dropped connection.",
+          "exampleVi": "Một client tốt nên phục hồi êm thấm khi mất kết nối.",
+          "highlights": [
+            "recover gracefully from"
+          ]
+        },
+        {
+          "phrase": "recover quickly from",
+          "meaningVi": "phục hồi nhanh sau",
+          "example": "We want to recover quickly from any region failure.",
+          "exampleVi": "Chúng tôi muốn phục hồi nhanh sau bất kỳ sự cố nào của region.",
+          "highlights": [
+            "recover quickly from"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel",
+          "en": "Queue depth is dropping, so the consumers are recovering from the backlog and should be back to normal in about ten minutes.",
+          "vi": "Độ sâu hàng đợi đang giảm, nên các consumer đang phục hồi sau việc tồn đọng và sẽ bình thường trở lại sau khoảng mười phút.",
+          "highlights": [
+            "recovering from the backlog"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Reliability review",
+          "en": "Our biggest weakness is that the service can't recover from a lost Redis connection; it keeps retrying forever and needs a restart.",
+          "vi": "Điểm yếu lớn nhất của chúng ta là service không thể phục hồi khi mất kết nối Redis; nó cứ retry mãi và cần khởi động lại.",
+          "highlights": [
+            "recover from a lost Redis connection"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Disaster recovery planning",
+          "en": "We tested whether the platform could recover from losing a whole availability zone, and it did within four minutes.",
+          "vi": "Chúng tôi kiểm tra xem nền tảng có thể phục hồi sau khi mất cả một availability zone hay không, và nó làm được trong vòng bốn phút.",
+          "highlights": [
+            "recover from losing a whole availability zone"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "collapse",
+          "meaningVi": "sập hoàn toàn",
+          "note": "Means to fail completely. It is the opposite of recovering."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "recovers from",
+          "pastSimple": "recovered from",
+          "pastParticiple": "recovered from",
+          "presentParticiple": "recovering from",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "from"
+        ],
+        "notesVi": "Cùng cấu trúc recover from + danh từ, chủ ngữ là người, công ty hoặc nền kinh tế. Hay dùng với illness, injury, setback, loss, shock, crisis. Quá khứ: recovered from; hiện tại tiếp diễn: recovering from (đang hồi phục)."
+      },
+      "meaningVi": "Hồi phục, vượt qua: trở lại khỏe mạnh hoặc ổn định sau bệnh, chấn thương, thất bại hoặc cú sốc.",
+      "definitionEn": "To become well, strong or successful again after an illness, an injury, a loss or a difficult time.",
+      "senseNoteVi": "Nghĩa phổ biến nhất ngoài kỹ thuật: người hồi phục sau bệnh hay chấn thương (recover from the flu, from surgery), công ty hay nền kinh tế vượt qua khủng hoảng (recover from a recession). Cũng có nghĩa bóng: vượt qua cú sốc cảm xúc hoặc thất bại (recover from a failure, from the shock).",
+      "synonyms": [
+        {
+          "word": "get over",
+          "meaningVi": "vượt qua",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "More informal and common in speech, especially for illness or emotional shocks. Recover from is slightly more formal and also works for economies.",
+          "example": "It took her a week to get over the flu."
+        },
+        {
+          "word": "bounce back",
+          "meaningVi": "hồi phục nhanh",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Suggests a quick and strong return after a setback. Recover from can be slow.",
+          "example": "The company bounced back after losing its biggest client."
+        },
+        {
+          "word": "recuperate",
+          "meaningVi": "hồi sức",
+          "partOfSpeech": "VERB",
+          "note": "Mainly about resting to get well after illness or tiredness. Recover from is wider and includes losses and crises.",
+          "example": "He is recuperating at home after the operation."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "recover from an illness",
+          "meaningVi": "khỏi bệnh",
+          "example": "She is still recovering from a bad cold and working only half days.",
+          "exampleVi": "Cô ấy vẫn đang hồi phục sau một trận cảm nặng và chỉ làm nửa ngày.",
+          "highlights": [
+            "recovering from a bad cold"
+          ]
+        },
+        {
+          "phrase": "recover from an injury",
+          "meaningVi": "hồi phục sau chấn thương",
+          "example": "My friend needs three months to recover from his knee injury before he can play badminton again.",
+          "exampleVi": "Bạn tôi cần ba tháng để hồi phục sau chấn thương đầu gối trước khi chơi cầu lông trở lại.",
+          "highlights": [
+            "recover from his knee injury"
+          ]
+        },
+        {
+          "phrase": "recover from a setback",
+          "meaningVi": "vượt qua thất bại",
+          "example": "The team recovered from the setback and delivered the project only a week late.",
+          "exampleVi": "Đội đã vượt qua thất bại và giao dự án chỉ trễ một tuần.",
+          "highlights": [
+            "recovered from the setback"
+          ]
+        },
+        {
+          "phrase": "recover from a recession",
+          "meaningVi": "phục hồi sau suy thoái",
+          "example": "The economy took years to recover from the recession.",
+          "exampleVi": "Nền kinh tế mất nhiều năm để phục hồi sau suy thoái.",
+          "highlights": [
+            "recover from the recession"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team lead in a retrospective",
+          "en": "After the failed launch, the team needed a few weeks to recover from the disappointment, but morale is back up now.",
+          "vi": "Sau lần ra mắt thất bại, đội cần vài tuần để vượt qua nỗi thất vọng, nhưng tinh thần giờ đã trở lại.",
+          "highlights": [
+            "recover from the disappointment"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sick leave message",
+          "en": "I'm recovering from a stomach bug, so I'll be offline today; please contact Hoa for anything urgent.",
+          "vi": "Tôi đang hồi phục sau một đợt đau bụng, nên hôm nay tôi sẽ không online; có việc gấp xin liên hệ Hoa.",
+          "highlights": [
+            "recovering from a stomach bug"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you were ill",
+          "en": "It took me about a week to recover from the flu, and I learned that resting properly is better than going back to work too early.",
+          "vi": "Tôi mất khoảng một tuần để khỏi bệnh cúm, và tôi học được rằng nghỉ ngơi đầy đủ tốt hơn quay lại làm việc quá sớm.",
+          "highlights": [
+            "recover from the flu"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Economy – tourism and crises",
+          "en": "Countries that rely heavily on tourism may find it difficult to recover from global crises, so governments should diversify their economies.",
+          "vi": "Những nước phụ thuộc nhiều vào du lịch có thể khó phục hồi sau các cuộc khủng hoảng toàn cầu, vì vậy chính phủ nên đa dạng hóa nền kinh tế.",
+          "highlights": [
+            "recover from global crises"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Visiting a friend",
+          "en": "He is slowly recovering from the operation, so we brought some soup and kept the visit short.",
+          "vi": "Anh ấy đang dần hồi phục sau ca phẫu thuật, nên chúng tôi mang ít súp và ở thăm ngắn thôi.",
+          "highlights": [
+            "recovering from the operation"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "deteriorate",
+          "meaningVi": "xấu đi",
+          "note": "Means to become worse over time, the opposite of getting better."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "recover",
+      "partOfSpeech": "VERB",
+      "meaningVi": "phục hồi, khỏi bệnh"
+    },
+    {
+      "word": "recovery",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự phục hồi"
+    },
+    {
+      "word": "recoverable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có thể khôi phục"
+    },
+    {
+      "word": "irrecoverable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không thể khôi phục"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "recover from + noun / -ing",
+      "example": "The system recovered from restarting too many times.",
+      "exampleVi": "Hệ thống phục hồi sau khi bị khởi động lại quá nhiều lần."
+    },
+    {
+      "pattern": "fully / quickly / slowly recover from",
+      "example": "She has fully recovered from the injury.",
+      "exampleVi": "Cô ấy đã hoàn toàn hồi phục sau chấn thương."
+    },
+    {
+      "pattern": "be able to recover from + noun",
+      "example": "Can the service recover from a network failure?",
+      "exampleVi": "Service có thể phục hồi sau sự cố mạng không?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The system recovered the crash.",
+      "correct": "The system recovered from the crash.",
+      "explanationVi": "Recover (không có from) với tân ngữ nghĩa là lấy lại (recover data). Muốn nói hệ thống trở lại bình thường thì cần from."
+    },
+    {
+      "incorrect": "We recovered the failure in 5 minutes.",
+      "correct": "We recovered from the failure in 5 minutes.",
+      "explanationVi": "Thiếu from; failure là điều bạn vượt qua, không phải thứ bạn lấy lại."
+    },
+    {
+      "incorrect": "The patient is recovery from the flu.",
+      "correct": "The patient is recovering from the flu.",
+      "explanationVi": "Recovery là danh từ; dùng động từ recovering sau be."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "recover (không có from)",
+      "explanationVi": "Recover + tân ngữ nghĩa là lấy lại thứ đã mất: recover deleted files, recover a password. Recover from + sự cố nghĩa là trở lại bình thường sau sự cố.",
+      "example": "We recovered the deleted files, and the app recovered from the crash."
+    },
+    {
+      "word": "restore",
+      "explanationVi": "Restore luôn cần tác nhân và thường là việc con người làm (restore from backup). Recover from có thể là hệ thống tự làm.",
+      "example": "The system recovered from the error by itself, then we restored the lost records from backup."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng trong cả văn nói và viết. Trong vận hành thường đi với từ như gracefully, automatically, quickly; trong đời thường dùng cho bệnh, chấn thương, khủng hoảng.",
+  "ukUsNote": "Same in British and American English; only the vowel in the stressed syllable of from is different (UK /frɒm/, US /frʌm/).",
+  "mnemonic": "Re- (lại) + cover (che chở): lại được \"che chở\" như trước, tức trở lại trạng thái tốt.",
+  "usageNotes": [
+    "Hỏi về khả năng chịu lỗi: \"How does it recover from a failure?\"",
+    "Recover from khác recover: có from là vượt qua, không có from là lấy lại.",
+    "Có thể thêm trạng từ: fully, quickly, gracefully, slowly."
+  ],
+  "relatedWords": [
+    "recovery",
+    "restore",
+    "resilience",
+    "fail over",
+    "bounce back"
+  ],
+  "tags": [
+    "incidents",
+    "reliability",
+    "health"
+  ]
+}

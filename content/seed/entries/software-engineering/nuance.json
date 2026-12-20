@@ -1,0 +1,239 @@
+{
+  "headword": "nuance",
+  "lemma": "nuance",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Precision in communication",
+  "priority": 3,
+  "pronunciation": {
+    "uk": "/ˈnjuː.ɑːns/",
+    "us": "/ˈnuː.ɑːns/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "between",
+          "in"
+        ],
+        "notesVi": "Danh từ đếm được: a nuance, nuances. Mẫu: the nuances of X; a subtle nuance; nuance between A and B. Tính từ: nuanced (a nuanced view). Nghĩa là sự khác biệt rất nhỏ nhưng quan trọng.",
+        "plural": "nuances"
+      },
+      "meaningVi": "Sắc thái (nuance): sự khác biệt rất nhỏ, tinh tế về ý nghĩa, cảm xúc hay cách thể hiện.",
+      "definitionEn": "A very small, subtle difference in meaning, feeling or detail that is easy to miss but important.",
+      "senseNoteVi": "Dùng khi bàn về ngôn ngữ, thiết kế, giao tiếp liên văn hóa. Trong công việc: nuance of a requirement (chi tiết tinh tế của yêu cầu) hoặc nuance in an email (sắc thái trong lời lẽ). Hay gặp ở dạng \"miss the nuance\", \"lost nuance\". Lưu ý: không đồng nghĩa với \"detail\"; nuance là chi tiết tinh tế dễ bỏ sót.",
+      "synonyms": [
+        {
+          "word": "subtlety",
+          "meaningVi": "sự tinh tế",
+          "partOfSpeech": "NOUN",
+          "note": "Almost the same, but it can also mean the quality of being subtle in general. A nuance is one particular small difference.",
+          "example": "The subtlety of the joke was lost in translation."
+        },
+        {
+          "word": "shade",
+          "meaningVi": "sắc thái",
+          "partOfSpeech": "NOUN",
+          "note": "Used with of meaning (a shade of meaning). More literary; nuance is more common in business English.",
+          "example": "There are many shades of meaning in this word."
+        },
+        {
+          "word": "distinction",
+          "meaningVi": "sự phân biệt",
+          "partOfSpeech": "NOUN",
+          "note": "A clear difference that people recognise. Nuance is smaller and harder to notice.",
+          "example": "There is a clear distinction between a bug and a feature request."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a subtle nuance",
+          "meaningVi": "một sắc thái tinh tế",
+          "example": "There's a subtle nuance between \"must\" and \"should\" in the requirements.",
+          "exampleVi": "Có một sắc thái tinh tế giữa \"must\" và \"should\" trong các yêu cầu.",
+          "highlights": [
+            "a subtle nuance"
+          ]
+        },
+        {
+          "phrase": "miss the nuance",
+          "meaningVi": "bỏ lỡ sắc thái",
+          "example": "The translation tool missed the nuance of the customer's complaint.",
+          "exampleVi": "Công cụ dịch đã bỏ lỡ sắc thái của lời phàn nàn của khách hàng.",
+          "highlights": [
+            "missed the nuance"
+          ]
+        },
+        {
+          "phrase": "the nuances of",
+          "meaningVi": "các sắc thái của",
+          "example": "It takes years to understand the nuances of distributed consensus.",
+          "exampleVi": "Phải mất nhiều năm mới hiểu các sắc thái của đồng thuận phân tán.",
+          "highlights": [
+            "the nuances of"
+          ]
+        },
+        {
+          "phrase": "lose nuance",
+          "meaningVi": "mất đi sắc thái",
+          "example": "Short chat messages often lose nuance, so tone can be misunderstood.",
+          "exampleVi": "Tin nhắn chat ngắn thường mất sắc thái, nên giọng điệu dễ bị hiểu nhầm.",
+          "highlights": [
+            "lose nuance"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement clarification",
+          "en": "There's a nuance in the spec: refunds are allowed after 30 days, but only for annual plans.",
+          "vi": "Có một sắc thái trong spec: được hoàn tiền sau 30 ngày, nhưng chỉ với gói năm.",
+          "highlights": [
+            "nuance"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Cross-cultural communication",
+          "en": "In my culture a polite 'maybe' often means no, so I'm learning the nuances of how colleagues from other countries give feedback.",
+          "vi": "Trong văn hóa của tôi, một câu \"có lẽ\" lịch sự thường nghĩa là không, nên tôi đang học các sắc thái trong cách đồng nghiệp ở nước khác góp ý.",
+          "highlights": [
+            "nuances"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Written design review",
+          "en": "I think the diagram loses some nuance: it doesn't show that the cache is only used during peak hours.",
+          "vi": "Tôi nghĩ sơ đồ làm mất một số sắc thái: nó không cho thấy cache chỉ được dùng vào giờ cao điểm.",
+          "highlights": [
+            "nuance"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Languages",
+          "en": "English has many words for 'big', and I'm still learning the nuance between 'huge', 'enormous' and 'massive'.",
+          "vi": "Tiếng Anh có nhiều từ cho \"lớn\", và tôi vẫn đang học sắc thái giữa \"huge\", \"enormous\" và \"massive\".",
+          "highlights": [
+            "nuance"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Media – news and social platforms",
+          "en": "Social media often rewards short, extreme statements, so complex issues lose their nuance and debate becomes polarised.",
+          "vi": "Mạng xã hội thường thưởng cho những phát biểu ngắn và cực đoan, nên các vấn đề phức tạp mất sắc thái và tranh luận bị phân cực.",
+          "highlights": [
+            "nuance"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Tasting coffee",
+          "en": "My friend can taste every nuance in a cup of coffee, from the fruit to the smoke.",
+          "vi": "Bạn tôi cảm nhận được mọi sắc thái trong một tách cà phê, từ vị trái cây đến vị khói.",
+          "highlights": [
+            "nuance"
+          ]
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "nuance",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sắc thái"
+    },
+    {
+      "word": "nuanced",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "tinh tế, nhiều sắc thái"
+    },
+    {
+      "word": "nuance",
+      "partOfSpeech": "VERB",
+      "meaningVi": "thể hiện sắc thái (hiếm)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the nuance(s) of + noun",
+      "example": "The nuances of the contract are easy to miss.",
+      "exampleVi": "Các sắc thái của hợp đồng rất dễ bỏ sót."
+    },
+    {
+      "pattern": "a nuance between A and B",
+      "example": "There's a nuance between 'rollback' and 'revert'.",
+      "exampleVi": "Có một sắc thái giữa 'rollback' và 'revert'."
+    },
+    {
+      "pattern": "a nuanced + noun",
+      "example": "She gave a nuanced answer.",
+      "exampleVi": "Cô ấy đưa ra một câu trả lời đầy sắc thái."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "There are many nuance in this word.",
+      "correct": "There are many nuances in this word.",
+      "explanationVi": "Nuance đếm được, cần dạng số nhiều nuances sau many."
+    },
+    {
+      "incorrect": "It is a nuance thing.",
+      "correct": "It's a subtle point. / It's nuanced.",
+      "explanationVi": "Dùng tính từ nuanced hoặc cụm a subtle point, không dùng nuance như tính từ."
+    },
+    {
+      "incorrect": "The nuance of the task is hard.",
+      "correct": "The nuances of the task are hard to grasp.",
+      "explanationVi": "Dùng số nhiều với the nuances of ...; nuance thường là chi tiết tinh tế, không phải độ khó."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "detail",
+      "explanationVi": "Detail: bất kỳ thông tin cụ thể nào, có thể là thông tin lớn hay nhỏ. Nuance: sự khác biệt rất nhỏ, tinh tế trong ý nghĩa hoặc cảm xúc.",
+      "example": "The report has plenty of detail, but it misses the nuance of the debate."
+    },
+    {
+      "word": "difference",
+      "explanationVi": "Difference: sự khác nhau rõ ràng, dễ thấy. Nuance: khác nhau tinh tế, nhiều người dễ bỏ qua.",
+      "example": "There is a big difference between a patch and a rewrite, but only a nuance between two near-synonyms."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thường dùng trong văn viết, thảo luận chuyên môn và các phân tích; trong văn nói thân mật có thể nói \"a little difference\".",
+  "ukUsNote": "Cùng chính tả; phát âm US /ˈnuː.ɑːns/, UK /ˈnjuː.ɑːns/.",
+  "mnemonic": "Nuance gần âm \"nu-ances\": nghĩ \"nhu ăn s\" -> sắc thái nhẹ nhàng như \"nhu\" (mềm).",
+  "usageNotes": [
+    "Dùng \"There's a nuance here\" để báo hiệu một chi tiết dễ hiểu nhầm trong họp.",
+    "Tính từ nuanced hay dùng để khen một lập luận cân bằng: a nuanced view.",
+    "Khi viết email tiếng Anh với đồng nghiệp quốc tế, đừng bỏ qua sắc thái của từ ngữ lịch sự."
+  ],
+  "relatedWords": [
+    "subtlety",
+    "distinction",
+    "ambiguity",
+    "context",
+    "tone"
+  ],
+  "tags": [
+    "communication",
+    "precision"
+  ]
+}

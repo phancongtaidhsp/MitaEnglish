@@ -1,0 +1,258 @@
+{
+  "headword": "feature flag",
+  "lemma": "feature flag",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Deployment",
+  "subtopic": "Controlling what users see",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈfiː.tʃə flæɡ/",
+    "us": "/ˈfiː.tʃɚ flæɡ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "behind",
+          "for"
+        ],
+        "notesVi": "Danh từ ghép đếm được: a feature flag / feature flags. Cũng gọi là feature toggle hoặc feature switch. Giới từ: behind a feature flag (tính năng nằm sau cờ), a flag for the new checkout. Động từ đi kèm: add, enable, turn on/off, flip, remove a feature flag."
+      },
+      "meaningVi": "Feature flag (cờ tính năng): một công tắc trong cấu hình hoặc dịch vụ riêng, cho phép bật hay tắt một tính năng cho một số hoặc tất cả người dùng mà không cần deploy lại mã.",
+      "definitionEn": "A setting in the software that lets a team switch a feature on or off for some or all users without releasing new code.",
+      "senseNoteVi": "Feature flag tách việc deploy mã khỏi việc phát hành tính năng: mã có thể đã nằm trên production nhưng tính năng còn ẩn (\"dark launch\"). Dùng để bật dần cho 1% người dùng, chạy A/B test, hoặc tắt nhanh khi có sự cố (kill switch). Điều cần nhớ: flag cũ phải được dọn dẹp (remove the flag) để tránh \"flag debt\" làm mã rối. Khác với canary release: flag điều khiển tính năng, canary điều khiển phiên bản mã chạy trên máy nào.",
+      "synonyms": [
+        {
+          "word": "feature toggle",
+          "meaningVi": "công tắc tính năng",
+          "partOfSpeech": "NOUN",
+          "note": "Exactly the same meaning; toggle is the older, very common term, and flag is more common in modern tooling. Both are understood everywhere.",
+          "example": "We use a feature toggle to hide the new dashboard from customers."
+        },
+        {
+          "word": "feature switch",
+          "meaningVi": "công tắc tính năng",
+          "partOfSpeech": "NOUN",
+          "note": "Same meaning, less frequent. Sounds more physical, like a real switch.",
+          "example": "The feature switch for dark mode is still off in production."
+        },
+        {
+          "word": "kill switch",
+          "meaningVi": "công tắc ngắt khẩn cấp",
+          "partOfSpeech": "NOUN",
+          "note": "Narrower: a flag whose purpose is to shut something off fast in an emergency. All kill switches are flags, but most flags are not kill switches.",
+          "example": "We added a kill switch so support can disable the integration instantly."
+        },
+        {
+          "word": "config flag",
+          "meaningVi": "cờ cấu hình",
+          "partOfSpeech": "NOUN",
+          "note": "Broader and less precise: any configuration option. A feature flag specifically controls whether users can see a feature.",
+          "example": "Set the config flag to true to log requests in more detail."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "behind a feature flag",
+          "meaningVi": "nằm sau feature flag",
+          "example": "The new search is still behind a feature flag, so only our own team can see it.",
+          "exampleVi": "Chức năng tìm kiếm mới vẫn nằm sau feature flag, nên chỉ đội của chúng ta nhìn thấy.",
+          "highlights": [
+            "behind a feature flag"
+          ]
+        },
+        {
+          "phrase": "turn on / turn off a feature flag",
+          "meaningVi": "bật / tắt một feature flag",
+          "example": "Support turned off the feature flag within a minute of the first complaint.",
+          "exampleVi": "Bộ phận hỗ trợ đã tắt feature flag trong vòng một phút sau lời phàn nàn đầu tiên.",
+          "highlights": [
+            "turned off the feature flag"
+          ]
+        },
+        {
+          "phrase": "roll out with a feature flag",
+          "meaningVi": "phát hành dần bằng feature flag",
+          "example": "We rolled out the new pricing page with a feature flag, starting with ten percent of visitors.",
+          "exampleVi": "Chúng tôi phát hành dần trang giá mới bằng feature flag, bắt đầu từ mười phần trăm khách truy cập.",
+          "highlights": [
+            "with a feature flag"
+          ]
+        },
+        {
+          "phrase": "remove a feature flag",
+          "meaningVi": "gỡ một feature flag",
+          "example": "Remember to remove the feature flag once the feature is fully released.",
+          "exampleVi": "Nhớ gỡ feature flag khi tính năng đã được phát hành hoàn toàn.",
+          "highlights": [
+            "remove the feature flag"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request description",
+          "en": "I put the whole change behind a feature flag, so we can merge today and enable it after the demo.",
+          "vi": "Tôi đặt toàn bộ thay đổi này sau một feature flag, nên chúng ta có thể merge hôm nay và bật nó sau buổi demo.",
+          "highlights": [
+            "feature flag"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel",
+          "en": "The new recommendation engine is slowing the homepage; flip the feature flag off while we investigate.",
+          "vi": "Công cụ gợi ý mới đang làm chậm trang chủ; hãy tắt feature flag trong lúc chúng ta điều tra.",
+          "highlights": [
+            "feature flag"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint retrospective",
+          "en": "We now have forty feature flags in the code and nobody knows which are still needed, so cleaning them up is our next task.",
+          "vi": "Hiện mã nguồn có bốn mươi feature flag và không ai biết cái nào còn cần, nên dọn chúng là việc tiếp theo của chúng ta.",
+          "highlights": [
+            "feature flags"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a useful tool or technology",
+          "en": "One tool I like is a feature flag, a kind of switch that lets us show a new feature to a few users first, which saves us from big mistakes.",
+          "vi": "Một công cụ tôi thích là feature flag, một loại công tắc cho phép chúng tôi cho vài người dùng xem tính năng mới trước, giúp tránh những sai lầm lớn.",
+          "highlights": [
+            "feature flag"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – innovation and consumers",
+          "en": "By using a feature flag to test new services with a limited audience, companies can gather feedback quickly and reduce the damage caused by unsuccessful launches.",
+          "vi": "Bằng cách dùng feature flag để thử dịch vụ mới với một nhóm khán giả giới hạn, các công ty có thể thu thập phản hồi nhanh và giảm thiệt hại do những lần ra mắt không thành công.",
+          "highlights": [
+            "feature flag"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home electronics",
+          "en": "My phone has a hidden feature flag, I think, because my friend sees the new camera mode and I still don't.",
+          "vi": "Tôi nghĩ điện thoại của mình có một feature flag ẩn, vì bạn tôi thấy chế độ camera mới còn tôi thì chưa.",
+          "highlights": [
+            "feature flag"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "hard-coded behaviour",
+          "meaningVi": "hành vi cố định trong mã",
+          "note": "The feature is always on and can be changed only by releasing new code."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "feature flag",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cờ tính năng"
+    },
+    {
+      "word": "feature toggle",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "công tắc tính năng"
+    },
+    {
+      "word": "flag",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đánh dấu; gắn cờ"
+    },
+    {
+      "word": "flagged",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được gắn cờ / chạy sau feature flag"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "put / hide + something + behind a feature flag",
+      "example": "We hid the beta behind a feature flag.",
+      "exampleVi": "Chúng tôi giấu bản beta sau một feature flag."
+    },
+    {
+      "pattern": "enable / disable + feature flag + for + group",
+      "example": "Enable the feature flag for internal users first.",
+      "exampleVi": "Hãy bật feature flag cho người dùng nội bộ trước."
+    },
+    {
+      "pattern": "feature flag + cleanup / debt",
+      "example": "Old feature flags create technical debt.",
+      "exampleVi": "Các feature flag cũ tạo ra nợ kỹ thuật."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We use a flag feature to hide the page.",
+      "correct": "We use a feature flag to hide the page.",
+      "explanationVi": "Trật tự đúng là feature flag (danh từ bổ nghĩa đứng trước), không phải flag feature."
+    },
+    {
+      "incorrect": "The feature flags is on.",
+      "correct": "The feature flag is on.",
+      "explanationVi": "Số ít/số nhiều: a feature flag is on; the feature flags are on."
+    },
+    {
+      "incorrect": "We deploy the feature with the feature flag on a release.",
+      "correct": "We released the code with the feature flag off.",
+      "explanationVi": "Điểm của flag là có thể deploy mã khi tính năng còn tắt; nói rõ trạng thái flag on/off."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "canary release",
+      "explanationVi": "Canary release gửi phiên bản mã mới đến một phần máy chủ hoặc người dùng. Feature flag bật/tắt một tính năng trong cùng một phiên bản, không cần deploy mới.",
+      "example": "A feature flag can turn the feature off instantly, but a canary release controls which servers run the new build."
+    },
+    {
+      "word": "flag (động từ)",
+      "explanationVi": "To flag là đánh dấu để chú ý (flag an issue in a review). Feature flag là một công tắc cấu hình; không liên quan đến việc đánh dấu một vấn đề.",
+      "example": "I flagged the unsafe code in the review, and the team put the change behind a feature flag."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard engineering and product vocabulary, used in code reviews, release planning and architecture documents. Product managers use it too.",
+  "ukUsNote": "Same in British and American English. Feature: UK /ˈfiː.tʃə/, US /ˈfiː.tʃɚ/.",
+  "mnemonic": "Flag = lá cờ cắm trên tính năng: cờ lên là tính năng bật, cờ xuống là tắt. Không cần xây lại \"tòa nhà\" (deploy), chỉ đổi cờ.",
+  "usageNotes": [
+    "Flag nên có người chịu trách nhiệm và ngày dọn dẹp (expiry date) để tránh flag debt.",
+    "Khi viết test, hãy kiểm tra cả hai trạng thái flag on và flag off.",
+    "Hỏi phỏng vấn thường gặp: \"How would you roll out a risky feature safely?\" – trả lời với feature flag và canary release."
+  ],
+  "relatedWords": [
+    "canary release",
+    "kill switch",
+    "A/B testing",
+    "dark launch",
+    "technical debt",
+    "roll out"
+  ],
+  "tags": [
+    "deployment",
+    "release",
+    "configuration"
+  ]
+}

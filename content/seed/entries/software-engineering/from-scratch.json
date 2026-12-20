@@ -1,0 +1,243 @@
+{
+  "headword": "from scratch",
+  "lemma": "from scratch",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Build versus reuse",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/frəm ˈskrætʃ/",
+    "us": "/frəm ˈskrætʃ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "from"
+        ],
+        "notesVi": "Trạng ngữ cụm: đứng cuối câu hoặc sau động từ chính: build X from scratch, start from scratch, rewrite from scratch. Không dùng \"from zero\" hay \"from the scratch\"."
+      },
+      "meaningVi": "Từ đầu, từ con số không (from scratch): làm hoặc bắt đầu một việc từ đầu, không dựa vào cái đã có sẵn.",
+      "definitionEn": "Starting something completely new, without using anything that was already made.",
+      "senseNoteVi": "Phổ biến trong cả kỹ thuật lẫn đời thường (nấu ăn từ nguyên liệu thô, học từ đầu). Trong dev, rewrite from scratch là việc rủi ro và tốn kém nên thường bị cân nhắc kỹ; build from scratch ngược với dùng thư viện, framework hoặc giải pháp có sẵn.",
+      "synonyms": [
+        {
+          "word": "from the ground up",
+          "meaningVi": "từ nền móng",
+          "partOfSpeech": "PHRASE",
+          "note": "Stresses building every layer carefully, often with the idea of a thorough design. From scratch only says nothing existing is reused.",
+          "example": "The team rebuilt the platform from the ground up."
+        },
+        {
+          "word": "from zero",
+          "meaningVi": "từ con số không",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal and less common. It is usually about starting a count or level, not building something.",
+          "example": "We started the project from zero users."
+        },
+        {
+          "word": "anew",
+          "meaningVi": "làm lại từ đầu",
+          "partOfSpeech": "ADVERB",
+          "note": "Literary and formal. It describes starting again, not necessarily without existing parts.",
+          "example": "The report urged the board to think anew about its strategy."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "build something from scratch",
+          "meaningVi": "xây dựng cái gì từ đầu",
+          "example": "It took two engineers a year to build the scheduler from scratch.",
+          "exampleVi": "Hai kỹ sư mất một năm để xây dựng scheduler từ đầu.",
+          "highlights": [
+            "build the scheduler from scratch"
+          ]
+        },
+        {
+          "phrase": "start from scratch",
+          "meaningVi": "bắt đầu lại từ đầu",
+          "example": "The migration failed halfway, so we had to start from scratch.",
+          "exampleVi": "Migration thất bại giữa chừng, nên chúng tôi phải bắt đầu lại từ đầu.",
+          "highlights": [
+            "start from scratch"
+          ]
+        },
+        {
+          "phrase": "rewrite from scratch",
+          "meaningVi": "viết lại từ đầu",
+          "example": "Rewriting the billing service from scratch would be risky and slow.",
+          "exampleVi": "Viết lại dịch vụ billing từ đầu sẽ rủi ro và chậm.",
+          "highlights": [
+            "Rewriting the billing service from scratch"
+          ]
+        },
+        {
+          "phrase": "learn from scratch",
+          "meaningVi": "học từ đầu",
+          "example": "She learned Rust from scratch in three months.",
+          "exampleVi": "Cô ấy học Rust từ đầu trong ba tháng.",
+          "highlights": [
+            "learned Rust from scratch"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Do we really need to write our own authentication from scratch, when a mature library already covers every case we need?",
+          "vi": "Chúng ta có thật sự cần tự viết authentication từ đầu, khi đã có một thư viện trưởng thành bao quát mọi trường hợp cần thiết không?",
+          "highlights": [
+            "from scratch"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Tech debt discussion",
+          "en": "Rewriting the legacy module from scratch sounds tempting, but I'd rather refactor it step by step and keep shipping.",
+          "vi": "Viết lại module cũ từ đầu nghe hấp dẫn, nhưng tôi thích refactor từng bước và vẫn tiếp tục ship hơn.",
+          "highlights": [
+            "from scratch"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding a new team",
+          "en": "To set up the environment from scratch, follow the README and run the bootstrap script on a clean machine.",
+          "vi": "Để dựng môi trường từ đầu, hãy làm theo README và chạy script bootstrap trên một máy sạch.",
+          "highlights": [
+            "from scratch"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a meal you cooked",
+          "en": "I made the pasta from scratch, including the dough, and it was messy, but my family loved it.",
+          "vi": "Tôi làm món mì ống từ đầu, kể cả nhào bột, và nó khá bừa bộn nhưng gia đình tôi rất thích.",
+          "highlights": [
+            "from scratch"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – lifelong learning",
+          "en": "Adults who change careers often have to learn new skills from scratch, so flexible evening courses are essential.",
+          "vi": "Những người trưởng thành đổi nghề thường phải học kỹ năng mới từ đầu, nên các khóa học buổi tối linh hoạt là rất cần thiết.",
+          "highlights": [
+            "from scratch"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home baking",
+          "en": "I baked the birthday cake from scratch this year instead of buying a mix.",
+          "vi": "Năm nay tôi nướng bánh sinh nhật từ đầu thay vì mua bột trộn sẵn.",
+          "highlights": [
+            "from scratch"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "off the shelf",
+          "meaningVi": "có sẵn, mua về dùng",
+          "note": "Using a ready-made product or component instead of building one."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "scratch",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "vết xước; điểm xuất phát (trong cụm)"
+    },
+    {
+      "word": "scratch",
+      "partOfSpeech": "VERB",
+      "meaningVi": "cào, gãi, làm xước"
+    },
+    {
+      "word": "scratch-built",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "tự chế từ đầu"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "build / write + object + from scratch",
+      "example": "We built the CLI from scratch.",
+      "exampleVi": "Chúng tôi xây dựng CLI từ đầu."
+    },
+    {
+      "pattern": "start (over) from scratch",
+      "example": "If the data is corrupted, we start over from scratch.",
+      "exampleVi": "Nếu dữ liệu bị hỏng, chúng ta làm lại từ đầu."
+    },
+    {
+      "pattern": "do not have to + V + from scratch",
+      "example": "You don't have to configure everything from scratch.",
+      "exampleVi": "Bạn không phải cấu hình mọi thứ từ đầu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We built it from the scratch.",
+      "correct": "We built it from scratch.",
+      "explanationVi": "Không dùng mạo từ the trong cụm cố định from scratch."
+    },
+    {
+      "incorrect": "We started from zero.",
+      "correct": "We started from scratch.",
+      "explanationVi": "Với nghĩa làm lại từ đầu, from scratch tự nhiên hơn from zero."
+    },
+    {
+      "incorrect": "He made the cake of scratch.",
+      "correct": "He made the cake from scratch.",
+      "explanationVi": "Giới từ cố định là from."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "off the shelf",
+      "explanationVi": "Off the shelf: dùng sản phẩm có sẵn. From scratch: tự làm hoàn toàn từ đầu. Hai cụm đối lập nhau.",
+      "example": "We bought an off-the-shelf CRM instead of building one from scratch."
+    },
+    {
+      "word": "from the ground up",
+      "explanationVi": "From the ground up: xây dựng toàn bộ từ nền móng, thường nhấn mạnh thiết kế kỹ lưỡng; from scratch chỉ nói không tái sử dụng gì.",
+      "example": "The new engine was designed from the ground up for speed."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thông dụng cả văn nói và viết, kể cả trong email và design doc.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. Cụm bắt nguồn từ vạch xuất phát \"scratch line\" trong thể thao.",
+  "mnemonic": "Scratch = vạch kẻ xuất phát trên mặt đất: from scratch = xuất phát từ vạch đầu tiên, chưa có gì.",
+  "usageNotes": [
+    "Trong thảo luận kiến trúc, \"build vs buy vs reuse\" thường được đặt cạnh from scratch.",
+    "Tránh rewrite from scratch nếu có thể refactor dần; đây là một bài học kinh điển trong ngành.",
+    "Dùng được cả nghĩa bóng (học từ đầu, làm lại cuộc đời từ đầu)."
+  ],
+  "relatedWords": [
+    "off the shelf",
+    "reinvent the wheel",
+    "greenfield",
+    "rewrite",
+    "boilerplate"
+  ],
+  "tags": [
+    "design",
+    "build-vs-buy"
+  ]
+}

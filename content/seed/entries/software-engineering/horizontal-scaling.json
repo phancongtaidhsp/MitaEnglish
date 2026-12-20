@@ -1,0 +1,250 @@
+{
+  "headword": "horizontal scaling",
+  "lemma": "horizontal scaling",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Adding more machines",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌhɒr.ɪˈzɒn.təl ˈskeɪ.lɪŋ/",
+    "us": "/ˌhɔːr.əˈzɑːn.t̬əl ˈskeɪ.lɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "across"
+        ],
+        "notesVi": "Danh từ ghép không đếm được; động từ tương ứng: scale horizontally / scale out. Đối lập là vertical scaling (scale up). Mẫu: scale horizontally across nodes."
+      },
+      "meaningVi": "Mở rộng theo chiều ngang (horizontal scaling): tăng khả năng chịu tải bằng cách thêm nhiều máy hoặc instance chạy song song, thay vì làm một máy mạnh hơn.",
+      "definitionEn": "Increasing the capacity of a system by adding more machines or copies of a service that share the work.",
+      "senseNoteVi": "So với \"scale up\" (vertical scaling): tăng CPU/RAM cho một máy. Horizontal scaling (còn gọi scale out) thường kết hợp load balancer và dịch vụ stateless; dữ liệu có trạng thái (database) khó hơn, cần sharding hoặc replication. Ưu điểm: không có giới hạn của một máy, chịu lỗi tốt; nhược điểm: phức tạp hơn.",
+      "synonyms": [
+        {
+          "word": "scaling out",
+          "meaningVi": "mở rộng ra (thêm máy)",
+          "partOfSpeech": "NOUN",
+          "note": "The most common everyday synonym; it is the exact opposite of scaling up.",
+          "example": "We are scaling out the API tier before the campaign."
+        },
+        {
+          "word": "scale-out architecture",
+          "meaningVi": "kiến trúc mở rộng ngang",
+          "partOfSpeech": "NOUN",
+          "note": "Refers to a whole design built to grow by adding nodes, while horizontal scaling names the action.",
+          "example": "A scale-out architecture suits unpredictable growth."
+        },
+        {
+          "word": "elastic scaling",
+          "meaningVi": "co giãn đàn hồi",
+          "partOfSpeech": "NOUN",
+          "note": "Stresses that capacity grows and shrinks automatically with load; it can be horizontal or vertical.",
+          "example": "Elastic scaling reduces costs at night."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "support horizontal scaling",
+          "meaningVi": "hỗ trợ mở rộng ngang",
+          "example": "The new service must support horizontal scaling without sticky sessions.",
+          "exampleVi": "Dịch vụ mới phải hỗ trợ mở rộng ngang mà không cần sticky session.",
+          "highlights": [
+            "support horizontal scaling"
+          ]
+        },
+        {
+          "phrase": "rely on horizontal scaling",
+          "meaningVi": "dựa vào mở rộng ngang",
+          "example": "We rely on horizontal scaling rather than buying bigger servers.",
+          "exampleVi": "Chúng tôi dựa vào mở rộng ngang thay vì mua máy chủ mạnh hơn.",
+          "highlights": [
+            "rely on horizontal scaling"
+          ]
+        },
+        {
+          "phrase": "horizontal scaling versus vertical scaling",
+          "meaningVi": "mở rộng ngang so với mở rộng dọc",
+          "example": "The interview asked about horizontal scaling versus vertical scaling for a database.",
+          "exampleVi": "Buổi phỏng vấn hỏi về mở rộng ngang và mở rộng dọc đối với cơ sở dữ liệu.",
+          "highlights": [
+            "horizontal scaling versus vertical scaling"
+          ]
+        },
+        {
+          "phrase": "scale horizontally",
+          "meaningVi": "mở rộng theo chiều ngang",
+          "example": "Stateless services scale horizontally with almost no code changes.",
+          "exampleVi": "Các dịch vụ stateless mở rộng ngang gần như không cần đổi code.",
+          "highlights": [
+            "scale horizontally"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "System design interview",
+          "en": "The simplest way to handle ten times the traffic is horizontal scaling: put the stateless API behind a load balancer and add pods.",
+          "vi": "Cách đơn giản nhất để chịu gấp mười lần lưu lượng là horizontal scaling: đặt API stateless sau load balancer và thêm pod.",
+          "highlights": [
+            "horizontal scaling"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "Horizontal scaling won't help here, because every instance still writes to the same primary database.",
+          "vi": "Horizontal scaling không giúp được ở đây, vì mọi instance vẫn ghi vào cùng một database chính.",
+          "highlights": [
+            "Horizontal scaling"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Kubernetes capacity planning",
+          "en": "Enable the horizontal pod autoscaler, so we get horizontal scaling based on CPU instead of waking someone up.",
+          "vi": "Hãy bật horizontal pod autoscaler để có horizontal scaling theo CPU thay vì phải đánh thức ai đó.",
+          "highlights": [
+            "horizontal scaling"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Growth of companies",
+          "en": "When a business grows quickly, it's often easier to add more small teams than to make one team bigger, and that's like horizontal scaling in software.",
+          "vi": "Khi doanh nghiệp tăng trưởng nhanh, thường dễ hơn khi thêm nhiều đội nhỏ thay vì làm một đội lớn hơn, giống horizontal scaling trong phần mềm.",
+          "highlights": [
+            "horizontal scaling"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – the cloud and economic growth",
+          "en": "Cloud providers make horizontal scaling affordable, allowing start-ups to serve millions of users without owning a single server.",
+          "vi": "Các nhà cung cấp đám mây làm horizontal scaling trở nên rẻ, cho phép start-up phục vụ hàng triệu người dùng mà không sở hữu máy chủ nào.",
+          "highlights": [
+            "horizontal scaling"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Restaurant analogy",
+          "en": "A busy restaurant can use horizontal scaling by opening more tables in a second room instead of making one chef cook faster.",
+          "vi": "Một nhà hàng đông khách có thể mở rộng ngang bằng cách mở thêm bàn ở phòng thứ hai thay vì bắt một đầu bếp nấu nhanh hơn.",
+          "highlights": [
+            "horizontal scaling"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "vertical scaling",
+          "meaningVi": "mở rộng theo chiều dọc",
+          "note": "Adding more CPU or memory to a single machine."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "scale",
+      "partOfSpeech": "VERB",
+      "meaningVi": "mở rộng quy mô"
+    },
+    {
+      "word": "scaling",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc mở rộng quy mô"
+    },
+    {
+      "word": "horizontal",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "ngang"
+    },
+    {
+      "word": "horizontally",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "theo chiều ngang"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "scale + horizontally",
+      "example": "Workers scale horizontally with queue size.",
+      "exampleVi": "Các worker mở rộng ngang theo kích thước hàng đợi."
+    },
+    {
+      "pattern": "horizontal scaling + of + component",
+      "example": "Horizontal scaling of the cache cluster took two hours to set up.",
+      "exampleVi": "Việc mở rộng ngang cụm cache mất hai giờ thiết lập."
+    },
+    {
+      "pattern": "go for horizontal scaling",
+      "example": "We went for horizontal scaling because the budget for bigger servers was gone.",
+      "exampleVi": "Chúng tôi chọn mở rộng ngang vì hết ngân sách mua máy chủ lớn hơn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Horizontal scaling means making one server stronger.",
+      "correct": "Horizontal scaling means adding more servers; making one server stronger is vertical scaling.",
+      "explanationVi": "Hai khái niệm hay bị đảo ngược."
+    },
+    {
+      "incorrect": "We horizontal scale the service.",
+      "correct": "We scale the service horizontally. / We use horizontal scaling.",
+      "explanationVi": "Horizontal là tính từ; làm trạng từ phải là horizontally."
+    },
+    {
+      "incorrect": "Horizontal scalings are expensive.",
+      "correct": "Horizontal scaling is expensive.",
+      "explanationVi": "Scaling là danh từ không đếm được trong nghĩa này."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "scale up",
+      "explanationVi": "Scale up thường là tăng tài nguyên cho cùng một máy (vertical scaling), dù đôi khi cũng dùng chung chung là \"tăng quy mô\". Horizontal scaling (scale out) là thêm máy.",
+      "example": "We scaled up the database to 64 GB, then scaled out the web tier with five more pods."
+    },
+    {
+      "word": "load balancing",
+      "explanationVi": "Load balancing là phân phối request giữa các máy; nó cho phép horizontal scaling hoạt động chứ không phải là chính việc mở rộng.",
+      "example": "Load balancing makes horizontal scaling usable."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ kiến trúc hệ thống; phổ biến trong phỏng vấn system design và tài liệu của nhà cung cấp cloud.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. US phát âm horizontal /ˌhɔːr.əˈzɑːn.t̬əl/.",
+  "mnemonic": "Horizontal = nằm ngang: nhìn sơ đồ, bạn thêm nhiều hộp \"sang bên cạnh\"; vertical = chồng cao lên một hộp.",
+  "usageNotes": [
+    "Dịch vụ stateless dễ horizontal scaling nhất; session phải để ở Redis hoặc dùng token.",
+    "Với database, horizontal scaling thường nghĩa là read replica hoặc sharding.",
+    "Khi nói về giới hạn: \"We've hit the ceiling of vertical scaling, so it's time to scale out.\""
+  ],
+  "relatedWords": [
+    "vertical scaling",
+    "scale out",
+    "autoscaling",
+    "sharding",
+    "load balancer"
+  ],
+  "tags": [
+    "performance",
+    "scaling",
+    "architecture"
+  ]
+}

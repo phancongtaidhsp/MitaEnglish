@@ -1,0 +1,335 @@
+{
+  "headword": "backfill",
+  "lemma": "backfill",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Data",
+  "subtopic": "Filling in missing historical data",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈbæk.fɪl/",
+    "us": "/ˈbæk.fɪl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "backfills",
+          "pastSimple": "backfilled",
+          "pastParticiple": "backfilled",
+          "presentParticiple": "backfilling",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "with",
+          "from"
+        ],
+        "notesVi": "Ngoại động từ: backfill + dữ liệu/bảng/cột (backfill the data, backfill a column). Có thể dùng làm danh từ: run a backfill (chạy một job backfill). Thường đi với giới từ with (backfill the column with default values) hoặc from (backfill from the archive)."
+      },
+      "meaningVi": "Backfill (điền bù dữ liệu): chạy xử lý hồi tố để điền hoặc tính lại dữ liệu cũ còn thiếu sau khi thêm cột, sửa lỗi hoặc sau sự cố.",
+      "definitionEn": "To add missing or corrected data for past time periods by running a process on old records after a change or a failure.",
+      "senseNoteVi": "Rất phổ biến trong data engineering và migration. Khi thêm một cột mới, các dòng cũ chưa có giá trị, nên cần một job backfill để điền. Sau sự cố pipeline, ta backfill các giờ/ngày bị mất. Nên làm theo lô nhỏ và idempotent để không làm quá tải database hay tạo dữ liệu trùng.",
+      "synonyms": [
+        {
+          "word": "repopulate",
+          "meaningVi": "điền lại dữ liệu",
+          "partOfSpeech": "VERB",
+          "note": "Describes filling a table or cache again from a source. Backfill stresses that the missing part is in the past.",
+          "example": "We had to repopulate the search index from the main database."
+        },
+        {
+          "word": "reprocess",
+          "meaningVi": "xử lý lại",
+          "partOfSpeech": "VERB",
+          "note": "Wider meaning: run the same processing again on data that was already handled. Backfill is for data that is missing or wrong.",
+          "example": "The team will reprocess last week's events after the parser fix."
+        },
+        {
+          "word": "replay",
+          "meaningVi": "phát lại (sự kiện)",
+          "partOfSpeech": "VERB",
+          "note": "Used mainly for events or messages in a log such as Kafka. A backfill may use a replay, but it can also read from tables or files.",
+          "example": "They replayed the events from the topic to rebuild the totals."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "backfill the data",
+          "meaningVi": "backfill dữ liệu",
+          "example": "We need to backfill the data for the three days when the exporter was down.",
+          "exampleVi": "Chúng ta cần backfill dữ liệu cho ba ngày mà exporter bị ngừng.",
+          "highlights": [
+            "backfill the data"
+          ]
+        },
+        {
+          "phrase": "backfill a column",
+          "meaningVi": "backfill một cột",
+          "example": "After adding the column, we will backfill it with the plan type of each customer.",
+          "exampleVi": "Sau khi thêm cột, chúng tôi sẽ backfill nó bằng loại gói của từng khách hàng.",
+          "highlights": [
+            "backfill it"
+          ]
+        },
+        {
+          "phrase": "run a backfill",
+          "meaningVi": "chạy một job backfill",
+          "example": "I'll run a backfill tonight, when traffic is low.",
+          "exampleVi": "Tối nay tôi sẽ chạy một job backfill, lúc lưu lượng thấp.",
+          "highlights": [
+            "run a backfill"
+          ]
+        },
+        {
+          "phrase": "backfill missing records",
+          "meaningVi": "backfill các bản ghi bị thiếu",
+          "example": "The script can backfill missing records in batches of ten thousand.",
+          "exampleVi": "Script có thể backfill các bản ghi bị thiếu theo từng lô mười nghìn.",
+          "highlights": [
+            "backfill missing records"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Database migration review",
+          "en": "Once the new status column is deployed, we'll backfill the old orders in small batches so the primary database stays responsive.",
+          "vi": "Khi cột status mới được deploy, chúng tôi sẽ backfill các đơn hàng cũ theo từng lô nhỏ để database chính vẫn phản hồi tốt.",
+          "highlights": [
+            "backfill"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-incident follow-up",
+          "en": "The metrics pipeline lost two hours of data during the outage, so Linh is going to backfill the gap from the raw logs tomorrow morning.",
+          "vi": "Pipeline metrics mất hai giờ dữ liệu trong lúc sự cố, nên sáng mai Linh sẽ backfill khoảng trống đó từ log gốc.",
+          "highlights": [
+            "backfill"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you solved a problem at work",
+          "en": "Last year a report showed empty numbers for old customers, and I fixed it by writing a small script to backfill the missing values, which saved the whole team a lot of manual work.",
+          "vi": "Năm ngoái một báo cáo hiển thị số liệu trống cho khách hàng cũ, và tôi sửa bằng cách viết một script nhỏ để backfill các giá trị còn thiếu, giúp cả nhóm đỡ rất nhiều việc thủ công.",
+          "highlights": [
+            "backfill"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – data and decision-making",
+          "en": "Before a government can rely on statistics to plan hospitals, analysts must backfill any gaps in older records, otherwise trends will look more positive or negative than they really are.",
+          "vi": "Trước khi chính phủ có thể dựa vào số liệu thống kê để quy hoạch bệnh viện, các nhà phân tích phải bổ sung những khoảng trống trong hồ sơ cũ, nếu không xu hướng sẽ trông tích cực hay tiêu cực hơn thực tế.",
+          "highlights": [
+            "backfill"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Photo album",
+          "en": "I forgot to caption my photos during the trip, so this weekend I'm going to backfill them while I still remember the places.",
+          "vi": "Tôi quên ghi chú ảnh trong chuyến đi, nên cuối tuần này tôi sẽ điền bù khi vẫn còn nhớ các địa điểm.",
+          "highlights": [
+            "backfill"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "backfills",
+          "pastSimple": "backfilled",
+          "pastParticiple": "backfilled",
+          "presentParticiple": "backfilling",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Ngoại động từ: backfill + vị trí/người (backfill a role, backfill her position). Nghĩa này dùng trong quản lý nhân sự và nói nhiều ở môi trường công ty Mỹ."
+      },
+      "meaningVi": "Tuyển người thay thế vào vị trí của ai đó đã nghỉ hoặc chuyển đi.",
+      "definitionEn": "To hire or move someone into a job that another person has left, so the work is still covered.",
+      "senseNoteVi": "Nghĩa phổ biến trong họp nhân sự và headcount planning. Thường nói backfill a role / a position / for someone. Khác với tuyển thêm người mới: backfill nghĩa là thay cho vị trí đã có.",
+      "synonyms": [
+        {
+          "word": "replace",
+          "meaningVi": "thay thế",
+          "partOfSpeech": "VERB",
+          "note": "The most general word. Replace can talk about people or things, while backfill is only about filling a job that someone left.",
+          "example": "We have to replace the lead engineer who is moving to another team."
+        },
+        {
+          "word": "fill the vacancy",
+          "meaningVi": "lấp chỗ trống",
+          "partOfSpeech": "PHRASE",
+          "note": "A more formal and neutral way to say the same thing, often used by HR.",
+          "example": "HR hopes to fill the vacancy before the end of the quarter."
+        },
+        {
+          "word": "cover for",
+          "meaningVi": "làm thay",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Usually temporary: someone does the work while a colleague is away. Backfill suggests a longer arrangement.",
+          "example": "Minh will cover for Hoa while she is on leave."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "backfill a role",
+          "meaningVi": "tuyển người thay vào một vị trí",
+          "example": "The manager asked for approval to backfill a role on the platform team.",
+          "exampleVi": "Quản lý xin phê duyệt để tuyển người thay vào một vị trí ở nhóm platform.",
+          "highlights": [
+            "backfill a role"
+          ]
+        },
+        {
+          "phrase": "backfill a position",
+          "meaningVi": "lấp lại một vị trí",
+          "example": "They decided not to backfill the position until next year.",
+          "exampleVi": "Họ quyết định không tuyển người thay vào vị trí đó cho đến năm sau.",
+          "highlights": [
+            "backfill the position"
+          ]
+        },
+        {
+          "phrase": "backfill for someone",
+          "meaningVi": "thay thế ai đó",
+          "example": "We are hiring a contractor to backfill for Nam.",
+          "exampleVi": "Chúng tôi đang thuê một contractor để thay cho Nam.",
+          "highlights": [
+            "backfill for Nam"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team planning",
+          "en": "Since two people are leaving this quarter, we need to backfill both roles before the next big release.",
+          "vi": "Vì hai người sẽ nghỉ trong quý này, chúng ta cần tuyển người thay cho cả hai vị trí trước bản phát hành lớn tới.",
+          "highlights": [
+            "backfill"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Meeting with a manager",
+          "en": "Do we have budget to backfill Trang's position, or will her tasks be shared across the team?",
+          "vi": "Chúng ta có ngân sách để tuyển người thay vị trí của Trang không, hay công việc của chị sẽ được chia cho cả nhóm?",
+          "highlights": [
+            "backfill"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "backfill",
+      "partOfSpeech": "VERB",
+      "meaningVi": "điền bù dữ liệu cũ; tuyển người thay thế"
+    },
+    {
+      "word": "backfill",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "job/đợt backfill; vật liệu lấp đất (xây dựng)"
+    },
+    {
+      "word": "backfilling",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc backfill"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "backfill + data + with + value",
+      "example": "We backfilled the new column with the default plan.",
+      "exampleVi": "Chúng tôi đã backfill cột mới bằng gói mặc định."
+    },
+    {
+      "pattern": "backfill + from + source",
+      "example": "She backfilled the missing events from the archive.",
+      "exampleVi": "Cô ấy đã backfill các sự kiện bị thiếu từ kho lưu trữ."
+    },
+    {
+      "pattern": "backfill + a role / a position",
+      "example": "They plan to backfill the role in March.",
+      "exampleVi": "Họ định tuyển người thay vào vị trí đó vào tháng Ba."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We backfill-ed the table yesterday.",
+      "correct": "We backfilled the table yesterday.",
+      "explanationVi": "Quá khứ chỉ thêm -ed vào backfill, không dùng gạch nối."
+    },
+    {
+      "incorrect": "We need to backfill a new teammate for the project.",
+      "correct": "We need to hire a new teammate for the project. / We need to backfill Nam's role.",
+      "explanationVi": "Backfill chỉ dùng khi thay cho một vị trí đã trống, không dùng cho việc tuyển thêm người mới."
+    },
+    {
+      "incorrect": "Run the backfilling script every day.",
+      "correct": "Run the backfill script once, or schedule it as a one-off job.",
+      "explanationVi": "Danh từ ghép thường dùng backfill (backfill script/job), không dùng dạng -ing; backfill cũng thường là việc làm một lần."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "migrate",
+      "explanationVi": "Migrate là chuyển dữ liệu hoặc đổi cấu trúc sang chỗ/schema mới. Backfill là điền hoặc tính lại dữ liệu còn thiếu cho quá khứ, thường sau khi migration.",
+      "example": "We migrated the schema on Monday and backfilled the new field on Tuesday."
+    },
+    {
+      "word": "reprocess",
+      "explanationVi": "Reprocess là xử lý lại dữ liệu đã được xử lý (có thể vì logic đổi). Backfill nhấn mạnh phần dữ liệu quá khứ bị thiếu hoặc chưa từng được tính.",
+      "example": "After the bug fix we reprocessed all payments, but we only had to backfill the days the job never ran."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ kỹ thuật thông dụng trong data engineering và backend; nghĩa tuyển người thay thế là tiếng Anh công sở, đặc biệt là Mỹ. Khi nói với người ngoài ngành, có thể giải thích là fill in the missing data.",
+  "ukUsNote": "Same spelling and pronunciation in UK and US English. The meaning of replacing a person is more common in American business English; British speakers often say replace or recruit a replacement.",
+  "mnemonic": "Back (quay về phía sau) + fill (điền): điền lại cho khoảng thời gian đã qua, như lấp lại hố đất phía sau.",
+  "usageNotes": [
+    "Một backfill tốt nên idempotent, chia lô nhỏ và có thể dừng/chạy tiếp được.",
+    "Trước khi chạy backfill trên production, hãy thử trên một khoảng dữ liệu nhỏ và kiểm tra tải của database.",
+    "Trong tuyển dụng: backfill = thay cho vị trí cũ, còn new headcount = vị trí mới."
+  ],
+  "relatedWords": [
+    "migration",
+    "idempotent",
+    "batch job",
+    "data pipeline",
+    "headcount"
+  ],
+  "tags": [
+    "data",
+    "migration",
+    "pipeline",
+    "hiring"
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "headword": "verify",
+  "lemma": "verify",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Testing",
+  "subtopic": "Checking that software behaves correctly",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈver.ɪ.faɪ/",
+    "us": "/ˈver.ə.faɪ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "verifies",
+          "pastSimple": "verified",
+          "pastParticiple": "verified",
+          "presentParticiple": "verifying",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "with",
+          "against",
+          "that"
+        ],
+        "notesVi": "Ngoại động từ. Cấu trúc: verify + danh từ / verify that + mệnh đề / verify whether + mệnh đề; verify something with someone (xác nhận với ai); verify X against Y (đối chiếu X với Y). Danh từ: verification. Lưu ý: verify (kiểm tra xem đúng không) khác validate (kiểm tra có hợp lệ/phù hợp yêu cầu không)."
+      },
+      "meaningVi": "Xác minh, kiểm chứng: kiểm tra để chắc chắn rằng điều gì đó đúng, chính xác hoặc hoạt động như mong đợi.",
+      "definitionEn": "To check carefully that something is true, correct or working as expected, usually by testing or comparing it with evidence.",
+      "senseNoteVi": "Trong kỹ thuật phần mềm, verify dùng cho việc kiểm tra bằng test, log, checksum, chữ ký... để chắc chắn một điều khẳng định là đúng (verify the fix, verify the signature). Trong thư viện mock, verify còn là việc kiểm tra một hàm đã được gọi đúng cách. Ngoài ra dùng trong đời sống: xác minh danh tính, xác nhận thông tin.",
+      "synonyms": [
+        {
+          "word": "confirm",
+          "meaningVi": "xác nhận",
+          "partOfSpeech": "VERB",
+          "note": "More general and often just means saying something is true. Verify implies you actively checked evidence.",
+          "example": "Can you confirm that the migration finished without errors?"
+        },
+        {
+          "word": "check",
+          "meaningVi": "kiểm tra",
+          "partOfSpeech": "VERB",
+          "note": "Everyday and informal; it does not say how thorough the check was or that you reached a firm conclusion.",
+          "example": "I'll check the logs before I say anything."
+        },
+        {
+          "word": "validate",
+          "meaningVi": "xác thực, kiểm định",
+          "partOfSpeech": "VERB",
+          "note": "Often about input or a design meeting rules or needs. Verify is about whether a claim is actually true.",
+          "example": "The form validates each email address before it submits."
+        },
+        {
+          "word": "double-check",
+          "meaningVi": "kiểm tra lại",
+          "partOfSpeech": "VERB",
+          "note": "Informal; means checking a second time to be extra sure, not a formal verification step.",
+          "example": "Please double-check the config before you deploy."
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "verify the fix",
+          "meaningVi": "xác minh bản sửa lỗi",
+          "example": "QA will verify the fix on staging this afternoon.",
+          "exampleVi": "Bên QA sẽ xác minh bản sửa lỗi trên staging chiều nay.",
+          "highlights": [
+            "verify the fix"
+          ]
+        },
+        {
+          "phrase": "verify a signature",
+          "meaningVi": "xác minh chữ ký",
+          "example": "The service must verify the signature of every webhook before it trusts the payload.",
+          "exampleVi": "Dịch vụ phải xác minh chữ ký của mọi webhook trước khi tin vào payload.",
+          "highlights": [
+            "verify the signature"
+          ]
+        },
+        {
+          "phrase": "verify your identity",
+          "meaningVi": "xác minh danh tính của bạn",
+          "example": "The bank asked me to verify my identity with a passport.",
+          "exampleVi": "Ngân hàng yêu cầu tôi xác minh danh tính bằng hộ chiếu.",
+          "highlights": [
+            "verify my identity"
+          ]
+        },
+        {
+          "phrase": "independently verify",
+          "meaningVi": "tự mình xác minh (độc lập)",
+          "example": "We could not independently verify the customer's report, so we asked for a screenshot.",
+          "exampleVi": "Chúng tôi không thể tự xác minh báo cáo của khách hàng nên đã xin ảnh chụp màn hình.",
+          "highlights": [
+            "independently verify"
+          ]
+        },
+        {
+          "phrase": "verify that",
+          "meaningVi": "xác minh rằng",
+          "example": "After the rollback, verify that the error rate has dropped back to normal.",
+          "exampleVi": "Sau khi rollback, hãy xác minh rằng tỷ lệ lỗi đã giảm về bình thường.",
+          "highlights": [
+            "verify that"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Release checklist",
+          "en": "Before we close the ticket, someone needs to verify that the bug no longer happens in production.",
+          "vi": "Trước khi đóng ticket, cần có người xác minh rằng lỗi không còn xảy ra trên production.",
+          "highlights": [
+            "verify"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "The test only verifies that the function returns a value; it doesn't check whether the value is correct.",
+          "vi": "Test này chỉ xác minh rằng hàm trả về một giá trị; nó không kiểm tra giá trị đó có đúng hay không.",
+          "highlights": [
+            "verifies"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident follow-up",
+          "en": "I verified the backup by restoring it into a clean environment, and every table came back intact.",
+          "vi": "Tôi đã xác minh bản backup bằng cách khôi phục nó vào một môi trường sạch, và mọi bảng đều nguyên vẹn.",
+          "highlights": [
+            "verified"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you found false information online",
+          "en": "I always try to verify a story before I share it, so I usually search for the same news on two or three trusted websites.",
+          "vi": "Tôi luôn cố xác minh một câu chuyện trước khi chia sẻ, nên tôi thường tìm cùng một tin trên hai hoặc ba trang web đáng tin cậy.",
+          "highlights": [
+            "verify"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Media – fake news",
+          "en": "Social media platforms should be required to verify the identity of users who publish political advertisements, so that false claims can be traced to their source.",
+          "vi": "Các nền tảng mạng xã hội nên bị yêu cầu xác minh danh tính của người đăng quảng cáo chính trị, để những tuyên bố sai sự thật có thể được truy ra nguồn.",
+          "highlights": [
+            "verify"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Online shopping",
+          "en": "The delivery guy called to verify my address because the street number on the order looked wrong.",
+          "vi": "Anh giao hàng gọi để xác nhận địa chỉ của tôi vì số nhà trên đơn có vẻ sai.",
+          "highlights": [
+            "verify"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "assume",
+          "meaningVi": "cho rằng (mà không kiểm tra)",
+          "note": "To accept that something is true without checking it."
+        }
+      ],
+      "synonymException": null,
+      "collocationException": null
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "verify",
+      "partOfSpeech": "VERB",
+      "meaningVi": "xác minh"
+    },
+    {
+      "word": "verification",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự xác minh"
+    },
+    {
+      "word": "verifiable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có thể xác minh được"
+    },
+    {
+      "word": "verifiably",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách có thể kiểm chứng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "verify + that clause",
+      "example": "Please verify that the certificate has not expired.",
+      "exampleVi": "Hãy xác minh rằng chứng chỉ chưa hết hạn."
+    },
+    {
+      "pattern": "verify + something + with + someone",
+      "example": "I need to verify the budget with finance first.",
+      "exampleVi": "Tôi cần xác nhận ngân sách với bên tài chính trước."
+    },
+    {
+      "pattern": "verify + X + against + Y",
+      "example": "The script verifies each file against its checksum.",
+      "exampleVi": "Script đối chiếu từng tệp với checksum của nó."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please verify me the result.",
+      "correct": "Please verify the result for me. / Please verify the result.",
+      "explanationVi": "Verify không có hai tân ngữ trực tiếp như give; dùng verify + danh từ, thêm for someone nếu cần."
+    },
+    {
+      "incorrect": "I verified him about the deadline.",
+      "correct": "I checked with him about the deadline. / I verified the deadline with him.",
+      "explanationVi": "Người được hỏi đi sau with, không đứng ngay sau verify."
+    },
+    {
+      "incorrect": "We verify the input to be valid.",
+      "correct": "We validate the input. / We verify that the input is valid.",
+      "explanationVi": "Không dùng verify + to-V; dùng that-clause hoặc đổi sang validate khi nói về hợp lệ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "validate",
+      "explanationVi": "Verify: chắc chắn thứ gì đó đúng/đúng như mô tả (Did we build the thing right?). Validate: chắc chắn nó hợp lệ hoặc đáp ứng nhu cầu thật (Did we build the right thing?). Với dữ liệu nhập, người ta thường nói validate.",
+      "example": "We verify the build against the spec, then validate it with real users."
+    },
+    {
+      "word": "confirm",
+      "explanationVi": "Confirm thường chỉ là khẳng định hoặc xác nhận một thông tin; verify nhấn mạnh việc đã kiểm tra bằng chứng.",
+      "example": "Can you confirm the meeting time? I'll verify the room is free."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to slightly formal. Common in tech, banking and official procedures; in casual speech people say \"check\".",
+  "ukUsNote": "Same spelling. Stress is on the first syllable in both: /ˈver.ɪ.faɪ/ (UK), /ˈver.ə.faɪ/ (US).",
+  "mnemonic": "Ver- trong tiếng Latin là \"sự thật\" (như very, veritas). Verify = \"làm cho chắc là sự thật\".",
+  "usageNotes": [
+    "Trong báo cáo bug, \"verified\" thường là trạng thái sau khi QA xác nhận bản sửa lỗi hoạt động.",
+    "Trong nhắn tin công việc, \"Can you verify…?\" lịch sự hơn \"Check it\"."
+  ],
+  "relatedWords": [
+    "validate",
+    "assert",
+    "confirm",
+    "verification",
+    "double-check"
+  ],
+  "tags": [
+    "testing",
+    "qa",
+    "security"
+  ]
+}

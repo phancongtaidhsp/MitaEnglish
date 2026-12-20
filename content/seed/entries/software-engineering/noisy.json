@@ -1,0 +1,370 @@
+{
+  "headword": "noisy",
+  "lemma": "noisy",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Monitoring",
+  "subtopic": "Alerts, logs and signal versus noise",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈnɔɪ.zi/",
+    "us": "/ˈnɔɪ.zi/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": "noisier",
+        "superlative": "noisiest",
+        "prepositions": [],
+        "notesVi": "Tính từ, so sánh hơn noisier, nhất noisiest. Nghĩa kỹ thuật: dùng sau be/become (The alerts are noisy) hoặc trước danh từ (a noisy alert, noisy logs, a noisy test). Không dùng cho người nói nhiều theo nghĩa kỹ thuật."
+      },
+      "meaningVi": "Nhiễu, ồn (trong giám sát): sinh ra quá nhiều cảnh báo, log hoặc kết quả không hữu ích hoặc sai, khiến khó thấy tín hiệu thật.",
+      "definitionEn": "Producing a lot of unimportant or false signals, such as alerts or log lines, so the useful ones are hard to find.",
+      "senseNoteVi": "Trong monitoring, \"noisy\" là lời phàn nàn rất phổ biến: một cảnh báo noisy kêu liên tục (flapping) nhưng ít khi là sự cố thật, khiến người trực dần phớt lờ (alert fatigue). Cũng dùng cho log, dashboard, flaky test và dữ liệu có nhiều nhiễu. Đối lập là \"quiet\" hoặc \"high-signal\". Khác với \"noisy neighbours\" (hàng xóm ồn ào hoặc tài nguyên chung bị tenant khác chiếm).",
+      "synonyms": [
+        {
+          "word": "spammy",
+          "meaningVi": "gửi quá nhiều (không cần thiết)",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Informal and slightly negative; used for channels, bots and alerts that send too many messages. It does not suggest false signals as noisy does.",
+          "example": "The deploy bot is so spammy that nobody reads the channel anymore."
+        },
+        {
+          "word": "flaky",
+          "meaningVi": "chập chờn, lúc đúng lúc sai",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes something unreliable that sometimes passes and sometimes fails; a flaky test is often the cause of a noisy build, but the two are not the same.",
+          "example": "That flaky integration test fails one run in ten, so our CI feels noisy."
+        },
+        {
+          "word": "cluttered",
+          "meaningVi": "lộn xộn, đầy rác thông tin",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Focuses on too much visual or textual material, not on false alarms. Not used for alerts that fire wrongly.",
+          "example": "The dashboard is cluttered with graphs that nobody checks."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "noisy alerts",
+          "meaningVi": "các cảnh báo nhiễu",
+          "example": "We muted two noisy alerts that fired every night without any real impact.",
+          "exampleVi": "Chúng tôi đã tắt hai cảnh báo nhiễu kêu mỗi đêm mà không có ảnh hưởng thật nào.",
+          "highlights": [
+            "noisy alerts"
+          ]
+        },
+        {
+          "phrase": "noisy logs",
+          "meaningVi": "log nhiễu, nhiều rác",
+          "example": "Debug statements left in the code make the logs noisy and expensive to store.",
+          "exampleVi": "Các câu lệnh debug bị bỏ lại trong code làm log nhiễu và tốn kém khi lưu trữ.",
+          "highlights": [
+            "make the logs noisy"
+          ]
+        },
+        {
+          "phrase": "noisy tenant",
+          "meaningVi": "tenant ồn ào (chiếm nhiều tài nguyên dùng chung)",
+          "example": "On shared hosts, a noisy tenant can slow down every other workload.",
+          "exampleVi": "Trên máy chủ dùng chung, một tenant ồn ào có thể làm chậm mọi workload khác.",
+          "highlights": [
+            "noisy tenant"
+          ]
+        },
+        {
+          "phrase": "noisy data",
+          "meaningVi": "dữ liệu nhiễu",
+          "example": "Models trained on noisy data tend to learn the wrong patterns.",
+          "exampleVi": "Các mô hình huấn luyện trên dữ liệu nhiễu thường học sai quy luật.",
+          "highlights": [
+            "noisy data"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "On-call handover",
+          "en": "The paging rule for CPU is far too noisy; I got eleven pages last night and only one was a real problem.",
+          "vi": "Quy tắc báo động cho CPU quá nhiễu; tối qua tôi nhận mười một lần page mà chỉ có một cái là vấn đề thật.",
+          "highlights": [
+            "noisy"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "Our end-to-end suite has become noisy, so people just rerun the build instead of reading the failure.",
+          "vi": "Bộ test end-to-end của chúng ta trở nên nhiễu, nên mọi người chỉ chạy lại build thay vì đọc lỗi.",
+          "highlights": [
+            "noisy"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack channel clean-up",
+          "en": "Can we lower the log level in staging? Those info messages are so noisy that I can't spot the warnings.",
+          "vi": "Chúng ta hạ mức log ở staging được không? Mấy thông báo info nhiễu quá, tôi không thấy được các cảnh báo.",
+          "highlights": [
+            "noisy"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Information overload",
+          "en": "I think notifications on our phones are a bit noisy these days, so a lot of people just turn most of them off and miss the important ones.",
+          "vi": "Tôi nghĩ thông báo trên điện thoại dạo này hơi nhiễu, nên nhiều người tắt hết và bỏ lỡ cả những cái quan trọng.",
+          "highlights": [
+            "noisy"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – information overload",
+          "en": "Because social media feeds are so noisy, users struggle to distinguish reliable reports from trivial content.",
+          "vi": "Vì các bảng tin mạng xã hội quá nhiễu, người dùng khó phân biệt thông tin đáng tin cậy với nội dung vụn vặt.",
+          "highlights": [
+            "noisy"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone settings",
+          "en": "My fitness watch is too noisy; it buzzes every time I stand up, so I turned off half the alerts.",
+          "vi": "Đồng hồ thể thao của tôi nhiễu quá; nó rung mỗi lần tôi đứng dậy, nên tôi tắt một nửa thông báo.",
+          "highlights": [
+            "noisy"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "quiet",
+          "meaningVi": "ít nhiễu, yên tĩnh",
+          "note": "An alert system that rarely fires for no reason."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": "noisier",
+        "superlative": "noisiest",
+        "prepositions": [],
+        "notesVi": "Nghĩa thông thường: ồn ào. Dùng được cho người, nơi chốn, đồ vật: a noisy street, a noisy child, a noisy engine. Trạng từ: noisily."
+      },
+      "meaningVi": "Ồn ào, gây nhiều tiếng động.",
+      "definitionEn": "Making a lot of loud or unpleasant sound.",
+      "senseNoteVi": "Nghĩa gốc, rất thông dụng ở trình độ B1–B2. Dùng khi tả đường phố, quán, trẻ con, máy móc. Thường mang sắc thái hơi tiêu cực. Cụm cố định \"noisy neighbours\" đã có mục riêng.",
+      "synonyms": [
+        {
+          "word": "loud",
+          "meaningVi": "to (âm thanh)",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes the volume of a sound or of a person; a loud voice is not necessarily annoying, while noisy usually is.",
+          "example": "The music from the next room was so loud that I couldn't focus."
+        },
+        {
+          "word": "rowdy",
+          "meaningVi": "ồn ào, hay gây rối",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes people, often in groups, who are noisy and a little out of control; it is stronger and more informal.",
+          "example": "A rowdy group of fans celebrated outside the stadium."
+        },
+        {
+          "word": "boisterous",
+          "meaningVi": "náo nhiệt, ồn ào vui vẻ",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Formal and usually positive-neutral; describes lively, energetic noise, especially from people.",
+          "example": "The boisterous crowd welcomed the singer with cheers."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a noisy street",
+          "meaningVi": "một con phố ồn ào",
+          "example": "I rented a flat on a noisy street, so I wear earplugs every night.",
+          "exampleVi": "Tôi thuê một căn hộ trên phố ồn ào nên đêm nào cũng nhét nút tai.",
+          "highlights": [
+            "noisy street"
+          ]
+        },
+        {
+          "phrase": "a noisy restaurant",
+          "meaningVi": "một nhà hàng ồn ào",
+          "example": "It was too noisy in the restaurant to hold a proper conversation.",
+          "exampleVi": "Nhà hàng ồn quá nên không nói chuyện đàng hoàng được.",
+          "highlights": [
+            "too noisy"
+          ]
+        },
+        {
+          "phrase": "a noisy engine",
+          "meaningVi": "một động cơ ồn",
+          "example": "The old scooter has a noisy engine that wakes the whole alley.",
+          "exampleVi": "Chiếc xe máy cũ có động cơ ồn đánh thức cả con hẻm.",
+          "highlights": [
+            "noisy engine"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Planning a team meeting",
+          "en": "The open-plan office is quite noisy after lunch, so let's book the small meeting room for the planning session.",
+          "vi": "Văn phòng mở khá ồn sau bữa trưa, nên hãy đặt phòng họp nhỏ cho buổi planning.",
+          "highlights": [
+            "noisy"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Remote work call",
+          "en": "Sorry, my café is noisy today; I'll turn my camera off and use the chat if you can't hear me.",
+          "vi": "Xin lỗi, quán cà phê hôm nay ồn; tôi sẽ tắt camera và dùng chat nếu mọi người không nghe rõ.",
+          "highlights": [
+            "noisy"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Neighbourhood",
+          "en": "Where I live in Da Nang is quite noisy at weekends because of the traffic and the karaoke bars.",
+          "vi": "Nơi tôi ở tại Đà Nẵng khá ồn vào cuối tuần vì xe cộ và các quán karaoke.",
+          "highlights": [
+            "noisy"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Urban living",
+          "en": "Residents of noisy city centres frequently suffer from sleep problems, which affects their productivity.",
+          "vi": "Cư dân ở các trung tâm thành phố ồn ào thường mất ngủ, điều này ảnh hưởng đến năng suất của họ.",
+          "highlights": [
+            "noisy"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family dinner",
+          "en": "The kids were noisy all evening, but nobody really minded because it was a birthday party.",
+          "vi": "Bọn trẻ ồn ào cả buổi tối nhưng không ai phiền vì đó là tiệc sinh nhật.",
+          "highlights": [
+            "noisy"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "quiet",
+          "meaningVi": "yên tĩnh",
+          "note": "The normal opposite for places and people."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "noise",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tiếng ồn; nhiễu (tín hiệu)"
+    },
+    {
+      "word": "noisy",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "ồn ào; nhiễu"
+    },
+    {
+      "word": "noisily",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách ồn ào"
+    },
+    {
+      "word": "noiseless",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không có tiếng ồn"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be + too + noisy",
+      "example": "The staging logs are too noisy to be useful.",
+      "exampleVi": "Log ở staging quá nhiễu nên không dùng được."
+    },
+    {
+      "pattern": "make + something + noisy",
+      "example": "Retries without backoff make the metrics noisy.",
+      "exampleVi": "Retry không có backoff làm các chỉ số nhiễu."
+    },
+    {
+      "pattern": "noisy + with + noun",
+      "example": "The graph is noisy with short spikes.",
+      "exampleVi": "Biểu đồ nhiễu với những đỉnh nhọn ngắn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The alert is noise.",
+      "correct": "The alert is noisy. / The alert is just noise.",
+      "explanationVi": "Noise là danh từ (nhiễu), noisy là tính từ (nhiễu/ồn). Nói \"is noisy\" để chỉ tính chất."
+    },
+    {
+      "incorrect": "This alert is too noisily.",
+      "correct": "This alert is too noisy.",
+      "explanationVi": "Sau be dùng tính từ noisy, không dùng trạng từ noisily."
+    },
+    {
+      "incorrect": "I live in a noise street.",
+      "correct": "I live on a noisy street.",
+      "explanationVi": "Trước danh từ phải dùng tính từ noisy, không dùng danh từ noise."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "noisy neighbours",
+      "explanationVi": "Noisy neighbours là cụm cố định: hàng xóm ồn ào, hoặc (kỹ thuật) tenant dùng quá nhiều tài nguyên dùng chung. Còn \"noisy alerts/logs/tests\" là nhiễu: nhiều tín hiệu vô ích hoặc sai.",
+      "example": "A noisy neighbour hogs the disk, while a noisy alert pages you for nothing."
+    },
+    {
+      "word": "loud",
+      "explanationVi": "Loud nói về độ lớn của âm thanh; noisy nói về nhiều tiếng ồn khó chịu hoặc (trong kỹ thuật) nhiều tín hiệu vô ích. Không nói \"loud alerts\" khi muốn nói cảnh báo nhiễu.",
+      "example": "A loud siren is clear; a noisy alert is one you ignore."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được trong mọi ngữ cảnh. Nghĩa kỹ thuật (alerts, logs, tests) là tiếng lóng nghề nghiệp phổ biến trong DevOps, SRE.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. Đồng nghĩa kỹ thuật phổ biến ở Mỹ: \"spammy\".",
+  "mnemonic": "Noisy = có nhiều \"noise\" (tiếng ồn/nhiễu) - như radio rè khiến bạn không nghe được bản nhạc thật, cảnh báo nhiễu khiến bạn không thấy sự cố thật.",
+  "usageNotes": [
+    "Khi muốn góp ý trong retrospective: \"This alert is too noisy; let's raise the threshold.\"",
+    "Noisy thường dẫn tới alert fatigue (mệt mỏi vì cảnh báo), một chủ đề quen thuộc của SRE.",
+    "Đối lập tự nhiên: quiet, hoặc high-signal / low-noise."
+  ],
+  "relatedWords": [
+    "alert fatigue",
+    "signal-to-noise ratio",
+    "flaky test",
+    "noisy neighbours",
+    "false positive"
+  ],
+  "tags": [
+    "monitoring",
+    "alerting",
+    "observability"
+  ]
+}

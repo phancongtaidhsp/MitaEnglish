@@ -1,0 +1,230 @@
+{
+  "headword": "schema evolution",
+  "lemma": "schema evolution",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Data",
+  "subtopic": "Changing data structures over time",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈskiː.mə ˌiː.vəˈluː.ʃən/",
+    "us": "/ˈskiː.mə ˌɛv.əˈluː.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "for"
+        ],
+        "notesVi": "Danh từ ghép không đếm được: schema evolution (không nói a schema evolution). Thường đi với handle, support, manage. Cách nói tương đương: the evolution of the schema. Phát âm: schema /ˈskiː.mə/, chữ sch đọc là /sk/, không phải /ʃ/."
+      },
+      "meaningVi": "Quá trình thay đổi cấu trúc dữ liệu (schema) theo thời gian mà không làm hỏng dữ liệu cũ hay các hệ thống đang dùng nó.",
+      "definitionEn": "The practice of changing how data is structured over time, for example by adding fields, while old data and existing programs keep working.",
+      "senseNoteVi": "Khái niệm quan trọng với database, Kafka/Avro/Protobuf và API. Khi producer thêm một trường mới, consumer cũ vẫn phải đọc được. Các chiến lược thường gặp: thêm trường tùy chọn, đặt giá trị mặc định, không đổi kiểu hay xóa trường vội. Khác với một lần migration: schema evolution là cả chính sách lâu dài.",
+      "synonyms": [
+        {
+          "word": "schema change",
+          "meaningVi": "thay đổi schema",
+          "partOfSpeech": "NOUN",
+          "note": "Plain and countable: one single change. Schema evolution is the whole process and the rules about how changes are allowed.",
+          "example": "This schema change adds a nullable phone number field."
+        },
+        {
+          "word": "schema migration",
+          "meaningVi": "migration schema",
+          "partOfSpeech": "NOUN",
+          "note": "The act of applying a change to a database, usually with a script. Evolution is the larger idea of how the schema develops safely.",
+          "example": "The schema migration runs automatically during deployment."
+        },
+        {
+          "word": "schema versioning",
+          "meaningVi": "quản lý phiên bản schema",
+          "partOfSpeech": "NOUN",
+          "note": "A related practice: giving each form of the schema a version number. It is one tool used to manage evolution.",
+          "example": "With schema versioning, each message says which structure it follows."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "handle schema evolution",
+          "meaningVi": "xử lý việc schema thay đổi",
+          "example": "Avro handles schema evolution well as long as new fields have default values.",
+          "exampleVi": "Avro xử lý schema evolution tốt miễn là các trường mới có giá trị mặc định.",
+          "highlights": [
+            "handles schema evolution"
+          ]
+        },
+        {
+          "phrase": "support schema evolution",
+          "meaningVi": "hỗ trợ schema evolution",
+          "example": "We chose a format that supports schema evolution without rewriting old files.",
+          "exampleVi": "Chúng tôi chọn một định dạng hỗ trợ schema evolution mà không phải ghi lại các file cũ.",
+          "highlights": [
+            "supports schema evolution"
+          ]
+        },
+        {
+          "phrase": "schema evolution rules",
+          "meaningVi": "quy tắc schema evolution",
+          "example": "The registry enforces our schema evolution rules and rejects unsafe changes.",
+          "exampleVi": "Registry áp dụng các quy tắc schema evolution của chúng tôi và từ chối những thay đổi không an toàn.",
+          "highlights": [
+            "schema evolution rules"
+          ]
+        },
+        {
+          "phrase": "manage schema evolution",
+          "meaningVi": "quản lý schema evolution",
+          "example": "Managing schema evolution across ten services requires clear ownership.",
+          "exampleVi": "Quản lý schema evolution giữa mười service cần có người chịu trách nhiệm rõ ràng.",
+          "highlights": [
+            "Managing schema evolution"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Kafka design discussion",
+          "en": "Before we add the new field to the event, let's check our schema evolution rules so older consumers don't break.",
+          "vi": "Trước khi thêm trường mới vào event, hãy kiểm tra các quy tắc schema evolution của mình để consumer cũ không bị hỏng.",
+          "highlights": [
+            "schema evolution"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "The main argument for Protobuf here is schema evolution: we can add fields every sprint and deployments stay independent.",
+          "vi": "Lý do chính để chọn Protobuf ở đây là schema evolution: chúng ta có thể thêm trường mỗi sprint và việc deploy vẫn độc lập.",
+          "highlights": [
+            "schema evolution"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and change",
+          "en": "In my work, schema evolution is a bit like renovating a house while people are still living in it, because you can improve things but you must not block anyone's daily life.",
+          "vi": "Trong công việc của tôi, schema evolution giống như sửa nhà khi mọi người vẫn đang sống trong đó, vì bạn có thể cải thiện nhưng không được cản trở sinh hoạt hằng ngày của ai.",
+          "highlights": [
+            "schema evolution"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – digital public services",
+          "en": "Digital public services that last for decades depend on careful schema evolution, since citizens' records must remain readable even as the systems around them are rebuilt.",
+          "vi": "Các dịch vụ công trực tuyến tồn tại hàng chục năm phụ thuộc vào schema evolution cẩn thận, vì hồ sơ của công dân phải luôn đọc được kể cả khi các hệ thống xung quanh được xây lại.",
+          "highlights": [
+            "schema evolution"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Chat about a hobby",
+          "en": "My spreadsheet of badminton scores started with three columns, and its schema evolution over two years is a small story of its own.",
+          "vi": "Bảng tính điểm cầu lông của tôi lúc đầu chỉ có ba cột, và schema evolution của nó qua hai năm cũng là một câu chuyện nhỏ.",
+          "highlights": [
+            "schema evolution"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "evolve",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tiến triển, thay đổi dần"
+    },
+    {
+      "word": "evolution",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tiến triển"
+    },
+    {
+      "word": "evolving schema",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "schema đang thay đổi theo thời gian"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "schema evolution + in/with + tool",
+      "example": "Schema evolution in Avro is easier with a schema registry.",
+      "exampleVi": "Schema evolution trong Avro dễ hơn khi có schema registry."
+    },
+    {
+      "pattern": "handle / support / manage + schema evolution",
+      "example": "Does this library support schema evolution?",
+      "exampleVi": "Thư viện này có hỗ trợ schema evolution không?"
+    },
+    {
+      "pattern": "the evolution of the + schema",
+      "example": "The evolution of the schema is tracked in Git.",
+      "exampleVi": "Sự thay đổi của schema được theo dõi trong Git."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We had three schema evolutions this month.",
+      "correct": "We made three schema changes this month.",
+      "explanationVi": "Schema evolution là khái niệm chung, không đếm được. Một lần thay đổi cụ thể gọi là schema change hoặc migration."
+    },
+    {
+      "incorrect": "Schema evolution means deleting the old schema.",
+      "correct": "Schema evolution means changing the schema while old data and clients keep working.",
+      "explanationVi": "Mục tiêu là thay đổi an toàn và tương thích, không phải bỏ schema cũ."
+    },
+    {
+      "incorrect": "The schema evolute every month.",
+      "correct": "The schema evolves every month.",
+      "explanationVi": "Động từ là evolve (evolves), không phải evolute. Danh từ là evolution."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "schema migration",
+      "explanationVi": "Migration là việc áp dụng một thay đổi cụ thể lên database (script chạy một lần). Schema evolution là cách bạn cho phép schema thay đổi theo thời gian mà vẫn tương thích.",
+      "example": "Each migration is one step in the long schema evolution of the orders table."
+    },
+    {
+      "word": "backward compatibility",
+      "explanationVi": "Backward compatible là một tính chất mà schema evolution cố gắng đạt được: reader mới đọc được dữ liệu cũ. Schema evolution rộng hơn và gồm cả forward compatibility.",
+      "example": "Our schema evolution policy requires every change to be backward compatible."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ kỹ thuật dùng trong thiết kế dữ liệu, tài liệu Avro/Protobuf/Iceberg và các buổi design review. Hiếm gặp ngoài ngành.",
+  "ukUsNote": "Spelling is identical. In British English the first vowel of evolution is usually /iː/, while American speakers often say /ɛ/.",
+  "mnemonic": "Schema (khuôn cấu trúc dữ liệu) + evolution (tiến hóa): cấu trúc dữ liệu tiến hóa từ từ như sinh vật, nhưng không được làm chết các hệ thống cũ.",
+  "usageNotes": [
+    "Quy tắc an toàn quen thuộc: thêm trường tùy chọn có giá trị mặc định, tránh đổi tên hay đổi kiểu trường.",
+    "Dùng schema registry để chặn các thay đổi không tương thích trước khi vào production.",
+    "Trong phỏng vấn, câu hỏi có thể là: How do you handle schema evolution in an event-driven system?"
+  ],
+  "relatedWords": [
+    "backward-compatible",
+    "breaking change",
+    "migration",
+    "schema registry",
+    "Avro"
+  ],
+  "tags": [
+    "data",
+    "kafka",
+    "compatibility"
+  ]
+}

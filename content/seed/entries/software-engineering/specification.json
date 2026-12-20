@@ -1,0 +1,249 @@
+{
+  "headword": "specification",
+  "lemma": "specification",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Describing exactly how a system should work",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌspes.ɪ.fɪˈkeɪ.ʃən/",
+    "us": "/ˌspes.ə.fəˈkeɪ.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "BOTH",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "of"
+        ],
+        "notesVi": "Đếm được khi nói về một tài liệu cụ thể (a specification for the API; the OpenAPI specification). Số nhiều specifications (hay viết tắt specs) khi nói về các thông số chi tiết của sản phẩm. Giới từ: a specification for + cái gì. Động từ: specify (nhấn âm 1: /ˈspes.ɪ.faɪ/). Trọng âm danh từ: /ˌspes.ɪ.fɪˈkeɪ.ʃən/.",
+        "plural": "specifications"
+      },
+      "meaningVi": "Đặc tả: tài liệu mô tả chi tiết và chính xác một hệ thống, tính năng hay giao diện phải hoạt động như thế nào.",
+      "definitionEn": "A detailed and exact description of how something should be built or how it should work.",
+      "senseNoteVi": "Trong phần mềm, specification (hay spec) nằm giữa requirement và code: requirement nói cần gì, specification nói chính xác nó phải hoạt động ra sao (định dạng dữ liệu, mã lỗi, giới hạn, hành vi ngoại lệ). Ví dụ: OpenAPI specification, technical specification. Dạng nói tắt là spec: \"Is there a spec for this?\" Specifications (số nhiều) cũng chỉ thông số kỹ thuật của thiết bị.",
+      "synonyms": [
+        {
+          "word": "spec",
+          "meaningVi": "đặc tả (viết tắt)",
+          "partOfSpeech": "NOUN",
+          "note": "Informal short form, very common in speech and chat. Same meaning, less formal.",
+          "example": "Can you send me the spec for the webhook payload?"
+        },
+        {
+          "word": "blueprint",
+          "meaningVi": "bản thiết kế",
+          "partOfSpeech": "NOUN",
+          "note": "More general and visual. A blueprint shows the overall plan; a specification gives exact rules to follow.",
+          "example": "The blueprint shows the services, and the specification defines each API."
+        },
+        {
+          "word": "technical document",
+          "meaningVi": "tài liệu kỹ thuật",
+          "partOfSpeech": "NOUN",
+          "note": "A general term. Not every technical document is precise enough to be a specification.",
+          "example": "The technical document explains the overview, but it is not a full specification."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "write a specification",
+          "meaningVi": "viết đặc tả",
+          "example": "I'll write a specification for the import format before we start coding.",
+          "exampleVi": "Tôi sẽ viết đặc tả cho định dạng import trước khi bắt đầu code.",
+          "highlights": [
+            "write a specification"
+          ]
+        },
+        {
+          "phrase": "a technical specification",
+          "meaningVi": "đặc tả kỹ thuật",
+          "example": "The technical specification lists every field, its type and the validation rules.",
+          "exampleVi": "Đặc tả kỹ thuật liệt kê mọi trường, kiểu dữ liệu và quy tắc kiểm tra.",
+          "highlights": [
+            "technical specification"
+          ]
+        },
+        {
+          "phrase": "according to the specification",
+          "meaningVi": "theo đặc tả",
+          "example": "According to the specification, the server should return 409 on a duplicate order.",
+          "exampleVi": "Theo đặc tả, server phải trả về 409 khi đơn hàng bị trùng.",
+          "highlights": [
+            "According to the specification"
+          ]
+        },
+        {
+          "phrase": "meet the specification",
+          "meaningVi": "đáp ứng đặc tả",
+          "example": "The new endpoint does not meet the specification our partner gave us.",
+          "exampleVi": "Endpoint mới không đáp ứng đặc tả mà đối tác đưa cho chúng tôi.",
+          "highlights": [
+            "meet the specification"
+          ]
+        },
+        {
+          "phrase": "an API specification",
+          "meaningVi": "đặc tả API",
+          "example": "We publish an API specification so partners can generate their own clients.",
+          "exampleVi": "Chúng tôi công bố đặc tả API để đối tác có thể tự sinh client.",
+          "highlights": [
+            "API specification"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design discussion",
+          "en": "The behaviour isn't defined anywhere; can we agree on a specification before two teams implement it differently?",
+          "vi": "Hành vi này chưa được định nghĩa ở đâu cả; chúng ta có thể thống nhất một đặc tả trước khi hai team triển khai khác nhau không?",
+          "highlights": [
+            "specification"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Your implementation returns 400 here, but the specification says 422 for validation errors, so please change it.",
+          "vi": "Bản triển khai của bạn trả về 400 ở đây, nhưng đặc tả nói 422 cho lỗi validation, nên hãy sửa lại.",
+          "highlights": [
+            "specification"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Working with an external partner",
+          "en": "The partner changed the payment specification again, so we need to update the integration and re-run the contract tests.",
+          "vi": "Đối tác lại đổi đặc tả thanh toán, nên chúng ta cần cập nhật tích hợp và chạy lại contract test.",
+          "highlights": [
+            "specification"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a gadget you want to buy",
+          "en": "Before I buy a laptop, I read the full specifications carefully, especially the battery life and the memory, because I don't want any surprises.",
+          "vi": "Trước khi mua laptop, tôi đọc kỹ toàn bộ thông số, đặc biệt là thời lượng pin và bộ nhớ, vì tôi không muốn bị bất ngờ.",
+          "highlights": [
+            "specifications"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – safety standards",
+          "en": "Manufacturers should be required to build products to a clear safety specification, since consumers cannot judge the quality of complex devices for themselves.",
+          "vi": "Nhà sản xuất nên bị yêu cầu chế tạo sản phẩm theo một đặc tả an toàn rõ ràng, vì người tiêu dùng không thể tự đánh giá chất lượng của các thiết bị phức tạp.",
+          "highlights": [
+            "specification"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Building a house",
+          "en": "The builder followed the specification exactly, so the kitchen came out just as we had drawn it.",
+          "vi": "Người thợ xây làm đúng theo đặc tả, nên căn bếp ra đúng như chúng tôi đã vẽ.",
+          "highlights": [
+            "specification"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "specification",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đặc tả, thông số kỹ thuật"
+    },
+    {
+      "word": "specify",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chỉ rõ, quy định chi tiết"
+    },
+    {
+      "word": "specific",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "cụ thể"
+    },
+    {
+      "word": "specifically",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách cụ thể"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a specification for + noun",
+      "example": "We need a specification for the retry behaviour.",
+      "exampleVi": "Chúng ta cần một đặc tả cho hành vi retry."
+    },
+    {
+      "pattern": "to the specification",
+      "example": "Build the service to the specification in the ticket.",
+      "exampleVi": "Hãy xây service theo đặc tả trong ticket."
+    },
+    {
+      "pattern": "specification + of + noun",
+      "example": "The specification of the file format is public.",
+      "exampleVi": "Đặc tả của định dạng tệp được công khai."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please read the specifications of this API.",
+      "correct": "Please read the specification for this API.",
+      "explanationVi": "Khi nói về một tài liệu đặc tả duy nhất, dùng số ít. Specifications (số nhiều) hợp hơn khi nói thông số của thiết bị."
+    },
+    {
+      "incorrect": "The specific of the task is unclear.",
+      "correct": "The specifics of the task are unclear.",
+      "explanationVi": "Specific là tính từ; danh từ dạng số nhiều là specifics (chi tiết cụ thể)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "requirement",
+      "explanationVi": "Requirement cho biết cần đạt điều gì (ví dụ: xuất báo cáo CSV). Specification mô tả chính xác cách làm (các cột, kiểu dữ liệu, mã lỗi).",
+      "example": "The requirement is to export CSV; the specification fixes the column order."
+    },
+    {
+      "word": "documentation",
+      "explanationVi": "Documentation giải thích cách dùng hệ thống sau khi đã làm. Specification định nghĩa điều hệ thống phải làm trước hoặc trong khi xây dựng.",
+      "example": "The documentation tells users how to call the API; the specification defines how it must behave."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Trang trọng hơn spec. Dùng trong tài liệu, hợp đồng và họp kỹ thuật; trong chat hằng ngày thường nói spec.",
+  "ukUsNote": "Same in British and American English. Syllable stress is the same; US /ˌspes.ə.fəˈkeɪ.ʃən/ has a weaker vowel in unstressed syllables.",
+  "mnemonic": "Specific + -ation: biến điều \"cụ thể\" thành một tài liệu chi tiết.",
+  "usageNotes": [
+    "Spec là dạng viết tắt rất phổ biến: \"What does the spec say?\"",
+    "Standard thường do tổ chức lớn ban hành; specification có thể do một team nội bộ viết.",
+    "Trong hợp đồng, to specification nghĩa là làm đúng theo các yêu cầu đã viết."
+  ],
+  "relatedWords": [
+    "requirement",
+    "standard",
+    "API contract",
+    "documentation",
+    "acceptance criteria"
+  ],
+  "tags": [
+    "design",
+    "documentation",
+    "api"
+  ]
+}

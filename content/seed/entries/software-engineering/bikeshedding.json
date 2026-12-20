@@ -1,0 +1,246 @@
+{
+  "headword": "bikeshedding",
+  "lemma": "bikeshedding",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Collaboration",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈbaɪkˌʃed.ɪŋ/",
+    "us": "/ˈbaɪkˌʃed.ɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "about",
+          "over"
+        ],
+        "notesVi": "Danh từ không đếm được: There is too much bikeshedding in this thread. Có động từ bike-shed (to bike-shed about/over something) và cụm 'the bikeshed effect / Law of Triviality'. Gốc: Parkinson's law of triviality."
+      },
+      "meaningVi": "Mất quá nhiều thời gian tranh luận về chi tiết nhỏ, dễ hiểu (màu sắc, tên biến, định dạng) trong khi bỏ qua những quyết định lớn và khó hơn.",
+      "definitionEn": "Spending too much time and energy discussing small, easy details while more important and difficult decisions get much less attention.",
+      "senseNoteVi": "Thuật ngữ trong cộng đồng lập trình/dự án, dùng để chê (nhẹ) một cuộc thảo luận lệch trọng tâm. Gốc từ ví dụ của Parkinson: hội đồng duyệt nhà máy điện hạt nhân nhanh nhưng cãi nhau hàng giờ về nhà để xe đạp. Có thể nói 'we are bikeshedding' để tự nhận lỗi.",
+      "synonyms": [
+        {
+          "word": "nitpicking",
+          "meaningVi": "bắt bẻ chi li",
+          "partOfSpeech": "NOUN",
+          "note": "Finding small faults in someone's work; bikeshedding is about the topic of discussion, nitpicking is about criticizing details.",
+          "example": "The review turned into nitpicking about spaces and commas."
+        },
+        {
+          "word": "hair-splitting",
+          "meaningVi": "chẻ sợi tóc làm tư",
+          "partOfSpeech": "NOUN",
+          "note": "Making very fine distinctions that do not matter; closer to argument over definitions than over trivial choices.",
+          "example": "This hair-splitting over the wording is wasting everyone's time."
+        },
+        {
+          "word": "sweating the small stuff",
+          "meaningVi": "lo chuyện vặt",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal; worrying too much about unimportant things, not necessarily in a group debate.",
+          "example": "He is always sweating the small stuff before a release."
+        },
+        {
+          "word": "rabbit-holing",
+          "meaningVi": "sa đà vào chi tiết",
+          "partOfSpeech": "NOUN",
+          "note": "Going deeper and deeper into a side topic; a rabbit hole may be interesting but bikeshedding is about easy, trivial topics.",
+          "example": "We lost an hour in rabbit-holing about logging libraries."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "stop bikeshedding",
+          "meaningVi": "đừng tranh cãi chuyện vặt nữa",
+          "example": "Let's stop bikeshedding and decide on the data model first.",
+          "exampleVi": "Hãy ngừng tranh cãi chuyện vặt và quyết định mô hình dữ liệu trước đã.",
+          "highlights": [
+            "stop bikeshedding"
+          ]
+        },
+        {
+          "phrase": "a lot of bikeshedding",
+          "meaningVi": "rất nhiều tranh cãi vụn vặt",
+          "example": "There was a lot of bikeshedding about the button colour.",
+          "exampleVi": "Đã có rất nhiều tranh cãi vụn vặt về màu của nút bấm.",
+          "highlights": [
+            "a lot of bikeshedding"
+          ]
+        },
+        {
+          "phrase": "bikeshedding about naming",
+          "meaningVi": "tranh cãi đặt tên",
+          "example": "We wasted an hour bikeshedding about naming conventions.",
+          "exampleVi": "Chúng tôi lãng phí một giờ tranh cãi về quy ước đặt tên.",
+          "highlights": [
+            "bikeshedding about naming"
+          ]
+        },
+        {
+          "phrase": "avoid bikeshedding",
+          "meaningVi": "tránh tranh cãi vụn vặt",
+          "example": "A clear style guide helps teams avoid bikeshedding in code reviews.",
+          "exampleVi": "Một hướng dẫn phong cách rõ ràng giúp các nhóm tránh tranh cãi vụn vặt khi review code.",
+          "highlights": [
+            "avoid bikeshedding"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This pull request has forty comments about variable names and none about the race condition. We are bikeshedding.",
+          "vi": "Pull request này có bốn mươi bình luận về tên biến mà không có bình luận nào về race condition. Chúng ta đang tranh cãi chuyện vặt.",
+          "highlights": [
+            "bikeshedding"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design meeting",
+          "en": "Before we start bikeshedding over the logo, can we agree on the pricing model?",
+          "vi": "Trước khi chúng ta tranh cãi chuyện cái logo, ta thống nhất mô hình giá được không?",
+          "highlights": [
+            "bikeshedding"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "To avoid bikeshedding, we agreed to use a formatter and never discuss tabs versus spaces again.",
+          "vi": "Để tránh tranh cãi vụn vặt, chúng tôi thống nhất dùng formatter và không bao giờ bàn chuyện tab hay space nữa.",
+          "highlights": [
+            "bikeshedding"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time a meeting wasted time",
+          "en": "Our team once spent most of a meeting bikeshedding about the colour of a dashboard, while the real performance problem was left untouched.",
+          "vi": "Nhóm mình từng dành phần lớn cuộc họp để cãi nhau về màu của dashboard, trong khi vấn đề hiệu năng thực sự thì bị bỏ mặc.",
+          "highlights": [
+            "bikeshedding"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Organisational behaviour",
+          "en": "Bikeshedding occurs because everyone feels able to comment on simple matters, whereas fewer people can judge complex ones.",
+          "vi": "Hiện tượng tranh cãi vụn vặt xảy ra vì ai cũng thấy mình có thể góp ý về chuyện đơn giản, trong khi ít người đủ khả năng đánh giá chuyện phức tạp.",
+          "highlights": [
+            "Bikeshedding"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Friends planning a trip",
+          "en": "We spent an hour bikeshedding about which cafe to meet at and nobody booked the flights.",
+          "vi": "Bọn mình mất một giờ cãi nhau xem hẹn ở quán cà phê nào mà chẳng ai đặt vé máy bay.",
+          "highlights": [
+            "bikeshedding"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "prioritization",
+          "meaningVi": "sự ưu tiên",
+          "note": "Deciding what is most important to discuss or do first."
+        },
+        {
+          "word": "focusing on the big picture",
+          "meaningVi": "nhìn bức tranh lớn",
+          "note": "Paying attention to the main issues rather than small details."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "bikeshed",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tranh cãi chuyện vặt"
+    },
+    {
+      "word": "bikeshedding",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tranh cãi chuyện vặt"
+    },
+    {
+      "word": "bike shed",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "nhà để xe đạp (nghĩa gốc)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "bikeshedding + about/over + something",
+      "example": "We are bikeshedding over the font.",
+      "exampleVi": "Chúng ta đang cãi chuyện cái phông chữ."
+    },
+    {
+      "pattern": "stop/avoid/prevent + bikeshedding",
+      "example": "Time-boxed reviews prevent bikeshedding.",
+      "exampleVi": "Việc giới hạn thời gian review giúp ngăn tranh cãi vụn vặt."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We are doing bikeshedding.",
+      "correct": "We are bikeshedding. / There is a lot of bikeshedding.",
+      "explanationVi": "Có thể dùng như động từ (to bikeshed) hoặc danh từ không đếm được; 'do bikeshedding' nghe lạ."
+    },
+    {
+      "incorrect": "a bikeshedding",
+      "correct": "bikeshedding",
+      "explanationVi": "Danh từ không đếm được, không dùng a và không có số nhiều."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "nitpicking",
+      "explanationVi": "Nitpicking là bắt lỗi nhỏ trong công việc của người khác; bikeshedding là cả nhóm đang sa đà vào chủ đề nhỏ trong khi bỏ qua việc lớn.",
+      "example": "Stop nitpicking my commit messages."
+    },
+    {
+      "word": "yak shaving",
+      "explanationVi": "Yak shaving là chuỗi việc phụ phải làm trước khi đến việc chính; bikeshedding là tranh luận lan man về chuyện vặt. Xem mục 'yak shaving'.",
+      "example": "I'm yak shaving to deploy this fix."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Tiếng lóng ngành công nghệ, rất phổ biến trong cộng đồng mã nguồn mở, PR review, họp thiết kế. Thân thiện giữa đồng nghiệp, nhưng nếu dùng với người ngoài ngành thì cần giải thích.",
+  "ukUsNote": "Phổ biến như nhau ở Anh và Mỹ; có khi viết 'bike-shedding' hoặc 'bike shedding'. Trong tiếng Anh Anh, 'bike shed' cũng là nhà để xe đạp.",
+  "mnemonic": "Hình dung cả hội đồng cãi nhau mấy tiếng về màu sơn nhà để xe đạp (bike shed) vì ai cũng có ý kiến, còn nhà máy điện lớn thì duyệt trong năm phút.",
+  "usageNotes": [
+    "Gốc từ Parkinson's law of triviality (1957): thời gian bàn một chủ đề tỉ lệ nghịch với độ quan trọng của nó.",
+    "Có thể nói nhẹ nhàng: 'Let's not bikeshed this' hoặc 'I realise I'm bikeshedding, but…'."
+  ],
+  "relatedWords": [
+    "nitpicking",
+    "yak shaving",
+    "triviality",
+    "time-box",
+    "scope creep"
+  ],
+  "tags": [
+    "culture",
+    "code review",
+    "jargon"
+  ]
+}

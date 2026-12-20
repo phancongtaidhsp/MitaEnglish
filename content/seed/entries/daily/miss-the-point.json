@@ -1,0 +1,265 @@
+{
+  "headword": "miss the point",
+  "lemma": "miss the point",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Small talk",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌmɪs ðə ˈpɔɪnt/",
+    "us": "/ˌmɪs ðə ˈpɔɪnt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Cấu trúc: miss the point (of something). Thường dùng ở thì hiện tại hoặc quá khứ: You're missing the point. He missed the whole point of the exercise. Có thể thêm completely / totally / entirely."
+      },
+      "meaningVi": "Không hiểu ý chính: không nắm được điều quan trọng nhất mà ai đó muốn nói hoặc điều gì đó thực sự nhằm đến.",
+      "definitionEn": "To fail to understand the main idea of what someone is saying or what something is really about.",
+      "senseNoteVi": "Dùng khi người khác hiểu sai trọng tâm: You're missing the point. Có thể nghe hơi gay gắt, nên nói nhẹ hơn: I think we might be missing the point here. Khác miss the mark (làm không đạt mục tiêu, không đúng kỳ vọng).",
+      "synonyms": [
+        {
+          "word": "not get the point",
+          "meaningVi": "không hiểu ý",
+          "partOfSpeech": "COLLOCATION",
+          "note": "More neutral and slightly softer; says you did not understand.",
+          "example": "I'm sorry, I don't get the point of this meeting."
+        },
+        {
+          "word": "misunderstand",
+          "meaningVi": "hiểu sai",
+          "partOfSpeech": "VERB",
+          "note": "Broader and more neutral; it can describe any wrong understanding, not only the key idea.",
+          "example": "I think you misunderstood my question."
+        },
+        {
+          "word": "get the wrong end of the stick",
+          "meaningVi": "hiểu sai hoàn toàn",
+          "partOfSpeech": "IDIOM",
+          "note": "British idiom; informal and slightly humorous.",
+          "example": "He got the wrong end of the stick and thought we were closing the office."
+        },
+        {
+          "word": "lose the thread",
+          "meaningVi": "mất mạch",
+          "partOfSpeech": "IDIOM",
+          "note": "You stop following the argument, usually from distraction.",
+          "example": "Sorry, I lost the thread after the third slide."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "completely miss the point",
+          "meaningVi": "hoàn toàn không hiểu ý",
+          "example": "If you say it's about speed, you completely miss the point.",
+          "exampleVi": "Nếu bạn nói đây là chuyện tốc độ thì bạn hoàn toàn không hiểu ý chính.",
+          "highlights": [
+            "completely miss the point"
+          ]
+        },
+        {
+          "phrase": "miss the whole point",
+          "meaningVi": "bỏ lỡ toàn bộ ý nghĩa",
+          "example": "He missed the whole point of the joke and kept asking questions.",
+          "exampleVi": "Anh ấy không hiểu gì ý của câu đùa và cứ hỏi mãi.",
+          "highlights": [
+            "missed the whole point"
+          ]
+        },
+        {
+          "phrase": "miss the point of",
+          "meaningVi": "không thấy mục đích của",
+          "example": "You miss the point of a holiday if you check email all day.",
+          "exampleVi": "Bạn không hiểu mục đích của một kỳ nghỉ nếu cả ngày kiểm tra email.",
+          "highlights": [
+            "miss the point of"
+          ]
+        },
+        {
+          "phrase": "I think you're missing the point",
+          "meaningVi": "tôi nghĩ bạn chưa hiểu ý",
+          "example": "I think you're missing the point – we're not blaming anyone.",
+          "exampleVi": "Tôi nghĩ bạn chưa hiểu ý – chúng ta không đổ lỗi cho ai cả.",
+          "highlights": [
+            "you're missing the point"
+          ]
+        },
+        {
+          "phrase": "you may be missing the point",
+          "meaningVi": "có lẽ bạn chưa hiểu ý",
+          "example": "You may be missing the point; the customer wants clarity, not more features.",
+          "exampleVi": "Có lẽ bạn chưa nắm ý chính; khách hàng muốn sự rõ ràng, không phải thêm tính năng.",
+          "highlights": [
+            "missing the point"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "I think we're missing the point if we only count bugs; the real question is why the same ones keep coming back.",
+          "vi": "Tôi nghĩ chúng ta chưa hiểu ý chính nếu chỉ đếm số lỗi; câu hỏi thật là vì sao những lỗi đó cứ quay lại.",
+          "highlights": [
+            "missing the point"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review comment",
+          "en": "The comment about naming is fair, but it misses the point of this PR, which is only to remove dead code.",
+          "vi": "Nhận xét về cách đặt tên có lý, nhưng nó không đúng trọng tâm của PR này, vốn chỉ để xóa code chết.",
+          "highlights": [
+            "misses the point"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement discussion",
+          "en": "Sorry to interrupt – I think the demo missed the point. Users asked for fewer clicks, not a new colour scheme.",
+          "vi": "Xin lỗi vì ngắt lời – tôi nghĩ bản demo không đúng trọng tâm. Người dùng muốn ít bước bấm hơn chứ không phải bảng màu mới.",
+          "highlights": [
+            "missed the point"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Education",
+          "en": "Some teachers focus so much on grades that students miss the point of learning, which should be curiosity.",
+          "vi": "Một số giáo viên tập trung quá nhiều vào điểm số nên học sinh không hiểu mục đích của việc học, vốn phải là sự tò mò.",
+          "highlights": [
+            "miss the point"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Task 2 – Tourism and culture",
+          "en": "Visitors who spend their whole trip taking photographs often miss the point of travelling, which is to understand how other people live.",
+          "vi": "Du khách dành cả chuyến đi để chụp ảnh thường không hiểu mục đích của việc du lịch, vốn là để hiểu cách người khác sống.",
+          "highlights": [
+            "miss the point"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Arguing with a friend",
+          "en": "You're missing the point, Nam. I'm not angry that you were late; I'm upset that you didn't call.",
+          "vi": "Cậu chưa hiểu ý rồi, Nam. Tớ không giận vì cậu đến trễ mà buồn vì cậu không gọi.",
+          "highlights": [
+            "missing the point"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Watching a film",
+          "en": "My brother missed the point of the film and thought it was just a comedy.",
+          "vi": "Anh tôi không hiểu ý chính của bộ phim và nghĩ nó chỉ là phim hài.",
+          "highlights": [
+            "missed the point"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "get the point",
+          "meaningVi": "hiểu ý",
+          "note": "To understand what the main idea is."
+        },
+        {
+          "word": "see the point",
+          "meaningVi": "thấy mục đích",
+          "note": "To understand why something is useful or important."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "point",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "ý chính; điểm"
+    },
+    {
+      "word": "pointless",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "vô ích"
+    },
+    {
+      "word": "miss",
+      "partOfSpeech": "VERB",
+      "meaningVi": "bỏ lỡ; không hiểu"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "miss the point of + noun",
+      "example": "You miss the point of the rule.",
+      "exampleVi": "Bạn không hiểu ý nghĩa của quy định."
+    },
+    {
+      "pattern": "be missing the point",
+      "example": "You're missing the point.",
+      "exampleVi": "Bạn đang không nắm được ý chính."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "lose the point",
+      "correct": "miss the point",
+      "explanationVi": "Lose the point không phổ biến; nói miss the point."
+    },
+    {
+      "incorrect": "miss the main point",
+      "correct": "miss the point",
+      "explanationVi": "Thường đủ rồi; nếu muốn nhấn mạnh dùng miss the whole point."
+    },
+    {
+      "incorrect": "miss the point of say",
+      "correct": "miss the point of what I'm saying",
+      "explanationVi": "Sau of cần danh từ hoặc mệnh đề what ..."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "miss the mark",
+      "explanationVi": "Miss the mark là làm không đạt mục tiêu hoặc đoán sai (kết quả, ước tính); miss the point là không hiểu ý chính.",
+      "example": "The ad missed the mark with young viewers."
+    },
+    {
+      "word": "beside the point",
+      "explanationVi": "Beside the point nghĩa là không liên quan đến vấn đề đang bàn; miss the point là người nói chưa hiểu.",
+      "example": "Who started it is beside the point."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral, but \"you're missing the point\" can sound blunt; soften with \"I think\" or \"maybe\".",
+  "ukUsNote": "No difference between British and American English.",
+  "mnemonic": "Miss = trượt, point = điểm chính: ném mà trượt điểm chính.",
+  "usageNotes": [
+    "Dùng I think ... để lịch sự.",
+    "Dạng bị động hiếm; dùng chủ động."
+  ],
+  "relatedWords": [
+    "miss the mark",
+    "beside the point",
+    "get the point",
+    "make a point",
+    "to the point"
+  ],
+  "tags": [
+    "misunderstanding",
+    "conversation",
+    "argument"
+  ]
+}

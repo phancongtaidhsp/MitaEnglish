@@ -1,0 +1,237 @@
+{
+  "headword": "sensitive data",
+  "lemma": "sensitive data",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Information that must be protected",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈsen.sɪ.tɪv ˈdeɪ.tə/",
+    "us": "/ˈsen.sə.t̬ɪv ˈdeɪ.t̬ə/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Cụm danh từ không đếm được, đi với động từ số ít hoặc số nhiều tùy người nói (Sensitive data is / are), thực tế đa số dùng số ít. Không nói a sensitive data; dùng a piece of sensitive data hoặc sensitive information."
+      },
+      "meaningVi": "Dữ liệu nhạy cảm: thông tin mà nếu bị lộ hoặc dùng sai có thể gây hại cho cá nhân hay tổ chức, ví dụ mật khẩu, số thẻ, thông tin y tế, giấy tờ tùy thân.",
+      "definitionEn": "Information that could cause harm to a person or a company if it reached the wrong people, such as passwords, card numbers or medical records.",
+      "senseNoteVi": "Trong luật bảo vệ dữ liệu (như GDPR), sensitive data có thể mang nghĩa pháp lý hẹp hơn: dữ liệu về sức khỏe, tôn giáo, xu hướng chính trị, sinh trắc học. Trong đội kỹ thuật, nghĩa rộng hơn: bất kỳ thứ gì bạn không muốn lộ, kể cả secret, khóa, dữ liệu khách hàng. Hãy ghi rõ loại nào khi viết chính sách.",
+      "synonyms": [
+        {
+          "word": "confidential information",
+          "meaningVi": "thông tin mật",
+          "partOfSpeech": "NOUN",
+          "note": "Nhấn vào việc phải giữ kín trong tổ chức hay theo hợp đồng; có thể không liên quan đến dữ liệu cá nhân.",
+          "example": "The contract requires staff to protect confidential information."
+        },
+        {
+          "word": "personal data",
+          "meaningVi": "dữ liệu cá nhân",
+          "partOfSpeech": "NOUN",
+          "note": "Hẹp hơn: chỉ dữ liệu về một cá nhân xác định. Một khóa API là sensitive nhưng không phải personal data.",
+          "example": "Email addresses count as personal data under European law."
+        },
+        {
+          "word": "private information",
+          "meaningVi": "thông tin riêng tư",
+          "partOfSpeech": "NOUN",
+          "note": "Thông tin liên quan đến đời tư cá nhân; ít mang nghĩa kỹ thuật hay pháp lý hơn.",
+          "example": "Never share private information with strangers online."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "handle sensitive data",
+          "meaningVi": "xử lý dữ liệu nhạy cảm",
+          "example": "Only staff who have completed the training may handle sensitive data.",
+          "exampleVi": "Chỉ nhân viên đã hoàn thành khóa đào tạo mới được xử lý dữ liệu nhạy cảm.",
+          "highlights": [
+            "handle sensitive data"
+          ]
+        },
+        {
+          "phrase": "protect sensitive data",
+          "meaningVi": "bảo vệ dữ liệu nhạy cảm",
+          "example": "Encryption alone is not enough to protect sensitive data from insiders.",
+          "exampleVi": "Chỉ mã hóa thôi là chưa đủ để bảo vệ dữ liệu nhạy cảm khỏi người trong nội bộ.",
+          "highlights": [
+            "protect sensitive data"
+          ]
+        },
+        {
+          "phrase": "mask sensitive data",
+          "meaningVi": "che giấu dữ liệu nhạy cảm",
+          "example": "The log library can mask sensitive data such as card numbers automatically.",
+          "exampleVi": "Thư viện log có thể tự động che giấu dữ liệu nhạy cảm như số thẻ.",
+          "highlights": [
+            "mask sensitive data"
+          ]
+        },
+        {
+          "phrase": "store sensitive data",
+          "meaningVi": "lưu trữ dữ liệu nhạy cảm",
+          "example": "We decided not to store sensitive data on the mobile device at all.",
+          "exampleVi": "Chúng tôi quyết định không lưu dữ liệu nhạy cảm trên thiết bị di động chút nào.",
+          "highlights": [
+            "store sensitive data"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Security review",
+          "en": "The form collects passport numbers, so it falls under sensitive data and needs encryption and an access log.",
+          "vi": "Biểu mẫu này thu thập số hộ chiếu, nên nó thuộc dữ liệu nhạy cảm và cần mã hóa cùng nhật ký truy cập.",
+          "highlights": [
+            "sensitive data"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Please remove the console.log statement, because it prints sensitive data from the request to the shared log.",
+          "vi": "Hãy xóa dòng console.log, vì nó in dữ liệu nhạy cảm từ request ra log dùng chung.",
+          "highlights": [
+            "sensitive data"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Data sharing request",
+          "en": "Before we give the analytics team access to the table, we should find out which columns contain sensitive data.",
+          "vi": "Trước khi cấp cho đội phân tích quyền truy cập bảng này, chúng ta nên tìm ra những cột nào chứa dữ liệu nhạy cảm.",
+          "highlights": [
+            "sensitive data"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Mobile phones",
+          "en": "I don't keep sensitive data like my ID photo on my phone, because phones get lost so easily.",
+          "vi": "Tôi không giữ dữ liệu nhạy cảm như ảnh chứng minh thư trên điện thoại, vì điện thoại rất dễ bị mất.",
+          "highlights": [
+            "sensitive data"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – data protection laws",
+          "en": "Stronger laws should oblige companies to report any loss of sensitive data promptly, so that affected people can protect themselves.",
+          "vi": "Luật mạnh hơn nên buộc các công ty báo cáo kịp thời mọi trường hợp mất dữ liệu nhạy cảm, để những người bị ảnh hưởng có thể tự bảo vệ.",
+          "highlights": [
+            "sensitive data"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Visiting the doctor",
+          "en": "The clinic asked me to confirm my identity before they would discuss my results, because medical records are sensitive data.",
+          "vi": "Phòng khám yêu cầu tôi xác nhận danh tính trước khi trao đổi kết quả, vì hồ sơ y tế là dữ liệu nhạy cảm.",
+          "highlights": [
+            "sensitive data"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "public data",
+          "meaningVi": "dữ liệu công khai",
+          "note": "Thông tin ai cũng có thể xem mà không gây hại."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "sensitive",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nhạy cảm"
+    },
+    {
+      "word": "sensitivity",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "độ nhạy cảm"
+    },
+    {
+      "word": "data",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "dữ liệu"
+    },
+    {
+      "word": "classify",
+      "partOfSpeech": "VERB",
+      "meaningVi": "phân loại (theo mức độ bảo mật)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a piece of sensitive data",
+      "example": "A single piece of sensitive data in a log can become an incident.",
+      "exampleVi": "Chỉ một mẩu dữ liệu nhạy cảm trong log cũng có thể thành sự cố."
+    },
+    {
+      "pattern": "sensitive data + such as + examples",
+      "example": "Sensitive data such as tokens must never appear in URLs.",
+      "exampleVi": "Dữ liệu nhạy cảm như token không bao giờ được xuất hiện trong URL."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We found a sensitive data in the log.",
+      "correct": "We found some sensitive data in the log.",
+      "explanationVi": "Data không đếm được trong cách dùng thông thường; dùng some hoặc a piece of."
+    },
+    {
+      "incorrect": "This is a sensitive database, so it has sensitive datas.",
+      "correct": "This database contains sensitive data.",
+      "explanationVi": "Data không có dạng số nhiều datas."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "personal data",
+      "explanationVi": "Personal data là dữ liệu về một người xác định (tên, email, số điện thoại). Sensitive data rộng hơn về rủi ro: gồm cả khóa, mật khẩu, bí mật kinh doanh, dù không thuộc về cá nhân nào.",
+      "example": "A customer's email is personal data; the production signing key is sensitive data, but not personal data."
+    },
+    {
+      "word": "confidential information",
+      "explanationVi": "Confidential nhấn vào nghĩa vụ giữ kín (theo hợp đồng hay chính sách). Sensitive data nhấn vào rủi ro nếu bị lộ.",
+      "example": "The NDA covers confidential information, and our policy says how to store sensitive data."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Cụm quen thuộc trong chính sách bảo mật, kiểm toán và pháp lý. Cả đời thường cũng dùng khi nói về ảnh giấy tờ hay hồ sơ y tế.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. Data đọc /ˈdeɪ.tə/ ở Anh, người Mỹ có thể nói /ˈdeɪ.t̬ə/ hoặc /ˈdæ.t̬ə/.",
+  "mnemonic": "Sensitive = dễ tổn thương, như vết thương hở: chạm vào là đau. Sensitive data là phần dữ liệu \"hở\" mà chạm sai sẽ gây hại.",
+  "usageNotes": [
+    "Bước đầu của bảo vệ dữ liệu là phân loại: biết thứ gì là sensitive trước rồi mới bảo vệ.",
+    "Không đưa sensitive data vào URL, log hay ticket công khai.",
+    "Nên áp dụng nguyên tắc tối thiểu: chỉ thu thập và giữ dữ liệu nhạy cảm khi thật sự cần."
+  ],
+  "relatedWords": [
+    "personal data",
+    "PII",
+    "encrypt",
+    "leak",
+    "data classification"
+  ],
+  "tags": [
+    "security",
+    "privacy",
+    "compliance"
+  ]
+}

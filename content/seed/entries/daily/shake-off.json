@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "priority": 4,
+  "headword": "shake off",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "topic": "Health",
+  "subtopic": "Recovering",
+  "pronunciation": {
+    "uk": "/ˌʃeɪk ˈɒf/",
+    "us": "/ˌʃeɪk ˈɔːf/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "shakes off",
+          "pastSimple": "shook off",
+          "pastParticiple": "shaken off",
+          "presentParticiple": "shaking off",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Tách được: shake off a cold / shake a cold off. Khi tân ngữ là đại từ thì bắt buộc tách: shake it off (không nói \"shake off it\")."
+      },
+      "meaningVi": "Thoát khỏi, vượt qua (cơn bệnh nhẹ, sự mệt mỏi hay cảm giác khó chịu).",
+      "definitionEn": "To get rid of a mild illness, a tired feeling or a bad feeling.",
+      "senseNoteVi": "Dùng với bệnh nhẹ (cảm, cúm), sự mệt mỏi, jet lag, nỗi buồn. Hàm ý bạn tự vượt qua được, không nghiêm trọng. Nghĩa đen \"giũ ra\" (shake the water off) là nghĩa phụ nhưng hay gặp.",
+      "synonyms": [
+        {
+          "word": "get over",
+          "meaningVi": "khỏi bệnh, vượt qua",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Wider: it also covers serious illness, a breakup or a shock; shake off suggests something mild you remove fairly quickly.",
+          "example": "It took me a week to get over the flu."
+        },
+        {
+          "word": "recover from",
+          "meaningVi": "hồi phục sau",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Neutral and more formal; it stresses the process of getting well again.",
+          "example": "She is recovering from an operation on her knee."
+        },
+        {
+          "word": "throw off",
+          "meaningVi": "thoát khỏi (bệnh nhẹ)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Less common and more British; it suggests that your body defeats an illness.",
+          "example": "He threw off his cold in a couple of days."
+        },
+        {
+          "word": "kick",
+          "meaningVi": "dứt khỏi (cảm, thói quen)",
+          "partOfSpeech": "VERB",
+          "note": "Informal; you kick a cold or a habit, but kick does not fit a feeling like tiredness as well as shake off does.",
+          "example": "I can't seem to kick this cough."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "shake off a cold",
+          "meaningVi": "khỏi cảm",
+          "example": "I couldn't shake off a cold for almost two weeks.",
+          "exampleVi": "Gần hai tuần tôi không dứt được một cơn cảm.",
+          "highlights": [
+            "shake off a cold"
+          ]
+        },
+        {
+          "phrase": "shake off jet lag",
+          "meaningVi": "vượt qua jet lag",
+          "example": "It takes me three days to shake off jet lag after flying back from Europe.",
+          "exampleVi": "Tôi mất ba ngày để hết jet lag sau khi bay từ châu Âu về.",
+          "highlights": [
+            "shake off jet lag"
+          ]
+        },
+        {
+          "phrase": "shake off tiredness",
+          "meaningVi": "xua tan mệt mỏi",
+          "example": "A cold shower helps me shake off tiredness in the morning.",
+          "exampleVi": "Tắm nước lạnh giúp tôi xua tan mệt mỏi vào buổi sáng.",
+          "highlights": [
+            "shake off tiredness"
+          ]
+        },
+        {
+          "phrase": "shake off a feeling",
+          "meaningVi": "gạt bỏ một cảm giác",
+          "example": "I couldn't shake off the feeling that I had forgotten something.",
+          "exampleVi": "Tôi không gạt được cảm giác rằng mình đã quên cái gì đó.",
+          "highlights": [
+            "shake off the feeling"
+          ]
+        },
+        {
+          "phrase": "shake off the effects",
+          "meaningVi": "vượt qua những ảnh hưởng",
+          "example": "The team needed a few days to shake off the effects of the long release weekend.",
+          "exampleVi": "Cả nhóm cần vài ngày để hồi sức sau cuối tuần phát hành kéo dài.",
+          "highlights": [
+            "shake off the effects"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "I've been trying to shake off this cough for a week, but I'm well enough to join the planning session.",
+          "vi": "Tôi cố dứt cơn ho này cả tuần nay, nhưng tôi vẫn đủ khỏe để tham gia buổi lập kế hoạch.",
+          "highlights": [
+            "shake off"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "After an overnight release",
+          "en": "Give me an hour to shake off the tiredness from last night's deployment and then I'll review your pull request.",
+          "vi": "Cho tôi một tiếng để hết mệt sau lần deploy đêm qua rồi tôi sẽ review pull request của bạn.",
+          "highlights": [
+            "shake off"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Welcoming a colleague back",
+          "en": "Welcome back! Did you manage to shake off that cold before the trip?",
+          "vi": "Chào mừng bạn trở lại! Bạn đã hết cảm trước chuyến đi chưa?",
+          "highlights": [
+            "shake off"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Sleep",
+          "en": "If I stay up late, I need a strong coffee and a short walk to shake off the sleepiness the next morning.",
+          "vi": "Nếu thức khuya, tôi cần một ly cà phê đậm và đi bộ một chút để xua cơn buồn ngủ vào sáng hôm sau.",
+          "highlights": [
+            "shake off"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Mental health",
+          "en": "Teenagers who receive proper support find it easier to shake off the stress of examinations.",
+          "vi": "Thanh thiếu niên được hỗ trợ đúng cách sẽ dễ dàng vượt qua áp lực thi cử hơn.",
+          "highlights": [
+            "shake off"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Talking to a friend",
+          "en": "I've had a cold since Sunday and I just can't shake it off.",
+          "vi": "Mình bị cảm từ Chủ nhật và mãi không khỏi.",
+          "highlights": [
+            "shake",
+            "off"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "come down with",
+          "meaningVi": "bắt đầu mắc bệnh",
+          "note": "To begin to have an illness."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "shake",
+      "partOfSpeech": "VERB",
+      "meaningVi": "lắc, rung"
+    },
+    {
+      "word": "shake-off",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "(hiếm) sự thoát khỏi"
+    },
+    {
+      "word": "shaky",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "run rẩy, yếu"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "shake off + a cold/tiredness/a feeling",
+      "example": "He finally shook off the flu.",
+      "exampleVi": "Cuối cùng anh ấy cũng hết cúm."
+    },
+    {
+      "pattern": "shake + it/them + off",
+      "example": "It's only a mild headache. I'll shake it off.",
+      "exampleVi": "Chỉ là cơn nhức đầu nhẹ thôi. Tôi sẽ tự hết."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I can't shake off it.",
+      "correct": "I can't shake it off.",
+      "explanationVi": "Với đại từ (it, them) phải đặt giữa \"shake\" và \"off\"."
+    },
+    {
+      "incorrect": "She shaked off her cold.",
+      "correct": "She shook off her cold.",
+      "explanationVi": "\"Shake\" là động từ bất quy tắc: shake - shook - shaken."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "shake up",
+      "explanationVi": "\"Shake off\" là thoát khỏi một thứ khó chịu; \"shake up\" là làm xáo trộn hoặc gây sốc, hoặc cải tổ mạnh.",
+      "example": "The news shook up the whole team."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Natural in speech and writing; slightly more vivid than \"get over\".",
+  "ukUsNote": "Used in both varieties without difference.",
+  "mnemonic": "Hình dung con chó giũ nước khỏi lông: giũ đi (shake off) cái cảm, cái mệt.",
+  "usageNotes": [
+    "Hợp với thứ nhẹ, tạm thời; với bệnh nặng dùng \"recover from\".",
+    "Cũng dùng với người đuổi theo: shake off a follower (cắt đuôi)."
+  ],
+  "relatedWords": [
+    "get over",
+    "recover",
+    "bounce back",
+    "jet lag"
+  ],
+  "tags": [
+    "health",
+    "recovery"
+  ],
+  "lemma": "shake off"
+}

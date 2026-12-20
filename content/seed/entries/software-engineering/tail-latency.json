@@ -1,0 +1,239 @@
+{
+  "headword": "tail latency",
+  "lemma": "tail latency",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Slowest requests and percentiles",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈteɪl ˌleɪ.tən.si/",
+    "us": "/ˈteɪl ˌleɪ.tən.si/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "at"
+        ],
+        "notesVi": "Danh từ không đếm được trong nghĩa chung: Tail latency is hurting us. Khi nói về một con số cụ thể có thể dùng số nhiều: tail latencies (p95, p99, p99.9 của nhiều service). Dạng tính từ ghép: tail-latency spike, tail-latency budget. Đi với giới từ: tail latency of the API, tail latency at p99."
+      },
+      "meaningVi": "Tail latency (độ trễ đuôi): độ trễ của những request chậm nhất, thường đo ở p99 hoặc p99.9, khác với độ trễ trung bình.",
+      "definitionEn": "The time taken by the slowest small share of requests, such as the slowest one percent, rather than the typical request.",
+      "senseNoteVi": "Phân phối độ trễ có 'đuôi' dài bên phải: phần lớn request nhanh nhưng một số ít rất chậm. Người dùng hay gặp đúng những request chậm đó, và trong hệ thống gọi nhiều service, một lần gọi chậm kéo cả request chậm theo. Vì vậy đội SRE theo dõi p95/p99 thay vì chỉ trung bình. Các nguyên nhân thường gặp: garbage collection, khóa tranh chấp, retry, cache miss, hàng đợi.",
+      "synonyms": [
+        {
+          "word": "p99 latency",
+          "meaningVi": "độ trễ ở phân vị 99",
+          "partOfSpeech": "NOUN",
+          "note": "A specific measurement: the time that 99 percent of requests beat. Tail latency is the wider idea and may refer to p95, p99 or p99.9.",
+          "example": "Our p99 latency doubled after the release, even though the average stayed flat."
+        },
+        {
+          "word": "worst-case latency",
+          "meaningVi": "độ trễ trong trường hợp xấu nhất",
+          "partOfSpeech": "NOUN",
+          "note": "Worst-case usually means the single slowest request, often a maximum. Tail latency looks at a high percentile, which is more stable and more useful for targets.",
+          "example": "The worst-case latency was caused by one request that waited for a lock for ten seconds."
+        },
+        {
+          "word": "high-percentile latency",
+          "meaningVi": "độ trễ ở phân vị cao",
+          "partOfSpeech": "NOUN",
+          "note": "A plainer, more descriptive way of saying tail latency. It is common in documentation and less common in conversation.",
+          "example": "High-percentile latency is where our users feel the slowness."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "reduce tail latency",
+          "meaningVi": "giảm độ trễ đuôi",
+          "example": "Hedged requests helped us reduce tail latency without adding servers.",
+          "exampleVi": "Các request dự phòng (hedged request) giúp chúng tôi giảm độ trễ đuôi mà không cần thêm máy chủ.",
+          "highlights": [
+            "reduce tail latency"
+          ]
+        },
+        {
+          "phrase": "tail latency spike",
+          "meaningVi": "đột biến độ trễ đuôi",
+          "example": "A tail latency spike appeared every hour when the garbage collector ran.",
+          "exampleVi": "Một đột biến độ trễ đuôi xuất hiện mỗi giờ khi bộ thu gom rác chạy.",
+          "highlights": [
+            "tail latency spike"
+          ]
+        },
+        {
+          "phrase": "high tail latency",
+          "meaningVi": "độ trễ đuôi cao",
+          "example": "High tail latency often points to queueing or lock contention rather than slow code.",
+          "exampleVi": "Độ trễ đuôi cao thường chỉ ra hàng đợi hoặc tranh chấp khóa chứ không phải code chậm.",
+          "highlights": [
+            "High tail latency"
+          ]
+        },
+        {
+          "phrase": "tail latency at p99",
+          "meaningVi": "độ trễ đuôi ở p99",
+          "example": "We set an alert on tail latency at p99 instead of the average.",
+          "exampleVi": "Chúng tôi đặt cảnh báo trên độ trễ đuôi ở p99 thay vì trung bình.",
+          "highlights": [
+            "tail latency at p99"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-release review",
+          "en": "The average response time looks fine, but tail latency has doubled since Tuesday's deploy, and the support tickets match.",
+          "vi": "Thời gian phản hồi trung bình trông ổn, nhưng độ trễ đuôi đã tăng gấp đôi kể từ lần deploy hôm thứ Ba, và các ticket hỗ trợ khớp với điều đó.",
+          "highlights": [
+            "tail latency"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "Fan-out makes tail latency worse: if one request calls ten services, it only takes one slow reply to slow the whole thing.",
+          "vi": "Fan-out làm độ trễ đuôi tệ hơn: nếu một request gọi mười service thì chỉ cần một phản hồi chậm là cả request chậm.",
+          "highlights": [
+            "tail latency"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "SLO discussion with product",
+          "en": "Can we agree on a target for tail latency, say 400 milliseconds at p99, instead of arguing about the average?",
+          "vi": "Chúng ta có thể thống nhất mục tiêu cho độ trễ đuôi, chẳng hạn 400 mili giây ở p99, thay vì tranh cãi về trung bình không?",
+          "highlights": [
+            "tail latency"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you waited a long time for something",
+          "en": "In my work we talk about tail latency, the few slowest requests, and it reminds me of the one café order that always takes forever when everyone else gets their coffee quickly.",
+          "vi": "Trong công việc của tôi, chúng tôi nói về tail latency, tức là vài request chậm nhất, và nó làm tôi nhớ đến món duy nhất luôn chờ rất lâu trong quán cà phê trong khi mọi người khác nhận cà phê nhanh.",
+          "highlights": [
+            "tail latency"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – quality of online services",
+          "en": "Companies that monitor only the average response time may overlook tail latency, which is exactly what frustrated users experience most.",
+          "vi": "Các công ty chỉ theo dõi thời gian phản hồi trung bình có thể bỏ sót độ trễ đuôi, thứ mà người dùng bực bội trải nghiệm nhiều nhất.",
+          "highlights": [
+            "tail latency"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Commuting",
+          "en": "Most mornings the bus is on time, but its tail latency is awful: once a week it comes forty minutes late.",
+          "vi": "Hầu hết các buổi sáng xe buýt đúng giờ, nhưng độ trễ đuôi của nó rất tệ: mỗi tuần một lần nó đến trễ bốn mươi phút.",
+          "highlights": [
+            "tail latency"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "tail latency",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "độ trễ đuôi"
+    },
+    {
+      "word": "latency",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "độ trễ"
+    },
+    {
+      "word": "percentile",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phân vị"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "tail latency + of + service",
+      "example": "The tail latency of the search service is too high.",
+      "exampleVi": "Độ trễ đuôi của service tìm kiếm quá cao."
+    },
+    {
+      "pattern": "reduce / cut / improve + tail latency",
+      "example": "Caching the lookup cut tail latency by a third.",
+      "exampleVi": "Cache bước tra cứu đã giảm một phần ba độ trễ đuôi."
+    },
+    {
+      "pattern": "tail latency + at + percentile",
+      "example": "Tail latency at p99.9 is still above one second.",
+      "exampleVi": "Độ trễ đuôi ở p99.9 vẫn trên một giây."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Our tail latency is 50 ms on average.",
+      "correct": "Our average latency is 50 ms, but our tail latency at p99 is 900 ms.",
+      "explanationVi": "Tail latency nói về phần chậm nhất, không phải trung bình. Hai khái niệm đối lập nhau."
+    },
+    {
+      "incorrect": "The tail of latency is high.",
+      "correct": "The tail latency is high.",
+      "explanationVi": "Đây là cụm danh từ cố định: tail latency, không tách thành tail of latency."
+    },
+    {
+      "incorrect": "We need to decrease the latency tail.",
+      "correct": "We need to reduce tail latency.",
+      "explanationVi": "Thứ tự từ đúng là tail latency, và động từ tự nhiên hơn là reduce hoặc cut."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "latency",
+      "explanationVi": "Latency là độ trễ nói chung (thường là trung bình hoặc điển hình); tail latency chỉ phần chậm nhất của phân phối. Trung bình có thể tốt trong khi tail latency rất xấu.",
+      "example": "Median latency is 80 ms, yet tail latency is 2 seconds."
+    },
+    {
+      "word": "throughput",
+      "explanationVi": "Throughput là số lượng công việc xử lý trong một đơn vị thời gian; tail latency là thời gian của những request chậm nhất. Có thể có throughput cao mà tail latency vẫn xấu.",
+      "example": "Throughput hit a record, but tail latency got worse."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ SRE và backend, dùng trong review hệ thống, dashboard, post-mortem và bài viết kỹ thuật.",
+  "ukUsNote": "Không khác biệt Anh–Mỹ. Nhiều người nói 'p-ninety-nine latency' khi nói chuyện.",
+  "mnemonic": "Tail = cái đuôi. Biểu đồ độ trễ như con thú có thân to (đa số request nhanh) và cái đuôi dài kéo ra bên phải (vài request rất chậm). Đuôi mới là thứ người dùng 'giẫm' phải.",
+  "usageNotes": [
+    "Khi báo cáo hiệu năng, nêu cả trung bình/median và p99, không chỉ một con số.",
+    "Ngữ cảnh phỏng vấn: 'Why does tail latency matter more as the number of services in a request grows?'",
+    "Kỹ thuật phổ biến: timeout, hedged requests, load shedding, caching."
+  ],
+  "relatedWords": [
+    "latency",
+    "p99",
+    "percentile",
+    "throughput",
+    "service level objective"
+  ],
+  "tags": [
+    "performance",
+    "observability",
+    "sre"
+  ]
+}

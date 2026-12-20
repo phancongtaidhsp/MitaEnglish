@@ -1,0 +1,235 @@
+{
+  "headword": "error handling",
+  "lemma": "error handling",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "subtopic": "Writing resilient code",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈer.ə ˌhænd.lɪŋ/",
+    "us": "/ˈer.ɚ ˌhænd.lɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "in"
+        ],
+        "notesVi": "Danh từ ghép không đếm được: error handling (không nói error handlings, không nói an error handling). Thường đi với good/proper/robust và các động từ add, improve, implement. Hay dùng làm định ngữ: error handling code, error handling strategy."
+      },
+      "meaningVi": "Việc xử lý lỗi: cách chương trình phát hiện sự cố khi chạy và quyết định phản ứng (thử lại, báo lỗi, dừng an toàn).",
+      "definitionEn": "The way a program notices that something has gone wrong while it runs and decides what to do about it, such as retrying, reporting it or stopping safely.",
+      "senseNoteVi": "Một phần cốt lõi của code chất lượng. Error handling tốt giúp hệ thống phục hồi hoặc thất bại một cách rõ ràng: trả mã lỗi phù hợp, ghi log đủ thông tin, thử lại có giới hạn, không lộ thông tin nhạy cảm. Thường được nhắc trong code review (We lack error handling here) và phỏng vấn.",
+      "synonyms": [
+        {
+          "word": "exception handling",
+          "meaningVi": "xử lý ngoại lệ",
+          "partOfSpeech": "NOUN",
+          "note": "Narrower: it is the use of try/catch or similar language features. Error handling also covers return codes, retries and user messages.",
+          "example": "Exception handling in this module is done with a single try block."
+        },
+        {
+          "word": "fault handling",
+          "meaningVi": "xử lý sự cố",
+          "partOfSpeech": "NOUN",
+          "note": "Common in reliability and hardware topics; it stresses coping with failing components, not only mistakes in code.",
+          "example": "Fault handling in the cluster moves traffic away from broken nodes."
+        },
+        {
+          "word": "failure handling",
+          "meaningVi": "xử lý thất bại",
+          "partOfSpeech": "NOUN",
+          "note": "Focuses on what the system does when an operation fails, often in distributed systems, including timeouts and retries.",
+          "example": "Failure handling for the payment call includes a retry and a refund path."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "proper error handling",
+          "meaningVi": "xử lý lỗi đúng cách",
+          "example": "The API client works, but it lacks proper error handling for network timeouts.",
+          "exampleVi": "API client chạy được nhưng thiếu xử lý lỗi đúng cách cho trường hợp network timeout.",
+          "highlights": [
+            "proper error handling"
+          ]
+        },
+        {
+          "phrase": "add error handling",
+          "meaningVi": "thêm xử lý lỗi",
+          "example": "Could you add error handling around the file upload?",
+          "exampleVi": "Bạn có thể thêm xử lý lỗi quanh phần upload file không?",
+          "highlights": [
+            "add error handling"
+          ]
+        },
+        {
+          "phrase": "robust error handling",
+          "meaningVi": "xử lý lỗi vững chắc",
+          "example": "Robust error handling is what separates a prototype from a production service.",
+          "exampleVi": "Xử lý lỗi vững chắc là điều phân biệt một bản mẫu với một service chạy production.",
+          "highlights": [
+            "Robust error handling"
+          ]
+        },
+        {
+          "phrase": "error handling logic",
+          "meaningVi": "logic xử lý lỗi",
+          "example": "The error handling logic is duplicated in six controllers, so let's centralise it.",
+          "exampleVi": "Logic xử lý lỗi bị lặp lại ở sáu controller, nên hãy tập trung nó vào một chỗ.",
+          "highlights": [
+            "error handling logic"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request review",
+          "en": "The happy path looks fine, but the error handling is missing: what happens if the payment provider returns a 500?",
+          "vi": "Luồng bình thường ổn, nhưng thiếu xử lý lỗi: chuyện gì xảy ra nếu nhà cung cấp thanh toán trả về 500?",
+          "highlights": [
+            "error handling"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Let's reserve a few days for error handling in the new importer, since bad CSV files will definitely reach us.",
+          "vi": "Hãy dành vài ngày cho xử lý lỗi ở importer mới, vì chắc chắn sẽ có file CSV sai gửi đến.",
+          "highlights": [
+            "error handling"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a skill you learned",
+          "en": "One skill I learned the hard way was error handling: after a night call about a crashed service, I started to plan for failure from the beginning.",
+          "vi": "Một kỹ năng tôi học được theo cách khó khăn là xử lý lỗi: sau một cuộc gọi lúc nửa đêm vì service bị sập, tôi bắt đầu lên kế hoạch cho thất bại ngay từ đầu.",
+          "highlights": [
+            "error handling"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – reliability of critical systems",
+          "en": "In hospitals and airlines, careful error handling in software is not a luxury, since a single unmanaged failure can endanger lives.",
+          "vi": "Ở bệnh viện và hãng hàng không, xử lý lỗi cẩn thận trong phần mềm không phải là thứ xa xỉ, vì một sự cố không được kiểm soát có thể gây nguy hiểm đến tính mạng.",
+          "highlights": [
+            "error handling"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Talking about a game",
+          "en": "The game has beautiful graphics, but the error handling is terrible: when the connection drops, it just freezes without saying anything.",
+          "vi": "Trò chơi có đồ họa đẹp, nhưng xử lý lỗi thì tệ: khi mất kết nối, nó chỉ đơn giản treo mà không báo gì.",
+          "highlights": [
+            "error handling"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "handle",
+      "partOfSpeech": "VERB",
+      "meaningVi": "xử lý"
+    },
+    {
+      "word": "handler",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "hàm/đoạn code xử lý (error handler)"
+    },
+    {
+      "word": "handling",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc xử lý"
+    },
+    {
+      "word": "unhandled",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chưa được xử lý (unhandled exception)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "error handling + for/in + context",
+      "example": "We need better error handling for expired tokens.",
+      "exampleVi": "Chúng ta cần xử lý lỗi tốt hơn cho token hết hạn."
+    },
+    {
+      "pattern": "lack / improve / add + error handling",
+      "example": "The script lacks error handling, so one bad file stops everything.",
+      "exampleVi": "Script thiếu xử lý lỗi nên một file hỏng làm dừng tất cả."
+    },
+    {
+      "pattern": "handle + errors + gracefully",
+      "example": "The service handles errors gracefully and returns a clear message.",
+      "exampleVi": "Service xử lý lỗi một cách mềm mại và trả về thông báo rõ ràng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need more error handlings in this module.",
+      "correct": "We need more error handling in this module.",
+      "explanationVi": "Error handling không đếm được, không thêm -s."
+    },
+    {
+      "incorrect": "This function has a good error handle.",
+      "correct": "This function has good error handling.",
+      "explanationVi": "Danh từ là handling; handle là động từ (hoặc tay nắm), không dùng ở đây."
+    },
+    {
+      "incorrect": "Error handling means showing an error to the user.",
+      "correct": "Error handling means deciding how the system responds to a failure, which may include retrying, logging or showing a message.",
+      "explanationVi": "Hiển thị lỗi chỉ là một cách phản ứng; xử lý lỗi rộng hơn thế."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "exception handling",
+      "explanationVi": "Exception handling là cơ chế try/catch của ngôn ngữ. Error handling là khái niệm rộng, gồm cả mã trả về (Go, Rust với Result), retry và thông báo cho người dùng.",
+      "example": "Rust has no exceptions, but it still has careful error handling through the Result type."
+    },
+    {
+      "word": "error message",
+      "explanationVi": "Error message là câu thông báo cho người dùng hoặc log. Error handling là toàn bộ logic quyết định điều gì xảy ra khi lỗi xuất hiện.",
+      "example": "A clear error message is only one part of good error handling."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ phổ biến trong mọi ngữ cảnh lập trình, từ nói chuyện đến tài liệu. Dùng được trong phỏng vấn và code review.",
+  "ukUsNote": "No difference in meaning or spelling. Pronunciation differs only in the r sounds: UK /ˈer.ə/ without final r, US /ˈer.ɚ/ with r.",
+  "mnemonic": "Error (lỗi) + handling (xử lý, cầm nắm): như cầm đúng tay nắm khi nồi nóng, bạn cần biết cách giữ khi lỗi xảy ra.",
+  "usageNotes": [
+    "Khi review code, hỏi What happens if this call fails? là cách nhắc về error handling.",
+    "Error handling tốt gồm: bắt đúng lỗi, ghi log hữu ích, thử lại có giới hạn và trả phản hồi rõ ràng.",
+    "Cụm happy path đối lập với phần error handling: luồng khi mọi thứ chạy đúng."
+  ],
+  "relatedWords": [
+    "exception",
+    "retry",
+    "logging",
+    "graceful degradation",
+    "happy path"
+  ],
+  "tags": [
+    "debugging",
+    "reliability",
+    "code-quality"
+  ]
+}

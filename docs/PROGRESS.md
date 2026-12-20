@@ -1,6 +1,6 @@
 # VocabFlow — Progress
 
-_Last updated: 2026-12-20 (setup code removed; admins via admin:promote)_
+_Last updated: 2026-12-20 (seed expanded to 2,094 READY entries)_
 
 ## Current phase
 
@@ -39,6 +39,16 @@ production access, claiming the first admin, the privacy page's operator name an
 **State on 2026-12-18:** typecheck, lint, 172 unit and 577 integration tests green on `main`; seed valid
 (106 READY entries, all `AI_REVIEWED`, none `HUMAN_VERIFIED`). No `OPENAI_API_KEY`, Google OAuth client or
 `APP_URL` configured yet, so live AI and real Google sign-in remain unverified.
+
+**Seed expansion (2026-12-20):** the seed grew from 106 to **2,094 READY entries** (2,342 senses, 13,245 example
+sentences; 493 IELTS Writing, 427 IELTS Speaking, 431 collocations/phrasal verbs/idioms, 270 software
+engineering, 227 workplace, 246 daily conversation; CEFR mostly B2–C1), aimed at IELTS 6.5–7.5. Written in the
+session following `content/seed/plan/BATCH_BRIEF.md` (no paid AI calls), checked by `pnpm db:validate`, all
+`AI_REVIEWED`, none `HUMAN_VERIFIED`. The word plan is in `content/seed/plan/` (`wordlist.json` is the master;
+near-duplicates of existing headwords were dropped, so it ends at ~2,000 rather than 2,400). New entries reach
+the live site through the container's idempotent seed on each release.
+Release note: the server's 19 GB disk filled up with old images (each ~2.1 GB) and an image pull stalled the SSM
+command; keep only the running and previous image (`docker rmi` older tags, they stay in ECR).
 
 The single-user app before it was complete and **re-audited against the original specification** (every bullet
 of §4–§27, checked in code). Those results are in `docs/VERIFICATION_REPORT.md` and the re-audit section below.
@@ -357,5 +367,5 @@ Things that are SQLite- or single-instance-specific and must change when moving 
    in `content/seed/REVIEW_NOTES.md`.
 5. Optional: configure an AI key, model and token prices, then verify live AI with one small, authorised
    request.
-6. Grow the dataset towards the 2,400-entry roadmap: import, or `scripts/ai-generate-batch.ts` in small,
-   budgeted batches.
+6. The dataset is at 2,094 entries (plan done). Further growth, if wanted: new lists in `content/seed/plan/`
+   written to `BATCH_BRIEF.md`, import, or `scripts/ai-generate-batch.ts` in small, budgeted batches.

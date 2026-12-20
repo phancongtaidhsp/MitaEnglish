@@ -1,0 +1,259 @@
+{
+  "headword": "invariant",
+  "lemma": "invariant",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Testing",
+  "subtopic": "Properties that must always hold",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ɪnˈveə.ri.ənt/",
+    "us": "/ɪnˈver.i.ənt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "on"
+        ],
+        "notesVi": "Danh từ đếm được: an invariant, invariants. Thường nói \"an invariant of the system\" hoặc \"an invariant on the data\". Cũng là tính từ (invariant = không thay đổi) và thường đi với giới từ: invariant under / to / across. Phát âm nhấn âm 2: /ɪnˈveə.ri.ənt/. Danh từ liên quan: invariance."
+      },
+      "meaningVi": "Bất biến (invariant): một điều kiện hoặc quy tắc luôn đúng trong suốt quá trình chương trình chạy hoặc dữ liệu thay đổi.",
+      "definitionEn": "A condition or rule about a program or its data that must stay true at all times, however the program runs or the data changes.",
+      "senseNoteVi": "Trong lập trình, invariant giúp lập luận về tính đúng đắn: ví dụ \"số dư tài khoản không bao giờ âm\", hoặc \"danh sách luôn được sắp xếp\". Có class invariant, loop invariant, và invariant của cơ sở dữ liệu. Property-based testing thường kiểm tra invariant với nhiều dữ liệu ngẫu nhiên. Nếu một invariant bị phá vỡ (broken/violated), thường có bug.",
+      "synonyms": [
+        {
+          "word": "constraint",
+          "meaningVi": "ràng buộc",
+          "partOfSpeech": "NOUN",
+          "note": "A rule that limits what is allowed. An invariant is a statement that is always true; a constraint is often how you make it true.",
+          "example": "The database has a constraint that stops two users sharing one email address."
+        },
+        {
+          "word": "guarantee",
+          "meaningVi": "sự đảm bảo",
+          "partOfSpeech": "NOUN",
+          "note": "Everyday word for a promise about behaviour. Invariant is the precise, checkable version of that promise.",
+          "example": "The queue gives us a guarantee that messages stay in order."
+        },
+        {
+          "word": "rule",
+          "meaningVi": "quy tắc",
+          "partOfSpeech": "NOUN",
+          "note": "General. A rule may be broken at times, while an invariant by definition should never be broken.",
+          "example": "There is a simple rule in our domain model: every order belongs to a customer."
+        },
+        {
+          "word": "assumption",
+          "meaningVi": "giả định",
+          "partOfSpeech": "NOUN",
+          "note": "Something taken as true without proof. An invariant is something the code actively maintains and can check.",
+          "example": "The function makes the assumption that its input is not empty."
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "maintain an invariant",
+          "meaningVi": "duy trì một invariant",
+          "example": "Each method must maintain the invariant that the balance is never negative.",
+          "exampleVi": "Mỗi phương thức phải duy trì invariant rằng số dư không bao giờ âm.",
+          "highlights": [
+            "maintain the invariant"
+          ]
+        },
+        {
+          "phrase": "violate an invariant",
+          "meaningVi": "vi phạm một invariant",
+          "example": "A race condition can violate an invariant even when each step looks correct on its own.",
+          "exampleVi": "Một race condition có thể vi phạm invariant ngay cả khi từng bước nhìn riêng thì đều đúng.",
+          "highlights": [
+            "violate an invariant"
+          ]
+        },
+        {
+          "phrase": "break an invariant",
+          "meaningVi": "phá vỡ một invariant",
+          "example": "Adding a null here would break an invariant the whole module depends on.",
+          "exampleVi": "Thêm giá trị null ở đây sẽ phá vỡ một invariant mà cả module phụ thuộc vào.",
+          "highlights": [
+            "break an invariant"
+          ]
+        },
+        {
+          "phrase": "a class invariant",
+          "meaningVi": "invariant của lớp",
+          "example": "The constructor checks the class invariant before it returns the object.",
+          "exampleVi": "Hàm khởi tạo kiểm tra invariant của lớp trước khi trả về đối tượng.",
+          "highlights": [
+            "class invariant"
+          ]
+        },
+        {
+          "phrase": "an invariant of the system",
+          "meaningVi": "một invariant của hệ thống",
+          "example": "Exactly one leader at a time is an invariant of the system.",
+          "exampleVi": "Chỉ có đúng một leader tại một thời điểm là một invariant của hệ thống.",
+          "highlights": [
+            "an invariant of the system"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Before we split the service, let's write down the invariants, such as \"an invoice always has at least one line item\", so we know what must stay true.",
+          "vi": "Trước khi tách service, hãy viết ra các invariant, như \"một hóa đơn luôn có ít nhất một dòng\", để biết điều gì phải luôn đúng.",
+          "highlights": [
+            "invariants"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging a data issue",
+          "en": "The bug turned out to be an invariant we never enforced: two jobs could mark the same task as running.",
+          "vi": "Lỗi hóa ra là một invariant mà chúng tôi chưa bao giờ áp dụng: hai job có thể cùng đánh dấu một tác vụ là đang chạy.",
+          "highlights": [
+            "invariant"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Property-based testing",
+          "en": "Our property tests generate thousands of random inputs and check that the sorted list invariant still holds after every insert.",
+          "vi": "Các property test của chúng tôi sinh hàng nghìn đầu vào ngẫu nhiên và kiểm tra invariant danh sách đã sắp xếp vẫn đúng sau mỗi lần chèn.",
+          "highlights": [
+            "invariant"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Rules and reliability",
+          "en": "In my work we talk about invariants, which are things that must always be true, like a bank balance that can never be negative; I think every reliable system has a few of them.",
+          "vi": "Trong công việc của tôi, chúng tôi nói về invariant, là những điều phải luôn đúng, như số dư ngân hàng không bao giờ âm; tôi nghĩ hệ thống đáng tin nào cũng có vài cái như vậy.",
+          "highlights": [
+            "invariants"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – safety-critical software",
+          "en": "Developers of medical software should define and test the invariants that protect patients, for instance that a drug dose can never exceed a safe limit.",
+          "vi": "Các nhà phát triển phần mềm y tế nên xác định và kiểm thử những invariant bảo vệ bệnh nhân, chẳng hạn liều thuốc không bao giờ vượt quá giới hạn an toàn.",
+          "highlights": [
+            "invariants"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Explaining to a friend",
+          "en": "In my badminton club there's one invariant: the shuttlecock count in the tube stays at twelve, so if I see eleven, I know someone took one.",
+          "vi": "Ở câu lạc bộ cầu lông của mình có một invariant: ống cầu luôn đủ mười hai quả, nên thấy mười một thì biết có người lấy mất.",
+          "highlights": [
+            "invariant"
+          ]
+        }
+      ],
+      "synonymException": null,
+      "collocationException": null,
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "invariant",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điều kiện bất biến"
+    },
+    {
+      "word": "invariant",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không thay đổi, bất biến"
+    },
+    {
+      "word": "invariance",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính bất biến"
+    },
+    {
+      "word": "invariably",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "luôn luôn, không ngoại lệ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "maintain / preserve + an invariant",
+      "example": "Locks help the code preserve the invariant.",
+      "exampleVi": "Khóa giúp mã nguồn giữ được invariant."
+    },
+    {
+      "pattern": "an invariant of + system/class",
+      "example": "Uniqueness is an invariant of this table.",
+      "exampleVi": "Tính duy nhất là một invariant của bảng này."
+    },
+    {
+      "pattern": "invariant + under / to + change",
+      "example": "The result is invariant to the order of the inputs.",
+      "exampleVi": "Kết quả không đổi dù thứ tự đầu vào thế nào."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The invariant of the loop is changing every time.",
+      "correct": "The loop variable changes every time, but the invariant stays true.",
+      "explanationVi": "Invariant là điều luôn đúng, không phải giá trị thay đổi; biến thay đổi là variable."
+    },
+    {
+      "incorrect": "We should invariant the input.",
+      "correct": "We should enforce an invariant on the input.",
+      "explanationVi": "Invariant là danh từ (hoặc tính từ), không dùng như động từ."
+    },
+    {
+      "incorrect": "This is a constant, so it is an invariant.",
+      "correct": "A constant never changes; an invariant is a condition that stays true while values change.",
+      "explanationVi": "Hằng số là một giá trị; invariant là một mệnh đề/điều kiện luôn đúng."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "constant",
+      "explanationVi": "Constant: một giá trị không đổi. Invariant: một điều kiện luôn đúng dù giá trị bên trong thay đổi.",
+      "example": "The total is not constant, but the invariant total = sum of items always holds."
+    },
+    {
+      "word": "precondition",
+      "explanationVi": "Precondition là điều phải đúng trước khi gọi hàm; invariant phải đúng trước và sau mỗi thao tác.",
+      "example": "A precondition checks the input; an invariant checks the object stays valid."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Technical term used in computer science, mathematics and design discussions; rare in everyday conversation.",
+  "ukUsNote": "Same spelling and meaning. Pronunciation differs slightly: /ɪnˈveə.ri.ənt/ (UK), /ɪnˈver.i.ənt/ (US).",
+  "mnemonic": "In- (không) + variant (thay đổi) = \"không thay đổi\". Invariant = điều không bao giờ đổi.",
+  "usageNotes": [
+    "Trong phỏng vấn thiết kế hệ thống, hỏi \"What invariants must hold?\" giúp làm rõ yêu cầu.",
+    "Khi gặp bug dữ liệu, hãy hỏi: invariant nào đã bị phá vỡ?"
+  ],
+  "relatedWords": [
+    "assertion",
+    "constraint",
+    "precondition",
+    "postcondition",
+    "property-based testing"
+  ],
+  "tags": [
+    "testing",
+    "correctness",
+    "design"
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "headword": "standardize",
+  "lemma": "standardize",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Process",
+  "subtopic": "Making teams and systems consistent",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈstæn.də.daɪz/",
+    "us": "/ˈstæn.dɚ.daɪz/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "standardizes",
+          "pastSimple": "standardized",
+          "pastParticiple": "standardized",
+          "presentParticiple": "standardizing",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "across",
+          "on",
+          "to"
+        ],
+        "notesVi": "Ngoại động từ: standardize + something (standardize the format). Thường dùng với across/on/to: standardize across teams, standardize on one tool, standardize to a format. Danh từ: standardization."
+      },
+      "meaningVi": "Chuẩn hoá: làm cho các thứ khác nhau theo cùng một quy chuẩn hoặc cách làm thống nhất.",
+      "definitionEn": "To make things, methods or formats follow the same set of rules so that they are consistent everywhere.",
+      "senseNoteVi": "Trong kỹ thuật: standardize logging format, standardize on one CI tool, standardize naming conventions. Mang sắc thái tích cực (dễ bảo trì, dễ onboard), nhưng chuẩn hoá quá mức có thể làm mất linh hoạt. Standardize on X nghĩa là chọn X làm chuẩn chung.",
+      "synonyms": [
+        {
+          "word": "unify",
+          "meaningVi": "thống nhất",
+          "partOfSpeech": "VERB",
+          "note": "Suggests joining separate things into one. Standardize focuses on applying one agreed rule or format.",
+          "example": "We unified three alerting tools into one."
+        },
+        {
+          "word": "normalize",
+          "meaningVi": "chuẩn hoá (dữ liệu)",
+          "partOfSpeech": "VERB",
+          "note": "Often used for data, such as text or database values. For tools and working methods, standardize is more natural.",
+          "example": "The script normalizes all dates to UTC before saving them."
+        },
+        {
+          "word": "harmonize",
+          "meaningVi": "hài hoà hoá",
+          "partOfSpeech": "VERB",
+          "note": "More formal and political. It means to make rules from different groups compatible, not necessarily identical.",
+          "example": "The two regions harmonized their data rules to simplify audits."
+        },
+        {
+          "word": "align",
+          "meaningVi": "làm cho thống nhất",
+          "partOfSpeech": "VERB",
+          "note": "Less strict. Teams can align on goals without adopting exactly the same format or tool.",
+          "example": "The teams aligned on a release schedule."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "standardize on a tool",
+          "meaningVi": "chọn một công cụ làm chuẩn chung",
+          "example": "After long debates, we standardized on one logging library for every service.",
+          "exampleVi": "Sau nhiều tranh luận, chúng tôi chọn một thư viện logging làm chuẩn chung cho mọi service.",
+          "highlights": [
+            "standardized on one logging library"
+          ]
+        },
+        {
+          "phrase": "standardize across teams",
+          "meaningVi": "chuẩn hoá giữa các nhóm",
+          "example": "It is hard to standardize deployments across teams with different habits.",
+          "exampleVi": "Rất khó chuẩn hoá việc triển khai giữa các nhóm có thói quen khác nhau.",
+          "highlights": [
+            "standardize deployments across teams"
+          ]
+        },
+        {
+          "phrase": "standardize the format",
+          "meaningVi": "chuẩn hoá định dạng",
+          "example": "We need to standardize the error format before the mobile team starts integrating.",
+          "exampleVi": "Chúng ta cần chuẩn hoá định dạng lỗi trước khi nhóm mobile bắt đầu tích hợp.",
+          "highlights": [
+            "standardize the error format"
+          ]
+        },
+        {
+          "phrase": "standardize a process",
+          "meaningVi": "chuẩn hoá một quy trình",
+          "example": "The company wants to standardize the onboarding process in all its offices.",
+          "exampleVi": "Công ty muốn chuẩn hoá quy trình onboarding ở tất cả các văn phòng.",
+          "highlights": [
+            "standardize the onboarding process"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Platform team proposal",
+          "en": "If we standardize our service templates, a new engineer can open any repo and know where things live.",
+          "vi": "Nếu chúng ta chuẩn hoá các template service, một kỹ sư mới có thể mở bất kỳ repo nào và biết mọi thứ nằm ở đâu.",
+          "highlights": [
+            "standardize"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retro discussion",
+          "en": "Every squad writes runbooks differently, so let's standardize the structure and keep the content flexible.",
+          "vi": "Mỗi squad viết runbook một kiểu, nên hãy chuẩn hoá cấu trúc và giữ nội dung linh hoạt.",
+          "highlights": [
+            "standardize"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review comment",
+          "en": "I'd rather not standardize on this library yet; it has only one maintainer.",
+          "vi": "Tôi chưa muốn chọn thư viện này làm chuẩn chung; nó mới chỉ có một người bảo trì.",
+          "highlights": [
+            "standardize"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "My team tried to standardize the way we name branches, and honestly it saved us a lot of confusion.",
+          "vi": "Nhóm tôi thử chuẩn hoá cách đặt tên nhánh, và thật lòng thì nó đã giúp chúng tôi bớt rất nhiều nhầm lẫn.",
+          "highlights": [
+            "standardize"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – national exams",
+          "en": "Governments often standardize school exams to make results fair, although critics argue that this limits creativity.",
+          "vi": "Chính phủ thường chuẩn hoá các kỳ thi ở trường để kết quả công bằng, dù giới phê bình cho rằng điều này hạn chế sự sáng tạo.",
+          "highlights": [
+            "standardize"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel and electronics",
+          "en": "It would be easier for travellers if all countries standardized their plug sockets.",
+          "vi": "Du khách sẽ dễ dàng hơn nếu mọi quốc gia chuẩn hoá ổ cắm điện của mình.",
+          "highlights": [
+            "standardized"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "diversify",
+          "meaningVi": "đa dạng hoá",
+          "note": "To make something more varied instead of uniform."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "standardize",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chuẩn hoá"
+    },
+    {
+      "word": "standard",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tiêu chuẩn"
+    },
+    {
+      "word": "standard",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "tiêu chuẩn, thông thường"
+    },
+    {
+      "word": "standardization",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự chuẩn hoá"
+    },
+    {
+      "word": "standardized",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã được chuẩn hoá"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "standardize on + something",
+      "example": "We standardized on TypeScript.",
+      "exampleVi": "Chúng tôi chọn TypeScript làm chuẩn chung."
+    },
+    {
+      "pattern": "standardize + something + across + groups",
+      "example": "Standardize alerts across squads.",
+      "exampleVi": "Chuẩn hoá cảnh báo giữa các squad."
+    },
+    {
+      "pattern": "standardize + something + to + format",
+      "example": "Standardize all dates to ISO 8601.",
+      "exampleVi": "Chuẩn hoá mọi ngày tháng về ISO 8601."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to standard the log format.",
+      "correct": "We need to standardize the log format.",
+      "explanationVi": "Standard là danh từ/tính từ; động từ là standardize (UK: standardise)."
+    },
+    {
+      "incorrect": "We standardized to Jest.",
+      "correct": "We standardized on Jest.",
+      "explanationVi": "Khi chọn một công cụ làm chuẩn chung, dùng standardize on, không dùng to."
+    },
+    {
+      "incorrect": "The standardize process is slow.",
+      "correct": "The standardization process is slow.",
+      "explanationVi": "Sau mạo từ/trước danh từ cần danh từ hoặc tính từ: standardization hoặc standardized process."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "normalize",
+      "explanationVi": "Normalize hay dùng cho dữ liệu (đưa về dạng chuẩn). Standardize dùng rộng hơn cho công cụ, quy trình, định dạng. Trong thống kê, standardize còn nghĩa là chuyển về độ lệch chuẩn.",
+      "example": "We normalize text before searching, but we standardize our search tools across teams."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng nhiều trong kỹ thuật, quản lý và kinh doanh. Văn viết trang trọng và đời thường đều dùng được.",
+  "ukUsNote": "American English: standardize. British English accepts standardise; both are correct, but -ize is also used by Oxford. Be consistent in one text.",
+  "mnemonic": "Standard (tiêu chuẩn) + -ize (làm cho thành) = standardize: làm cho thành tiêu chuẩn chung.",
+  "usageNotes": [
+    "Khi đề xuất: \"Let's standardize on X\" nghĩa là cả nhóm chọn X làm chuẩn.",
+    "Trong code review, hay nói \"Can we standardize this with the other services?\"",
+    "Tránh standardize quá sớm khi chưa hiểu rõ nhu cầu của các nhóm."
+  ],
+  "relatedWords": [
+    "standard",
+    "convention",
+    "normalize",
+    "consistency",
+    "template"
+  ],
+  "tags": [
+    "process",
+    "consistency",
+    "tools",
+    "platform"
+  ]
+}

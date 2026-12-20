@@ -1,0 +1,349 @@
+{
+  "headword": "lightweight",
+  "lemma": "lightweight",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Process",
+  "subtopic": "Simple processes and tools with little overhead",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈlaɪt.weɪt/",
+    "us": "/ˈlaɪt.weɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": "more lightweight",
+        "superlative": "most lightweight",
+        "prepositions": [],
+        "notesVi": "Tính từ, thường đứng trước danh từ (a lightweight process) hoặc sau be/keep (keep it lightweight). Có thể so sánh: more lightweight / most lightweight. Viết liền, không gạch nối khi là tính từ phổ biến; đôi khi thấy light-weight."
+      },
+      "meaningVi": "Nhẹ, tối giản (quy trình, công cụ, framework): ít quy tắc, ít chi phí vận hành, dễ áp dụng.",
+      "definitionEn": "Describes a process, tool or system that has few rules or parts, so it is quick and easy to use and does not slow people down.",
+      "senseNoteVi": "Trong kỹ thuật phần mềm và quản lý, lightweight là lời khen: đơn giản, ít thủ tục, ít tài nguyên. Hay đi với process, framework, documentation, approval. Cẩn thận: nếu dùng cho kết quả công việc (a lightweight report) thì có thể hàm ý \"nông, thiếu chiều sâu\".",
+      "synonyms": [
+        {
+          "word": "minimal",
+          "meaningVi": "tối thiểu",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Means only the necessary parts are included. It describes the amount of content, while lightweight also suggests it is easy and fast to use.",
+          "example": "We kept the incident template minimal: what happened, impact and next steps."
+        },
+        {
+          "word": "streamlined",
+          "meaningVi": "được tinh giản",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Suggests something was made simpler by removing steps. Lightweight can also describe something that was simple from the beginning.",
+          "example": "The streamlined release checklist now has six steps instead of twenty."
+        },
+        {
+          "word": "low-overhead",
+          "meaningVi": "ít chi phí phụ trội",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "More technical and often about time or resources. It is not used for general descriptions such as a lightweight jacket.",
+          "example": "A low-overhead design review is one that takes fifteen minutes and one reviewer."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a lightweight process",
+          "meaningVi": "một quy trình nhẹ",
+          "example": "We agreed on a lightweight process for small changes: one reviewer and no meeting.",
+          "exampleVi": "Chúng tôi thống nhất một quy trình nhẹ cho các thay đổi nhỏ: một người review và không họp.",
+          "highlights": [
+            "a lightweight process"
+          ]
+        },
+        {
+          "phrase": "a lightweight framework",
+          "meaningVi": "một framework nhẹ",
+          "example": "For a small internal tool, a lightweight framework is easier to maintain than a big one.",
+          "exampleVi": "Với một công cụ nội bộ nhỏ, một framework nhẹ dễ bảo trì hơn một framework lớn.",
+          "highlights": [
+            "a lightweight framework"
+          ]
+        },
+        {
+          "phrase": "keep something lightweight",
+          "meaningVi": "giữ cho cái gì đó gọn nhẹ",
+          "example": "Let's keep the documentation lightweight, or nobody will update it.",
+          "exampleVi": "Hãy giữ tài liệu gọn nhẹ, nếu không sẽ không ai cập nhật nó.",
+          "highlights": [
+            "keep the documentation lightweight"
+          ]
+        },
+        {
+          "phrase": "a lightweight approach",
+          "meaningVi": "một cách tiếp cận nhẹ nhàng",
+          "example": "A lightweight approach to estimation worked better than long planning meetings.",
+          "exampleVi": "Một cách tiếp cận nhẹ nhàng để ước lượng hiệu quả hơn các buổi họp lập kế hoạch dài.",
+          "highlights": [
+            "A lightweight approach"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Process proposal in a retro",
+          "en": "I'd like to propose a lightweight approval step for config changes: one reviewer, and it must be done within a day.",
+          "vi": "Tôi muốn đề xuất một bước phê duyệt nhẹ cho các thay đổi cấu hình: một người review và phải xong trong một ngày.",
+          "highlights": [
+            "lightweight"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Choosing a tool for a small team",
+          "en": "For a team of five, a lightweight tracker in the repo is enough; we don't need a big project-management suite.",
+          "vi": "Với một nhóm năm người, một công cụ theo dõi nhẹ ngay trong repo là đủ; chúng ta không cần cả một bộ quản lý dự án đồ sộ.",
+          "highlights": [
+            "lightweight"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "The sidecar is lightweight, so adding it to every pod barely changes our memory usage.",
+          "vi": "Sidecar này nhẹ, nên thêm nó vào mọi pod hầu như không làm thay đổi mức dùng bộ nhớ của chúng ta.",
+          "highlights": [
+            "lightweight"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a useful app you use",
+          "en": "I like this note-taking app because it's lightweight: it opens instantly and doesn't try to do a hundred things.",
+          "vi": "Tôi thích ứng dụng ghi chú này vì nó nhẹ: mở ra ngay lập tức và không cố làm cả trăm việc.",
+          "highlights": [
+            "lightweight"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – bureaucracy and productivity",
+          "en": "Companies that replace heavy approval chains with lightweight procedures often find that staff become both faster and more responsible.",
+          "vi": "Các công ty thay những chuỗi phê duyệt nặng nề bằng thủ tục gọn nhẹ thường thấy nhân viên vừa nhanh hơn vừa có trách nhiệm hơn.",
+          "highlights": [
+            "lightweight"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "heavyweight",
+          "meaningVi": "nặng nề, cồng kềnh",
+          "note": "Describes a process or tool with many rules, steps or resource needs."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": "more lightweight",
+        "superlative": "most lightweight",
+        "prepositions": [],
+        "notesVi": "Tính từ, đứng trước danh từ hoặc sau be. Nghĩa vật lý: nhẹ cân. Có thể so sánh: lighter, the lightest vẫn đúng, nhưng more lightweight cũng gặp."
+      },
+      "meaningVi": "Nhẹ (về trọng lượng): đồ vật hoặc quần áo nặng ít, dễ mang theo.",
+      "definitionEn": "Describes an object or piece of clothing that weighs very little and is easy to carry or wear.",
+      "senseNoteVi": "Nghĩa đời thường, hay gặp trong quảng cáo thiết bị và quần áo du lịch: lightweight laptop, lightweight jacket. Khác với sense 1, ở đây là trọng lượng thật.",
+      "synonyms": [
+        {
+          "word": "light",
+          "meaningVi": "nhẹ",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "The most common everyday word. Lightweight sounds more like a product description and suggests the item was designed to be light.",
+          "example": "I travel with a light backpack and no checked luggage."
+        },
+        {
+          "word": "featherweight",
+          "meaningVi": "nhẹ như lông",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stronger and more literary: extremely light. It is rare outside advertising or sport.",
+          "example": "The featherweight camera hardly felt heavy around my neck."
+        },
+        {
+          "word": "portable",
+          "meaningVi": "dễ mang theo",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Focuses on being easy to move, not on weight alone. A portable speaker may still be fairly heavy.",
+          "example": "A portable monitor is handy for working from cafés."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a lightweight laptop",
+          "meaningVi": "một chiếc laptop nhẹ",
+          "example": "I chose a lightweight laptop because I carry it to the office every day.",
+          "exampleVi": "Tôi chọn một chiếc laptop nhẹ vì ngày nào cũng mang nó đến văn phòng.",
+          "highlights": [
+            "a lightweight laptop"
+          ]
+        },
+        {
+          "phrase": "a lightweight jacket",
+          "meaningVi": "một chiếc áo khoác mỏng nhẹ",
+          "example": "A lightweight jacket is perfect for the rainy season in Da Nang.",
+          "exampleVi": "Một chiếc áo khoác mỏng nhẹ rất hợp với mùa mưa ở Đà Nẵng.",
+          "highlights": [
+            "A lightweight jacket"
+          ]
+        },
+        {
+          "phrase": "lightweight material",
+          "meaningVi": "vật liệu nhẹ",
+          "example": "Carbon fibre is a lightweight material that is also very strong.",
+          "exampleVi": "Sợi carbon là một vật liệu nhẹ mà cũng rất bền.",
+          "highlights": [
+            "lightweight material"
+          ]
+        },
+        {
+          "phrase": "a lightweight design",
+          "meaningVi": "thiết kế nhẹ",
+          "example": "The lightweight design of the tripod makes it ideal for hiking trips.",
+          "exampleVi": "Thiết kế nhẹ của chân máy ảnh khiến nó rất lý tưởng cho các chuyến đi bộ đường dài.",
+          "highlights": [
+            "lightweight design"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Business trip packing",
+          "en": "I'll bring a lightweight laptop to the client site, since I'll be walking between buildings all day.",
+          "vi": "Tôi sẽ mang một chiếc laptop nhẹ tới chỗ khách hàng, vì tôi sẽ đi bộ giữa các toà nhà cả ngày.",
+          "highlights": [
+            "lightweight"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Hardware purchase request",
+          "en": "Could we order lightweight headsets for the support team? The current ones hurt after a long shift.",
+          "vi": "Chúng ta có thể đặt mua tai nghe nhẹ cho đội hỗ trợ không? Loại hiện tại làm đau tai sau một ca dài.",
+          "highlights": [
+            "lightweight"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shopping for a trip",
+          "en": "I need a lightweight raincoat that folds into my bag, because it rains suddenly in Hue.",
+          "vi": "Tôi cần một chiếc áo mưa nhẹ gấp gọn vào túi, vì ở Huế trời mưa bất chợt.",
+          "highlights": [
+            "lightweight"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "heavy",
+          "meaningVi": "nặng",
+          "note": "The ordinary opposite for weight."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "lightweight",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nhẹ, tối giản"
+    },
+    {
+      "word": "light",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nhẹ (gốc từ)"
+    },
+    {
+      "word": "weight",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "trọng lượng"
+    },
+    {
+      "word": "heavyweight",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nặng nề, cồng kềnh"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a lightweight + noun",
+      "example": "We use a lightweight review process.",
+      "exampleVi": "Chúng tôi dùng một quy trình review nhẹ."
+    },
+    {
+      "pattern": "keep + it/something + lightweight",
+      "example": "Keep the template lightweight.",
+      "exampleVi": "Giữ cho mẫu này gọn nhẹ."
+    },
+    {
+      "pattern": "be lightweight compared to + noun",
+      "example": "This library is lightweight compared to the old one.",
+      "exampleVi": "Thư viện này nhẹ so với cái cũ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This process is very lightweighted.",
+      "correct": "This process is very lightweight.",
+      "explanationVi": "Không có dạng lightweighted; lightweight đã là tính từ hoàn chỉnh."
+    },
+    {
+      "incorrect": "We need a light process with fewer rules.",
+      "correct": "We need a lightweight process with fewer rules.",
+      "explanationVi": "Light process dễ bị hiểu là \"quy trình nhẹ nhàng\" về cảm xúc; trong ngữ cảnh kỹ thuật dùng lightweight."
+    },
+    {
+      "incorrect": "The framework is light-weighted.",
+      "correct": "The framework is lightweight.",
+      "explanationVi": "Đừng thêm -ed hay tách từ thành light-weighted."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "light",
+      "explanationVi": "Light là tính từ nhẹ chung chung (light rain, light meal). Lightweight nhấn mạnh thiết kế gọn, ít chi phí, thường dùng cho công cụ, quy trình và đồ dùng.",
+      "example": "A light meal is fine, but we need a lightweight process, not a light process."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phổ biến trong môi trường kỹ thuật và quản lý: lightweight là cách khen một quy trình hoặc công cụ đơn giản. Trong văn viết trang trọng vẫn chấp nhận được. Dùng cho người (a lightweight player) mang nghĩa chê, cẩn thận.",
+  "ukUsNote": "Same spelling in British and American English. Hyphenated light-weight is rare and dated.",
+  "mnemonic": "Light (nhẹ) + weight (cân nặng) = lightweight: ít cân nặng, ít \"gánh nặng\" thủ tục. Hãy nghĩ tới một quy trình chỉ nặng bằng một tờ giấy.",
+  "usageNotes": [
+    "Dùng lightweight khi đề xuất bớt thủ tục: \"Let's make this lightweight.\"",
+    "Trong retro, hay nói \"a lightweight process\" thay vì \"a simple process\" để nhấn mạnh ít phiền hà.",
+    "Tránh dùng lightweight cho kết quả công việc, vì có thể nghe như \"hời hợt\"."
+  ],
+  "relatedWords": [
+    "heavyweight",
+    "minimal",
+    "overhead",
+    "streamlined",
+    "process"
+  ],
+  "tags": [
+    "process",
+    "tools",
+    "retro"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "headword": "attack surface",
+  "lemma": "attack surface",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Security",
+  "subtopic": "Reducing what attackers can reach",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/əˈtæk ˌsɜː.fɪs/",
+    "us": "/əˈtæk ˌsɝː.fɪs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Cụm danh từ đếm được, thường dùng với the: the attack surface of the system. Động từ đi cùng: reduce, shrink, minimise, expand, widen. Tính từ: large, small, wide."
+      },
+      "meaningVi": "Bề mặt tấn công: tổng số điểm (API, cổng mạng, tài khoản, thư viện, giao diện...) mà kẻ tấn công có thể thử khai thác để xâm nhập hệ thống.",
+      "definitionEn": "All the different places in a system, such as open ports, public endpoints and user accounts, where an unauthorised person could try to get in.",
+      "senseNoteVi": "Dùng trong đánh giá bảo mật và threat modelling. Mỗi endpoint, cổng, dependency hay tài khoản dư thừa đều làm bề mặt tấn công lớn hơn, nên cách phòng thủ phổ biến là gỡ bỏ những thứ không cần thiết. Lưu ý: attack surface là toàn bộ các điểm có thể bị tấn công, còn attack vector là một con đường cụ thể mà kẻ tấn công đi qua.",
+      "synonyms": [
+        {
+          "word": "exposure",
+          "meaningVi": "mức độ phơi bày",
+          "partOfSpeech": "NOUN",
+          "note": "Rộng và ít kỹ thuật hơn. Exposure nói về mức độ dễ bị tấn công hoặc bị lộ, không nhất thiết là danh sách các điểm vào.",
+          "example": "Our exposure to the internet is limited to one load balancer."
+        },
+        {
+          "word": "points of entry",
+          "meaningVi": "các điểm xâm nhập",
+          "partOfSpeech": "NOUN",
+          "note": "Cách nói đời thường, hay dùng khi giải thích cho người không chuyên. Không phải thuật ngữ chính thức.",
+          "example": "Every forgotten admin panel is one more point of entry for an attacker."
+        }
+      ],
+      "synonymException": "Attack surface là thuật ngữ kỹ thuật chính xác, không có từ đồng nghĩa hoàn toàn. Exposure và points of entry chỉ gần nghĩa khi giải thích cho người ngoài ngành.",
+      "collocations": [
+        {
+          "phrase": "reduce the attack surface",
+          "meaningVi": "giảm bề mặt tấn công",
+          "example": "Removing unused endpoints is the cheapest way to reduce the attack surface.",
+          "exampleVi": "Gỡ các endpoint không dùng là cách rẻ nhất để giảm bề mặt tấn công.",
+          "highlights": [
+            "reduce the attack surface"
+          ]
+        },
+        {
+          "phrase": "expand the attack surface",
+          "meaningVi": "làm bề mặt tấn công rộng hơn",
+          "example": "Each third-party plugin we add expands the attack surface of the checkout page.",
+          "exampleVi": "Mỗi plugin bên thứ ba chúng tôi thêm vào đều làm bề mặt tấn công của trang thanh toán rộng hơn.",
+          "highlights": [
+            "expands the attack surface"
+          ]
+        },
+        {
+          "phrase": "a large attack surface",
+          "meaningVi": "một bề mặt tấn công lớn",
+          "example": "A monolith with forty public routes has a large attack surface.",
+          "exampleVi": "Một monolith có bốn mươi route công khai có bề mặt tấn công lớn.",
+          "highlights": [
+            "a large attack surface"
+          ]
+        },
+        {
+          "phrase": "minimise the attack surface",
+          "meaningVi": "tối thiểu hóa bề mặt tấn công",
+          "example": "Containers built from minimal images help to minimise the attack surface.",
+          "exampleVi": "Container xây từ các image tối giản giúp tối thiểu hóa bề mặt tấn công.",
+          "highlights": [
+            "minimise the attack surface"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Security review",
+          "en": "Opening port 5432 to the internet would widen our attack surface, so the security team asked us to keep the database behind the VPN.",
+          "vi": "Mở cổng 5432 ra internet sẽ làm bề mặt tấn công của chúng ta rộng hơn, nên đội bảo mật yêu cầu giữ database sau VPN.",
+          "highlights": [
+            "attack surface"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Decommissioning services",
+          "en": "Every unused microservice we shut down shrinks the attack surface and gives us one less thing to patch.",
+          "vi": "Mỗi microservice không dùng mà chúng tôi tắt đi đều thu hẹp bề mặt tấn công và bớt cho chúng tôi một thứ phải vá.",
+          "highlights": [
+            "attack surface"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Penetration test debrief",
+          "en": "The pen testers mapped our attack surface in two days, and the forgotten staging server was the first thing they found.",
+          "vi": "Nhóm pen test lập bản đồ bề mặt tấn công của chúng tôi trong hai ngày, và máy chủ staging bị bỏ quên là thứ đầu tiên họ tìm ra.",
+          "highlights": [
+            "attack surface"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe something you did to make your home safer",
+          "en": "I turned off the guest Wi-Fi and changed the router password, which cut down the attack surface of my home network, if I use a term from my job.",
+          "vi": "Tôi tắt Wi-Fi khách và đổi mật khẩu router, việc này giảm bề mặt tấn công của mạng nhà tôi, nếu dùng một thuật ngữ trong công việc của tôi.",
+          "highlights": [
+            "attack surface"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – digital government and cybersecurity",
+          "en": "When a government moves every public service online at once, it enlarges the national attack surface, so security has to be planned from the very beginning.",
+          "vi": "Khi một chính phủ đưa mọi dịch vụ công lên mạng cùng lúc, nó làm bề mặt tấn công quốc gia lớn hơn, nên an ninh phải được lên kế hoạch ngay từ đầu.",
+          "highlights": [
+            "attack surface"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Everyday analogy",
+          "en": "A ground-floor flat with six windows has a bigger attack surface than a flat on the tenth floor, at least from a burglar's point of view.",
+          "vi": "Một căn hộ tầng trệt có sáu cửa sổ có bề mặt tấn công lớn hơn căn hộ ở tầng mười, ít nhất là theo góc nhìn của kẻ trộm.",
+          "highlights": [
+            "attack surface"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "attack",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cuộc tấn công"
+    },
+    {
+      "word": "attack",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tấn công"
+    },
+    {
+      "word": "attacker",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "kẻ tấn công"
+    },
+    {
+      "word": "surface",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bề mặt"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "reduce / expand + the attack surface + of + system",
+      "example": "Feature flags let us reduce the attack surface of the admin console.",
+      "exampleVi": "Feature flag cho phép chúng tôi giảm bề mặt tấn công của admin console."
+    },
+    {
+      "pattern": "have a + adjective + attack surface",
+      "example": "Public APIs inevitably have a wider attack surface than internal tools.",
+      "exampleVi": "API công khai chắc chắn có bề mặt tấn công rộng hơn công cụ nội bộ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We must close the attack surface.",
+      "correct": "We must reduce the attack surface.",
+      "explanationVi": "Attack surface là tập hợp nhiều điểm, nên ta giảm (reduce/minimise) nó chứ không đóng (close) như một cánh cửa; có thể nói close a port."
+    },
+    {
+      "incorrect": "This endpoint is an attack surface.",
+      "correct": "This endpoint adds to our attack surface. / This endpoint is part of our attack surface.",
+      "explanationVi": "Attack surface là tổng thể toàn hệ thống; một endpoint chỉ là một phần của nó."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "attack vector",
+      "explanationVi": "Attack vector là một con đường hoặc phương pháp cụ thể kẻ tấn công dùng (email lừa đảo, SQL injection). Attack surface là toàn bộ các điểm có thể bị khai thác.",
+      "example": "Phishing is a common attack vector, but the number of staff accounts is part of our attack surface."
+    },
+    {
+      "word": "vulnerability",
+      "explanationVi": "Vulnerability là một lỗ hổng cụ thể. Attack surface là phạm vi những nơi lỗ hổng có thể bị chạm tới.",
+      "example": "A patched library removes a vulnerability, while removing the library shrinks the attack surface."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ bảo mật dùng trong design review, threat modelling, báo cáo audit và tin tức công nghệ; người ngoài ngành vẫn có thể hiểu nếu giải thích bằng ví dụ ngôi nhà có nhiều cửa.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; chỉ khác chính tả của minimise/minimize trong cụm đi kèm. UK /əˈtæk ˌsɜː.fɪs/, US /əˈtæk ˌsɝː.fɪs/.",
+  "mnemonic": "Surface = bề mặt: hãy tưởng tượng một quả bóng phủ đầy cửa; càng nhiều cửa thì kẻ trộm càng có nhiều chỗ để thử. Giảm số cửa là giảm attack surface.",
+  "usageNotes": [
+    "Trong design review, câu hay gặp: \"Does this change increase our attack surface?\"",
+    "Nguyên tắc thông dụng: chỉ bật những gì cần thiết, tắt hoặc gỡ phần còn lại.",
+    "Có thể nói attack surface của một hệ thống, một ứng dụng, thậm chí một tổ chức hoặc một quốc gia."
+  ],
+  "relatedWords": [
+    "attack vector",
+    "vulnerability",
+    "threat model",
+    "least privilege",
+    "harden"
+  ],
+  "tags": [
+    "security",
+    "threat-modelling",
+    "architecture"
+  ]
+}

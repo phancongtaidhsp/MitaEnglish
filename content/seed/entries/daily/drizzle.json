@@ -1,0 +1,379 @@
+{
+  "headword": "drizzle",
+  "lemma": "drizzle",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Weather",
+  "subtopic": "Rain",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈdrɪzl/",
+    "us": "/ˈdrɪzəl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Danh từ không đếm được khi chỉ hiện tượng: There was a drizzle. Hay đi với light, fine: a light drizzle (dùng a như đếm được khi nói về một đợt)."
+      },
+      "meaningVi": "Mưa phùn, mưa rất nhỏ và nhẹ.",
+      "definitionEn": "Very light rain made of tiny drops that fall slowly.",
+      "senseNoteVi": "Nhẹ hơn \"rain\" nhiều; mưa phùn thường kèm trời xám, ẩm. Ở miền Trung Việt Nam có nhiều kiểu mưa phùn vào mùa đông. Dùng cả danh từ lẫn động từ.",
+      "synonyms": [
+        {
+          "word": "mist",
+          "meaningVi": "sương mù nhẹ, mưa bụi",
+          "partOfSpeech": "NOUN",
+          "note": "Hơi nước lơ lửng chứ không rơi thành hạt; nhẹ hơn drizzle.",
+          "example": "A light mist hung over the lake."
+        },
+        {
+          "word": "light rain",
+          "meaningVi": "mưa nhẹ",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Cách nói dễ hiểu và phổ biến; không gợi hình ảnh hạt li ti như drizzle.",
+          "example": "We walked home in the light rain."
+        },
+        {
+          "word": "sprinkle",
+          "meaningVi": "mưa lất phất",
+          "partOfSpeech": "NOUN",
+          "note": "Rất nhẹ và ngắn, giống vài giọt; drizzle kéo dài hơn.",
+          "example": "There was only a sprinkle of rain, so we kept playing."
+        },
+        {
+          "word": "shower",
+          "meaningVi": "mưa rào",
+          "partOfSpeech": "NOUN",
+          "note": "Mưa ngắn nhưng nặng hạt hơn drizzle; thường rồi tạnh nhanh.",
+          "example": "Expect a few showers in the afternoon."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "light drizzle",
+          "meaningVi": "mưa phùn nhẹ",
+          "example": "A light drizzle began just as we reached the market.",
+          "exampleVi": "Mưa phùn nhẹ bắt đầu ngay khi bọn mình đến chợ.",
+          "highlights": [
+            "light drizzle"
+          ]
+        },
+        {
+          "phrase": "a steady drizzle",
+          "meaningVi": "mưa phùn dai dẳng",
+          "example": "A steady drizzle fell all afternoon.",
+          "exampleVi": "Mưa phùn dai dẳng suốt buổi chiều.",
+          "highlights": [
+            "steady drizzle"
+          ]
+        },
+        {
+          "phrase": "in the drizzle",
+          "meaningVi": "trong mưa phùn",
+          "example": "We stood in the drizzle waiting for the bus.",
+          "exampleVi": "Bọn mình đứng trong mưa phùn chờ xe buýt.",
+          "highlights": [
+            "in the drizzle"
+          ]
+        },
+        {
+          "phrase": "grey skies and drizzle",
+          "meaningVi": "trời xám và mưa phùn",
+          "example": "The forecast is for grey skies and drizzle all weekend.",
+          "exampleVi": "Dự báo là trời xám xịt và mưa phùn cả cuối tuần.",
+          "highlights": [
+            "drizzle"
+          ]
+        },
+        {
+          "phrase": "a drizzle of rain",
+          "meaningVi": "một chút mưa phùn",
+          "example": "There was just a drizzle of rain, so I didn't need an umbrella.",
+          "exampleVi": "Chỉ có chút mưa phùn nên mình không cần ô.",
+          "highlights": [
+            "drizzle of rain"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Morning chat",
+          "en": "It's only drizzle, so I rode my motorbike to the office with a thin raincoat.",
+          "vi": "Chỉ là mưa phùn thôi nên mình chạy xe máy đến văn phòng với áo mưa mỏng.",
+          "highlights": [
+            "drizzle"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team outing",
+          "en": "The weather forecast says light drizzle on Saturday, so we might move the picnic indoors.",
+          "vi": "Dự báo thời tiết có mưa phùn nhẹ vào thứ Bảy nên chúng ta có thể chuyển buổi dã ngoại vào trong nhà.",
+          "highlights": [
+            "drizzle"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Remote work",
+          "en": "It's grey and drizzly outside, which is perfect for working from home.",
+          "vi": "Ngoài trời xám xịt và mưa phùn, rất hợp để làm việc ở nhà.",
+          "highlights": [
+            "drizzly"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Weather",
+          "en": "I like the quiet drizzle in winter in Da Nang, because the air feels cool and fresh.",
+          "vi": "Mình thích mưa phùn yên ả mùa đông ở Đà Nẵng vì không khí mát và trong lành.",
+          "highlights": [
+            "drizzle"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Climate and tourism",
+          "en": "Visitors to northern Europe should expect frequent drizzle, even in summer.",
+          "vi": "Du khách đến Bắc Âu nên chuẩn bị tinh thần gặp mưa phùn thường xuyên, kể cả vào mùa hè.",
+          "highlights": [
+            "drizzle"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Walking to the market",
+          "en": "Don't worry, it's just a bit of drizzle and it will stop soon.",
+          "vi": "Đừng lo, chỉ là chút mưa phùn thôi và sẽ tạnh nhanh.",
+          "highlights": [
+            "drizzle"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "drizzles",
+          "pastSimple": "drizzled",
+          "pastParticiple": "drizzled",
+          "presentParticiple": "drizzling",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Nội động từ, thường dùng với chủ ngữ giả it: It was drizzling. Không dùng bị động."
+      },
+      "meaningVi": "Mưa phùn, mưa nhẹ li ti rơi xuống.",
+      "definitionEn": "To rain very lightly in small, fine drops.",
+      "senseNoteVi": "Dùng với it: \"It's drizzling\". Mạnh hơn \"mist\", nhẹ hơn \"rain\". Cũng nói \"It's raining lightly\", nhưng drizzle gọn và tự nhiên hơn.",
+      "synonyms": [
+        {
+          "word": "sprinkle",
+          "meaningVi": "lất phất mưa",
+          "partOfSpeech": "VERB",
+          "note": "Mưa rất ít, vài giọt; thường ngắn hơn drizzle.",
+          "example": "It sprinkled for a minute and then stopped."
+        },
+        {
+          "word": "spit",
+          "meaningVi": "mưa lác đác",
+          "partOfSpeech": "VERB",
+          "note": "Thân mật, dùng nhiều ở Anh-Anh; vài giọt mưa rải rác.",
+          "example": "It's just spitting, we don't need umbrellas."
+        },
+        {
+          "word": "rain lightly",
+          "meaningVi": "mưa nhẹ",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Cách nói thường, dễ hiểu; không thân mật như drizzle.",
+          "example": "It rained lightly all morning."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "it drizzled",
+          "meaningVi": "trời mưa phùn",
+          "example": "It drizzled on and off during the match.",
+          "exampleVi": "Trời mưa phùn lúc có lúc không trong suốt trận đấu.",
+          "highlights": [
+            "drizzled"
+          ]
+        },
+        {
+          "phrase": "keep drizzling",
+          "meaningVi": "cứ mưa phùn mãi",
+          "example": "It kept drizzling, so we stayed indoors.",
+          "exampleVi": "Trời cứ mưa phùn mãi nên bọn mình ở trong nhà.",
+          "highlights": [
+            "drizzling"
+          ]
+        },
+        {
+          "phrase": "start to drizzle",
+          "meaningVi": "bắt đầu mưa phùn",
+          "example": "It started to drizzle as I left the cinema.",
+          "exampleVi": "Trời bắt đầu mưa phùn khi mình rời rạp chiếu phim.",
+          "highlights": [
+            "started to drizzle"
+          ]
+        },
+        {
+          "phrase": "drizzle all day",
+          "meaningVi": "mưa phùn cả ngày",
+          "example": "It drizzled all day on Monday.",
+          "exampleVi": "Thứ Hai trời mưa phùn cả ngày.",
+          "highlights": [
+            "drizzled all day"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Choosing a meeting spot",
+          "en": "It's drizzling outside, so let's have the retrospective in the café downstairs.",
+          "vi": "Ngoài trời đang mưa phùn nên mình họp retrospective ở quán cà phê dưới lầu nhé.",
+          "highlights": [
+            "drizzling"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Commute update",
+          "en": "It was drizzling this morning, so the traffic was slower than usual.",
+          "vi": "Sáng nay trời mưa phùn nên giao thông chậm hơn thường lệ.",
+          "highlights": [
+            "drizzling"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Site visit",
+          "en": "It began to drizzle during the visit to the data centre, so we ran back to the car.",
+          "vi": "Trời bắt đầu mưa phùn khi chúng tôi thăm trung tâm dữ liệu nên chạy vội về xe.",
+          "highlights": [
+            "drizzle"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a day with bad weather",
+          "en": "It drizzled all morning, but we still went for a walk along the river because it felt peaceful.",
+          "vi": "Trời mưa phùn suốt buổi sáng nhưng bọn mình vẫn đi dạo dọc sông vì thấy yên bình.",
+          "highlights": [
+            "drizzled"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Weather and daily life",
+          "en": "When it drizzles for several days in a row, people tend to feel less motivated and spend more time at home.",
+          "vi": "Khi trời mưa phùn nhiều ngày liền, người ta có xu hướng ít động lực và ở nhà nhiều hơn.",
+          "highlights": [
+            "drizzles"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Evening plans",
+          "en": "It was only drizzling, so we ate outside under the awning.",
+          "vi": "Trời chỉ mưa phùn nên bọn mình ăn bên ngoài dưới mái hiên.",
+          "highlights": [
+            "drizzling"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "drizzle",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mưa phùn"
+    },
+    {
+      "word": "drizzle",
+      "partOfSpeech": "VERB",
+      "meaningVi": "mưa phùn"
+    },
+    {
+      "word": "drizzly",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có mưa phùn"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "it + drizzles / is drizzling",
+      "example": "It was drizzling when I woke up.",
+      "exampleVi": "Trời đang mưa phùn khi mình thức dậy."
+    },
+    {
+      "pattern": "a light drizzle",
+      "example": "A light drizzle fell on the market.",
+      "exampleVi": "Mưa phùn nhẹ rơi trên khu chợ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "It's drizzling heavily.",
+      "correct": "It's raining heavily. / It's drizzling lightly.",
+      "explanationVi": "Drizzle luôn nhẹ, không đi với heavily."
+    },
+    {
+      "incorrect": "The drizzle is falling.",
+      "correct": "It's drizzling. / A light drizzle is falling.",
+      "explanationVi": "Khi dùng động từ thì dùng chủ ngữ giả it."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "shower",
+      "explanationVi": "Shower là mưa rào, nặng hạt hơn và thường tạnh nhanh; drizzle là mưa nhỏ li ti, kéo dài.",
+      "example": "A heavy shower surprised us at noon."
+    },
+    {
+      "word": "mist",
+      "explanationVi": "Mist là hơi nước lơ lửng như sương nhẹ; drizzle là những hạt mưa thực sự nhỏ rơi xuống.",
+      "example": "Morning mist covered the hills."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Tự nhiên trong nói và viết khi nói về thời tiết.",
+  "ukUsNote": "Từ này rất quen thuộc ở Anh vì thời tiết ẩm; người Mỹ dùng cũng bình thường nhưng ít hơn.",
+  "mnemonic": "Drizzle nghe như \"đri-dồ\" — tiếng rả rích của mưa phùn, nhỏ và liên tục.",
+  "usageNotes": [
+    "Không dùng với heavy.",
+    "\"Drizzle\" còn là động từ nấu ăn: drizzle oil over salad — rưới dầu thành vệt mảnh."
+  ],
+  "relatedWords": [
+    "shower",
+    "pouring rain",
+    "mist",
+    "downpour",
+    "umbrella"
+  ],
+  "tags": [
+    "weather",
+    "rain"
+  ]
+}

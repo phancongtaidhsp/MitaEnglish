@@ -1,0 +1,245 @@
+{
+  "headword": "upside",
+  "lemma": "upside",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Weighing options and trade-offs",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈʌp.saɪd/",
+    "us": "/ˈʌp.saɪd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of",
+          "to"
+        ],
+        "notesVi": "Đếm được: an upside, the upsides. Giới từ: the upside of/to + việc gì; hoặc the upside is that + mệnh đề. Cụm hay gặp: on the upside (ở mặt tích cực). Đối lập thông dụng: downside.",
+        "plural": "upsides"
+      },
+      "meaningVi": "Mặt tốt, lợi thế: một khía cạnh tích cực của một tình huống hoặc quyết định, đặc biệt khi cũng có mặt xấu đi kèm.",
+      "definitionEn": "The good or positive part of a situation that also has some bad parts.",
+      "senseNoteVi": "Thường dùng khi cân nhắc phương án: nêu upside và downside của từng lựa chọn trong design review hoặc khi trình bày với quản lý. Cũng dùng trong tài chính nghĩa là tiềm năng tăng giá hoặc lợi nhuận (the upside potential). Upside thường được nhắc sau khi đã nói về vấn đề: \"The upside is that...\" \"On the upside, ...\" để chuyển giọng lạc quan.",
+      "synonyms": [
+        {
+          "word": "benefit",
+          "meaningVi": "lợi ích",
+          "partOfSpeech": "NOUN",
+          "note": "The most general word for a good result. Upside is used when you compare it with a downside.",
+          "example": "The main benefit of caching is faster page loads."
+        },
+        {
+          "word": "advantage",
+          "meaningVi": "lợi thế",
+          "partOfSpeech": "NOUN",
+          "note": "Stresses being better than the alternative. An upside does not need an alternative; it is just a positive side.",
+          "example": "One advantage of Rust here is memory safety without a garbage collector."
+        },
+        {
+          "word": "plus",
+          "meaningVi": "điểm cộng",
+          "partOfSpeech": "NOUN",
+          "note": "Informal and short. Very common in speech: it's a plus. It is lighter than upside.",
+          "example": "Knowing Kubernetes is a plus for this role."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "the upside of something",
+          "meaningVi": "mặt tốt của việc gì",
+          "example": "The upside of a monorepo is that every change is visible in one place.",
+          "exampleVi": "Mặt tốt của monorepo là mọi thay đổi đều thấy được ở một nơi.",
+          "highlights": [
+            "The upside of a monorepo"
+          ]
+        },
+        {
+          "phrase": "on the upside",
+          "meaningVi": "ở mặt tích cực",
+          "example": "On the upside, the migration will remove two services we no longer maintain.",
+          "exampleVi": "Ở mặt tích cực, việc migration sẽ loại bỏ hai service mà chúng ta không còn bảo trì.",
+          "highlights": [
+            "On the upside"
+          ]
+        },
+        {
+          "phrase": "the upside is that",
+          "meaningVi": "mặt tốt là",
+          "example": "The upside is that we can ship the first version in two weeks.",
+          "exampleVi": "Mặt tốt là chúng ta có thể ra bản đầu tiên trong hai tuần.",
+          "highlights": [
+            "The upside is that"
+          ]
+        },
+        {
+          "phrase": "a clear upside",
+          "meaningVi": "một mặt tốt rõ ràng",
+          "example": "A clear upside of the managed database is that we no longer handle backups.",
+          "exampleVi": "Một mặt tốt rõ ràng của managed database là chúng ta không phải tự lo backup nữa.",
+          "highlights": [
+            "clear upside"
+          ]
+        },
+        {
+          "phrase": "upside potential",
+          "meaningVi": "tiềm năng tăng trưởng",
+          "example": "The proposal has real upside potential if the partner brings new customers.",
+          "exampleVi": "Đề xuất này có tiềm năng tăng trưởng thật sự nếu đối tác mang đến khách hàng mới.",
+          "highlights": [
+            "upside potential"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Both options are expensive, but the upside of the second is that we can reuse it for the mobile app.",
+          "vi": "Cả hai phương án đều tốn kém, nhưng mặt tốt của phương án thứ hai là chúng ta có thể dùng lại cho ứng dụng di động.",
+          "highlights": [
+            "upside"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Estimation meeting",
+          "en": "I know the deadline is tight, but the upside is that nobody else depends on this module, so we can change it freely.",
+          "vi": "Tôi biết hạn chót gấp, nhưng mặt tốt là không ai khác phụ thuộc vào module này, nên chúng ta thay đổi thoải mái được.",
+          "highlights": [
+            "upside"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pitching a change to a manager",
+          "en": "On the upside, the new alerting rules should cut the number of night-time pages by half.",
+          "vi": "Ở mặt tích cực, các quy tắc cảnh báo mới sẽ giảm một nửa số lần bị gọi đêm.",
+          "highlights": [
+            "On the upside"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Working or studying",
+          "en": "Working remotely has some upsides, like saving commuting time, but I sometimes miss chatting with colleagues in person.",
+          "vi": "Làm việc từ xa có vài mặt tốt, như tiết kiệm thời gian đi lại, nhưng đôi khi tôi nhớ việc trò chuyện trực tiếp với đồng nghiệp.",
+          "highlights": [
+            "upsides"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society – ageing population",
+          "en": "One upside of an ageing population is the growth of experienced workers who can mentor younger colleagues, although this does not offset the pressure on healthcare.",
+          "vi": "Một mặt tích cực của dân số già hóa là sự gia tăng lực lượng lao động giàu kinh nghiệm có thể hướng dẫn đồng nghiệp trẻ, dù điều này không bù đắp được áp lực lên y tế.",
+          "highlights": [
+            "upside"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Living in a big city",
+          "en": "The flat is small, but the upside is that the market is just downstairs.",
+          "vi": "Căn hộ nhỏ, nhưng mặt tốt là chợ ở ngay dưới nhà.",
+          "highlights": [
+            "upside"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "downside",
+          "meaningVi": "mặt xấu",
+          "note": "The negative side that goes together with an upside. Presented as a pair in decisions."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "upside",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mặt tốt, lợi thế"
+    },
+    {
+      "word": "upsides",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "các mặt tốt (số nhiều)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "the upside of + noun/-ing",
+      "example": "The upside of working late is a quiet office.",
+      "exampleVi": "Mặt tốt của việc làm muộn là văn phòng yên tĩnh."
+    },
+    {
+      "pattern": "The upside is that + clause",
+      "example": "The upside is that the change is easy to undo.",
+      "exampleVi": "Mặt tốt là thay đổi này dễ hoàn tác."
+    },
+    {
+      "pattern": "on the upside",
+      "example": "On the upside, the tests are faster.",
+      "exampleVi": "Ở mặt tốt, các test chạy nhanh hơn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The upside of this plan is a risk.",
+      "correct": "The downside of this plan is a risk.",
+      "explanationVi": "Upside là mặt tích cực; mặt tiêu cực là downside. Đừng nhầm hai từ."
+    },
+    {
+      "incorrect": "This feature has big upside, but it's very risky.",
+      "correct": "This feature has a big upside, but it's very risky.",
+      "explanationVi": "Upside nghĩa này là danh từ đếm được, cần mạo từ a/the khi ở số ít."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "upside down",
+      "explanationVi": "Upside down là trạng thái bị lộn ngược (turn the box upside down), khác hoàn toàn với danh từ upside (mặt tốt).",
+      "example": "The icon is upside down on Safari."
+    },
+    {
+      "word": "benefit",
+      "explanationVi": "Benefit là lợi ích chung chung, có thể đứng một mình. Upside thường được dùng để cân nhắc cùng với downside.",
+      "example": "The main benefit is lower cost; the upside of the cloud option is easy scaling, but the downside is vendor lock-in."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thân mật đến trung tính; phổ biến trong họp, email công việc và văn nói. Ít dùng trong văn học thuật rất trang trọng, nơi người ta ưa advantage hoặc benefit.",
+  "ukUsNote": "Same in British and American English. In finance, upside is common in both varieties.",
+  "mnemonic": "Up (lên) + side (mặt): mặt hướng lên, tức mặt sáng sủa, tích cực.",
+  "usageNotes": [
+    "Trình bày cân bằng: nói cả the upside và the downside của mỗi phương án.",
+    "On the upside thường đứng đầu câu để chuyển giọng sau một tin xấu.",
+    "Trong đầu tư, upside nghĩa là tiềm năng lợi nhuận."
+  ],
+  "relatedWords": [
+    "downside",
+    "benefit",
+    "trade-off",
+    "pros and cons",
+    "advantage"
+  ],
+  "tags": [
+    "design",
+    "trade-offs",
+    "decision-making"
+  ]
+}

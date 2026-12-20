@@ -1,0 +1,256 @@
+{
+  "headword": "what do you do for a living",
+  "lemma": "what do you do for a living",
+  "type": "EXPRESSION",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Small talk",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌwɒt də ju ˈduː fər ə ˈlɪvɪŋ/",
+    "us": "/ˌwʌt də ju ˈduː fɚ ə ˈlɪvɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Câu hỏi hiện tại đơn: What do you do for a living? Trả lời: I'm a ... / I work as a ... / I work in ... . Câu trả lời không dùng I do + nghề; dùng I'm a backend developer."
+      },
+      "meaningVi": "Bạn làm nghề gì? Câu hỏi để biết công việc của người khác là gì, thường gặp khi mới làm quen.",
+      "definitionEn": "A common question used to ask what job someone has, especially when you first meet.",
+      "senseNoteVi": "Rất phổ biến khi làm quen ở các nước nói tiếng Anh, tiệc tùng, sự kiện. Với người Việt, đây là câu hỏi bình thường, không riêng tư. Tránh dùng với người đang thất nghiệp một cách thô lỗ; có thể hỏi nhẹ hơn: What do you do?",
+      "synonyms": [
+        {
+          "word": "what do you do",
+          "meaningVi": "bạn làm nghề gì",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Shorter and slightly more casual; the most common form in small talk.",
+          "example": "So, what do you do? – I teach English."
+        },
+        {
+          "word": "what's your job",
+          "meaningVi": "công việc của bạn là gì",
+          "partOfSpeech": "EXPRESSION",
+          "note": "More direct, can sound a little blunt to new acquaintances.",
+          "example": "What's your job these days?"
+        },
+        {
+          "word": "what line of work are you in",
+          "meaningVi": "bạn làm trong lĩnh vực nào",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Slightly more formal; asks about the field rather than the exact job.",
+          "example": "What line of work are you in? – Logistics."
+        },
+        {
+          "word": "what do you work as",
+          "meaningVi": "bạn làm vị trí gì",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Less common in native speech but natural for learners; focuses on the role.",
+          "example": "What do you work as at the bank?"
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "ask what someone does for a living",
+          "meaningVi": "hỏi ai đó làm nghề gì",
+          "example": "At parties, people often ask what you do for a living within the first minute.",
+          "exampleVi": "Ở các bữa tiệc, người ta thường hỏi bạn làm nghề gì ngay trong phút đầu tiên.",
+          "highlights": [
+            "what you do for a living"
+          ]
+        },
+        {
+          "phrase": "make a living",
+          "meaningVi": "kiếm sống",
+          "example": "I make a living writing software for small hotels.",
+          "exampleVi": "Tôi kiếm sống bằng việc viết phần mềm cho các khách sạn nhỏ.",
+          "highlights": [
+            "make a living"
+          ]
+        },
+        {
+          "phrase": "do for a living",
+          "meaningVi": "làm nghề gì",
+          "example": "I'm curious what your parents do for a living.",
+          "exampleVi": "Tôi tò mò bố mẹ bạn làm nghề gì.",
+          "highlights": [
+            "do for a living"
+          ]
+        },
+        {
+          "phrase": "what does she do for a living",
+          "meaningVi": "cô ấy làm nghề gì",
+          "example": "What does your sister do for a living? Is she a doctor too?",
+          "exampleVi": "Chị gái bạn làm nghề gì? Cũng là bác sĩ à?",
+          "highlights": [
+            "do for a living"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Networking event",
+          "en": "Nice to meet you, Priya. What do you do for a living? I'm guessing something in tech, given that badge.",
+          "vi": "Rất vui được gặp chị, Priya. Chị làm nghề gì vậy? Nhìn cái thẻ này tôi đoán là mảng công nghệ.",
+          "highlights": [
+            "What do you do for a living"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team offsite dinner",
+          "en": "I realised I never asked Jonas what his wife does for a living – I just knew she travels a lot.",
+          "vi": "Tôi nhận ra mình chưa bao giờ hỏi vợ của Jonas làm nghề gì – chỉ biết là cô ấy đi nhiều.",
+          "highlights": [
+            "does for a living"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Interview small talk",
+          "en": "Before we start, tell me a bit about yourself – what do you do for a living now, and what made you apply here?",
+          "vi": "Trước khi bắt đầu, hãy kể đôi chút về bản thân – hiện giờ bạn làm gì và điều gì khiến bạn ứng tuyển vào đây?",
+          "highlights": [
+            "what do you do for a living"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "When I meet foreigners at a coffee shop, they often ask, \"What do you do for a living?\" and I say that I'm a software engineer.",
+          "vi": "Khi gặp người nước ngoài ở quán cà phê, họ thường hỏi \"Bạn làm nghề gì?\" và tôi nói mình là kỹ sư phần mềm.",
+          "highlights": [
+            "What do you do for a living"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Sharing a taxi",
+          "en": "– So what do you do for a living? – I'm a nurse at the hospital on Hai Chau Street.",
+          "vi": "– Vậy bạn làm nghề gì? – Tôi là y tá ở bệnh viện trên đường Hải Châu.",
+          "highlights": [
+            "what do you do for a living"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family gathering",
+          "en": "My cousin's new boyfriend asked me what I do for a living and then wanted help with his laptop!",
+          "vi": "Bạn trai mới của chị họ tôi hỏi tôi làm nghề gì rồi nhờ sửa laptop luôn!",
+          "highlights": [
+            "what I do for a living"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Task 2 – Work and identity",
+          "en": "In many cultures, people define each other by the question \"what do you do for a living\", which shows how closely identity is tied to employment.",
+          "vi": "Ở nhiều nền văn hóa, người ta xác định nhau bằng câu hỏi \"bạn làm nghề gì\", cho thấy bản sắc gắn chặt với việc làm đến mức nào.",
+          "highlights": [
+            "what do you do for a living"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "be retired",
+          "meaningVi": "đã nghỉ hưu",
+          "note": "One possible answer when someone has no current job."
+        },
+        {
+          "word": "be between jobs",
+          "meaningVi": "đang tìm việc mới",
+          "note": "A polite way to say you are unemployed."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "living",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "kế sinh nhai"
+    },
+    {
+      "word": "live",
+      "partOfSpeech": "VERB",
+      "meaningVi": "sống"
+    },
+    {
+      "word": "livelihood",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sinh kế"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "What do/does + subject + do for a living?",
+      "example": "What does your brother do for a living?",
+      "exampleVi": "Anh trai bạn làm nghề gì?"
+    },
+    {
+      "pattern": "I + verb + for a living",
+      "example": "I teach yoga for a living.",
+      "exampleVi": "Tôi dạy yoga để kiếm sống."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "What is your work for a living?",
+      "correct": "What do you do for a living?",
+      "explanationVi": "Cấu trúc cố định với do ... do; không dùng what is your work."
+    },
+    {
+      "incorrect": "I do software engineer.",
+      "correct": "I'm a software engineer.",
+      "explanationVi": "Trả lời bằng I'm a + nghề, không dùng I do."
+    },
+    {
+      "incorrect": "What do you do for living?",
+      "correct": "What do you do for a living?",
+      "explanationVi": "Cần mạo từ a trước living."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "what do you do",
+      "explanationVi": "Gần như giống; what do you do ngắn hơn. Lưu ý What do you do? cũng có thể hỏi bạn đang làm gì ngay bây giờ, tùy ngữ cảnh.",
+      "example": "What do you do? – I'm a photographer."
+    },
+    {
+      "word": "what are you doing",
+      "explanationVi": "What are you doing? hỏi hành động ngay lúc này, không hỏi nghề nghiệp.",
+      "example": "What are you doing? – Debugging a test."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral, common in small talk; in formal contexts you might say \"What is your occupation?\".",
+  "ukUsNote": "Same in British and American English. In British culture asking about jobs early can feel a bit American; some people prefer starting with another topic.",
+  "mnemonic": "Do for a living = làm gì để sống. Living = kiếm sống.",
+  "usageNotes": [
+    "Câu trả lời tự nhiên: I'm a ... / I work in ... / I work for ... .",
+    "Với người đang nghỉ làm, có thể hỏi nhẹ hơn: What keeps you busy these days?"
+  ],
+  "relatedWords": [
+    "job",
+    "occupation",
+    "profession",
+    "make a living",
+    "earn a living"
+  ],
+  "tags": [
+    "small talk",
+    "job",
+    "introductions"
+  ]
+}

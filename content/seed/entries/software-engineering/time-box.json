@@ -1,0 +1,244 @@
+{
+  "headword": "time-box",
+  "lemma": "time-box",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Planning",
+  "subtopic": "Limiting time spent on uncertain work",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈtaɪm ˌbɒks/",
+    "us": "/ˈtaɪm ˌbɑːks/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "time-boxes",
+          "pastSimple": "time-boxed",
+          "pastParticiple": "time-boxed",
+          "presentParticiple": "time-boxing",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to"
+        ],
+        "notesVi": "Ngoại động từ: time-box + task/work/spike. Thường dùng với giới từ to + khoảng thời gian: time-box it to two days. Cũng viết timebox, time box. Dạng tính từ: a time-boxed task, a time-boxed investigation. Danh từ: a time-box."
+      },
+      "meaningVi": "Time-box (giới hạn thời gian): đặt trước một khoảng thời gian cố định cho một công việc, và dừng lại khi hết giờ dù chưa xong.",
+      "definitionEn": "To set a fixed amount of time for a task and stop when that time ends, even if the work is not finished.",
+      "senseNoteVi": "Phổ biến trong Agile/Scrum: sprint, daily standup, spike và họp đều là time-boxed. Dùng khi việc điều tra có thể kéo dài vô hạn: 'Let's time-box the investigation to two days.' Cuối thời gian, nhóm quyết định tiếp tục, đổi cách hoặc dừng. Giúp tránh perfectionism và rabbit hole.",
+      "synonyms": [
+        {
+          "word": "cap",
+          "meaningVi": "đặt trần",
+          "partOfSpeech": "VERB",
+          "note": "Cap puts a ceiling on a quantity such as time, cost or number. Time-box is about time only and suggests a review at the end.",
+          "example": "We capped the research at three days."
+        },
+        {
+          "word": "limit",
+          "meaningVi": "giới hạn",
+          "partOfSpeech": "VERB",
+          "note": "General word for restricting something. It does not suggest a fixed start and end, or a decision when the time is over.",
+          "example": "I limit myself to thirty minutes of email each morning."
+        },
+        {
+          "word": "set a deadline for",
+          "meaningVi": "đặt hạn chót cho",
+          "partOfSpeech": "PHRASE",
+          "note": "A deadline marks the date by which work must be finished. A time-box is about how much time you will spend, not when the product is due.",
+          "example": "Let's set a deadline for the investigation so it doesn't drag on."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "time-box the investigation",
+          "meaningVi": "giới hạn thời gian cho việc điều tra",
+          "example": "Let's time-box the investigation to two days and then decide.",
+          "exampleVi": "Hãy giới hạn việc điều tra trong hai ngày rồi quyết định.",
+          "highlights": [
+            "time-box the investigation"
+          ]
+        },
+        {
+          "phrase": "time-boxed to",
+          "meaningVi": "bị giới hạn trong",
+          "example": "The workshop is time-boxed to ninety minutes.",
+          "exampleVi": "Buổi workshop được giới hạn trong chín mươi phút.",
+          "highlights": [
+            "time-boxed to"
+          ]
+        },
+        {
+          "phrase": "a time-boxed spike",
+          "meaningVi": "một spike có giới hạn thời gian",
+          "example": "We ran a time-boxed spike to compare the two libraries.",
+          "exampleVi": "Chúng tôi chạy một spike giới hạn thời gian để so sánh hai thư viện.",
+          "highlights": [
+            "time-boxed spike"
+          ]
+        },
+        {
+          "phrase": "strictly time-boxed",
+          "meaningVi": "giới hạn thời gian nghiêm ngặt",
+          "example": "The retrospective is strictly time-boxed, so please stay on topic.",
+          "exampleVi": "Buổi retrospective bị giới hạn thời gian nghiêm ngặt, nên xin hãy bám sát chủ đề.",
+          "highlights": [
+            "strictly time-boxed"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "We don't know why the build is flaky, so let's time-box the debugging to one day and escalate if we find nothing.",
+          "vi": "Chúng ta không biết vì sao build không ổn định, nên hãy giới hạn việc debug trong một ngày và báo lên nếu không tìm ra gì.",
+          "highlights": [
+            "time-box"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Message to a manager",
+          "en": "I've time-boxed the data cleanup to half a day, because the real value is in the new report.",
+          "vi": "Tôi đã giới hạn việc dọn dữ liệu trong nửa ngày, vì giá trị thật nằm ở báo cáo mới.",
+          "highlights": [
+            "time-boxed"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Meeting facilitation",
+          "en": "I'll time-box each topic to ten minutes; if we need more, we'll take it offline.",
+          "vi": "Tôi sẽ giới hạn mỗi chủ đề mười phút; nếu cần thêm, chúng ta sẽ bàn riêng.",
+          "highlights": [
+            "time-box"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Planning and time management",
+          "en": "I often time-box my study sessions to forty-five minutes, and when the timer rings I stop even if I want to continue, which keeps me fresh.",
+          "vi": "Tôi thường giới hạn các buổi học trong bốn mươi lăm phút, và khi chuông báo reo tôi dừng dù muốn học tiếp, điều đó giúp tôi tỉnh táo.",
+          "highlights": [
+            "time-box"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – productivity",
+          "en": "Managers who time-box meetings and creative tasks often find that deadlines sharpen concentration and prevent perfectionism.",
+          "vi": "Các nhà quản lý giới hạn thời gian cho cuộc họp và công việc sáng tạo thường thấy hạn chót làm tăng sự tập trung và ngăn chủ nghĩa cầu toàn.",
+          "highlights": [
+            "time-box"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Housework",
+          "en": "On Sundays I time-box cleaning to one hour; whatever isn't done by then waits until next weekend.",
+          "vi": "Vào Chủ nhật tôi giới hạn việc dọn nhà trong một giờ; việc nào chưa xong thì chờ đến cuối tuần sau.",
+          "highlights": [
+            "time-box"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "time-box",
+      "partOfSpeech": "VERB",
+      "meaningVi": "giới hạn thời gian"
+    },
+    {
+      "word": "time-box",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khoảng thời gian cố định"
+    },
+    {
+      "word": "time-boxed",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị giới hạn thời gian"
+    },
+    {
+      "word": "time-boxing",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "kỹ thuật giới hạn thời gian"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "time-box + something + to + period",
+      "example": "Let's time-box the experiment to a week.",
+      "exampleVi": "Hãy giới hạn thí nghiệm trong một tuần."
+    },
+    {
+      "pattern": "be time-boxed",
+      "example": "The workshop is time-boxed.",
+      "exampleVi": "Buổi workshop bị giới hạn thời gian."
+    },
+    {
+      "pattern": "a time-boxed + noun",
+      "example": "We agreed on a time-boxed trial.",
+      "exampleVi": "Chúng tôi đồng ý một đợt thử có giới hạn thời gian."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Let's time-box this task until Friday.",
+      "correct": "Let's time-box this task to two days.",
+      "explanationVi": "Time-box đi với to + khoảng thời gian (độ dài), không phải mốc ngày. Mốc ngày là deadline: 'by Friday'."
+    },
+    {
+      "incorrect": "We time-boxed the task, so we must finish it no matter what.",
+      "correct": "We time-boxed the task, so we stop when the time is up and decide what to do next.",
+      "explanationVi": "Time-box nghĩa là dừng khi hết giờ rồi đánh giá, không phải bắt buộc hoàn thành bằng mọi giá."
+    },
+    {
+      "incorrect": "We have time-boxe the meeting.",
+      "correct": "We have time-boxed the meeting.",
+      "explanationVi": "Phân từ hai là time-boxed."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "deadline",
+      "explanationVi": "Deadline là thời điểm phải xong (ngày giờ); time-box là lượng thời gian bạn dành cho việc, và khi hết thì dừng để xem lại. Có thể đã làm xong hoặc chưa.",
+      "example": "The deadline is Friday, but I time-boxed the research to two hours."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Từ vựng của Agile/Scrum và quản lý thời gian; thân thiện trong họp công ty công nghệ, ít gặp ngoài ngành.",
+  "ukUsNote": "Viết là time-box, timebox hoặc time box; cả Anh và Mỹ chấp nhận. Nên giữ nhất quán trong một tài liệu.",
+  "mnemonic": "Hình dung bạn bỏ công việc vào một chiếc hộp có đồng hồ: hết giờ là đóng nắp. Time + box = hộp thời gian.",
+  "usageNotes": [
+    "Trước khi time-box một spike, hãy ghi rõ câu hỏi cần trả lời.",
+    "Khi hết giờ, báo cáo: 'We found X; we still don't know Y; do we continue?'",
+    "Sprint, daily standup, retrospective đều là các time-box trong Scrum."
+  ],
+  "relatedWords": [
+    "spike",
+    "sprint",
+    "deadline",
+    "scope creep",
+    "rabbit hole"
+  ],
+  "tags": [
+    "agile",
+    "planning",
+    "productivity"
+  ]
+}

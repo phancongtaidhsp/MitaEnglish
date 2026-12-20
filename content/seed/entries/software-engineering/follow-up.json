@@ -1,0 +1,347 @@
+{
+  "headword": "follow-up",
+  "lemma": "follow-up",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Process",
+  "subtopic": "After a meeting, incident or message",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈfɒl.əʊ ˌʌp/",
+    "us": "/ˈfɑː.loʊ ˌʌp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to",
+          "on"
+        ],
+        "notesVi": "Danh từ đếm được, có gạch nối: a follow-up, follow-ups. Đi với giới từ to/on: a follow-up to the meeting, a follow-up on the ticket. Hay đi với động từ: send / do / schedule / need a follow-up. Động từ cụm là 'follow up' (không gạch nối): follow up on the ticket."
+      },
+      "meaningVi": "Việc tiếp theo, thư/cuộc gọi theo dõi (follow-up): hành động hoặc tin nhắn được làm sau một việc trước đó để kiểm tra, hoàn tất hoặc nhắc lại.",
+      "definitionEn": "Something done or sent after an earlier action, such as a meeting or message, to check progress or finish what was started.",
+      "senseNoteVi": "Rất hay dùng trong công việc: follow-up email (thư nhắc/ theo dõi), follow-up task (việc làm tiếp sau cuộc họp, sự cố), follow-up call. Trong post-mortem, follow-up items là các việc cần làm để ngăn sự cố lặp lại. Khác với động từ cụm follow up on (theo dõi việc gì): follow-up là danh từ.",
+      "synonyms": [
+        {
+          "word": "next step",
+          "meaningVi": "bước tiếp theo",
+          "partOfSpeech": "NOUN",
+          "note": "Next step is the following action in a plan. A follow-up comes after something has already happened and is often a check or reminder.",
+          "example": "The next step is to update the runbook."
+        },
+        {
+          "word": "action item",
+          "meaningVi": "đầu việc cần làm (sau họp)",
+          "partOfSpeech": "NOUN",
+          "note": "An action item is a specific task someone owns after a meeting. A follow-up can be broader, such as a message or another meeting.",
+          "example": "I added three action items from the retrospective to the board."
+        },
+        {
+          "word": "reminder",
+          "meaningVi": "lời nhắc",
+          "partOfSpeech": "NOUN",
+          "note": "A reminder only asks someone to do something they already know about. A follow-up can contain new information as well.",
+          "example": "I sent a reminder about the survey, then a follow-up with the results."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "send a follow-up",
+          "meaningVi": "gửi thư/tin nhắn theo dõi",
+          "example": "I'll send a follow-up with the notes and the decisions we agreed on.",
+          "exampleVi": "Tôi sẽ gửi một thư theo dõi kèm ghi chú và các quyết định chúng ta đã thống nhất.",
+          "highlights": [
+            "send a follow-up"
+          ]
+        },
+        {
+          "phrase": "a follow-up to",
+          "meaningVi": "một việc tiếp theo của",
+          "example": "This ticket is a follow-up to last month's database migration.",
+          "exampleVi": "Ticket này là việc tiếp theo của đợt migration database tháng trước.",
+          "highlights": [
+            "follow-up to"
+          ]
+        },
+        {
+          "phrase": "a follow-up email",
+          "meaningVi": "thư điện tử theo dõi",
+          "example": "She sent a follow-up email after the client had not replied for a week.",
+          "exampleVi": "Cô ấy gửi thư theo dõi sau khi khách hàng không trả lời suốt một tuần.",
+          "highlights": [
+            "follow-up email"
+          ]
+        },
+        {
+          "phrase": "schedule a follow-up",
+          "meaningVi": "lên lịch một buổi theo dõi",
+          "example": "Let's schedule a follow-up in two weeks to see whether the fix held.",
+          "exampleVi": "Hãy lên lịch một buổi theo dõi sau hai tuần để xem bản sửa có hiệu quả không.",
+          "highlights": [
+            "schedule a follow-up"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-mortem",
+          "en": "The main fix is already deployed; the remaining follow-ups are better alerts and a clearer runbook.",
+          "vi": "Bản sửa chính đã được deploy; các việc theo dõi còn lại là cảnh báo tốt hơn và runbook rõ ràng hơn.",
+          "highlights": [
+            "follow-ups"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "After a client call",
+          "en": "I'll write a short follow-up tonight so everyone has the same understanding of what we promised.",
+          "vi": "Tối nay tôi sẽ viết một thư theo dõi ngắn để mọi người có cùng cách hiểu về những gì chúng ta đã hứa.",
+          "highlights": [
+            "follow-up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Please create a follow-up ticket for the cleanup instead of adding it to this pull request.",
+          "vi": "Hãy tạo một ticket tiếp theo cho việc dọn dẹp thay vì thêm vào pull request này.",
+          "highlights": [
+            "follow-up"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Communication at work",
+          "en": "In my job a quick follow-up message after a meeting is really important, because people forget what was decided within a day or two.",
+          "vi": "Trong công việc của tôi một tin nhắn theo dõi nhanh sau cuộc họp rất quan trọng, vì mọi người quên điều đã quyết định chỉ trong một hai ngày.",
+          "highlights": [
+            "follow-up"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health – public services",
+          "en": "Hospitals that arrange a follow-up for patients after discharge may reduce readmission rates and ease pressure on emergency departments.",
+          "vi": "Các bệnh viện sắp xếp việc theo dõi cho bệnh nhân sau khi xuất viện có thể giảm tỷ lệ tái nhập viện và giảm áp lực cho khoa cấp cứu.",
+          "highlights": [
+            "follow-up"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Doctor's appointment",
+          "en": "The dentist told me to come back for a follow-up in six months.",
+          "vi": "Nha sĩ bảo tôi quay lại tái khám sau sáu tháng.",
+          "highlights": [
+            "follow-up"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Tính từ không so sánh, đứng trước danh từ: a follow-up meeting / question / visit / study. Không dùng sau be trong nghĩa này (không nói 'The meeting is follow-up'). Có gạch nối."
+      },
+      "meaningVi": "Tiếp theo, bổ sung (follow-up): xảy ra sau một việc trước đó và liên quan đến nó.",
+      "definitionEn": "Happening or done after something earlier, to continue it or add to it.",
+      "senseNoteVi": "Dùng ngay trước danh từ: follow-up meeting (họp tiếp theo), follow-up question (câu hỏi bổ sung), follow-up visit (tái khám), follow-up study (nghiên cứu tiếp nối). Trong phỏng vấn: 'Can I ask a follow-up question?'.",
+      "synonyms": [
+        {
+          "word": "subsequent",
+          "meaningVi": "sau đó, tiếp theo",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Formal and neutral: it simply means coming later. Follow-up suggests a link to the earlier thing, such as a check or reaction.",
+          "example": "The subsequent releases fixed the memory leak."
+        },
+        {
+          "word": "additional",
+          "meaningVi": "bổ sung, thêm",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Additional means extra and does not say that it comes after something. Use follow-up when it continues an earlier discussion or action.",
+          "example": "We need additional information from the vendor."
+        },
+        {
+          "word": "continuing",
+          "meaningVi": "tiếp diễn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Continuing means something goes on; follow-up means a new event after an earlier one. A continuing study never stops, a follow-up study is another one.",
+          "example": "The continuing support contract runs until 2028."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a follow-up meeting",
+          "meaningVi": "cuộc họp tiếp theo",
+          "example": "We booked a follow-up meeting for Thursday to review the numbers.",
+          "exampleVi": "Chúng tôi đặt một cuộc họp tiếp theo vào thứ Năm để xem lại các con số.",
+          "highlights": [
+            "follow-up meeting"
+          ]
+        },
+        {
+          "phrase": "a follow-up question",
+          "meaningVi": "câu hỏi bổ sung",
+          "example": "The interviewer asked a follow-up question about how I handled the incident.",
+          "exampleVi": "Người phỏng vấn đặt một câu hỏi bổ sung về cách tôi xử lý sự cố.",
+          "highlights": [
+            "follow-up question"
+          ]
+        },
+        {
+          "phrase": "a follow-up study",
+          "meaningVi": "nghiên cứu tiếp nối",
+          "example": "A follow-up study found the effect lasted for two years.",
+          "exampleVi": "Một nghiên cứu tiếp nối cho thấy tác động kéo dài hai năm.",
+          "highlights": [
+            "follow-up study"
+          ]
+        },
+        {
+          "phrase": "a follow-up visit",
+          "meaningVi": "lần thăm/khám lại",
+          "example": "The nurse arranged a follow-up visit to check the wound.",
+          "exampleVi": "Y tá sắp xếp một lần khám lại để kiểm tra vết thương.",
+          "highlights": [
+            "follow-up visit"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer success call",
+          "en": "We'll hold a follow-up call next week, after your team has tried the new dashboard for a few days.",
+          "vi": "Chúng tôi sẽ có một cuộc gọi tiếp theo vào tuần sau, sau khi nhóm của bạn dùng thử dashboard mới vài ngày.",
+          "highlights": [
+            "follow-up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Technical interview",
+          "en": "I had a follow-up question about your caching strategy: how do you invalidate entries across regions?",
+          "vi": "Tôi có một câu hỏi bổ sung về chiến lược cache của bạn: bạn vô hiệu hóa các mục giữa các vùng như thế nào?",
+          "highlights": [
+            "follow-up"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family",
+          "en": "My mother has a follow-up appointment with her doctor next month to check her blood pressure.",
+          "vi": "Mẹ tôi có một lịch tái khám với bác sĩ vào tháng tới để kiểm tra huyết áp.",
+          "highlights": [
+            "follow-up"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "follow-up",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc/ thư theo dõi, việc tiếp theo"
+    },
+    {
+      "word": "follow-up",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "tiếp theo, bổ sung"
+    },
+    {
+      "word": "follow up",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "theo dõi, tiếp tục xử lý"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a follow-up + to + earlier event",
+      "example": "This is a follow-up to our call on Monday.",
+      "exampleVi": "Đây là thư tiếp nối cuộc gọi hôm thứ Hai của chúng ta."
+    },
+    {
+      "pattern": "send / do / schedule + a follow-up",
+      "example": "I'll send a follow-up after the demo.",
+      "exampleVi": "Tôi sẽ gửi thư theo dõi sau buổi demo."
+    },
+    {
+      "pattern": "a follow-up + noun",
+      "example": "Do you have a follow-up question?",
+      "exampleVi": "Bạn có câu hỏi bổ sung nào không?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will follow-up with you tomorrow.",
+      "correct": "I will follow up with you tomorrow.",
+      "explanationVi": "Động từ cụm không có gạch nối: follow up. Gạch nối chỉ dùng cho danh từ và tính từ."
+    },
+    {
+      "incorrect": "Thank you for your followup.",
+      "correct": "Thank you for your follow-up.",
+      "explanationVi": "Danh từ/tính từ viết có gạch nối: follow-up."
+    },
+    {
+      "incorrect": "The meeting is follow-up.",
+      "correct": "It is a follow-up meeting. / The meeting is a follow-up.",
+      "explanationVi": "Follow-up là tính từ đứng trước danh từ hoặc là danh từ đếm được, không đứng một mình sau be."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "follow up on",
+      "explanationVi": "Follow up on là động từ cụm (không gạch nối): theo dõi, kiểm tra tiến độ của việc gì. Follow-up (có gạch nối) là danh từ hoặc tính từ: thư/việc/cuộc họp tiếp theo.",
+      "example": "I'll follow up on the ticket and send you a follow-up email with the answer."
+    },
+    {
+      "word": "follow through",
+      "explanationVi": "Follow through: làm tới cùng điều đã hứa hoặc bắt đầu. Follow-up: việc làm thêm sau đó để kiểm tra hoặc tiếp nối.",
+      "example": "You must follow through on your promise, and then send a follow-up to confirm."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được trong cả giao tiếp thân mật lẫn email trang trọng. Trong email: 'Just a quick follow-up on my previous message.'",
+  "ukUsNote": "Chính tả có gạch nối ở cả hai; phát âm UK /ˈfɒl.əʊ ˌʌp/, US /ˈfɑː.loʊ ˌʌp/.",
+  "mnemonic": "Follow = đi theo, up = tiếp tục lên. Follow-up là 'cái đi theo sau', như cái đuôi của một việc đã xảy ra trước đó.",
+  "usageNotes": [
+    "Tên email thường dùng: 'Follow-up: Q3 planning meeting'.",
+    "Sau mỗi post-mortem, liệt kê follow-up items kèm người phụ trách và hạn.",
+    "Đừng nhầm danh từ follow-up với động từ follow up (không gạch nối)."
+  ],
+  "relatedWords": [
+    "follow up on",
+    "action item",
+    "next steps",
+    "reminder",
+    "post-mortem"
+  ],
+  "tags": [
+    "process",
+    "communication",
+    "meetings"
+  ]
+}

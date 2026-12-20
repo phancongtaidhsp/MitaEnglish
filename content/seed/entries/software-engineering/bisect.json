@@ -1,0 +1,246 @@
+{
+  "headword": "bisect",
+  "lemma": "bisect",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "subtopic": "Finding the change that broke something",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/baɪˈsekt/",
+    "us": "/ˈbaɪ.sekt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "bisects",
+          "pastSimple": "bisected",
+          "pastParticiple": "bisected",
+          "presentParticiple": "bisecting",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "between",
+          "down to"
+        ],
+        "notesVi": "Ngoại động từ: bisect the commits / bisect a regression. Cũng dùng không tân ngữ: \"Let's bisect.\" Thường đi với between ... and ... hoặc down to: bisect between v2.3 and v2.4; bisect it down to a single commit. Cụm cố định là \"git bisect\" (lệnh Git). Trong ngành thường đọc nhấn âm 1: /ˈbaɪsekt/."
+      },
+      "meaningVi": "Bisect (chia đôi lịch sử): tìm commit gây lỗi bằng cách liên tục chia đôi danh sách commit rồi kiểm tra nửa nào còn lỗi, giống tìm kiếm nhị phân.",
+      "definitionEn": "To find the exact change that caused a problem by repeatedly splitting a long list of changes in half and testing which half still has the problem.",
+      "senseNoteVi": "Trong ngành, bisect gần như luôn gắn với Git: lệnh git bisect tự chọn commit ở giữa để bạn kiểm tra là good hay bad. Với N commit, bạn chỉ cần khoảng log2(N) lần thử, nên rất hiệu quả khi lỗi mới xuất hiện giữa hai bản phát hành. Nghĩa chung (chia một thứ thành hai phần bằng nhau, ví dụ trong hình học) ít gặp trong giao tiếp hằng ngày nên không tách thành nghĩa riêng.",
+      "synonyms": [
+        {
+          "word": "narrow down",
+          "meaningVi": "thu hẹp phạm vi",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Broader: you can narrow down a bug by any method (logs, guessing, profiling). Bisect means one specific method that halves the range each time.",
+          "example": "We narrowed down the crash to the payments module by reading the logs."
+        },
+        {
+          "word": "halve",
+          "meaningVi": "chia đôi",
+          "partOfSpeech": "VERB",
+          "note": "Only means cutting something into two equal parts. It does not say that you test each half to find a fault, so it is not a debugging word on its own.",
+          "example": "The new index halved the query time."
+        },
+        {
+          "word": "binary-search",
+          "meaningVi": "tìm kiếm nhị phân",
+          "partOfSpeech": "VERB",
+          "note": "Close in meaning and used informally as a verb among engineers. Bisect is the normal word when the thing you search is a version history.",
+          "example": "I binary-searched the config values until the timeout disappeared."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "git bisect",
+          "meaningVi": "lệnh git bisect",
+          "example": "Run git bisect and mark the first and last commits as bad and good.",
+          "exampleVi": "Chạy git bisect rồi đánh dấu commit đầu và cuối là bad và good.",
+          "highlights": [
+            "git bisect"
+          ]
+        },
+        {
+          "phrase": "bisect a regression",
+          "meaningVi": "bisect để tìm một regression",
+          "example": "It took me ten minutes to bisect the regression to a single dependency bump.",
+          "exampleVi": "Tôi mất mười phút để bisect regression này xuống đúng một lần nâng phiên bản thư viện.",
+          "highlights": [
+            "bisect the regression"
+          ]
+        },
+        {
+          "phrase": "bisect between two releases",
+          "meaningVi": "bisect giữa hai bản phát hành",
+          "example": "We bisected between the last two releases because nobody knew when the leak began.",
+          "exampleVi": "Chúng tôi bisect giữa hai bản phát hành gần nhất vì không ai biết rò rỉ bộ nhớ bắt đầu từ khi nào.",
+          "highlights": [
+            "bisected between the last two releases"
+          ]
+        },
+        {
+          "phrase": "bisect it down to a commit",
+          "meaningVi": "bisect đến một commit cụ thể",
+          "example": "Can you bisect it down to a commit so we know who to ask?",
+          "exampleVi": "Bạn bisect nó xuống một commit cụ thể được không, để chúng ta biết nên hỏi ai?",
+          "highlights": [
+            "bisect it down to a commit"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging a regression",
+          "en": "The login page was fine in March, so let's bisect the last two hundred commits instead of guessing.",
+          "vi": "Trang đăng nhập vẫn ổn hồi tháng Ba, nên hãy bisect hai trăm commit gần nhất thay vì đoán mò.",
+          "highlights": [
+            "bisect"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request thread",
+          "en": "I bisected the flaky test and it started failing right after we upgraded the HTTP client.",
+          "vi": "Tôi đã bisect bài test không ổn định đó và nó bắt đầu lỗi ngay sau khi chúng ta nâng cấp HTTP client.",
+          "highlights": [
+            "bisected"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release retrospective",
+          "en": "If our builds were fully automated, we could have bisected the bad deploy without waking up the whole team.",
+          "vi": "Nếu các bản build được tự động hoàn toàn, chúng ta đã có thể bisect bản deploy lỗi mà không phải đánh thức cả đội.",
+          "highlights": [
+            "bisected"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem you solved",
+          "en": "Last year our app suddenly became slow, so I tried a method called bisecting, where you keep cutting the problem in half until you find the exact cause.",
+          "vi": "Năm ngoái ứng dụng của chúng tôi đột nhiên chậm đi, nên tôi thử một phương pháp gọi là bisect, tức là cứ chia đôi vấn đề cho đến khi tìm ra nguyên nhân chính xác.",
+          "highlights": [
+            "bisecting"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – teaching problem-solving skills",
+          "en": "Schools should teach students to bisect a complex problem into smaller parts, since this habit makes it far easier to locate the source of an error.",
+          "vi": "Trường học nên dạy học sinh chia đôi một vấn đề phức tạp thành các phần nhỏ hơn, vì thói quen này giúp tìm ra nguồn gốc của lỗi dễ hơn nhiều.",
+          "highlights": [
+            "bisect"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Looking for lost keys",
+          "en": "I bisected my morning: the keys were in my bag when I left home, so I only had to check the café.",
+          "vi": "Tôi \"chia đôi\" buổi sáng của mình: chìa khóa vẫn còn trong túi khi rời nhà, nên chỉ cần kiểm tra quán cà phê.",
+          "highlights": [
+            "bisected"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "bisect",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chia đôi để tìm lỗi"
+    },
+    {
+      "word": "bisection",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự chia đôi (quá trình bisect)"
+    },
+    {
+      "word": "bisected",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã được chia đôi (dùng trong hình học)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "bisect + the commits / a regression",
+      "example": "We bisected the regression and found the culprit within minutes.",
+      "exampleVi": "Chúng tôi bisect regression và tìm ra thủ phạm chỉ trong vài phút."
+    },
+    {
+      "pattern": "bisect + between A and B",
+      "example": "Let's bisect between 4.1 and 4.2.",
+      "exampleVi": "Hãy bisect giữa 4.1 và 4.2."
+    },
+    {
+      "pattern": "mark a commit as good / bad (trong git bisect)",
+      "example": "Mark this commit as good and Git will pick the next one to test.",
+      "exampleVi": "Đánh dấu commit này là good và Git sẽ chọn commit tiếp theo để kiểm tra."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We did a bisect search the bug yesterday.",
+      "correct": "We bisected the history to find the bug yesterday.",
+      "explanationVi": "Bisect tự nó là động từ; không cần \"do a bisect search\". Nếu dùng danh từ, nói \"we ran a bisect\"."
+    },
+    {
+      "incorrect": "I bisected the bug into two commits.",
+      "correct": "I bisected the history and narrowed the bug down to one commit.",
+      "explanationVi": "Tân ngữ của bisect là lịch sử commit hay khoảng thay đổi (cái được chia đôi), không phải lỗi."
+    },
+    {
+      "incorrect": "Please bisect for me this error.",
+      "correct": "Please bisect this error for me.",
+      "explanationVi": "Tân ngữ đứng ngay sau động từ, trước \"for me\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "narrow down",
+      "explanationVi": "Narrow down là thu hẹp phạm vi bằng bất kỳ cách nào (đọc log, thử giả thuyết). Bisect là một cách cụ thể: chia đôi khoảng commit và kiểm tra từng nửa.",
+      "example": "I narrowed the problem down by reading logs, then bisected to find the exact commit."
+    },
+    {
+      "word": "revert",
+      "explanationVi": "Revert là hoàn tác một commit đã biết là gây lỗi. Bisect là bước tìm xem commit nào gây lỗi; thường bisect trước rồi mới revert.",
+      "example": "We bisected to find the bad commit and then reverted it."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Jargon used among developers, in pull request comments, bug reports and postmortems. Understood in any engineering team; not used outside software and mathematics.",
+  "ukUsNote": "Spelling and meaning are the same in British and American English. Stress varies: UK dictionaries give /baɪˈsekt/ and US ones /ˈbaɪsɛkt/, but engineers use either in both countries.",
+  "mnemonic": "Bi- = \"hai\" (bicycle, bilingual), sect = \"cắt\" (section). Bisect = cắt làm đôi. Nhớ git bisect như đứng giữa cầu: cứ đi về nửa bên có lỗi.",
+  "usageNotes": [
+    "Chỉ bisect được khi bạn có một bản \"good\" cũ và một bản \"bad\" mới, cùng một cách kiểm tra lặp lại được (một test hoặc một lệnh).",
+    "Nếu lỗi không ổn định (flaky), kết quả bisect sẽ sai; hãy làm cho lần kiểm tra mang tính xác định trước.",
+    "Trong báo cáo lỗi, ghi rõ \"bisected to commit abc123\" giúp người sửa tiết kiệm nhiều thời gian."
+  ],
+  "relatedWords": [
+    "regression",
+    "reproduce a bug",
+    "root cause",
+    "pinpoint",
+    "revert",
+    "flaky"
+  ],
+  "tags": [
+    "debugging",
+    "git",
+    "regression"
+  ]
+}

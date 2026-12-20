@@ -1,0 +1,245 @@
+{
+  "headword": "how have you been",
+  "lemma": "how have you been",
+  "type": "EXPRESSION",
+  "cefr": "B1",
+  "cefrSource": "ESTIMATED",
+  "category": "DAILY_CONVERSATION",
+  "topic": "Small talk",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌhaʊ həv ju ˈbiːn/",
+    "us": "/ˌhaʊ həv ju ˈbɪn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Câu hỏi hiện tại hoàn thành: How have you been (lately)? Trả lời: I've been good / pretty busy / fine, thanks. Không trả lời bằng I am fine mà nên dùng I've been ..."
+      },
+      "meaningVi": "Dạo này bạn thế nào? Câu hỏi thăm khi lâu rồi bạn chưa gặp hoặc chưa nói chuyện với ai đó.",
+      "definitionEn": "A friendly question you ask someone you have not seen or spoken to for a while, to find out how their life has been.",
+      "senseNoteVi": "Dùng khi gặp lại bạn cũ, đồng nghiệp cũ hoặc đầu cuộc gọi sau một thời gian. Khác How are you? (hỏi ngay lúc này), câu này hỏi cả quãng thời gian vừa qua nên thường mở ra cuộc trò chuyện dài hơn.",
+      "synonyms": [
+        {
+          "word": "how are things",
+          "meaningVi": "dạo này mọi việc thế nào",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Casual; can be used with someone you see regularly too.",
+          "example": "Hi Mai, how are things at the new job?"
+        },
+        {
+          "word": "how's life",
+          "meaningVi": "cuộc sống dạo này sao",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Very informal; used between friends.",
+          "example": "Hey Tom! Long time. How's life?"
+        },
+        {
+          "word": "how have things been",
+          "meaningVi": "dạo này mọi chuyện thế nào",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Slightly warmer and more general; fits old friends or family.",
+          "example": "It's been a year – how have things been with you?"
+        },
+        {
+          "word": "what have you been up to",
+          "meaningVi": "dạo này bạn làm gì",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Asks about activities, not feelings; invites a story.",
+          "example": "What have you been up to since graduation?"
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "how have you been lately",
+          "meaningVi": "dạo gần đây bạn thế nào",
+          "example": "Hi Linh, how have you been lately? I haven't seen you since the party.",
+          "exampleVi": "Chào Linh, dạo gần đây bạn thế nào? Từ bữa tiệc đến giờ mình chưa gặp bạn.",
+          "highlights": [
+            "how have you been lately"
+          ]
+        },
+        {
+          "phrase": "how have you been doing",
+          "meaningVi": "bạn dạo này sao rồi",
+          "example": "It's great to hear from you! How have you been doing?",
+          "exampleVi": "Vui quá khi nhận tin của bạn! Dạo này bạn sao rồi?",
+          "highlights": [
+            "How have you been doing"
+          ]
+        },
+        {
+          "phrase": "I've been good",
+          "meaningVi": "mình vẫn khỏe / ổn",
+          "example": "Thanks for asking. I've been good, just a little tired from work.",
+          "exampleVi": "Cảm ơn đã hỏi. Mình vẫn ổn, chỉ hơi mệt vì công việc.",
+          "highlights": [
+            "I've been good"
+          ]
+        },
+        {
+          "phrase": "so, how have you been",
+          "meaningVi": "vậy dạo này bạn thế nào",
+          "example": "So, how have you been since you moved to Hanoi?",
+          "exampleVi": "Vậy, từ khi chuyển ra Hà Nội bạn dạo này thế nào?",
+          "highlights": [
+            "how have you been"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Reconnecting with a former colleague",
+          "en": "Hi Daniel, how have you been? I saw that your team shipped the new release and wanted to say congratulations.",
+          "vi": "Chào Daniel, dạo này anh thế nào? Tôi thấy nhóm anh vừa phát hành bản mới nên muốn chúc mừng.",
+          "highlights": [
+            "how have you been"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Start of a video call",
+          "en": "Good to see you again, Sofia. How have you been since the conference in Singapore?",
+          "vi": "Rất vui được gặp lại chị, Sofia. Từ hội nghị ở Singapore đến giờ chị thế nào?",
+          "highlights": [
+            "How have you been"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "First message after a long holiday",
+          "en": "Welcome back, Karim! How have you been? Did you manage to switch off completely?",
+          "vi": "Chào mừng anh trở lại, Karim! Dạo này anh thế nào? Anh có nghỉ ngơi hoàn toàn được không?",
+          "highlights": [
+            "How have you been"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Friends",
+          "en": "When I meet an old friend, the first thing I ask is how have you been, and then we spend an hour catching up over coffee.",
+          "vi": "Khi gặp lại bạn cũ, điều đầu tiên tôi hỏi là dạo này bạn thế nào, rồi chúng tôi dành một giờ nói chuyện cho đỡ nhớ bên ly cà phê.",
+          "highlights": [
+            "how have you been"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Meeting a neighbour",
+          "en": "Mrs Lan! How have you been? I haven't seen you in the building for weeks.",
+          "vi": "Cô Lan! Dạo này cô thế nào? Mấy tuần nay cháu không thấy cô ở chung cư.",
+          "highlights": [
+            "How have you been"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone call",
+          "en": "Hey, it's been ages. How have you been? How's the baby?",
+          "vi": "Này, lâu quá rồi. Dạo này bạn thế nào? Em bé sao rồi?",
+          "highlights": [
+            "How have you been"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Task 2 – Technology and communication",
+          "en": "Even a short message such as \"how have you been\" can keep friendships alive across countries, which shows that technology need not weaken personal bonds.",
+          "vi": "Ngay cả một tin nhắn ngắn như \"dạo này bạn thế nào\" cũng có thể giữ tình bạn xuyên quốc gia, cho thấy công nghệ chưa chắc làm yếu các mối quan hệ cá nhân.",
+          "highlights": [
+            "how have you been"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "been",
+      "partOfSpeech": "VERB",
+      "meaningVi": "quá khứ phân từ của be"
+    },
+    {
+      "word": "lately",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "gần đây"
+    },
+    {
+      "word": "recently",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "mới đây"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "How have you been + (lately / since + time)?",
+      "example": "How have you been since the trip?",
+      "exampleVi": "Từ chuyến đi đến giờ bạn thế nào?"
+    },
+    {
+      "pattern": "I've been + adjective / -ing",
+      "example": "I've been really busy.",
+      "exampleVi": "Dạo này mình rất bận."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "How are you been?",
+      "correct": "How have you been?",
+      "explanationVi": "Cần have + been, không dùng are + been."
+    },
+    {
+      "incorrect": "I'm fine since last year.",
+      "correct": "I've been fine since last year.",
+      "explanationVi": "Cần thì hiện tại hoàn thành với since: I've been."
+    },
+    {
+      "incorrect": "How did you been?",
+      "correct": "How have you been?",
+      "explanationVi": "Không dùng did với been."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "how are you",
+      "explanationVi": "How are you? hỏi tình trạng ngay bây giờ và thường chỉ là lời chào; How have you been? hỏi cả quãng thời gian vừa qua.",
+      "example": "Hi, how are you? Ready for the meeting?"
+    },
+    {
+      "word": "how have you been doing",
+      "explanationVi": "Gần như giống nhau; thêm doing hơi thân mật hơn.",
+      "example": "How have you been doing since the exams?"
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to friendly; fine with colleagues, clients and friends you have not met for a while.",
+  "ukUsNote": "No real difference: both British and American speakers say it; in American speech been is often /bɪn/.",
+  "mnemonic": "Have been = đã và đang như thế nào. Hỏi thăm cả quãng thời gian từ lần gặp trước.",
+  "usageNotes": [
+    "Trả lời ngắn: I've been good, thanks. And you?",
+    "Nếu mới gặp hôm qua thì dùng How are you? chứ không dùng How have you been?"
+  ],
+  "relatedWords": [
+    "how are you",
+    "catch up",
+    "what have you been up to",
+    "long time no see",
+    "lately"
+  ],
+  "tags": [
+    "small talk",
+    "greeting",
+    "catching up"
+  ]
+}

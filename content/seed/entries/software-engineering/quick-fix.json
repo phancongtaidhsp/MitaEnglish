@@ -1,0 +1,236 @@
+{
+  "headword": "quick fix",
+  "lemma": "quick fix",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Technical debt",
+  "subtopic": "Fast patches versus real solutions",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌkwɪk ˈfɪks/",
+    "us": "/ˌkwɪk ˈfɪks/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Danh từ đếm được: a quick fix, quick fixes. Dùng với giới từ for: a quick fix for the problem. Dạng tính từ ghép có gạch nối: a quick-fix solution. Không dùng như động từ (không nói \"to quick fix\")."
+      },
+      "meaningVi": "Giải pháp nhanh, vá tạm (xử lý triệu chứng trước mắt, chưa chắc giải quyết gốc rễ).",
+      "definitionEn": "A fast, simple solution that deals with the visible problem now but may not remove its real cause.",
+      "senseNoteVi": "Thường mang sắc thái hơi tiêu cực hoặc cảnh báo: quick fix dễ tạo nợ kỹ thuật nếu không quay lại sửa tận gốc. Cũng dùng trung tính khi nói \"đủ dùng tạm\". Cấu trúc hay gặp: there is no quick fix for... (không có cách chữa nhanh cho...).",
+      "synonyms": [
+        {
+          "word": "stopgap",
+          "meaningVi": "giải pháp tạm thời",
+          "partOfSpeech": "NOUN",
+          "note": "Stresses that it is temporary and will be replaced; it does not imply a shallow cause.",
+          "example": "The cache is only a stopgap until the database is upgraded."
+        },
+        {
+          "word": "band-aid",
+          "meaningVi": "giải pháp vá víu",
+          "partOfSpeech": "NOUN",
+          "note": "Informal and often critical, mainly American English. It says that the fix hides the problem without curing it.",
+          "example": "Adding more servers is a band-aid; the query itself is the problem."
+        },
+        {
+          "word": "patch",
+          "meaningVi": "bản vá, miếng vá",
+          "partOfSpeech": "NOUN",
+          "note": "In software, a patch is a real code change that may be small and correct. It does not necessarily mean the fix is poor.",
+          "example": "They shipped a patch for the login error this morning."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a quick fix for",
+          "meaningVi": "giải pháp nhanh cho",
+          "example": "There is probably a quick fix for the timeout, but I want to understand why it happens.",
+          "exampleVi": "Có lẽ có một cách sửa nhanh cho lỗi timeout, nhưng tôi muốn hiểu vì sao nó xảy ra.",
+          "highlights": [
+            "a quick fix for"
+          ]
+        },
+        {
+          "phrase": "look for a quick fix",
+          "meaningVi": "tìm giải pháp nhanh",
+          "example": "Don't just look for a quick fix; the same bug will come back next week.",
+          "exampleVi": "Đừng chỉ tìm cách sửa nhanh; lỗi này sẽ quay lại vào tuần sau.",
+          "highlights": [
+            "look for a quick fix"
+          ]
+        },
+        {
+          "phrase": "no quick fix",
+          "meaningVi": "không có cách chữa nhanh",
+          "example": "There is no quick fix for a codebase with no tests.",
+          "exampleVi": "Không có cách chữa nhanh cho một codebase không có test.",
+          "highlights": [
+            "no quick fix"
+          ]
+        },
+        {
+          "phrase": "a quick-fix solution",
+          "meaningVi": "giải pháp chữa cháy",
+          "example": "A quick-fix solution helped on launch day, but we paid for it later.",
+          "exampleVi": "Một giải pháp chữa cháy đã giúp ngày ra mắt, nhưng sau đó chúng tôi phải trả giá.",
+          "highlights": [
+            "quick-fix solution"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This null check is only a quick fix; the real bug is that the service returns an empty profile in the first place.",
+          "vi": "Đoạn kiểm tra null này chỉ là cách sửa nhanh; lỗi thật là service trả về hồ sơ rỗng ngay từ đầu.",
+          "highlights": [
+            "quick fix"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "Management wants a quick fix before the demo, but I would rather spend one day finding the root cause.",
+          "vi": "Ban quản lý muốn một cách sửa nhanh trước buổi demo, nhưng tôi muốn dành một ngày tìm nguyên nhân gốc hơn.",
+          "highlights": [
+            "quick fix"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Dealing with stress",
+          "en": "People often want a quick fix when they are stressed, like ordering takeaway instead of cooking, but it rarely solves the real problem.",
+          "vi": "Khi căng thẳng, người ta thường muốn một cách giải quyết nhanh, như gọi đồ ăn thay vì nấu, nhưng điều đó hiếm khi giải quyết được vấn đề thực sự.",
+          "highlights": [
+            "quick fix"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Cities – traffic congestion",
+          "en": "There is no quick fix for traffic congestion in large cities; only sustained investment in public transport can reduce it.",
+          "vi": "Không có cách giải quyết nhanh cho ùn tắc giao thông ở các thành phố lớn; chỉ đầu tư bền vững vào giao thông công cộng mới giảm được nó.",
+          "highlights": [
+            "quick fix"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phones",
+          "en": "I put tape on the cracked phone screen as a quick fix until the repair shop opens on Monday.",
+          "vi": "Tôi dán băng keo lên màn hình điện thoại bị nứt để xử lý tạm cho đến khi tiệm sửa mở cửa thứ Hai.",
+          "highlights": [
+            "quick fix"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "root-cause fix",
+          "meaningVi": "sửa tận gốc",
+          "note": "A change that removes the cause of the problem, not just its effect; usually slower and more thorough."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "quick fix",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "giải pháp nhanh"
+    },
+    {
+      "word": "fix",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bản sửa, cách sửa"
+    },
+    {
+      "word": "fix",
+      "partOfSpeech": "VERB",
+      "meaningVi": "sửa"
+    },
+    {
+      "word": "quickly",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách nhanh chóng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a quick fix + for + problem",
+      "example": "We found a quick fix for the memory leak.",
+      "exampleVi": "Chúng tôi tìm được cách sửa nhanh cho lỗi rò rỉ bộ nhớ."
+    },
+    {
+      "pattern": "there is no quick fix for + noun",
+      "example": "There is no quick fix for low trust in a team.",
+      "exampleVi": "Không có cách chữa nhanh cho việc thiếu tin tưởng trong một đội."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We quick fixed the bug.",
+      "correct": "We fixed the bug quickly. / We applied a quick fix.",
+      "explanationVi": "Quick fix là danh từ, không dùng làm động từ."
+    },
+    {
+      "incorrect": "This is a quick fix, so it solves the root cause completely.",
+      "correct": "This is a quick fix, so it may not solve the root cause.",
+      "explanationVi": "Quick fix hàm ý xử lý nhanh nên thường chưa giải quyết gốc rễ."
+    },
+    {
+      "incorrect": "It is a quick fixing.",
+      "correct": "It is a quick fix.",
+      "explanationVi": "Danh từ là fix, không phải fixing."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "workaround",
+      "explanationVi": "Workaround là cách đi vòng để tránh vấn đề mà không sửa nguyên nhân (có thể tồn tại lâu). Quick fix nhấn mạnh sửa nhanh, nông, thường dự định quay lại sửa đúng cách.",
+      "example": "Restarting the worker every night is a workaround; changing the timeout to hide the error was a quick fix."
+    },
+    {
+      "word": "hot fix",
+      "explanationVi": "Hot fix là bản sửa khẩn cho production, phát hành ngoài lịch. Quick fix nói về tính chất nhanh và nông của giải pháp, không nhất thiết khẩn cấp hay trên production.",
+      "example": "We shipped a hot fix tonight, then replaced the quick fix with a proper solution next sprint."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Common in spoken and written workplace English. Often slightly critical; add \"for now\" or \"until we do it properly\" to sound neutral.",
+  "ukUsNote": "Same in British and American English. Band-aid solution is more American; sticking plaster is the British image.",
+  "mnemonic": "Quick = nhanh, fix = sửa. Quick fix: sửa nhanh như dán băng cá nhân: đỡ chảy máu ngay nhưng vết thương chưa lành.",
+  "usageNotes": [
+    "Khi đề xuất vá tạm, hãy nói rõ kế hoạch sửa đúng: \"It's a quick fix; I'll open a ticket for the proper solution.\"",
+    "Cụm \"There's no quick fix\" hay dùng trong nói về xã hội, sức khỏe, giao thông, cả trong IELTS Writing.",
+    "Quick fix thường là nguồn của technical debt nếu không được ghi lại."
+  ],
+  "relatedWords": [
+    "workaround",
+    "hot fix",
+    "technical debt",
+    "stopgap",
+    "root cause",
+    "band-aid"
+  ],
+  "tags": [
+    "technical-debt",
+    "bugs",
+    "maintenance"
+  ]
+}

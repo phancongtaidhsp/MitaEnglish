@@ -1,0 +1,338 @@
+{
+  "headword": "retrospective",
+  "lemma": "retrospective",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Process",
+  "subtopic": "Looking back at a sprint or project",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌret.rəˈspek.tɪv/",
+    "us": "/ˌret.rəˈspek.tɪv/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "retrospectives",
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "on",
+          "of"
+        ],
+        "notesVi": "Danh từ đếm được: a retrospective, retrospectives. Trong dân kỹ thuật hay rút gọn thành retro. Đi với giới từ: a retrospective on/of the sprint; hold/run/facilitate a retrospective."
+      },
+      "meaningVi": "Buổi retrospective (retro): cuộc họp cuối sprint hoặc dự án để cả nhóm nhìn lại điều tốt, điều chưa tốt và cách cải thiện.",
+      "definitionEn": "A meeting held at the end of a sprint or project where a team talks about what went well, what went badly and what to change next time.",
+      "senseNoteVi": "Một nghi thức chính của Scrum. Mục tiêu là học hỏi, không đổ lỗi. Khi sự cố nghiêm trọng, nhóm có thể làm incident retrospective hoặc postmortem; retrospective thường rộng hơn, xét cả quy trình làm việc chứ không chỉ một sự cố.",
+      "synonyms": [
+        {
+          "word": "retro",
+          "meaningVi": "buổi retro",
+          "partOfSpeech": "NOUN",
+          "note": "The everyday short form, used in speech and in chat. It is informal and the same meaning.",
+          "example": "Are you coming to the retro on Friday afternoon?"
+        },
+        {
+          "word": "lessons-learned session",
+          "meaningVi": "buổi rút kinh nghiệm",
+          "partOfSpeech": "NOUN",
+          "note": "More general and common in project management outside agile teams. It often happens once, at the end of the whole project.",
+          "example": "The lessons-learned session after the migration produced a clear list of actions."
+        },
+        {
+          "word": "review meeting",
+          "meaningVi": "cuộc họp đánh giá",
+          "partOfSpeech": "NOUN",
+          "note": "Too broad. A review can look at a product or a decision, while a retrospective is about how the team works.",
+          "example": "The review meeting covered the demo, not how we worked together."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "hold a retrospective",
+          "meaningVi": "tổ chức một buổi retrospective",
+          "example": "We hold a retrospective at the end of every two-week sprint.",
+          "exampleVi": "Chúng tôi tổ chức một buổi retrospective vào cuối mỗi sprint hai tuần.",
+          "highlights": [
+            "hold a retrospective"
+          ]
+        },
+        {
+          "phrase": "run a retrospective",
+          "meaningVi": "điều hành một buổi retro",
+          "example": "Linh will run the next retrospective, so please prepare your points.",
+          "exampleVi": "Linh sẽ điều hành buổi retrospective tiếp theo, nên hãy chuẩn bị ý kiến của bạn.",
+          "highlights": [
+            "run the next retrospective"
+          ]
+        },
+        {
+          "phrase": "a sprint retrospective",
+          "meaningVi": "retrospective của sprint",
+          "example": "The sprint retrospective showed that our code reviews were too slow.",
+          "exampleVi": "Buổi retrospective của sprint cho thấy việc review code của chúng ta quá chậm.",
+          "highlights": [
+            "sprint retrospective"
+          ]
+        },
+        {
+          "phrase": "a retrospective on the project",
+          "meaningVi": "buổi nhìn lại dự án",
+          "example": "We wrote a short retrospective on the project and shared it with other teams.",
+          "exampleVi": "Chúng tôi viết một bản nhìn lại ngắn về dự án và chia sẻ nó với các nhóm khác.",
+          "highlights": [
+            "retrospective on the project"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint ceremony",
+          "en": "In the retrospective, most of us agreed that unclear tickets caused the delays, so we'll add acceptance criteria before planning.",
+          "vi": "Trong buổi retrospective, hầu hết chúng tôi đồng ý rằng các ticket không rõ ràng gây ra chậm trễ, nên sẽ thêm tiêu chí chấp nhận trước khi lập kế hoạch.",
+          "highlights": [
+            "retrospective"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to the team",
+          "en": "Please add your notes to the retrospective board before tomorrow; anonymous cards are fine.",
+          "vi": "Hãy thêm ghi chú của bạn vào bảng retrospective trước ngày mai; thẻ ẩn danh cũng được.",
+          "highlights": [
+            "retrospective"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a new manager",
+          "en": "Our last retrospective was honest but a bit repetitive, because the same action items never got done.",
+          "vi": "Buổi retrospective gần nhất của chúng tôi khá thẳng thắn nhưng hơi lặp lại, vì những đầu việc cũ không bao giờ được làm xong.",
+          "highlights": [
+            "retrospective"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a team project you worked on",
+          "en": "At the end of the project we had a retrospective, and I remember it was the first time everyone said what really annoyed them.",
+          "vi": "Cuối dự án chúng tôi có một buổi retrospective, và tôi nhớ đó là lần đầu mọi người nói ra điều thực sự làm họ khó chịu.",
+          "highlights": [
+            "retrospective"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – learning from mistakes",
+          "en": "Schools could adopt a regular retrospective in which students and teachers reflect on what helped learning and what did not.",
+          "vi": "Các trường có thể áp dụng một buổi retrospective định kỳ để học sinh và giáo viên cùng suy ngẫm điều gì giúp việc học và điều gì không.",
+          "highlights": [
+            "retrospective"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Tính từ, thường đứng trước danh từ: a retrospective study, retrospective analysis. Không so sánh. Trạng từ: retrospectively. Trong luật: retrospective legislation (luật có hiệu lực hồi tố)."
+      },
+      "meaningVi": "Mang tính hồi cứu: nhìn lại chuyện đã xảy ra; (luật) có hiệu lực hồi tố cho những việc xảy ra trước đó.",
+      "definitionEn": "Looking at or applying to events that happened in the past.",
+      "senseNoteVi": "Dùng trong văn học thuật, y học, luật và phân tích: retrospective study (nghiên cứu hồi cứu), retrospective analysis. Khác với prospective (nhìn về tương lai). Văn nói đời thường thường dùng \"looking back\".",
+      "synonyms": [
+        {
+          "word": "backward-looking",
+          "meaningVi": "nhìn về quá khứ",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes an attitude or focus on the past, and sometimes sounds negative. Retrospective is neutral and technical.",
+          "example": "The report is too backward-looking and gives no plan for next year."
+        },
+        {
+          "word": "retroactive",
+          "meaningVi": "hồi tố",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Used for rules, pay and laws that apply to an earlier period. It is narrower than retrospective, which also covers analysis.",
+          "example": "The pay rise is retroactive to the first of January."
+        },
+        {
+          "word": "after-the-fact",
+          "meaningVi": "làm sau khi sự việc xảy ra",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Informal, and often used when something is done too late to change the result.",
+          "example": "After-the-fact reviews can show the cause but cannot prevent the outage."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a retrospective study",
+          "meaningVi": "một nghiên cứu hồi cứu",
+          "example": "The team ran a retrospective study of last year's incidents to find common causes.",
+          "exampleVi": "Nhóm đã thực hiện một nghiên cứu hồi cứu về các sự cố năm ngoái để tìm nguyên nhân chung.",
+          "highlights": [
+            "a retrospective study"
+          ]
+        },
+        {
+          "phrase": "retrospective analysis",
+          "meaningVi": "phân tích hồi cứu",
+          "example": "A retrospective analysis of our deployment data showed more failures on Fridays.",
+          "exampleVi": "Một phân tích hồi cứu dữ liệu triển khai cho thấy có nhiều lỗi hơn vào các ngày thứ Sáu.",
+          "highlights": [
+            "retrospective analysis"
+          ]
+        },
+        {
+          "phrase": "retrospective legislation",
+          "meaningVi": "luật hồi tố",
+          "example": "Retrospective legislation is controversial because people could not have known the rule at the time.",
+          "exampleVi": "Luật hồi tố gây tranh cãi vì người dân không thể biết quy định đó vào thời điểm ấy.",
+          "highlights": [
+            "Retrospective legislation"
+          ]
+        },
+        {
+          "phrase": "a retrospective view",
+          "meaningVi": "cái nhìn nhìn lại",
+          "example": "A retrospective view of the project makes our early mistakes look obvious.",
+          "exampleVi": "Nhìn lại dự án, những sai lầm ban đầu của chúng tôi có vẻ rất hiển nhiên.",
+          "highlights": [
+            "retrospective view"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Reliability report",
+          "en": "We did a retrospective analysis of three months of alerts and found that half were never actionable.",
+          "vi": "Chúng tôi đã phân tích hồi cứu ba tháng cảnh báo và thấy một nửa trong số đó chưa bao giờ cần xử lý.",
+          "highlights": [
+            "retrospective analysis"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Finance and policy email",
+          "en": "The new on-call allowance is not retrospective, so it only applies to shifts from next month.",
+          "vi": "Khoản phụ cấp trực mới không có hiệu lực hồi tố, nên chỉ áp dụng cho các ca từ tháng sau.",
+          "highlights": [
+            "retrospective"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "prospective",
+          "meaningVi": "mang tính tương lai, triển vọng",
+          "note": "Looks forward, as in a prospective study or a prospective customer."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "retrospective",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "buổi nhìn lại, retro"
+    },
+    {
+      "word": "retrospective",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "hồi cứu, hồi tố"
+    },
+    {
+      "word": "retrospectively",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách hồi tố, nhìn lại"
+    },
+    {
+      "word": "retrospect",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự nhìn lại (in retrospect)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "hold/run a retrospective on + something",
+      "example": "We ran a retrospective on the launch.",
+      "exampleVi": "Chúng tôi tổ chức retrospective về đợt ra mắt."
+    },
+    {
+      "pattern": "in retrospect",
+      "example": "In retrospect, we should have tested earlier.",
+      "exampleVi": "Nhìn lại, lẽ ra chúng tôi nên kiểm thử sớm hơn."
+    },
+    {
+      "pattern": "a retrospective of + work",
+      "example": "The museum held a retrospective of her photography.",
+      "exampleVi": "Bảo tàng tổ chức triển lãm nhìn lại nhiếp ảnh của cô ấy."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We made a retrospect at the end of the sprint.",
+      "correct": "We held a retrospective at the end of the sprint.",
+      "explanationVi": "Retrospect là danh từ trừu tượng (in retrospect); buổi họp phải là retrospective."
+    },
+    {
+      "incorrect": "Let's do the retrospection tomorrow.",
+      "correct": "Let's do the retrospective tomorrow.",
+      "explanationVi": "Retrospection chỉ sự hồi tưởng nói chung. Tên buổi họp Scrum là retrospective (hoặc retro)."
+    },
+    {
+      "incorrect": "It was a retrospective idea, we should have planned earlier.",
+      "correct": "In retrospect, we should have planned earlier.",
+      "explanationVi": "Không dùng retrospective để nói \"nhìn lại thấy ...\"; dùng cụm in retrospect."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "postmortem",
+      "explanationVi": "Postmortem (hay post-incident review) tập trung vào một sự cố cụ thể: điều gì hỏng, vì sao, sửa thế nào. Retrospective xét cách làm việc của cả nhóm qua một sprint hoặc dự án, không nhất thiết có sự cố.",
+      "example": "After the outage we wrote a postmortem, and in the next retrospective we discussed our on-call process."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Retrospective (và dạng rút gọn retro) là từ chuẩn trong Scrum và quản lý dự án. Dạng tính từ mang sắc thái học thuật hơn, phù hợp văn bản nghiên cứu, y học và luật.",
+  "ukUsNote": "Same in British and American English. The stress is on the third syllable: /rɪˈspek/ inside the word; some speakers shorten the vowel in the first syllable.",
+  "mnemonic": "Retro- (lùi lại) + spect (nhìn) = retrospective: nhìn lại phía sau. Hãy tưởng tượng nhìn vào gương chiếu hậu khi lái xe.",
+  "usageNotes": [
+    "Khi mời cả nhóm, nói: \"Let's use the retrospective to talk about how we work, not who is to blame.\"",
+    "Cấu trúc hay gặp: what went well / what didn't go well / what we'll change.",
+    "Trong bài viết học thuật, thay \"looking back\" bằng retrospective để nghe trang trọng hơn."
+  ],
+  "relatedWords": [
+    "retro",
+    "postmortem",
+    "sprint",
+    "action item",
+    "in retrospect"
+  ],
+  "tags": [
+    "agile",
+    "scrum",
+    "process",
+    "meetings"
+  ]
+}

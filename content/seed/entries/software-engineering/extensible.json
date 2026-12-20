@@ -1,0 +1,246 @@
+{
+  "headword": "extensible",
+  "lemma": "extensible",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "subtopic": "Architecture qualities",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ɪkˈsten.sə.bəl/",
+    "us": "/ɪkˈsten.sə.bəl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": "more extensible",
+        "superlative": "most extensible",
+        "prepositions": [
+          "via",
+          "through",
+          "with"
+        ],
+        "notesVi": "Tính từ, ít khi so sánh hơn (more extensible, hiếm). Danh từ: extensibility. Đứng trước danh từ hoặc sau be: an extensible design; the framework is extensible. Mẫu: extensible via plugins / through hooks."
+      },
+      "meaningVi": "Dễ mở rộng (extensible): được thiết kế để có thể thêm tính năng hoặc hành vi mới mà không phải viết lại phần lõi.",
+      "definitionEn": "Designed so that new features or behaviour can be added without changing the existing core.",
+      "senseNoteVi": "Dùng cho kiến trúc, framework, API, định dạng dữ liệu (extensible architecture, plugin system). Khác scalable: extensible là thêm chức năng, scalable là chịu được tải lớn hơn. Cũng dễ nhầm với flexible; flexible chỉ khả năng thích ứng chung, extensible nói riêng về việc thêm.",
+      "synonyms": [
+        {
+          "word": "expandable",
+          "meaningVi": "có thể mở rộng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Usually about physical size or capacity, such as storage. Extensible is about adding functions.",
+          "example": "The laptop has expandable memory."
+        },
+        {
+          "word": "flexible",
+          "meaningVi": "linh hoạt",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Broader: it can adapt in many ways. A flexible system need not allow new code to be added.",
+          "example": "We want a flexible configuration format."
+        },
+        {
+          "word": "pluggable",
+          "meaningVi": "gắn thêm được (plugin)",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "More specific: new parts plug in through a defined interface. It describes one way of being extensible.",
+          "example": "The storage layer is pluggable, so you can swap S3 for local disk."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "an extensible architecture",
+          "meaningVi": "một kiến trúc dễ mở rộng",
+          "example": "We chose an extensible architecture so other teams can add their own checks.",
+          "exampleVi": "Chúng tôi chọn một kiến trúc dễ mở rộng để các nhóm khác có thể thêm các bước kiểm tra riêng.",
+          "highlights": [
+            "an extensible architecture"
+          ]
+        },
+        {
+          "phrase": "extensible by design",
+          "meaningVi": "dễ mở rộng ngay từ thiết kế",
+          "example": "The tool is extensible by design, using a small plugin API.",
+          "exampleVi": "Công cụ này dễ mở rộng ngay từ thiết kế, nhờ một plugin API nhỏ.",
+          "highlights": [
+            "extensible by design"
+          ]
+        },
+        {
+          "phrase": "highly extensible",
+          "meaningVi": "rất dễ mở rộng",
+          "example": "The linter is highly extensible, with hundreds of community rules.",
+          "exampleVi": "Linter này rất dễ mở rộng, với hàng trăm rule do cộng đồng viết.",
+          "highlights": [
+            "highly extensible"
+          ]
+        },
+        {
+          "phrase": "make something extensible",
+          "meaningVi": "làm cho cái gì dễ mở rộng",
+          "example": "How can we make the payment module extensible for new providers?",
+          "exampleVi": "Làm sao để chúng ta làm cho module thanh toán dễ mở rộng cho các nhà cung cấp mới?",
+          "highlights": [
+            "make the payment module extensible"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "I like that the event schema is extensible: partners can add custom fields without breaking existing consumers.",
+          "vi": "Tôi thích việc event schema dễ mở rộng: các đối tác có thể thêm trường tùy chỉnh mà không làm hỏng các consumer hiện có.",
+          "highlights": [
+            "extensible"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Proposing a refactor",
+          "en": "Instead of a long if-else chain, let's make the rule engine extensible, so adding a new rule means adding one class.",
+          "vi": "Thay vì chuỗi if-else dài, hãy làm rule engine dễ mở rộng, để thêm một rule mới chỉ là thêm một class.",
+          "highlights": [
+            "extensible"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Computers and technology",
+          "en": "I prefer apps that are extensible, because I can add small tools I need instead of waiting for the company to build them.",
+          "vi": "Tôi thích các ứng dụng dễ mở rộng, vì tôi có thể thêm những công cụ nhỏ mình cần thay vì chờ công ty xây dựng.",
+          "highlights": [
+            "extensible"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – open-source software",
+          "en": "Open platforms that are extensible tend to attract a wider community of developers, who can adapt the software to local needs.",
+          "vi": "Các nền tảng mở dễ mở rộng thường thu hút cộng đồng lập trình viên rộng hơn, những người có thể điều chỉnh phần mềm cho nhu cầu địa phương.",
+          "highlights": [
+            "extensible"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Buying a bookshelf",
+          "en": "We bought a modular shelf that is extensible, so we can add more sections when the kids have more books.",
+          "vi": "Chúng tôi mua một giá sách dạng mô-đun dễ mở rộng, để thêm các ngăn khi con có nhiều sách hơn.",
+          "highlights": [
+            "extensible"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "rigid",
+          "meaningVi": "cứng nhắc",
+          "note": "Hard to change or extend without rewriting parts of it."
+        },
+        {
+          "word": "closed",
+          "meaningVi": "đóng, không mở rộng được",
+          "note": "Does not allow third-party additions."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "extensible",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "dễ mở rộng"
+    },
+    {
+      "word": "extensibility",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khả năng mở rộng (thêm tính năng)"
+    },
+    {
+      "word": "extend",
+      "partOfSpeech": "VERB",
+      "meaningVi": "mở rộng, kéo dài"
+    },
+    {
+      "word": "extension",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "phần mở rộng, extension"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be extensible via / through + noun",
+      "example": "The editor is extensible through plugins.",
+      "exampleVi": "Trình soạn thảo có thể mở rộng thông qua plugin."
+    },
+    {
+      "pattern": "an extensible + noun",
+      "example": "An extensible API will save us rework later.",
+      "exampleVi": "Một API dễ mở rộng sẽ giúp chúng ta đỡ làm lại sau này."
+    },
+    {
+      "pattern": "extensibility of + noun",
+      "example": "The extensibility of the framework is its main selling point.",
+      "exampleVi": "Khả năng mở rộng của framework là điểm bán hàng chính."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The system is extensible, it can handle ten times more users.",
+      "correct": "The system is scalable, it can handle ten times more users.",
+      "explanationVi": "Handle nhiều người dùng hơn là scalable. Extensible là thêm tính năng mới."
+    },
+    {
+      "incorrect": "The design has high extensible.",
+      "correct": "The design is highly extensible.",
+      "explanationVi": "Extensible là tính từ, cần trạng từ highly, không phải high."
+    },
+    {
+      "incorrect": "We need to extensible the code.",
+      "correct": "We need to make the code extensible.",
+      "explanationVi": "Sau make dùng tính từ; extensible không phải động từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "scalable",
+      "explanationVi": "Scalable: chịu được tải tăng (nhiều người dùng, nhiều dữ liệu). Extensible: thêm được chức năng mới mà không đụng phần lõi. Hai tính chất khác nhau.",
+      "example": "A plugin system makes a tool extensible, while sharding makes a database scalable."
+    },
+    {
+      "word": "flexible",
+      "explanationVi": "Flexible: thích ứng nhiều cách, nghĩa rộng. Extensible: cụ thể là thêm được chức năng.",
+      "example": "A flexible config can be changed at runtime; an extensible one lets you add new behaviour."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ kỹ thuật dùng trong tài liệu kiến trúc, design review và tuyển dụng; trong giao tiếp thường ngày nên nói \"easy to extend\".",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. Một số người Anh đọc /ɪkˈsten.sɪ.bəl/.",
+  "mnemonic": "Extend = kéo dài thêm; -ible = có thể. Extensible = \"có thể kéo dài thêm\" như cái bàn kéo.",
+  "usageNotes": [
+    "Trong interview thiết kế hệ thống, nói \"I'd keep it extensible by using a plugin interface\" nghe rất tự nhiên.",
+    "Đừng nhầm với scalable: scalable là chịu tải, extensible là thêm tính năng.",
+    "Danh từ thường gặp là extensibility, như trong \"extensibility points\" (điểm có thể mở rộng)."
+  ],
+  "relatedWords": [
+    "scalable",
+    "pluggable",
+    "maintainable",
+    "open-closed principle",
+    "plugin"
+  ],
+  "tags": [
+    "design",
+    "architecture"
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "headword": "back pressure",
+  "lemma": "back pressure",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Flow control in streaming and queues",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈbæk ˌpreʃ.ə/",
+    "us": "/ˈbæk ˌpreʃ.ɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "on",
+          "from"
+        ],
+        "notesVi": "Danh từ ghép không đếm được, viết rời (back pressure) hoặc liền (backpressure); cả hai đều gặp. Thường: apply back pressure, put back pressure on X, the system pushes back."
+      },
+      "meaningVi": "Áp lực ngược (back pressure): cơ chế để bên nhận quá tải báo cho bên gửi chậm lại, thay vì bị ngập dữ liệu.",
+      "definitionEn": "A way for a slow part of a system to make the faster part sending it work slow down, so the slow part is not overwhelmed.",
+      "senseNoteVi": "Trong hệ thống stream, hàng đợi và microservice, nếu consumer xử lý chậm hơn producer thì bộ đệm đầy dần và dịch vụ sập. Back pressure là tín hiệu \"chậm lại\" đi ngược chiều dòng dữ liệu: có thể là chặn gửi, trả lỗi 429/503, hoặc giới hạn kích thước hàng đợi. Cũng dùng nghĩa bóng: sức ép ngược lại từ người dùng hoặc cấp trên.",
+      "synonyms": [
+        {
+          "word": "flow control",
+          "meaningVi": "điều khiển luồng",
+          "partOfSpeech": "NOUN",
+          "note": "The wider term for managing how fast data moves; back pressure is one specific way of doing it from the receiver side.",
+          "example": "TCP uses flow control to stop a fast sender from flooding a slow receiver."
+        },
+        {
+          "word": "throttling",
+          "meaningVi": "điều tiết, bóp băng thông",
+          "partOfSpeech": "NOUN",
+          "note": "Usually the sender or a gateway slows requests by a fixed rule; back pressure is a signal that comes from the overloaded consumer.",
+          "example": "The API gateway starts throttling clients that exceed their quota."
+        },
+        {
+          "word": "load shedding",
+          "meaningVi": "chủ động bỏ bớt tải",
+          "partOfSpeech": "NOUN",
+          "note": "Drops some requests to protect the system; back pressure asks the sender to slow down instead of dropping.",
+          "example": "Under extreme traffic, the service uses load shedding to reject low-priority calls."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "apply back pressure",
+          "meaningVi": "áp dụng back pressure",
+          "example": "The consumer applies back pressure when its buffer is almost full.",
+          "exampleVi": "Consumer áp dụng back pressure khi bộ đệm gần đầy.",
+          "highlights": [
+            "applies back pressure"
+          ]
+        },
+        {
+          "phrase": "handle back pressure",
+          "meaningVi": "xử lý back pressure",
+          "example": "Our client library does not handle back pressure, so it crashes under load.",
+          "exampleVi": "Thư viện client của chúng tôi không xử lý back pressure nên sập khi tải cao.",
+          "highlights": [
+            "handle back pressure"
+          ]
+        },
+        {
+          "phrase": "without back pressure",
+          "meaningVi": "khi không có back pressure",
+          "example": "Without back pressure, a fast producer will fill the queue until memory runs out.",
+          "exampleVi": "Khi không có back pressure, producer nhanh sẽ lấp đầy hàng đợi cho đến khi hết bộ nhớ.",
+          "highlights": [
+            "Without back pressure"
+          ]
+        },
+        {
+          "phrase": "back pressure mechanism",
+          "meaningVi": "cơ chế back pressure",
+          "example": "Reactive Streams defines a back pressure mechanism between publishers and subscribers.",
+          "exampleVi": "Reactive Streams định nghĩa một cơ chế back pressure giữa publisher và subscriber.",
+          "highlights": [
+            "back pressure mechanism"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Kafka consumer design review",
+          "en": "If the downstream database slows down, we need back pressure; otherwise the consumer keeps polling and the heap grows until it crashes.",
+          "vi": "Nếu cơ sở dữ liệu phía sau chậm đi thì cần back pressure; nếu không consumer cứ poll và heap tăng đến khi sập.",
+          "highlights": [
+            "back pressure"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident post-mortem",
+          "en": "The outage happened because the upload service had no back pressure on the image workers, so thousands of jobs piled up in memory.",
+          "vi": "Sự cố xảy ra vì dịch vụ upload không có back pressure lên các worker xử lý ảnh nên hàng nghìn job dồn trong bộ nhớ.",
+          "highlights": [
+            "back pressure"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "Let's return a 429 with a Retry-After header; it's a simple form of back pressure that clients can understand.",
+          "vi": "Hãy trả mã 429 kèm header Retry-After; đó là một dạng back pressure đơn giản mà client hiểu được.",
+          "highlights": [
+            "back pressure"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Pressure at work",
+          "en": "In my job we talk about back pressure when a system tells its sender to slow down, which is actually a good rule for people too: say so when you are overloaded.",
+          "vi": "Trong công việc, chúng tôi nói về back pressure khi một hệ thống bảo bên gửi chậm lại, và đó cũng là nguyên tắc hay cho con người: hãy nói ra khi bạn quá tải.",
+          "highlights": [
+            "back pressure"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – managing growth",
+          "en": "Online services that cannot apply back pressure when demand surges risk total failure, which shows why resilience should be designed from the start.",
+          "vi": "Các dịch vụ trực tuyến không thể áp dụng back pressure khi nhu cầu tăng vọt có nguy cơ sập hoàn toàn, điều cho thấy tính bền bỉ nên được thiết kế ngay từ đầu.",
+          "highlights": [
+            "apply back pressure"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Water pipe analogy",
+          "en": "In a water pipe, back pressure is what you feel when a blocked tap pushes water back toward the pump.",
+          "vi": "Trong ống nước, back pressure là lực bạn cảm nhận khi vòi bị tắc đẩy nước ngược về phía máy bơm.",
+          "highlights": [
+            "back pressure"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "unbounded buffering",
+          "meaningVi": "đệm không giới hạn",
+          "note": "Letting the queue grow without limit, which is what back pressure prevents."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "back pressure",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "áp lực ngược"
+    },
+    {
+      "word": "backpressure",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cách viết liền của back pressure"
+    },
+    {
+      "word": "push back",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "phản đối; đẩy lùi (nghĩa bóng gần với back pressure)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "apply / exert back pressure on + noun",
+      "example": "The queue applies back pressure on the producers.",
+      "exampleVi": "Hàng đợi áp dụng back pressure lên các producer."
+    },
+    {
+      "pattern": "there is no back pressure",
+      "example": "There is no back pressure between the API and the worker.",
+      "exampleVi": "Không có back pressure giữa API và worker."
+    },
+    {
+      "pattern": "back pressure + from + downstream service",
+      "example": "We saw back pressure from the payment service.",
+      "exampleVi": "Chúng tôi thấy back pressure từ dịch vụ thanh toán."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We use back pressure to increase throughput.",
+      "correct": "We use back pressure to protect the system from overload.",
+      "explanationVi": "Back pressure làm bên gửi chậm lại để tránh quá tải; mục đích là ổn định, không phải tăng thông lượng."
+    },
+    {
+      "incorrect": "The back pressure of the traffic is high.",
+      "correct": "The system is under heavy load and applies back pressure.",
+      "explanationVi": "Back pressure không phải là độ lớn của lưu lượng; nó là tín hiệu \"chậm lại\"."
+    },
+    {
+      "incorrect": "We backpressured the clients.",
+      "correct": "We applied back pressure to the clients.",
+      "explanationVi": "Back pressure là danh từ; dùng apply / put ... back pressure."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "throttling",
+      "explanationVi": "Throttling thường do bên gửi hoặc gateway áp quy tắc cố định (ví dụ 100 request/phút). Back pressure xuất phát từ bên nhận đang quá tải và đi ngược chiều dòng dữ liệu.",
+      "example": "A gateway throttles clients, while a slow consumer creates back pressure."
+    },
+    {
+      "word": "load shedding",
+      "explanationVi": "Load shedding là bỏ bớt yêu cầu để tự bảo vệ, làm mất một phần tải. Back pressure yêu cầu bên gửi giảm tốc để không mất dữ liệu.",
+      "example": "We shed low-priority load first, then rely on back pressure for the rest."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Thuật ngữ kỹ thuật trong hệ thống phân tán, streaming và reactive programming. Trong vật lý/cơ khí nghĩa là áp suất ngược trong ống.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ (cả back pressure và backpressure đều được dùng). Phát âm âm cuối: UK /ə/, US /ɚ/.",
+  "mnemonic": "Back = ngược, pressure = áp lực: áp lực dội ngược về phía người gửi, như dòng nước bị nghẹt đẩy ngược trở lại.",
+  "usageNotes": [
+    "Trong buổi thiết kế hệ thống, câu hỏi hay gặp: \"What happens if the consumer is slower than the producer?\" - trả lời bằng back pressure.",
+    "Hàng đợi có giới hạn (bounded queue) là cách đơn giản nhất để tạo back pressure.",
+    "Nghĩa bóng: \"We're getting back pressure from the sales team\" (nhận phản hồi ngược lại từ phía kinh doanh)."
+  ],
+  "relatedWords": [
+    "throttling",
+    "rate limiting",
+    "load shedding",
+    "bounded queue",
+    "circuit breaker"
+  ],
+  "tags": [
+    "performance",
+    "distributed-systems",
+    "reliability"
+  ]
+}

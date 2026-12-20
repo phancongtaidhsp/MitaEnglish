@@ -1,0 +1,234 @@
+{
+  "headword": "runbook",
+  "lemma": "runbook",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "subtopic": "Operational procedures and on-call",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈrʌn.bʊk/",
+    "us": "/ˈrʌn.bʊk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for",
+          "on"
+        ],
+        "notesVi": "Danh từ đếm được: a runbook, the runbook. Giới từ: a runbook for + tác vụ hoặc cảnh báo (a runbook for disk-full alerts). Thường gắn với một cảnh báo cụ thể: link the runbook in the alert. Động từ hay đi kèm: follow, write, update, link, automate.",
+        "plural": "runbooks"
+      },
+      "meaningVi": "Runbook (sổ tay vận hành): tài liệu liệt kê từng bước kỹ thuật chi tiết để thực hiện một tác vụ vận hành hoặc xử lý một loại cảnh báo cụ thể.",
+      "definitionEn": "A document with detailed step-by-step instructions for doing a routine technical task or fixing a known kind of problem.",
+      "senseNoteVi": "Người trực (on-call) mở runbook khi cảnh báo nổ lúc nửa đêm để làm đúng từng bước: kiểm tra gì, chạy lệnh nào, khi nào leo thang. Runbook tốt đủ chi tiết để người chưa quen hệ thống cũng làm được, và thường được liên kết ngay trong nội dung cảnh báo. Phân biệt: runbook là hướng dẫn kỹ thuật cho một việc cụ thể; playbook thiên về phối hợp và quyết định cho cả một loại sự cố.",
+      "synonyms": [
+        {
+          "word": "operations manual",
+          "meaningVi": "sổ tay vận hành",
+          "partOfSpeech": "NOUN",
+          "note": "Broader and more formal: a whole system's operating instructions. A runbook is usually shorter and tied to one task or alert.",
+          "example": "The operations manual covers every service in the cluster."
+        },
+        {
+          "word": "how-to guide",
+          "meaningVi": "hướng dẫn cách làm",
+          "partOfSpeech": "NOUN",
+          "note": "A general guide for any task. A runbook is specifically for operating production systems, often in a hurry.",
+          "example": "I wrote a how-to guide for setting up the local environment."
+        },
+        {
+          "word": "checklist",
+          "meaningVi": "danh sách kiểm tra",
+          "partOfSpeech": "NOUN",
+          "note": "A list of things to verify or do. A runbook may contain a checklist but also explains commands and what to do next.",
+          "example": "The release checklist has twelve items."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "follow the runbook",
+          "meaningVi": "làm theo runbook",
+          "example": "At 3 a.m. I simply followed the runbook and restarted the consumer group.",
+          "exampleVi": "Lúc 3 giờ sáng tôi chỉ làm theo runbook và khởi động lại consumer group.",
+          "highlights": [
+            "followed the runbook"
+          ]
+        },
+        {
+          "phrase": "a runbook for something",
+          "meaningVi": "runbook cho việc gì",
+          "example": "There is a runbook for every alert that can wake up the on-call engineer.",
+          "exampleVi": "Mọi cảnh báo có thể đánh thức người trực đều có một runbook.",
+          "highlights": [
+            "a runbook for every alert"
+          ]
+        },
+        {
+          "phrase": "update the runbook",
+          "meaningVi": "cập nhật runbook",
+          "example": "After the incident we updated the runbook with the new failover steps.",
+          "exampleVi": "Sau sự cố chúng tôi cập nhật runbook với các bước failover mới.",
+          "highlights": [
+            "updated the runbook"
+          ]
+        },
+        {
+          "phrase": "link to the runbook",
+          "meaningVi": "gắn liên kết tới runbook",
+          "example": "Every alert should link to the runbook so the responder can find it quickly.",
+          "exampleVi": "Mọi cảnh báo nên gắn liên kết tới runbook để người xử lý tìm nhanh.",
+          "highlights": [
+            "link to the runbook"
+          ]
+        },
+        {
+          "phrase": "automate a runbook",
+          "meaningVi": "tự động hóa runbook",
+          "example": "We automated the runbook for restarting stuck jobs, so no human needs to wake up.",
+          "exampleVi": "Chúng tôi tự động hóa runbook khởi động lại job bị kẹt, nên không ai phải thức dậy.",
+          "highlights": [
+            "automated the runbook"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "On-call handover",
+          "en": "If the queue backs up again, the runbook explains how to drain it safely; please read it before you touch anything.",
+          "vi": "Nếu hàng đợi lại tắc, runbook giải thích cách xả an toàn; hãy đọc nó trước khi chạm vào bất cứ thứ gì.",
+          "highlights": [
+            "runbook"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Alert review",
+          "en": "This alert has no runbook, so the new on-call engineer doesn't know whether to restart the service or escalate.",
+          "vi": "Cảnh báo này không có runbook, nên kỹ sư trực mới không biết nên khởi động lại service hay leo thang.",
+          "highlights": [
+            "runbook"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem action items",
+          "en": "Action item: write a runbook for expired certificates, including how to check expiry dates and who owns renewal.",
+          "vi": "Hạng mục hành động: viết runbook cho chứng chỉ hết hạn, gồm cách kiểm tra ngày hết hạn và ai chịu trách nhiệm gia hạn.",
+          "highlights": [
+            "runbook"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a useful document or guide",
+          "en": "One useful document at work is our runbook for deployments, because it tells me exactly what to check step by step when I'm nervous.",
+          "vi": "Một tài liệu hữu ích ở chỗ làm là runbook triển khai, vì nó cho tôi biết chính xác cần kiểm tra gì từng bước khi tôi đang hồi hộp.",
+          "highlights": [
+            "runbook"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – reliability in technology",
+          "en": "Detailed runbooks enable even junior engineers to restore services safely, which reduces both downtime and the stress placed on a few experienced individuals.",
+          "vi": "Các runbook chi tiết giúp ngay cả kỹ sư mới khôi phục dịch vụ một cách an toàn, điều này làm giảm cả thời gian ngừng hoạt động lẫn áp lực đặt lên một vài cá nhân giàu kinh nghiệm.",
+          "highlights": [
+            "runbooks"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Taking care of a pet",
+          "en": "My sister left a runbook for her cat: feed at seven, fresh water, a short play, and the vet's number at the bottom.",
+          "vi": "Chị tôi để lại một bản hướng dẫn từng bước cho con mèo: cho ăn lúc bảy giờ, nước sạch, chơi một chút, và số bác sĩ thú y ở cuối.",
+          "highlights": [
+            "runbook"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "runbook",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sổ tay vận hành"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a runbook for + noun",
+      "example": "I wrote a runbook for restoring from backup.",
+      "exampleVi": "Tôi viết một runbook để khôi phục từ backup."
+    },
+    {
+      "pattern": "follow / consult / open the runbook",
+      "example": "Open the runbook and start at step one.",
+      "exampleVi": "Mở runbook và bắt đầu từ bước một."
+    },
+    {
+      "pattern": "the runbook says (to) + verb",
+      "example": "The runbook says to check the dashboard first.",
+      "exampleVi": "Runbook nói là hãy kiểm tra dashboard trước."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We run the runbook.",
+      "correct": "We follow the runbook. / We execute the runbook.",
+      "explanationVi": "Với runbook thường dùng follow, use hoặc execute; run dễ gây nhầm với run a script."
+    },
+    {
+      "incorrect": "The runbook decides who leads the incident.",
+      "correct": "The playbook decides who leads the incident.",
+      "explanationVi": "Việc ai chỉ huy thuộc về playbook; runbook chỉ chứa các bước kỹ thuật."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "playbook",
+      "explanationVi": "Playbook là kế hoạch ở mức cao hơn cho một loại tình huống: vai trò, quyết định, truyền thông. Runbook là hướng dẫn kỹ thuật chi tiết cho một tác vụ hoặc cảnh báo cụ thể, như các lệnh cần chạy.",
+      "example": "The playbook names the incident commander; the runbook lists the commands to restart the queue."
+    },
+    {
+      "word": "documentation",
+      "explanationVi": "Documentation là tài liệu nói chung về hệ thống. Runbook là loại tài liệu hành động, được viết để dùng ngay khi đang xử lý sự cố.",
+      "example": "The documentation describes the architecture; the runbook tells you what to do when the disk is full."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ vận hành (SRE, DevOps, IT). Dùng cả khi nói và viết trong ngành công nghệ; ngoài ngành ít gặp nên cần giải thích.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Run (chạy hệ thống) + book (sách): cuốn sách hướng dẫn cách \"chạy\" và giữ hệ thống sống, bước theo bước.",
+  "usageNotes": [
+    "Runbook tốt: đầu mục rõ, từng bước đánh số, lệnh có thể copy, có phần khi nào cần leo thang.",
+    "Mỗi cảnh báo quan trọng nên có runbook gắn kèm, và runbook cần được cập nhật sau mỗi sự cố.",
+    "Nhắc phân biệt trong họp: \"Is that a runbook step or a playbook decision?\""
+  ],
+  "relatedWords": [
+    "playbook",
+    "on-call",
+    "alert",
+    "escalation",
+    "incident"
+  ],
+  "tags": [
+    "incidents",
+    "operations",
+    "on-call"
+  ]
+}

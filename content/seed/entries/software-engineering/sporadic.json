@@ -1,0 +1,247 @@
+{
+  "headword": "sporadic",
+  "lemma": "sporadic",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "subtopic": "Irregular failures",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/spəˈræd.ɪk/",
+    "us": "/spəˈræd.ɪk/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in"
+        ],
+        "notesVi": "Tính từ, thường không so sánh (hiếm khi nói more sporadic, very sporadic vẫn gặp). Dùng trước danh từ (sporadic errors) hoặc sau be (The failures are sporadic). Trạng từ: sporadically. Trọng âm ở âm 2: spo-RAD-ic."
+      },
+      "meaningVi": "Thỉnh thoảng, rải rác: xảy ra vài lần, không đều đặn và không có quy luật rõ ràng.",
+      "definitionEn": "Happening only a few times, at irregular moments and without a clear pattern.",
+      "senseNoteVi": "Dùng cho lỗi, sự cố, báo cáo, mưa, giao tranh, liên lạc… Nhấn mạnh sự thưa thớt và không đều. Trong debug: sporadic failures thường là vài lần lẻ tẻ, khó tìm quy luật, khác với lỗi intermittent (xuất hiện rồi biến mất lặp lại trong một khoảng thời gian).",
+      "synonyms": [
+        {
+          "word": "occasional",
+          "meaningVi": "thỉnh thoảng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Neutral and common. Occasional events happen from time to time; sporadic adds the idea of irregular and unpredictable timing.",
+          "example": "We get occasional timeouts from the payment service."
+        },
+        {
+          "word": "scattered",
+          "meaningVi": "rải rác",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Stresses that things are spread over a wide area or time, for example scattered showers. Less used for software errors.",
+          "example": "The forecast promises scattered showers in the afternoon."
+        },
+        {
+          "word": "patchy",
+          "meaningVi": "chỗ có chỗ không",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Informal. Used for coverage, signal or evidence that is good in some places and missing in others.",
+          "example": "My phone signal in the mountains was patchy."
+        },
+        {
+          "word": "intermittent",
+          "meaningVi": "ngắt quãng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Close in tech use. Intermittent describes something that stops and starts again repeatedly; sporadic stresses that cases are few and irregular.",
+          "example": "The intermittent fault appears every few minutes, then disappears."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "sporadic failures",
+          "meaningVi": "các lỗi rải rác",
+          "example": "We saw sporadic failures in the checkout service, roughly once or twice a day.",
+          "exampleVi": "Chúng tôi thấy các lỗi rải rác ở service checkout, khoảng một hai lần mỗi ngày.",
+          "highlights": [
+            "sporadic failures"
+          ]
+        },
+        {
+          "phrase": "sporadic reports",
+          "meaningVi": "những báo cáo lẻ tẻ",
+          "example": "There were only sporadic reports of the issue, so it was not a priority.",
+          "exampleVi": "Chỉ có những báo cáo lẻ tẻ về sự cố đó, nên nó không được ưu tiên.",
+          "highlights": [
+            "sporadic reports"
+          ]
+        },
+        {
+          "phrase": "sporadic outbreaks",
+          "meaningVi": "các đợt bùng phát lẻ tẻ",
+          "example": "Health officials warned of sporadic outbreaks of the disease in rural areas.",
+          "exampleVi": "Các quan chức y tế cảnh báo về những đợt bùng phát lẻ tẻ của dịch bệnh ở vùng nông thôn.",
+          "highlights": [
+            "sporadic outbreaks"
+          ]
+        },
+        {
+          "phrase": "sporadic contact",
+          "meaningVi": "liên lạc không thường xuyên",
+          "example": "Our contact with the vendor has been sporadic since the contract ended.",
+          "exampleVi": "Liên lạc của chúng tôi với nhà cung cấp chỉ lẻ tẻ kể từ khi hợp đồng kết thúc.",
+          "highlights": [
+            "sporadic"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident triage",
+          "en": "The 502 errors are sporadic, maybe five in an hour, so they won't show up on the average error-rate graph.",
+          "vi": "Các lỗi 502 xảy ra rải rác, có thể năm lỗi trong một giờ, nên chúng sẽ không hiện trên biểu đồ tỉ lệ lỗi trung bình.",
+          "highlights": [
+            "sporadic"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer support sync",
+          "en": "Support has only sporadic reports of duplicate emails, which makes it hard to find the common factor.",
+          "vi": "Bộ phận hỗ trợ chỉ nhận được các báo cáo lẻ tẻ về email trùng lặp, nên khó tìm ra yếu tố chung.",
+          "highlights": [
+            "sporadic"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Weather",
+          "en": "In my city the rain is sporadic in the dry season, just a few short showers when you don't expect them.",
+          "vi": "Ở thành phố tôi, mưa vào mùa khô thất thường, chỉ vài cơn mưa ngắn khi bạn không ngờ tới.",
+          "highlights": [
+            "sporadic"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – conservation efforts",
+          "en": "Sporadic government campaigns are unlikely to change public habits; sustained policies and regular education are far more effective.",
+          "vi": "Các chiến dịch lẻ tẻ của chính phủ khó có thể thay đổi thói quen của công chúng; chính sách bền vững và giáo dục thường xuyên hiệu quả hơn nhiều.",
+          "highlights": [
+            "Sporadic"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Chatting about exercise",
+          "en": "I'm not a regular gym person; my training is sporadic, a couple of sessions in a busy month and then nothing for weeks.",
+          "vi": "Tôi không phải người tập gym đều đặn; việc tập của tôi lẻ tẻ, vài buổi trong một tháng bận rộn rồi vài tuần không tập.",
+          "highlights": [
+            "sporadic"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "regular",
+          "meaningVi": "đều đặn",
+          "note": "Happening at the same intervals or with a clear pattern."
+        },
+        {
+          "word": "constant",
+          "meaningVi": "liên tục",
+          "note": "Happening all the time without stopping."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "sporadic",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "rải rác, thỉnh thoảng"
+    },
+    {
+      "word": "sporadically",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách rải rác"
+    },
+    {
+      "word": "sporadicity",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính rải rác (rất hiếm dùng)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be + sporadic",
+      "example": "The crashes are sporadic and hard to reproduce.",
+      "exampleVi": "Các lần crash xảy ra lẻ tẻ và khó tái hiện."
+    },
+    {
+      "pattern": "sporadic + plural noun",
+      "example": "Sporadic errors appeared after the upgrade.",
+      "exampleVi": "Các lỗi lẻ tẻ xuất hiện sau lần nâng cấp."
+    },
+    {
+      "pattern": "happen / occur + sporadically",
+      "example": "The issue occurs sporadically, usually at night.",
+      "exampleVi": "Sự cố xảy ra rải rác, thường vào ban đêm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The error is sporadically.",
+      "correct": "The error is sporadic. / The error occurs sporadically.",
+      "explanationVi": "Sau be dùng tính từ sporadic; sporadically là trạng từ bổ nghĩa cho động từ."
+    },
+    {
+      "incorrect": "The server is sporadic busy at night.",
+      "correct": "The server is sporadically busy at night.",
+      "explanationVi": "Bổ nghĩa cho tính từ busy phải dùng trạng từ sporadically."
+    },
+    {
+      "incorrect": "Sporadic means the problem happens all the time.",
+      "correct": "Sporadic means the problem happens only now and then.",
+      "explanationVi": "Sporadic nghĩa là không thường xuyên, hoàn toàn trái nghĩa với liên tục."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "intermittent",
+      "explanationVi": "Intermittent: dừng rồi bắt đầu lại nhiều lần, như tín hiệu chập chờn, thường xảy ra trong một khoảng thời gian liên tục. Sporadic: xuất hiện thưa thớt, không đều, không có quy luật, thường là vài lần lẻ tẻ.",
+      "example": "The network is intermittent during the video call, but the data loss we saw last month was sporadic."
+    },
+    {
+      "word": "occasional",
+      "explanationVi": "Occasional chỉ là thỉnh thoảng, trung tính. Sporadic nhấn mạnh thêm sự thất thường và rải rác, và thường dùng cho sự cố hoặc sự kiện không mong muốn.",
+      "example": "An occasional delay is normal, but sporadic outages are a concern."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Trang trọng hơn occasional hay now and then. Thường gặp trong báo cáo kỹ thuật, tin tức, y tế và bài viết học thuật.",
+  "ukUsNote": "Same spelling and pronunciation in British and American English.",
+  "mnemonic": "Gợi nhớ spore (bào tử) được gieo rải rác: sporadic là những lần xuất hiện lẻ tẻ, như hạt giống rơi đây đó.",
+  "usageNotes": [
+    "Trong báo cáo sự cố, mô tả tần suất: sporadic (vài lần), intermittent (lặp lại chập chờn), constant (liên tục).",
+    "Lỗi sporadic thường tìm bằng cách thêm log và đo trong thời gian dài.",
+    "Dùng sporadically sau động từ: The error occurs sporadically."
+  ],
+  "relatedWords": [
+    "intermittent",
+    "occasional",
+    "flaky",
+    "irregular",
+    "reproduce"
+  ],
+  "tags": [
+    "debugging",
+    "frequency",
+    "incident"
+  ]
+}

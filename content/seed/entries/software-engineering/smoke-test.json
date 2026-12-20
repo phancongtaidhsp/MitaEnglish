@@ -1,0 +1,237 @@
+{
+  "headword": "smoke test",
+  "lemma": "smoke test",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Testing",
+  "subtopic": "Quick checks after a build or deployment",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈsməʊk ˌtest/",
+    "us": "/ˈsmoʊk ˌtest/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "on",
+          "after"
+        ],
+        "notesVi": "Danh từ đếm được: a smoke test, smoke tests. Cũng dùng như động từ (smoke-test a build; viết có gạch nối) và danh từ smoke testing. Cấu trúc: run a smoke test on the build / after deployment."
+      },
+      "meaningVi": "Smoke test: bài kiểm tra nhanh, cơ bản sau khi build hoặc deploy để xem các chức năng quan trọng nhất có chạy được không.",
+      "definitionEn": "A quick, basic check run after a change or deployment to see whether the most important functions work at all.",
+      "senseNoteVi": "Nguồn gốc từ ngành phần cứng: bật máy lên xem có bốc khói không. Trong phần mềm, smoke test thường chỉ vài kịch bản chính (đăng nhập, tìm kiếm, thanh toán) và là cổng đầu tiên: nếu thất bại thì không cần chạy các test sâu hơn, có thể rollback. Khác integration test: smoke test nông và nhanh, không kiểm tra kỹ chi tiết.",
+      "synonyms": [
+        {
+          "word": "sanity check",
+          "meaningVi": "kiểm tra nhanh tính hợp lý",
+          "partOfSpeech": "NOUN",
+          "note": "Very close in practice. A sanity check is often a quick look by a person, while smoke test suggests a planned, often automated set of basic checks.",
+          "example": "Run a quick sanity check on the exported numbers."
+        },
+        {
+          "word": "build verification test",
+          "meaningVi": "kiểm tra xác nhận bản build",
+          "partOfSpeech": "NOUN",
+          "note": "Formal, testing-process term (BVT) for the same idea; rare in everyday speech.",
+          "example": "The pipeline runs a build verification test before QA starts."
+        },
+        {
+          "word": "health check",
+          "meaningVi": "kiểm tra tình trạng hoạt động",
+          "partOfSpeech": "NOUN",
+          "note": "Usually an automatic probe that a running service is alive; it is repeated while the system runs, not once after a change.",
+          "example": "Kubernetes stops sending traffic when the health check fails."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "run a smoke test",
+          "meaningVi": "chạy smoke test",
+          "example": "Run a smoke test on staging as soon as the deployment finishes.",
+          "exampleVi": "Hãy chạy smoke test trên staging ngay khi triển khai xong.",
+          "highlights": [
+            "Run a smoke test"
+          ]
+        },
+        {
+          "phrase": "pass the smoke test",
+          "meaningVi": "vượt qua smoke test",
+          "example": "The build did not pass the smoke test, so QA never received it.",
+          "exampleVi": "Bản build không vượt qua smoke test nên QA không bao giờ nhận được nó.",
+          "highlights": [
+            "pass the smoke test"
+          ]
+        },
+        {
+          "phrase": "an automated smoke test",
+          "meaningVi": "smoke test tự động",
+          "example": "We added an automated smoke test that signs in and loads the dashboard.",
+          "exampleVi": "Chúng tôi thêm một smoke test tự động đăng nhập và tải dashboard.",
+          "highlights": [
+            "automated smoke test"
+          ]
+        },
+        {
+          "phrase": "smoke-test a release",
+          "meaningVi": "smoke-test một bản phát hành",
+          "example": "Who is going to smoke-test the release candidate tonight?",
+          "exampleVi": "Tối nay ai sẽ smoke-test bản release candidate?",
+          "highlights": [
+            "smoke-test the release"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Release process",
+          "en": "After the deploy, we run a smoke test on login, search and checkout; if any of them fails, we roll back.",
+          "vi": "Sau khi deploy, chúng tôi chạy smoke test cho đăng nhập, tìm kiếm và thanh toán; nếu bất kỳ cái nào lỗi, chúng tôi rollback.",
+          "highlights": [
+            "smoke test"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "CI pipeline",
+          "en": "The smoke test failed in staging within a minute because the database URL was missing.",
+          "vi": "Smoke test thất bại trên staging chỉ sau một phút vì thiếu URL của database.",
+          "highlights": [
+            "smoke test"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe something you bought",
+          "en": "When I buy a second-hand phone, I do my own smoke test: I switch it on, then check the camera, the speaker and the charging port.",
+          "vi": "Khi mua điện thoại cũ, tôi tự làm một smoke test: bật máy lên rồi kiểm tra camera, loa và cổng sạc.",
+          "highlights": [
+            "smoke test"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – safety of medical software",
+          "en": "A quick smoke test is not enough before medical software is released; regulators should demand thorough testing because errors can endanger lives.",
+          "vi": "Một smoke test nhanh là không đủ trước khi phát hành phần mềm y tế; cơ quan quản lý nên yêu cầu kiểm thử kỹ lưỡng vì lỗi có thể đe dọa tính mạng.",
+          "highlights": [
+            "smoke test"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Camping",
+          "en": "Before the picnic I did a smoke test on the new camping stove at home to see whether it would even light.",
+          "vi": "Trước buổi dã ngoại, tôi chạy thử bếp cắm trại mới ở nhà xem nó có bật lên được không.",
+          "highlights": [
+            "smoke test"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "regression test",
+          "meaningVi": "kiểm thử hồi quy",
+          "note": "A deeper, wider check that old features still work after a change, not just a quick first look."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "smoke test",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "kiểm tra nhanh chức năng chính"
+    },
+    {
+      "word": "smoke-test",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chạy smoke test cho"
+    },
+    {
+      "word": "smoke testing",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc chạy smoke test"
+    },
+    {
+      "word": "smoke",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khói"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "run a smoke test + on / after + noun",
+      "example": "Run a smoke test after every deployment.",
+      "exampleVi": "Hãy chạy smoke test sau mỗi lần triển khai."
+    },
+    {
+      "pattern": "smoke-test + noun",
+      "example": "We smoke-tested the release in staging.",
+      "exampleVi": "Chúng tôi đã smoke-test bản phát hành trên staging."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We did a smoking test.",
+      "correct": "We did a smoke test.",
+      "explanationVi": "Dùng danh từ smoke, không dùng smoking."
+    },
+    {
+      "incorrect": "The smoke test proves the release has no bugs.",
+      "correct": "The smoke test shows that the basic functions work; it does not prove there are no bugs.",
+      "explanationVi": "Smoke test nông, chỉ xác nhận các chức năng cốt lõi."
+    },
+    {
+      "incorrect": "a smoke tests",
+      "correct": "a smoke test / smoke tests",
+      "explanationVi": "Không dùng mạo từ a với dạng số nhiều."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "integration test",
+      "explanationVi": "Integration test đi sâu vào cách các thành phần phối hợp. Smoke test chỉ kiểm tra nhanh các chức năng sống còn có hoạt động hay không.",
+      "example": "The smoke test opens the app; the integration test checks the full payment flow."
+    },
+    {
+      "word": "sanity test",
+      "explanationVi": "Sanity test thường tập trung vào một thay đổi hoặc bản sửa cụ thể sau khi sửa; smoke test bao quát các chức năng chính của cả bản build. Nhiều đội dùng hai từ này lẫn lộn.",
+      "example": "After the hot fix, QA did a sanity test of the login, then the pipeline ran the full smoke test."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard in QA and DevOps conversations; also used informally by non-engineers to mean a quick trial.",
+  "ukUsNote": "Same in British and American English; pronounced /ˈsməʊk/ in UK, /ˈsmoʊk/ in US.",
+  "mnemonic": "Smoke = khói. Smoke test: bật máy lên xem có bốc khói không, rồi mới dám làm tiếp.",
+  "usageNotes": [
+    "Smoke test thường là bước đầu của pipeline sau deploy; fail thì dừng và rollback.",
+    "Giữ smoke test ngắn (vài phút); kiểm tra chi tiết để các bộ test khác lo.",
+    "Cũng dùng ngoài phần mềm: thử nhanh một thiết bị trước khi dùng thật."
+  ],
+  "relatedWords": [
+    "integration test",
+    "sanity check",
+    "regression test",
+    "health check",
+    "rollback",
+    "test suite"
+  ],
+  "tags": [
+    "testing",
+    "deployment",
+    "qa"
+  ]
+}

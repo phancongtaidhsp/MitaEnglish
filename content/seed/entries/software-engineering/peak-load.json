@@ -1,0 +1,252 @@
+{
+  "headword": "peak load",
+  "lemma": "peak load",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Capacity for the busiest moments",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈpiːk ləʊd/",
+    "us": "/ˈpiːk loʊd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "at",
+          "under",
+          "during"
+        ],
+        "notesVi": "Danh từ đếm được hoặc không đếm được (the peak load / peak loads). Thường đi với at/under/during: at peak load, under peak load. Có thể viết peak-load khi làm tính từ (peak-load testing).",
+        "plural": "peak loads"
+      },
+      "meaningVi": "Tải đỉnh: mức tải cao nhất mà hệ thống phải chịu trong một khoảng thời gian, ví dụ số request, người dùng hoặc điện năng tiêu thụ.",
+      "definitionEn": "The highest amount of demand or work that a system has to handle at one time.",
+      "senseNoteVi": "Dùng khi tính toán công suất (capacity planning), load test và autoscaling: hệ thống phải đủ sức cho peak load chứ không chỉ mức trung bình. Khác với \"peak hours\" (khung giờ cao điểm): peak load là cường độ/số lượng, peak hours là thời gian. Cũng dùng trong điện lực, giao thông.",
+      "synonyms": [
+        {
+          "word": "maximum load",
+          "meaningVi": "tải tối đa",
+          "partOfSpeech": "NOUN",
+          "note": "A limit that a system can take or has seen; peak load is what actually happens in a period.",
+          "example": "The server handled the maximum load without errors."
+        },
+        {
+          "word": "top load",
+          "meaningVi": "tải cao nhất",
+          "partOfSpeech": "NOUN",
+          "note": "Informal wording for the highest demand; not a standard technical term.",
+          "example": "At top load, the checkout page slows down."
+        },
+        {
+          "word": "traffic spike",
+          "meaningVi": "đột biến lưu lượng",
+          "partOfSpeech": "NOUN",
+          "note": "A sudden short rise; a peak load can also be a predictable regular maximum.",
+          "example": "A traffic spike followed the TV advert."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "handle peak load",
+          "meaningVi": "chịu được tải đỉnh",
+          "example": "The cluster must handle peak load on the day of the sale.",
+          "exampleVi": "Cụm máy phải chịu được tải đỉnh vào ngày giảm giá.",
+          "highlights": [
+            "handle peak load"
+          ]
+        },
+        {
+          "phrase": "at peak load",
+          "meaningVi": "khi ở tải đỉnh",
+          "example": "At peak load, the response time doubles.",
+          "exampleVi": "Khi ở tải đỉnh, thời gian phản hồi tăng gấp đôi.",
+          "highlights": [
+            "At peak load"
+          ]
+        },
+        {
+          "phrase": "plan for peak load",
+          "meaningVi": "lên kế hoạch cho tải đỉnh",
+          "example": "Capacity planning means we plan for peak load, not the daily average.",
+          "exampleVi": "Hoạch định công suất nghĩa là lên kế hoạch cho tải đỉnh, không phải mức trung bình hằng ngày.",
+          "highlights": [
+            "plan for peak load"
+          ]
+        },
+        {
+          "phrase": "peak load testing",
+          "meaningVi": "kiểm thử tải đỉnh",
+          "example": "Peak load testing found a memory leak in the order service.",
+          "exampleVi": "Kiểm thử tải đỉnh phát hiện một lỗi rò rỉ bộ nhớ ở dịch vụ đơn hàng.",
+          "highlights": [
+            "Peak load testing"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Capacity planning",
+          "en": "Last year's peak load was 5,000 requests per second, so we need to be able to cope with at least double that.",
+          "vi": "Tải đỉnh năm ngoái là 5.000 request mỗi giây nên chúng ta cần chịu được ít nhất gấp đôi.",
+          "highlights": [
+            "peak load"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Load test results",
+          "en": "Everything looks fine at average traffic, but the database CPU hits 95 percent under peak load.",
+          "vi": "Mọi thứ ổn ở mức lưu lượng trung bình, nhưng CPU database lên 95 phần trăm khi tải đỉnh.",
+          "highlights": [
+            "peak load"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Cost meeting",
+          "en": "We shouldn't run ten servers all day just for peak load; autoscaling can add them only when needed.",
+          "vi": "Chúng ta không nên chạy mười server cả ngày chỉ vì tải đỉnh; autoscaling có thể thêm chúng chỉ khi cần.",
+          "highlights": [
+            "peak load"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Public services",
+          "en": "I think cities have to design the power grid for peak load, like summer evenings when everyone switches on air conditioners.",
+          "vi": "Tôi nghĩ các thành phố phải thiết kế lưới điện cho tải đỉnh, như các buổi tối mùa hè khi mọi người bật máy lạnh.",
+          "highlights": [
+            "peak load"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – energy",
+          "en": "To manage the peak load on electricity networks, governments should encourage households to use appliances outside busy evening periods.",
+          "vi": "Để quản lý tải đỉnh trên lưới điện, chính phủ nên khuyến khích các hộ gia đình dùng thiết bị ngoài các giờ tối đông đúc.",
+          "highlights": [
+            "peak load"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Tet shopping",
+          "en": "The market is almost impossible to move through at peak load, usually the three days before Tet.",
+          "vi": "Chợ gần như không thể di chuyển khi ở mức đông nhất, thường là ba ngày trước Tết.",
+          "highlights": [
+            "peak load"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "idle load",
+          "meaningVi": "tải không (rảnh)",
+          "note": "Almost no work being done; the opposite situation."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "peak",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đỉnh, mức cao nhất"
+    },
+    {
+      "word": "peak",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đạt đỉnh"
+    },
+    {
+      "word": "load",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tải, khối lượng công việc"
+    },
+    {
+      "word": "off-peak",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "ngoài giờ cao điểm"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "under / at + peak load",
+      "example": "The system stays stable under peak load.",
+      "exampleVi": "Hệ thống vẫn ổn định khi tải đỉnh."
+    },
+    {
+      "pattern": "size + something + for + peak load",
+      "example": "Size the database for peak load plus 30 percent.",
+      "exampleVi": "Định cỡ database theo tải đỉnh cộng 30 phần trăm."
+    },
+    {
+      "pattern": "peak load + of + number",
+      "example": "A peak load of 10,000 users is expected.",
+      "exampleVi": "Dự kiến tải đỉnh là 10.000 người dùng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "At the peak loaded, the system crashed.",
+      "correct": "At peak load, the system crashed.",
+      "explanationVi": "Load ở đây là danh từ; không chia thành loaded."
+    },
+    {
+      "incorrect": "The peak load is from 7 to 9 p.m.",
+      "correct": "Peak hours are from 7 to 9 p.m., and the peak load is 8,000 requests per second.",
+      "explanationVi": "Khoảng thời gian là peak hours; peak load là mức cường độ."
+    },
+    {
+      "incorrect": "We design for the average load only.",
+      "correct": "We design for peak load, not just the average.",
+      "explanationVi": "Công suất phải đủ cho đỉnh, nếu không hệ thống sẽ quá tải vào lúc quan trọng nhất."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "peak hours",
+      "explanationVi": "Peak hours là khung giờ cao điểm (khi nào). Peak load là mức tải lớn nhất (bao nhiêu). Ví dụ: trong peak hours, peak load đạt 8.000 request/giây.",
+      "example": "During peak hours the peak load reaches 8,000 requests per second."
+    },
+    {
+      "word": "peak at",
+      "explanationVi": "Peak at là cụm động từ: đạt đỉnh ở một mức hoặc thời điểm. Peak load là danh từ chỉ mức tải đỉnh.",
+      "example": "Traffic peaks at noon; the peak load is 6,000 requests per second."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng trong kỹ thuật, điện lực, giao thông và vận hành; dễ hiểu với cả người không chuyên.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ; điện lực Anh còn nói \"peak demand\".",
+  "mnemonic": "Peak = đỉnh núi, load = tải: tải đang \"ở đỉnh núi\" - cao nhất, khó chịu nhất.",
+  "usageNotes": [
+    "Trong load test, hãy mô phỏng peak load cộng một biên an toàn (ví dụ 1,5 lần).",
+    "Autoscaling giúp trả tiền theo peak load thực tế, không phải cả ngày.",
+    "Khi báo cáo: nêu cả average load và peak load để so sánh."
+  ],
+  "relatedWords": [
+    "peak hours",
+    "capacity planning",
+    "load test",
+    "autoscaling",
+    "traffic spike"
+  ],
+  "tags": [
+    "performance",
+    "capacity",
+    "scaling"
+  ]
+}

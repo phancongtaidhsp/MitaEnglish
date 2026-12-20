@@ -1,0 +1,245 @@
+{
+  "headword": "fail open",
+  "lemma": "fail open",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "Behaviour of a system when a safety check breaks",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌfeɪl ˈəʊ.pən/",
+    "us": "/ˌfeɪl ˈoʊ.pən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "fails open",
+          "pastSimple": "failed open",
+          "pastParticiple": "failed open",
+          "presentParticiple": "failing open",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Cụm động từ + tính từ/trạng từ: fail open (không chia open). Chia động từ: fails open, failed open, failing open. Dùng như tính từ có gạch nối: a fail-open design. Trái nghĩa: fail closed."
+      },
+      "meaningVi": "Fail open: khi một thành phần kiểm soát (như xác thực, bộ lọc, giới hạn) bị lỗi, hệ thống vẫn cho phép yêu cầu đi qua thay vì chặn lại.",
+      "definitionEn": "When a control such as a check or filter breaks, the system lets requests continue instead of stopping them.",
+      "senseNoteVi": "Ưu điểm: dịch vụ vẫn chạy (ví dụ rate limiter hỏng thì vẫn nhận request). Nhược điểm: có thể mất bảo vệ, nên nguy hiểm với bảo mật và thanh toán. Chọn fail open hay fail closed là quyết định thiết kế dựa trên rủi ro: bỏ qua kiểm tra spam thì chấp nhận được, bỏ qua kiểm tra quyền truy cập thì không.",
+      "synonyms": [
+        {
+          "word": "default-allow",
+          "meaningVi": "mặc định cho phép",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "A policy name: if nothing says no, allow. It describes the rule, while fail open describes what happens when a component breaks.",
+          "example": "A default-allow firewall lets traffic pass unless a rule blocks it."
+        },
+        {
+          "word": "bypass on failure",
+          "meaningVi": "bỏ qua khi lỗi",
+          "partOfSpeech": "PHRASE",
+          "note": "A descriptive, plain-English phrase that means the same in practice. It is less standard than fail open.",
+          "example": "The proxy is set to bypass the scanner on failure."
+        },
+        {
+          "word": "fail permissively",
+          "meaningVi": "lỗi theo hướng cho phép",
+          "partOfSpeech": "PHRASE",
+          "note": "Rare and formal. People normally say fail open instead.",
+          "example": "The filter fails permissively when its rule service is down."
+        }
+      ],
+      "synonymException": "There is no exact one-word synonym, because fail open is a precise engineering term. Default-allow is the nearest policy term, and bypass on failure is the plain-English description.",
+      "collocations": [
+        {
+          "phrase": "fail open by default",
+          "meaningVi": "mặc định fail open",
+          "example": "If the feature flag service is down, the app fails open by default and shows the old page.",
+          "exampleVi": "Nếu dịch vụ feature flag ngừng hoạt động, ứng dụng mặc định fail open và hiển thị trang cũ.",
+          "highlights": [
+            "fails open by default"
+          ]
+        },
+        {
+          "phrase": "a fail-open design",
+          "meaningVi": "một thiết kế fail open",
+          "example": "A fail-open design suits recommendations, but it is risky for authentication.",
+          "exampleVi": "Một thiết kế fail open phù hợp với gợi ý, nhưng rủi ro với xác thực.",
+          "highlights": [
+            "A fail-open design"
+          ]
+        },
+        {
+          "phrase": "choose to fail open",
+          "meaningVi": "chọn fail open",
+          "example": "We chose to fail open for the rate limiter, because blocking all traffic would hurt more than a short spike.",
+          "exampleVi": "Chúng tôi chọn fail open cho bộ giới hạn tốc độ, vì chặn toàn bộ lưu lượng gây hại hơn một đợt tăng đột biến ngắn.",
+          "highlights": [
+            "chose to fail open"
+          ]
+        },
+        {
+          "phrase": "fail open or fail closed",
+          "meaningVi": "fail open hay fail closed",
+          "example": "The key question is whether the service should fail open or fail closed.",
+          "exampleVi": "Câu hỏi then chốt là dịch vụ nên fail open hay fail closed.",
+          "highlights": [
+            "fail open or fail closed"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "If the spam checker times out, we fail open and let the message through, then check it again later.",
+          "vi": "Nếu bộ kiểm tra spam bị timeout, chúng ta fail open và cho tin nhắn đi qua, rồi kiểm tra lại sau.",
+          "highlights": [
+            "fail open"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security review",
+          "en": "The authorisation service must never fail open; if it can't decide, the answer has to be no.",
+          "vi": "Dịch vụ phân quyền không bao giờ được fail open; nếu nó không thể quyết định, câu trả lời phải là không.",
+          "highlights": [
+            "fail open"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident retro",
+          "en": "During the outage the rate limiter failed open, so we received three times the usual traffic and the database nearly fell over.",
+          "vi": "Trong sự cố, bộ giới hạn tốc độ đã fail open, nên chúng tôi nhận gấp ba lượng lưu lượng thường ngày và cơ sở dữ liệu suýt sập.",
+          "highlights": [
+            "failed open"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Safety and technology",
+          "en": "Some systems are designed so that a broken door lock stays unlocked in a fire, which is like failing open for safety reasons.",
+          "vi": "Một số hệ thống được thiết kế để khoá cửa hỏng sẽ mở ra khi có cháy, giống như fail open vì lý do an toàn.",
+          "highlights": [
+            "failing open"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – risk and security",
+          "en": "When a security check cannot work, the designers must decide whether the system fails open and risks abuse, or fails closed and risks blocking legitimate users.",
+          "vi": "Khi một kiểm tra bảo mật không thể hoạt động, người thiết kế phải quyết định hệ thống sẽ fail open và có nguy cơ bị lạm dụng, hay fail closed và có nguy cơ chặn người dùng hợp lệ.",
+          "highlights": [
+            "fails open"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fail closed",
+          "meaningVi": "lỗi theo hướng chặn",
+          "note": "When the control breaks, the system denies access or stops processing, which is safer but may block users."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "fail open",
+      "partOfSpeech": "VERB",
+      "meaningVi": "lỗi theo hướng cho phép"
+    },
+    {
+      "word": "fail-open",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "kiểu fail open"
+    },
+    {
+      "word": "fail closed",
+      "partOfSpeech": "VERB",
+      "meaningVi": "lỗi theo hướng chặn"
+    },
+    {
+      "word": "failure",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự thất bại"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "fail open when + condition",
+      "example": "The check fails open when the database is down.",
+      "exampleVi": "Bước kiểm tra fail open khi cơ sở dữ liệu ngừng hoạt động."
+    },
+    {
+      "pattern": "should fail open/closed",
+      "example": "This service should fail closed.",
+      "exampleVi": "Dịch vụ này nên fail closed."
+    },
+    {
+      "pattern": "a fail-open + noun",
+      "example": "A fail-open filter lets traffic through.",
+      "exampleVi": "Một bộ lọc fail open cho lưu lượng đi qua."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The system is failed open.",
+      "correct": "The system fails open. / The system failed open.",
+      "explanationVi": "Fail là nội động từ; open là tính từ chỉ trạng thái, không dùng bị động."
+    },
+    {
+      "incorrect": "Fail open means the system stops fast.",
+      "correct": "Fail fast means the system stops fast; fail open means it lets things through.",
+      "explanationVi": "Hai cụm khác nhau: fail fast là báo lỗi sớm, fail open là cho phép khi kiểm soát hỏng."
+    },
+    {
+      "incorrect": "Fail open is always safer.",
+      "correct": "Fail open keeps the service available, but it is usually less safe than fail closed.",
+      "explanationVi": "Fail open ưu tiên khả dụng nên có thể đánh đổi an toàn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "fail closed",
+      "explanationVi": "Fail closed: khi thành phần kiểm soát lỗi thì chặn hoặc từ chối, ưu tiên an toàn hơn khả dụng. Fail open: ưu tiên khả dụng. Hai thái cực của cùng một quyết định.",
+      "example": "A badge reader that fails closed keeps the door locked, while one that fails open unlocks it."
+    },
+    {
+      "word": "fail fast",
+      "explanationVi": "Fail fast là báo lỗi ngay khi phát hiện vấn đề, thay vì chạy tiếp ở trạng thái sai. Không liên quan đến việc cho phép hay chặn như fail open.",
+      "example": "The code fails fast on bad input, and the gateway fails open if the auth service is down."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Thuật ngữ thiết kế hệ thống và bảo mật, dùng trong design review, tài liệu và phỏng vấn. Ít gặp trong tiếng Anh đời thường.",
+  "ukUsNote": "Same in British and American English. UK /ˌfeɪl ˈəʊ.pən/, US /ˌfeɪl ˈoʊ.pən/.",
+  "mnemonic": "Fail (hỏng) + open (mở): hỏng thì cửa mở. Hình dung cửa thoát hiểm tự mở khi mất điện.",
+  "usageNotes": [
+    "Hỏi trong design review: \"Should this fail open or fail closed?\"",
+    "Fail open phù hợp với tính năng phụ (gợi ý, spam), fail closed phù hợp với bảo mật và tiền.",
+    "Thường đi cùng timeout và circuit breaker."
+  ],
+  "relatedWords": [
+    "fail closed",
+    "fail fast",
+    "circuit breaker",
+    "rate limiter",
+    "graceful degradation"
+  ],
+  "tags": [
+    "reliability",
+    "security",
+    "design"
+  ]
+}
