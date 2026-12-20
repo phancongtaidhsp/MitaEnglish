@@ -16,6 +16,13 @@ admin account has been claimed. Design: `docs/superpowers/specs/2026-12-16-multi
 `data/backups/pre-migrate-20261218-161406.db`): email confirmation and password reset by email over SMTP. Email
 stays off on the real server until SMTP settings are added.
 
+**2026-12-20: live admin and email.** The owner's account is the administrator (promoted on the server). Email is
+on: SMTP through SES with a send-only IAM user (`vocabflow-ses-smtp`), credentials in Parameter Store as
+SecureString; a test message through SES's mailbox simulator was accepted (250). SES is still in the sandbox: only
+verified addresses receive mail (the owner's address was added). Local database upgraded with the same
+migration (backup `data/backups/pre-migrate-vocabflow-20261220-075146.db`). Still open: SES production access,
+MFA on the `mita-english` IAM user, the privacy page's operator name and contact, Google sign-in (optional).
+
 **2026-12-20: no more setup code** (decision #45): every sign-up is a learner; administrators are made on the
 server with `pnpm admin:promote <email>` (live site: through Systems Manager). The setup-code field, its
 generation and console print, the Google setup cookie, `POST /api/auth/google`, its rate limit and

@@ -51,10 +51,12 @@ every container start; the database is SQLite on the `vocabflow-data` volume.
 then run, through `aws ssm send-command` (or a Session Manager shell),
 `docker compose -f /opt/vocabflow/compose.yaml exec -T app pnpm admin:promote <email>`.
 
-**Email:** off until SMTP settings are in Parameter Store (`SMTP_HOST=email-smtp.ap-southeast-1.amazonaws.com`,
-`SMTP_PORT=587`, `SMTP_USER`, `SMTP_PASSWORD` as SecureString, `EMAIL_FROM=VocabFlow <no-reply@vocab.keocaulong.com>`)
-and the app is redeployed. While SES is in the sandbox it only delivers to verified addresses (200/day);
-request production access in the SES console before inviting people.
+**Email (on since 2026-12-20):** SMTP through SES. Parameter Store holds `SMTP_HOST=email-smtp.ap-southeast-1.amazonaws.com`,
+`SMTP_PORT=587`, `EMAIL_FROM=VocabFlow <no-reply@vocab.keocaulong.com>`, and `SMTP_USER` / `SMTP_PASSWORD` as
+SecureString: the access key of the IAM user `vocabflow-ses-smtp` (may only send as `vocab.keocaulong.com`), the
+password derived with AWS's SMTP algorithm, never shown. To rotate: create a new key for that user, derive and store
+the password the same way, redeploy, delete the old key. While SES is in the sandbox it only delivers to verified
+addresses (the owner's address is one) and 200 a day; request production access before inviting people.
 
 **Restore from a snapshot:** create a volume from the snapshot, stop the instance, swap the root volume (or
 mount it and copy the `vocabflow-data` volume's directory), start again.
