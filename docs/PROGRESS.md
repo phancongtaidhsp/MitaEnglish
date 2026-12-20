@@ -1,6 +1,6 @@
 # VocabFlow — Progress
 
-_Last updated: 2026-12-19 (deployed on AWS as one EC2 server: vocab.keocaulong.com)_
+_Last updated: 2026-12-20 (live at https://vocab.keocaulong.com)_
 
 ## Current phase
 
@@ -18,7 +18,8 @@ stays off on the real server until SMTP settings are added.
 
 **Phase 3: done (app side, merged and pushed `fde0846`) and deployed on 2026-12-19** as one EC2 server in
 ap-southeast-1 (decision #44, `docs/DEPLOY_AWS.md` §0): t4g.small, SQLite, Caddy HTTPS, daily snapshots, no
-SSH, started fresh (shared library only). The app runs; HTTPS goes live once the Cloudflare DNS records exist.
+SSH, started fresh (shared library only). **Live at https://vocab.keocaulong.com since 2026-12-20**: Cloudflare
+DNS (A + 3 SES DKIM CNAMEs, DNS only) added, Let's Encrypt certificate (renewed by Caddy), SES identity verified.
 Still open: SES SMTP credentials (needs the owner's go-ahead to create a sending-only IAM user), SES
 production access, claiming the first admin, the privacy page's operator name and contact, MFA on the
 `mita-english` IAM user.
