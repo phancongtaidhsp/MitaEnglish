@@ -20,7 +20,7 @@ estimate.
 | IAM role + instance profile `vocabflow-ec2`: SSM management, ECR read, `/vocabflow/*` parameters                 | —                                                                     |
 | ECR repository `vocabflow` (scan on push, keeps the 5 newest images)                                             | `<account-id>.dkr.ecr.ap-southeast-1.amazonaws.com/vocabflow`         |
 | Daily EBS snapshots at 19:00 UTC (02:00 Vietnam), 7 kept (Data Lifecycle Manager, volumes tagged `backup=daily`) | —                                                                     |
-| SES identity `vocab.keocaulong.com` (Easy DKIM, 2048-bit; account still in the SES sandbox)                      | —                                                                     |
+| SES identity `vocab.keocaulong.com` (Easy DKIM, 2048-bit; production access granted 2026-12-20)                  | —                                                                     |
 | App settings in SSM Parameter Store under `/vocabflow/` (each becomes a line of the server's `.env`)             | `APP_URL`, `APP_TIMEZONE`, `TZ`                                       |
 
 **DNS (Cloudflare, `keocaulong.com`, all "DNS only", not proxied):** `A vocab → 47.130.145.91` and the three
@@ -55,8 +55,8 @@ then run, through `aws ssm send-command` (or a Session Manager shell),
 `SMTP_PORT=587`, `EMAIL_FROM=VocabFlow <no-reply@vocab.keocaulong.com>`, and `SMTP_USER` / `SMTP_PASSWORD` as
 SecureString: the access key of the IAM user `vocabflow-ses-smtp` (may only send as `vocab.keocaulong.com`), the
 password derived with AWS's SMTP algorithm, never shown. To rotate: create a new key for that user, derive and store
-the password the same way, redeploy, delete the old key. While SES is in the sandbox it only delivers to verified
-addresses (the owner's address is one) and 200 a day; request production access before inviting people.
+the password the same way, redeploy, delete the old key. SES production access was granted on 2026-12-20 (any
+recipient, 50,000 a day); watch bounces and complaints in the SES console (account dashboard).
 
 **Restore from a snapshot:** create a volume from the snapshot, stop the instance, swap the root volume (or
 mount it and copy the `vocabflow-data` volume's directory), start again.
