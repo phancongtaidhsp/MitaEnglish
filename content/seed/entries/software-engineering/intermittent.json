@@ -1,0 +1,261 @@
+{
+  "headword": "intermittent",
+  "lemma": "intermittent",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌɪn.təˈmɪt.ənt/",
+    "us": "/ˌɪn.t̬ɚˈmɪt̬.ənt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Tính từ không so sánh (ít khi nói more intermittent). Đứng trước danh từ (an intermittent failure) hoặc sau to be (The error is intermittent). Trạng từ: intermittently. Không nhầm với \"consistent\" hay \"constant\".",
+        "comparative": null,
+        "superlative": null
+      },
+      "meaningVi": "Xảy ra rồi ngừng, rồi lại xảy ra, không đều đặn và không theo quy luật rõ ràng.",
+      "definitionEn": "Happening from time to time, with gaps, rather than all the time or in a regular pattern.",
+      "senseNoteVi": "Trong kỹ thuật, \"intermittent failure/bug/issue\" là lỗi chập chờn, khó tái hiện vì lúc có lúc không; thường gợi ý race condition, mạng không ổn định hoặc phụ thuộc bên ngoài. Cũng dùng đời thường: intermittent rain, intermittent signal.",
+      "synonyms": [
+        {
+          "word": "sporadic",
+          "meaningVi": "rải rác, thỉnh thoảng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Very close; focuses on scattered, isolated occurrences. Intermittent suggests something that starts and stops, often a fault that keeps coming back.",
+          "example": "We have had sporadic reports of failed uploads since Monday."
+        },
+        {
+          "word": "occasional",
+          "meaningVi": "thỉnh thoảng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Neutral and mild; used for harmless events too. Intermittent is more common for faults and signals.",
+          "example": "An occasional timeout is normal on a slow network."
+        },
+        {
+          "word": "erratic",
+          "meaningVi": "thất thường",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Suggests unpredictable and irregular behaviour, often inconsistent in its size or pattern, not only on and off.",
+          "example": "The sensor gives erratic readings when it gets hot."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "an intermittent failure",
+          "meaningVi": "lỗi chập chờn",
+          "example": "An intermittent failure in the test suite is wasting hours of our time every week.",
+          "exampleVi": "Một lỗi chập chờn trong bộ test đang làm lãng phí nhiều giờ của chúng ta mỗi tuần.",
+          "highlights": [
+            "intermittent failure"
+          ]
+        },
+        {
+          "phrase": "intermittent issues",
+          "meaningVi": "các vấn đề chập chờn",
+          "example": "Users reported intermittent issues with login after the deploy.",
+          "exampleVi": "Người dùng báo các vấn đề chập chờn khi đăng nhập sau lần deploy.",
+          "highlights": [
+            "intermittent issues"
+          ]
+        },
+        {
+          "phrase": "an intermittent bug",
+          "meaningVi": "một lỗi chập chờn",
+          "example": "An intermittent bug is the hardest kind to fix because you can't make it happen on demand.",
+          "exampleVi": "Lỗi chập chờn là loại khó sửa nhất vì bạn không thể làm nó xảy ra theo ý muốn.",
+          "highlights": [
+            "intermittent bug"
+          ]
+        },
+        {
+          "phrase": "intermittent connectivity",
+          "meaningVi": "kết nối chập chờn",
+          "example": "The app should keep working during intermittent connectivity.",
+          "exampleVi": "Ứng dụng nên tiếp tục hoạt động khi kết nối chập chờn.",
+          "highlights": [
+            "intermittent connectivity"
+          ]
+        },
+        {
+          "phrase": "intermittent fasting",
+          "meaningVi": "nhịn ăn gián đoạn",
+          "example": "My sister tried intermittent fasting for a month.",
+          "exampleVi": "Chị tôi đã thử nhịn ăn gián đoạn trong một tháng.",
+          "highlights": [
+            "intermittent fasting"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Bug triage",
+          "en": "This looks intermittent: it failed twice on CI this morning and then passed eight times in a row.",
+          "vi": "Lỗi này có vẻ chập chờn: sáng nay nó fail hai lần trên CI rồi pass liên tục tám lần.",
+          "highlights": [
+            "intermittent"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel",
+          "en": "We're getting intermittent 502s from the gateway, roughly one in every fifty requests.",
+          "vi": "Chúng ta đang nhận lỗi 502 chập chờn từ gateway, khoảng một trong năm mươi request.",
+          "highlights": [
+            "intermittent"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily stand-up",
+          "en": "I'm still chasing an intermittent timeout in the export job; it only happens when two exports start together.",
+          "vi": "Tôi vẫn đang truy một lỗi timeout chập chờn trong job export; nó chỉ xảy ra khi hai export bắt đầu cùng lúc.",
+          "highlights": [
+            "intermittent"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Weather",
+          "en": "In my city we get intermittent rain in the late afternoon, so I always keep a raincoat in my bag.",
+          "vi": "Ở thành phố tôi có mưa từng đợt vào cuối chiều, nên tôi luôn để một chiếc áo mưa trong túi.",
+          "highlights": [
+            "intermittent"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – renewable energy",
+          "en": "Wind and solar power are intermittent sources of energy, so countries need reliable storage or backup to avoid blackouts.",
+          "vi": "Điện gió và điện mặt trời là các nguồn năng lượng không liên tục, nên các nước cần lưu trữ hoặc dự phòng đáng tin cậy để tránh mất điện.",
+          "highlights": [
+            "intermittent"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone signal",
+          "en": "The signal in the mountains was intermittent, so our video call kept freezing.",
+          "vi": "Sóng ở vùng núi chập chờn nên cuộc gọi video của chúng tôi liên tục bị đơ.",
+          "highlights": [
+            "intermittent"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "constant",
+          "meaningVi": "liên tục, không đổi",
+          "note": "Happening all the time without breaks."
+        },
+        {
+          "word": "consistent",
+          "meaningVi": "nhất quán",
+          "note": "Happening the same way each time; a consistent bug is easy to reproduce."
+        },
+        {
+          "word": "continuous",
+          "meaningVi": "liên tục không ngắt",
+          "note": "Without any stop; used for processes and flows."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "intermittently",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách chập chờn"
+    },
+    {
+      "word": "intermittence",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự gián đoạn (hiếm dùng)"
+    },
+    {
+      "word": "intermittent",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chập chờn, gián đoạn"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "an intermittent + noun (failure / issue / fault)",
+      "example": "We've had an intermittent fault in the alert system.",
+      "exampleVi": "Chúng tôi gặp một lỗi chập chờn trong hệ thống cảnh báo."
+    },
+    {
+      "pattern": "be intermittent",
+      "example": "The problem is intermittent, not constant.",
+      "exampleVi": "Vấn đề này chập chờn chứ không liên tục."
+    },
+    {
+      "pattern": "fail / occur intermittently",
+      "example": "The job fails intermittently.",
+      "exampleVi": "Job thỉnh thoảng bị lỗi."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The server is intermittent crashing.",
+      "correct": "The server is crashing intermittently.",
+      "explanationVi": "Bổ nghĩa cho động từ cần trạng từ intermittently; tính từ intermittent đứng trước danh từ hoặc sau to be."
+    },
+    {
+      "incorrect": "It's an intermittent bug, it happens all the time.",
+      "correct": "It's a constant bug, it happens all the time.",
+      "explanationVi": "Intermittent là lúc có lúc không; nếu luôn xảy ra thì dùng consistent hoặc constant."
+    },
+    {
+      "incorrect": "An intermitten failure",
+      "correct": "An intermittent failure",
+      "explanationVi": "Nhớ hai chữ t ở cuối: intermittent (phát âm /ɪn.təˈmɪt.ənt/)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "interval",
+      "explanationVi": "Interval là danh từ chỉ khoảng cách giữa hai sự kiện (a five-minute interval); intermittent là tính từ mô tả sự việc xảy ra cách quãng.",
+      "example": "The job runs at regular intervals, but its failures are intermittent."
+    },
+    {
+      "word": "persistent",
+      "explanationVi": "Persistent là kéo dài dai dẳng; trái nghĩa với intermittent. Lỗi persistent xảy ra liên tục, còn intermittent chỉ thỉnh thoảng.",
+      "example": "A persistent error is easy to reproduce; an intermittent one is not."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard word in technical, medical and news English. Engineers use it constantly for faults; in everyday speech people more often say \"on and off\" or \"comes and goes\".",
+  "ukUsNote": "Same in British and American English; American speech often has a flapped t in the second-to-last syllable.",
+  "mnemonic": "Inter- = giữa, mit = gửi (mittere, rời đi): lúc gửi đi, lúc ngừng. Hình dung đèn nhấp nháy: sáng một lát, tắt một lát.",
+  "usageNotes": [
+    "Dùng khi báo lỗi: \"It's intermittent, so I can't reproduce it reliably.\"",
+    "Hay đi cùng flaky test; flaky là cách nói thân mật, intermittent trang trọng hơn.",
+    "Nên ghi tần suất (one in fifty) và điều kiện khi mô tả lỗi chập chờn."
+  ],
+  "relatedWords": [
+    "race condition",
+    "reproduce a bug",
+    "flaky",
+    "sporadic",
+    "pinpoint",
+    "root cause"
+  ],
+  "tags": [
+    "debugging",
+    "adjective",
+    "reliability"
+  ]
+}

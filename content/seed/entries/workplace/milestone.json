@@ -1,0 +1,194 @@
+{
+  "headword": "milestone",
+  "lemma": "milestone",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Scope and deadlines",
+  "subtopic": "Checkpoints and key achievements",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈmaɪl.stəʊn/", "us": "/ˈmaɪl.stoʊn/" },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "milestones",
+        "prepositions": ["in", "of", "for"],
+        "notesVi": "Danh từ đếm được: a milestone, three milestones. Hay gặp: a milestone in the project, a milestone for the team, a key/major milestone."
+      },
+      "meaningVi": "Cột mốc: một điểm quan trọng đã đạt được hoặc cần đạt được trong dự án hay trong quá trình phát triển của ai đó.",
+      "definitionEn": "An important point in a project or in someone's life when a major stage is completed or a key result is reached.",
+      "senseNoteVi": "Trong dự án, milestone là điểm kiểm tra đánh dấu một giai đoạn hoàn thành (ví dụ: bản beta, hoàn tất kiểm thử). Một milestone là một MỐC thời điểm/kết quả, không phải cả một khoảng thời gian; lịch tổng thể là \"timeline\". Ngoài công việc, dùng cho sự kiện quan trọng trong đời (kỷ niệm, thành tựu).",
+      "synonyms": [
+        {
+          "word": "checkpoint",
+          "meaningVi": "điểm kiểm tra",
+          "partOfSpeech": "NOUN",
+          "note": "A moment to check progress; it does not need to mark a major achievement, unlike milestone.",
+          "example": "We added a checkpoint after the first month to review costs."
+        },
+        {
+          "word": "landmark",
+          "meaningVi": "dấu mốc lịch sử, bước ngoặt",
+          "partOfSpeech": "NOUN",
+          "note": "Used for very important events with lasting impact (a landmark decision); too big for small project steps.",
+          "example": "The ruling was a landmark in the fight for digital privacy."
+        },
+        {
+          "word": "turning point",
+          "meaningVi": "bước ngoặt",
+          "partOfSpeech": "NOUN",
+          "note": "A moment after which things change direction; milestone marks progress, but not necessarily a change.",
+          "example": "Winning that contract was the turning point for the small company."
+        },
+        {
+          "word": "key achievement",
+          "meaningVi": "thành tựu then chốt",
+          "partOfSpeech": "COLLOCATION",
+          "note": "A plain-English alternative that stresses the result rather than the point in the plan.",
+          "example": "Her key achievement this year was cutting the build time in half."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "reach a milestone",
+          "meaningVi": "đạt được một cột mốc",
+          "example": "We reached a milestone today: the first customer is live on the new platform.",
+          "exampleVi": "Hôm nay chúng ta đã đạt một cột mốc: khách hàng đầu tiên đã chạy trên nền tảng mới.",
+          "highlights": ["reached a milestone"]
+        },
+        {
+          "phrase": "hit a milestone",
+          "meaningVi": "chạm tới cột mốc",
+          "example": "The team hit the testing milestone a week ahead of schedule.",
+          "exampleVi": "Nhóm đã chạm cột mốc kiểm thử sớm hơn kế hoạch một tuần.",
+          "highlights": ["hit the testing milestone"]
+        },
+        {
+          "phrase": "a key milestone",
+          "meaningVi": "một cột mốc quan trọng",
+          "example": "Passing the security audit is a key milestone before launch.",
+          "exampleVi": "Vượt qua đợt kiểm tra bảo mật là một cột mốc quan trọng trước khi ra mắt.",
+          "highlights": ["a key milestone"]
+        },
+        {
+          "phrase": "set milestones",
+          "meaningVi": "đặt ra các cột mốc",
+          "example": "It's easier to stay motivated when you set milestones along the way.",
+          "exampleVi": "Sẽ dễ giữ động lực hơn khi bạn đặt ra các cột mốc dọc đường đi.",
+          "highlights": ["set milestones"]
+        },
+        {
+          "phrase": "miss a milestone",
+          "meaningVi": "lỡ mất một cột mốc",
+          "example": "If we miss this milestone, the whole release will slip.",
+          "exampleVi": "Nếu chúng ta lỡ cột mốc này thì cả bản phát hành sẽ bị trễ.",
+          "highlights": ["miss this milestone"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Project status update",
+          "en": "We completed the API migration, which was our biggest milestone this quarter.",
+          "vi": "Chúng tôi đã hoàn tất việc di chuyển API, đây là cột mốc lớn nhất của quý này.",
+          "highlights": ["milestone"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Planning with a manager",
+          "en": "Let's break the rewrite into three milestones so that we can show progress every month.",
+          "vi": "Hãy chia việc viết lại thành ba cột mốc để chúng ta có thể cho thấy tiến độ mỗi tháng.",
+          "highlights": ["milestones"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Client meeting",
+          "en": "Payment is linked to milestones, so the second invoice is due once the beta is approved.",
+          "vi": "Thanh toán gắn với các cột mốc, nên hóa đơn thứ hai đến hạn khi bản beta được phê duyệt.",
+          "highlights": ["milestones"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe an achievement you are proud of",
+          "en": "Finishing my first full marathon was a real milestone for me, because I had trained for almost a year.",
+          "vi": "Hoàn thành cuộc chạy marathon đầu tiên là một cột mốc thật sự với tôi, vì tôi đã luyện tập gần một năm.",
+          "highlights": ["milestone"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and society",
+          "en": "The invention of the printing press was a milestone in the spread of knowledge across Europe.",
+          "vi": "Phát minh ra máy in là một cột mốc trong việc lan truyền tri thức khắp châu Âu.",
+          "highlights": ["milestone"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family",
+          "en": "My nephew said his first word yesterday, and the whole family celebrated the milestone.",
+          "vi": "Hôm qua cháu trai tôi nói tiếng đầu tiên và cả nhà ăn mừng cột mốc đó.",
+          "highlights": ["milestone"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "setback",
+          "meaningVi": "bước lùi, trở ngại",
+          "note": "Something that delays or reverses progress."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "milestone", "partOfSpeech": "NOUN", "meaningVi": "cột mốc" },
+    { "word": "mile", "partOfSpeech": "NOUN", "meaningVi": "dặm" },
+    { "word": "stone", "partOfSpeech": "NOUN", "meaningVi": "hòn đá" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "reach/hit/pass + a milestone",
+      "example": "The app passed a major milestone: one million downloads.",
+      "exampleVi": "Ứng dụng đã vượt một cột mốc lớn: một triệu lượt tải."
+    },
+    {
+      "pattern": "a milestone in/for + noun",
+      "example": "This release is a milestone for the whole company.",
+      "exampleVi": "Bản phát hành này là một cột mốc đối với cả công ty."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The milestone of this project is six months.",
+      "correct": "The timeline of this project is six months.",
+      "explanationVi": "Milestone là một mốc cụ thể, không phải thời gian kéo dài. Khoảng thời gian hoặc lịch trình tổng thể là timeline."
+    },
+    {
+      "incorrect": "We did a milestone yesterday.",
+      "correct": "We reached a milestone yesterday.",
+      "explanationVi": "Cột mốc được \"đạt tới\" (reach, hit, achieve), không dùng \"do\" hay \"make\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "deadline",
+      "explanationVi": "Deadline là hạn chót bắt buộc phải nộp/hoàn thành; milestone là một mốc tiến độ trên đường tới đích, có thể có nhiều milestone trước một deadline.",
+      "example": "The final deadline is in June, but we have a milestone every two weeks."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Used in business, project management and everyday talk about achievements. Understood by everyone; no special register.",
+  "ukUsNote": "No spelling or meaning difference between British and American English.",
+  "mnemonic": "Mile + stone = cột mốc ven đường báo bạn đã đi được bao nhiêu dặm: bạn chưa đến đích, nhưng biết mình đang đi đúng hướng.",
+  "usageNotes": [
+    "Trong kế hoạch, mỗi milestone thường có tiêu chí hoàn thành rõ ràng (definition of done) và ngày dự kiến.",
+    "Dùng \"milestone\" cho cả cột mốc trong đời (kết hôn, tốt nghiệp, đứa trẻ biết đi) và cột mốc kinh doanh."
+  ],
+  "relatedWords": ["timeline", "deadline", "deliverable", "roadmap", "checkpoint"],
+  "tags": ["project-management", "planning"]
+}

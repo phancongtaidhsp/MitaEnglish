@@ -1,0 +1,204 @@
+{
+  "headword": "take ownership",
+  "lemma": "take ownership",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Leadership and mentoring",
+  "subtopic": "Responsibility and initiative",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌteɪk ˈəʊ.nə.ʃɪp/", "us": "/ˌteɪk ˈoʊ.nɚ.ʃɪp/" },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "takes ownership",
+          "pastSimple": "took ownership",
+          "pastParticiple": "taken ownership",
+          "presentParticiple": "taking ownership",
+          "irregular": true
+        },
+        "prepositions": ["of", "for"],
+        "notesVi": "Take là động từ bất quy tắc: take – took – taken. Cấu trúc: take ownership of + việc / dự án (take ownership of the migration) hoặc take ownership for + kết quả / sai sót (take ownership for the delay). Ownership là danh từ không đếm được."
+      },
+      "meaningVi": "Chủ động nhận trách nhiệm, làm chủ một công việc, vấn đề hoặc kết quả từ đầu đến cuối.",
+      "definitionEn": "To decide that a task, problem or result is your responsibility and to make sure it is finished or fixed properly.",
+      "senseNoteVi": "Hàm ý chủ động, không chờ được giao hay nhắc việc. Dùng khi khen người làm việc đến cùng, hoặc khi thừa nhận lỗi của mình. Không đơn thuần là \"sở hữu\" như nghĩa đen của ownership.",
+      "synonyms": [
+        {
+          "word": "take responsibility",
+          "meaningVi": "nhận trách nhiệm",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Often about accepting blame for a mistake; take ownership also includes the idea of driving the work forward.",
+          "example": "The manager took responsibility for the missed deadline."
+        },
+        {
+          "word": "own",
+          "meaningVi": "chịu trách nhiệm hoàn toàn về",
+          "partOfSpeech": "VERB",
+          "note": "Informal business use: \"I'll own this\" is shorter, but only fits spoken or chat style and not formal writing.",
+          "example": "I'll own the rollout plan and report back on Monday."
+        },
+        {
+          "word": "take charge of",
+          "meaningVi": "đảm nhận, đứng ra phụ trách",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Emphasizes leading or controlling a situation; ownership emphasizes caring about the outcome.",
+          "example": "When the manager was away, Linh took charge of the release."
+        },
+        {
+          "word": "step up",
+          "meaningVi": "đứng ra gánh vác",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; describes volunteering when a job needs to be done but does not mention responsibility for the final result.",
+          "example": "Nobody wanted to write the postmortem, so Minh stepped up."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "take ownership of a task",
+          "meaningVi": "làm chủ một nhiệm vụ",
+          "example": "She took ownership of the flaky test suite and fixed it over two sprints.",
+          "exampleVi": "Cô ấy làm chủ bộ test hay lỗi chập chờn và sửa xong sau hai sprint.",
+          "highlights": ["took ownership of"]
+        },
+        {
+          "phrase": "take full ownership",
+          "meaningVi": "hoàn toàn chịu trách nhiệm",
+          "example": "I take full ownership of the mistake and will update the checklist today.",
+          "exampleVi": "Tôi hoàn toàn nhận trách nhiệm về sai sót này và sẽ cập nhật checklist ngay hôm nay.",
+          "highlights": ["take full ownership"]
+        },
+        {
+          "phrase": "encourage people to take ownership",
+          "meaningVi": "khuyến khích mọi người tự chịu trách nhiệm",
+          "example": "Good leaders encourage people to take ownership instead of waiting for instructions.",
+          "exampleVi": "Những người lãnh đạo giỏi khuyến khích mọi người chủ động nhận trách nhiệm thay vì chờ hướng dẫn.",
+          "highlights": ["take ownership"]
+        },
+        {
+          "phrase": "take ownership of the problem",
+          "meaningVi": "nhận trách nhiệm xử lý vấn đề",
+          "example": "Instead of blaming the vendor, he took ownership of the problem and found a workaround.",
+          "exampleVi": "Thay vì đổ lỗi cho nhà cung cấp, anh ấy nhận trách nhiệm xử lý vấn đề và tìm ra giải pháp tạm.",
+          "highlights": ["took ownership of the problem"]
+        },
+        {
+          "phrase": "sense of ownership",
+          "meaningVi": "tinh thần làm chủ",
+          "example": "Letting the team choose its tools gives them a sense of ownership.",
+          "exampleVi": "Để nhóm tự chọn công cụ giúp họ có tinh thần làm chủ.",
+          "highlights": ["sense of ownership"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "What impressed me this year is that you took ownership of the payment service without being asked.",
+          "vi": "Điều khiến tôi ấn tượng năm nay là bạn đã tự đứng ra làm chủ dịch vụ thanh toán mà không cần ai yêu cầu.",
+          "highlights": ["took ownership of"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident follow-up",
+          "en": "Someone needs to take ownership of the action items from the outage, or they will be forgotten.",
+          "vi": "Cần có người nhận trách nhiệm về các đầu việc sau sự cố ngừng dịch vụ, nếu không chúng sẽ bị quên mất.",
+          "highlights": ["take ownership of"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager about a mistake",
+          "en": "I deployed the wrong config, and I want to take ownership of fixing it before users notice.",
+          "vi": "Em đã deploy nhầm file cấu hình, và em muốn nhận trách nhiệm sửa nó trước khi người dùng nhận ra.",
+          "highlights": ["take ownership of"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you were responsible for a project",
+          "en": "In my final year at university, I took ownership of our group project when the team leader dropped out.",
+          "vi": "Vào năm cuối đại học, tôi đứng ra nhận trách nhiệm cho dự án nhóm khi trưởng nhóm bỏ cuộc.",
+          "highlights": ["took ownership of"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education and child development",
+          "en": "Giving children small household duties teaches them to take ownership of their actions from an early age.",
+          "vi": "Giao cho trẻ những việc nhà nhỏ giúp các em học cách chịu trách nhiệm về hành động của mình từ sớm.",
+          "highlights": ["take ownership of"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Neighbours",
+          "en": "Nobody in our building wanted to clean the shared garden until my neighbour took ownership of it last spring.",
+          "vi": "Không ai trong toà nhà muốn dọn khu vườn chung cho đến khi người hàng xóm của tôi nhận trách nhiệm chăm sóc nó vào mùa xuân năm ngoái.",
+          "highlights": ["took ownership of"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "pass the buck",
+          "meaningVi": "đùn đẩy trách nhiệm",
+          "note": "Informal idiom: to blame or give a problem to someone else instead of dealing with it."
+        },
+        {
+          "word": "shift the blame",
+          "meaningVi": "đổ lỗi sang người khác",
+          "note": "To say that another person caused a problem."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "own", "partOfSpeech": "VERB", "meaningVi": "sở hữu; chịu trách nhiệm" },
+    { "word": "owner", "partOfSpeech": "NOUN", "meaningVi": "người sở hữu, người phụ trách" },
+    { "word": "ownership", "partOfSpeech": "NOUN", "meaningVi": "quyền sở hữu; tinh thần làm chủ" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "take ownership of + task / problem / project",
+      "example": "Can you take ownership of the onboarding guide?",
+      "exampleVi": "Bạn có thể nhận làm chủ tài liệu onboarding không?"
+    },
+    {
+      "pattern": "take ownership for + result / mistake",
+      "example": "He took ownership for the delay and apologised to the client.",
+      "exampleVi": "Anh ấy nhận trách nhiệm về sự chậm trễ và xin lỗi khách hàng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will take the ownership of this feature.",
+      "correct": "I will take ownership of this feature.",
+      "explanationVi": "Trong cụm này, ownership không dùng mạo từ the/an. Cần giới từ of (hoặc for) trước việc được nhận."
+    },
+    {
+      "incorrect": "She has the ownership to finish the project on time.",
+      "correct": "She takes ownership of finishing the project on time.",
+      "explanationVi": "Ownership ở đây không phải là \"quyền\" hay \"đặc quyền\"; muốn nói chủ động nhận trách nhiệm thì dùng động từ take, theo sau là of + danh từ hoặc V-ing."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "be the owner of",
+      "explanationVi": "Be the owner of = sở hữu về mặt pháp lý (nhà, công ty, tài sản); take ownership of = tự nhận trách nhiệm xử lý, không cần có quyền sở hữu.",
+      "example": "He is the owner of the café, but his manager takes ownership of daily operations."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Very common business English, in both spoken and written form, and often in company values and performance reviews. It is a positive phrase when it describes someone's initiative.",
+  "ukUsNote": "Used in both British and American English. Americans also say \"own it\" informally; British speakers also use \"take responsibility\" more often in everyday contexts.",
+  "mnemonic": "Take ownership: \"cầm lấy quyền sở hữu\" — như cầm lấy chìa khoá của căn nhà và tự lo mọi việc trong đó.",
+  "usageNotes": [
+    "Dùng khi nói về hành động chủ động; nếu bạn chỉ bị giao việc thì nói \"be assigned\" hoặc \"be responsible for\".",
+    "Khi sai sót, \"I take ownership\" nghe chân thành hơn khi được theo sau bằng kế hoạch sửa cụ thể."
+  ],
+  "relatedWords": ["accountability", "initiative", "responsibility", "proactive", "delegate"],
+  "tags": ["leadership", "responsibility", "initiative"]
+}

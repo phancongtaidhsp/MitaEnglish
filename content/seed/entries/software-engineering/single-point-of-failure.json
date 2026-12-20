@@ -1,0 +1,254 @@
+{
+  "headword": "single point of failure",
+  "lemma": "single point of failure",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "Architecture weaknesses",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌsɪŋ.ɡəl ˌpɔɪnt əv ˈfeɪ.ljə/",
+    "us": "/ˌsɪŋ.ɡəl ˌpɔɪnt əv ˈfeɪl.jɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "single points of failure",
+        "prepositions": [
+          "in",
+          "of"
+        ],
+        "notesVi": "Danh từ đếm được: a single point of failure; số nhiều: single points of failure (viết tắt SPOF). Mẫu: a single point of failure in + hệ thống; eliminate/remove/avoid a single point of failure."
+      },
+      "meaningVi": "Điểm lỗi duy nhất: một thành phần mà nếu hỏng thì cả hệ thống ngừng hoạt động, vì không có phương án thay thế.",
+      "definitionEn": "A part of a system that, if it stops working, causes the whole system to stop, because nothing can take its place.",
+      "senseNoteVi": "Chỉ một THÀNH PHẦN cụ thể (một server, một database, một người duy nhất biết cách vận hành) chứ không phải biện pháp. Cách xử lý thường là dự phòng và nhân bản. Viết tắt SPOF đọc là /ˈspɒf/ hoặc đọc từng chữ cái. Ngoài kỹ thuật còn dùng cho con người/quy trình: \"Ana is a single point of failure on this project.\"",
+      "synonyms": [
+        {
+          "word": "weak link",
+          "meaningVi": "mắt xích yếu",
+          "partOfSpeech": "NOUN",
+          "note": "Informal and general; it can be a person or a part that is weaker than the others, though its failure does not always stop everything.",
+          "example": "The old router was the weak link in our network."
+        },
+        {
+          "word": "bottleneck",
+          "meaningVi": "điểm nghẽn",
+          "partOfSpeech": "NOUN",
+          "note": "A part that slows everything down because it cannot handle the load. A single point of failure causes a total stop, not just slowness.",
+          "example": "The single database writer is a bottleneck during peak hours."
+        },
+        {
+          "word": "Achilles' heel",
+          "meaningVi": "gót chân Achilles",
+          "partOfSpeech": "NOUN",
+          "note": "A literary idiom for a hidden weakness in something strong. It does not need to cause a complete stop.",
+          "example": "Poor documentation is the Achilles' heel of an otherwise excellent product."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a single point of failure",
+          "meaningVi": "điểm lỗi duy nhất",
+          "example": "The load balancer is a single point of failure: if it goes down, the whole site disappears.",
+          "exampleVi": "Load balancer là điểm lỗi duy nhất: nếu nó sập, cả trang web biến mất.",
+          "highlights": [
+            "a single point of failure"
+          ]
+        },
+        {
+          "phrase": "eliminate a single point of failure",
+          "meaningVi": "loại bỏ điểm lỗi duy nhất",
+          "example": "The main goal of this project is to eliminate every single point of failure in the checkout path.",
+          "exampleVi": "Mục tiêu chính của dự án này là loại bỏ mọi điểm lỗi duy nhất trên đường thanh toán.",
+          "highlights": [
+            "eliminate every single point of failure"
+          ]
+        },
+        {
+          "phrase": "avoid a single point of failure",
+          "meaningVi": "tránh điểm lỗi duy nhất",
+          "example": "To avoid a single point of failure, we run the scheduler in two zones.",
+          "exampleVi": "Để tránh điểm lỗi duy nhất, chúng tôi chạy scheduler ở hai zone.",
+          "highlights": [
+            "avoid a single point of failure"
+          ]
+        },
+        {
+          "phrase": "identify single points of failure",
+          "meaningVi": "xác định các điểm lỗi duy nhất",
+          "example": "In the review we identified three single points of failure in the deployment process.",
+          "exampleVi": "Trong buổi review, chúng tôi đã xác định ba điểm lỗi duy nhất trong quy trình triển khai.",
+          "highlights": [
+            "identified three single points of failure"
+          ]
+        },
+        {
+          "phrase": "become a single point of failure",
+          "meaningVi": "trở thành điểm lỗi duy nhất",
+          "example": "A shared configuration service can easily become a single point of failure.",
+          "exampleVi": "Một dịch vụ cấu hình dùng chung rất dễ trở thành điểm lỗi duy nhất.",
+          "highlights": [
+            "become a single point of failure"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "Right now there's only one Redis instance, so it's a single point of failure for every login.",
+          "vi": "Hiện tại chỉ có một instance Redis, nên nó là điểm lỗi duy nhất cho mọi lượt đăng nhập.",
+          "highlights": [
+            "single point of failure"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team planning",
+          "en": "Minh is the only person who knows the billing scripts, which makes him a single point of failure when he's on leave.",
+          "vi": "Minh là người duy nhất biết các script billing, nên khi anh ấy nghỉ phép, anh ấy trở thành điểm lỗi duy nhất.",
+          "highlights": [
+            "single point of failure"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Postmortem",
+          "en": "The outage showed that our shared VPN server was a single point of failure, so we are adding a second one.",
+          "vi": "Sự cố cho thấy server VPN dùng chung là điểm lỗi duy nhất, nên chúng tôi sẽ thêm một server thứ hai.",
+          "highlights": [
+            "single point of failure"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Teamwork",
+          "en": "In a good team, no one should be a single point of failure; knowledge needs to be shared so work continues when someone is absent.",
+          "vi": "Trong một đội tốt, không ai nên là điểm lỗi duy nhất; kiến thức cần được chia sẻ để công việc tiếp tục khi có người vắng mặt.",
+          "highlights": [
+            "single point of failure"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Energy and infrastructure",
+          "en": "A country that relies on one power plant has created a single point of failure that could paralyse its entire economy.",
+          "vi": "Một quốc gia chỉ dựa vào một nhà máy điện đã tạo ra điểm lỗi duy nhất có thể làm tê liệt toàn bộ nền kinh tế.",
+          "highlights": [
+            "single point of failure"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel planning",
+          "en": "Having only one phone with all my tickets felt like a single point of failure, so I printed a backup.",
+          "vi": "Chỉ có một chiếc điện thoại chứa mọi vé khiến tôi thấy như điểm lỗi duy nhất, nên tôi đã in bản dự phòng.",
+          "highlights": [
+            "single point of failure"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "redundancy",
+          "meaningVi": "dự phòng",
+          "note": "Having extra copies so one failure does not stop everything."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "single point of failure",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điểm lỗi duy nhất"
+    },
+    {
+      "word": "SPOF",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "viết tắt của single point of failure"
+    },
+    {
+      "word": "failure",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự cố, hỏng hóc"
+    },
+    {
+      "word": "fail",
+      "partOfSpeech": "VERB",
+      "meaningVi": "hỏng, thất bại"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X is / becomes a single point of failure for + Y",
+      "example": "The shared cache is a single point of failure for the whole API.",
+      "exampleVi": "Cache dùng chung là điểm lỗi duy nhất của toàn bộ API."
+    },
+    {
+      "pattern": "have no single point of failure",
+      "example": "The new design has no single point of failure.",
+      "exampleVi": "Thiết kế mới không có điểm lỗi duy nhất nào."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "a single point of failures",
+      "correct": "a single point of failure",
+      "explanationVi": "Chỉ \"point\" đổi số nhiều: single points of failure; \"failure\" luôn ở số ít."
+    },
+    {
+      "incorrect": "one point failure",
+      "correct": "a single point of failure",
+      "explanationVi": "Cụm cố định gồm \"single point of failure\", không rút gọn."
+    },
+    {
+      "incorrect": "a single point of failure means the system is slow",
+      "correct": "a single point of failure means the whole system stops when it fails",
+      "explanationVi": "Chậm là bottleneck; SPOF nói về việc cả hệ thống ngừng hoạt động."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "bottleneck",
+      "explanationVi": "Bottleneck làm hệ thống chậm vì giới hạn xử lý; single point of failure làm hệ thống ngừng hoàn toàn khi hỏng. Một thành phần có thể là cả hai.",
+      "example": "The only database is both a bottleneck and a single point of failure."
+    },
+    {
+      "word": "fault tolerance",
+      "explanationVi": "Fault tolerance là khả năng chịu lỗi của cả hệ thống; SPOF là tên gọi của một điểm yếu cụ thể làm giảm khả năng đó.",
+      "example": "Removing the single point of failure improved fault tolerance."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard in engineering, security and operations; also used loosely for people and processes. The abbreviation SPOF is common in spoken English among engineers.",
+  "ukUsNote": "Same in British and American English; failure is /ˈfeɪ.ljə/ (UK) and /ˈfeɪl.jɚ/ (US).",
+  "mnemonic": "Hình dung một cây cầu chỉ có MỘT sợi cáp: single (một mình) point (điểm) of failure (hỏng). Đứt sợi đó là cầu sập.",
+  "usageNotes": [
+    "Cách khắc phục điển hình: thêm bản sao (replica), chạy trên nhiều availability zone, failover tự động.",
+    "Khi đánh giá một thiết kế, hãy hỏi: \"What happens if this component dies?\".",
+    "Có thể áp dụng cho con người (bus factor = 1), tài khoản, chứng chỉ, nhà cung cấp."
+  ],
+  "relatedWords": [
+    "redundancy",
+    "failover",
+    "bus factor",
+    "bottleneck",
+    "high availability",
+    "replica"
+  ],
+  "tags": [
+    "reliability",
+    "architecture",
+    "risk"
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "headword": "compromise",
+  "lemma": "compromise",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Negotiation",
+  "subtopic": "Meeting halfway",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈkɒm.prə.maɪz/", "us": "/ˈkɑːm.prə.maɪz/" },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "BOTH",
+        "verbForms": null,
+        "plural": "compromises",
+        "comparative": null,
+        "superlative": null,
+        "prepositions": ["between", "on", "with"],
+        "notesVi": "Danh từ vừa đếm được (a compromise, compromises) vừa không đếm được (willingness to compromise nói chung). Giới từ: a compromise between A and B, a compromise on + vấn đề. Cụm hay gặp: reach / find / make a compromise."
+      },
+      "meaningVi": "Sự thoả hiệp, giải pháp dung hoà trong đó mỗi bên nhượng bộ một phần để đạt thỏa thuận.",
+      "definitionEn": "An agreement in which each side gives up some of what it wanted so that both can accept the result.",
+      "senseNoteVi": "Kết quả ở giữa hai mong muốn, thường mang nghĩa tích cực (thực tế, linh hoạt). Khác negotiate: negotiate là quá trình bàn bạc, còn compromise là kết quả (hoặc hành động nhượng bộ) của quá trình đó.",
+      "synonyms": [
+        {
+          "word": "middle ground",
+          "meaningVi": "điểm chung ở giữa",
+          "partOfSpeech": "NOUN",
+          "note": "Describes a position between two views; compromise also includes the idea of giving something up.",
+          "example": "We found some middle ground between a full rewrite and doing nothing."
+        },
+        {
+          "word": "trade-off",
+          "meaningVi": "sự đánh đổi",
+          "partOfSpeech": "NOUN",
+          "note": "You accept a disadvantage in exchange for an advantage; compromise is about two sides agreeing, trade-off about choices.",
+          "example": "Faster delivery is a trade-off against test coverage."
+        },
+        {
+          "word": "settlement",
+          "meaningVi": "thỏa thuận giải quyết",
+          "partOfSpeech": "NOUN",
+          "note": "Formal, used for ending a dispute, especially legal or financial.",
+          "example": "The two companies reached a settlement and avoided going to court."
+        },
+        {
+          "word": "concession",
+          "meaningVi": "sự nhượng bộ",
+          "partOfSpeech": "NOUN",
+          "note": "One thing given up by one side; a compromise is the overall agreement made by both.",
+          "example": "As a concession, the client agreed to pay half of the fee in advance."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "reach a compromise",
+          "meaningVi": "đạt được thoả hiệp",
+          "example": "After a long debate, the two teams reached a compromise on the release date.",
+          "exampleVi": "Sau cuộc tranh luận dài, hai nhóm đã đạt được thoả hiệp về ngày phát hành.",
+          "highlights": ["reached a compromise"]
+        },
+        {
+          "phrase": "find a compromise",
+          "meaningVi": "tìm ra giải pháp dung hoà",
+          "example": "Let's try to find a compromise that works for design and engineering.",
+          "exampleVi": "Hãy thử tìm một giải pháp dung hoà phù hợp với cả bộ phận thiết kế lẫn kỹ thuật.",
+          "highlights": ["find a compromise"]
+        },
+        {
+          "phrase": "a compromise between",
+          "meaningVi": "sự dung hoà giữa",
+          "example": "The new layout is a compromise between simplicity and flexibility.",
+          "exampleVi": "Bố cục mới là sự dung hoà giữa sự đơn giản và tính linh hoạt.",
+          "highlights": ["a compromise between"]
+        },
+        {
+          "phrase": "a reasonable compromise",
+          "meaningVi": "một thoả hiệp hợp lý",
+          "example": "Working from home on Wednesdays seemed a reasonable compromise to everyone.",
+          "exampleVi": "Làm việc tại nhà vào thứ Tư có vẻ là một thoả hiệp hợp lý với mọi người.",
+          "highlights": ["a reasonable compromise"]
+        },
+        {
+          "phrase": "make a compromise",
+          "meaningVi": "đưa ra sự nhượng bộ, thoả hiệp",
+          "example": "Both of us had to make a compromise to finish the project on time.",
+          "exampleVi": "Cả hai chúng tôi phải thoả hiệp để hoàn thành dự án đúng hạn.",
+          "highlights": ["make a compromise"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning disagreement",
+          "en": "The product owner wanted ten features and we could only build six, so we settled on a compromise of eight with fewer edge cases.",
+          "vi": "Product owner muốn mười tính năng còn chúng ta chỉ làm được sáu, nên chúng ta chốt một thoả hiệp tám tính năng với ít trường hợp biên hơn.",
+          "highlights": ["a compromise"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Remote work policy",
+          "en": "The hybrid schedule is a compromise: staff come to the office twice a week and work remotely the rest of the time.",
+          "vi": "Lịch làm việc kết hợp là một thoả hiệp: nhân viên đến văn phòng hai ngày một tuần và làm từ xa các ngày còn lại.",
+          "highlights": ["a compromise"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a disagreement you solved",
+          "en": "My roommate liked loud music at night, so in the end we came to a compromise: headphones after ten o'clock.",
+          "vi": "Bạn cùng phòng của tôi thích nghe nhạc to vào ban đêm nên cuối cùng chúng tôi đi đến thoả hiệp: dùng tai nghe sau mười giờ.",
+          "highlights": ["a compromise"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "ultimatum",
+          "meaningVi": "tối hậu thư",
+          "note": "A final demand: accept it or face the consequences."
+        },
+        {
+          "word": "deadlock",
+          "meaningVi": "bế tắc",
+          "note": "A situation in which no agreement can be reached."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "compromises",
+          "pastSimple": "compromised",
+          "pastParticiple": "compromised",
+          "presentParticiple": "compromising",
+          "irregular": false
+        },
+        "prepositions": ["on", "with"],
+        "notesVi": "Hai nghĩa chính: (1) nội động từ, nhượng bộ để đạt thoả thuận: compromise with someone on something; (2) ngoại động từ, làm tổn hại (compromise security / quality / integrity). Nghĩa (2) mang nét tiêu cực và hoàn toàn khác nghĩa (1) về hàm ý."
+      },
+      "meaningVi": "Thoả hiệp, nhượng bộ một phần để đạt được thoả thuận chung; hoặc làm suy giảm chất lượng, an toàn.",
+      "definitionEn": "To accept less than you wanted so that an agreement can be made; or, to make something less safe, good or valuable.",
+      "senseNoteVi": "Nghĩa nhượng bộ thường dùng nội động từ (compromise on price). Nghĩa làm suy giảm (compromise the quality / security / a system) dùng ngoại động từ, thường mang hàm ý xấu và rất phổ biến trong bảo mật (a compromised account).",
+      "synonyms": [
+        {
+          "word": "meet halfway",
+          "meaningVi": "nhượng bộ để gặp nhau ở giữa",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal and friendly; usually between two people or sides, each moving towards the other.",
+          "example": "I'll work later hours if you can meet me halfway on the deadline."
+        },
+        {
+          "word": "give and take",
+          "meaningVi": "có đi có lại",
+          "partOfSpeech": "PHRASE",
+          "note": "Describes the general attitude of both sides making small concessions; not a verb, so it needs a structure such as \"it needs some give and take\".",
+          "example": "Any partnership needs some give and take."
+        },
+        {
+          "word": "settle for",
+          "meaningVi": "đành chấp nhận",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Accepting something less good than you hoped for; unlike compromise, it does not need the other side to give up anything.",
+          "example": "We had to settle for a smaller budget this year."
+        },
+        {
+          "word": "undermine",
+          "meaningVi": "làm suy yếu",
+          "partOfSpeech": "VERB",
+          "note": "Matches the \"make worse\" meaning of compromise; it suggests damaging something slowly, often trust or authority.",
+          "example": "Constant last-minute changes undermine the team's confidence."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "compromise on",
+          "meaningVi": "nhượng bộ về",
+          "example": "We can compromise on the colour scheme, but not on accessibility.",
+          "exampleVi": "Chúng ta có thể nhượng bộ về bảng màu, nhưng không thể nhượng bộ về khả năng tiếp cận.",
+          "highlights": ["compromise on"]
+        },
+        {
+          "phrase": "compromise with",
+          "meaningVi": "thoả hiệp với",
+          "example": "She was ready to compromise with the finance team to keep the project alive.",
+          "exampleVi": "Cô ấy sẵn sàng thoả hiệp với nhóm tài chính để giữ cho dự án tiếp tục.",
+          "highlights": ["compromise with"]
+        },
+        {
+          "phrase": "compromise quality",
+          "meaningVi": "làm giảm chất lượng",
+          "example": "Rushing the release would compromise quality and annoy our customers.",
+          "exampleVi": "Vội vàng phát hành sẽ làm giảm chất lượng và làm khách hàng khó chịu.",
+          "highlights": ["compromise quality"]
+        },
+        {
+          "phrase": "compromise security",
+          "meaningVi": "làm suy giảm an ninh",
+          "example": "Sharing the admin password in chat would compromise security for the whole company.",
+          "exampleVi": "Chia sẻ mật khẩu quản trị trong chat sẽ làm suy giảm an ninh của cả công ty.",
+          "highlights": ["compromise security"]
+        },
+        {
+          "phrase": "a compromised account",
+          "meaningVi": "tài khoản bị xâm phạm",
+          "example": "The security team locked a compromised account within minutes.",
+          "exampleVi": "Nhóm bảo mật đã khoá một tài khoản bị xâm phạm chỉ trong vài phút.",
+          "highlights": ["a compromised account"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "I'm willing to compromise on the animation details, but the page must still load in under two seconds.",
+          "vi": "Mình sẵn lòng nhượng bộ về chi tiết hiệu ứng, nhưng trang vẫn phải tải trong chưa đầy hai giây.",
+          "highlights": ["compromise on"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security discussion",
+          "en": "Skipping code review to ship faster could compromise the stability of the whole payment system.",
+          "vi": "Bỏ qua code review để ship nhanh hơn có thể làm suy giảm sự ổn định của cả hệ thống thanh toán.",
+          "highlights": ["compromise"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Relationships",
+          "en": "I think couples have to compromise on small things like where to eat, otherwise they argue all the time.",
+          "vi": "Tôi nghĩ các cặp đôi phải nhượng bộ những chuyện nhỏ như chọn chỗ ăn, nếu không họ sẽ cãi nhau suốt.",
+          "highlights": ["compromise"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Economy and environment",
+          "en": "Governments should not compromise environmental standards simply to attract foreign investment.",
+          "vi": "Chính phủ không nên làm suy giảm các tiêu chuẩn môi trường chỉ để thu hút đầu tư nước ngoài.",
+          "highlights": ["compromise"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a weekend",
+          "en": "I wanted to go hiking and my friend wanted to rest, so we compromised and chose a short walk by the beach.",
+          "vi": "Tôi muốn đi leo núi còn bạn tôi muốn nghỉ ngơi, nên chúng tôi nhượng bộ và chọn một buổi đi dạo ngắn ở bãi biển.",
+          "highlights": ["compromised"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "insist",
+          "meaningVi": "khăng khăng đòi",
+          "note": "To refuse to change your demand."
+        },
+        {
+          "word": "hold firm",
+          "meaningVi": "giữ vững lập trường",
+          "note": "To keep your position and not give anything up."
+        },
+        {
+          "word": "protect",
+          "meaningVi": "bảo vệ",
+          "note": "The opposite of the \"damage\" meaning, used for security or quality."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "compromise", "partOfSpeech": "NOUN", "meaningVi": "sự thoả hiệp" },
+    { "word": "compromise", "partOfSpeech": "VERB", "meaningVi": "thoả hiệp; làm tổn hại" },
+    { "word": "compromising", "partOfSpeech": "ADJECTIVE", "meaningVi": "gây tổn hại danh tiếng (compromising photos)" },
+    { "word": "uncompromising", "partOfSpeech": "ADJECTIVE", "meaningVi": "không khoan nhượng" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "compromise (with + person) on + issue",
+      "example": "They compromised with the landlord on the rent.",
+      "exampleVi": "Họ đã thoả hiệp với chủ nhà về tiền thuê."
+    },
+    {
+      "pattern": "a compromise between + A + and + B",
+      "example": "This plan is a compromise between speed and cost.",
+      "exampleVi": "Kế hoạch này là sự dung hoà giữa tốc độ và chi phí."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We should compromise the price with them.",
+      "correct": "We should compromise with them on the price.",
+      "explanationVi": "Ở nghĩa nhượng bộ, compromise là nội động từ: compromise with + người, on + vấn đề. Nếu dùng compromise + tân ngữ, câu sẽ có nghĩa làm tổn hại thứ đó."
+    },
+    {
+      "incorrect": "The two sides did a compromise.",
+      "correct": "The two sides made a compromise. / The two sides reached a compromise.",
+      "explanationVi": "Collocation đúng là make / reach / find a compromise, không dùng do."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "compromise vs negotiate",
+      "explanationVi": "Negotiate = quá trình trao đổi để đạt thỏa thuận (động từ chỉ cuộc nói chuyện). Compromise = nhượng bộ hoặc kết quả dung hoà đạt được khi hai bên đều nhượng bộ.",
+      "example": "After weeks of negotiating, we agreed on a compromise."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral in all contexts. The noun and the \"give way\" verb meaning are positive or neutral; the \"damage\" meaning (compromise security, a compromised system) is more technical and negative.",
+  "ukUsNote": "Same spelling and meaning in British and American English; the first vowel is /ɒ/ in the UK and /ɑː/ in the US.",
+  "mnemonic": "Com-promise: \"cùng (com) hứa (promise)\" — cả hai bên cùng hứa nhượng bộ một chút để đạt thoả thuận.",
+  "usageNotes": [
+    "Khi dùng như động từ, hãy chú ý nghĩa: \"compromise on X\" là nhượng bộ về X, còn \"compromise X\" là làm hại X.",
+    "Compromise thường là điều tốt trong làm việc nhóm, nhưng có những điều bạn không nên nhượng bộ (non-negotiable), ví dụ an toàn và bảo mật."
+  ],
+  "relatedWords": ["negotiate", "concession", "meet halfway", "middle ground", "trade-off"],
+  "tags": ["negotiation", "agreement", "teamwork"]
+}

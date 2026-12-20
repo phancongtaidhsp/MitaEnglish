@@ -1,0 +1,228 @@
+{
+  "headword": "tightly coupled",
+  "lemma": "tightly coupled",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌtaɪt.li ˈkʌp.əld/",
+    "us": "/ˌtaɪt.li ˈkʌp.əld/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [
+          "to",
+          "with"
+        ],
+        "notesVi": "Tính từ ghép (trạng từ + phân từ quá khứ): the modules are tightly coupled; a tightly coupled system (không gạch nối hoặc có gạch nối đều gặp). Giới từ: tightly coupled to/with sth. Danh từ: tight coupling (sự gắn kết chặt).",
+        "comparative": "more tightly coupled",
+        "superlative": "most tightly coupled"
+      },
+      "meaningVi": "Mô tả các phần của hệ thống phụ thuộc quá nhiều vào chi tiết bên trong của nhau, nên sửa một phần thường buộc phải sửa và phát hành lại các phần còn lại.",
+      "definitionEn": "Describes parts of a system that depend heavily on each other's inner details, so changing one usually forces changes in the others.",
+      "senseNoteVi": "Thường là lời phê bình trong code review và post-mortem: nói về điểm yếu của thiết kế. Ví dụ: hai service dùng chung một bảng database, hoặc UI gọi thẳng vào chi tiết của lớp dữ liệu. Không xấu tuyệt đối: hệ thống nhỏ hoặc cần hiệu năng cao đôi khi chấp nhận gắn kết chặt.",
+      "synonyms": [
+        {
+          "word": "interdependent",
+          "meaningVi": "phụ thuộc lẫn nhau",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Means two or more things rely on each other; it is neutral. Tightly coupled adds the sense that the links are too strong or too detailed.",
+          "example": "The two teams are interdependent, so they plan together every sprint."
+        }
+      ],
+      "synonymException": "\"Interdependent\" is the nearest word but is neutral, and \"entangled\" is informal and stronger. No other common adjective carries the exact technical meaning of strong, detailed dependency between components.",
+      "collocations": [
+        {
+          "phrase": "tightly coupled code",
+          "meaningVi": "code gắn kết chặt",
+          "example": "We can't write unit tests easily because the code is so tightly coupled.",
+          "exampleVi": "Chúng tôi khó viết unit test vì code gắn kết với nhau quá chặt.",
+          "highlights": [
+            "tightly coupled"
+          ]
+        },
+        {
+          "phrase": "tightly coupled systems",
+          "meaningVi": "các hệ thống gắn kết chặt",
+          "example": "Tightly coupled systems are hard to deploy independently.",
+          "exampleVi": "Các hệ thống gắn kết chặt rất khó triển khai độc lập.",
+          "highlights": [
+            "Tightly coupled systems"
+          ]
+        },
+        {
+          "phrase": "be tightly coupled to",
+          "meaningVi": "gắn chặt vào",
+          "example": "The reporting job is tightly coupled to the order table's column names.",
+          "exampleVi": "Job báo cáo gắn chặt vào tên các cột của bảng order.",
+          "highlights": [
+            "tightly coupled to"
+          ]
+        },
+        {
+          "phrase": "become tightly coupled",
+          "meaningVi": "trở nên gắn kết chặt",
+          "example": "Over the years the modules became tightly coupled through shared helpers.",
+          "exampleVi": "Qua nhiều năm các module trở nên gắn kết chặt thông qua các hàm hỗ trợ dùng chung.",
+          "highlights": [
+            "became tightly coupled"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "These two classes are tightly coupled: the checkout class creates the payment client itself, so I can't replace it in tests.",
+          "vi": "Hai class này gắn chặt với nhau: class checkout tự tạo payment client nên tôi không thể thay nó trong test.",
+          "highlights": [
+            "tightly coupled"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-mortem",
+          "en": "The outage spread so fast because our services were tightly coupled; when auth slowed down, everything waiting on it timed out.",
+          "vi": "Sự cố lan nhanh vì các service của chúng ta gắn kết quá chặt; khi auth chậm đi, mọi thứ chờ nó đều bị timeout.",
+          "highlights": [
+            "tightly coupled"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Migration planning",
+          "en": "We can't move the user table alone, because three tightly coupled services read it directly.",
+          "vi": "Chúng ta không thể chuyển riêng bảng user vì có ba service gắn kết chặt đọc trực tiếp từ nó.",
+          "highlights": [
+            "tightly coupled"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a team project",
+          "en": "The project was hard because the tasks were tightly coupled, so I couldn't finish my part until my colleague finished his.",
+          "vi": "Dự án khó vì các công việc gắn với nhau quá chặt, nên tôi không thể xong phần mình cho đến khi đồng nghiệp xong phần của anh ấy.",
+          "highlights": [
+            "tightly coupled"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Global economy",
+          "en": "In a world of tightly coupled economies, a financial crisis in one country can quickly spread to others.",
+          "vi": "Trong một thế giới mà các nền kinh tế gắn kết chặt chẽ, khủng hoảng tài chính ở một nước có thể nhanh chóng lan sang các nước khác.",
+          "highlights": [
+            "tightly coupled"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "loosely coupled",
+          "meaningVi": "ít phụ thuộc",
+          "note": "The opposite: parts talk through simple, stable connections and know little about each other."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "tight",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chặt"
+    },
+    {
+      "word": "tightly",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách chặt chẽ"
+    },
+    {
+      "word": "coupling",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mức độ gắn kết"
+    },
+    {
+      "word": "couple",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gắn kết, ghép đôi"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be tightly coupled to/with sth",
+      "example": "The UI is tightly coupled to the REST format.",
+      "exampleVi": "Giao diện gắn chặt vào định dạng REST."
+    },
+    {
+      "pattern": "a tightly coupled + noun",
+      "example": "A tightly coupled design makes change expensive.",
+      "exampleVi": "Một thiết kế gắn kết chặt khiến việc thay đổi tốn kém."
+    },
+    {
+      "pattern": "too tightly coupled",
+      "example": "The tests are too tightly coupled to the implementation.",
+      "exampleVi": "Các test gắn quá chặt vào cách cài đặt."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The modules are tight coupled.",
+      "correct": "The modules are tightly coupled.",
+      "explanationVi": "Cần trạng từ tightly bổ nghĩa cho phân từ coupled."
+    },
+    {
+      "incorrect": "This is a tightly coupling design.",
+      "correct": "This is a tightly coupled design.",
+      "explanationVi": "Cần quá khứ phân từ coupled với nghĩa bị động (các phần được gắn kết), không dùng -ing."
+    },
+    {
+      "incorrect": "Tight coupled means the system is strong.",
+      "correct": "Tightly coupled means the parts depend too much on each other.",
+      "explanationVi": "Đừng hiểu là \"mạnh, chắc chắn\"; trong thiết kế nó thường là điểm yếu."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "highly cohesive",
+      "explanationVi": "Cohesive nói về mức độ các phần trong cùng một module liên quan với nhau (tốt khi cao); coupled nói về mức độ phụ thuộc giữa các module khác nhau (tốt khi thấp).",
+      "example": "Good design is highly cohesive inside modules and loosely coupled between them."
+    },
+    {
+      "word": "tightly integrated",
+      "explanationVi": "Integrated có thể là điểm mạnh (tích hợp mượt mà); tightly coupled nghiêng về nhấn mạnh rủi ro khó thay đổi.",
+      "example": "The suite is tightly integrated, which is great for users but means we are tightly coupled to one vendor."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Technical, usually critical. Appears in code review, architecture discussion and academic writing about systems; in business or economics the same idea is used for markets and organisations.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Tightly = chặt, coupled = nối. Hai chiếc xe móc vào nhau bằng xích sắt ngắn: xe này phanh gấp, xe kia đâm vào ngay.",
+  "usageNotes": [
+    "Dấu hiệu nhận biết: sửa một chỗ phải sửa nhiều chỗ; không test riêng được một phần.",
+    "Cách giảm: interface, dependency injection, event/queue, API ổn định.",
+    "Đừng chỉ phàn nàn: nên nói rõ \"tightly coupled to what\" và đề xuất cách tách."
+  ],
+  "relatedWords": [
+    "loosely coupled",
+    "decouple",
+    "dependency",
+    "cohesion",
+    "monolith",
+    "interface"
+  ],
+  "tags": [
+    "architecture",
+    "design",
+    "adjective",
+    "code-review"
+  ]
+}

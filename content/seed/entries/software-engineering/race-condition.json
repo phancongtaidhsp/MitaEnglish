@@ -1,0 +1,252 @@
+{
+  "headword": "race condition",
+  "lemma": "race condition",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Concurrency",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈreɪs kənˌdɪʃ.ən/",
+    "us": "/ˈreɪs kənˌdɪʃ.ən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "in",
+          "between"
+        ],
+        "notesVi": "Danh từ ghép đếm được: a race condition, race conditions. Mẫu: a race condition in/between ..., to have/introduce/fix a race condition. Có thể viết ngắn là \"a race\" hoặc \"a race between A and B\" trong nói chuyện.",
+        "plural": "race conditions"
+      },
+      "meaningVi": "Lỗi xảy ra khi kết quả của chương trình phụ thuộc vào thứ tự hoặc thời điểm chạy của nhiều luồng hay tiến trình, mà thứ tự đó không được kiểm soát.",
+      "definitionEn": "A bug where the result depends on which of several threads, processes or requests happens to finish first, because their order is not controlled.",
+      "senseNoteVi": "Một trong những lỗi khó nhất để tái hiện vì nó chỉ xuất hiện khi hai việc \"đua\" nhau theo đúng thứ tự xấu. Thường dẫn đến lỗi chập chờn (intermittent): chạy đúng phần lớn thời gian rồi bất ngờ sai. Cách xử lý: lock, transaction, idempotency, hàng đợi tuần tự.",
+      "synonyms": [
+        {
+          "word": "concurrency bug",
+          "meaningVi": "lỗi đồng thời",
+          "partOfSpeech": "NOUN",
+          "note": "Wider term for any bug caused by running things at the same time; a race condition is one specific kind, other kinds include deadlocks.",
+          "example": "The deadlock is a different concurrency bug from the race we fixed last week."
+        },
+        {
+          "word": "data race",
+          "meaningVi": "tranh chấp dữ liệu",
+          "partOfSpeech": "NOUN",
+          "note": "Narrower: two threads access the same memory at the same time and at least one writes, with no synchronisation. Many race conditions are not data races.",
+          "example": "The Rust compiler prevents data races at compile time."
+        },
+        {
+          "word": "timing bug",
+          "meaningVi": "lỗi phụ thuộc thời điểm",
+          "partOfSpeech": "NOUN",
+          "note": "Informal name for a bug that appears only at certain timings; less precise because not every timing bug involves concurrent actors.",
+          "example": "It looks like a timing bug, because it disappears when I add a log line."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a race condition in",
+          "meaningVi": "một race condition trong",
+          "example": "We found a race condition in the payment webhook handler.",
+          "exampleVi": "Chúng tôi tìm thấy một race condition trong handler webhook thanh toán.",
+          "highlights": [
+            "race condition"
+          ]
+        },
+        {
+          "phrase": "introduce a race condition",
+          "meaningVi": "vô tình gây ra race condition",
+          "example": "Adding the cache introduced a race condition between two updates.",
+          "exampleVi": "Việc thêm cache đã gây ra một race condition giữa hai lần cập nhật.",
+          "highlights": [
+            "introduced a race condition"
+          ]
+        },
+        {
+          "phrase": "fix a race condition",
+          "meaningVi": "sửa một race condition",
+          "example": "We fixed the race condition by taking a lock on the account row.",
+          "exampleVi": "Chúng tôi sửa race condition bằng cách khóa dòng của tài khoản.",
+          "highlights": [
+            "fixed the race condition"
+          ]
+        },
+        {
+          "phrase": "a potential race condition",
+          "meaningVi": "một race condition tiềm ẩn",
+          "example": "Reviewers should flag any potential race condition around shared state.",
+          "exampleVi": "Người review nên đánh dấu mọi race condition tiềm ẩn quanh trạng thái dùng chung.",
+          "highlights": [
+            "potential race condition"
+          ]
+        },
+        {
+          "phrase": "cause a race condition",
+          "meaningVi": "gây ra race condition",
+          "example": "Two clicks in quick succession can cause a race condition on the checkout page.",
+          "exampleVi": "Hai lần bấm liên tiếp nhanh có thể gây ra race condition trên trang thanh toán.",
+          "highlights": [
+            "cause a race condition"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging session",
+          "en": "I suspect a race condition: the job reads the balance before the previous job has finished writing it.",
+          "vi": "Tôi nghi là race condition: job đọc số dư trước khi job trước kịp ghi xong.",
+          "highlights": [
+            "race condition"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This check-then-insert pattern has a race condition; two requests can both pass the check and create duplicates.",
+          "vi": "Mẫu kiểm tra rồi chèn này có race condition; hai request có thể cùng vượt qua bước kiểm tra và tạo bản ghi trùng.",
+          "highlights": [
+            "race condition"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "The root cause was a race condition between the cleanup task and the upload handler, which deleted files that were still being written.",
+          "vi": "Nguyên nhân gốc là race condition giữa tác vụ dọn dẹp và handler upload, khiến các tệp đang ghi dở bị xóa.",
+          "highlights": [
+            "race condition"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem you solved",
+          "en": "The hardest bug I ever fixed was a race condition, because it only happened once in every few hundred tries.",
+          "vi": "Lỗi khó nhất tôi từng sửa là một race condition, vì nó chỉ xảy ra khoảng vài trăm lần thử mới có một lần.",
+          "highlights": [
+            "race condition"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – risks of automation",
+          "en": "In automated trading, a race condition between two systems reacting to the same news can cause sudden price swings that no human intended.",
+          "vi": "Trong giao dịch tự động, một race condition giữa hai hệ thống phản ứng với cùng một tin tức có thể gây dao động giá đột ngột mà không ai chủ ý.",
+          "highlights": [
+            "race condition"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Booking a ticket",
+          "en": "The app sold the same seat to two people, which sounds like a race condition to me.",
+          "vi": "Ứng dụng bán cùng một chỗ ngồi cho hai người, nghe giống một race condition với tôi.",
+          "highlights": [
+            "race condition"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "race",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cuộc đua (race between threads)"
+    },
+    {
+      "word": "race",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chạy đua, tranh nhau (two threads racing)"
+    },
+    {
+      "word": "condition",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điều kiện, tình trạng"
+    },
+    {
+      "word": "deadlock",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bế tắc, một lỗi đồng thời khác"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a race condition between A and B",
+      "example": "There is a race condition between the cache refresh and the write.",
+      "exampleVi": "Có một race condition giữa việc làm mới cache và việc ghi."
+    },
+    {
+      "pattern": "avoid / prevent a race condition",
+      "example": "A unique index prevents the race condition.",
+      "exampleVi": "Một unique index ngăn race condition."
+    },
+    {
+      "pattern": "The code is prone to race conditions",
+      "example": "Shared counters are prone to race conditions.",
+      "exampleVi": "Các bộ đếm dùng chung dễ gặp race condition."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This is a race condition error of network.",
+      "correct": "This is a race condition caused by network delays.",
+      "explanationVi": "Race condition là danh từ ghép; dùng caused by để nói nguyên nhân, không ghép theo kiểu tiếng Việt."
+    },
+    {
+      "incorrect": "The threads are racing condition.",
+      "correct": "The threads are in a race condition. / The threads are racing.",
+      "explanationVi": "Racing là động từ; race condition là danh từ."
+    },
+    {
+      "incorrect": "Race condition means the program runs too fast.",
+      "correct": "Race condition means the result depends on the timing of several actions.",
+      "explanationVi": "Không liên quan đến tốc độ chung; vấn đề là thứ tự không được kiểm soát."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "deadlock",
+      "explanationVi": "Deadlock = hai bên chờ nhau mãi nên chương trình đứng yên; race condition = kết quả sai vì thứ tự không kiểm soát được, chương trình vẫn chạy.",
+      "example": "A deadlock freezes the service; a race condition quietly corrupts data."
+    },
+    {
+      "word": "bug",
+      "explanationVi": "Bug là lỗi nói chung; race condition là một loại lỗi cụ thể do đồng thời.",
+      "example": "Every race condition is a bug, but not every bug is a race condition."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Technical term used in engineering conversation and documentation. Engineers often shorten it to \"a race\" in speech. Outside software it also appears in electronics and in general descriptions of timing problems.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Race = cuộc đua. Hai luồng đua nhau chạm vạch đích (ghi dữ liệu): ai tới trước thì kết quả khác, nên kết quả sai khi thắng thua thay đổi.",
+  "usageNotes": [
+    "Hay đi cùng \"intermittent\" vì lỗi xuất hiện không đều.",
+    "Thêm log có thể làm lỗi biến mất, vì log thay đổi thời điểm.",
+    "Cách tránh phổ biến: lock, transaction, optimistic locking, idempotency key, hàng đợi."
+  ],
+  "relatedWords": [
+    "intermittent",
+    "deadlock",
+    "lock",
+    "thread",
+    "concurrency",
+    "reproduce a bug"
+  ],
+  "tags": [
+    "concurrency",
+    "debugging",
+    "bug"
+  ]
+}

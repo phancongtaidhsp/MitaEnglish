@@ -1,0 +1,237 @@
+{
+  "headword": "appear to",
+  "lemma": "appear to",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Hedging and evaluation",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/əˈpɪə tə/",
+    "us": "/əˈpɪr tə/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "appears",
+          "pastSimple": "appeared",
+          "pastParticiple": "appeared",
+          "presentParticiple": "appearing",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Appear to + động từ nguyên mẫu: It appears to be working. Cũng dùng với cấu trúc It appears that + mệnh đề. Appear to là động từ nối nên không dùng ở thể tiếp diễn. Trong Writing, \"would appear to\" làm câu nhẹ và thận trọng hơn."
+      },
+      "meaningVi": "Có vẻ như, dường như (dùng để nêu một nhận định thận trọng dựa trên những gì quan sát được).",
+      "definitionEn": "Used to say that something seems to be true or to exist, based on what can be seen or understood, though it may not be certain.",
+      "senseNoteVi": "Làm mềm kết luận: nói điều gì \"có vẻ\" đúng thay vì khẳng định chắc chắn. Rất hữu ích khi mô tả biểu đồ hoặc xu hướng (Task 1) và khi nêu nhận định (Task 2).",
+      "synonyms": [
+        {
+          "word": "seem to",
+          "meaningVi": "có vẻ như",
+          "partOfSpeech": "PHRASE",
+          "note": "Almost identical and slightly less formal; seem often reflects a personal impression, appear a visible one.",
+          "example": "The new tax seems to have reduced waste."
+        },
+        {
+          "word": "give the impression of",
+          "meaningVi": "tạo cảm giác là",
+          "partOfSpeech": "PHRASE",
+          "note": "Works with a noun or -ing form and stresses the effect on an observer rather than the fact.",
+          "example": "The graph gives the impression of steady growth."
+        },
+        {
+          "word": "be said to",
+          "meaningVi": "được cho là",
+          "partOfSpeech": "PHRASE",
+          "note": "Reports what others claim, so it hedges by distance; appear to hedges by evidence.",
+          "example": "The method is said to cut costs by half."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "appear to be",
+          "meaningVi": "có vẻ là",
+          "example": "The figures appear to be accurate, although they come from one survey.",
+          "exampleVi": "Các số liệu có vẻ chính xác, dù chúng đến từ một cuộc khảo sát duy nhất.",
+          "highlights": [
+            "appear to be"
+          ]
+        },
+        {
+          "phrase": "appear to have",
+          "meaningVi": "dường như đã",
+          "example": "Cheap flights appear to have increased the number of weekend tourists.",
+          "exampleVi": "Các chuyến bay giá rẻ dường như đã làm tăng số khách du lịch cuối tuần.",
+          "highlights": [
+            "appear to have"
+          ]
+        },
+        {
+          "phrase": "would appear to",
+          "meaningVi": "hình như (rất thận trọng)",
+          "example": "There would appear to be little evidence for this claim.",
+          "exampleVi": "Hình như có rất ít bằng chứng cho khẳng định này.",
+          "highlights": [
+            "would appear to"
+          ]
+        },
+        {
+          "phrase": "it would appear that",
+          "meaningVi": "hình như là",
+          "example": "It would appear that younger voters are less interested in traditional parties.",
+          "exampleVi": "Có vẻ như cử tri trẻ ít quan tâm hơn đến các đảng truyền thống.",
+          "highlights": [
+            "would appear that"
+          ]
+        },
+        {
+          "phrase": "appear to suggest",
+          "meaningVi": "dường như gợi ý",
+          "example": "The data appear to suggest a link between income and diet.",
+          "exampleVi": "Dữ liệu dường như gợi ý một mối liên hệ giữa thu nhập và chế độ ăn.",
+          "highlights": [
+            "appear to suggest"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel",
+          "en": "The error rate appears to be dropping since the rollback, but let us wait for another hour of data.",
+          "vi": "Tỷ lệ lỗi dường như đang giảm kể từ lần rollback, nhưng hãy chờ thêm một giờ dữ liệu.",
+          "highlights": [
+            "appears to be"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer call",
+          "en": "The client appears to have misunderstood the delivery date, so I will resend the schedule.",
+          "vi": "Khách hàng dường như hiểu nhầm ngày giao hàng, nên tôi sẽ gửi lại lịch trình.",
+          "highlights": [
+            "appears to have"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology",
+          "en": "People appear to spend more time on their phones than with family, which I find a bit sad.",
+          "vi": "Mọi người dường như dành nhiều thời gian cho điện thoại hơn là cho gia đình, điều mà tôi thấy hơi buồn.",
+          "highlights": [
+            "appear to"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Task 1 – Line graph",
+          "en": "Sales of electric bicycles appear to have risen sharply after 2018, although the chart does not explain why.",
+          "vi": "Doanh số xe đạp điện dường như đã tăng mạnh sau năm 2018, dù biểu đồ không giải thích lý do.",
+          "highlights": [
+            "appear to"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weather",
+          "en": "The storm appears to be moving north, so our trip to the beach might still go ahead.",
+          "vi": "Cơn bão dường như đang đi về phía bắc, nên chuyến đi biển của chúng tôi có thể vẫn diễn ra.",
+          "highlights": [
+            "appears to be"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "clearly",
+          "meaningVi": "rõ ràng",
+          "note": "Used when something is obviously true, with no hedging."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "appear",
+      "partOfSpeech": "VERB",
+      "meaningVi": "xuất hiện; có vẻ"
+    },
+    {
+      "word": "appearance",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "vẻ ngoài; sự xuất hiện"
+    },
+    {
+      "word": "apparent",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "rõ ràng; bề ngoài"
+    },
+    {
+      "word": "apparently",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "nghe nói; có vẻ như"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "subject + appear(s) to + verb",
+      "example": "The policy appears to work in small towns.",
+      "exampleVi": "Chính sách này dường như hiệu quả ở các thị trấn nhỏ."
+    },
+    {
+      "pattern": "it appears that + clause",
+      "example": "It appears that the study used a very small sample.",
+      "exampleVi": "Có vẻ nghiên cứu đã dùng một mẫu rất nhỏ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The results are appearing to improve.",
+      "correct": "The results appear to be improving.",
+      "explanationVi": "Appear (nghĩa có vẻ) không dùng ở thì tiếp diễn; hãy chia appear ở thì đơn và đặt thể tiếp diễn sau to be."
+    },
+    {
+      "incorrect": "He appears being tired.",
+      "correct": "He appears to be tired.",
+      "explanationVi": "Sau appear dùng to + động từ nguyên mẫu, không dùng -ing."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "apparently",
+      "explanationVi": "Apparently là trạng từ nghĩa \"nghe nói / có vẻ\" và đôi khi ám chỉ không chắc hoặc tin đồn; appear to là động từ nối trong câu.",
+      "example": "Apparently, the shop has closed down."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Trang trọng hơn seem to một chút, rất hợp với văn viết học thuật và báo cáo.",
+  "ukUsNote": "Không khác biệt đáng kể. Phát âm US có /r/ ở cuối âm tiết đầu: /əˈpɪr/.",
+  "mnemonic": "Appear = hiện ra trước mắt: \"appear to\" là điều hiện ra trước mắt mình, chưa chắc là sự thật.",
+  "usageNotes": [
+    "Dùng would appear to khi muốn rất thận trọng.",
+    "Tránh dùng quá nhiều trong một đoạn: xen kẽ với seem to, tend to."
+  ],
+  "relatedWords": [
+    "seem to",
+    "apparently",
+    "tend to",
+    "suggest",
+    "indicate"
+  ],
+  "tags": [
+    "hedging",
+    "academic",
+    "graph"
+  ]
+}

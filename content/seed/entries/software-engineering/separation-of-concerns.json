@@ -1,0 +1,228 @@
+{
+  "headword": "separation of concerns",
+  "lemma": "separation of concerns",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌsep.əˈreɪ.ʃən əv kənˈsɜːnz/",
+    "us": "/ˌsep.əˈreɪ.ʃən əv kənˈsɝːnz/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "between"
+        ],
+        "notesVi": "Cụm danh từ không đếm được, thường dùng không mạo từ: separation of concerns (không nói a separation of concerns). Viết tắt SoC. Mẫu thường gặp: follow / violate / apply separation of concerns; separation of concerns between A and B."
+      },
+      "meaningVi": "Nguyên tắc thiết kế: chia chương trình thành các phần, mỗi phần chỉ lo một mối quan tâm hoặc trách nhiệm riêng, để dễ hiểu, dễ sửa và dễ kiểm thử.",
+      "definitionEn": "A design principle of dividing a program into parts so that each part deals with one clear responsibility.",
+      "senseNoteVi": "Nguyên tắc nền tảng của thiết kế phần mềm, hay được nhắc trong code review khi một hàm hay lớp làm quá nhiều việc (vừa truy vấn dữ liệu vừa định dạng giao diện). Ví dụ kinh điển: tách giao diện, logic nghiệp vụ và truy cập dữ liệu. Cũng dùng nghĩa rộng cho cách tổ chức công việc.",
+      "synonyms": [
+        {
+          "word": "single responsibility",
+          "meaningVi": "trách nhiệm đơn lẻ",
+          "partOfSpeech": "NOUN",
+          "note": "The S in SOLID. It is narrower: it says one class or module should have one reason to change, while separation of concerns is the wider idea that applies at every level.",
+          "example": "The class breaks the single responsibility rule because it also sends emails."
+        },
+        {
+          "word": "modularity",
+          "meaningVi": "tính mô-đun",
+          "partOfSpeech": "NOUN",
+          "note": "The quality of being built from separate modules. It describes the result; separation of concerns describes the principle that guides how to split.",
+          "example": "Modularity makes it easy to replace one part of the app."
+        },
+        {
+          "word": "division of responsibilities",
+          "meaningVi": "phân chia trách nhiệm",
+          "partOfSpeech": "NOUN",
+          "note": "Plain-English description that works for teams and people as well as code, but is not a fixed technical term.",
+          "example": "A clear division of responsibilities stops the two teams from overlapping."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "follow separation of concerns",
+          "meaningVi": "tuân thủ nguyên tắc tách biệt mối quan tâm",
+          "example": "The new service doesn't follow separation of concerns: it validates, saves and emails in a single function.",
+          "exampleVi": "Service mới không tuân thủ nguyên tắc tách biệt mối quan tâm: nó xác thực, lưu và gửi email trong một hàm.",
+          "highlights": [
+            "follow separation of concerns"
+          ]
+        },
+        {
+          "phrase": "violate separation of concerns",
+          "meaningVi": "vi phạm nguyên tắc tách biệt mối quan tâm",
+          "example": "Putting SQL inside a React component violates separation of concerns.",
+          "exampleVi": "Đặt SQL bên trong một React component là vi phạm nguyên tắc tách biệt mối quan tâm.",
+          "highlights": [
+            "violates separation of concerns"
+          ]
+        },
+        {
+          "phrase": "good separation of concerns",
+          "meaningVi": "sự tách biệt mối quan tâm tốt",
+          "example": "The codebase has good separation of concerns, so I found the bug in minutes.",
+          "exampleVi": "Codebase có sự tách biệt mối quan tâm tốt nên tôi tìm ra lỗi chỉ trong vài phút.",
+          "highlights": [
+            "good separation of concerns"
+          ]
+        },
+        {
+          "phrase": "a clean separation of concerns",
+          "meaningVi": "sự phân tách rõ ràng",
+          "example": "We want a clean separation of concerns between the API layer and the domain logic.",
+          "exampleVi": "Chúng tôi muốn một sự phân tách rõ ràng giữa tầng API và logic nghiệp vụ.",
+          "highlights": [
+            "clean separation of concerns"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This controller parses the request, applies discounts and writes to the database; let's improve the separation of concerns by moving the discount rules into a service.",
+          "vi": "Controller này phân tích request, áp dụng giảm giá và ghi vào cơ sở dữ liệu; hãy cải thiện việc tách biệt mối quan tâm bằng cách chuyển luật giảm giá sang một service.",
+          "highlights": [
+            "separation of concerns"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Onboarding a new teammate",
+          "en": "The main idea in this repo is separation of concerns: routes handle HTTP, services hold the rules and repositories talk to the database.",
+          "vi": "Ý tưởng chính trong repo này là tách biệt mối quan tâm: route lo HTTP, service giữ các quy tắc và repository làm việc với cơ sở dữ liệu.",
+          "highlights": [
+            "separation of concerns"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "Without separation of concerns, every new feature touches ten files and nobody dares to refactor.",
+          "vi": "Không có sự tách biệt mối quan tâm, mỗi tính năng mới đều chạm đến mười tệp và không ai dám refactor.",
+          "highlights": [
+            "separation of concerns"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Organising work",
+          "en": "In a restaurant kitchen there is a kind of separation of concerns: one person cooks, another washes up and someone else serves, so nobody is confused about their job.",
+          "vi": "Trong bếp nhà hàng có một kiểu tách biệt trách nhiệm: một người nấu, người khác rửa bát và người khác phục vụ, nên không ai lẫn lộn công việc của mình.",
+          "highlights": [
+            "separation of concerns"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government – public administration",
+          "en": "A clear separation of concerns between local and national authorities prevents duplicated effort, although it requires good communication to work well.",
+          "vi": "Sự phân chia trách nhiệm rõ ràng giữa chính quyền địa phương và trung ương giúp tránh việc làm trùng lặp, dù cần giao tiếp tốt để vận hành hiệu quả.",
+          "highlights": [
+            "separation of concerns"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "separate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tách ra"
+    },
+    {
+      "word": "separation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tách biệt"
+    },
+    {
+      "word": "concern",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mối quan tâm, phạm vi trách nhiệm trong thiết kế"
+    },
+    {
+      "word": "separate",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "riêng biệt"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "separation of concerns between A and B",
+      "example": "There is little separation of concerns between the view and the model.",
+      "exampleVi": "Có rất ít sự tách biệt mối quan tâm giữa view và model."
+    },
+    {
+      "pattern": "for the sake of separation of concerns",
+      "example": "We moved logging out for the sake of separation of concerns.",
+      "exampleVi": "Chúng tôi chuyển phần log ra ngoài vì lợi ích của việc tách biệt mối quan tâm."
+    },
+    {
+      "pattern": "lack / violate / enforce separation of concerns",
+      "example": "The linter enforces separation of concerns across layers.",
+      "exampleVi": "Linter áp đặt việc tách biệt mối quan tâm giữa các tầng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This function has a lot of concerns, so it breaks separation of concern.",
+      "correct": "This function has too many concerns, so it breaks separation of concerns.",
+      "explanationVi": "Cụm cố định dùng concerns (số nhiều) vì nó chỉ nhiều mối quan tâm khác nhau."
+    },
+    {
+      "incorrect": "We use a separation of concerns in this project.",
+      "correct": "We follow separation of concerns in this project.",
+      "explanationVi": "Đây là danh từ không đếm được dùng như nguyên tắc, thường không có mạo từ a."
+    },
+    {
+      "incorrect": "Separation of concerns means we separate the team into two.",
+      "correct": "Separation of concerns is about dividing responsibilities in the design.",
+      "explanationVi": "Cụm này là nguyên tắc thiết kế, không chỉ là việc chia người hay chia nhóm."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "single responsibility principle",
+      "explanationVi": "SRP hẹp hơn: mỗi class hoặc module chỉ nên có một lý do để thay đổi. Separation of concerns là ý tưởng rộng hơn, áp dụng cả ở tầng kiến trúc.",
+      "example": "The single responsibility principle applies to one class; separation of concerns also applies to whole layers."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard technical term in software books, interviews and design reviews. Often abbreviated to SoC in writing. The idea can be applied to any organised system, so it also appears in management and public-administration writing.",
+  "ukUsNote": "Same in British and American English. Only the pronunciation of the r in \"concerns\" differs.",
+  "mnemonic": "Separation = tách ra, concerns = mối bận tâm. Mỗi phần của chương trình chỉ nên \"bận tâm\" đến một chuyện, như mỗi người trong bếp chỉ lo một món.",
+  "usageNotes": [
+    "Dùng như tiêu chí review: \"This violates separation of concerns\" là một nhận xét phổ biến.",
+    "Thường đi cùng layers (presentation / business / data) và các mẫu MVC, MVVM.",
+    "Tách quá mức cũng gây khó hiểu; hãy tách khi mỗi phần thật sự có lý do thay đổi riêng."
+  ],
+  "relatedWords": [
+    "single responsibility",
+    "modularity",
+    "cohesion",
+    "loosely coupled",
+    "layered architecture",
+    "abstraction"
+  ],
+  "tags": [
+    "architecture",
+    "design-principle",
+    "code-quality"
+  ]
+}

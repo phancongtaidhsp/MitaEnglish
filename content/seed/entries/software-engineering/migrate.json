@@ -1,0 +1,395 @@
+{
+  "headword": "migrate",
+  "lemma": "migrate",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Migration",
+  "subtopic": "Moving systems and data",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/maɪˈɡreɪt/",
+    "us": "/ˈmaɪ.ɡreɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "migrates",
+          "pastSimple": "migrated",
+          "pastParticiple": "migrated",
+          "presentParticiple": "migrating",
+          "irregular": false
+        },
+        "prepositions": [
+          "to",
+          "from"
+        ],
+        "notesVi": "Dùng được cả ngoại động từ (migrate the data to PostgreSQL) và nội động từ (We migrated to PostgreSQL). Mẫu: migrate + thứ gì + from A to B; migrate to + hệ thống mới. Danh từ: migration."
+      },
+      "meaningVi": "Chuyển (dữ liệu, hệ thống, ứng dụng, người dùng) từ nền tảng, phiên bản hoặc môi trường này sang nơi khác.",
+      "definitionEn": "To move data, software, a system or users from one platform, version or environment to another.",
+      "senseNoteVi": "Rất phổ biến trong kỹ thuật: migrate a database, migrate to the cloud, migrate from Python 2 to 3. Ngụ ý một quá trình có kế hoạch, thường gồm nhiều bước và có rủi ro mất dữ liệu hay gián đoạn, nên đi kèm kế hoạch rollback.",
+      "synonyms": [
+        {
+          "word": "move",
+          "meaningVi": "chuyển",
+          "partOfSpeech": "VERB",
+          "note": "The everyday general word. It does not suggest a planned, multi-step technical process.",
+          "example": "We moved the images to a cheaper storage bucket."
+        },
+        {
+          "word": "port",
+          "meaningVi": "chuyển (code) sang nền tảng khác",
+          "partOfSpeech": "VERB",
+          "note": "Means adapting code so it runs on another platform or language, not just moving it.",
+          "example": "They ported the desktop tool to run in a browser."
+        },
+        {
+          "word": "transfer",
+          "meaningVi": "chuyển giao",
+          "partOfSpeech": "VERB",
+          "note": "Moves something from one place or owner to another, often a file or responsibility. It does not suggest changing platform.",
+          "example": "Please transfer the files to the shared drive."
+        },
+        {
+          "word": "switch",
+          "meaningVi": "chuyển đổi",
+          "partOfSpeech": "VERB",
+          "note": "Simple and common: \"switch to\" a new tool. It focuses on the change of choice, not on moving existing data.",
+          "example": "We switched to a different logging library last month."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "migrate data",
+          "meaningVi": "di chuyển dữ liệu",
+          "example": "We need to migrate the customer data without losing any history.",
+          "exampleVi": "Chúng ta cần di chuyển dữ liệu khách hàng mà không làm mất lịch sử nào.",
+          "highlights": [
+            "migrate the customer data"
+          ]
+        },
+        {
+          "phrase": "migrate to the cloud",
+          "meaningVi": "chuyển lên đám mây",
+          "example": "The bank plans to migrate most of its systems to the cloud within three years.",
+          "exampleVi": "Ngân hàng dự định chuyển phần lớn hệ thống lên đám mây trong vòng ba năm.",
+          "highlights": [
+            "migrate most of its systems to the cloud"
+          ]
+        },
+        {
+          "phrase": "migrate from A to B",
+          "meaningVi": "chuyển từ A sang B",
+          "example": "They migrated from a monolith to microservices over two years.",
+          "exampleVi": "Họ đã chuyển từ kiến trúc nguyên khối sang microservices trong hai năm.",
+          "highlights": [
+            "migrated from a monolith to microservices"
+          ]
+        },
+        {
+          "phrase": "migrate a database",
+          "meaningVi": "migrate cơ sở dữ liệu",
+          "example": "Migrating a database with billions of rows requires careful planning.",
+          "exampleVi": "Migrate một cơ sở dữ liệu có hàng tỷ dòng đòi hỏi lập kế hoạch cẩn thận.",
+          "highlights": [
+            "Migrating a database"
+          ]
+        },
+        {
+          "phrase": "gradually migrate",
+          "meaningVi": "migrate dần dần",
+          "example": "We gradually migrated users to the new API, starting with five percent.",
+          "exampleVi": "Chúng tôi migrate người dùng sang API mới một cách dần dần, bắt đầu từ năm phần trăm.",
+          "highlights": [
+            "gradually migrated users"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Migration planning",
+          "en": "We will migrate the orders table in small batches overnight, and keep the old table read-only until we are sure everything matches.",
+          "vi": "Chúng ta sẽ migrate bảng orders theo từng lô nhỏ qua đêm, và giữ bảng cũ ở chế độ chỉ đọc cho đến khi chắc chắn mọi thứ khớp.",
+          "highlights": [
+            "migrate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture meeting",
+          "en": "Once all clients have migrated to the new endpoint, we can finally turn off the legacy service.",
+          "vi": "Khi tất cả client đã chuyển sang endpoint mới, cuối cùng chúng ta có thể tắt service cũ.",
+          "highlights": [
+            "migrated"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Stand-up",
+          "en": "I'm migrating our build pipeline from Jenkins to GitHub Actions, and two of the five repositories are already done.",
+          "vi": "Tôi đang chuyển pipeline build từ Jenkins sang GitHub Actions, và hai trong năm repository đã xong.",
+          "highlights": [
+            "migrating"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone upgrade",
+          "en": "I migrated all my photos to the new phone before selling the old one.",
+          "vi": "Tôi đã chuyển toàn bộ ảnh sang điện thoại mới trước khi bán chiếc cũ.",
+          "highlights": [
+            "migrated"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "stay / remain",
+          "meaningVi": "ở lại, giữ nguyên",
+          "note": "To not move or change; used when a system stays on the old platform."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "migrates",
+          "pastSimple": "migrated",
+          "pastParticiple": "migrated",
+          "presentParticiple": "migrating",
+          "irregular": false
+        },
+        "prepositions": [
+          "to",
+          "from",
+          "for"
+        ],
+        "notesVi": "Nội động từ: không có tân ngữ trực tiếp (Birds migrate south; Many villagers migrated to cities). Mẫu: migrate to + nơi, migrate from + nơi, migrate for + mục đích (migrate for work)."
+      },
+      "meaningVi": "Di cư, di trú: (động vật) di chuyển theo mùa đến nơi khác; (người) chuyển đến sống ở vùng hoặc nước khác, thường để tìm việc hay cuộc sống tốt hơn.",
+      "definitionEn": "To move from one region or country to another, either regularly with the seasons (animals) or to live and work elsewhere (people).",
+      "senseNoteVi": "Dùng nhiều trong IELTS Writing với chủ đề đô thị hóa, di cư lao động, môi trường. Migrate nhấn vào việc di chuyển; \"emigrate\" là rời quê hương, \"immigrate\" là đến sống ở nước khác.",
+      "synonyms": [
+        {
+          "word": "move",
+          "meaningVi": "chuyển (nơi ở)",
+          "partOfSpeech": "VERB",
+          "note": "The everyday word and less formal; it carries no idea of a large movement of people or seasons.",
+          "example": "My cousin moved to Hanoi for a new job."
+        },
+        {
+          "word": "emigrate",
+          "meaningVi": "di cư (rời đất nước)",
+          "partOfSpeech": "VERB",
+          "note": "Focuses on leaving your own country to live in another; migrate may be inside the same country.",
+          "example": "Many engineers emigrated to Canada in search of better pay."
+        },
+        {
+          "word": "relocate",
+          "meaningVi": "chuyển địa điểm (sống/làm việc)",
+          "partOfSpeech": "VERB",
+          "note": "Common for companies and employees moving to a new city for work; formal and neutral.",
+          "example": "The company relocated its head office to Da Nang."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "migrate south / north",
+          "meaningVi": "di cư về phương nam/bắc",
+          "example": "Many bird species migrate south before winter.",
+          "exampleVi": "Nhiều loài chim di cư về phía nam trước mùa đông.",
+          "highlights": [
+            "migrate south"
+          ]
+        },
+        {
+          "phrase": "migrate to cities",
+          "meaningVi": "di cư lên thành phố",
+          "example": "Young people continue to migrate to cities in search of better jobs.",
+          "exampleVi": "Giới trẻ tiếp tục di cư lên thành phố để tìm việc tốt hơn.",
+          "highlights": [
+            "migrate to cities"
+          ]
+        },
+        {
+          "phrase": "migrate for work",
+          "meaningVi": "di cư để làm việc",
+          "example": "Millions of workers migrate for work every year.",
+          "exampleVi": "Hàng triệu lao động di cư để làm việc mỗi năm.",
+          "highlights": [
+            "migrate for work"
+          ]
+        },
+        {
+          "phrase": "migrate abroad",
+          "meaningVi": "di cư ra nước ngoài",
+          "example": "Some skilled graduates choose to migrate abroad after finishing their studies.",
+          "exampleVi": "Một số sinh viên giỏi chọn di cư ra nước ngoài sau khi học xong.",
+          "highlights": [
+            "migrate abroad"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Hiring discussion",
+          "en": "A few of our best engineers migrated abroad last year, so we need a stronger plan for keeping talent in Da Nang.",
+          "vi": "Một vài kỹ sư giỏi nhất của chúng ta đã ra nước ngoài năm ngoái, nên chúng ta cần kế hoạch giữ chân nhân tài ở Đà Nẵng tốt hơn.",
+          "highlights": [
+            "migrated abroad"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team lunch conversation",
+          "en": "Many of my colleagues migrated from smaller provinces to Da Nang because the tech scene here is growing quickly.",
+          "vi": "Nhiều đồng nghiệp của tôi đã chuyển từ các tỉnh nhỏ về Đà Nẵng vì ngành công nghệ ở đây phát triển nhanh.",
+          "highlights": [
+            "migrated"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Cities and countryside",
+          "en": "In Vietnam, lots of young people migrate to big cities because there are more jobs and better schools.",
+          "vi": "Ở Việt Nam, nhiều người trẻ di cư lên các thành phố lớn vì có nhiều việc làm và trường học tốt hơn.",
+          "highlights": [
+            "migrate"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – wildlife",
+          "en": "Climate change is disrupting the routes along which many species migrate, which threatens their survival.",
+          "vi": "Biến đổi khí hậu đang làm xáo trộn các tuyến đường mà nhiều loài di cư, đe dọa sự sống còn của chúng.",
+          "highlights": [
+            "migrate"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Nature walk",
+          "en": "Every autumn the storks migrate over our town, and we go out to watch them.",
+          "vi": "Mỗi mùa thu, đàn cò di cư bay qua thị trấn chúng tôi và chúng tôi ra xem.",
+          "highlights": [
+            "migrate"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "settle",
+          "meaningVi": "định cư",
+          "note": "To make a permanent home somewhere."
+        },
+        {
+          "word": "stay",
+          "meaningVi": "ở lại",
+          "note": "To remain where you are."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "migrate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chuyển, di cư"
+    },
+    {
+      "word": "migration",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự di chuyển, đợt migration; sự di cư"
+    },
+    {
+      "word": "migrant",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người di cư"
+    },
+    {
+      "word": "migratory",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "di cư theo mùa (migratory birds)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "migrate + noun + from A to B",
+      "example": "We migrated the user profiles from MySQL to PostgreSQL.",
+      "exampleVi": "Chúng tôi đã migrate hồ sơ người dùng từ MySQL sang PostgreSQL."
+    },
+    {
+      "pattern": "migrate to + new thing",
+      "example": "Our team migrated to TypeScript over six months.",
+      "exampleVi": "Team chúng tôi đã chuyển sang TypeScript trong sáu tháng."
+    },
+    {
+      "pattern": "be migrated + to",
+      "example": "All the services will be migrated to Kubernetes by June.",
+      "exampleVi": "Tất cả service sẽ được chuyển sang Kubernetes trước tháng Sáu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We migrated to from MySQL to PostgreSQL.",
+      "correct": "We migrated from MySQL to PostgreSQL.",
+      "explanationVi": "Chỉ dùng một cấu trúc: migrate from A to B, hoặc migrate to B."
+    },
+    {
+      "incorrect": "Many people migrate in the city.",
+      "correct": "Many people migrate to the city.",
+      "explanationVi": "Chỉ hướng đến dùng \"to\", không dùng \"in\"."
+    },
+    {
+      "incorrect": "We did a migrate last night.",
+      "correct": "We did a migration last night.",
+      "explanationVi": "\"Migrate\" là động từ; danh từ chỉ sự kiện là \"migration\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "immigrate / emigrate",
+      "explanationVi": "Emigrate = rời đất nước mình; immigrate = đến sống ở nước khác. Migrate là từ chung, có thể di chuyển trong nội bộ một nước hoặc theo mùa.",
+      "example": "Birds migrate; people may emigrate from one country and immigrate to another."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Sense 1 is everyday technical English. Sense 2 is neutral to formal and common in news, geography and academic writing.",
+  "ukUsNote": "Same spelling in both varieties. Stress differs: UK often /maɪˈɡreɪt/, US often /ˈmaɪ.ɡreɪt/, though both stress patterns occur in both varieties.",
+  "mnemonic": "Hình dung đàn chim di cư (migrate) bay theo đội hình: cả đàn, cả hệ thống, được chuyển sang một nơi mới, có kế hoạch và có nguy cơ lạc đường.",
+  "usageNotes": [
+    "Một database migration thường có script \"up\" (áp dụng) và \"down\" (hoàn tác).",
+    "Trong engineering, \"migrate\" gần như luôn ngụ ý có kế hoạch rollback; từ \"move\" nghe đơn giản hơn thực tế.",
+    "Nghĩa di cư thường xuất hiện trong IELTS về đô thị hóa và lao động nhập cư."
+  ],
+  "relatedWords": [
+    "migration",
+    "rollback",
+    "legacy",
+    "cutover",
+    "backfill",
+    "relocate",
+    "emigrate"
+  ],
+  "tags": [
+    "migration",
+    "database",
+    "cloud",
+    "ielts"
+  ]
+}

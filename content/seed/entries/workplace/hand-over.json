@@ -1,0 +1,213 @@
+{
+  "headword": "hand over",
+  "lemma": "hand over",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stand-ups and updates",
+  "subtopic": "Transferring work and responsibility",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌhænd ˈəʊ.vər/", "us": "/ˌhænd ˈoʊ.vɚ/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "hands over",
+          "pastSimple": "handed over",
+          "pastParticiple": "handed over",
+          "presentParticiple": "handing over",
+          "irregular": false
+        },
+        "prepositions": ["to"],
+        "notesVi": "Cụm động từ tách được: hand over the project / hand the project over. Khi tân ngữ là đại từ thì phải tách: hand it over. Người nhận đi sau \"to\": hand over the keys to Minh. Danh từ tương ứng: a handover (UK/US đều dùng), hoặc \"hand-over\"."
+      },
+      "meaningVi": "Bàn giao: chuyển công việc, trách nhiệm, quyền kiểm soát hoặc đồ vật cho người khác để họ tiếp quản.",
+      "definitionEn": "To give responsibility for something, or control of it, to another person so that they take it from you.",
+      "senseNoteVi": "Dùng nhiều khi chuyển giao công việc trước kỳ nghỉ, khi đổi người phụ trách, đổi ca trực hay rời công ty. Có thể cho cả vật cụ thể (chìa khóa, tài liệu). Cũng dùng khi giao nộp thứ gì đó cho cơ quan có thẩm quyền: hand over the documents to the police. Khác với \"hand in\" (nộp bài).",
+      "synonyms": [
+        {
+          "word": "pass on",
+          "meaningVi": "chuyển giao, chuyển tiếp",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Less formal and can mean passing information or a message, as well as work. Hand over suggests a clearer transfer of responsibility.",
+          "example": "I'll pass the ticket on to the infrastructure team."
+        },
+        {
+          "word": "transfer",
+          "meaningVi": "chuyển giao",
+          "partOfSpeech": "VERB",
+          "note": "More formal and neutral. It is used for moving ownership, data, money or staff, and has no sense of one person giving to another face to face.",
+          "example": "The ownership of the repository was transferred to the platform team."
+        },
+        {
+          "word": "delegate",
+          "meaningVi": "ủy quyền, giao việc",
+          "partOfSpeech": "VERB",
+          "note": "Usually a manager giving a task to someone else while still being accountable. Hand over often means giving up the work completely.",
+          "example": "She delegated the weekly report to a junior analyst."
+        },
+        {
+          "word": "turn over",
+          "meaningVi": "giao lại, bàn giao",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Mostly American. It is used for giving control or evidence to someone, as in turning over work to a colleague.",
+          "example": "Before leaving, he turned the on-call duty over to Hana."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "hand over responsibility",
+          "meaningVi": "bàn giao trách nhiệm",
+          "example": "Anna will hand over responsibility for the billing service when she moves to the new team.",
+          "exampleVi": "Anna sẽ bàn giao trách nhiệm về dịch vụ thanh toán khi cô ấy chuyển sang nhóm mới.",
+          "highlights": ["hand over responsibility"]
+        },
+        {
+          "phrase": "hand over to",
+          "meaningVi": "bàn giao cho",
+          "example": "I'll hand over to the evening shift at six and write down the open issues.",
+          "exampleVi": "Tôi sẽ bàn giao cho ca tối lúc sáu giờ và ghi lại các vấn đề còn mở.",
+          "highlights": ["hand over to"]
+        },
+        {
+          "phrase": "hand over the reins",
+          "meaningVi": "trao quyền điều hành",
+          "example": "After ten years as CTO, he decided to hand over the reins to a younger leader.",
+          "exampleVi": "Sau mười năm làm CTO, ông quyết định trao quyền điều hành cho một lãnh đạo trẻ hơn.",
+          "highlights": ["hand over the reins"]
+        },
+        {
+          "phrase": "hand over the keys",
+          "meaningVi": "bàn giao chìa khóa (cũng nghĩa bóng: bàn giao quyền truy cập)",
+          "example": "The landlord handed over the keys as soon as the deposit arrived.",
+          "exampleVi": "Chủ nhà bàn giao chìa khóa ngay khi nhận được tiền đặt cọc.",
+          "highlights": ["handed over the keys"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Before a holiday",
+          "en": "I'm on leave from Monday, so I'll hand over the deployment tasks to Tuan and leave him a checklist.",
+          "vi": "Tôi nghỉ phép từ thứ Hai, nên tôi sẽ bàn giao các công việc triển khai cho Tuấn và để lại cho anh ấy một checklist.",
+          "highlights": ["hand", "over"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "On-call rotation",
+          "en": "At the end of my shift I handed the incident over to the Singapore team with a full summary of what we'd tried.",
+          "vi": "Cuối ca trực, tôi đã bàn giao sự cố cho nhóm Singapore cùng bản tóm tắt đầy đủ những gì chúng tôi đã thử.",
+          "highlights": ["handed", "over"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Leaving a project",
+          "en": "Can we schedule a session next week so you can hand it over properly before you join the other project?",
+          "vi": "Chúng ta có thể đặt một buổi vào tuần sau để bạn bàn giao nó cho đàng hoàng trước khi sang dự án khác không?",
+          "highlights": ["hand", "over"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you helped a colleague or friend",
+          "en": "When my teammate had to leave suddenly for a family emergency, I took his tasks and he handed over everything in a short call.",
+          "vi": "Khi đồng nghiệp phải đột ngột về vì chuyện gia đình, tôi nhận công việc của anh ấy và anh ấy bàn giao tất cả trong một cuộc gọi ngắn.",
+          "highlights": ["handed", "over"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society – family businesses and generations",
+          "en": "When founders eventually hand over control of a family business, a gradual transition usually protects both the company and the relationships within the family.",
+          "vi": "Khi những người sáng lập cuối cùng bàn giao quyền kiểm soát một doanh nghiệp gia đình, quá trình chuyển giao dần dần thường bảo vệ cả công ty lẫn các mối quan hệ trong gia đình.",
+          "highlights": ["hand", "over"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Police or lost property",
+          "en": "I found a wallet on the bus and handed it over to the driver so he could report it.",
+          "vi": "Tôi nhặt được một chiếc ví trên xe buýt và đưa nó cho tài xế để ông ấy báo lại.",
+          "highlights": ["handed", "over"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "take over",
+          "meaningVi": "tiếp quản",
+          "note": "The receiving side: one person hands over, another takes over."
+        },
+        {
+          "word": "keep",
+          "meaningVi": "giữ lại",
+          "note": "To continue to have something rather than give it to someone else."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "hand over", "partOfSpeech": "PHRASAL_VERB", "meaningVi": "bàn giao" },
+    { "word": "handover", "partOfSpeech": "NOUN", "meaningVi": "việc bàn giao, buổi bàn giao" },
+    { "word": "handover document", "partOfSpeech": "NOUN", "meaningVi": "tài liệu bàn giao" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "hand over + something + to + someone",
+      "example": "I handed over the admin access to the new lead.",
+      "exampleVi": "Tôi đã bàn giao quyền admin cho trưởng nhóm mới."
+    },
+    {
+      "pattern": "hand + pronoun + over",
+      "example": "The documents are ready, so I'll hand them over today.",
+      "exampleVi": "Tài liệu đã sẵn sàng, nên hôm nay tôi sẽ bàn giao chúng."
+    },
+    {
+      "pattern": "hand over to + someone (no object)",
+      "example": "I'll now hand over to Lan, who will explain the next steps.",
+      "exampleVi": "Bây giờ tôi xin nhường lời cho Lan, người sẽ giải thích các bước tiếp theo."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will hand over it to you tomorrow.",
+      "correct": "I will hand it over to you tomorrow.",
+      "explanationVi": "Cụm động từ tách được: khi tân ngữ là đại từ (it, them, him) phải đặt giữa \"hand\" và \"over\"."
+    },
+    {
+      "incorrect": "Please hand over your report to me by Friday.",
+      "correct": "Please hand in your report by Friday. / Please send me your report by Friday.",
+      "explanationVi": "Hand over là bàn giao công việc hoặc quyền kiểm soát. Nộp bài hoặc báo cáo cho giáo viên hay cấp trên là hand in (hoặc submit)."
+    },
+    {
+      "incorrect": "He handed over the company to his son.",
+      "correct": "He handed the company over to his son. / He handed over control of the company to his son.",
+      "explanationVi": "Cả hai trật tự đều chấp nhận được về mặt ngữ pháp, nhưng với danh từ ngắn ta thường nói \"hand the company over\"; với cụm dài hơn thì hand over + control of... tự nhiên hơn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "hand in",
+      "explanationVi": "Hand in = nộp (bài, đơn, báo cáo) cho người có thẩm quyền. Hand over = bàn giao, trao quyền hoặc vật cho người khác tiếp quản.",
+      "example": "I handed in my resignation and then handed over my projects to Quang."
+    },
+    {
+      "word": "take over",
+      "explanationVi": "Hai chiều của cùng một việc: người cũ hand over, người mới take over.",
+      "example": "Mai handed over the account, and Khoa took over the next day."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Common in both speech and writing. In business it is used for planned transfers of work (a handover). In formal or legal contexts, the same idea may be expressed with transfer or surrender.",
+  "ukUsNote": "Both varieties use hand over. The noun is written \"handover\" in British English and often \"handoff\" or \"hand-off\" in American English, especially in software teams.",
+  "mnemonic": "Hand = bàn tay, over = sang bên kia. Bạn \"đưa tay sang\" bên kia để trao lại việc cho người khác.",
+  "usageNotes": [
+    "Một buổi handover tốt thường có: tài liệu viết, danh sách việc đang dở, người liên hệ, và quyền truy cập đã được chuyển.",
+    "Trong cuộc họp, nói \"I'll hand over to ...\" nghĩa là nhường lời cho người khác.",
+    "Trong ngữ cảnh trực ca, người ta hay nói \"shift handover\" hoặc \"on-call handover\"."
+  ],
+  "relatedWords": ["handover", "take over", "hand in", "delegate", "onboarding"],
+  "tags": ["handover", "responsibility", "teamwork"]
+}

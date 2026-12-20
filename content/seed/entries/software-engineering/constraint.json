@@ -1,0 +1,263 @@
+{
+  "headword": "constraint",
+  "lemma": "constraint",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/kənˈstreɪnt/",
+    "us": "/kənˈstreɪnt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "on",
+          "of"
+        ],
+        "notesVi": "Danh từ đếm được: a constraint, constraints. Mẫu: a constraint on sth (giới hạn lên cái gì), constraints of time/budget, under constraints. Động từ: constrain (hạn chế), thường ở dạng bị động: be constrained by.",
+        "plural": "constraints"
+      },
+      "meaningVi": "Điều kiện, giới hạn hoặc quy tắc buộc bạn phải làm theo, khiến bạn không thể tự do chọn mọi giải pháp (như thời gian, ngân sách, công nghệ, luật).",
+      "definitionEn": "A limit or rule that restricts what you can do or how you can do it.",
+      "senseNoteVi": "Từ thường gặp trong design doc, lập kế hoạch và yêu cầu: constraints (ràng buộc) đi kèm với requirements (yêu cầu). Ràng buộc có thể là kỹ thuật (hệ thống cũ), thời gian, ngân sách, nhân lực, pháp lý. Cũng là thuật ngữ cơ sở dữ liệu (unique constraint, foreign key constraint).",
+      "synonyms": [
+        {
+          "word": "limitation",
+          "meaningVi": "giới hạn",
+          "partOfSpeech": "NOUN",
+          "note": "Something that cannot be done, often a weakness of a tool or system. A constraint is more often a condition imposed from outside.",
+          "example": "The library's main limitation is that it can't stream large files."
+        },
+        {
+          "word": "restriction",
+          "meaningVi": "hạn chế, quy định",
+          "partOfSpeech": "NOUN",
+          "note": "A rule that officially limits actions, often made by an authority. Constraint also covers natural limits like time.",
+          "example": "There is a restriction on uploading files over 10 MB."
+        },
+        {
+          "word": "limit",
+          "meaningVi": "giới hạn",
+          "partOfSpeech": "NOUN",
+          "note": "The most general word, for a maximum amount or point not to be passed. Constraint is more formal and tied to design choices.",
+          "example": "The API has a limit of a hundred requests a minute."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "budget constraints",
+          "meaningVi": "ràng buộc về ngân sách",
+          "example": "Because of budget constraints, we can't add a second environment this year.",
+          "exampleVi": "Vì ràng buộc về ngân sách, chúng ta không thể thêm môi trường thứ hai trong năm nay.",
+          "highlights": [
+            "budget constraints"
+          ]
+        },
+        {
+          "phrase": "time constraints",
+          "meaningVi": "ràng buộc về thời gian",
+          "example": "Time constraints mean we have to cut the reporting feature from this release.",
+          "exampleVi": "Ràng buộc về thời gian khiến chúng ta phải cắt tính năng báo cáo khỏi bản phát hành này.",
+          "highlights": [
+            "Time constraints"
+          ]
+        },
+        {
+          "phrase": "technical constraints",
+          "meaningVi": "ràng buộc kỹ thuật",
+          "example": "The biggest technical constraint is that the old system only exports CSV files.",
+          "exampleVi": "Ràng buộc kỹ thuật lớn nhất là hệ thống cũ chỉ xuất được tệp CSV.",
+          "highlights": [
+            "technical constraint"
+          ]
+        },
+        {
+          "phrase": "work within constraints",
+          "meaningVi": "làm việc trong khuôn khổ ràng buộc",
+          "example": "Good engineers learn to work within constraints rather than complain about them.",
+          "exampleVi": "Kỹ sư giỏi học cách làm việc trong khuôn khổ ràng buộc thay vì phàn nàn về chúng.",
+          "highlights": [
+            "work within constraints"
+          ]
+        },
+        {
+          "phrase": "impose a constraint",
+          "meaningVi": "áp đặt một ràng buộc",
+          "example": "The regulator imposed a new constraint on how we store customer data.",
+          "exampleVi": "Cơ quan quản lý đã áp đặt một ràng buộc mới về cách chúng tôi lưu dữ liệu khách hàng.",
+          "highlights": [
+            "imposed a new constraint"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design document",
+          "en": "Before comparing options, let's list our constraints: a two-week deadline, no new infrastructure and a fixed payment provider.",
+          "vi": "Trước khi so sánh các phương án, hãy liệt kê các ràng buộc của chúng ta: hạn chót hai tuần, không thêm hạ tầng mới và nhà cung cấp thanh toán cố định.",
+          "highlights": [
+            "constraints"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Database review",
+          "en": "A unique constraint on the email column would have stopped these duplicate accounts.",
+          "vi": "Một unique constraint trên cột email lẽ ra đã ngăn được các tài khoản trùng này.",
+          "highlights": [
+            "constraint"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Our main constraint this sprint is people: two engineers are on leave and one is on call.",
+          "vi": "Ràng buộc chính trong sprint này là nhân lực: hai kỹ sư nghỉ phép và một người đang trực.",
+          "highlights": [
+            "constraint"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Work and creativity",
+          "en": "I think constraints can actually help creativity; when you have less time or money, you think harder about what really matters.",
+          "vi": "Tôi nghĩ các ràng buộc thực ra có thể giúp sáng tạo; khi có ít thời gian hoặc tiền hơn, bạn nghĩ kỹ hơn về điều thực sự quan trọng.",
+          "highlights": [
+            "constraints"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Urban planning – housing",
+          "en": "Land constraints in large cities force governments to build upwards, yet tall buildings may reduce the sense of community among residents.",
+          "vi": "Giới hạn về đất ở các thành phố lớn buộc chính phủ phải xây cao lên, nhưng nhà cao tầng có thể làm giảm cảm giác cộng đồng giữa cư dân.",
+          "highlights": [
+            "constraints"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a trip",
+          "en": "Our biggest constraint for the holiday is the school calendar, so we can only travel in July.",
+          "vi": "Ràng buộc lớn nhất cho kỳ nghỉ của chúng tôi là lịch học, nên chỉ đi được vào tháng Bảy.",
+          "highlights": [
+            "constraint"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "freedom",
+          "meaningVi": "sự tự do",
+          "note": "Not being restricted in choices."
+        },
+        {
+          "word": "flexibility",
+          "meaningVi": "sự linh hoạt",
+          "note": "Having room to adapt; a project with more flexibility has fewer constraints."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "constrain",
+      "partOfSpeech": "VERB",
+      "meaningVi": "hạn chế, ràng buộc"
+    },
+    {
+      "word": "constrained",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "bị hạn chế"
+    },
+    {
+      "word": "constraint",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "ràng buộc"
+    },
+    {
+      "word": "unconstrained",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "không bị giới hạn"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "constraints on + noun",
+      "example": "There are constraints on how we handle personal data.",
+      "exampleVi": "Có các ràng buộc về cách chúng tôi xử lý dữ liệu cá nhân."
+    },
+    {
+      "pattern": "under (time/budget) constraints",
+      "example": "The team delivered under tight constraints.",
+      "exampleVi": "Nhóm đã bàn giao trong các ràng buộc chặt chẽ."
+    },
+    {
+      "pattern": "be constrained by sth",
+      "example": "Our design is constrained by the old API.",
+      "exampleVi": "Thiết kế của chúng tôi bị giới hạn bởi API cũ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have a constraint of money.",
+      "correct": "We have a budget constraint. / We are constrained by money.",
+      "explanationVi": "Thường dùng budget constraint hoặc financial constraint; of money nghe không tự nhiên."
+    },
+    {
+      "incorrect": "The constrain is the deadline.",
+      "correct": "The constraint is the deadline.",
+      "explanationVi": "Constrain là động từ; danh từ là constraint."
+    },
+    {
+      "incorrect": "We have a requirement of two weeks, so the deadline is our requirement.",
+      "correct": "The deadline is a constraint; the feature list is the requirement.",
+      "explanationVi": "Requirement = cần làm gì; constraint = giới hạn khi làm (hạn chót, ngân sách). Đừng gọi một giới hạn là requirement."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "requirement",
+      "explanationVi": "Requirement là điều hệ thống phải làm; constraint là giới hạn về cách làm hoặc nguồn lực.",
+      "example": "The requirement is to export reports; the constraint is that it must run on the old server."
+    },
+    {
+      "word": "restraint",
+      "explanationVi": "Restraint là sự kiềm chế (của con người, cảm xúc); constraint là giới hạn bên ngoài đặt lên một thiết kế hoặc hành động.",
+      "example": "He showed restraint in the meeting, and the budget constraint limited our options."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to slightly formal; standard in engineering, project management, business and academic writing. In conversation people often say \"limit\" or \"limitation\".",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Con- + strain: \"strain\" như kéo căng. Constraint như sợi dây thừng buộc quanh, giới hạn phạm vi bạn có thể di chuyển.",
+  "usageNotes": [
+    "Nêu rõ constraints đầu tiên trong design doc giúp so sánh phương án công bằng hơn.",
+    "Phân biệt hard constraint (không thể phá) và soft constraint (nên có nhưng thương lượng được).",
+    "Trong cơ sở dữ liệu: primary key, foreign key, unique, not-null và check đều là constraints."
+  ],
+  "relatedWords": [
+    "trade-off",
+    "requirement",
+    "limitation",
+    "deadline",
+    "scope",
+    "budget"
+  ],
+  "tags": [
+    "design",
+    "planning",
+    "database"
+  ]
+}

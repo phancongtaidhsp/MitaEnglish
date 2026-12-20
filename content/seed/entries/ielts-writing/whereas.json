@@ -1,0 +1,232 @@
+{
+  "headword": "whereas",
+  "type": "WORD",
+  "cefr": "B2",
+  "topic": "Describing trends",
+  "priority": 4,
+  "lemma": "whereas",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "pronunciation": {
+    "uk": "/weəˈræz/",
+    "us": "/werˈæz/"
+  },
+  "senses": [
+    {
+      "synonymException": null,
+      "collocationException": null,
+      "partOfSpeech": "CONJUNCTION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Liên từ nối hai mệnh đề đối lập, đứng giữa câu (A, whereas B) hoặc đầu câu (Whereas A, B). Dùng dấu phẩy trước whereas khi nó ở giữa câu."
+      },
+      "meaningVi": "Trong khi đó, còn (dùng để đối chiếu hai sự việc, hai nhóm hoặc hai con số khác nhau).",
+      "definitionEn": "Used to compare two things or groups and show that they are different in an important way.",
+      "senseNoteVi": "Rất hữu ích trong Writing Task 1 để so sánh số liệu và trong Task 2 để đối chiếu hai quan điểm. Trang trọng hơn \"while\" khi chỉ sự tương phản và không bị nhầm sang nghĩa thời gian.",
+      "synonyms": [
+        {
+          "word": "while",
+          "meaningVi": "trong khi",
+          "partOfSpeech": "CONJUNCTION",
+          "note": "Very common and slightly less formal. While can also mean \"at the same time as\", so whereas is clearer for pure contrast.",
+          "example": "Some students prefer group projects, while others work better alone."
+        },
+        {
+          "word": "although",
+          "meaningVi": "mặc dù",
+          "partOfSpeech": "CONJUNCTION",
+          "note": "Shows a concession against the main clause, not a side-by-side comparison. Not interchangeable with whereas.",
+          "example": "Although the course is short, it covers the key topics well."
+        },
+        {
+          "word": "by contrast",
+          "meaningVi": "ngược lại",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Usually starts a new sentence and is followed by a comma; whereas joins two clauses in one sentence.",
+          "example": "Rural wages stayed flat. By contrast, urban wages rose sharply."
+        },
+        {
+          "word": "on the other hand",
+          "meaningVi": "mặt khác",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Presents the second side of an argument; it is a linking phrase, not a conjunction, so it cannot join two clauses with a comma alone.",
+          "example": "Cycling is cheap. On the other hand, it can be unsafe in heavy traffic."
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "whereas + a contrast",
+          "meaningVi": "trong khi + vế đối lập",
+          "example": "Online lessons offer flexibility, whereas classroom study provides more personal contact.",
+          "exampleVi": "Học trực tuyến mang lại sự linh hoạt, trong khi học trên lớp tạo được nhiều tiếp xúc cá nhân hơn.",
+          "highlights": [
+            "whereas"
+          ]
+        },
+        {
+          "phrase": "whereas others",
+          "meaningVi": "trong khi những người khác",
+          "example": "Some commuters take the metro, whereas others prefer to cycle.",
+          "exampleVi": "Một số người đi làm đi tàu điện ngầm, trong khi những người khác thích đạp xe.",
+          "highlights": [
+            "whereas others"
+          ]
+        },
+        {
+          "phrase": "rose … whereas … fell",
+          "meaningVi": "tăng … trong khi … giảm",
+          "example": "Sales in Europe fell by five percent, whereas sales in Asia rose by twelve percent.",
+          "exampleVi": "Doanh số ở châu Âu giảm năm phần trăm, trong khi doanh số ở châu Á tăng mười hai phần trăm.",
+          "highlights": [
+            "whereas"
+          ]
+        },
+        {
+          "phrase": "Whereas + clause, clause",
+          "meaningVi": "Whereas… , … (đảo mệnh đề lên đầu câu)",
+          "example": "Whereas older people value stability, younger workers often seek rapid promotion.",
+          "exampleVi": "Trong khi người lớn tuổi coi trọng sự ổn định, người trẻ thường tìm kiếm thăng tiến nhanh.",
+          "highlights": [
+            "Whereas"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint review",
+          "en": "The first service handles about two thousand requests a second, whereas the legacy one barely reaches five hundred.",
+          "vi": "Dịch vụ đầu tiên xử lý khoảng hai nghìn request mỗi giây, trong khi dịch vụ cũ hầu như chỉ đạt năm trăm.",
+          "highlights": [
+            "whereas"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance report",
+          "en": "Our staging environment resets every night, whereas production data is kept for years.",
+          "vi": "Môi trường staging được reset mỗi đêm, trong khi dữ liệu production được giữ nhiều năm.",
+          "highlights": [
+            "whereas"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Meeting with a manager",
+          "en": "Whereas the old plan relied on manual checks, the new one automates most of the review.",
+          "vi": "Trong khi kế hoạch cũ dựa vào kiểm tra thủ công, kế hoạch mới tự động hóa phần lớn việc review.",
+          "highlights": [
+            "Whereas"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Education",
+          "en": "I would say that primary school pupils learn mainly by playing, whereas university students need to study much more independently.",
+          "vi": "Tôi cho rằng học sinh tiểu học chủ yếu học qua trò chơi, trong khi sinh viên đại học phải tự học nhiều hơn.",
+          "highlights": [
+            "whereas"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Task 1 – Line graph",
+          "en": "Car ownership in the city doubled between 2000 and 2020, whereas the number of bus passengers fell steadily.",
+          "vi": "Số người sở hữu ô tô trong thành phố tăng gấp đôi từ năm 2000 đến 2020, trong khi lượng hành khách đi xe buýt giảm đều.",
+          "highlights": [
+            "whereas"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Task 2 – Technology and society",
+          "en": "Whereas supporters of remote work stress its flexibility, critics point out that it can weaken team spirit.",
+          "vi": "Trong khi những người ủng hộ làm việc từ xa nhấn mạnh sự linh hoạt, người phản đối chỉ ra rằng nó có thể làm yếu tinh thần đồng đội.",
+          "highlights": [
+            "Whereas"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Food",
+          "en": "My sister loves spicy food, whereas I can hardly eat anything with chilli.",
+          "vi": "Chị tôi thích đồ ăn cay, còn tôi gần như không ăn được món nào có ớt.",
+          "highlights": [
+            "whereas"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "whereas",
+      "partOfSpeech": "CONJUNCTION",
+      "meaningVi": "trong khi đó"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "Clause A, whereas clause B",
+      "example": "Girls often outperform boys in reading, whereas boys tend to score higher in some science tests.",
+      "exampleVi": "Các bạn nữ thường đọc tốt hơn nam, trong khi các bạn nam có xu hướng đạt điểm cao hơn ở một số bài kiểm tra khoa học."
+    },
+    {
+      "pattern": "Whereas clause A, clause B",
+      "example": "Whereas public transport is cheap, private cars give people more freedom.",
+      "exampleVi": "Trong khi giao thông công cộng rẻ, xe riêng cho người ta nhiều tự do hơn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Whereas the city is crowded. The countryside is quiet.",
+      "correct": "The city is crowded, whereas the countryside is quiet.",
+      "explanationVi": "Whereas là liên từ, phải nối hai mệnh đề trong cùng một câu; không đứng một mình thành câu riêng như \"However\"."
+    },
+    {
+      "incorrect": "Whereas of the economy grew, wages stayed low.",
+      "correct": "Whereas the economy grew, wages stayed low.",
+      "explanationVi": "Sau whereas là một mệnh đề đầy đủ (chủ ngữ + động từ), không thêm giới từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "whereby",
+      "explanationVi": "Whereby = \"theo đó, nhờ đó\" (a system whereby…), dùng để mô tả cách một hệ thống vận hành, không phải để đối chiếu.",
+      "example": "The company introduced a scheme whereby staff can work from home on Fridays."
+    },
+    {
+      "word": "whenever",
+      "explanationVi": "Whenever = bất cứ khi nào, chỉ thời gian, không mang nghĩa tương phản.",
+      "example": "Call me whenever you are free."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Phổ biến trong văn viết học thuật và báo cáo. Trong hội thoại thân mật người ta thường nói \"while\" hoặc \"but\".",
+  "ukUsNote": "Dùng giống nhau trong tiếng Anh Anh và Mỹ; \"while\" xuất hiện nhiều hơn trong văn nói.",
+  "mnemonic": "Whereas = \"where + as\": ở chỗ này thì A, còn ở chỗ kia (as) thì B — hai bên đặt cạnh nhau để so sánh.",
+  "usageNotes": [
+    "Dùng dấu phẩy trước whereas khi nó đứng giữa câu.",
+    "Chỉ dùng để đối chiếu hai điều khác nhau; không dùng khi vế sau là kết quả của vế trước (dùng \"so\" hoặc \"therefore\").",
+    "Trong Task 1, whereas giúp gộp hai số liệu trái chiều thành một câu mạch lạc."
+  ],
+  "relatedWords": [
+    "while",
+    "by contrast",
+    "in contrast to",
+    "compared with",
+    "unlike"
+  ],
+  "tags": [
+    "contrast",
+    "task1",
+    "linking"
+  ]
+}

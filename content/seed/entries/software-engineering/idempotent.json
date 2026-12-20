@@ -1,0 +1,242 @@
+{
+  "headword": "idempotent",
+  "lemma": "idempotent",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "API design",
+  "subtopic": "Safe retries and repeated requests",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌaɪ.demˈpəʊ.tənt/",
+    "us": "/ˌaɪ.demˈpoʊ.tənt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Tính từ không so sánh hơn/nhất. Dùng sau be (The endpoint is idempotent) hoặc trước danh từ (an idempotent operation). Danh từ: idempotence hoặc idempotency (cả hai đều dùng, idempotency phổ biến hơn trong ngành API). Phát âm: nhấn âm 2 (/demˈpoʊ/)."
+      },
+      "meaningVi": "Bất biến khi lặp lại (idempotent): một thao tác mà thực hiện một lần hay nhiều lần đều cho cùng kết quả cuối cùng, không gây thêm tác dụng phụ.",
+      "definitionEn": "Describes an operation that leaves the system in the same state whether you run it once or many times with the same input.",
+      "senseNoteVi": "Khái niệm quan trọng trong thiết kế API, hàng đợi thông điệp, thanh toán và hệ thống phân tán. Vì mạng có thể lỗi, client hay thử lại; thao tác idempotent giúp thử lại an toàn. Ví dụ: HTTP PUT và DELETE về nguyên tắc là idempotent; POST thường không. Chú ý: idempotent không có nghĩa là mỗi lần phản hồi giống hệt nhau, mà là trạng thái hệ thống sau cùng như nhau.",
+      "synonyms": [
+        {
+          "word": "repeatable",
+          "meaningVi": "có thể lặp lại",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "General and informal. Something repeatable can be done again, but it may still cause extra effects each time.",
+          "example": "The build is repeatable, so any engineer can reproduce the same artifact."
+        },
+        {
+          "word": "safe to retry",
+          "meaningVi": "thử lại an toàn",
+          "partOfSpeech": "PHRASE",
+          "note": "A plain-English way of explaining the practical result of idempotency. It is not a technical term.",
+          "example": "The upload step is safe to retry if the connection drops."
+        },
+        {
+          "word": "deterministic",
+          "meaningVi": "có tính xác định",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Often confused with idempotent. Deterministic means the same input always gives the same output; idempotent means repeating it does not change the state again.",
+          "example": "A deterministic function always returns the same value for the same arguments."
+        }
+      ],
+      "synonymException": "There is no exact everyday synonym, because idempotent is a precise technical term. Repeatable and safe to retry describe the practical benefit, and deterministic is a related but different property.",
+      "collocations": [
+        {
+          "phrase": "an idempotent operation",
+          "meaningVi": "một thao tác idempotent",
+          "example": "Setting a user's email to a given value is an idempotent operation, because doing it twice changes nothing more.",
+          "exampleVi": "Đặt email của người dùng thành một giá trị cho trước là một thao tác idempotent, vì làm hai lần cũng không thay đổi thêm gì.",
+          "highlights": [
+            "an idempotent operation"
+          ]
+        },
+        {
+          "phrase": "an idempotent endpoint",
+          "meaningVi": "một endpoint idempotent",
+          "example": "We made the refund endpoint idempotent, so a retry cannot refund the customer twice.",
+          "exampleVi": "Chúng tôi làm cho endpoint hoàn tiền idempotent, nên việc thử lại không thể hoàn tiền cho khách hai lần.",
+          "highlights": [
+            "endpoint idempotent"
+          ]
+        },
+        {
+          "phrase": "make something idempotent",
+          "meaningVi": "làm cho cái gì idempotent",
+          "example": "To make the consumer idempotent, we store the ID of each processed message.",
+          "exampleVi": "Để làm consumer idempotent, chúng tôi lưu ID của mỗi thông điệp đã xử lý.",
+          "highlights": [
+            "make the consumer idempotent"
+          ]
+        },
+        {
+          "phrase": "idempotency key",
+          "meaningVi": "khóa idempotency (mã nhận diện yêu cầu)",
+          "example": "The client sends an idempotency key with every payment request.",
+          "exampleVi": "Client gửi một idempotency key kèm mọi yêu cầu thanh toán.",
+          "highlights": [
+            "idempotency key"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "API design review",
+          "en": "The create-order call must be idempotent, otherwise a network retry will charge the customer twice.",
+          "vi": "Lời gọi tạo đơn hàng phải idempotent, nếu không việc thử lại do lỗi mạng sẽ tính tiền khách hai lần.",
+          "highlights": [
+            "idempotent"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Kafka consumer discussion",
+          "en": "Since Kafka can deliver a message more than once, the handler has to be idempotent or we'll end up with duplicate rows.",
+          "vi": "Vì Kafka có thể giao một thông điệp nhiều hơn một lần, handler phải idempotent nếu không chúng ta sẽ có các dòng trùng lặp.",
+          "highlights": [
+            "idempotent"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Infrastructure as code",
+          "en": "Good deployment scripts are idempotent: you can run them again after a failure and they simply finish the job.",
+          "vi": "Các script triển khai tốt thì idempotent: bạn có thể chạy lại sau một lần lỗi và chúng chỉ đơn giản hoàn thành công việc.",
+          "highlights": [
+            "idempotent"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Daily routines and habits",
+          "en": "In my job we say an action is idempotent if repeating it doesn't change anything, and I like to think of pressing the lift button twice as the same idea.",
+          "vi": "Trong công việc của tôi, người ta gọi một hành động là idempotent nếu lặp lại nó không thay đổi gì, và tôi thích nghĩ việc bấm nút thang máy hai lần cũng cùng ý tưởng đó.",
+          "highlights": [
+            "idempotent"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – online payments and trust",
+          "en": "For consumers to trust online payments, financial systems must ensure that repeated requests caused by poor connections are idempotent, so that no customer is charged twice.",
+          "vi": "Để người tiêu dùng tin tưởng thanh toán trực tuyến, các hệ thống tài chính phải đảm bảo những yêu cầu lặp lại do kết nối kém là idempotent, để không khách hàng nào bị tính tiền hai lần.",
+          "highlights": [
+            "idempotent"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Everyday analogy",
+          "en": "Pressing the crossing button at a traffic light is idempotent: pressing it ten times gives the same result as pressing it once.",
+          "vi": "Bấm nút qua đường ở đèn giao thông là idempotent: bấm mười lần cho kết quả giống như bấm một lần.",
+          "highlights": [
+            "idempotent"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "non-idempotent",
+          "meaningVi": "không idempotent",
+          "note": "An operation that changes the state again each time it is repeated, like adding an item to a basket."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "idempotent",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "idempotent, bất biến khi lặp lại"
+    },
+    {
+      "word": "idempotency",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính idempotent"
+    },
+    {
+      "word": "idempotence",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tính idempotent (cách dùng trong toán học)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be idempotent",
+      "example": "PUT requests should be idempotent.",
+      "exampleVi": "Các request PUT nên là idempotent."
+    },
+    {
+      "pattern": "make + something + idempotent",
+      "example": "We made the migration script idempotent so it can run twice safely.",
+      "exampleVi": "Chúng tôi làm script migration idempotent để nó có thể chạy hai lần một cách an toàn."
+    },
+    {
+      "pattern": "an idempotency key + for + request",
+      "example": "Attach an idempotency key for each payment request.",
+      "exampleVi": "Gắn một idempotency key cho mỗi yêu cầu thanh toán."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The function is idempotent because it always returns the same result for the same input.",
+      "correct": "The function is deterministic because it always returns the same result for the same input.",
+      "explanationVi": "Đó là định nghĩa của deterministic. Idempotent nói về việc lặp lại thao tác không thay đổi trạng thái thêm."
+    },
+    {
+      "incorrect": "This API has idempotent.",
+      "correct": "This API is idempotent. / This API supports idempotency.",
+      "explanationVi": "Idempotent là tính từ (đi với be); danh từ là idempotency."
+    },
+    {
+      "incorrect": "An idempotent request must return the same response every time.",
+      "correct": "An idempotent request leaves the system in the same state, even if the response differs (for example, 201 first and 200 later).",
+      "explanationVi": "Idempotent quan tâm trạng thái hệ thống sau cùng, không bắt buộc phản hồi y hệt."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "deterministic",
+      "explanationVi": "Deterministic: cùng đầu vào luôn cho cùng đầu ra. Idempotent: thực hiện nhiều lần cho cùng kết quả cuối cùng như thực hiện một lần. Hai tính chất khác nhau.",
+      "example": "Generating a random ID is neither deterministic nor idempotent; setting a flag to true is both."
+    },
+    {
+      "word": "safe (HTTP method)",
+      "explanationVi": "Safe nghĩa là không làm thay đổi trạng thái (ví dụ GET). Idempotent chỉ yêu cầu lặp lại không thay đổi thêm; DELETE là idempotent nhưng không safe.",
+      "example": "GET is safe and idempotent, while DELETE is idempotent but not safe."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Technical jargon used by engineers in API documentation, design reviews and interviews, and in mathematics. In everyday conversation, explain it as \"safe to repeat\".",
+  "ukUsNote": "The word is the same in British and American English. Pronunciation varies slightly: /ˌaɪ.demˈpəʊ.tənt/ (UK), /ˌaɪ.demˈpoʊ.tənt/ (US); some speakers say /ˌɪd.əm-/ at the start.",
+  "mnemonic": "Idem (La-tinh) = \"giống nhau\", potent = \"có sức mạnh/ tác dụng\". Idempotent: tác dụng lặp lại vẫn \"giống nhau\", như bấm nút bật đèn khi đèn đã sáng.",
+  "usageNotes": [
+    "Khi thiết kế API thanh toán, hãy dùng idempotency key để việc thử lại không tạo giao dịch trùng.",
+    "Theo chuẩn HTTP, GET, PUT, DELETE, HEAD, OPTIONS được coi là idempotent; POST và PATCH thường không (tùy cách thiết kế).",
+    "Trong phỏng vấn thiết kế hệ thống, câu hỏi hay gặp: \"How would you make this operation idempotent?\"."
+  ],
+  "relatedWords": [
+    "breaking change",
+    "retry",
+    "deduplication",
+    "at-least-once delivery",
+    "deterministic"
+  ],
+  "tags": [
+    "api",
+    "distributed-systems",
+    "reliability"
+  ]
+}

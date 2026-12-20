@@ -1,0 +1,190 @@
+{
+  "headword": "action item",
+  "lemma": "action item",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Meetings",
+  "subtopic": "After the meeting",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈæk.ʃən ˌaɪ.təm/", "us": "/ˈæk.ʃən ˌaɪ.t̬əm/" },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "action items",
+        "comparative": null,
+        "superlative": null,
+        "prepositions": ["for", "from"],
+        "notesVi": "Danh từ ghép đếm được: an action item / action items. Thường đi với giới từ from (action items from the meeting) hoặc for (action items for the next sprint). Viết hai từ rời nhau; dạng gạch nối (action-item) chỉ dùng như tính từ trước danh từ."
+      },
+      "meaningVi": "Đầu việc cần làm, một nhiệm vụ cụ thể được giao cho ai đó sau cuộc họp, thường có hạn chót.",
+      "definitionEn": "A specific task that someone agrees to do after a meeting, usually with the person's name and a deadline attached.",
+      "senseNoteVi": "Khác với \"task\" nói chung: action item xuất phát từ một cuộc họp hoặc quyết định cụ thể và luôn có người chịu trách nhiệm. Thường được ghi trong biên bản (meeting minutes).",
+      "synonyms": [
+        {
+          "word": "task",
+          "meaningVi": "nhiệm vụ",
+          "partOfSpeech": "NOUN",
+          "note": "A general word for any piece of work; it does not need to come from a meeting.",
+          "example": "Updating the README is a small task that anyone can pick up."
+        },
+        {
+          "word": "to-do",
+          "meaningVi": "việc cần làm",
+          "partOfSpeech": "NOUN",
+          "note": "More informal and personal, often on your own list; an action item is shared and assigned.",
+          "example": "I added the invoice to my to-do list for tomorrow."
+        },
+        {
+          "word": "follow-up",
+          "meaningVi": "việc cần theo dõi tiếp",
+          "partOfSpeech": "NOUN",
+          "note": "Describes work or contact that happens after something; it may be less specific about the person who owns it.",
+          "example": "The only follow-up from the call is to send them our price list."
+        },
+        {
+          "word": "deliverable",
+          "meaningVi": "sản phẩm bàn giao",
+          "partOfSpeech": "NOUN",
+          "note": "Refers to the thing that will be handed over, such as a report; an action item is the work of doing something.",
+          "example": "The key deliverable for this phase is a working prototype."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "assign an action item",
+          "meaningVi": "giao một đầu việc",
+          "example": "At the end of the call, the chair assigned an action item to each person.",
+          "exampleVi": "Cuối cuộc gọi, chủ trì giao một đầu việc cho từng người.",
+          "highlights": ["assigned an action item"]
+        },
+        {
+          "phrase": "review the action items",
+          "meaningVi": "xem lại các đầu việc",
+          "example": "Let's review the action items before everyone leaves.",
+          "exampleVi": "Hãy xem lại các đầu việc trước khi mọi người ra về.",
+          "highlights": ["review the action items"]
+        },
+        {
+          "phrase": "follow up on action items",
+          "meaningVi": "theo dõi tiến độ các đầu việc",
+          "example": "The project manager follows up on action items every Friday.",
+          "exampleVi": "Quản lý dự án theo dõi tiến độ các đầu việc vào mỗi thứ Sáu.",
+          "highlights": ["follows up on action items"]
+        },
+        {
+          "phrase": "an open action item",
+          "meaningVi": "một đầu việc chưa hoàn thành",
+          "example": "There are still three open action items from the security review.",
+          "exampleVi": "Vẫn còn ba đầu việc chưa hoàn thành từ đợt đánh giá bảo mật.",
+          "highlights": ["open action items"]
+        },
+        {
+          "phrase": "close an action item",
+          "meaningVi": "hoàn tất, đóng một đầu việc",
+          "example": "I closed my last action item this morning, so the ticket can be resolved.",
+          "exampleVi": "Sáng nay tôi đã đóng đầu việc cuối cùng của mình, nên ticket có thể được giải quyết.",
+          "highlights": ["closed my last action item"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Wrapping up a meeting",
+          "en": "Before we finish, let me read back the action items so that everyone knows what they own.",
+          "vi": "Trước khi kết thúc, để mình đọc lại các đầu việc để mọi người biết mình phụ trách phần nào.",
+          "highlights": ["action items"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Meeting notes in Confluence",
+          "en": "Each action item in the notes has an owner and a due date, so nothing falls through the cracks.",
+          "vi": "Mỗi đầu việc trong biên bản đều có người phụ trách và hạn chót, nên không có gì bị bỏ sót.",
+          "highlights": ["action item"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email after a client call",
+          "en": "Thanks for your time today. I have listed the action items below, with a name next to each one.",
+          "vi": "Cảm ơn anh đã dành thời gian hôm nay. Tôi đã liệt kê các đầu việc bên dưới, kèm tên người phụ trách ở cạnh mỗi mục.",
+          "highlights": ["action items"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a meeting you attended",
+          "en": "The meeting was long, but it ended with a clear list of action items, so I knew exactly what to do next.",
+          "vi": "Cuộc họp rất dài, nhưng kết thúc bằng một danh sách đầu việc rõ ràng nên tôi biết chính xác mình cần làm gì tiếp theo.",
+          "highlights": ["action items"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business and productivity",
+          "en": "Meetings only improve productivity when they produce specific action items instead of vague promises.",
+          "vi": "Các cuộc họp chỉ nâng cao năng suất khi tạo ra những đầu việc cụ thể thay vì những lời hứa mơ hồ.",
+          "highlights": ["action items"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family planning",
+          "en": "After the family discussion about Tet, my action item was to book the train tickets by Sunday.",
+          "vi": "Sau buổi bàn bạc cả nhà về Tết, việc tôi phải làm là đặt vé tàu trước Chủ nhật.",
+          "highlights": ["action item"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "action", "partOfSpeech": "NOUN", "meaningVi": "hành động" },
+    { "word": "item", "partOfSpeech": "NOUN", "meaningVi": "mục, khoản" },
+    { "word": "actionable", "partOfSpeech": "ADJECTIVE", "meaningVi": "có thể hành động ngay" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "action item for / from + meeting or person",
+      "example": "The action item for Hung is to update the rollout plan.",
+      "exampleVi": "Đầu việc của Hùng là cập nhật kế hoạch triển khai."
+    },
+    {
+      "pattern": "my / your / the action item + is + to + verb",
+      "example": "My action item is to send the revised proposal by noon.",
+      "exampleVi": "Đầu việc của mình là gửi bản đề xuất đã chỉnh sửa trước buổi trưa."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "There are many action itemes from the call.",
+      "correct": "There are many action items from the call.",
+      "explanationVi": "Số nhiều của item là items (thêm -s). Với danh từ ghép, chỉ danh từ thứ hai mang -s: action items."
+    },
+    {
+      "incorrect": "The meeting action item list was sent.",
+      "correct": "The list of action items was sent.",
+      "explanationVi": "Khi cần nhắc cả danh sách, thường nói \"list of action items\" hoặc \"action list\" cho tự nhiên."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "agenda item",
+      "explanationVi": "Agenda item là một chủ đề sẽ được bàn trong cuộc họp (trước họp); action item là việc phải làm sau cuộc họp (sau họp).",
+      "example": "Pricing was an agenda item on Monday, and the action item was to prepare a new quote."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard in project management and in meeting minutes; it is also used in spoken English at the end of meetings. Not used in a literary or academic style.",
+  "ukUsNote": "Same in British and American English. Some British teams say \"actions\" (\"Actions from the meeting\") instead of \"action items\".",
+  "mnemonic": "Action = hành động, item = mục: một \"mục hành động\" — một dòng trong danh sách việc cần làm sau họp.",
+  "usageNotes": [
+    "Một action item tốt gồm: việc cụ thể, người chịu trách nhiệm, hạn chót.",
+    "Thường được viết tắt AI trong biên bản, nhưng nên viết đầy đủ trong tài liệu dành cho người ngoài để tránh nhầm với trí tuệ nhân tạo."
+  ],
+  "relatedWords": ["agenda", "minutes", "owner", "deadline", "follow-up"],
+  "tags": ["meetings", "project management", "tasks"]
+}

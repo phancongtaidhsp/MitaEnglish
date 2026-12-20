@@ -1,0 +1,406 @@
+{
+  "headword": "flaky",
+  "lemma": "flaky",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Testing",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈfleɪ.ki/",
+    "us": "/ˈfleɪ.ki/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Tính từ thân mật, thường đứng trước danh từ (a flaky test) hoặc sau be (the build is flaky). Danh từ: flakiness (độ chập chờn); cụm hay dùng: flaky test.",
+        "comparative": "flakier",
+        "superlative": "flakiest"
+      },
+      "meaningVi": "Chập chờn, lúc chạy được lúc không: kết quả thay đổi thất thường mà không có lý do rõ ràng, nhất là với test hoặc hệ thống.",
+      "definitionEn": "Not reliable, because it works sometimes and fails at other times without any clear reason.",
+      "senseNoteVi": "Trong kỹ thuật phần mềm, flaky test là test khi pass khi fail dù code không đổi. Dùng cho test, build, pipeline, kết nối mạng, thiết bị. Ý chê nhẹ, mang tính nói chuyện hằng ngày.",
+      "synonyms": [
+        {
+          "word": "unreliable",
+          "meaningVi": "không đáng tin cậy",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "The general, neutral word for anything that cannot be trusted to work every time; flaky stresses the on-and-off pattern.",
+          "example": "The old staging server is unreliable and goes down every few days."
+        },
+        {
+          "word": "intermittent",
+          "meaningVi": "không liên tục, từng đợt",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "A formal, technical word for a fault that appears and disappears; it describes the problem, while flaky describes the thing that has the problem.",
+          "example": "We are chasing an intermittent failure that shows up once in fifty runs."
+        },
+        {
+          "word": "non-deterministic",
+          "meaningVi": "không tất định",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Precise technical term meaning the same input can give different results; flaky is the casual word for the practical symptom.",
+          "example": "Non-deterministic tests make it impossible to trust a green build."
+        },
+        {
+          "word": "temperamental",
+          "meaningVi": "thất thường",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Used for machines or equipment with unpredictable moods; it sounds more human and is less common for software.",
+          "example": "The office printer is temperamental, so I always check it before a big print job."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a flaky test",
+          "meaningVi": "một test chập chờn",
+          "example": "One flaky test blocked the whole release for two hours.",
+          "exampleVi": "Một test chập chờn đã chặn cả đợt release trong hai tiếng.",
+          "highlights": [
+            "flaky test"
+          ]
+        },
+        {
+          "phrase": "flaky tests",
+          "meaningVi": "các test chập chờn",
+          "example": "We are quarantining flaky tests until someone has time to fix them.",
+          "exampleVi": "Chúng tôi đang cách ly các test chập chờn cho đến khi có người rảnh để sửa.",
+          "highlights": [
+            "flaky tests"
+          ]
+        },
+        {
+          "phrase": "a flaky connection",
+          "meaningVi": "một kết nối chập chờn",
+          "example": "I kept dropping out of the call because of a flaky connection.",
+          "exampleVi": "Tôi cứ bị rớt khỏi cuộc gọi vì kết nối chập chờn.",
+          "highlights": [
+            "flaky connection"
+          ]
+        },
+        {
+          "phrase": "a flaky build",
+          "meaningVi": "một bản build chập chờn",
+          "example": "The flaky build passes on my laptop but fails on the CI server.",
+          "exampleVi": "Bản build chập chờn này chạy được trên laptop của tôi nhưng lỗi trên server CI.",
+          "highlights": [
+            "flaky build"
+          ]
+        },
+        {
+          "phrase": "notoriously flaky",
+          "meaningVi": "nổi tiếng là hay chập chờn",
+          "example": "End-to-end tests in a browser are notoriously flaky.",
+          "exampleVi": "Các test end-to-end trên trình duyệt nổi tiếng là hay chập chờn.",
+          "highlights": [
+            "notoriously flaky"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "Yesterday I spent most of my time on a flaky test that fails only when the whole suite runs in parallel.",
+          "vi": "Hôm qua tôi dành phần lớn thời gian cho một test chập chờn chỉ lỗi khi chạy cả bộ test song song.",
+          "highlights": [
+            "flaky"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request comment",
+          "en": "Please don't just re-run the pipeline when it's red; if the test is flaky, open a ticket for it.",
+          "vi": "Đừng chỉ chạy lại pipeline khi nó đỏ; nếu test chập chờn thì hãy mở ticket cho nó.",
+          "highlights": [
+            "flaky"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "Flaky tests are eroding trust, because people now assume every failure is just noise.",
+          "vi": "Các test chập chờn đang làm mất lòng tin, vì giờ ai cũng cho rằng mọi lỗi chỉ là nhiễu.",
+          "highlights": [
+            "Flaky"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Internet and technology",
+          "en": "My home Wi-Fi is quite flaky in the evening, so I sometimes have to restart the router.",
+          "vi": "Wi-Fi nhà tôi khá chập chờn vào buổi tối nên đôi khi tôi phải khởi động lại router.",
+          "highlights": [
+            "flaky"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology in education",
+          "en": "Online classes with flaky internet access can leave students in rural areas at a clear disadvantage.",
+          "vi": "Các lớp học trực tuyến với đường truyền internet chập chờn có thể khiến học sinh vùng nông thôn rơi vào thế bất lợi rõ rệt.",
+          "highlights": [
+            "flaky"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "The hotel lift was flaky, so we carried our bags up the stairs.",
+          "vi": "Thang máy khách sạn chập chờn nên chúng tôi xách vali lên cầu thang.",
+          "highlights": [
+            "flaky"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "reliable",
+          "meaningVi": "đáng tin cậy",
+          "note": "Works correctly and consistently every time."
+        },
+        {
+          "word": "stable",
+          "meaningVi": "ổn định",
+          "note": "Behaves the same way over time without unexpected failures."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [
+          "about",
+          "on"
+        ],
+        "notesVi": "Dùng cho người: be flaky about/on something. Thân mật, hơi chê; không dùng trong văn trang trọng. Cũng hay nói \"a flaky friend/supplier\".",
+        "comparative": "flakier",
+        "superlative": "flakiest"
+      },
+      "meaningVi": "Hay thất hứa, thiếu đáng tin: người hay quên lời hẹn, hủy kèo vào phút chót hoặc làm việc không nhất quán.",
+      "definitionEn": "Describes a person who often changes plans or does not do what they promised, so others cannot depend on them.",
+      "senseNoteVi": "Nghĩa mở rộng từ máy móc sang con người, rất phổ biến trong tiếng Anh nói. Nặng hơn \"forgetful\" vì nhấn mạnh việc người khác không thể trông cậy.",
+      "synonyms": [
+        {
+          "word": "unreliable",
+          "meaningVi": "không đáng tin",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "The neutral, safer word; flaky sounds more casual and a little more critical of a person's habits.",
+          "example": "The freelancer was unreliable, so we stopped giving him urgent tasks."
+        },
+        {
+          "word": "undependable",
+          "meaningVi": "không thể trông cậy",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Slightly formal; focuses on not being someone others can depend on, and is rarer in speech.",
+          "example": "An undependable supplier can delay a whole project."
+        },
+        {
+          "word": "inconsistent",
+          "meaningVi": "thiếu nhất quán",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "About quality or behaviour that changes from time to time, not necessarily about breaking promises.",
+          "example": "Her feedback is inconsistent, so it's hard to know what she expects."
+        },
+        {
+          "word": "fickle",
+          "meaningVi": "hay thay đổi",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes someone whose feelings or loyalties change easily; more literary and about changing mind, not about missing commitments.",
+          "example": "Fans can be fickle when a team stops winning."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a flaky friend",
+          "meaningVi": "một người bạn hay hủy kèo",
+          "example": "My flaky friend cancelled our badminton game again ten minutes before it started.",
+          "exampleVi": "Cậu bạn hay hủy kèo của tôi lại hủy trận cầu lông mười phút trước giờ bắt đầu.",
+          "highlights": [
+            "flaky friend"
+          ]
+        },
+        {
+          "phrase": "a flaky supplier",
+          "meaningVi": "một nhà cung cấp thiếu đáng tin",
+          "example": "We dropped the flaky supplier after the third late delivery.",
+          "exampleVi": "Chúng tôi bỏ nhà cung cấp thiếu đáng tin ấy sau lần giao hàng trễ thứ ba.",
+          "highlights": [
+            "flaky supplier"
+          ]
+        },
+        {
+          "phrase": "get flaky",
+          "meaningVi": "trở nên thất thường",
+          "example": "He gets flaky whenever he has an exam coming up.",
+          "exampleVi": "Cậu ấy trở nên thất thường mỗi khi sắp có kỳ thi.",
+          "highlights": [
+            "gets flaky"
+          ]
+        },
+        {
+          "phrase": "flaky about something",
+          "meaningVi": "thiếu đáng tin về việc gì",
+          "example": "She is flaky about replying to messages, so call her if it's urgent.",
+          "exampleVi": "Cô ấy hay lơ là việc trả lời tin nhắn, nên nếu gấp hãy gọi điện.",
+          "highlights": [
+            "flaky about"
+          ]
+        },
+        {
+          "phrase": "a bit flaky",
+          "meaningVi": "hơi thiếu đáng tin",
+          "example": "Ask Minh to confirm in writing, because he can be a bit flaky.",
+          "exampleVi": "Hãy nhờ Minh xác nhận bằng văn bản, vì anh ấy đôi khi hơi thiếu đáng tin.",
+          "highlights": [
+            "a bit flaky"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Choosing a vendor",
+          "en": "Their first quote was fast, but they've been flaky about deadlines, so I'm hesitant to sign.",
+          "vi": "Báo giá đầu tiên của họ rất nhanh, nhưng họ hay thất hứa về deadline nên tôi còn ngần ngại khi ký.",
+          "highlights": [
+            "flaky"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team collaboration",
+          "en": "I don't want to sound harsh, but being flaky with meeting times makes it hard to plan the sprint.",
+          "vi": "Tôi không muốn tỏ ra gay gắt, nhưng việc hay thất hẹn giờ họp khiến việc lên kế hoạch sprint rất khó.",
+          "highlights": [
+            "flaky"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Friendship",
+          "en": "I think a flaky friend is hard to keep, because friendship depends on trust and showing up.",
+          "vi": "Tôi nghĩ khó giữ một người bạn hay thất hứa, vì tình bạn dựa trên sự tin tưởng và việc có mặt khi hẹn.",
+          "highlights": [
+            "flaky"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work and employment",
+          "en": "Employers tend to avoid flaky candidates who cancel interviews at short notice, since this suggests a lack of commitment.",
+          "vi": "Nhà tuyển dụng thường tránh những ứng viên thiếu đáng tin hay hủy phỏng vấn sát giờ, vì điều đó cho thấy thiếu cam kết.",
+          "highlights": [
+            "flaky"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Making plans",
+          "en": "Don't be flaky this time; the whole group is counting on you to bring the tent.",
+          "vi": "Lần này đừng thất hứa nhé; cả nhóm đang trông vào bạn mang theo lều đấy.",
+          "highlights": [
+            "flaky"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "dependable",
+          "meaningVi": "đáng tin cậy",
+          "note": "You can count on this person to do what they say."
+        },
+        {
+          "word": "reliable",
+          "meaningVi": "đáng tin",
+          "note": "Consistently does what is expected."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "flaky",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chập chờn, thất thường"
+    },
+    {
+      "word": "flakiness",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự chập chờn"
+    },
+    {
+      "word": "flake",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người hay thất hứa (thân mật); mảnh vụn"
+    },
+    {
+      "word": "flake out",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "hủy kèo, thất hứa"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be flaky (about/with + noun)",
+      "example": "The pipeline has been flaky since the dependency upgrade.",
+      "exampleVi": "Pipeline cứ chập chờn từ sau lần nâng cấp thư viện."
+    },
+    {
+      "pattern": "a flaky + noun",
+      "example": "We rerun a flaky job automatically up to three times.",
+      "exampleVi": "Chúng tôi tự động chạy lại một job chập chờn tối đa ba lần."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The test is flakiness.",
+      "correct": "The test is flaky. / The test has flakiness.",
+      "explanationVi": "Flaky là tính từ; flakiness là danh từ. Không dùng danh từ sau \"is\" để mô tả tính chất."
+    },
+    {
+      "incorrect": "I'm flaky today.",
+      "correct": "I'm feeling off today.",
+      "explanationVi": "Flaky chỉ sự không đáng tin về hành vi hoặc hệ thống, không dùng để nói cảm giác mệt hay không khỏe của bản thân."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "flaky vs. failing",
+      "explanationVi": "Một test failing là luôn lỗi; flaky là lúc pass lúc fail dù không đổi gì. Hai trường hợp cần cách xử lý khác nhau.",
+      "example": "A failing test points to a bug, but a flaky test may point to timing or shared state."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Informal but standard in engineering teams; fine in Slack and standups, less suitable for formal reports where intermittent is safer. For people it is a casual criticism.",
+  "ukUsNote": "Same meaning in both; in British English flaky pastry is also common, and in the US the sense of an unreliable person is very frequent.",
+  "mnemonic": "Flake = bông, vảy. Một vảy tuyết dễ tan: cái gì \"flaky\" thì mong manh, lúc có lúc không, không thể dựa vào.",
+  "usageNotes": [
+    "Flaky test thường do thứ tự chạy, thời gian chờ, dữ liệu dùng chung hoặc mạng; nói \"it's flaky\" nghĩa là chưa tìm ra nguyên nhân chắc chắn.",
+    "Nói \"quarantine a flaky test\" nghĩa là tạm tách test ra khỏi pipeline chính."
+  ],
+  "relatedWords": [
+    "intermittent failure",
+    "CI pipeline",
+    "retry",
+    "race condition"
+  ],
+  "tags": [
+    "testing",
+    "ci",
+    "reliability"
+  ]
+}

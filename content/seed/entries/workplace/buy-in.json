@@ -1,0 +1,213 @@
+{
+  "headword": "buy-in",
+  "lemma": "buy-in",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stakeholder management",
+  "subtopic": "Winning support for an idea",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈbaɪ ɪn/", "us": "/ˈbaɪ ɪn/" },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": ["from", "for"],
+        "notesVi": "Danh từ không đếm được, thường không có \"a\". Mẫu hay gặp: get/gain/secure/need buy-in from + người (get buy-in from the team) và buy-in for + kế hoạch (buy-in for the new process). Viết có gạch nối; trong văn nói thân mật có thể gặp \"buy in\" khi là cụm động từ (to buy in to an idea)."
+      },
+      "meaningVi": "Sự đồng thuận và ủng hộ: việc những người liên quan chấp nhận một kế hoạch, ý tưởng hay thay đổi và sẵn sàng cùng thực hiện nó.",
+      "definitionEn": "Agreement and active support from the people affected by a plan, so that they are willing to help make it work.",
+      "senseNoteVi": "Rất phổ biến trong môi trường công ty khi muốn triển khai một thay đổi: không chỉ cần \"được duyệt\" mà còn cần người liên quan thực sự ủng hộ. Mẫu quen thuộc: get buy-in from stakeholders / management / the team. Mạnh hơn \"approval\": approval là sự cho phép, buy-in là sự cam kết ủng hộ.",
+      "synonyms": [
+        {
+          "word": "support",
+          "meaningVi": "sự ủng hộ",
+          "partOfSpeech": "NOUN",
+          "note": "A general word for backing something. It does not suggest that people have been persuaded and committed, which is the key idea of buy-in.",
+          "example": "The proposal has strong support among the senior engineers."
+        },
+        {
+          "word": "backing",
+          "meaningVi": "sự hậu thuẫn",
+          "partOfSpeech": "NOUN",
+          "note": "Often means official or financial support from someone powerful, such as a director or an investor.",
+          "example": "With the director's backing, the pilot project got a proper budget."
+        },
+        {
+          "word": "endorsement",
+          "meaningVi": "sự tán thành, sự chấp thuận công khai",
+          "partOfSpeech": "NOUN",
+          "note": "More formal. It means public approval from a respected person or group, not necessarily that everyone is ready to take part.",
+          "example": "The security team's endorsement made the vendor choice much easier to defend."
+        },
+        {
+          "word": "consensus",
+          "meaningVi": "sự đồng thuận",
+          "partOfSpeech": "NOUN",
+          "note": "Describes general agreement across a whole group. Buy-in can come from one key person or team, so it is not always a consensus.",
+          "example": "After two workshops, we reached a consensus on the new branching strategy."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "get buy-in from",
+          "meaningVi": "nhận được sự ủng hộ từ",
+          "example": "Before we change the release process, we need to get buy-in from the operations team.",
+          "exampleVi": "Trước khi thay đổi quy trình phát hành, chúng ta cần có được sự ủng hộ từ nhóm vận hành.",
+          "highlights": ["get buy-in from"]
+        },
+        {
+          "phrase": "secure buy-in",
+          "meaningVi": "đảm bảo có được sự đồng thuận",
+          "example": "She spent a month talking to every department to secure buy-in for the new system.",
+          "exampleVi": "Cô ấy dành một tháng nói chuyện với từng phòng ban để có được sự đồng thuận cho hệ thống mới.",
+          "highlights": ["secure buy-in"]
+        },
+        {
+          "phrase": "lack of buy-in",
+          "meaningVi": "thiếu sự ủng hộ",
+          "example": "The migration stalled mainly because of a lack of buy-in from the product managers.",
+          "exampleVi": "Việc di chuyển hệ thống bị đình trệ chủ yếu do thiếu sự ủng hộ từ các product manager.",
+          "highlights": ["lack of buy-in"]
+        },
+        {
+          "phrase": "executive buy-in",
+          "meaningVi": "sự ủng hộ của ban lãnh đạo",
+          "example": "Executive buy-in is essential if a project needs budget from several departments.",
+          "exampleVi": "Sự ủng hộ của ban lãnh đạo là điều cốt yếu nếu dự án cần ngân sách từ nhiều phòng ban.",
+          "highlights": ["Executive buy-in"]
+        },
+        {
+          "phrase": "build buy-in",
+          "meaningVi": "xây dựng sự đồng thuận",
+          "example": "Showing a small working demo is a quick way to build buy-in for a risky idea.",
+          "exampleVi": "Trình bày một bản demo nhỏ đang chạy được là cách nhanh để xây dựng sự đồng thuận cho một ý tưởng có rủi ro.",
+          "highlights": ["build buy-in"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Proposing a process change to a manager",
+          "en": "I'd like to pilot trunk-based development, but I don't want to push it until we have buy-in from the whole team.",
+          "vi": "Tôi muốn thử áp dụng trunk-based development, nhưng tôi không muốn ép làm cho đến khi cả nhóm đồng thuận.",
+          "highlights": ["buy-in"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Stakeholder meeting",
+          "en": "The technical plan is solid, so our main risk now is getting buy-in from the finance director.",
+          "vi": "Kế hoạch kỹ thuật đã chắc chắn, nên rủi ro chính của chúng ta bây giờ là có được sự ủng hộ của giám đốc tài chính.",
+          "highlights": ["buy-in"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "Looking back, the new code review rules failed because we introduced them without any buy-in from the developers.",
+          "vi": "Nhìn lại, các quy tắc code review mới thất bại vì chúng ta đưa ra mà không có sự đồng thuận của các lập trình viên.",
+          "highlights": ["buy-in"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you persuaded a group to do something",
+          "en": "I wanted my badminton club to switch to a new training schedule, so I asked a few senior players first to get their buy-in before I announced it.",
+          "vi": "Tôi muốn câu lạc bộ cầu lông chuyển sang lịch tập mới, nên tôi hỏi trước vài người chơi lâu năm để có được sự ủng hộ của họ trước khi thông báo.",
+          "highlights": ["buy-in"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government – public policy",
+          "en": "Reforms to the school curriculum are unlikely to succeed without the buy-in of teachers, who are ultimately responsible for putting them into practice.",
+          "vi": "Những cải cách chương trình học khó có thể thành công nếu thiếu sự ủng hộ của giáo viên, những người cuối cùng chịu trách nhiệm đưa chúng vào thực tế.",
+          "highlights": ["buy-in"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family decision",
+          "en": "We'll only repaint the living room if the kids buy in, so let's ask them to pick the colour.",
+          "vi": "Chúng ta chỉ sơn lại phòng khách nếu bọn trẻ đồng ý, nên hãy để chúng chọn màu.",
+          "highlights": ["buy", "in"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "resistance",
+          "meaningVi": "sự phản đối, sự kháng cự",
+          "note": "Used for people who oppose a change: resistance to change."
+        },
+        {
+          "word": "pushback",
+          "meaningVi": "sự phản đối, phản ứng ngược lại",
+          "note": "Informal. Objections from people who disagree with a plan: we got a lot of pushback."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "buy-in", "partOfSpeech": "NOUN", "meaningVi": "sự đồng thuận, sự ủng hộ" },
+    { "word": "buy in (to)", "partOfSpeech": "PHRASAL_VERB", "meaningVi": "tin tưởng và ủng hộ (một ý tưởng)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "get / gain / secure buy-in from + people",
+      "example": "We gained buy-in from three regional offices within a week.",
+      "exampleVi": "Chúng tôi có được sự ủng hộ của ba văn phòng khu vực chỉ trong một tuần."
+    },
+    {
+      "pattern": "buy-in for + plan / change",
+      "example": "There is still no buy-in for moving the payment service to a separate team.",
+      "exampleVi": "Vẫn chưa có sự đồng thuận về việc chuyển dịch vụ thanh toán sang một nhóm riêng."
+    },
+    {
+      "pattern": "people buy in to + idea",
+      "example": "Developers rarely buy in to a rule they don't understand.",
+      "exampleVi": "Lập trình viên hiếm khi ủng hộ một quy tắc mà họ không hiểu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need a buy-in from the manager.",
+      "correct": "We need buy-in from the manager.",
+      "explanationVi": "Buy-in là danh từ không đếm được nên thường không dùng với \"a\". Người Việt hay thêm \"a\" vì nghĩ là \"một sự ủng hộ\"."
+    },
+    {
+      "incorrect": "We need buy-in of the manager.",
+      "correct": "We need buy-in from the manager.",
+      "explanationVi": "Dùng \"from\" cho người đưa ra sự ủng hộ. Giới từ \"of\" nghe lạ trong cấu trúc này."
+    },
+    {
+      "incorrect": "The CEO gave her buy-in, so the project is approved.",
+      "correct": "The CEO approved the project and is fully on board with it.",
+      "explanationVi": "Buy-in nhấn mạnh sự cam kết ủng hộ của nhiều người, không phải sự cho phép chính thức. Muốn nói \"phê duyệt\" thì dùng approve / approval."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "approval",
+      "explanationVi": "Approval = sự chấp thuận chính thức (ký, duyệt). Buy-in = sự ủng hộ thực sự của những người sẽ phải làm hoặc chịu ảnh hưởng. Có approval mà thiếu buy-in thì kế hoạch vẫn có thể thất bại.",
+      "example": "The plan had management's approval, but without buy-in from the engineers nobody followed it."
+    },
+    {
+      "word": "buy-in (nghĩa tài chính)",
+      "explanationVi": "Trong poker và trò chơi, buy-in là số tiền phải trả để tham gia. Đây là nghĩa khác hoàn toàn, nên chú ý ngữ cảnh.",
+      "example": "The buy-in for the tournament is fifty dollars."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Business English, common in meetings, emails and project documents. Natural in both spoken and written professional English; avoid it in formal academic essays unless the topic is management or policy.",
+  "ukUsNote": "Used in both British and American English. It is slightly more frequent in American business language.",
+  "mnemonic": "Buy = mua, in = vào. \"Mua vào\" ý tưởng của bạn: họ đã \"mua\" nó trong đầu nên sẽ tự nguyện cùng làm.",
+  "usageNotes": [
+    "Khi giải thích kế hoạch thay đổi, các quản lý thường hỏi: \"Do we have buy-in?\" nghĩa là những người liên quan đã đồng ý chưa.",
+    "Cách tạo buy-in: lắng nghe mối lo của người liên quan, cho họ tham gia vào quyết định, bắt đầu bằng một thử nghiệm nhỏ.",
+    "Có thể dùng như cụm động từ: \"The team bought in to the new approach quickly.\""
+  ],
+  "relatedWords": ["stakeholder", "on board", "alignment", "pushback", "sign-off"],
+  "tags": ["stakeholders", "persuasion", "change"]
+}

@@ -1,0 +1,255 @@
+{
+  "headword": "pinpoint",
+  "lemma": "pinpoint",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈpɪn.pɔɪnt/",
+    "us": "/ˈpɪn.pɔɪnt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "pinpoints",
+          "pastSimple": "pinpointed",
+          "pastParticiple": "pinpointed",
+          "presentParticiple": "pinpointing"
+        },
+        "prepositions": [
+          "as"
+        ],
+        "notesVi": "Ngoại động từ: pinpoint the cause / the location / the source of sth. Luôn có tân ngữ. Cũng là danh từ (hiếm) và tính từ (pinpoint accuracy = độ chính xác tuyệt đối). Thường đi với the exact/precise + danh từ."
+      },
+      "meaningVi": "Tìm ra hoặc xác định chính xác vị trí, nguyên nhân hay thời điểm của điều gì, nhất là một vấn đề khó thấy.",
+      "definitionEn": "To find or identify exactly where, when or what something is, especially a hidden problem.",
+      "senseNoteVi": "Từ rất hay dùng trong debugging và incident: pinpoint the root cause, pinpoint the failing request. Mạnh hơn \"find\" vì nhấn mạnh sự chính xác sau khi đã tìm kiếm. Cũng dùng đời thường: pinpoint a location on a map.",
+      "synonyms": [
+        {
+          "word": "identify",
+          "meaningVi": "xác định",
+          "partOfSpeech": "VERB",
+          "note": "General: say what something is. Pinpoint adds exact place or cause, usually after some effort.",
+          "example": "We identified three customers who were affected."
+        },
+        {
+          "word": "locate",
+          "meaningVi": "định vị",
+          "partOfSpeech": "VERB",
+          "note": "Find where something is. Pinpoint is more precise, and more often used for causes and problems.",
+          "example": "The map helped us locate the nearest station."
+        },
+        {
+          "word": "isolate",
+          "meaningVi": "cô lập",
+          "partOfSpeech": "VERB",
+          "note": "Separate the problem from everything else. You can isolate a bug without knowing exactly why it happens.",
+          "example": "We isolated the failure to the image service."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "pinpoint the cause",
+          "meaningVi": "xác định chính xác nguyên nhân",
+          "example": "It took two days to pinpoint the cause of the memory leak.",
+          "exampleVi": "Chúng tôi mất hai ngày mới xác định chính xác nguyên nhân của lỗi rò rỉ bộ nhớ.",
+          "highlights": [
+            "pinpoint the cause"
+          ]
+        },
+        {
+          "phrase": "pinpoint the source of",
+          "meaningVi": "tìm ra nguồn gốc của",
+          "example": "The traces helped us pinpoint the source of the latency spike.",
+          "exampleVi": "Các trace giúp chúng tôi tìm ra nguồn gốc của đợt tăng độ trễ.",
+          "highlights": [
+            "pinpoint the source"
+          ]
+        },
+        {
+          "phrase": "pinpoint the exact location",
+          "meaningVi": "xác định vị trí chính xác",
+          "example": "Log lines with request IDs let you pinpoint the exact location of the failure.",
+          "exampleVi": "Các dòng log có request ID cho phép bạn xác định vị trí chính xác của lỗi.",
+          "highlights": [
+            "pinpoint the exact location"
+          ]
+        },
+        {
+          "phrase": "difficult to pinpoint",
+          "meaningVi": "khó xác định chính xác",
+          "example": "The origin of the data corruption is difficult to pinpoint.",
+          "exampleVi": "Nguồn gốc của việc hỏng dữ liệu rất khó xác định chính xác.",
+          "highlights": [
+            "pinpoint"
+          ]
+        },
+        {
+          "phrase": "pinpoint the problem",
+          "meaningVi": "chỉ ra đúng vấn đề",
+          "example": "Can you pinpoint the problem before the meeting starts?",
+          "exampleVi": "Bạn có thể chỉ ra đúng vấn đề trước khi cuộc họp bắt đầu không?",
+          "highlights": [
+            "pinpoint the problem"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident call",
+          "en": "Good tracing should let us pinpoint which service added the extra two seconds.",
+          "vi": "Tracing tốt sẽ cho phép chúng ta chỉ ra service nào đã thêm hai giây độ trễ.",
+          "highlights": [
+            "pinpoint"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging",
+          "en": "I've narrowed it down to the pricing module, but I haven't pinpointed the exact line yet.",
+          "vi": "Tôi đã thu hẹp xuống module định giá nhưng chưa xác định được chính xác dòng code nào.",
+          "highlights": [
+            "pinpointed"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance review",
+          "en": "We'll need better metrics to pinpoint where the checkout is slow for mobile users.",
+          "vi": "Chúng ta cần số liệu tốt hơn để xác định chính xác chỗ nào khiến checkout chậm với người dùng di động.",
+          "highlights": [
+            "pinpoint"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem you solved",
+          "en": "It took me a whole night to pinpoint the problem, because the error message didn't say anything useful.",
+          "vi": "Tôi mất cả đêm để xác định đúng vấn đề vì thông báo lỗi chẳng nói gì hữu ích.",
+          "highlights": [
+            "pinpoint"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health – medical technology",
+          "en": "Advanced scanning technology allows doctors to pinpoint the location of a tumour with great accuracy, which makes treatment far less invasive.",
+          "vi": "Công nghệ quét tiên tiến cho phép bác sĩ xác định chính xác vị trí khối u, giúp việc điều trị ít xâm lấn hơn nhiều.",
+          "highlights": [
+            "pinpoint"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travelling",
+          "en": "I couldn't pinpoint the exact street on the map, so I called the hotel.",
+          "vi": "Tôi không xác định được chính xác con phố trên bản đồ nên đã gọi điện cho khách sạn.",
+          "highlights": [
+            "pinpoint"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "pinpoint",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điểm chính xác (hiếm)"
+    },
+    {
+      "word": "pinpoint",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "cực kỳ chính xác (pinpoint accuracy)"
+    },
+    {
+      "word": "pin",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đinh ghim"
+    },
+    {
+      "word": "point",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điểm"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "pinpoint + the cause/source/location of + noun",
+      "example": "We pinpointed the cause of the crash.",
+      "exampleVi": "Chúng tôi đã xác định đúng nguyên nhân của vụ crash."
+    },
+    {
+      "pattern": "pinpoint + where / what + clause",
+      "example": "It's hard to pinpoint where the delay starts.",
+      "exampleVi": "Khó xác định chính xác độ trễ bắt đầu ở đâu."
+    },
+    {
+      "pattern": "pinpoint sth as sth",
+      "example": "They pinpointed the update as the trigger.",
+      "exampleVi": "Họ xác định bản cập nhật là nguyên nhân kích hoạt."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We pinpointed to the problem in the database.",
+      "correct": "We pinpointed the problem in the database.",
+      "explanationVi": "Pinpoint là ngoại động từ, không thêm to sau nó."
+    },
+    {
+      "incorrect": "We need to pinpoint the new feature design.",
+      "correct": "We need to pinpoint the cause of the bug. / We need to define the new feature design.",
+      "explanationVi": "Pinpoint dùng cho việc tìm ra chính xác thứ đã tồn tại (nguyên nhân, vị trí), không dùng cho việc tạo hay quyết định thứ mới."
+    },
+    {
+      "incorrect": "Please pin point the issue.",
+      "correct": "Please pinpoint the issue.",
+      "explanationVi": "Viết liền một từ pinpoint."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "point out",
+      "explanationVi": "Point out = chỉ ra, nêu cho người khác biết; pinpoint = tìm ra chính xác bằng điều tra.",
+      "example": "She pointed out the slow query, and then we pinpointed the missing index."
+    },
+    {
+      "word": "narrow down",
+      "explanationVi": "Narrow down = thu hẹp phạm vi; pinpoint = đã xác định được đúng điểm. Thường narrow down trước, pinpoint sau.",
+      "example": "We narrowed it down to one service and then pinpointed the faulty call."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to slightly formal. Common in debugging, medicine, journalism and navigation. In speech engineers also say \"nail down\" (informal) or \"track down\".",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Pin + point = ghim đúng một điểm trên bản đồ: tìm ra chính xác chỗ cần tìm.",
+  "usageNotes": [
+    "Hay đứng sau can/could/hard to: \"hard to pinpoint\".",
+    "Dùng khi đã có bằng chứng; chưa chắc chắn thì nói \"narrow down\" hay \"suspect\".",
+    "Cũng dùng cho thời điểm: pinpoint when the problem started."
+  ],
+  "relatedWords": [
+    "identify the root cause",
+    "narrow down",
+    "track down",
+    "investigate",
+    "trace",
+    "intermittent"
+  ],
+  "tags": [
+    "debugging",
+    "verb",
+    "incident"
+  ]
+}

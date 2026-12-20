@@ -1,0 +1,247 @@
+{
+  "headword": "reproduce a bug",
+  "lemma": "reproduce a bug",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Debugging",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌriː.prəˈdjuːs ə ˈbʌɡ/",
+    "us": "/ˌri.prəˈduːs ə ˈbʌɡ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "reproduces",
+          "pastSimple": "reproduced",
+          "pastParticiple": "reproduced",
+          "presentParticiple": "reproducing"
+        },
+        "prepositions": [
+          "on",
+          "in"
+        ],
+        "notesVi": "Cụm động từ + tân ngữ: reproduce a bug / an issue / a problem / an error. Danh từ: reproduction; \"repro\" là cách nói tắt trong tech (steps to reproduce). Động từ này không có nghĩa sinh sản trong ngữ cảnh này."
+      },
+      "meaningVi": "Làm cho một lỗi xảy ra lại theo cách có thể lặp lại, thường bằng một chuỗi bước hoặc điều kiện cụ thể, để quan sát và sửa nó.",
+      "definitionEn": "To make a software error happen again on purpose, using clear steps or conditions, so that it can be studied and fixed.",
+      "senseNoteVi": "Bước đầu tiên trong hầu hết quy trình sửa lỗi. Báo cáo lỗi tốt luôn có \"steps to reproduce\". Nếu không reproduce được, lỗi rất khó sửa hoặc kiểm chứng đã sửa xong chưa. Thường dùng với can/can't/unable to.",
+      "synonyms": [
+        {
+          "word": "replicate",
+          "meaningVi": "tái tạo",
+          "partOfSpeech": "VERB",
+          "note": "Very close in this context and often interchangeable. Replicate can suggest copying a whole environment or setup, while reproduce focuses on making the failure appear.",
+          "example": "I replicated the customer's setup, and the crash appeared immediately."
+        },
+        {
+          "word": "recreate",
+          "meaningVi": "tạo lại",
+          "partOfSpeech": "VERB",
+          "note": "Make a situation again from scratch. It is slightly less technical than reproduce and fits any situation, not only bugs.",
+          "example": "Can you recreate the data set that caused the crash?"
+        },
+        {
+          "word": "trigger",
+          "meaningVi": "kích hoạt",
+          "partOfSpeech": "VERB",
+          "note": "Make something start. You can trigger a bug without being able to repeat it every time; reproduce suggests a reliable method.",
+          "example": "Uploading a large file triggered the timeout."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "steps to reproduce",
+          "meaningVi": "các bước để tái hiện",
+          "example": "Please add steps to reproduce to the bug report.",
+          "exampleVi": "Hãy thêm các bước để tái hiện vào báo cáo lỗi.",
+          "highlights": [
+            "steps to reproduce"
+          ]
+        },
+        {
+          "phrase": "unable to reproduce",
+          "meaningVi": "không thể tái hiện",
+          "example": "QA was unable to reproduce the crash on the staging server.",
+          "exampleVi": "QA không thể tái hiện được vụ crash trên máy chủ staging.",
+          "highlights": [
+            "unable to reproduce"
+          ]
+        },
+        {
+          "phrase": "reproduce the issue locally",
+          "meaningVi": "tái hiện lỗi trên máy cục bộ",
+          "example": "I managed to reproduce the issue locally with a smaller data set.",
+          "exampleVi": "Tôi đã tái hiện được lỗi trên máy cục bộ với một tập dữ liệu nhỏ hơn.",
+          "highlights": [
+            "reproduce the issue locally"
+          ]
+        },
+        {
+          "phrase": "consistently reproduce",
+          "meaningVi": "tái hiện ổn định",
+          "example": "I can consistently reproduce it by clicking save twice.",
+          "exampleVi": "Tôi có thể tái hiện ổn định bằng cách bấm lưu hai lần.",
+          "highlights": [
+            "consistently reproduce"
+          ]
+        },
+        {
+          "phrase": "can't reproduce",
+          "meaningVi": "không tái hiện được",
+          "example": "I can't reproduce this on my machine; can you share your version?",
+          "exampleVi": "Tôi không tái hiện được điều này trên máy mình; bạn gửi phiên bản đang dùng được không?",
+          "highlights": [
+            "can't reproduce"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Bug triage",
+          "en": "Before we change anything, let's reproduce the bug in staging so we know our fix actually works.",
+          "vi": "Trước khi thay đổi gì, hãy tái hiện lỗi trên staging để biết bản sửa của chúng ta thật sự hiệu quả.",
+          "highlights": [
+            "reproduce the bug"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Reply on a ticket",
+          "en": "Thanks for the report. I can't reproduce it yet; could you tell me which browser and account type you were using?",
+          "vi": "Cảm ơn bạn đã báo cáo. Tôi chưa tái hiện được; bạn cho biết bạn đã dùng trình duyệt và loại tài khoản nào được không?",
+          "highlights": [
+            "reproduce"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Stand-up",
+          "en": "I spent the morning trying to reproduce the crash, and the only pattern I found is that it follows a deploy.",
+          "vi": "Tôi dành cả buổi sáng để tái hiện vụ crash, và quy luật duy nhất tôi thấy là nó xảy ra sau mỗi lần deploy.",
+          "highlights": [
+            "reproduce"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you solved a problem",
+          "en": "My laptop kept shutting down, and I could only reproduce the problem when I was charging it and running a video call.",
+          "vi": "Laptop của tôi cứ tự tắt, và tôi chỉ tái hiện được vấn đề khi vừa sạc pin vừa gọi video.",
+          "highlights": [
+            "reproduce"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Science – research methods",
+          "en": "Scientists should publish their methods in enough detail for others to reproduce the results, because findings that cannot be repeated are of little value.",
+          "vi": "Các nhà khoa học nên công bố phương pháp đủ chi tiết để người khác có thể tái hiện kết quả, vì những phát hiện không lặp lại được thì ít giá trị.",
+          "highlights": [
+            "reproduce"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "reproduce",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tái hiện; sao chép; sinh sản"
+    },
+    {
+      "word": "reproducible",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có thể tái hiện được"
+    },
+    {
+      "word": "reproduction",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tái hiện; sự sinh sản"
+    },
+    {
+      "word": "repro",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "(tiếng lóng) bước tái hiện lỗi"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "reproduce + a bug / an issue",
+      "example": "I reproduced the issue in under a minute.",
+      "exampleVi": "Tôi tái hiện lỗi trong chưa đầy một phút."
+    },
+    {
+      "pattern": "be able / unable to reproduce",
+      "example": "We are unable to reproduce it.",
+      "exampleVi": "Chúng tôi không thể tái hiện nó."
+    },
+    {
+      "pattern": "steps to reproduce",
+      "example": "The report includes clear steps to reproduce.",
+      "exampleVi": "Báo cáo có các bước tái hiện rõ ràng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I can't reproduction the bug.",
+      "correct": "I can't reproduce the bug.",
+      "explanationVi": "Sau can't cần động từ reproduce, không dùng danh từ reproduction."
+    },
+    {
+      "incorrect": "I can't produce this bug.",
+      "correct": "I can't reproduce this bug.",
+      "explanationVi": "Produce = tạo ra lần đầu; reproduce = làm lại một lỗi đã xảy ra."
+    },
+    {
+      "incorrect": "The bug is not reproduceable.",
+      "correct": "The bug is not reproducible.",
+      "explanationVi": "Tính từ đúng là reproducible, không phải reproduceable."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "debug",
+      "explanationVi": "Debug là tìm và sửa lỗi; reproduce chỉ là làm cho lỗi xảy ra lại, thường là bước chuẩn bị trước khi debug.",
+      "example": "I reproduced the bug first and only then started to debug it."
+    },
+    {
+      "word": "replicate",
+      "explanationVi": "Gần nghĩa và thường thay thế nhau trong dev; replicate thường dùng khi dựng lại cả môi trường hoặc dữ liệu (replicate the environment).",
+      "example": "We replicated the production data in staging to reproduce the bug."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard in bug reports, QA and engineering. In science the same verb is used for repeating experiments. People often say \"repro\" informally.",
+  "ukUsNote": "Same in British and American English; the vowel in \"reproduce\" differs slightly (/djuː/ vs /duː/).",
+  "mnemonic": "Re- = lại, produce = tạo ra: tạo ra lỗi lại một lần nữa. Không tái hiện được thì chưa thể sửa đáng tin.",
+  "usageNotes": [
+    "Một bug report tốt: expected result, actual result, steps to reproduce.",
+    "Nếu lỗi chập chờn, ghi tần suất: reproduces about 1 in 10 times.",
+    "\"Cannot reproduce\" cũng là trạng thái ticket phổ biến."
+  ],
+  "relatedWords": [
+    "intermittent",
+    "race condition",
+    "pinpoint",
+    "root cause",
+    "bug report",
+    "regression"
+  ],
+  "tags": [
+    "debugging",
+    "bug-report",
+    "collocation"
+  ]
+}

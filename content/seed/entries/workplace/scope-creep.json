@@ -1,0 +1,186 @@
+{
+  "headword": "scope creep",
+  "lemma": "scope creep",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Scope and deadlines",
+  "subtopic": "Projects growing beyond the plan",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈskəʊp kriːp/", "us": "/ˈskoʊp kriːp/" },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": ["in", "on"],
+        "notesVi": "Danh từ không đếm được: scope creep, không nói \"a scope creep\" hay \"scope creeps\". Hay gặp: scope creep in the project, avoid/prevent/control scope creep."
+      },
+      "meaningVi": "Hiện tượng phạm vi dự án phình dần ra do các yêu cầu bổ sung nhỏ được thêm vào mà không điều chỉnh thời gian, ngân sách hay nhân lực.",
+      "definitionEn": "The slow, uncontrolled growth of a project's goals and tasks after the work has started, without a change to time or money.",
+      "senseNoteVi": "Mang nghĩa tiêu cực: nhấn mạnh việc thêm yêu cầu LẺ TẺ, từng chút một và không được kiểm soát. Nếu thêm yêu cầu có phê duyệt chính thức, kèm điều chỉnh deadline hoặc chi phí, đó là \"change request\", không phải scope creep.",
+      "synonyms": [
+        {
+          "word": "feature creep",
+          "meaningVi": "phình tính năng",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Narrower: only about adding more features to a product. Scope creep can also include extra meetings, documents or customers.",
+          "example": "Feature creep turned a simple login page into a full identity platform."
+        },
+        {
+          "word": "requirements creep",
+          "meaningVi": "yêu cầu liên tục phình ra",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Focuses on requirements that keep growing; less common than scope creep but mostly the same idea.",
+          "example": "Requirements creep delayed the audit tool by two months."
+        },
+        {
+          "word": "scope expansion",
+          "meaningVi": "mở rộng phạm vi",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Neutral: can be planned and approved. Scope creep is always unplanned and unwelcome.",
+          "example": "The client approved a scope expansion with extra budget."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "avoid scope creep",
+          "meaningVi": "tránh việc phạm vi phình ra",
+          "example": "The best way to avoid scope creep is to write down what is not included.",
+          "exampleVi": "Cách tốt nhất để tránh phạm vi bị phình ra là ghi rõ những gì không nằm trong dự án.",
+          "highlights": ["avoid scope creep"]
+        },
+        {
+          "phrase": "prevent scope creep",
+          "meaningVi": "ngăn chặn scope creep",
+          "example": "A clear sign-off process helps prevent scope creep in long projects.",
+          "exampleVi": "Quy trình phê duyệt rõ ràng giúp ngăn chặn scope creep trong các dự án dài.",
+          "highlights": ["prevent scope creep"]
+        },
+        {
+          "phrase": "cause scope creep",
+          "meaningVi": "gây ra scope creep",
+          "example": "Vague requirements often cause scope creep halfway through development.",
+          "exampleVi": "Yêu cầu mơ hồ thường gây ra scope creep giữa chừng quá trình phát triển.",
+          "highlights": ["cause scope creep"]
+        },
+        {
+          "phrase": "a risk of scope creep",
+          "meaningVi": "nguy cơ scope creep",
+          "example": "There is a real risk of scope creep if every stakeholder can add requests.",
+          "exampleVi": "Có nguy cơ thực sự về scope creep nếu bên liên quan nào cũng được thêm yêu cầu.",
+          "highlights": ["risk of scope creep"]
+        },
+        {
+          "phrase": "guard against scope creep",
+          "meaningVi": "đề phòng scope creep",
+          "example": "We guard against scope creep by reviewing every new request in the weekly meeting.",
+          "exampleVi": "Chúng tôi đề phòng scope creep bằng cách xem xét mọi yêu cầu mới trong buổi họp hằng tuần.",
+          "highlights": ["guard against scope creep"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement clarification",
+          "en": "I'm worried about scope creep: this is the third small change the client has asked for this week.",
+          "vi": "Tôi lo về scope creep: đây là thay đổi nhỏ thứ ba mà khách hàng yêu cầu trong tuần này.",
+          "highlights": ["scope creep"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project retrospective",
+          "en": "Looking back, scope creep was the main reason we missed the original release date.",
+          "vi": "Nhìn lại, scope creep là lý do chính khiến chúng ta trễ ngày phát hành ban đầu.",
+          "highlights": ["scope creep"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a stakeholder",
+          "en": "I'd be happy to add the dashboard, but doing so without moving the deadline would be scope creep.",
+          "vi": "Tôi sẵn lòng thêm dashboard, nhưng nếu làm mà không dời deadline thì đó sẽ là scope creep.",
+          "highlights": ["scope creep"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Planning and time management",
+          "en": "I think people often underestimate scope creep, because they keep adding little tasks and then wonder why nothing is finished on time.",
+          "vi": "Tôi nghĩ mọi người hay đánh giá thấp scope creep, vì họ cứ thêm những việc nhỏ rồi thắc mắc tại sao chẳng có gì xong đúng hạn.",
+          "highlights": ["scope creep"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Public infrastructure projects",
+          "en": "Large public projects frequently exceed their budgets because scope creep is allowed to continue unchecked.",
+          "vi": "Các dự án công lớn thường vượt ngân sách vì scope creep được phép tiếp diễn mà không bị kiểm soát.",
+          "highlights": ["scope creep"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home renovation",
+          "en": "We only wanted to repaint the kitchen, but now we're replacing the floor too; it's classic scope creep.",
+          "vi": "Chúng tôi chỉ định sơn lại bếp, giờ lại thay luôn cả sàn; đúng là scope creep điển hình.",
+          "highlights": ["scope creep"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "scope control",
+          "meaningVi": "kiểm soát phạm vi",
+          "note": "The practice of managing changes so the project stays inside its agreed boundaries."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "scope", "partOfSpeech": "NOUN", "meaningVi": "phạm vi" },
+    { "word": "creep", "partOfSpeech": "VERB", "meaningVi": "len lỏi, tăng dần một cách lén lút" },
+    { "word": "scope creep", "partOfSpeech": "COLLOCATION", "meaningVi": "sự phình to phạm vi dự án" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "to avoid/prevent/control + scope creep",
+      "example": "We froze the requirements to control scope creep.",
+      "exampleVi": "Chúng tôi chốt cứng yêu cầu để kiểm soát scope creep."
+    },
+    {
+      "pattern": "X is (a case of) scope creep",
+      "example": "Adding a second language now is scope creep.",
+      "exampleVi": "Thêm ngôn ngữ thứ hai vào lúc này là scope creep."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We had a scope creep in this project.",
+      "correct": "We had scope creep in this project.",
+      "explanationVi": "Scope creep là danh từ không đếm được, không dùng mạo từ \"a\"."
+    },
+    {
+      "incorrect": "The client approved new features and extended the deadline, so it was scope creep.",
+      "correct": "The client approved new features and extended the deadline, so it was a formal change request.",
+      "explanationVi": "Scope creep chỉ dùng khi thay đổi diễn ra không kiểm soát, không có phê duyệt và điều chỉnh. Thay đổi đã được duyệt kèm gia hạn là change request."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "out of scope",
+      "explanationVi": "\"Scope creep\" là hiện tượng (danh từ) phạm vi bị phình ra. \"Out of scope\" là cụm tính từ nói một việc cụ thể không nằm trong phạm vi đã thống nhất. Bạn dùng \"out of scope\" để từ chối, từ đó tránh scope creep.",
+      "example": "Mobile support is out of scope for this release."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard project-management and software-delivery jargon, used in meetings, retrospectives and emails. Understood in all business contexts but rarely appears in general conversation.",
+  "ukUsNote": "Identical in British and American English; only the vowel in \"scope\" differs (/əʊ/ vs /oʊ/).",
+  "mnemonic": "\"Creep\" là bò lê, len lén: phạm vi \"bò\" từng chút ra ngoài biên giới như dây leo mọc lan trong vườn mà bạn không để ý.",
+  "usageNotes": [
+    "Thường dùng cùng thuật ngữ \"change request\", \"sign-off\", \"requirements\" khi bàn về cách ngăn việc phình phạm vi.",
+    "Người quản lý dự án hay nói: \"Let's park that for phase two\" để tránh scope creep mà không từ chối thẳng."
+  ],
+  "relatedWords": ["scope", "change request", "requirements", "sign-off", "feature creep", "gold plating"],
+  "tags": ["project-management", "scope"]
+}

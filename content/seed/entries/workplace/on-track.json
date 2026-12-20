@@ -1,0 +1,216 @@
+{
+  "headword": "on track",
+  "lemma": "on track",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stand-ups and updates",
+  "subtopic": "Describing progress against a plan",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌɒn ˈtræk/", "us": "/ˌɑːn ˈtræk/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": ["for", "to"],
+        "notesVi": "Cụm giới từ dùng như tính từ, đứng sau be / stay / keep / get / remain: We are on track. Mẫu: be on track for + mốc/kết quả (on track for a May release); be on track to + động từ (on track to finish early). Phủ định: not on track, off track."
+      },
+      "meaningVi": "Đang đi đúng hướng, đúng tiến độ: công việc đang diễn ra theo kế hoạch và có khả năng đạt mục tiêu hoặc kịp thời hạn.",
+      "definitionEn": "Making the expected amount of progress, so that a goal or deadline will probably be reached as planned.",
+      "senseNoteVi": "Dùng nhiều nhất trong stand-up và báo cáo tiến độ để nói \"mọi thứ ổn\". Trung tính, nghe tích cực. Nói về kế hoạch, mục tiêu, thời hạn, ngân sách. Trái nghĩa trực tiếp: off track (đi chệch hướng); còn \"behind schedule\" chỉ nói riêng về trễ tiến độ.",
+      "synonyms": [
+        {
+          "word": "on schedule",
+          "meaningVi": "đúng lịch",
+          "partOfSpeech": "PHRASE",
+          "note": "Only about time. On track can also mean that quality, budget or goals are going in the right direction.",
+          "example": "The new data centre is on schedule and will open in June."
+        },
+        {
+          "word": "going to plan",
+          "meaningVi": "đang diễn ra theo kế hoạch",
+          "partOfSpeech": "PHRASE",
+          "note": "British, a bit more descriptive. It is used about events or projects rather than people.",
+          "example": "So far the rollout is going to plan."
+        },
+        {
+          "word": "on course",
+          "meaningVi": "đang đi đúng hướng",
+          "partOfSpeech": "PHRASE",
+          "note": "Slightly more formal and often followed by \"to\" + result. It can sound like a longer journey, such as a yearly target.",
+          "example": "We are on course to double our user base this year."
+        },
+        {
+          "word": "in good shape",
+          "meaningVi": "tình hình tốt",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal and general. It says that things look healthy but does not say that a plan is being followed.",
+          "example": "The release is in good shape, with only two minor bugs left."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "be on track for",
+          "meaningVi": "đang đi đúng hướng để đạt (mốc/kết quả)",
+          "example": "We're on track for a full launch at the end of the quarter.",
+          "exampleVi": "Chúng tôi đang đi đúng hướng để ra mắt đầy đủ vào cuối quý.",
+          "highlights": ["on track for"]
+        },
+        {
+          "phrase": "stay on track",
+          "meaningVi": "giữ đúng tiến độ",
+          "example": "A short daily check-in helps the team stay on track during a busy sprint.",
+          "exampleVi": "Một buổi check-in ngắn mỗi ngày giúp nhóm giữ đúng tiến độ trong một sprint bận rộn.",
+          "highlights": ["stay on track"]
+        },
+        {
+          "phrase": "get back on track",
+          "meaningVi": "trở lại đúng hướng",
+          "example": "After the outage, it took us two days to get back on track.",
+          "exampleVi": "Sau sự cố ngừng hoạt động, chúng tôi mất hai ngày để quay lại đúng tiến độ.",
+          "highlights": ["get back on track"]
+        },
+        {
+          "phrase": "keep something on track",
+          "meaningVi": "giữ cho việc gì đi đúng hướng",
+          "example": "Clear priorities keep the project on track even when requirements change.",
+          "exampleVi": "Thứ tự ưu tiên rõ ràng giữ cho dự án đi đúng hướng ngay cả khi yêu cầu thay đổi.",
+          "highlights": ["keep the project on track"]
+        },
+        {
+          "phrase": "on track to + verb",
+          "meaningVi": "có nhiều khả năng sẽ (làm được)",
+          "example": "At this pace, we're on track to finish a week early.",
+          "exampleVi": "Với tốc độ này, chúng tôi có thể xong sớm một tuần.",
+          "highlights": ["on track to finish"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily stand-up",
+          "en": "The payment module is on track, and I expect to open the pull request by Wednesday.",
+          "vi": "Module thanh toán đang đúng tiến độ, và tôi dự kiến sẽ mở pull request vào thứ Tư.",
+          "highlights": ["on track"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Answering a manager's question",
+          "en": "Are we still on track for the demo on the 15th? Yes, as long as the vendor delivers the keys tomorrow.",
+          "vi": "Chúng ta vẫn đang đúng tiến độ cho buổi demo ngày 15 chứ? Vâng, miễn là nhà cung cấp giao khóa vào ngày mai.",
+          "highlights": ["on track"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "If we cut the reporting feature from this sprint, we can stay on track for the security audit.",
+          "vi": "Nếu cắt tính năng báo cáo khỏi sprint này, chúng ta có thể giữ đúng tiến độ cho đợt kiểm toán bảo mật.",
+          "highlights": ["stay on track"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Goals and planning",
+          "en": "I check my progress every Sunday evening, because it's the easiest way to see whether I'm still on track with my study plan.",
+          "vi": "Tôi kiểm tra tiến độ mỗi tối Chủ nhật, vì đó là cách dễ nhất để biết mình có còn đi đúng hướng với kế hoạch học hay không.",
+          "highlights": ["on track"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – university study",
+          "en": "Regular feedback from tutors helps students stay on track and prevents small misunderstandings from turning into serious academic problems.",
+          "vi": "Phản hồi đều đặn từ giảng viên giúp sinh viên đi đúng hướng và ngăn những hiểu nhầm nhỏ biến thành vấn đề học tập nghiêm trọng.",
+          "highlights": ["stay on track"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Fitness",
+          "en": "I've been running three times a week, so I'm on track to finish my first half marathon in autumn.",
+          "vi": "Tôi chạy ba lần mỗi tuần, nên tôi đang đi đúng hướng để hoàn thành giải bán marathon đầu tiên vào mùa thu.",
+          "highlights": ["on track to finish"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "off track",
+          "meaningVi": "đi chệch hướng",
+          "note": "Not following the plan, either because of delay or because the work has drifted away from its goal."
+        },
+        {
+          "word": "behind schedule",
+          "meaningVi": "chậm tiến độ",
+          "note": "Specifically about being later than planned."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "track", "partOfSpeech": "NOUN", "meaningVi": "đường đi, lộ trình" },
+    { "word": "track", "partOfSpeech": "VERB", "meaningVi": "theo dõi" },
+    { "word": "off track", "partOfSpeech": "PHRASE", "meaningVi": "chệch hướng" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be / remain / stay on track",
+      "example": "The migration remains on track.",
+      "exampleVi": "Việc di chuyển hệ thống vẫn đúng tiến độ."
+    },
+    {
+      "pattern": "be on track for + milestone",
+      "example": "We are on track for the end-of-month release.",
+      "exampleVi": "Chúng tôi đang đúng tiến độ cho bản phát hành cuối tháng."
+    },
+    {
+      "pattern": "be on track to + verb",
+      "example": "The team is on track to hit its goals.",
+      "exampleVi": "Nhóm đang đúng hướng để đạt mục tiêu của mình."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Our project is on the track.",
+      "correct": "Our project is on track.",
+      "explanationVi": "Trong cụm này không dùng mạo từ \"the\". Nói \"on the track\" nghĩa đen là ở trên đường ray/đường chạy."
+    },
+    {
+      "incorrect": "We are on track of the deadline.",
+      "correct": "We are on track for the deadline. / We are on track to meet the deadline.",
+      "explanationVi": "Giới từ đúng là \"for\" (trước danh từ) hoặc \"to\" (trước động từ), không dùng \"of\"."
+    },
+    {
+      "incorrect": "We are on track, but we are two weeks late.",
+      "correct": "We are two weeks behind, so we are not on track.",
+      "explanationVi": "On track nghĩa là đúng kế hoạch, nên mâu thuẫn với việc trễ hai tuần. Dùng behind schedule khi trễ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "behind schedule",
+      "explanationVi": "On track = đúng tiến độ hoặc đang đi đúng hướng. Behind schedule = chậm hơn kế hoạch. Hai cụm nói về hai tình huống ngược nhau.",
+      "example": "The backend is on track, but the mobile app is behind schedule."
+    },
+    {
+      "word": "on the right track",
+      "explanationVi": "On the right track = đang suy nghĩ hoặc làm đúng hướng (về cách giải quyết), có \"the right\". On track = đúng tiến độ.",
+      "example": "You're on the right track with that fix, although we are not on track for the release yet."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Very common in meetings, stand-ups and progress reports. Suitable for formal and informal contexts. It is also common in everyday talk about goals such as fitness or studying.",
+  "ukUsNote": "Used the same way in British and American English. British speakers sometimes prefer \"on schedule\" or \"going to plan\", but on track is understood everywhere.",
+  "mnemonic": "Track = đường ray. Con tàu \"on track\" là con tàu đang chạy trên đúng đường ray, sẽ đến ga đúng giờ.",
+  "usageNotes": [
+    "Khi nói trong stand-up, \"on track\" thường được đi kèm một lý do hoặc điều kiện: \"on track, assuming the API is ready\".",
+    "Nếu bạn nghĩ có thể trễ nhưng chưa chắc, dùng \"at risk\" (có nguy cơ) thay vì nói \"on track\".",
+    "Nhiều đội dùng ba màu trong báo cáo: green = on track, amber = at risk, red = off track."
+  ],
+  "relatedWords": ["behind schedule", "at risk", "ahead of schedule", "milestone", "deadline"],
+  "tags": ["progress", "standup", "planning"]
+}

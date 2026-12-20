@@ -1,0 +1,235 @@
+{
+  "headword": "graceful degradation",
+  "lemma": "graceful degradation",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "Keeping core features alive",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌɡreɪs.fəl ˌdeɡ.rəˈdeɪ.ʃən/",
+    "us": "/ˌɡreɪs.fəl ˌdeɡ.rəˈdeɪ.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "",
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Danh từ ghép không đếm được: graceful degradation. Mẫu: design for graceful degradation; graceful degradation of + dịch vụ. Động từ tương ứng: degrade gracefully (a system degrades gracefully)."
+      },
+      "meaningVi": "Suy giảm một cách có kiểm soát: khi gặp sự cố hoặc quá tải, hệ thống chỉ giảm bớt tính năng hoặc chất lượng thay vì ngừng hoạt động hoàn toàn.",
+      "definitionEn": "A design approach in which a system keeps its most important functions working, with reduced features or quality, when part of it fails or is overloaded.",
+      "senseNoteVi": "Điểm cốt lõi: người dùng vẫn dùng được phần quan trọng nhất. Ví dụ: trang sản phẩm vẫn mở khi dịch vụ gợi ý bị lỗi (chỉ ẩn mục \"có thể bạn thích\"). Khác fault tolerance (che hoàn toàn lỗi) và circuit breaker (cơ chế ngắt, thường là công cụ để đạt được graceful degradation).",
+      "synonyms": [
+        {
+          "word": "fail-soft",
+          "meaningVi": "lỗi nhẹ nhàng",
+          "partOfSpeech": "NOUN",
+          "note": "An older engineering term meaning that a system fails in a controlled way, reducing service rather than crashing. Less common today.",
+          "example": "The old controller had a fail-soft mode that kept the heating on at a minimum level."
+        },
+        {
+          "word": "load shedding",
+          "meaningVi": "giảm tải chủ động",
+          "partOfSpeech": "NOUN",
+          "note": "Deliberately dropping some requests to protect the rest. It is one technique for graceful degradation, not the whole concept.",
+          "example": "During the traffic spike, load shedding rejected low-priority requests."
+        },
+        {
+          "word": "fallback",
+          "meaningVi": "phương án dự phòng",
+          "partOfSpeech": "NOUN",
+          "note": "A specific alternative behaviour used when the main one fails (for example cached data). Graceful degradation is the overall design goal.",
+          "example": "The fallback shows yesterday's prices if the pricing API is down."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "design for graceful degradation",
+          "meaningVi": "thiết kế để suy giảm có kiểm soát",
+          "example": "We should design for graceful degradation so that search still works when recommendations fail.",
+          "exampleVi": "Chúng ta nên thiết kế để suy giảm có kiểm soát, sao cho tìm kiếm vẫn hoạt động khi phần gợi ý bị lỗi.",
+          "highlights": [
+            "design for graceful degradation"
+          ]
+        },
+        {
+          "phrase": "degrade gracefully",
+          "meaningVi": "suy giảm một cách có kiểm soát",
+          "example": "A well-built app degrades gracefully when the network is slow.",
+          "exampleVi": "Một ứng dụng được xây dựng tốt sẽ suy giảm có kiểm soát khi mạng chậm.",
+          "highlights": [
+            "degrades gracefully"
+          ]
+        },
+        {
+          "phrase": "graceful degradation of service",
+          "meaningVi": "sự suy giảm có kiểm soát của dịch vụ",
+          "example": "The graceful degradation of service meant users could still browse but not check out.",
+          "exampleVi": "Sự suy giảm có kiểm soát của dịch vụ nghĩa là người dùng vẫn có thể xem hàng nhưng không thanh toán được.",
+          "highlights": [
+            "graceful degradation of service"
+          ]
+        },
+        {
+          "phrase": "ensure graceful degradation",
+          "meaningVi": "đảm bảo suy giảm có kiểm soát",
+          "example": "Feature flags help ensure graceful degradation under heavy load.",
+          "exampleVi": "Feature flag giúp đảm bảo suy giảm có kiểm soát khi tải nặng.",
+          "highlights": [
+            "ensure graceful degradation"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "If the recommendation service is down, the product page should still load, just without the carousel; that is graceful degradation.",
+          "vi": "Nếu dịch vụ gợi ý bị sập, trang sản phẩm vẫn phải tải được, chỉ là không có phần carousel; đó là suy giảm có kiểm soát.",
+          "highlights": [
+            "graceful degradation"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident response",
+          "en": "Thanks to graceful degradation, customers could still place orders while the loyalty points service was offline.",
+          "vi": "Nhờ suy giảm có kiểm soát, khách hàng vẫn đặt hàng được trong khi dịch vụ điểm thưởng ngừng hoạt động.",
+          "highlights": [
+            "graceful degradation"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Black Friday planning",
+          "en": "We'll switch off personalised banners first if the load gets too high, so the checkout keeps working: a graceful degradation plan.",
+          "vi": "Nếu tải quá cao, chúng ta sẽ tắt banner cá nhân hóa trước để thanh toán vẫn hoạt động: đó là một kế hoạch suy giảm có kiểm soát.",
+          "highlights": [
+            "graceful degradation"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Emergency planning",
+          "en": "I think cities should have graceful degradation in their power systems, so hospitals keep power even when homes lose it.",
+          "vi": "Tôi nghĩ các thành phố nên có suy giảm có kiểm soát trong hệ thống điện, để bệnh viện vẫn có điện ngay cả khi các hộ gia đình mất điện.",
+          "highlights": [
+            "graceful degradation"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Infrastructure and risk",
+          "en": "Rather than aiming for perfection, planners should accept that systems fail and design for graceful degradation of essential services.",
+          "vi": "Thay vì theo đuổi sự hoàn hảo, các nhà quy hoạch nên chấp nhận rằng hệ thống có thể hỏng và thiết kế để các dịch vụ thiết yếu suy giảm một cách có kiểm soát.",
+          "highlights": [
+            "graceful degradation"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "catastrophic failure",
+          "meaningVi": "sự cố sụp đổ hoàn toàn",
+          "note": "A total, uncontrolled failure where everything stops."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "graceful",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "nhẹ nhàng, uyển chuyển"
+    },
+    {
+      "word": "gracefully",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách nhẹ nhàng"
+    },
+    {
+      "word": "degrade",
+      "partOfSpeech": "VERB",
+      "meaningVi": "suy giảm, giảm chất lượng"
+    },
+    {
+      "word": "degradation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự suy giảm"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "degrade gracefully + when / under + condition",
+      "example": "The map still degrades gracefully when GPS is unavailable.",
+      "exampleVi": "Bản đồ vẫn suy giảm có kiểm soát khi không có GPS."
+    },
+    {
+      "pattern": "graceful degradation + of + feature/service",
+      "example": "We tested the graceful degradation of the search feature.",
+      "exampleVi": "Chúng tôi đã kiểm thử sự suy giảm có kiểm soát của tính năng tìm kiếm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The system fails gracefully degradation.",
+      "correct": "The system degrades gracefully.",
+      "explanationVi": "Dạng động từ là degrade + trạng từ gracefully; \"degradation\" là danh từ."
+    },
+    {
+      "incorrect": "graceful degradations",
+      "correct": "graceful degradation",
+      "explanationVi": "Cụm này thường dùng như danh từ không đếm được."
+    },
+    {
+      "incorrect": "Graceful degradation means the app never fails.",
+      "correct": "Graceful degradation means the app keeps its core functions when parts fail.",
+      "explanationVi": "Nó không ngăn lỗi; nó giới hạn tác động và giữ phần quan trọng nhất hoạt động."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "fault tolerance",
+      "explanationVi": "Fault tolerance giữ nguyên chức năng đầy đủ khi có lỗi (nhờ dự phòng). Graceful degradation cho phép mất bớt chức năng ít quan trọng để phần cốt lõi vẫn chạy.",
+      "example": "A replica takes over silently (fault tolerance); the page hides the reviews section (graceful degradation)."
+    },
+    {
+      "word": "circuit breaker",
+      "explanationVi": "Circuit breaker là một cơ chế cụ thể ngắt các lời gọi đến dịch vụ đang lỗi; nó thường được dùng để thực hiện graceful degradation.",
+      "example": "The circuit breaker opens and the page shows cached results instead."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Technical engineering and design term; also used more generally for planned reduction in service quality under stress.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Graceful (duyên dáng) degradation (suy giảm): như người vũ công bị thương nhưng vẫn kết thúc tiết mục nhẹ nhàng, thay vì ngã sấp mặt.",
+  "usageNotes": [
+    "Cần quyết định trước tính năng nào là cốt lõi (checkout) và tính năng nào có thể tắt (gợi ý, banner).",
+    "Thường dùng kết hợp với feature flag, cache và timeout ngắn.",
+    "Test bằng cách tắt dependency trên staging và quan sát người dùng còn dùng được gì."
+  ],
+  "relatedWords": [
+    "fallback",
+    "load shedding",
+    "feature flag",
+    "fault tolerance",
+    "circuit breaker",
+    "timeout"
+  ],
+  "tags": [
+    "reliability",
+    "architecture",
+    "design"
+  ]
+}

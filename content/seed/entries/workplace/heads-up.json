@@ -1,0 +1,254 @@
+{
+  "headword": "heads-up",
+  "lemma": "heads-up",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stand-ups and updates",
+  "subtopic": "Warning people in advance",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈhedz ʌp/",
+    "us": "/ˈhedz ʌp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "on",
+          "about"
+        ],
+        "notesVi": "Danh từ thân mật, thường dùng ở số ít với \"a\": a heads-up. Động từ đi kèm: give / get / send / have / appreciate a heads-up. Giới từ: a heads-up on/about + việc sắp xảy ra. Viết có gạch nối (heads-up) hoặc \"heads up\"; sau động từ \"give\" thường viết \"a heads-up\"."
+      },
+      "meaningVi": "Lời báo trước, lời nhắc trước: thông báo ngắn cho ai biết về điều sắp xảy ra để họ chuẩn bị.",
+      "definitionEn": "A short, early warning that gives someone time to prepare for something that is about to happen.",
+      "senseNoteVi": "Thân mật, thường là tin nhắn ngắn hoặc lời nói nhanh, không trang trọng như \"advance notice\". Nội dung có thể là điều không may (the server will be down) hoặc chỉ là thông tin hữu ích. Điểm then chốt: báo sớm để người kia chuẩn bị, chưa phải sự cố đang xảy ra.",
+      "synonyms": [
+        {
+          "word": "warning",
+          "meaningVi": "lời cảnh báo",
+          "partOfSpeech": "NOUN",
+          "note": "Stronger and often about danger or a serious problem. A heads-up is lighter and friendlier.",
+          "example": "The system gave us a warning before the disk filled up."
+        },
+        {
+          "word": "advance notice",
+          "meaningVi": "thông báo trước",
+          "partOfSpeech": "NOUN",
+          "note": "Formal and uncountable. It is used in contracts and official messages, such as notice of a change in policy.",
+          "example": "Please give us at least a week's advance notice before taking leave."
+        },
+        {
+          "word": "tip-off",
+          "meaningVi": "lời mách nước, thông tin báo trước",
+          "partOfSpeech": "NOUN",
+          "note": "A secret or private piece of information, often from an insider, that helps someone act early.",
+          "example": "A tip-off from a friend in HR helped him prepare for the reorganisation."
+        },
+        {
+          "word": "nudge",
+          "meaningVi": "lời nhắc nhẹ",
+          "partOfSpeech": "NOUN",
+          "note": "A gentle reminder to do something. A heads-up warns about something coming, while a nudge reminds about something the person already knows.",
+          "example": "I sent Sam a quick nudge about the unsigned form."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "give someone a heads-up",
+          "meaningVi": "báo trước cho ai",
+          "example": "Can you give the support team a heads-up before we change the pricing page?",
+          "exampleVi": "Bạn có thể báo trước cho nhóm hỗ trợ trước khi chúng ta đổi trang giá không?",
+          "highlights": [
+            "give the support team a heads-up"
+          ]
+        },
+        {
+          "phrase": "a quick heads-up",
+          "meaningVi": "một lời báo nhanh",
+          "example": "Just a quick heads-up: the CI pipeline will be slow while we move the runners.",
+          "exampleVi": "Báo nhanh một chút: pipeline CI sẽ chậm trong lúc chúng tôi chuyển các runner.",
+          "highlights": [
+            "a quick heads-up"
+          ]
+        },
+        {
+          "phrase": "thanks for the heads-up",
+          "meaningVi": "cảm ơn đã báo trước",
+          "example": "Thanks for the heads-up about the audit; I'll prepare the documents today.",
+          "exampleVi": "Cảm ơn đã báo trước về đợt kiểm toán; hôm nay tôi sẽ chuẩn bị tài liệu.",
+          "highlights": [
+            "Thanks for the heads-up"
+          ]
+        },
+        {
+          "phrase": "as a heads-up",
+          "meaningVi": "xin báo trước (rằng)",
+          "example": "As a heads-up, the client may change the scope after tomorrow's meeting.",
+          "exampleVi": "Xin báo trước, khách hàng có thể thay đổi phạm vi sau cuộc họp ngày mai.",
+          "highlights": [
+            "As a heads-up"
+          ]
+        },
+        {
+          "phrase": "get a heads-up",
+          "meaningVi": "được báo trước",
+          "example": "We got a heads-up that the vendor would retire the old endpoint in March.",
+          "exampleVi": "Chúng tôi được báo trước rằng nhà cung cấp sẽ ngừng endpoint cũ vào tháng Ba.",
+          "highlights": [
+            "got a heads-up"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to a team",
+          "en": "Heads-up: I'm merging the database migration at 3 p.m., so please don't deploy anything until it finishes.",
+          "vi": "Báo trước nhé: 3 giờ chiều tôi sẽ merge migration cơ sở dữ liệu, nên xin đừng deploy gì cho đến khi nó xong.",
+          "highlights": [
+            "Heads-up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a project manager",
+          "en": "I wanted to give you a heads-up that the reviewer is on leave next week, so the pull request might wait.",
+          "vi": "Tôi muốn báo trước với chị rằng người review nghỉ phép tuần sau, nên pull request có thể phải chờ.",
+          "highlights": [
+            "a heads-up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Cross-team coordination",
+          "en": "Thanks for the heads-up. That gives us time to move our batch job to the weekend.",
+          "vi": "Cảm ơn đã báo trước. Như vậy chúng tôi có thời gian dời tác vụ batch sang cuối tuần.",
+          "highlights": [
+            "heads-up"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you received useful advice",
+          "en": "A friend gave me a heads-up that the exam would focus on writing, so I spent most of my revision time practising essays.",
+          "vi": "Một người bạn báo trước cho tôi rằng bài thi sẽ tập trung vào phần viết, nên tôi dành phần lớn thời gian ôn tập để luyện viết luận.",
+          "highlights": [
+            "a heads-up"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – disaster preparedness",
+          "en": "Early heads-ups from weather services allow communities to evacuate in time, which greatly reduces the loss of life during storms.",
+          "vi": "Những lời cảnh báo sớm từ cơ quan thời tiết cho phép cộng đồng sơ tán kịp thời, điều này làm giảm đáng kể thiệt hại về người trong các cơn bão.",
+          "highlights": [
+            "heads-ups"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Hosting guests",
+          "en": "My parents gave me a heads-up that they'd arrive an hour early, so I rushed to clean the flat.",
+          "vi": "Bố mẹ tôi báo trước là họ sẽ đến sớm một tiếng, nên tôi vội vàng dọn dẹp căn hộ.",
+          "highlights": [
+            "a heads-up"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "surprise",
+          "meaningVi": "điều bất ngờ",
+          "note": "What happens when nobody gave advance warning."
+        },
+        {
+          "word": "ambush",
+          "meaningVi": "sự tấn công bất ngờ, bị bất ngờ",
+          "note": "Used humorously at work for sudden unexpected requests: I got ambushed with a new deadline."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "heads-up",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lời báo trước"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "give + someone + a heads-up (+ that clause)",
+      "example": "I gave the client a heads-up that the call would start late.",
+      "exampleVi": "Tôi báo trước cho khách hàng rằng cuộc gọi sẽ bắt đầu muộn."
+    },
+    {
+      "pattern": "a heads-up + on / about + something",
+      "example": "He sent me a heads-up about the new policy.",
+      "exampleVi": "Anh ấy gửi tôi một lời báo trước về chính sách mới."
+    },
+    {
+      "pattern": "Heads-up: + short message",
+      "example": "Heads-up: the office wifi will be down at noon.",
+      "exampleVi": "Báo trước: wifi văn phòng sẽ mất lúc giữa trưa."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Thanks for the head up.",
+      "correct": "Thanks for the heads-up.",
+      "explanationVi": "Dạng đúng là \"heads\" (số nhiều) + up. Thường viết \"heads-up\" khi là danh từ."
+    },
+    {
+      "incorrect": "Please give me a heads-up before the meeting is cancelled by you.",
+      "correct": "Please give me a heads-up if you need to cancel the meeting.",
+      "explanationVi": "Heads-up là lời báo TRƯỚC khi việc xảy ra, nên đi với cấu trúc if/before + hành động sắp tới, không dùng cho điều đã xong."
+    },
+    {
+      "incorrect": "I want to heads-up you about the meeting.",
+      "correct": "I want to give you a heads-up about the meeting.",
+      "explanationVi": "Heads-up là danh từ; không dùng như động từ mà đi với give / send / have."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "blocker",
+      "explanationVi": "Heads-up báo trước điều sắp tới, chưa chắc gây cản trở. Blocker là thứ đã chặn tiến độ.",
+      "example": "A heads-up about next week's outage is useful, but only a missing approval is a blocker today."
+    },
+    {
+      "word": "flag",
+      "explanationVi": "Flag (động từ) là hành động nêu ra một vấn đề với người có trách nhiệm. Heads-up là lời báo trước về điều sắp xảy ra, dạng danh từ nhẹ nhàng hơn.",
+      "example": "I flagged the risk to the manager and gave the team a heads-up."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Friendly and conversational. Very common in Slack messages and quick emails between colleagues. In formal letters or contracts, use advance notice or notification.",
+  "ukUsNote": "Common in both British and American English, and slightly more frequent in American speech. Both write it as \"heads-up\" or \"heads up\".",
+  "mnemonic": "Heads up = ngẩng đầu lên! Giống như hô \"ngẩng đầu lên\" để người ta để ý điều sắp đến trước khi nó tới.",
+  "usageNotes": [
+    "Khi gửi tin heads-up, nên nói rõ: việc gì, khi nào, và người nhận có cần làm gì không.",
+    "Cách mở đầu quen thuộc: \"Quick heads-up: …\" hoặc \"Just a heads-up that …\".",
+    "Khi nhận được: đáp lại \"Thanks for the heads-up\" là lịch sự và rất tự nhiên."
+  ],
+  "relatedWords": [
+    "flag",
+    "blocker",
+    "advance notice",
+    "FYI",
+    "warning"
+  ],
+  "tags": [
+    "communication",
+    "informal",
+    "slack"
+  ]
+}

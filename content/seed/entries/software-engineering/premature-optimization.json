@@ -1,0 +1,224 @@
+{
+  "headword": "premature optimization",
+  "lemma": "premature optimization",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Engineering judgement",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌprem.əˈtʃʊə ˌɒp.tɪ.maɪˈzeɪ.ʃən/",
+    "us": "/ˌpriː.məˈtʃʊr ˌɑːp.tə.məˈzeɪ.ʃən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "",
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Danh từ ghép không đếm được: premature optimization (hay premature optimisation). Thường làm chủ ngữ hoặc đi sau \"is\": Premature optimization is the root of all evil. Mẫu: avoid / be guilty of / fall into the trap of + premature optimization."
+      },
+      "meaningVi": "Tối ưu hóa sớm: cố làm code nhanh hoặc gọn hơn trước khi biết chắc nó có thật sự chậm, làm tốn thời gian và khiến code phức tạp không cần thiết.",
+      "definitionEn": "Spending time and effort making code faster or more efficient before you know whether performance is actually a problem.",
+      "senseNoteVi": "Câu nổi tiếng: \"Premature optimization is the root of all evil\" (Donald Knuth). Ý chính: hãy làm cho đúng và dễ đọc trước, đo (profile) để tìm điểm nghẽn thật sự rồi mới tối ưu. Đồng nghiệp dùng cụm này như lời nhắc nhẹ khi ai đó đang cố tối ưu quá sớm. Không có nghĩa là không bao giờ quan tâm hiệu năng.",
+      "synonyms": [
+        {
+          "word": "over-engineering",
+          "meaningVi": "thiết kế quá mức cần thiết",
+          "partOfSpeech": "NOUN",
+          "note": "Broader: building something more complex than needed, not only for speed. Premature optimization is one kind of over-engineering.",
+          "example": "Adding three caching layers to a prototype is over-engineering."
+        },
+        {
+          "word": "micro-optimization",
+          "meaningVi": "tối ưu vi mô",
+          "partOfSpeech": "NOUN",
+          "note": "Tiny speed improvements with no visible effect. They can be premature or not, depending on when they are done.",
+          "example": "Replacing one loop with another is a micro-optimization that nobody will notice."
+        },
+        {
+          "word": "gold plating",
+          "meaningVi": "làm đẹp thừa",
+          "partOfSpeech": "NOUN",
+          "note": "Adding extra features or polish nobody asked for; about scope more than performance.",
+          "example": "Gold plating the settings page delayed the release by a week."
+        }
+      ],
+      "synonymException": "The idea is specific to software and performance work; the near-equivalent terms (over-engineering, micro-optimization, gold plating) overlap in meaning only partly.",
+      "collocations": [
+        {
+          "phrase": "avoid premature optimization",
+          "meaningVi": "tránh tối ưu hóa sớm",
+          "example": "In the first version, let's avoid premature optimization and focus on correct behaviour.",
+          "exampleVi": "Ở phiên bản đầu, hãy tránh tối ưu hóa sớm và tập trung vào việc hoạt động đúng.",
+          "highlights": [
+            "avoid premature optimization"
+          ]
+        },
+        {
+          "phrase": "fall into the trap of premature optimization",
+          "meaningVi": "rơi vào bẫy tối ưu hóa sớm",
+          "example": "Junior developers often fall into the trap of premature optimization when they first learn about algorithms.",
+          "exampleVi": "Lập trình viên mới thường rơi vào bẫy tối ưu hóa sớm khi mới học về thuật toán.",
+          "highlights": [
+            "fall into the trap of premature optimization"
+          ]
+        },
+        {
+          "phrase": "guilty of premature optimization",
+          "meaningVi": "phạm lỗi tối ưu hóa sớm",
+          "example": "I was guilty of premature optimization when I rewrote the parser before measuring anything.",
+          "exampleVi": "Tôi đã phạm lỗi tối ưu hóa sớm khi viết lại parser mà chưa đo đạc gì.",
+          "highlights": [
+            "guilty of premature optimization"
+          ]
+        },
+        {
+          "phrase": "the root of all evil",
+          "meaningVi": "gốc rễ của mọi vấn đề",
+          "example": "Knuth wrote that premature optimization is the root of all evil in programming.",
+          "exampleVi": "Knuth đã viết rằng tối ưu hóa sớm là gốc rễ của mọi vấn đề trong lập trình.",
+          "highlights": [
+            "premature optimization is the root of all evil"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This custom memory pool looks like premature optimization; can we use the standard library first and benchmark it?",
+          "vi": "Cái memory pool tự viết này có vẻ là tối ưu hóa sớm; chúng ta dùng thư viện chuẩn trước rồi benchmark được không?",
+          "highlights": [
+            "premature optimization"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "I understand the concern about scale, but sharding a database that has only ten thousand rows would be premature optimization.",
+          "vi": "Tôi hiểu lo ngại về quy mô, nhưng chia shard một cơ sở dữ liệu chỉ có mười nghìn dòng sẽ là tối ưu hóa sớm.",
+          "highlights": [
+            "premature optimization"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint retrospective",
+          "en": "We lost a week to premature optimization because we tuned an endpoint that handles twenty requests a day.",
+          "vi": "Chúng ta mất một tuần vì tối ưu hóa sớm khi tinh chỉnh một endpoint chỉ xử lý hai mươi request mỗi ngày.",
+          "highlights": [
+            "premature optimization"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Planning and preparation",
+          "en": "Sometimes people plan too much before they have any information, a bit like premature optimization in programming.",
+          "vi": "Đôi khi người ta lập kế hoạch quá nhiều trước khi có thông tin, hơi giống tối ưu hóa sớm trong lập trình.",
+          "highlights": [
+            "premature optimization"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business and innovation",
+          "en": "Companies that pursue perfection before testing an idea with real customers are often guilty of a form of premature optimization.",
+          "vi": "Các công ty theo đuổi sự hoàn hảo trước khi thử ý tưởng với khách hàng thật thường phạm một dạng của tối ưu hóa sớm.",
+          "highlights": [
+            "premature optimization"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "premature",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "sớm, non, quá sớm"
+    },
+    {
+      "word": "optimize",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tối ưu hóa"
+    },
+    {
+      "word": "optimization",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tối ưu hóa"
+    },
+    {
+      "word": "optimal",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "tối ưu"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "Premature optimization is + the root of all evil / a trap / a waste of time",
+      "example": "Premature optimization is a waste of time if the code is not on the critical path.",
+      "exampleVi": "Tối ưu hóa sớm là lãng phí thời gian nếu code đó không nằm trên đường găng."
+    },
+    {
+      "pattern": "it would be premature to optimize + noun",
+      "example": "It would be premature to optimize the search before we have real traffic.",
+      "exampleVi": "Sẽ là quá sớm để tối ưu phần tìm kiếm khi chúng ta chưa có lưu lượng thật."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Never care about performance because premature optimization is evil.",
+      "correct": "Measure first, then optimize the parts that are actually slow.",
+      "explanationVi": "Câu của Knuth không có nghĩa là không quan tâm hiệu năng; chỉ nói không nên tối ưu khi chưa có bằng chứng."
+    },
+    {
+      "incorrect": "a premature optimizations",
+      "correct": "premature optimization",
+      "explanationVi": "Trong nghĩa chung, cụm này không đếm được; nếu cần đếm thì nói \"an example of premature optimization\"."
+    },
+    {
+      "incorrect": "early optimization",
+      "correct": "premature optimization",
+      "explanationVi": "\"Early optimization\" nghe không tự nhiên; \"premature\" mang sắc thái \"quá sớm đến mức không có lợi\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "over-engineering",
+      "explanationVi": "Over-engineering là làm hệ thống phức tạp hơn nhu cầu nói chung; premature optimization chỉ riêng việc tối ưu hiệu năng quá sớm.",
+      "example": "A distributed cache for a hobby app is over-engineering; hand-tuning a loop before profiling is premature optimization."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "A well-known engineering phrase used in code reviews, design discussions and blogs; also used figuratively outside programming.",
+  "ukUsNote": "British English prefers \"optimisation\" (with s); American English uses \"optimization\" (with z).",
+  "mnemonic": "\"Premature\" giống em bé sinh non (premature baby): tối ưu quá sớm thì sản phẩm còn non, yếu và tốn công nuôi.",
+  "usageNotes": [
+    "Quy trình gợi ý: làm cho chạy đúng → làm cho dễ đọc → đo → mới tối ưu phần nghẽn.",
+    "Lời trích gốc của Donald Knuth nói rằng khoảng 97% thời gian nên quên đi những tối ưu nhỏ; 3% quan trọng thì không được bỏ qua.",
+    "Dùng khi góp ý nên giữ giọng lịch sự: \"This might be premature optimization\"."
+  ],
+  "relatedWords": [
+    "profiling",
+    "benchmark",
+    "bottleneck",
+    "over-engineering",
+    "YAGNI",
+    "hot path"
+  ],
+  "tags": [
+    "performance",
+    "design",
+    "code-review"
+  ]
+}

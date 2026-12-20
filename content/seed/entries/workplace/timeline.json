@@ -1,0 +1,188 @@
+{
+  "headword": "timeline",
+  "lemma": "timeline",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Scope and deadlines",
+  "subtopic": "Schedules and time frames",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈtaɪm.laɪn/", "us": "/ˈtaɪm.laɪn/" },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "timelines",
+        "prepositions": ["for", "of", "on"],
+        "notesVi": "Danh từ đếm được: a timeline, the timeline. Hay gặp: a timeline for the migration, on the same timeline, the timeline of the project."
+      },
+      "meaningVi": "Lịch trình, khung thời gian: kế hoạch cho biết từng việc sẽ làm khi nào, từ lúc bắt đầu đến lúc kết thúc.",
+      "definitionEn": "A plan or description showing when each part of a piece of work will start and finish, from beginning to end.",
+      "senseNoteVi": "Timeline là bức tranh toàn cảnh về thời gian của cả dự án (hoặc một chuỗi sự kiện), trả lời câu hỏi \"khi nào, mất bao lâu?\". Khác với milestone (một điểm mốc cụ thể trên lịch đó) và deadline (hạn chót). Cũng dùng cho dòng thời gian các sự kiện lịch sử hoặc dòng thời gian trên mạng xã hội.",
+      "synonyms": [
+        {
+          "word": "schedule",
+          "meaningVi": "lịch trình",
+          "partOfSpeech": "NOUN",
+          "note": "Often a detailed list with exact dates and times; timeline gives the overall shape of the plan.",
+          "example": "The schedule shows that testing starts on the third of March."
+        },
+        {
+          "word": "time frame",
+          "meaningVi": "khung thời gian",
+          "partOfSpeech": "NOUN",
+          "note": "The period within which something should happen; it does not show the steps inside it.",
+          "example": "What time frame are we working with for this pilot?"
+        },
+        {
+          "word": "roadmap",
+          "meaningVi": "lộ trình",
+          "partOfSpeech": "NOUN",
+          "note": "Looks further ahead and focuses on goals and features, not exact dates.",
+          "example": "The product roadmap for next year includes a mobile app."
+        },
+        {
+          "word": "timetable",
+          "meaningVi": "thời gian biểu",
+          "partOfSpeech": "NOUN",
+          "note": "More common in British English and in transport or school contexts; rare for software projects.",
+          "example": "The council published a timetable for the road works."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "project timeline",
+          "meaningVi": "lịch trình dự án",
+          "example": "The project timeline shows that the data migration will take six weeks.",
+          "exampleVi": "Lịch trình dự án cho thấy việc di chuyển dữ liệu sẽ mất sáu tuần.",
+          "highlights": ["project timeline"]
+        },
+        {
+          "phrase": "tight timeline",
+          "meaningVi": "lịch trình gấp, chặt chẽ",
+          "example": "It's a tight timeline, but I think we can deliver the first version by April.",
+          "exampleVi": "Đây là lịch trình gấp, nhưng tôi nghĩ chúng ta có thể giao phiên bản đầu vào tháng Tư.",
+          "highlights": ["tight timeline"]
+        },
+        {
+          "phrase": "estimated timeline",
+          "meaningVi": "lịch trình ước tính",
+          "example": "Could you send me the estimated timeline for the redesign?",
+          "exampleVi": "Bạn có thể gửi cho tôi lịch trình ước tính cho việc thiết kế lại không?",
+          "highlights": ["estimated timeline"]
+        },
+        {
+          "phrase": "stick to the timeline",
+          "meaningVi": "bám sát lịch trình",
+          "example": "To stick to the timeline, we'll need two more testers next month.",
+          "exampleVi": "Để bám sát lịch trình, chúng ta sẽ cần thêm hai tester vào tháng sau.",
+          "highlights": ["stick to the timeline"]
+        },
+        {
+          "phrase": "extend the timeline",
+          "meaningVi": "kéo dài lịch trình",
+          "example": "The client agreed to extend the timeline by two weeks.",
+          "exampleVi": "Khách hàng đồng ý kéo dài lịch trình thêm hai tuần.",
+          "highlights": ["extend the timeline"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Before I promise a date, I need to understand the full timeline for the integration work.",
+          "vi": "Trước khi hứa một ngày cụ thể, tôi cần hiểu rõ toàn bộ lịch trình của công việc tích hợp.",
+          "highlights": ["timeline"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a stakeholder",
+          "en": "Could you share a rough timeline for when the new reporting feature will be available?",
+          "vi": "Anh/chị có thể chia sẻ lịch trình sơ bộ về thời điểm tính năng báo cáo mới sẽ sẵn sàng không?",
+          "highlights": ["timeline"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident postmortem",
+          "en": "The postmortem includes a timeline of what happened between the first alert and the full recovery.",
+          "vi": "Bản postmortem có một dòng thời gian về những gì đã xảy ra từ lúc có cảnh báo đầu tiên đến khi khôi phục hoàn toàn.",
+          "highlights": ["timeline"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a plan you made",
+          "en": "I made a timeline for my wedding preparations, starting from booking the venue six months earlier.",
+          "vi": "Tôi đã lập một lịch trình cho việc chuẩn bị đám cưới, bắt đầu từ việc đặt địa điểm sáu tháng trước.",
+          "highlights": ["timeline"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government and infrastructure",
+          "en": "Governments should publish a realistic timeline for large construction projects so that citizens can hold them accountable.",
+          "vi": "Chính phủ nên công bố lịch trình thực tế cho các dự án xây dựng lớn để người dân có thể giám sát trách nhiệm của họ.",
+          "highlights": ["timeline"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home building",
+          "en": "The builder gave us a timeline for the new house, and so far he has kept to it.",
+          "vi": "Nhà thầu đã đưa cho chúng tôi lịch trình xây nhà mới, và đến giờ anh ấy vẫn giữ đúng.",
+          "highlights": ["timeline"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "timeline", "partOfSpeech": "NOUN", "meaningVi": "lịch trình, dòng thời gian" },
+    { "word": "time", "partOfSpeech": "NOUN", "meaningVi": "thời gian" },
+    { "word": "timely", "partOfSpeech": "ADJECTIVE", "meaningVi": "kịp thời" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a timeline for + noun / on a ... timeline",
+      "example": "We need a timeline for the database upgrade.",
+      "exampleVi": "Chúng ta cần một lịch trình cho việc nâng cấp cơ sở dữ liệu."
+    },
+    {
+      "pattern": "within/on a timeline of + period",
+      "example": "The vendor works on a timeline of ten business days.",
+      "exampleVi": "Nhà cung cấp làm việc theo khung thời gian mười ngày làm việc."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "What is the timeline for submit the report?",
+      "correct": "What is the timeline for submitting the report?",
+      "explanationVi": "Sau giới từ \"for\" phải dùng danh từ hoặc V-ing, không dùng động từ nguyên mẫu."
+    },
+    {
+      "incorrect": "The timeline is 15 March.",
+      "correct": "The deadline is 15 March. / The timeline runs until 15 March.",
+      "explanationVi": "Timeline là cả một lịch trình hoặc một khoảng thời gian; một ngày hạn chót cụ thể gọi là deadline."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "timetable",
+      "explanationVi": "Timetable dùng cho lịch giờ học, giờ tàu xe, lịch thi đấu (đặc biệt trong tiếng Anh Anh). Timeline dùng cho kế hoạch dự án và dòng sự kiện.",
+      "example": "The train timetable changes in the summer."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral, very common in business and everyday speech. \"Timeline\" is also the name of a social-media feed and of a graphic showing historical events.",
+  "ukUsNote": "Both varieties use it for plans. British English also uses \"timetable\" for schedules of transport and classes, where Americans say \"schedule\".",
+  "mnemonic": "Time + line: một ĐƯỜNG THẲNG kẻ theo thời gian, đặt các sự kiện lên đó theo thứ tự — nhìn là thấy toàn bộ hành trình.",
+  "usageNotes": [
+    "Câu hỏi hay gặp khi làm việc với khách hàng: \"What's the timeline?\" nghĩa là \"Dự kiến bao lâu/khi nào xong?\"",
+    "Khi báo cáo sự cố, \"timeline\" là danh sách các sự kiện theo thứ tự thời gian."
+  ],
+  "relatedWords": ["milestone", "deadline", "schedule", "roadmap", "estimate"],
+  "tags": ["planning", "schedule"]
+}

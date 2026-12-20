@@ -1,0 +1,252 @@
+{
+  "headword": "fault tolerance",
+  "lemma": "fault tolerance",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "Surviving component failure",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈfɔːlt ˌtɒl.ər.əns/",
+    "us": "/ˈfɔːlt ˌtɑː.lɚ.əns/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "",
+        "prepositions": [
+          "of",
+          "against"
+        ],
+        "notesVi": "Danh từ ghép không đếm được: fault tolerance (đôi khi \"fault-tolerant\" làm tính từ). Mẫu: the fault tolerance of + hệ thống; build/improve/provide fault tolerance. Tính từ: a fault-tolerant system."
+      },
+      "meaningVi": "Khả năng chịu lỗi: khả năng của hệ thống tiếp tục hoạt động đúng, dù một số thành phần bị hỏng.",
+      "definitionEn": "The ability of a system to keep working correctly even when some of its parts fail.",
+      "senseNoteVi": "Tập trung vào việc hệ thống KHÔNG ngừng hoạt động và không sai kết quả khi có lỗi, thường nhờ dự phòng (redundancy), nhân bản (replication) và failover. Khác graceful degradation (chấp nhận mất bớt tính năng) và circuit breaker (cắt gọi đến dịch vụ lỗi).",
+      "synonyms": [
+        {
+          "word": "resilience",
+          "meaningVi": "khả năng phục hồi",
+          "partOfSpeech": "NOUN",
+          "note": "Broader: how well a system or a person recovers from problems, including recovering after a failure. Fault tolerance is about continuing to work during the failure.",
+          "example": "The team's resilience was tested during the data centre outage."
+        },
+        {
+          "word": "redundancy",
+          "meaningVi": "tính dự phòng",
+          "partOfSpeech": "NOUN",
+          "note": "One technique for achieving fault tolerance: having extra copies of components. It is a means, not the whole ability.",
+          "example": "Redundancy in power supplies keeps the servers running if one fails."
+        },
+        {
+          "word": "robustness",
+          "meaningVi": "tính bền vững",
+          "partOfSpeech": "NOUN",
+          "note": "Handling errors and unexpected input without crashing; it can refer to code, not necessarily to hardware or component failure.",
+          "example": "The robustness of the parser was tested with thousands of malformed files."
+        },
+        {
+          "word": "high availability",
+          "meaningVi": "tính sẵn sàng cao",
+          "partOfSpeech": "NOUN",
+          "note": "The goal of a service being up nearly all the time. Fault tolerance is one way to achieve it.",
+          "example": "The platform promises high availability to enterprise customers."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "build fault tolerance into",
+          "meaningVi": "xây dựng khả năng chịu lỗi vào",
+          "example": "We need to build fault tolerance into the payment flow from the start.",
+          "exampleVi": "Chúng ta cần xây dựng khả năng chịu lỗi vào luồng thanh toán ngay từ đầu.",
+          "highlights": [
+            "build fault tolerance into"
+          ]
+        },
+        {
+          "phrase": "improve fault tolerance",
+          "meaningVi": "cải thiện khả năng chịu lỗi",
+          "example": "Adding a second broker improves fault tolerance, but it also costs more.",
+          "exampleVi": "Thêm một broker thứ hai cải thiện khả năng chịu lỗi, nhưng cũng tốn kém hơn.",
+          "highlights": [
+            "improves fault tolerance"
+          ]
+        },
+        {
+          "phrase": "a fault-tolerant system",
+          "meaningVi": "một hệ thống chịu lỗi",
+          "example": "Banks rely on a fault-tolerant system so that transactions are never lost.",
+          "exampleVi": "Ngân hàng dựa vào một hệ thống chịu lỗi để giao dịch không bao giờ bị mất.",
+          "highlights": [
+            "fault-tolerant system"
+          ]
+        },
+        {
+          "phrase": "fault tolerance through replication",
+          "meaningVi": "chịu lỗi nhờ nhân bản",
+          "example": "The cluster achieves fault tolerance through replication across three nodes.",
+          "exampleVi": "Cụm đạt được khả năng chịu lỗi nhờ nhân bản dữ liệu trên ba node.",
+          "highlights": [
+            "fault tolerance through replication"
+          ]
+        },
+        {
+          "phrase": "test fault tolerance",
+          "meaningVi": "kiểm tra khả năng chịu lỗi",
+          "example": "We kill random instances in staging to test the fault tolerance of the platform.",
+          "exampleVi": "Chúng tôi tắt ngẫu nhiên các instance trên staging để kiểm tra khả năng chịu lỗi của nền tảng.",
+          "highlights": [
+            "test the fault tolerance"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "With three replicas across availability zones, the database has enough fault tolerance to survive losing a whole zone.",
+          "vi": "Với ba bản sao đặt ở các availability zone khác nhau, cơ sở dữ liệu có đủ khả năng chịu lỗi để sống sót khi mất cả một zone.",
+          "highlights": [
+            "fault tolerance"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Chaos testing discussion",
+          "en": "The chaos experiment showed that our fault tolerance is weaker than we thought: when one node died, requests failed for ninety seconds.",
+          "vi": "Thử nghiệm chaos cho thấy khả năng chịu lỗi của chúng ta yếu hơn tưởng: khi một node chết, request thất bại trong chín mươi giây.",
+          "highlights": [
+            "fault tolerance"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer meeting",
+          "en": "For this contract we must provide fault tolerance so that a single server failure doesn't interrupt the service.",
+          "vi": "Với hợp đồng này, chúng ta phải đảm bảo khả năng chịu lỗi để một máy chủ hỏng không làm gián đoạn dịch vụ.",
+          "highlights": [
+            "fault tolerance"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a skill you would like to learn",
+          "en": "I'd like to learn how to design fault-tolerant systems, because people depend on apps that should never stop working.",
+          "vi": "Tôi muốn học cách thiết kế hệ thống chịu lỗi, vì mọi người phụ thuộc vào các ứng dụng không được phép ngừng hoạt động.",
+          "highlights": [
+            "fault-tolerant systems"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and infrastructure",
+          "en": "Air traffic control relies on fault tolerance, since even a brief system failure could endanger hundreds of lives.",
+          "vi": "Kiểm soát không lưu dựa vào khả năng chịu lỗi, vì ngay cả một sự cố hệ thống ngắn cũng có thể đe dọa hàng trăm sinh mạng.",
+          "highlights": [
+            "fault tolerance"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fragility",
+          "meaningVi": "tính mong manh",
+          "note": "The tendency of a system to break easily when something goes wrong."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "fault",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lỗi, sự cố"
+    },
+    {
+      "word": "tolerance",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự chịu đựng, khả năng chịu"
+    },
+    {
+      "word": "fault-tolerant",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "chịu lỗi"
+    },
+    {
+      "word": "tolerate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chịu đựng, chấp nhận"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "fault tolerance + of / for + system",
+      "example": "The fault tolerance of the queue depends on how many replicas we keep.",
+      "exampleVi": "Khả năng chịu lỗi của hàng đợi phụ thuộc vào số bản sao chúng ta giữ."
+    },
+    {
+      "pattern": "be fault-tolerant + to + failure",
+      "example": "The service is fault-tolerant to the loss of one availability zone.",
+      "exampleVi": "Dịch vụ chịu được việc mất một availability zone."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The system has a fault tolerance of 99.9%.",
+      "correct": "The system has 99.9% availability.",
+      "explanationVi": "Fault tolerance là khả năng, không phải tỷ lệ phần trăm. Phần trăm thời gian hoạt động là availability."
+    },
+    {
+      "incorrect": "fault tolerant system",
+      "correct": "fault-tolerant system",
+      "explanationVi": "Khi làm tính từ ghép đứng trước danh từ, nên có dấu gạch nối: fault-tolerant."
+    },
+    {
+      "incorrect": "We tolerance faults in the design.",
+      "correct": "We built the design to tolerate faults.",
+      "explanationVi": "Tolerance là danh từ; động từ là tolerate."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "graceful degradation",
+      "explanationVi": "Fault tolerance: vẫn chạy đầy đủ dù có thành phần hỏng. Graceful degradation: chấp nhận cung cấp ít tính năng hơn nhưng không sập hoàn toàn.",
+      "example": "With fault tolerance, the user sees nothing; with graceful degradation, the user sees a simpler page."
+    },
+    {
+      "word": "high availability",
+      "explanationVi": "High availability là mục tiêu (hệ thống gần như luôn sẵn sàng); fault tolerance là một phương pháp để đạt mục tiêu đó.",
+      "example": "Fault tolerance helps us reach high availability."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Technical term used in engineering, distributed systems, aviation and manufacturing; also used in job interviews and system design discussions.",
+  "ukUsNote": "Same in British and American English. \"Fault\" in British English can also mean \"blame\"; here it means technical failure.",
+  "mnemonic": "Fault (lỗi) + tolerance (khả năng chịu): hệ thống \"chịu\" được lỗi như xe có lốp dự phòng: lốp hỏng vẫn chạy tiếp.",
+  "usageNotes": [
+    "Kỹ thuật thường gặp: redundancy, replication, failover, health check, retry.",
+    "Fault-tolerant không có nghĩa là không bao giờ hỏng; nghĩa là chịu được số lượng/kiểu lỗi đã thiết kế.",
+    "Thiết kế chịu lỗi tốn chi phí và độ phức tạp, nên cần cân nhắc trade-off."
+  ],
+  "relatedWords": [
+    "redundancy",
+    "failover",
+    "replication",
+    "resilience",
+    "high availability",
+    "chaos engineering"
+  ],
+  "tags": [
+    "reliability",
+    "architecture",
+    "distributed-systems"
+  ]
+}

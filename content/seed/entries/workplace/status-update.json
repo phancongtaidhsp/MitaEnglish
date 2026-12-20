@@ -1,0 +1,209 @@
+{
+  "headword": "status update",
+  "lemma": "status update",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stand-ups and updates",
+  "subtopic": "Written and recurring reports",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈsteɪ.təs ˌʌp.deɪt/", "us": "/ˈsteɪ.t̬əs ˌʌp.deɪt/" },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": ["on", "from"],
+        "notesVi": "Danh từ ghép đếm được: a status update, weekly status updates. Động từ đi kèm: send / post / share / write / request / provide a status update. Giới từ: a status update on the project, a status update from the vendor. Cách nói tắt: \"status\" (What's the status?)."
+      },
+      "meaningVi": "Bản cập nhật tình trạng: một bản tin hoặc báo cáo ngắn cho biết công việc đang ở đâu, đã xong gì, còn gì, và có vấn đề gì.",
+      "definitionEn": "A short report, usually written or sent on a regular basis, that tells people how far a piece of work has progressed and what problems it has.",
+      "senseNoteVi": "Thường là sản phẩm cụ thể: email, tin nhắn Slack, một slide hoặc một mục trong tài liệu, gửi định kỳ (hằng tuần/ hai tuần) cho quản lý và các bên liên quan. Cấu trúc thông thường: đã làm gì, sắp làm gì, rủi ro/vấn đề. Khác với \"give an update\" là hành động nói trực tiếp.",
+      "synonyms": [
+        {
+          "word": "progress report",
+          "meaningVi": "báo cáo tiến độ",
+          "partOfSpeech": "NOUN",
+          "note": "Slightly more formal and often longer. It focuses on what has been achieved, while a status update also covers risks and next steps.",
+          "example": "The grant body requires a progress report every quarter."
+        },
+        {
+          "word": "status report",
+          "meaningVi": "báo cáo tình trạng",
+          "partOfSpeech": "NOUN",
+          "note": "Almost the same meaning but more formal and structured, often a document with sections and a template.",
+          "example": "The project manager circulates a status report before each steering meeting."
+        },
+        {
+          "word": "sitrep",
+          "meaningVi": "báo cáo tình hình (viết tắt)",
+          "partOfSpeech": "NOUN",
+          "note": "Short for \"situation report\". Used mainly in incidents and operations, and sounds quite urgent or military.",
+          "example": "Please post a sitrep in the incident channel every fifteen minutes."
+        },
+        {
+          "word": "roundup",
+          "meaningVi": "bản tổng hợp tin",
+          "partOfSpeech": "NOUN",
+          "note": "Informal. A summary of several items, such as a weekly team newsletter. It is not always about the status of one task.",
+          "example": "Our Friday roundup lists what each squad shipped this week."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "send a status update",
+          "meaningVi": "gửi bản cập nhật tình trạng",
+          "example": "I'll send a status update to the whole team once the staging tests finish.",
+          "exampleVi": "Tôi sẽ gửi bản cập nhật tình trạng cho cả nhóm khi các bài kiểm thử trên staging chạy xong.",
+          "highlights": ["send a status update"]
+        },
+        {
+          "phrase": "weekly status update",
+          "meaningVi": "bản cập nhật tình trạng hằng tuần",
+          "example": "Our weekly status update goes to the director every Thursday afternoon.",
+          "exampleVi": "Bản cập nhật tình trạng hằng tuần của chúng tôi được gửi cho giám đốc vào chiều thứ Năm.",
+          "highlights": ["weekly status update"]
+        },
+        {
+          "phrase": "post a status update",
+          "meaningVi": "đăng bản cập nhật tình trạng",
+          "example": "Please post a status update in the project channel before you go on leave.",
+          "exampleVi": "Hãy đăng bản cập nhật tình trạng trong kênh dự án trước khi bạn nghỉ phép.",
+          "highlights": ["post a status update"]
+        },
+        {
+          "phrase": "request a status update",
+          "meaningVi": "yêu cầu cập nhật tình trạng",
+          "example": "The client requested a status update after the third delay.",
+          "exampleVi": "Khách hàng yêu cầu cập nhật tình trạng sau lần chậm trễ thứ ba.",
+          "highlights": ["requested a status update"]
+        },
+        {
+          "phrase": "status update meeting",
+          "meaningVi": "cuộc họp cập nhật tình trạng",
+          "example": "We replaced the long status update meeting with a short written summary.",
+          "exampleVi": "Chúng tôi thay cuộc họp cập nhật tình trạng dài bằng một bản tóm tắt viết ngắn.",
+          "highlights": ["status update meeting"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a project sponsor",
+          "en": "Hi Linh, here is this week's status update: the API work is complete, testing starts Monday, and the only open risk is the vendor's sandbox.",
+          "vi": "Chào Linh, đây là bản cập nhật tình trạng tuần này: phần API đã hoàn tất, kiểm thử bắt đầu thứ Hai, và rủi ro duy nhất còn lại là môi trường sandbox của nhà cung cấp.",
+          "highlights": ["status update"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to a manager",
+          "en": "Could you write a short status update on the data migration before the leadership sync? They keep asking for numbers.",
+          "vi": "Bạn có thể viết một bản cập nhật tình trạng ngắn về việc di chuyển dữ liệu trước buổi họp ban lãnh đạo không? Họ cứ hỏi số liệu.",
+          "highlights": ["status update"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team process discussion",
+          "en": "Since most people read the status updates anyway, we can drop the Friday meeting and keep the time for planning.",
+          "vi": "Vì hầu hết mọi người đằng nào cũng đọc các bản cập nhật tình trạng, chúng ta có thể bỏ cuộc họp thứ Sáu và dành thời gian cho việc lập kế hoạch.",
+          "highlights": ["status updates"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work",
+          "en": "At my company, every team lead sends a status update on Friday, so everybody knows what is going on without long meetings.",
+          "vi": "Ở công ty tôi, mỗi trưởng nhóm gửi một bản cập nhật tình trạng vào thứ Sáu, nên mọi người biết tình hình mà không cần họp lâu.",
+          "highlights": ["status update"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – management and productivity",
+          "en": "Replacing lengthy meetings with concise written status updates can free employees to concentrate on tasks that require deep focus.",
+          "vi": "Thay các cuộc họp dài bằng những bản cập nhật tình trạng viết ngắn gọn có thể giúp nhân viên tập trung vào các công việc đòi hỏi sự tập trung sâu.",
+          "highlights": ["status updates"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home renovation",
+          "en": "The contractor sends me a photo and a short status update every evening, which makes the renovation much less stressful.",
+          "vi": "Nhà thầu gửi cho tôi một tấm ảnh và một bản cập nhật tình trạng ngắn mỗi tối, điều này khiến việc sửa nhà bớt căng thẳng hơn nhiều.",
+          "highlights": ["status update"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "radio silence",
+          "meaningVi": "im hơi lặng tiếng, không ai cập nhật gì",
+          "note": "Informal. A period when someone gives no news at all."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "status", "partOfSpeech": "NOUN", "meaningVi": "tình trạng, trạng thái" },
+    { "word": "update", "partOfSpeech": "NOUN", "meaningVi": "bản cập nhật" },
+    { "word": "update", "partOfSpeech": "VERB", "meaningVi": "cập nhật" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a status update on + project / task",
+      "example": "I need a status update on the payment integration.",
+      "exampleVi": "Tôi cần một bản cập nhật tình trạng về phần tích hợp thanh toán."
+    },
+    {
+      "pattern": "send / share / provide + status updates + (to someone)",
+      "example": "Each team provides status updates to the program office.",
+      "exampleVi": "Mỗi nhóm cung cấp các bản cập nhật tình trạng cho văn phòng chương trình."
+    },
+    {
+      "pattern": "status update + from + person",
+      "example": "I'm still waiting for a status update from the data team.",
+      "exampleVi": "Tôi vẫn đang chờ một bản cập nhật tình trạng từ nhóm dữ liệu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will do the status update tomorrow.",
+      "correct": "I will send the status update tomorrow.",
+      "explanationVi": "Người Việt hay nói \"làm báo cáo\" thành \"do\". Với status update thường dùng send / write / post / share."
+    },
+    {
+      "incorrect": "Please give me the status of update.",
+      "correct": "Please give me a status update. / Please give me an update on the status.",
+      "explanationVi": "Status update là danh từ ghép, thứ tự cố định: status + update. Không đảo thành \"status of update\"."
+    },
+    {
+      "incorrect": "This is my status update. I've no problem.",
+      "correct": "This is my status update. I don't have any problems.",
+      "explanationVi": "Trong báo cáo, người Việt thường rút gọn thành câu cộc lốc. Viết trọn câu với \"don't have any\" nghe lịch sự và rõ ràng hơn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "give an update",
+      "explanationVi": "Give an update = hành động báo tin (thường nói). Status update = danh từ chỉ chính bản báo cáo ngắn, thường viết và gửi định kỳ.",
+      "example": "I'll give you an update when we meet, and I'll also send the written status update afterwards."
+    },
+    {
+      "word": "software update",
+      "explanationVi": "Software update là bản cập nhật phần mềm (cài đặt phiên bản mới), không phải bản báo cáo tình trạng công việc.",
+      "example": "The software update fixed the login bug, so I mentioned it in my status update."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard business English for emails, chat posts and project documents. In speech people often shorten it to \"status\" (\"What's the status?\") or \"an update\".",
+  "ukUsNote": "Used the same way in British and American English. The pronunciation of \"status\" can be /ˈsteɪ.təs/ or /ˈstæt.əs/ in British English; both are accepted.",
+  "mnemonic": "Status = tình trạng, giống \"status\" (trạng thái) trên mạng xã hội. Một bản \"status\" gửi định kỳ cho mọi người biết bạn đang ở trạng thái nào.",
+  "usageNotes": [
+    "Cấu trúc phổ biến của một status update: Done (đã xong) – Next (sắp làm) – Risks / blockers (rủi ro, vướng mắc).",
+    "Màu \"green / amber / red\" thường được dùng trong status update để chỉ tình trạng chung của dự án.",
+    "Trong tin nhắn nhanh người ta hay hỏi: \"Any status update on the ticket?\" nghĩa là \"Có cập nhật gì về ticket chưa?\"."
+  ],
+  "relatedWords": ["give an update", "progress report", "stand-up", "stakeholder", "milestone"],
+  "tags": ["reporting", "communication", "project-management"]
+}

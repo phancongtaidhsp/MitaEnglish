@@ -1,0 +1,268 @@
+{
+  "headword": "over-engineered",
+  "lemma": "over-engineered",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Design",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌəʊ.və.en.dʒɪˈnɪəd/",
+    "us": "/ˌoʊ.vɚ.en.dʒɪˈnɪrd/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Tính từ (quá khứ phân từ của over-engineer), thường có gạch nối hoặc viết liền overengineered. Dùng sau to be hoặc trước danh từ: an over-engineered solution. Danh từ: over-engineering (thiết kế quá mức). Thường chê về giải pháp phức tạp hơn mức cần thiết.",
+        "comparative": "more over-engineered",
+        "superlative": "most over-engineered"
+      },
+      "meaningVi": "Được thiết kế phức tạp hoặc tinh vi hơn nhiều so với nhu cầu thực tế của vấn đề.",
+      "definitionEn": "Made much more complicated or advanced than the problem actually needs.",
+      "senseNoteVi": "Lời nhận xét phê bình trong code review và design review: giải pháp có quá nhiều lớp, tính năng \"phòng khi cần\" hoặc công nghệ nặng cho vấn đề nhỏ. Thường đi với YAGNI và \"keep it simple\". Dùng được cho sản phẩm thông thường: an over-engineered coffee machine.",
+      "synonyms": [
+        {
+          "word": "overcomplicated",
+          "meaningVi": "quá phức tạp",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "General: more complicated than necessary, for any situation. Over-engineered points at design and technical effort in particular.",
+          "example": "The form was overcomplicated, with eight steps to change an address."
+        },
+        {
+          "word": "overbuilt",
+          "meaningVi": "xây quá mức",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes something built stronger or bigger than needed; less common in software and not as critical in tone.",
+          "example": "The old bridge was overbuilt, but it lasted a century."
+        },
+        {
+          "word": "convoluted",
+          "meaningVi": "rối rắm",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes something twisting and hard to follow. A convoluted design is hard to understand; an over-engineered design may be clear but too large.",
+          "example": "The explanation was convoluted and nobody followed it."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "an over-engineered solution",
+          "meaningVi": "giải pháp quá mức cần thiết",
+          "example": "Spinning up a Kubernetes cluster for a static landing page is an over-engineered solution.",
+          "exampleVi": "Dựng cả cụm Kubernetes cho một trang landing tĩnh là giải pháp quá mức cần thiết.",
+          "highlights": [
+            "over-engineered solution"
+          ]
+        },
+        {
+          "phrase": "a bit over-engineered",
+          "meaningVi": "hơi quá mức",
+          "example": "This config system feels a bit over-engineered for three settings.",
+          "exampleVi": "Hệ thống cấu hình này có vẻ hơi quá mức cho ba thiết lập.",
+          "highlights": [
+            "over-engineered"
+          ]
+        },
+        {
+          "phrase": "overly complex and over-engineered",
+          "meaningVi": "quá phức tạp và quá mức cần thiết",
+          "example": "The first design was overly complex and over-engineered.",
+          "exampleVi": "Thiết kế đầu tiên quá phức tạp và quá mức cần thiết.",
+          "highlights": [
+            "over-engineered"
+          ]
+        },
+        {
+          "phrase": "avoid over-engineering",
+          "meaningVi": "tránh thiết kế quá mức",
+          "example": "We should avoid over-engineering and ship the simple version first.",
+          "exampleVi": "Chúng ta nên tránh thiết kế quá mức và phát hành bản đơn giản trước.",
+          "highlights": [
+            "over-engineering"
+          ]
+        },
+        {
+          "phrase": "feel over-engineered",
+          "meaningVi": "có cảm giác quá mức",
+          "example": "The plugin architecture feels over-engineered for a tool only one team uses.",
+          "exampleVi": "Kiến trúc plugin có cảm giác quá mức cho một công cụ chỉ một nhóm dùng.",
+          "highlights": [
+            "over-engineered"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I think this abstraction is over-engineered: we have exactly one implementation and no plan for a second.",
+          "vi": "Tôi nghĩ phần trừu tượng này quá mức cần thiết: chúng ta chỉ có đúng một cách cài đặt và không có kế hoạch cho cách thứ hai.",
+          "highlights": [
+            "over-engineered"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Honestly, event sourcing is over-engineered for an internal admin page with ten users.",
+          "vi": "Thẳng thắn mà nói, event sourcing là quá mức cho một trang quản trị nội bộ có mười người dùng.",
+          "highlights": [
+            "over-engineered"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "We spent a month on a flexible rules engine nobody asked for; in hindsight it was over-engineered and a simple if statement would have done.",
+          "vi": "Chúng ta mất một tháng cho một rules engine linh hoạt mà không ai yêu cầu; nhìn lại thì nó quá mức, và một câu lệnh if đơn giản là đủ.",
+          "highlights": [
+            "over-engineered"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology products",
+          "en": "Some smartphones are over-engineered: they have so many features that most people never use them.",
+          "vi": "Một số điện thoại thông minh được làm quá mức: chúng có quá nhiều tính năng mà đa số mọi người không bao giờ dùng.",
+          "highlights": [
+            "over-engineered"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – product design",
+          "en": "Designers sometimes produce over-engineered products with features that consumers neither need nor understand, which wastes resources and makes devices harder to use.",
+          "vi": "Các nhà thiết kế đôi khi tạo ra những sản phẩm quá mức với các tính năng mà người tiêu dùng không cần cũng không hiểu, gây lãng phí tài nguyên và làm thiết bị khó dùng hơn.",
+          "highlights": [
+            "over-engineered"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Kitchen gadgets",
+          "en": "My sister bought an over-engineered rice cooker with twelve buttons, and I still just press the one that says \"cook\".",
+          "vi": "Chị tôi mua một nồi cơm điện quá nhiều chức năng với mười hai nút, còn tôi vẫn chỉ bấm nút \"nấu\".",
+          "highlights": [
+            "over-engineered"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "simple",
+          "meaningVi": "đơn giản",
+          "note": "Not complicated; easy to understand and maintain."
+        },
+        {
+          "word": "lean",
+          "meaningVi": "gọn nhẹ",
+          "note": "Only has what is needed; a lean design avoids extra parts."
+        },
+        {
+          "word": "under-engineered",
+          "meaningVi": "làm sơ sài",
+          "note": "Not built strongly or carefully enough for the need."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "over-engineer",
+      "partOfSpeech": "VERB",
+      "meaningVi": "thiết kế quá mức cần thiết"
+    },
+    {
+      "word": "over-engineering",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự thiết kế quá mức"
+    },
+    {
+      "word": "engineer",
+      "partOfSpeech": "VERB",
+      "meaningVi": "thiết kế, chế tạo"
+    },
+    {
+      "word": "engineered",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được thiết kế"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be / feel / seem over-engineered",
+      "example": "The solution feels over-engineered.",
+      "exampleVi": "Giải pháp này có cảm giác quá mức cần thiết."
+    },
+    {
+      "pattern": "over-engineered for + need",
+      "example": "The tool is over-engineered for our small team.",
+      "exampleVi": "Công cụ này quá mức cần thiết cho nhóm nhỏ của chúng ta."
+    },
+    {
+      "pattern": "an over-engineered + noun",
+      "example": "An over-engineered design costs more to maintain.",
+      "exampleVi": "Một thiết kế quá mức tốn nhiều chi phí bảo trì hơn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The design is over engineering.",
+      "correct": "The design is over-engineered.",
+      "explanationVi": "Cần quá khứ phân từ over-engineered (bị động); over-engineering là danh từ."
+    },
+    {
+      "incorrect": "It is too over-engineered.",
+      "correct": "It is over-engineered. / It is far too complex.",
+      "explanationVi": "Over đã mang nghĩa quá mức, nên thêm too thừa. Nói very over-engineered nghe cũng thừa."
+    },
+    {
+      "incorrect": "This design is over-engineered because it has high quality.",
+      "correct": "This design is over-engineered because it is more complicated than needed.",
+      "explanationVi": "Over-engineered không phải là chất lượng cao; nó là phức tạp hơn nhu cầu, thường là lời chê."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "well-engineered",
+      "explanationVi": "Well-engineered là lời khen: thiết kế chắc chắn và phù hợp nhu cầu. Over-engineered là chê: làm quá nhiều so với nhu cầu.",
+      "example": "The library is well-engineered, but using it here would be over-engineered."
+    },
+    {
+      "word": "robust",
+      "explanationVi": "Robust = chịu lỗi tốt; một hệ thống có thể robust mà không over-engineered. Robust là tốt, over-engineered thường là chê.",
+      "example": "A robust solution handles failure; an over-engineered one adds machinery nobody needs."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Informal to neutral and usually critical; typical in code review, engineering conversation and product commentary. Use with care when speaking about a colleague's work: attack the design, not the person.",
+  "ukUsNote": "The hyphen is optional (overengineered); both are used in British and American English. Pronunciation of the final r differs: UK non-rhotic, US rhotic.",
+  "mnemonic": "Over = quá, engineered = được chế tạo. Dùng búa tạ đập con ruồi: công cụ quá lớn cho việc quá nhỏ.",
+  "usageNotes": [
+    "Đối ứng với nguyên tắc YAGNI (You Aren't Gonna Need It) và KISS.",
+    "Khi nhận xét hãy nêu lý do và đề xuất đơn giản hơn: \"This feels over-engineered; could we start with a function?\"",
+    "Không phải mọi sự phức tạp đều là over-engineering: hệ thống quan trọng về an toàn cần dư độ bền."
+  ],
+  "relatedWords": [
+    "trade-off",
+    "constraint",
+    "refactor",
+    "maintain",
+    "robust",
+    "redundant"
+  ],
+  "tags": [
+    "design",
+    "code-review",
+    "adjective"
+  ]
+}

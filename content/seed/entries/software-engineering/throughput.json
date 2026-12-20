@@ -1,0 +1,251 @@
+{
+  "headword": "throughput",
+  "lemma": "throughput",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Performance",
+  "subtopic": "Measuring capacity",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈθruː.pʊt/",
+    "us": "/ˈθruː.pʊt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "",
+        "prepositions": [
+          "of",
+          "per"
+        ],
+        "notesVi": "Danh từ không đếm được: throughput (không nói \"a throughput\" hay \"throughputs\" trong nghĩa thông thường). Mẫu: throughput of + hệ thống; X requests per second of throughput; high/low throughput; increase throughput."
+      },
+      "meaningVi": "Thông lượng: lượng công việc, dữ liệu hoặc yêu cầu mà một hệ thống xử lý được trong một khoảng thời gian nhất định (ví dụ request mỗi giây).",
+      "definitionEn": "The amount of work, data or requests that a system can process in a given period of time.",
+      "senseNoteVi": "Throughput đo KHỐI LƯỢNG xử lý được trên một đơn vị thời gian (requests/second, messages/second, MB/s), khác với latency là thời gian cho MỘT yêu cầu. Hệ thống có thể có throughput cao nhưng latency vẫn cao. Cũng dùng cho nhà máy, bệnh viện, đường truyền mạng.",
+      "synonyms": [
+        {
+          "word": "capacity",
+          "meaningVi": "sức chứa, năng lực tối đa",
+          "partOfSpeech": "NOUN",
+          "note": "The maximum amount a system can handle. Throughput is what it is actually handling or can sustain over time.",
+          "example": "The server's capacity is ten thousand connections, but the throughput at night is much lower."
+        },
+        {
+          "word": "bandwidth",
+          "meaningVi": "băng thông",
+          "partOfSpeech": "NOUN",
+          "note": "The maximum rate of data a network link can carry. In casual talk some people use it for throughput, but throughput is the real rate achieved.",
+          "example": "The video call dropped because the office bandwidth was shared by too many people."
+        },
+        {
+          "word": "output",
+          "meaningVi": "sản lượng",
+          "partOfSpeech": "NOUN",
+          "note": "General word for what is produced, in factories or work. It does not suggest a rate per unit of time.",
+          "example": "The factory doubled its output last year."
+        },
+        {
+          "word": "productivity",
+          "meaningVi": "năng suất",
+          "partOfSpeech": "NOUN",
+          "note": "Measures how efficiently people or machines produce things, often compared to the resources used. Throughput is a raw count per time.",
+          "example": "Remote working raised the team's productivity."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "high throughput",
+          "meaningVi": "thông lượng cao",
+          "example": "The message broker is designed for high throughput rather than low latency.",
+          "exampleVi": "Message broker này được thiết kế để có thông lượng cao hơn là độ trễ thấp.",
+          "highlights": [
+            "high throughput"
+          ]
+        },
+        {
+          "phrase": "increase / improve throughput",
+          "meaningVi": "tăng thông lượng",
+          "example": "Batching the writes increased our throughput by almost forty percent.",
+          "exampleVi": "Gộp các lệnh ghi theo lô đã tăng thông lượng của chúng tôi gần bốn mươi phần trăm.",
+          "highlights": [
+            "increased our throughput"
+          ]
+        },
+        {
+          "phrase": "network throughput",
+          "meaningVi": "thông lượng mạng",
+          "example": "Network throughput dropped sharply when the backup job started.",
+          "exampleVi": "Thông lượng mạng giảm mạnh khi tác vụ backup bắt đầu chạy.",
+          "highlights": [
+            "Network throughput"
+          ]
+        },
+        {
+          "phrase": "throughput and latency",
+          "meaningVi": "thông lượng và độ trễ",
+          "example": "There is often a trade-off between throughput and latency.",
+          "exampleVi": "Thường có sự đánh đổi giữa thông lượng và độ trễ.",
+          "highlights": [
+            "throughput and latency"
+          ]
+        },
+        {
+          "phrase": "limit the throughput",
+          "meaningVi": "giới hạn thông lượng",
+          "example": "A rate limiter will limit the throughput of any single client.",
+          "exampleVi": "Bộ giới hạn tốc độ sẽ giới hạn thông lượng của bất kỳ client nào.",
+          "highlights": [
+            "limit the throughput"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Load test review",
+          "en": "The service sustained a throughput of five thousand requests per second, but latency climbed sharply after that.",
+          "vi": "Dịch vụ duy trì được thông lượng năm nghìn request mỗi giây, nhưng độ trễ tăng mạnh sau đó.",
+          "highlights": [
+            "throughput"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Kafka tuning",
+          "en": "If we add more partitions and consumers, we should be able to double the throughput of the pipeline.",
+          "vi": "Nếu thêm partition và consumer, chúng ta có thể tăng gấp đôi thông lượng của pipeline.",
+          "highlights": [
+            "throughput"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Capacity planning",
+          "en": "Our bottleneck is the single database writer, which caps throughput at around two thousand orders a minute.",
+          "vi": "Điểm nghẽn của chúng ta là một database writer duy nhất, nó giới hạn thông lượng ở khoảng hai nghìn đơn mỗi phút.",
+          "highlights": [
+            "throughput"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Transport and infrastructure",
+          "en": "If a city wants to increase the throughput of its roads, it needs better public transport, not just wider streets.",
+          "vi": "Nếu một thành phố muốn tăng lượng xe lưu thông trên đường, nó cần giao thông công cộng tốt hơn chứ không chỉ mở rộng đường.",
+          "highlights": [
+            "throughput"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health care",
+          "en": "Hospitals with higher patient throughput still need to ensure that quality of care is not sacrificed for speed.",
+          "vi": "Các bệnh viện có lượng bệnh nhân được xử lý cao vẫn cần đảm bảo chất lượng chăm sóc không bị hy sinh vì tốc độ.",
+          "highlights": [
+            "throughput"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Coffee shop",
+          "en": "This coffee shop's throughput is impressive: they serve about two hundred customers during the morning rush.",
+          "vi": "Quán cà phê này xử lý rất nhanh: họ phục vụ khoảng hai trăm khách trong giờ cao điểm buổi sáng.",
+          "highlights": [
+            "throughput"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "latency",
+          "meaningVi": "độ trễ",
+          "note": "The time one request takes from start to finish; throughput counts how many are handled over time."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "throughput",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thông lượng"
+    },
+    {
+      "word": "throughput-oriented",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "hướng đến thông lượng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "throughput of + number + unit / per second",
+      "example": "The queue reached a throughput of ten thousand messages per second.",
+      "exampleVi": "Hàng đợi đạt thông lượng mười nghìn tin nhắn mỗi giây."
+    },
+    {
+      "pattern": "maximize / improve / measure + throughput",
+      "example": "We measure throughput after every release to catch regressions.",
+      "exampleVi": "Chúng tôi đo thông lượng sau mỗi lần phát hành để phát hiện suy giảm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The system has a low throughputs.",
+      "correct": "The system has low throughput.",
+      "explanationVi": "Throughput là danh từ không đếm được: không thêm \"a\" hay \"s\"."
+    },
+    {
+      "incorrect": "The throughput of this request is 200 ms.",
+      "correct": "The latency of this request is 200 ms.",
+      "explanationVi": "200 ms là thời gian cho một yêu cầu, tức là latency. Throughput là số yêu cầu mỗi giây."
+    },
+    {
+      "incorrect": "High throughput means each request is fast.",
+      "correct": "High throughput means many requests are handled per second.",
+      "explanationVi": "Thông lượng cao không bảo đảm từng yêu cầu nhanh; có thể xử lý nhiều yêu cầu một lúc nhưng mỗi yêu cầu vẫn chậm."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "latency",
+      "explanationVi": "Latency = thời gian chờ của MỘT yêu cầu; throughput = số lượng yêu cầu xử lý được trong một khoảng thời gian. Tối ưu cái này có thể làm xấu cái kia.",
+      "example": "Batching improves throughput but adds latency."
+    },
+    {
+      "word": "bandwidth",
+      "explanationVi": "Bandwidth là mức tối đa đường truyền có thể mang, throughput là tốc độ thực tế đạt được (luôn nhỏ hơn hoặc bằng bandwidth).",
+      "example": "The link has a bandwidth of 1 Gbps, but our throughput is about 600 Mbps."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Technical and business term used in engineering, manufacturing, logistics and health care. Rare in casual conversation.",
+  "ukUsNote": "Same spelling and meaning in British and American English.",
+  "mnemonic": "Through (xuyên qua) + put (đưa vào): lượng thứ được \"đưa xuyên qua\" hệ thống trong một đơn vị thời gian, như số xe chạy qua một cây cầu mỗi giờ.",
+  "usageNotes": [
+    "Thường đo bằng requests/second (RPS), transactions/second (TPS), MB/s.",
+    "Latency và throughput thường là đánh đổi: batching tăng throughput nhưng tăng latency.",
+    "Các từ hay gặp: sustained throughput (duy trì được lâu), peak throughput (đỉnh)."
+  ],
+  "relatedWords": [
+    "latency",
+    "bandwidth",
+    "capacity",
+    "bottleneck",
+    "load test",
+    "scalability"
+  ],
+  "tags": [
+    "performance",
+    "metrics",
+    "scalability"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "headword": "breaking change",
+  "lemma": "breaking change",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "API design",
+  "subtopic": "Changes that affect existing users",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌbreɪ.kɪŋ ˈtʃeɪndʒ/", "us": "/ˌbreɪ.kɪŋ ˈtʃeɪndʒ/" },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": ["in", "to"],
+        "notesVi": "Danh từ ghép đếm được: a breaking change, several breaking changes. Giới từ: a breaking change in version 3 / to the API. Động từ đi kèm: introduce / make / avoid / announce / document a breaking change. Tính từ \"breaking\" ở đây là phân từ hiện tại nghĩa là \"làm hỏng\" (làm hỏng những gì đang chạy)."
+      },
+      "meaningVi": "Thay đổi phá vỡ tương thích: một thay đổi trong API, thư viện hay định dạng dữ liệu khiến mã đang dùng phiên bản cũ ngừng hoạt động hoặc hoạt động sai nếu không được sửa theo.",
+      "definitionEn": "A change to software that forces everyone who depends on it to update their own code, because the old way of using it no longer works.",
+      "senseNoteVi": "Thuật ngữ cốt lõi khi quản lý phiên bản. Theo Semantic Versioning, thay đổi như vậy đòi hỏi tăng phiên bản chính (major). Ví dụ: đổi tên trường, xóa endpoint, đổi kiểu dữ liệu trả về, thêm tham số bắt buộc. Trái nghĩa trực tiếp: một thay đổi tương thích ngược (backward compatible).",
+      "synonyms": [
+        {
+          "word": "incompatible change",
+          "meaningVi": "thay đổi không tương thích",
+          "partOfSpeech": "NOUN",
+          "note": "More formal and a little less common in everyday engineering talk. It describes the same problem without the \"break\" imagery.",
+          "example": "The release notes list every incompatible change since version 4."
+        },
+        {
+          "word": "regression",
+          "meaningVi": "lỗi hồi quy, hành vi xấu đi so với trước",
+          "partOfSpeech": "NOUN",
+          "note": "A regression is a bug: something that used to work now fails by accident. A breaking change is usually intentional and documented.",
+          "example": "The new parser introduced a regression in how we read dates."
+        },
+        {
+          "word": "major change",
+          "meaningVi": "thay đổi lớn",
+          "partOfSpeech": "NOUN",
+          "note": "Describes size, not impact on users. A big internal refactor is a major change but may not be breaking.",
+          "example": "Moving to a new database engine is a major change for the team."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "introduce a breaking change",
+          "meaningVi": "đưa vào một thay đổi phá vỡ tương thích",
+          "example": "Removing the old authentication header would introduce a breaking change for mobile clients.",
+          "exampleVi": "Việc bỏ header xác thực cũ sẽ đưa vào một thay đổi phá vỡ tương thích đối với các client di động.",
+          "highlights": ["introduce a breaking change"]
+        },
+        {
+          "phrase": "avoid breaking changes",
+          "meaningVi": "tránh các thay đổi phá vỡ tương thích",
+          "example": "To avoid breaking changes, we add new fields and leave the old ones in place.",
+          "exampleVi": "Để tránh các thay đổi phá vỡ tương thích, chúng tôi thêm trường mới và giữ nguyên các trường cũ.",
+          "highlights": ["avoid breaking changes"]
+        },
+        {
+          "phrase": "a breaking change in",
+          "meaningVi": "một thay đổi phá vỡ tương thích trong (phiên bản/thành phần)",
+          "example": "There is a breaking change in version 5 of the SDK: the callback signature is different.",
+          "exampleVi": "Có một thay đổi phá vỡ tương thích ở phiên bản 5 của SDK: chữ ký callback đã khác.",
+          "highlights": ["a breaking change in"]
+        },
+        {
+          "phrase": "announce a breaking change",
+          "meaningVi": "thông báo một thay đổi phá vỡ tương thích",
+          "example": "We announced the breaking change three months before the old endpoint was removed.",
+          "exampleVi": "Chúng tôi thông báo thay đổi phá vỡ tương thích ba tháng trước khi endpoint cũ bị gỡ bỏ.",
+          "highlights": ["announced the breaking change"]
+        },
+        {
+          "phrase": "a breaking change for",
+          "meaningVi": "một thay đổi phá vỡ tương thích đối với (người dùng)",
+          "example": "Renaming that column is a breaking change for every report that queries it.",
+          "exampleVi": "Đổi tên cột đó là một thay đổi phá vỡ tương thích đối với mọi báo cáo truy vấn nó.",
+          "highlights": ["a breaking change for"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request review",
+          "en": "Making this parameter required is a breaking change, so we either bump the major version or give it a default value.",
+          "vi": "Biến tham số này thành bắt buộc là một thay đổi phá vỡ tương thích, nên hoặc ta tăng phiên bản chính hoặc cho nó một giá trị mặc định.",
+          "highlights": ["a breaking change"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "API design meeting",
+          "en": "Before we rename the response field, who owns the clients that read it? Otherwise we'll ship a breaking change without knowing.",
+          "vi": "Trước khi đổi tên trường trong response, ai là chủ của các client đọc nó? Nếu không chúng ta sẽ phát hành một thay đổi phá vỡ tương thích mà không hay biết.",
+          "highlights": ["a breaking change"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release notes",
+          "en": "Heads-up for integrators: version 2.0 contains two breaking changes, both described in the migration guide.",
+          "vi": "Báo trước cho các bên tích hợp: phiên bản 2.0 có hai thay đổi phá vỡ tương thích, cả hai đều được mô tả trong hướng dẫn di chuyển.",
+          "highlights": ["breaking changes"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time technology stopped working",
+          "en": "Last year a library update contained a breaking change, and our build failed on a Friday evening, which I remember as quite stressful.",
+          "vi": "Năm ngoái một bản cập nhật thư viện có một thay đổi phá vỡ tương thích, và bản build của chúng tôi lỗi vào tối thứ Sáu, tôi nhớ đó là một lúc khá căng thẳng.",
+          "highlights": ["a breaking change"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – digital dependence",
+          "en": "As societies depend more on shared digital infrastructure, a single breaking change in a widely used service can interrupt banking, transport and healthcare systems at once.",
+          "vi": "Khi xã hội ngày càng phụ thuộc vào hạ tầng số dùng chung, chỉ một thay đổi phá vỡ tương thích trong một dịch vụ được dùng rộng rãi cũng có thể làm gián đoạn đồng thời hệ thống ngân hàng, giao thông và y tế.",
+          "highlights": ["breaking change"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone apps",
+          "en": "The app's latest update was a breaking change for older phones, so my dad could not open it until he bought a new one.",
+          "vi": "Bản cập nhật mới nhất của ứng dụng là một thay đổi phá vỡ tương thích với điện thoại đời cũ, nên bố tôi không mở được nó cho đến khi mua điện thoại mới.",
+          "highlights": ["breaking change"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "backward-compatible change",
+          "meaningVi": "thay đổi tương thích ngược",
+          "note": "A change that does not force existing users to update."
+        },
+        {
+          "word": "non-breaking change",
+          "meaningVi": "thay đổi không phá vỡ",
+          "note": "Common in release notes and code review comments."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "break", "partOfSpeech": "VERB", "meaningVi": "làm hỏng, phá vỡ" },
+    { "word": "breaking", "partOfSpeech": "ADJECTIVE", "meaningVi": "gây phá vỡ (trong cụm breaking change)" },
+    { "word": "change", "partOfSpeech": "NOUN", "meaningVi": "sự thay đổi" },
+    { "word": "backward compatibility", "partOfSpeech": "NOUN", "meaningVi": "tính tương thích ngược" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X is a breaking change (for + users)",
+      "example": "Deleting this field is a breaking change for our partners.",
+      "exampleVi": "Xóa trường này là một thay đổi phá vỡ tương thích đối với các đối tác của chúng ta."
+    },
+    {
+      "pattern": "introduce / ship / avoid + breaking changes",
+      "example": "The team agreed never to ship breaking changes without a migration path.",
+      "exampleVi": "Nhóm đã thống nhất không bao giờ phát hành thay đổi phá vỡ tương thích mà không có lộ trình di chuyển."
+    },
+    {
+      "pattern": "a breaking change in + version / release",
+      "example": "A breaking change in 3.0 removed the deprecated methods.",
+      "exampleVi": "Một thay đổi phá vỡ tương thích ở bản 3.0 đã gỡ các phương thức đã lỗi thời."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This is a broken change.",
+      "correct": "This is a breaking change.",
+      "explanationVi": "Phải dùng phân từ hiện tại \"breaking\" (thay đổi làm hỏng thứ khác), không dùng \"broken\" (đã bị hỏng)."
+    },
+    {
+      "incorrect": "We have a breaking change in the server, so the server stops working.",
+      "correct": "We introduced a breaking change in the server, so existing clients stop working.",
+      "explanationVi": "Breaking change làm hỏng các bên đang DÙNG nó (client, người tiêu thụ API), không phải làm chính server ngừng chạy. Khi server tự lỗi thì đó là bug hoặc outage."
+    },
+    {
+      "incorrect": "A breaking change is a bug.",
+      "correct": "A breaking change is an intentional change that is not compatible with older users. A regression is a bug.",
+      "explanationVi": "Breaking change thường là quyết định có chủ ý và có ghi chú; bug/regression là lỗi không mong muốn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "backward-compatible change",
+      "explanationVi": "Hai khái niệm đối lập: breaking change buộc người dùng cũ phải sửa theo, còn backward-compatible change thì không.",
+      "example": "Adding an optional field is backward compatible; removing a field is a breaking change."
+    },
+    {
+      "word": "regression",
+      "explanationVi": "Regression là lỗi vô ý làm hỏng tính năng cũ. Breaking change là thay đổi có chủ ý nhưng không tương thích.",
+      "example": "The crash was a regression, whereas the new API format was a documented breaking change."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard technical term in changelogs, API documentation, code review and release planning. It is widely understood outside software too, but mainly among engineers.",
+  "ukUsNote": "Used identically in British and American English. Changelogs often mark them with the label \"BREAKING\" or \"BREAKING CHANGE:\" in commit messages.",
+  "mnemonic": "Breaking = làm vỡ, change = thay đổi. Một thay đổi \"làm vỡ\" những thứ đang chạy ổn, như chiếc ly bị đụng vỡ khi bạn dọn bàn.",
+  "usageNotes": [
+    "Theo Semantic Versioning, breaking change → tăng phiên bản chính (major): 1.4.2 → 2.0.0.",
+    "Quy ước commit \"Conventional Commits\" dùng \"BREAKING CHANGE:\" trong phần footer để đánh dấu.",
+    "Cách giảm thiệt hại: deprecate trước, giữ phiên bản cũ song song, viết hướng dẫn migration."
+  ],
+  "relatedWords": ["backward compatible", "deprecate", "semantic versioning", "migration guide", "regression"],
+  "tags": ["api", "versioning", "compatibility"]
+}

@@ -1,0 +1,255 @@
+{
+  "headword": "circuit breaker",
+  "lemma": "circuit breaker",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Reliability",
+  "subtopic": "Containing failures",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈsɜː.kɪt ˌbreɪ.kə/",
+    "us": "/ˈsɝː.kɪt ˌbreɪ.kɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "circuit breakers",
+        "prepositions": [
+          "for",
+          "on",
+          "in"
+        ],
+        "notesVi": "Danh từ đếm được: a circuit breaker, circuit breakers. Mẫu: a circuit breaker for/around + lời gọi; the circuit breaker opens / trips / closes. Các trạng thái: closed (bình thường), open (đang ngắt), half-open (thử lại)."
+      },
+      "meaningVi": "Circuit breaker (bộ ngắt mạch): mẫu thiết kế tự động dừng gọi đến một dịch vụ đang lỗi hoặc quá chậm, để tránh lỗi lan rộng và cho dịch vụ đó thời gian phục hồi.",
+      "definitionEn": "A software pattern that stops a program from repeatedly calling a service that keeps failing, so that problems do not spread and the service can recover.",
+      "senseNoteVi": "Mượn từ cầu dao điện (khi quá tải thì ngắt). Ba trạng thái: closed (cho gọi bình thường), open (từ chối ngay không gọi, thường trả về giá trị dự phòng), half-open (cho vài lời gọi thử). Khác retry (gọi lại): circuit breaker ngừng gọi khi lỗi liên tục. Là công cụ hữu ích để đạt graceful degradation và ngăn cascading failure.",
+      "synonyms": [
+        {
+          "word": "fuse",
+          "meaningVi": "cầu chì",
+          "partOfSpeech": "NOUN",
+          "note": "In electricity a fuse breaks once and must be replaced. A software circuit breaker resets itself, so the comparison is only partial.",
+          "example": "The fuse blew when the kettle and the heater ran together."
+        },
+        {
+          "word": "safeguard",
+          "meaningVi": "biện pháp bảo vệ",
+          "partOfSpeech": "NOUN",
+          "note": "A general protection of any kind; it is not a specific software pattern.",
+          "example": "Code review is a safeguard against careless mistakes."
+        },
+        {
+          "word": "kill switch",
+          "meaningVi": "công tắc ngắt khẩn",
+          "partOfSpeech": "NOUN",
+          "note": "A manual switch used by a person to turn a feature off. A circuit breaker acts automatically based on failures.",
+          "example": "Product can use the kill switch to disable the new checkout instantly."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "the circuit breaker trips",
+          "meaningVi": "circuit breaker ngắt",
+          "example": "After five failed calls the circuit breaker trips and returns a cached response.",
+          "exampleVi": "Sau năm lần gọi thất bại, circuit breaker ngắt và trả về một phản hồi từ cache.",
+          "highlights": [
+            "the circuit breaker trips"
+          ]
+        },
+        {
+          "phrase": "an open circuit breaker",
+          "meaningVi": "circuit breaker đang mở (ngắt)",
+          "example": "With an open circuit breaker, the service rejects requests immediately instead of waiting for timeouts.",
+          "exampleVi": "Khi circuit breaker đang mở, dịch vụ từ chối request ngay lập tức thay vì chờ timeout.",
+          "highlights": [
+            "an open circuit breaker"
+          ]
+        },
+        {
+          "phrase": "implement a circuit breaker",
+          "meaningVi": "triển khai circuit breaker",
+          "example": "We implemented a circuit breaker around the third-party payment API.",
+          "exampleVi": "Chúng tôi đã triển khai circuit breaker quanh API thanh toán của bên thứ ba.",
+          "highlights": [
+            "implemented a circuit breaker"
+          ]
+        },
+        {
+          "phrase": "circuit breaker pattern",
+          "meaningVi": "mẫu circuit breaker",
+          "example": "The circuit breaker pattern prevents one failing service from dragging down its callers.",
+          "exampleVi": "Mẫu circuit breaker ngăn một dịch vụ lỗi kéo sập những dịch vụ gọi đến nó.",
+          "highlights": [
+            "circuit breaker pattern"
+          ]
+        },
+        {
+          "phrase": "reset the circuit breaker",
+          "meaningVi": "đặt lại circuit breaker",
+          "example": "Once the downstream service responds again, the circuit breaker resets after a short delay.",
+          "exampleVi": "Khi dịch vụ phía sau phản hồi lại, circuit breaker sẽ tự đặt lại sau một khoảng trễ ngắn.",
+          "highlights": [
+            "the circuit breaker resets"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident debrief",
+          "en": "Without a circuit breaker, every checkout request kept waiting thirty seconds for the broken tax service and exhausted our thread pool.",
+          "vi": "Không có circuit breaker, mọi request thanh toán cứ chờ ba mươi giây cho dịch vụ thuế bị hỏng và làm cạn thread pool của chúng ta.",
+          "highlights": [
+            "circuit breaker"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Can we wrap this HTTP client in a circuit breaker and return a default value when it opens?",
+          "vi": "Chúng ta bọc HTTP client này trong một circuit breaker và trả về giá trị mặc định khi nó mở được không?",
+          "highlights": [
+            "circuit breaker"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "The circuit breaker should be half-open for a short time, so a few test calls can show whether the service has recovered.",
+          "vi": "Circuit breaker nên ở trạng thái half-open một lúc ngắn, để vài lời gọi thử cho biết dịch vụ đã phục hồi chưa.",
+          "highlights": [
+            "circuit breaker"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and risk",
+          "en": "In software, a circuit breaker stops a failing part from harming the rest, and I think organisations should use the same idea when a project starts going wrong.",
+          "vi": "Trong phần mềm, circuit breaker ngăn một phần đang lỗi gây hại cho phần còn lại, và tôi nghĩ các tổ chức cũng nên dùng ý tưởng này khi một dự án bắt đầu đi chệch hướng.",
+          "highlights": [
+            "circuit breaker"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Finance and technology",
+          "en": "Stock exchanges introduced a circuit breaker that temporarily halts trading when prices fall too quickly, giving investors time to react calmly.",
+          "vi": "Các sàn chứng khoán đã đưa vào cơ chế circuit breaker tạm dừng giao dịch khi giá giảm quá nhanh, giúp nhà đầu tư có thời gian phản ứng bình tĩnh.",
+          "highlights": [
+            "circuit breaker"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At home",
+          "en": "The circuit breaker in our flat tripped when I used the oven and the air conditioner at the same time.",
+          "vi": "Cầu dao trong căn hộ nhà tôi bị ngắt khi tôi dùng lò nướng và máy lạnh cùng lúc.",
+          "highlights": [
+            "circuit breaker"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "retry",
+          "meaningVi": "thử lại",
+          "note": "Calling again after a failure; a circuit breaker stops calls when failures continue."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "circuit breaker",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cầu dao; mẫu ngắt mạch"
+    },
+    {
+      "word": "circuit",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mạch (điện)"
+    },
+    {
+      "word": "break",
+      "partOfSpeech": "VERB",
+      "meaningVi": "làm đứt, ngắt"
+    },
+    {
+      "word": "trip",
+      "partOfSpeech": "VERB",
+      "meaningVi": "ngắt (khi quá tải)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "put / wrap + call + in a circuit breaker",
+      "example": "We wrapped the inventory call in a circuit breaker.",
+      "exampleVi": "Chúng tôi bọc lời gọi kiểm kho trong một circuit breaker."
+    },
+    {
+      "pattern": "the circuit breaker opens / closes / trips",
+      "example": "The circuit breaker opens when the error rate exceeds fifty percent.",
+      "exampleVi": "Circuit breaker mở khi tỷ lệ lỗi vượt quá năm mươi phần trăm."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The circuit breaker is open, so requests are going through.",
+      "correct": "The circuit breaker is open, so requests are being rejected.",
+      "explanationVi": "Open = mạch bị ngắt, không cho gọi. Dễ nhầm với cửa \"mở\" thông thường."
+    },
+    {
+      "incorrect": "circuit breaker retries the request",
+      "correct": "a circuit breaker stops calls after repeated failures; retry is a different mechanism",
+      "explanationVi": "Retry gọi lại; circuit breaker ngừng gọi khi lỗi lặp đi lặp lại. Hai cơ chế thường dùng cùng nhau."
+    },
+    {
+      "incorrect": "circuit-breaker",
+      "correct": "circuit breaker",
+      "explanationVi": "Danh từ thường viết thành hai từ; có gạch nối khi dùng như tính từ trước danh từ khác (a circuit-breaker library)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "fault tolerance",
+      "explanationVi": "Fault tolerance là mục tiêu chung. Circuit breaker là một công cụ cụ thể (ngắt gọi dịch vụ lỗi).",
+      "example": "A circuit breaker is one tool that contributes to fault tolerance."
+    },
+    {
+      "word": "graceful degradation",
+      "explanationVi": "Graceful degradation là cách hệ thống phản ứng (giảm tính năng). Circuit breaker thường là cơ chế kích hoạt phản ứng đó.",
+      "example": "When the circuit breaker opens, the page falls back to cached data."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Technical term in software architecture and microservices; the electrical meaning is everyday English. In finance it also means an automatic pause in trading.",
+  "ukUsNote": "Same in British and American English; British English also says \"trip switch\" for the electrical device.",
+  "mnemonic": "Giống cái cầu dao trong nhà: dòng điện quá tải thì cầu dao tự \"nhảy\" để bảo vệ cả hệ thống. Dịch vụ lỗi quá nhiều thì circuit breaker \"nhảy\" để bảo vệ phần còn lại.",
+  "usageNotes": [
+    "Ba trạng thái: closed → open → half-open → closed (nếu thử thành công).",
+    "Thường kết hợp với timeout, retry có backoff và fallback.",
+    "Mục đích chính là ngăn cascading failure (lỗi dây chuyền) trong microservices."
+  ],
+  "relatedWords": [
+    "retry",
+    "timeout",
+    "fallback",
+    "cascading failure",
+    "bulkhead",
+    "backoff"
+  ],
+  "tags": [
+    "reliability",
+    "microservices",
+    "resilience"
+  ]
+}

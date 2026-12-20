@@ -1,0 +1,267 @@
+{
+  "headword": "dependency",
+  "lemma": "dependency",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/dɪˈpen.dən.si/",
+    "us": "/dɪˈpen.dən.si/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "on",
+          "between"
+        ],
+        "notesVi": "Danh từ đếm được: a dependency, dependencies (số nhiều đổi y thành ies). Hay dùng: a dependency on/of A, the dependency between A and B. Động từ liên quan: depend on, không phải depend of.",
+        "plural": "dependencies"
+      },
+      "meaningVi": "Thư viện, module, service hoặc công việc khác mà một đoạn phần mềm (hay một nhiệm vụ) cần có thì mới chạy hoặc hoàn thành được.",
+      "definitionEn": "A library, service or task that something else needs in order to work or to be finished.",
+      "senseNoteVi": "Trong lập trình có hai cách dùng gần nhau: (1) gói thư viện trong package.json hay Cargo.toml; (2) thành phần/dịch vụ mà code gọi tới (database, API bên thứ ba). Trong quản lý dự án, dependency còn là việc phải xong trước thì việc khác mới bắt đầu được.",
+      "synonyms": [
+        {
+          "word": "prerequisite",
+          "meaningVi": "điều kiện tiên quyết",
+          "partOfSpeech": "NOUN",
+          "note": "Something that must exist or be done first. It does not suggest a technical link between components; it is broader and also used for courses and rules.",
+          "example": "Completing the migration is a prerequisite for the release."
+        },
+        {
+          "word": "requirement",
+          "meaningVi": "yêu cầu",
+          "partOfSpeech": "NOUN",
+          "note": "What a system needs or must do. A dependency is a specific outside thing the system relies on.",
+          "example": "Java 17 is a requirement for running the build."
+        },
+        {
+          "word": "library",
+          "meaningVi": "thư viện",
+          "partOfSpeech": "NOUN",
+          "note": "A package of reusable code. A library is one kind of dependency; services and tasks can also be dependencies.",
+          "example": "We added a date library to handle time zones."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a third-party dependency",
+          "meaningVi": "phụ thuộc bên thứ ba",
+          "example": "Every third-party dependency is code we have to trust and keep up to date.",
+          "exampleVi": "Mỗi thư viện bên thứ ba là đoạn code chúng ta phải tin tưởng và cập nhật.",
+          "highlights": [
+            "third-party dependency"
+          ]
+        },
+        {
+          "phrase": "update a dependency",
+          "meaningVi": "cập nhật thư viện phụ thuộc",
+          "example": "Please update the dependency before the security scan runs again.",
+          "exampleVi": "Hãy cập nhật dependency trước khi lần quét bảo mật chạy lại.",
+          "highlights": [
+            "update the dependency"
+          ]
+        },
+        {
+          "phrase": "a circular dependency",
+          "meaningVi": "phụ thuộc vòng",
+          "example": "The build failed because of a circular dependency between two packages.",
+          "exampleVi": "Bản build thất bại vì có phụ thuộc vòng giữa hai package.",
+          "highlights": [
+            "circular dependency"
+          ]
+        },
+        {
+          "phrase": "have a dependency on",
+          "meaningVi": "phụ thuộc vào",
+          "example": "Our mobile release has a dependency on the new authentication API.",
+          "exampleVi": "Bản phát hành mobile của chúng tôi phụ thuộc vào API xác thực mới.",
+          "highlights": [
+            "dependency on"
+          ]
+        },
+        {
+          "phrase": "manage dependencies",
+          "meaningVi": "quản lý các phụ thuộc",
+          "example": "A lock file helps us manage dependencies in a predictable way.",
+          "exampleVi": "Tệp lock giúp chúng tôi quản lý các dependency một cách dễ đoán.",
+          "highlights": [
+            "manage dependencies"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "This ticket has a dependency on the platform team's new queue, so I'd rather not commit to it this sprint.",
+          "vi": "Ticket này phụ thuộc vào hàng đợi mới của đội platform nên tôi không muốn cam kết nó trong sprint này.",
+          "highlights": [
+            "dependency"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "Do we really need a whole new dependency just to format one date string?",
+          "vi": "Chúng ta có thật sự cần thêm cả một thư viện mới chỉ để định dạng một chuỗi ngày không?",
+          "highlights": [
+            "dependency"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security alert",
+          "en": "The scanner found a vulnerable dependency deep in the tree, so I'm bumping the version this afternoon.",
+          "vi": "Công cụ quét tìm thấy một thư viện có lỗ hổng nằm sâu trong cây phụ thuộc nên chiều nay tôi sẽ nâng phiên bản.",
+          "highlights": [
+            "dependency"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project update",
+          "en": "The main risk is an external dependency: the vendor hasn't confirmed their delivery date.",
+          "vi": "Rủi ro chính là một phụ thuộc bên ngoài: nhà cung cấp chưa xác nhận ngày giao.",
+          "highlights": [
+            "dependency"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology",
+          "en": "People rely on a few big apps now, and that kind of dependency can be risky if one of them stops working.",
+          "vi": "Giờ mọi người dựa vào vài ứng dụng lớn, và kiểu phụ thuộc đó có thể rủi ro nếu một trong số chúng ngừng hoạt động.",
+          "highlights": [
+            "dependency"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – reliance on digital services",
+          "en": "Heavy dependency on a small number of technology companies leaves governments and ordinary citizens vulnerable when those services fail.",
+          "vi": "Sự phụ thuộc nặng nề vào một số ít công ty công nghệ khiến chính phủ và người dân thường dễ bị tổn thương khi các dịch vụ đó gặp sự cố.",
+          "highlights": [
+            "dependency"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel plans",
+          "en": "Our trip has one big dependency: if the flight is late, we miss the last bus to the hotel.",
+          "vi": "Chuyến đi của chúng tôi có một điều kiện then chốt: nếu chuyến bay trễ, chúng tôi sẽ lỡ chuyến xe buýt cuối đến khách sạn.",
+          "highlights": [
+            "dependency"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "independence",
+          "meaningVi": "sự độc lập",
+          "note": "Having no need for something else; used for people, countries and software modules alike."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "depend",
+      "partOfSpeech": "VERB",
+      "meaningVi": "phụ thuộc (depend on)"
+    },
+    {
+      "word": "dependent",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "phụ thuộc, tùy thuộc"
+    },
+    {
+      "word": "dependence",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự lệ thuộc (thường về con người, chất gây nghiện)"
+    },
+    {
+      "word": "independent",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "độc lập"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a dependency on + noun",
+      "example": "There is a hard dependency on the config service.",
+      "exampleVi": "Có một phụ thuộc cứng vào config service."
+    },
+    {
+      "pattern": "the dependency between A and B",
+      "example": "The dependency between billing and orders is hidden.",
+      "exampleVi": "Sự phụ thuộc giữa billing và orders bị che giấu."
+    },
+    {
+      "pattern": "remove / add / pin a dependency",
+      "example": "We pinned the dependency to version 2.3.",
+      "exampleVi": "Chúng tôi đã khóa dependency ở phiên bản 2.3."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Our app depends of many libraries.",
+      "correct": "Our app depends on many libraries.",
+      "explanationVi": "Động từ depend luôn đi với on, không đi với of."
+    },
+    {
+      "incorrect": "This project has too many dependences.",
+      "correct": "This project has too many dependencies.",
+      "explanationVi": "Số nhiều của dependency là dependencies; dependence là một danh từ khác."
+    },
+    {
+      "incorrect": "We have a big dependence on this API.",
+      "correct": "We have a big dependency on this API.",
+      "explanationVi": "Trong ngữ cảnh kỹ thuật (thành phần mà hệ thống cần) dùng dependency; dependence thiên về sự lệ thuộc của con người."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "dependence",
+      "explanationVi": "Dependence = sự lệ thuộc về tâm lý, kinh tế (dependence on oil, drug dependence); dependency = thứ mà một thứ khác cần để hoạt động, hay dùng trong tin học.",
+      "example": "The country's dependence on oil is a problem; the project's dependency on one library is a risk too."
+    },
+    {
+      "word": "dependent",
+      "explanationVi": "Dependent là tính từ hoặc danh từ chỉ người sống phụ thuộc (a tax dependent); dependency là danh từ chỉ vật hoặc thành phần cần có.",
+      "example": "Each task is dependent on the previous one, so that is a dependency."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard word in software, project management and business. In everyday speech people simply say \"it depends on...\" instead of using the noun.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Dependency = thứ mình \"dựa vào\" (depend). Mỗi dependency là một cái nạng: tiện, nhưng gãy thì mình cũng ngã.",
+  "usageNotes": [
+    "Transitive dependency = thư viện bị kéo vào gián tiếp qua một thư viện khác.",
+    "\"Dependency hell\" là cách nói thân mật về việc các phiên bản thư viện xung đột nhau.",
+    "Trong quản lý dự án, dependency giữa các task quyết định thứ tự làm việc."
+  ],
+  "relatedWords": [
+    "decouple",
+    "tightly coupled",
+    "package",
+    "version",
+    "vendor",
+    "lock file"
+  ],
+  "tags": [
+    "architecture",
+    "project-management",
+    "packages"
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "headword": "downtime",
+  "lemma": "downtime",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "subtopic": "Service availability",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈdaʊn.taɪm/",
+    "us": "/ˈdaʊn.taɪm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "plural": "",
+        "prepositions": [
+          "of",
+          "for",
+          "during"
+        ],
+        "notesVi": "Danh từ không đếm được: downtime (không nói \"a downtime\" hay \"downtimes\" trong nghĩa thông thường). Mẫu: X minutes of downtime, during downtime, reduce/minimize downtime, zero downtime. Tính từ: \"planned downtime\", \"unplanned downtime\"."
+      },
+      "meaningVi": "Thời gian ngừng hoạt động: khoảng thời gian một hệ thống, dịch vụ, máy móc không dùng được (do bảo trì hoặc sự cố).",
+      "definitionEn": "The period of time when a system, service or machine is not working or not available for use.",
+      "senseNoteVi": "Nhấn vào KHOẢNG THỜI GIAN hệ thống không dùng được (đo bằng phút, giờ), dùng cho cả bảo trì có kế hoạch lẫn sự cố bất ngờ; cũng hay xuất hiện trong SLA (ví dụ \"99.9% uptime\" tương ứng khoảng 8,7 giờ downtime mỗi năm). Với một sự cố cụ thể, người ta dùng \"outage\" hoặc \"incident\". Ngoài kỹ thuật còn dùng cho nhà máy và thời gian nghỉ ngơi (\"downtime\" = thời gian rảnh).",
+      "synonyms": [
+        {
+          "word": "unavailability",
+          "meaningVi": "tình trạng không khả dụng",
+          "partOfSpeech": "NOUN",
+          "note": "Formal and often used in SLA documents. Downtime is the everyday engineering word for the same idea.",
+          "example": "The contract limits unavailability to forty-three minutes per month."
+        },
+        {
+          "word": "time out of service",
+          "meaningVi": "thời gian ngừng phục vụ",
+          "partOfSpeech": "NOUN",
+          "note": "A plain descriptive phrase, mostly for equipment and vehicles; not a fixed term in software teams.",
+          "example": "The lift's time out of service last year added up to three weeks."
+        },
+        {
+          "word": "stoppage",
+          "meaningVi": "sự đình trệ, ngừng việc",
+          "partOfSpeech": "NOUN",
+          "note": "Used for factories and work being stopped, such as a strike or machine failure; rarely for websites.",
+          "example": "A power cut caused a two-hour stoppage on the assembly line."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "planned downtime",
+          "meaningVi": "thời gian ngừng có kế hoạch",
+          "example": "We announced planned downtime for Sunday night so we can upgrade the database.",
+          "exampleVi": "Chúng tôi đã thông báo thời gian ngừng có kế hoạch vào tối Chủ nhật để nâng cấp cơ sở dữ liệu.",
+          "highlights": [
+            "planned downtime"
+          ]
+        },
+        {
+          "phrase": "minimize downtime",
+          "meaningVi": "giảm thiểu thời gian ngừng",
+          "example": "Blue-green deployments help us minimize downtime during releases.",
+          "exampleVi": "Triển khai blue-green giúp chúng tôi giảm thiểu thời gian ngừng khi phát hành.",
+          "highlights": [
+            "minimize downtime"
+          ]
+        },
+        {
+          "phrase": "zero downtime",
+          "meaningVi": "không gián đoạn",
+          "example": "The goal of the migration is zero downtime for paying customers.",
+          "exampleVi": "Mục tiêu của đợt migration là không gián đoạn dịch vụ đối với khách hàng trả phí.",
+          "highlights": [
+            "zero downtime"
+          ]
+        },
+        {
+          "phrase": "experience downtime",
+          "meaningVi": "bị ngừng hoạt động",
+          "example": "Last month the checkout service experienced forty minutes of downtime.",
+          "exampleVi": "Tháng trước dịch vụ thanh toán đã bị ngừng hoạt động bốn mươi phút.",
+          "highlights": [
+            "experienced forty minutes of downtime"
+          ]
+        },
+        {
+          "phrase": "cost of downtime",
+          "meaningVi": "chi phí do ngừng hoạt động",
+          "example": "The cost of downtime for an online shop can reach thousands of dollars a minute.",
+          "exampleVi": "Chi phí do ngừng hoạt động của một cửa hàng trực tuyến có thể lên tới hàng nghìn đô la mỗi phút.",
+          "highlights": [
+            "cost of downtime"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "The upgrade needs about fifteen minutes of downtime, so let's schedule it for 2 a.m. when traffic is lowest.",
+          "vi": "Bản nâng cấp cần khoảng mười lăm phút ngừng dịch vụ, nên hãy lên lịch lúc 2 giờ sáng khi lưu lượng thấp nhất.",
+          "highlights": [
+            "downtime"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Client call about SLA",
+          "en": "Our contract promises 99.9% uptime, which allows less than nine hours of downtime a year.",
+          "vi": "Hợp đồng của chúng ta cam kết uptime 99,9%, tức là cho phép chưa đến chín giờ ngừng hoạt động mỗi năm.",
+          "highlights": [
+            "downtime"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "Most of last quarter's downtime came from manual configuration changes, not from hardware failures.",
+          "vi": "Phần lớn thời gian ngừng hoạt động của quý trước đến từ các thay đổi cấu hình thủ công, chứ không phải lỗi phần cứng.",
+          "highlights": [
+            "downtime"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Free time",
+          "en": "I use my downtime at work to stretch and have a short chat with colleagues; it helps me concentrate in the afternoon.",
+          "vi": "Tôi tận dụng thời gian rảnh ở chỗ làm để vận động và trò chuyện ngắn với đồng nghiệp; nó giúp tôi tập trung hơn vào buổi chiều.",
+          "highlights": [
+            "downtime"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business and technology",
+          "en": "Unplanned downtime can seriously damage a company's reputation, particularly in sectors where customers expect constant access.",
+          "vi": "Thời gian ngừng hoạt động ngoài kế hoạch có thể gây tổn hại nghiêm trọng đến uy tín của doanh nghiệp, đặc biệt trong những lĩnh vực mà khách hàng mong đợi được truy cập liên tục.",
+          "highlights": [
+            "Unplanned downtime"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Banking app",
+          "en": "My bank's app had some downtime this morning, so I paid the electricity bill at the counter.",
+          "vi": "Ứng dụng ngân hàng của tôi sáng nay bị ngừng một lúc, nên tôi đã trả tiền điện ở quầy.",
+          "highlights": [
+            "downtime"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "uptime",
+          "meaningVi": "thời gian hoạt động liên tục",
+          "note": "The time during which a system is running and available; the opposite of downtime."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "downtime",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thời gian ngừng hoạt động"
+    },
+    {
+      "word": "uptime",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "thời gian hoạt động liên tục"
+    },
+    {
+      "word": "down",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "ngừng hoạt động (The server is down)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X minutes/hours of downtime",
+      "example": "The migration caused three hours of downtime on the reporting dashboard.",
+      "exampleVi": "Đợt migration gây ra ba giờ ngừng hoạt động trên dashboard báo cáo."
+    },
+    {
+      "pattern": "downtime + for + hệ thống / during + sự kiện",
+      "example": "We agreed on scheduled downtime for the billing system during the audit.",
+      "exampleVi": "Chúng tôi thống nhất thời gian ngừng theo lịch cho hệ thống tính tiền trong lúc kiểm toán."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We had a downtime yesterday.",
+      "correct": "We had some downtime yesterday. / We had an outage yesterday.",
+      "explanationVi": "Downtime là danh từ không đếm được. Để nói một sự cố cụ thể, dùng \"an outage\" hoặc \"an incident\"."
+    },
+    {
+      "incorrect": "The site was downtime for two hours.",
+      "correct": "The site was down for two hours. / The site had two hours of downtime.",
+      "explanationVi": "\"Downtime\" là danh từ; tính từ/trạng thái là \"down\"."
+    },
+    {
+      "incorrect": "down time",
+      "correct": "downtime",
+      "explanationVi": "Danh từ này thường viết liền (đôi khi có dấu gạch nối), không tách thành hai từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "outage",
+      "explanationVi": "Outage là MỘT sự cố, một lần dịch vụ bị sập (đếm được). Downtime là khoảng thời gian không khả dụng (không đếm được) và gồm cả bảo trì có kế hoạch.",
+      "example": "Yesterday's outage added forty minutes to this month's downtime."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard in engineering, operations, manufacturing and business writing. In everyday speech it can also mean free time away from work or study.",
+  "ukUsNote": "Same in British and American English; \"down time\" with a space is sometimes seen, but one word is standard for the technical meaning.",
+  "mnemonic": "Down (xuống) + time (thời gian) = thời gian hệ thống \"nằm xuống\", không phục vụ được ai. Ngược lại là uptime.",
+  "usageNotes": [
+    "Downtime gồm cả downtime có kế hoạch (maintenance window) và ngoài kế hoạch (sự cố); SLA thường tính riêng.",
+    "Từ này đo thời gian; nói về một sự kiện thì dùng outage hoặc incident.",
+    "Khác với phân biệt kỹ thuật: degraded service (chậm, lỗi một phần) thường không bị tính là downtime hoàn toàn."
+  ],
+  "relatedWords": [
+    "uptime",
+    "SLA",
+    "maintenance window",
+    "availability",
+    "outage",
+    "incident"
+  ],
+  "tags": [
+    "incident",
+    "reliability",
+    "availability"
+  ]
+}

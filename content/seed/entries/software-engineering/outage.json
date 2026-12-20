@@ -1,0 +1,241 @@
+{
+  "headword": "outage",
+  "lemma": "outage",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "subtopic": "Service failures",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈaʊ.tɪdʒ/",
+    "us": "/ˈaʊ.t̬ɪdʒ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "outages",
+        "prepositions": [
+          "of",
+          "in",
+          "across"
+        ],
+        "notesVi": "Danh từ đếm được: an outage, outages, thường đi với tính từ: a major/brief/regional outage. Mẫu: an outage of + hệ thống, an outage affecting + đối tượng, an outage lasting + khoảng thời gian."
+      },
+      "meaningVi": "Sự cố ngừng hoạt động: một lần dịch vụ, hệ thống hoặc nguồn cung cấp (điện, mạng) bị gián đoạn hoặc sập hoàn toàn.",
+      "definitionEn": "An occasion when a service, system or supply such as electricity or internet stops working for a period of time.",
+      "senseNoteVi": "Chỉ MỘT sự việc cụ thể (có thể đếm: two outages this week), thường ngoài ý muốn, hay xuất hiện trong tin tức (power outage, cloud outage) và trong báo cáo sự cố. Thời gian ngừng tính tổng thì dùng downtime.",
+      "synonyms": [
+        {
+          "word": "blackout",
+          "meaningVi": "mất điện diện rộng",
+          "partOfSpeech": "NOUN",
+          "note": "Most often a complete loss of electric power in a large area. It is not usually used for software.",
+          "example": "The storm caused a blackout across the whole province."
+        },
+        {
+          "word": "failure",
+          "meaningVi": "sự cố, hỏng hóc",
+          "partOfSpeech": "NOUN",
+          "note": "Broader: any kind of thing not working, including a single component. Outage stresses that a service was unavailable to users.",
+          "example": "The disk failure triggered an alert at midnight."
+        },
+        {
+          "word": "interruption",
+          "meaningVi": "sự gián đoạn",
+          "partOfSpeech": "NOUN",
+          "note": "Can be short or partial and can refer to any activity, not only a service going offline.",
+          "example": "There was a brief interruption of the video call, then everything resumed."
+        },
+        {
+          "word": "incident",
+          "meaningVi": "sự cố",
+          "partOfSpeech": "NOUN",
+          "note": "The formal operations term for any event that harms or threatens a service. Not every incident is a full outage.",
+          "example": "The on-call engineer opened an incident as soon as the alerts fired."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a major outage",
+          "meaningVi": "sự cố ngừng hoạt động nghiêm trọng",
+          "example": "A major outage in one cloud region took down dozens of popular apps.",
+          "exampleVi": "Một sự cố nghiêm trọng ở một region đám mây đã làm hàng chục ứng dụng phổ biến ngừng hoạt động.",
+          "highlights": [
+            "A major outage"
+          ]
+        },
+        {
+          "phrase": "a power outage",
+          "meaningVi": "mất điện",
+          "example": "A power outage in the office meant nobody could join the stand-up.",
+          "exampleVi": "Mất điện ở văn phòng nên không ai vào được buổi stand-up.",
+          "highlights": [
+            "A power outage"
+          ]
+        },
+        {
+          "phrase": "suffer / experience an outage",
+          "meaningVi": "gặp sự cố ngừng hoạt động",
+          "example": "The payment gateway suffered an outage during the busiest hour of the sale.",
+          "exampleVi": "Cổng thanh toán đã gặp sự cố ngừng hoạt động vào giờ cao điểm nhất của đợt giảm giá.",
+          "highlights": [
+            "suffered an outage"
+          ]
+        },
+        {
+          "phrase": "an outage lasts",
+          "meaningVi": "sự cố kéo dài",
+          "example": "The outage lasted almost two hours before service returned to normal.",
+          "exampleVi": "Sự cố kéo dài gần hai giờ trước khi dịch vụ trở lại bình thường.",
+          "highlights": [
+            "The outage lasted"
+          ]
+        },
+        {
+          "phrase": "an outage affecting",
+          "meaningVi": "sự cố ảnh hưởng đến",
+          "example": "We are investigating an outage affecting customers in Southeast Asia.",
+          "exampleVi": "Chúng tôi đang điều tra một sự cố ảnh hưởng đến khách hàng ở Đông Nam Á.",
+          "highlights": [
+            "an outage affecting"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident channel on Slack",
+          "en": "We're seeing a full outage of the login service; I've paged the database team and started a bridge call.",
+          "vi": "Chúng ta đang gặp sự cố ngừng hoàn toàn của dịch vụ đăng nhập; tôi đã gọi team database và mở một cuộc họp khẩn.",
+          "highlights": [
+            "outage"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Status page update",
+          "en": "We have identified the cause of the outage and are working on a fix; the next update will be in thirty minutes.",
+          "vi": "Chúng tôi đã xác định nguyên nhân sự cố và đang xử lý; bản cập nhật tiếp theo sẽ có sau ba mươi phút.",
+          "highlights": [
+            "outage"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Quarterly review",
+          "en": "Two of this quarter's three outages were caused by expired certificates, so we're adding automatic renewal.",
+          "vi": "Hai trong ba sự cố của quý này do chứng chỉ hết hạn, nên chúng tôi sẽ thêm cơ chế tự động gia hạn.",
+          "highlights": [
+            "outages"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time something stopped working",
+          "en": "Last year there was a power outage in my neighbourhood, and the whole evening I had to study by candlelight.",
+          "vi": "Năm ngoái khu tôi ở bị mất điện, và cả buổi tối tôi phải học dưới ánh nến.",
+          "highlights": [
+            "power outage"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and society",
+          "en": "As cities depend more on digital services, a single outage can disrupt hospitals, transport and banking at the same time.",
+          "vi": "Khi các thành phố ngày càng phụ thuộc vào dịch vụ số, chỉ một sự cố ngừng hoạt động cũng có thể làm gián đoạn đồng thời bệnh viện, giao thông và ngân hàng.",
+          "highlights": [
+            "outage"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home internet",
+          "en": "There was an internet outage in our area for a few hours, so we played board games instead.",
+          "vi": "Khu chúng tôi bị mất mạng vài giờ, nên chúng tôi chơi board game thay thế.",
+          "highlights": [
+            "outage"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "outage",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự cố ngừng hoạt động"
+    },
+    {
+      "word": "out",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "ngừng hoạt động (The power is out)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "an outage + of / in / at + system",
+      "example": "An outage in the message queue delayed every order confirmation.",
+      "exampleVi": "Một sự cố ở hàng đợi tin nhắn đã làm trễ mọi xác nhận đơn hàng."
+    },
+    {
+      "pattern": "outage + due to / caused by + cause",
+      "example": "The outage was caused by a misconfigured load balancer.",
+      "exampleVi": "Sự cố được gây ra bởi một load balancer cấu hình sai."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We had an outage of two hours downtime.",
+      "correct": "We had a two-hour outage. / We had two hours of downtime.",
+      "explanationVi": "Outage (một sự cố) và downtime (thời gian ngừng) diễn tả cùng sự việc ở hai góc độ; không ghép chồng lên nhau."
+    },
+    {
+      "incorrect": "The outage was happened at midnight.",
+      "correct": "The outage happened at midnight.",
+      "explanationVi": "Happen không dùng ở bị động."
+    },
+    {
+      "incorrect": "a outage",
+      "correct": "an outage",
+      "explanationVi": "Outage bắt đầu bằng âm nguyên âm /aʊ/ nên dùng \"an\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "downtime",
+      "explanationVi": "Outage là một lần sự cố cụ thể; downtime là tổng thời gian không khả dụng (kể cả bảo trì có kế hoạch).",
+      "example": "Two short outages gave us only twenty minutes of downtime."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Common in news, status pages and engineering teams; also used for electricity, water and phone networks. Formal incident reports say \"service disruption\" or \"incident\".",
+  "ukUsNote": "Same in British and American English. The final t in the US pronunciation is often flapped.",
+  "mnemonic": "Out (ra ngoài) + age (thời kỳ) = thời kỳ \"ra ngoài\" khỏi trạng thái hoạt động: hệ thống mất điện, mất mạng hay sập.",
+  "usageNotes": [
+    "Cụm cố định: power outage, network outage, cloud outage, partial outage, full outage.",
+    "Trên status page, \"partial outage\" nghĩa là chỉ một số chức năng hoặc một số vùng bị ảnh hưởng.",
+    "Sau một outage lớn, team thường viết postmortem để rút bài học."
+  ],
+  "relatedWords": [
+    "downtime",
+    "incident",
+    "blackout",
+    "disruption",
+    "failure",
+    "postmortem"
+  ],
+  "tags": [
+    "incident",
+    "reliability",
+    "news"
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "headword": "scale up",
+  "lemma": "scale up",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Work and projects",
+  "subtopic": "Growing capacity and size",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌskeɪl ˈʌp/",
+    "us": "/ˌskeɪl ˈʌp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "scales up",
+          "pastSimple": "scaled up",
+          "pastParticiple": "scaled up",
+          "presentParticiple": "scaling up",
+          "irregular": false
+        },
+        "prepositions": [
+          "to",
+          "from"
+        ],
+        "notesVi": "Vừa ngoại động vừa nội động. Tách được: scale up a service / scale a service up / scale it up. Nội động từ: The business scaled up quickly. Hay đi với to + quy mô mới: scale up to a million users. Danh từ/tính từ: a scale-up, scaled-up."
+      },
+      "meaningVi": "Mở rộng quy mô, tăng công suất hoặc khả năng xử lý (hệ thống, doanh nghiệp, sản xuất).",
+      "definitionEn": "To make something bigger, or able to handle more work, users or output, or to grow in this way.",
+      "senseNoteVi": "Trong kỹ thuật: tăng tài nguyên hoặc số instance để chịu tải lớn hơn. Trong kinh doanh: đưa một mô hình đã chạy tốt lên quy mô lớn hơn. Nhấn vào KHẢ NĂNG đáp ứng nhiều hơn, khác với ramp up (tăng dần mức hoạt động).",
+      "synonyms": [
+        {
+          "word": "expand",
+          "meaningVi": "mở rộng",
+          "partOfSpeech": "VERB",
+          "note": "General word for becoming bigger; it does not say that the system must handle higher load.",
+          "example": "The café expanded into the shop next door."
+        },
+        {
+          "word": "grow",
+          "meaningVi": "phát triển, lớn lên",
+          "partOfSpeech": "VERB",
+          "note": "Usually intransitive and natural; the growth can be slow and unplanned, while scale up is a deliberate step.",
+          "example": "The company grew from ten staff to two hundred."
+        },
+        {
+          "word": "build out",
+          "meaningVi": "xây dựng mở rộng",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Technical and business use; to add more parts to a system or network so it is larger. It stresses construction, not handling more load.",
+          "example": "The telecom firm is building out its fibre network across the province."
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "scale up a service",
+          "meaningVi": "mở rộng quy mô một dịch vụ",
+          "example": "The platform team scaled up the payment service before the sale began.",
+          "exampleVi": "Nhóm nền tảng đã mở rộng dịch vụ thanh toán trước khi đợt khuyến mãi bắt đầu.",
+          "highlights": [
+            "scaled up the payment service"
+          ]
+        },
+        {
+          "phrase": "scale up production",
+          "meaningVi": "tăng quy mô sản xuất",
+          "example": "The vaccine maker scaled up production within a few months.",
+          "exampleVi": "Nhà sản xuất vắc-xin đã tăng quy mô sản xuất trong vài tháng.",
+          "highlights": [
+            "scaled up production"
+          ]
+        },
+        {
+          "phrase": "scale up a business",
+          "meaningVi": "mở rộng một doanh nghiệp",
+          "example": "It is hard to scale up a business without losing quality.",
+          "exampleVi": "Khó mở rộng một doanh nghiệp mà không làm giảm chất lượng.",
+          "highlights": [
+            "scale up a business"
+          ]
+        },
+        {
+          "phrase": "scale up quickly",
+          "meaningVi": "mở rộng nhanh",
+          "example": "A good architecture lets a startup scale up quickly when demand grows.",
+          "exampleVi": "Kiến trúc tốt giúp một công ty khởi nghiệp mở rộng nhanh khi nhu cầu tăng.",
+          "highlights": [
+            "scale up quickly"
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "With the planned marketing campaign, we should be able to scale up the API to ten times its current traffic.",
+          "vi": "Với chiến dịch marketing đã lên kế hoạch, chúng ta cần có thể mở rộng API để chịu lưu lượng gấp mười lần hiện tại.",
+          "highlights": [
+            "scale up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident postmortem",
+          "en": "The database could not scale up fast enough, so requests began to time out.",
+          "vi": "Cơ sở dữ liệu không thể mở rộng đủ nhanh, nên các request bắt đầu bị timeout.",
+          "highlights": [
+            "scale up"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Small businesses",
+          "en": "A small restaurant can be successful, but it is difficult to scale it up without hiring many trained staff.",
+          "vi": "Một nhà hàng nhỏ có thể thành công, nhưng khó mở rộng nó mà không thuê nhiều nhân viên đã qua đào tạo.",
+          "highlights": [
+            "scale",
+            "up"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Essay on technology and business",
+          "en": "Cloud computing allows young companies to scale up their services without investing in expensive hardware.",
+          "vi": "Điện toán đám mây cho phép các công ty trẻ mở rộng dịch vụ mà không phải đầu tư vào phần cứng đắt tiền.",
+          "highlights": [
+            "scale up"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Hobby",
+          "en": "My brother started selling handmade candles online and now wants to scale up to a small workshop.",
+          "vi": "Anh tôi bắt đầu bán nến thủ công trên mạng và giờ muốn mở rộng thành một xưởng nhỏ.",
+          "highlights": [
+            "scale up"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "scale down",
+          "meaningVi": "thu nhỏ quy mô",
+          "note": "To make something smaller or reduce capacity."
+        },
+        {
+          "word": "shrink",
+          "meaningVi": "co lại",
+          "note": "To become smaller."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "scale-up",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "công ty đang tăng trưởng; sự mở rộng quy mô"
+    },
+    {
+      "word": "scalable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có thể mở rộng quy mô"
+    },
+    {
+      "word": "scalability",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khả năng mở rộng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "scale up + system / business / production",
+      "example": "They scaled up the pilot project nationwide.",
+      "exampleVi": "Họ mở rộng dự án thử nghiệm ra toàn quốc."
+    },
+    {
+      "pattern": "scale up (from X) to Y",
+      "example": "The app scaled up from a thousand to a million users.",
+      "exampleVi": "Ứng dụng mở rộng từ một nghìn lên một triệu người dùng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to scale up it.",
+      "correct": "We need to scale it up.",
+      "explanationVi": "Đại từ đứng giữa scale và up."
+    },
+    {
+      "incorrect": "The system is scalability.",
+      "correct": "The system is scalable.",
+      "explanationVi": "Scalability là danh từ; \"có thể mở rộng\" dùng tính từ scalable."
+    },
+    {
+      "incorrect": "We scaled up the cost.",
+      "correct": "We scaled up the infrastructure, so the cost increased.",
+      "explanationVi": "Scale up dùng cho hệ thống, quy mô hay năng lực, không dùng cho đại lượng như giá hay chi phí (dùng increase / raise)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "ramp up",
+      "explanationVi": "Ramp up = tăng dần mức độ hoạt động, nỗ lực hoặc sản lượng; scale up = tăng quy mô hoặc công suất của hệ thống.",
+      "example": "They ramped up hiring in May."
+    },
+    {
+      "word": "scale out",
+      "explanationVi": "Scale out (horizontal scaling) = thêm máy; scale up (vertical scaling) trong kỹ thuật = tăng sức mạnh một máy. Ngoài kỹ thuật, scale up dùng chung nghĩa mở rộng.",
+      "example": "The cluster scales out by adding nodes."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; phổ biến trong kỹ thuật, khởi nghiệp, kinh doanh.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "scale (quy mô) + up (lên): nâng thang đo quy mô lên một mức cao hơn.",
+  "usageNotes": [
+    "Trong hạ tầng, scale up (vertical) khác scale out (horizontal); trong tiếng Anh đời thường hai nghĩa này thường gộp thành \"mở rộng\".",
+    "Danh từ scale-up chỉ công ty đang tăng trưởng nhanh sau giai đoạn start-up.",
+    "So sánh với scale down để thấy rõ cặp trái nghĩa."
+  ],
+  "relatedWords": [
+    "scale down",
+    "scalable",
+    "scalability",
+    "expand",
+    "grow",
+    "scale out"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "separable",
+    "cloud",
+    "business"
+  ]
+}

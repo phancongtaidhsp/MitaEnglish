@@ -1,0 +1,249 @@
+{
+  "headword": "scalability",
+  "lemma": "scalability",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌskeɪ.ləˈbɪl.ə.ti/",
+    "us": "/ˌskeɪ.ləˈbɪl.ə.t̬i/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "for",
+          "to"
+        ],
+        "notesVi": "Danh từ không đếm được: good scalability, a lack of scalability (không nói scalabilities). Mẫu: the scalability of a system, scalability issues/concerns/problems, scalability to millions of users. Tính từ: scalable; động từ: scale."
+      },
+      "meaningVi": "Khả năng của hệ thống, quy trình hay công việc kinh doanh chịu được lượng người dùng, dữ liệu hoặc công việc lớn hơn nhiều mà vẫn chạy tốt.",
+      "definitionEn": "How well a system, process or business can cope with much more demand while still working well.",
+      "senseNoteVi": "Từ khóa trong system design và phỏng vấn kỹ thuật: câu hỏi \"how would you improve scalability?\". Cũng dùng trong kinh doanh với nghĩa khả năng nhân rộng. Chỉ nói về quy mô và tải, không phải việc thêm tính năng (đó là extensibility).",
+      "synonyms": [
+        {
+          "word": "capacity",
+          "meaningVi": "dung lượng, công suất",
+          "partOfSpeech": "NOUN",
+          "note": "The maximum load a system can handle now. Scalability is about how easily that capacity can grow later.",
+          "example": "The cluster has enough capacity for Black Friday, but not for twice that."
+        },
+        {
+          "word": "growth potential",
+          "meaningVi": "tiềm năng tăng trưởng",
+          "partOfSpeech": "NOUN",
+          "note": "Business phrase for how much something can grow. It does not describe technical performance under load.",
+          "example": "The product has strong growth potential in Southeast Asia."
+        },
+        {
+          "word": "elasticity",
+          "meaningVi": "độ co giãn",
+          "partOfSpeech": "NOUN",
+          "note": "In cloud systems, the ability to add and remove resources automatically as demand changes. Scalability only needs growth to be possible.",
+          "example": "Elasticity lets the service scale back down at night."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "scalability issues",
+          "meaningVi": "vấn đề về khả năng mở rộng",
+          "example": "We're seeing scalability issues now that the user base has tripled.",
+          "exampleVi": "Chúng tôi đang gặp các vấn đề về khả năng mở rộng khi lượng người dùng đã tăng gấp ba.",
+          "highlights": [
+            "scalability issues"
+          ]
+        },
+        {
+          "phrase": "scalability concerns",
+          "meaningVi": "mối lo về khả năng mở rộng",
+          "example": "My main scalability concern is that everything still goes through one database.",
+          "exampleVi": "Mối lo chính của tôi về khả năng mở rộng là mọi thứ vẫn đi qua một cơ sở dữ liệu.",
+          "highlights": [
+            "scalability concern"
+          ]
+        },
+        {
+          "phrase": "improve scalability",
+          "meaningVi": "cải thiện khả năng mở rộng",
+          "example": "Sharding the table would greatly improve scalability.",
+          "exampleVi": "Việc chia shard cho bảng sẽ cải thiện đáng kể khả năng mở rộng.",
+          "highlights": [
+            "improve scalability"
+          ]
+        },
+        {
+          "phrase": "horizontal scalability",
+          "meaningVi": "khả năng mở rộng theo chiều ngang",
+          "example": "Stateless workers give us horizontal scalability for free.",
+          "exampleVi": "Các worker không lưu trạng thái cho chúng ta khả năng mở rộng theo chiều ngang một cách dễ dàng.",
+          "highlights": [
+            "horizontal scalability"
+          ]
+        },
+        {
+          "phrase": "test for scalability",
+          "meaningVi": "kiểm tra khả năng mở rộng",
+          "example": "We ran load tests to check the scalability of the search endpoint.",
+          "exampleVi": "Chúng tôi đã chạy load test để kiểm tra khả năng mở rộng của endpoint tìm kiếm.",
+          "highlights": [
+            "scalability"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design document",
+          "en": "Scalability was the main reason we moved sessions out of memory and into Redis.",
+          "vi": "Khả năng mở rộng là lý do chính khiến chúng tôi chuyển session từ bộ nhớ sang Redis.",
+          "highlights": [
+            "Scalability"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Interview debrief",
+          "en": "The candidate talked well about scalability, but never mentioned how to monitor the system once it grows.",
+          "vi": "Ứng viên nói rất hay về khả năng mở rộng nhưng không nhắc đến việc giám sát hệ thống khi nó lớn lên.",
+          "highlights": [
+            "scalability"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Stakeholder meeting",
+          "en": "Product wants a thousand new tenants this year, so scalability is now a business requirement, not an engineering preference.",
+          "vi": "Bên product muốn một nghìn tenant mới trong năm nay, nên khả năng mở rộng giờ là yêu cầu kinh doanh chứ không phải sở thích của kỹ sư.",
+          "highlights": [
+            "scalability"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Cities",
+          "en": "Scalability is a big problem for public transport: a bus line that works for a small town doesn't work when the population doubles.",
+          "vi": "Khả năng mở rộng là vấn đề lớn của giao thông công cộng: tuyến xe buýt hợp với thị trấn nhỏ sẽ không còn hợp khi dân số tăng gấp đôi.",
+          "highlights": [
+            "Scalability"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – renewable energy",
+          "en": "The scalability of solar power is limited less by technology than by how quickly national grids can be upgraded.",
+          "vi": "Khả năng mở rộng của điện mặt trời bị hạn chế không phải bởi công nghệ mà bởi tốc độ nâng cấp lưới điện quốc gia.",
+          "highlights": [
+            "scalability"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "limitation",
+          "meaningVi": "sự hạn chế",
+          "note": "General word for a point where growth stops; not a technical term."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "scale",
+      "partOfSpeech": "VERB",
+      "meaningVi": "mở rộng/thu nhỏ quy mô"
+    },
+    {
+      "word": "scale",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "quy mô"
+    },
+    {
+      "word": "scalable",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có khả năng mở rộng"
+    },
+    {
+      "word": "scalability",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khả năng mở rộng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "scalability of + noun",
+      "example": "The scalability of the platform depends on the database.",
+      "exampleVi": "Khả năng mở rộng của nền tảng phụ thuộc vào cơ sở dữ liệu."
+    },
+    {
+      "pattern": "scalability to + number / scale",
+      "example": "We tested scalability to five thousand requests a second.",
+      "exampleVi": "Chúng tôi đã kiểm tra khả năng mở rộng đến năm nghìn request mỗi giây."
+    },
+    {
+      "pattern": "have / lack scalability",
+      "example": "The design lacks scalability.",
+      "exampleVi": "Thiết kế thiếu khả năng mở rộng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to improve the scalable of this system.",
+      "correct": "We need to improve the scalability of this system.",
+      "explanationVi": "Sau the cần danh từ scalability, không phải tính từ scalable."
+    },
+    {
+      "incorrect": "The scalabilities of the design are poor.",
+      "correct": "The scalability of the design is poor.",
+      "explanationVi": "Scalability không đếm được, không có dạng số nhiều."
+    },
+    {
+      "incorrect": "Plugins improve scalability of the app.",
+      "correct": "Plugins improve the extensibility of the app.",
+      "explanationVi": "Thêm tính năng bằng plugin là extensibility; scalability nói về chịu tải/quy mô lớn hơn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "extensibility",
+      "explanationVi": "Extensibility = dễ thêm chức năng mới. Scalability = xử lý được quy mô lớn hơn. Tiếng Việt cùng dịch là \"mở rộng\" nên dễ nhầm.",
+      "example": "The plugin system gives us extensibility, while sharding gives us scalability."
+    },
+    {
+      "word": "performance",
+      "explanationVi": "Performance là tốc độ ở tải hiện tại; scalability là khả năng giữ hiệu năng khi tải tăng. Hệ thống nhanh hôm nay chưa chắc scalable.",
+      "example": "The page loads fast today, but its scalability is untested."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard in engineering, business and technology journalism. In IELTS Writing it works well in topics about technology, energy and urban planning.",
+  "ukUsNote": "Same in British and American English; the t is flapped in American speech (/t̬/).",
+  "mnemonic": "Scale + ability: \"khả năng lên quy mô\". Đuôi -ability = khả năng; nghĩ đến thang đo (scale) có thể kéo dài thêm mà không bị gãy.",
+  "usageNotes": [
+    "Hai kiểu mở rộng: scale up (vertical, máy mạnh hơn) và scale out (horizontal, thêm máy).",
+    "Scalability được kiểm chứng bằng load test, không chỉ bằng suy đoán.",
+    "Đừng tối ưu sớm: thiết kế cho quy mô bạn có thể đạt trong vài năm tới."
+  ],
+  "relatedWords": [
+    "scalable",
+    "throughput",
+    "latency",
+    "bottleneck",
+    "capacity",
+    "elasticity"
+  ],
+  "tags": [
+    "system-design",
+    "architecture",
+    "performance"
+  ]
+}

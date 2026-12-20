@@ -1,0 +1,187 @@
+{
+  "headword": "contingency plan",
+  "lemma": "contingency plan",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Planning",
+  "subtopic": "Preparing for problems",
+  "priority": 5,
+  "pronunciation": { "uk": "/kənˈtɪn.dʒən.si plæn/", "us": "/kənˈtɪn.dʒən.si plæn/" },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": ["for", "in case of"],
+        "notesVi": "Danh từ đếm được: a contingency plan, contingency plans. Giới từ: a contingency plan for a server failure; a contingency plan in case of delays. Có thể rút gọn thành \"a contingency\" trong văn nói."
+      },
+      "meaningVi": "Kế hoạch dự phòng: kế hoạch chuẩn bị sẵn để dùng nếu điều xấu hoặc bất ngờ xảy ra.",
+      "definitionEn": "A plan that is prepared in advance so that people know what to do if something goes wrong.",
+      "senseNoteVi": "Dùng khi nói về rủi ro trong dự án, vận hành hệ thống, sự kiện, du lịch. Khác với \"plan B\" (thân mật hơn, thường chỉ một phương án thay thế), contingency plan nghe trang trọng và thường gồm các bước cụ thể, người phụ trách.",
+      "synonyms": [
+        {
+          "word": "backup plan",
+          "meaningVi": "kế hoạch dự phòng",
+          "partOfSpeech": "COLLOCATION",
+          "note": "More casual and common in everyday speech; usually one alternative, not a full set of steps.",
+          "example": "I always keep a backup plan in case my flight is cancelled."
+        },
+        {
+          "word": "fallback plan",
+          "meaningVi": "phương án quay lui",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Emphasizes what you return to when the main plan fails; common in engineering teams.",
+          "example": "Our fallback plan is to serve cached pages if the API is down."
+        },
+        {
+          "word": "plan B",
+          "meaningVi": "phương án B",
+          "partOfSpeech": "NOUN",
+          "note": "Informal. Suggests a single alternative rather than a documented, structured plan.",
+          "example": "If the vendor says no, we need a plan B by Friday."
+        },
+        {
+          "word": "emergency plan",
+          "meaningVi": "kế hoạch khẩn cấp",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Used for serious, urgent situations such as fire or safety; contingency plan can cover smaller schedule or budget risks too.",
+          "example": "The hotel staff followed the emergency plan during the power cut."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "have a contingency plan",
+          "meaningVi": "có sẵn kế hoạch dự phòng",
+          "example": "We should have a contingency plan before we move the database.",
+          "exampleVi": "Chúng ta nên có sẵn kế hoạch dự phòng trước khi di chuyển cơ sở dữ liệu.",
+          "highlights": ["have a contingency plan"]
+        },
+        {
+          "phrase": "draw up a contingency plan",
+          "meaningVi": "soạn kế hoạch dự phòng",
+          "example": "The project manager drew up a contingency plan covering staff shortages.",
+          "exampleVi": "Quản lý dự án đã soạn một kế hoạch dự phòng cho trường hợp thiếu nhân sự.",
+          "highlights": ["drew up a contingency plan"]
+        },
+        {
+          "phrase": "put a contingency plan in place",
+          "meaningVi": "triển khai/chuẩn bị sẵn kế hoạch dự phòng",
+          "example": "The airline put a contingency plan in place before the strike began.",
+          "exampleVi": "Hãng hàng không đã chuẩn bị sẵn kế hoạch dự phòng trước khi cuộc đình công bắt đầu.",
+          "highlights": ["put a contingency plan in place"]
+        },
+        {
+          "phrase": "activate the contingency plan",
+          "meaningVi": "kích hoạt kế hoạch dự phòng",
+          "example": "When the main data centre went offline, the team activated the contingency plan.",
+          "exampleVi": "Khi trung tâm dữ liệu chính ngừng hoạt động, nhóm đã kích hoạt kế hoạch dự phòng.",
+          "highlights": ["activated the contingency plan"]
+        },
+        {
+          "phrase": "a contingency plan for",
+          "meaningVi": "kế hoạch dự phòng cho (tình huống nào đó)",
+          "example": "Do we have a contingency plan for a sudden spike in traffic?",
+          "exampleVi": "Chúng ta có kế hoạch dự phòng nào cho trường hợp lưu lượng truy cập tăng đột biến không?",
+          "highlights": ["a contingency plan for"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "If the payment provider's API is unstable on launch day, what is our contingency plan?",
+          "vi": "Nếu API của nhà cung cấp thanh toán không ổn định vào ngày ra mắt, kế hoạch dự phòng của chúng ta là gì?",
+          "highlights": ["contingency plan"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Risk review meeting",
+          "en": "I've added a contingency plan to the risk register: we hire a contractor if two engineers leave.",
+          "vi": "Tôi đã thêm một kế hoạch dự phòng vào sổ rủi ro: nếu hai kỹ sư nghỉ việc thì chúng ta thuê một contractor.",
+          "highlights": ["contingency plan"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a client",
+          "en": "We have contingency plans for each stage of the migration, so your service should not be interrupted.",
+          "vi": "Chúng tôi có kế hoạch dự phòng cho từng giai đoạn của quá trình di chuyển, nên dịch vụ của anh/chị sẽ không bị gián đoạn.",
+          "highlights": ["contingency plans"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a trip you planned",
+          "en": "Since it was the rainy season in Hue, we made a contingency plan with indoor activities like visiting the old citadel museums.",
+          "vi": "Vì đang là mùa mưa ở Huế, chúng tôi đã lập kế hoạch dự phòng với các hoạt động trong nhà như tham quan bảo tàng ở Đại Nội.",
+          "highlights": ["contingency plan"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Natural disasters",
+          "en": "Coastal cities should develop detailed contingency plans so that residents can be evacuated quickly during floods.",
+          "vi": "Các thành phố ven biển nên xây dựng kế hoạch dự phòng chi tiết để người dân có thể được sơ tán nhanh chóng khi có lũ.",
+          "highlights": ["contingency plans"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weekend plans",
+          "en": "We're having the barbecue outside, but our contingency plan is to move it into the garage if it rains.",
+          "vi": "Chúng tôi sẽ nướng thịt ngoài trời, còn nếu trời mưa thì kế hoạch dự phòng là chuyển vào nhà để xe.",
+          "highlights": ["contingency plan"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "contingency", "partOfSpeech": "NOUN", "meaningVi": "tình huống bất ngờ; khoản/phương án dự phòng" },
+    { "word": "contingent", "partOfSpeech": "ADJECTIVE", "meaningVi": "phụ thuộc vào, tùy thuộc vào" },
+    { "word": "contingency plan", "partOfSpeech": "COLLOCATION", "meaningVi": "kế hoạch dự phòng" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "have/draw up a contingency plan for + noun / in case + clause",
+      "example": "Please draw up a contingency plan in case the vendor misses the deadline.",
+      "exampleVi": "Hãy soạn một kế hoạch dự phòng phòng khi nhà cung cấp trễ hạn."
+    },
+    {
+      "pattern": "the contingency plan is to + infinitive",
+      "example": "The contingency plan is to roll back and notify customers.",
+      "exampleVi": "Kế hoạch dự phòng là rollback và thông báo cho khách hàng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need a contingency plan to prevent the incident.",
+      "correct": "We need a contingency plan to respond to the incident.",
+      "explanationVi": "Kế hoạch dự phòng giúp ứng phó khi sự cố đã xảy ra, không phải để ngăn sự cố. Để ngăn ngừa, dùng \"preventive measures\"."
+    },
+    {
+      "incorrect": "We made a contingency plan about the delay.",
+      "correct": "We made a contingency plan for the delay.",
+      "explanationVi": "Giới từ đi với contingency plan là \"for\" (cho tình huống), không dùng \"about\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "contingent",
+      "explanationVi": "Contingent là tính từ nghĩa \"phụ thuộc vào\" (The offer is contingent on approval). Đừng nhầm với contingency là danh từ chỉ tình huống có thể xảy ra.",
+      "example": "The launch date is contingent on the security audit."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Standard in project management, operations and business writing. In casual speech, people more often say \"plan B\" or \"backup plan\".",
+  "ukUsNote": "No difference in spelling or meaning between British and American English.",
+  "mnemonic": "\"Contingency\" gắn với \"contingent\" (tùy thuộc vào): kế hoạch này chỉ được dùng TÙY THEO việc xấu có xảy ra hay không, giống như bộ đồ cứu hỏa để sẵn trong tủ.",
+  "usageNotes": [
+    "Contingency plan thường được viết thành tài liệu, nêu rõ người phụ trách và các bước thực hiện khi sự cố xảy ra.",
+    "Có thể rút gọn thành \"contingency\" khi nói về khoản dự phòng: a 10% contingency in the budget."
+  ],
+  "relatedWords": ["fallback", "backup plan", "risk register", "disaster recovery", "mitigate"],
+  "tags": ["planning", "risk"]
+}

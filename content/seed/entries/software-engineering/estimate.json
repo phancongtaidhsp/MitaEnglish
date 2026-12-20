@@ -1,0 +1,447 @@
+{
+  "headword": "estimate",
+  "lemma": "estimate",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Estimation",
+  "subtopic": "Predicting effort and cost",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈes.tɪ.mət/",
+    "us": "/ˈes.tə.mət/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "estimates",
+        "prepositions": [
+          "of",
+          "for",
+          "at"
+        ],
+        "notesVi": "Danh từ đếm được: an estimate, estimates. Mẫu: an estimate of/for + thứ được ước tính (an estimate of the effort), at a rough estimate. Trọng âm danh từ rơi vào âm đầu và đuôi đọc /ət/, khác với động từ đọc /eɪt/."
+      },
+      "meaningVi": "Bản ước tính, con số ước lượng (về thời gian, chi phí, công sức hoặc số lượng), chưa phải con số chính xác.",
+      "definitionEn": "A rough calculation of how much time, money or effort something will need or how big something is, made before the exact figure is known.",
+      "senseNoteVi": "Trong công việc kỹ thuật, estimate thường là con số công sức/thời gian (story points, ngày công) mà team đưa ra trước khi làm. Nó không phải cam kết cứng; nếu cần cam kết, người ta nói commitment hoặc deadline. Cũng dùng cho bảng báo giá sơ bộ gửi khách hàng.",
+      "synonyms": [
+        {
+          "word": "approximation",
+          "meaningVi": "giá trị xấp xỉ",
+          "partOfSpeech": "NOUN",
+          "note": "A number that is close to the real value, often in maths or science. It does not suggest planning ahead for a task.",
+          "example": "Pi is only an approximation of 3.14159, not the exact value."
+        },
+        {
+          "word": "guess",
+          "meaningVi": "phỏng đoán",
+          "partOfSpeech": "NOUN",
+          "note": "Informal, with little or no evidence behind it. An estimate is expected to rest on some reasoning or past data.",
+          "example": "My guess is that half the users never open the settings page."
+        },
+        {
+          "word": "quote",
+          "meaningVi": "báo giá",
+          "partOfSpeech": "NOUN",
+          "note": "A price a supplier offers for a job, which a customer may accept. An estimate is a prediction and can change; a quote is a stated price.",
+          "example": "The agency sent us a quote of twelve thousand dollars for the redesign."
+        },
+        {
+          "word": "projection",
+          "meaningVi": "dự báo",
+          "partOfSpeech": "NOUN",
+          "note": "A forecast of future figures such as revenue or growth, based on current trends. It is less about the effort of a single task.",
+          "example": "The finance team's projection shows costs rising by ten percent next year."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a rough estimate",
+          "meaningVi": "ước tính sơ bộ",
+          "example": "Can you give me a rough estimate before the call, even if it's just a range?",
+          "exampleVi": "Bạn cho tôi một ước tính sơ bộ trước buổi họp được không, dù chỉ là một khoảng?",
+          "highlights": [
+            "a rough estimate"
+          ]
+        },
+        {
+          "phrase": "an accurate estimate",
+          "meaningVi": "ước tính chính xác",
+          "example": "It is hard to give an accurate estimate when the requirements keep changing.",
+          "exampleVi": "Rất khó đưa ra ước tính chính xác khi yêu cầu liên tục thay đổi.",
+          "highlights": [
+            "an accurate estimate"
+          ]
+        },
+        {
+          "phrase": "a conservative estimate",
+          "meaningVi": "ước tính thận trọng (thiên về con số thấp/an toàn)",
+          "example": "Even by a conservative estimate, the migration will take three sprints.",
+          "exampleVi": "Ngay cả theo ước tính thận trọng, việc migration sẽ mất ba sprint.",
+          "highlights": [
+            "a conservative estimate"
+          ]
+        },
+        {
+          "phrase": "give / provide an estimate",
+          "meaningVi": "đưa ra ước tính",
+          "example": "The vendor promised to provide an estimate by Friday.",
+          "exampleVi": "Nhà cung cấp hứa sẽ gửi ước tính trước thứ Sáu.",
+          "highlights": [
+            "provide an estimate"
+          ]
+        },
+        {
+          "phrase": "a ballpark estimate",
+          "meaningVi": "ước tính đại khái",
+          "example": "A ballpark estimate is enough at this stage; we only need to know if it's weeks or months.",
+          "exampleVi": "Ở giai đoạn này chỉ cần ước tính đại khái; chúng ta chỉ cần biết là vài tuần hay vài tháng.",
+          "highlights": [
+            "A ballpark estimate"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "The team's estimate for the payment refactor is eight story points, but that assumes the sandbox API stays stable.",
+          "vi": "Ước tính của team cho việc refactor phần thanh toán là tám story point, nhưng con số đó giả định API sandbox vẫn ổn định.",
+          "highlights": [
+            "estimate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a product manager",
+          "en": "My first estimate was too optimistic because I forgot the time we need for load testing.",
+          "vi": "Ước tính đầu tiên của tôi quá lạc quan vì tôi quên tính thời gian cần cho kiểm thử tải.",
+          "highlights": [
+            "estimate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "Before we choose a database, I'd like a rough estimate of how many writes per second we expect at peak.",
+          "vi": "Trước khi chọn cơ sở dữ liệu, tôi muốn có một ước tính sơ bộ về số lượt ghi mỗi giây vào giờ cao điểm.",
+          "highlights": [
+            "rough estimate"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Cities and population",
+          "en": "There's no exact figure, but a rough estimate is that around a million people live in the Da Nang area now.",
+          "vi": "Không có con số chính xác, nhưng ước tính sơ bộ là hiện có khoảng một triệu người sống ở khu vực Đà Nẵng.",
+          "highlights": [
+            "rough estimate"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – waste",
+          "en": "According to some estimates, plastic waste in the oceans could triple within a few decades if nothing changes.",
+          "vi": "Theo một số ước tính, lượng rác thải nhựa trong đại dương có thể tăng gấp ba trong vài thập kỷ nếu không có gì thay đổi.",
+          "highlights": [
+            "estimates"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home repairs",
+          "en": "The plumber's estimate for fixing the roof was lower than I expected, so I booked him straight away.",
+          "vi": "Ước tính của thợ sửa mái nhà thấp hơn tôi nghĩ, nên tôi đặt lịch với ông ấy ngay.",
+          "highlights": [
+            "estimate"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "exact figure",
+          "meaningVi": "con số chính xác",
+          "note": "The precise number, not a rough one."
+        },
+        {
+          "word": "actual",
+          "meaningVi": "số thực tế",
+          "note": "What really happened or really cost, as opposed to what was predicted."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "estimates",
+          "pastSimple": "estimated",
+          "pastParticiple": "estimated",
+          "presentParticiple": "estimating",
+          "irregular": false
+        },
+        "prepositions": [
+          "at",
+          "to"
+        ],
+        "notesVi": "Ngoại động từ, cần tân ngữ: estimate the cost. Mẫu hay gặp: estimate (that) + mệnh đề; estimate + noun + at + con số; be estimated to + V (bị động). Âm cuối là /eɪt/ (động từ), khác với danh từ /ət/."
+      },
+      "meaningVi": "Ước tính, ước lượng (thời gian, chi phí, kích thước, số lượng) dựa trên thông tin có sẵn mà chưa đo hay tính chính xác.",
+      "definitionEn": "To calculate roughly how much, how long or how many, using the information you have, without measuring exactly.",
+      "senseNoteVi": "Hay gặp ở dạng bị động: \"is estimated to\" trong báo cáo, tin tức, bài IELTS Writing. Trong dự án, estimate là bước bắt buộc trước khi cam kết deadline.",
+      "synonyms": [
+        {
+          "word": "approximate",
+          "meaningVi": "ước chừng",
+          "partOfSpeech": "VERB",
+          "note": "Rarely used as a verb in this meaning; it is more often an adjective. As a verb it more often means to come close to something.",
+          "example": "The simulation closely approximates real traffic patterns."
+        },
+        {
+          "word": "gauge",
+          "meaningVi": "đánh giá, đo lường (mức độ)",
+          "partOfSpeech": "VERB",
+          "note": "Suggests judging a feeling, size or likelihood from signs, not only numbers.",
+          "example": "We tried to gauge how many users would switch to the new plan."
+        },
+        {
+          "word": "calculate",
+          "meaningVi": "tính toán",
+          "partOfSpeech": "VERB",
+          "note": "Implies a precise result from exact numbers. Estimate admits that the figure is approximate.",
+          "example": "The system calculates tax from the exact order total."
+        },
+        {
+          "word": "reckon",
+          "meaningVi": "cho rằng, ước chừng",
+          "partOfSpeech": "VERB",
+          "note": "Informal and mostly British; often followed by a clause. It is less suited to written reports.",
+          "example": "I reckon the whole upgrade will take about two days."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "estimate the cost",
+          "meaningVi": "ước tính chi phí",
+          "example": "We need to estimate the cost of running this service on three regions.",
+          "exampleVi": "Chúng ta cần ước tính chi phí vận hành service này trên ba region.",
+          "highlights": [
+            "estimate the cost"
+          ]
+        },
+        {
+          "phrase": "estimate how long",
+          "meaningVi": "ước tính mất bao lâu",
+          "example": "Nobody could estimate how long the data cleanup would take.",
+          "exampleVi": "Không ai ước tính được việc dọn dữ liệu sẽ mất bao lâu.",
+          "highlights": [
+            "estimate how long"
+          ]
+        },
+        {
+          "phrase": "be estimated to + V",
+          "meaningVi": "được ước tính là",
+          "example": "The outage is estimated to have affected about two thousand customers.",
+          "exampleVi": "Sự cố được ước tính đã ảnh hưởng đến khoảng hai nghìn khách hàng.",
+          "highlights": [
+            "is estimated to have affected"
+          ]
+        },
+        {
+          "phrase": "estimate at",
+          "meaningVi": "ước tính ở mức",
+          "example": "The study estimates the market at five billion dollars.",
+          "exampleVi": "Nghiên cứu ước tính thị trường ở mức năm tỷ đô la.",
+          "highlights": [
+            "estimates the market at"
+          ]
+        },
+        {
+          "phrase": "conservatively estimate",
+          "meaningVi": "ước tính một cách thận trọng",
+          "example": "We conservatively estimated two weeks, and we still finished late.",
+          "exampleVi": "Chúng tôi ước tính thận trọng là hai tuần, vậy mà vẫn xong trễ.",
+          "highlights": [
+            "conservatively estimated"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "It's hard to estimate this ticket because nobody has touched the legacy billing code in years.",
+          "vi": "Rất khó ước tính ticket này vì nhiều năm nay chưa ai đụng vào code billing cũ.",
+          "highlights": [
+            "estimate"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to a manager",
+          "en": "I estimated that the work would take five days, but the review feedback added two more.",
+          "vi": "Tôi đã ước tính công việc mất năm ngày, nhưng phản hồi khi review đã thêm hai ngày nữa.",
+          "highlights": [
+            "estimated"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Capacity planning",
+          "en": "We estimate that traffic will triple during the sale, so let's scale up the consumers a day earlier.",
+          "vi": "Chúng ta ước tính lưu lượng sẽ tăng gấp ba trong đợt giảm giá, nên hãy scale các consumer sớm hơn một ngày.",
+          "highlights": [
+            "estimate"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a journey you made",
+          "en": "I estimated that the ride would take two hours, but the road was flooded and it took almost four.",
+          "vi": "Tôi ước tính chuyến đi mất hai giờ, nhưng đường bị ngập và nó mất gần bốn giờ.",
+          "highlights": [
+            "estimated"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health – obesity",
+          "en": "The number of overweight children worldwide is estimated to reach hundreds of millions by 2035.",
+          "vi": "Số trẻ em thừa cân trên toàn thế giới được ước tính sẽ lên đến hàng trăm triệu vào năm 2035.",
+          "highlights": [
+            "is estimated to reach"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Cooking",
+          "en": "I estimate we'll need about two kilos of rice for twelve guests.",
+          "vi": "Tôi ước tính chúng ta cần khoảng hai ký gạo cho mười hai khách.",
+          "highlights": [
+            "estimate"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "measure",
+          "meaningVi": "đo chính xác",
+          "note": "To find an exact size or amount using a tool or count."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "estimate",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bản ước tính"
+    },
+    {
+      "word": "estimate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "ước tính"
+    },
+    {
+      "word": "estimation",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự ước tính, việc ước lượng"
+    },
+    {
+      "word": "estimated",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được ước tính"
+    },
+    {
+      "word": "estimator",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người/công cụ ước tính"
+    },
+    {
+      "word": "underestimate / overestimate",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đánh giá thấp / đánh giá quá cao"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "estimate + that + clause",
+      "example": "We estimate that the backlog will be cleared by March.",
+      "exampleVi": "Chúng tôi ước tính backlog sẽ được xử lý xong trước tháng Ba."
+    },
+    {
+      "pattern": "be estimated to + V",
+      "example": "The bug is estimated to have existed for about a year.",
+      "exampleVi": "Lỗi này được ước tính đã tồn tại khoảng một năm."
+    },
+    {
+      "pattern": "an estimate of / for + noun",
+      "example": "Please send me an estimate for the extra storage.",
+      "exampleVi": "Vui lòng gửi tôi bản ước tính cho phần dung lượng lưu trữ bổ sung."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please give me the estimation of this task.",
+      "correct": "Please give me an estimate of this task.",
+      "explanationVi": "Khi nói về con số ước tính cụ thể, dùng danh từ \"estimate\". \"Estimation\" là quá trình/hành động ước tính nói chung và thường không đi với mạo từ như vậy."
+    },
+    {
+      "incorrect": "The estimate was exactly right to the minute.",
+      "correct": "The estimate turned out to be very accurate.",
+      "explanationVi": "Estimate bản chất là ước lượng nên không nói là \"exact\"; dùng accurate/close/spot on."
+    },
+    {
+      "incorrect": "I estimate it will be take three days.",
+      "correct": "I estimate it will take three days.",
+      "explanationVi": "Sau estimate (that) là một mệnh đề đầy đủ; will + động từ nguyên mẫu, không thêm \"be\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "guess",
+      "explanationVi": "Guess là đoán, ít hoặc không có căn cứ. Estimate dựa trên lập luận hoặc dữ liệu quá khứ, đáng tin cậy hơn.",
+      "example": "That's just a guess; the estimate is in the planning document."
+    },
+    {
+      "word": "quote",
+      "explanationVi": "Quote là giá chính thức nhà cung cấp đưa ra; estimate là dự đoán và có thể thay đổi.",
+      "example": "The quote is fixed, but the estimate may change."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Used at every level, from a casual chat (\"What's your estimate?\") to formal reports. In planning meetings it is a very common noun.",
+  "ukUsNote": "Same spelling in British and American English. The noun is /ˈes.tɪ.mət/ (UK) and /ˈes.tə.mət/ (US), the verb ends in /-meɪt/ in both. The entry shows the noun pronunciation.",
+  "mnemonic": "Estimate ~ \"ét-ti-mết\": hình dung bạn \"ét\" (đo gần đúng bằng mắt) rồi đưa ra một con số. Danh từ đọc nhẹ /ət/, động từ đọc rõ /eɪt/ như \"eight\".",
+  "usageNotes": [
+    "Một estimate tốt thường kèm khoảng và giả định: \"three to five days, assuming the API is ready\".",
+    "Underestimate là lỗi phổ biến trong dự án phần mềm; nhiều team nhân đôi hoặc thêm buffer cho phần việc chưa rõ.",
+    "Ước tính không phải lời hứa (promise): hãy nói rõ khi nào bạn đưa ra commitment."
+  ],
+  "relatedWords": [
+    "underestimate",
+    "overestimate",
+    "story point",
+    "deadline",
+    "buffer",
+    "forecast",
+    "ballpark"
+  ],
+  "tags": [
+    "planning",
+    "estimation",
+    "project-management"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "headword": "concise",
+  "lemma": "concise",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Email and messaging",
+  "priority": 5,
+  "pronunciation": { "uk": "/kənˈsaɪs/", "us": "/kənˈsaɪs/" },
+  "senses": [
+    {
+      "partOfSpeech": "ADJECTIVE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": "more concise",
+        "superlative": "most concise",
+        "prepositions": [],
+        "notesVi": "Tính từ, đứng trước danh từ (a concise summary) hoặc sau be (Your report is concise). Dạng so sánh: more concise / most concise. Danh từ: conciseness; trạng từ: concisely."
+      },
+      "meaningVi": "Ngắn gọn mà đủ ý, nói hoặc viết ít từ nhưng truyền đạt đầy đủ thông tin quan trọng.",
+      "definitionEn": "Giving all the necessary information clearly in very few words.",
+      "senseNoteVi": "Mang nghĩa tích cực: ngắn nhưng không thiếu ý. Khác với \"short\" (chỉ nói về độ dài) — một câu trả lời short có thể thiếu thông tin, còn concise thì vẫn đủ.",
+      "synonyms": [
+        {
+          "word": "brief",
+          "meaningVi": "ngắn, vắn tắt",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Focuses on short length or duration; it does not promise that the content is complete or well chosen.",
+          "example": "Please keep your update brief because the meeting is full today."
+        },
+        {
+          "word": "succinct",
+          "meaningVi": "súc tích",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "A little more formal and literary than concise; often used for statements and explanations.",
+          "example": "The lawyer gave a succinct explanation of the contract terms."
+        },
+        {
+          "word": "to the point",
+          "meaningVi": "đi thẳng vào vấn đề",
+          "partOfSpeech": "PHRASE",
+          "note": "A spoken phrase about content that has no unnecessary parts; it is not used before a noun.",
+          "example": "Her reply was polite and to the point."
+        },
+        {
+          "word": "compact",
+          "meaningVi": "gọn, cô đọng",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes writing or design that packs a lot into a small space; less common for spoken answers.",
+          "example": "The guide is compact enough to read on a short train ride."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a concise summary",
+          "meaningVi": "bản tóm tắt ngắn gọn",
+          "example": "Could you send me a concise summary of yesterday's decisions?",
+          "exampleVi": "Bạn có thể gửi tôi bản tóm tắt ngắn gọn các quyết định hôm qua được không?",
+          "highlights": ["a concise summary"]
+        },
+        {
+          "phrase": "concise and clear",
+          "meaningVi": "ngắn gọn và rõ ràng",
+          "example": "Good commit messages are concise and clear.",
+          "exampleVi": "Commit message tốt thì ngắn gọn và rõ ràng.",
+          "highlights": ["concise and clear"]
+        },
+        {
+          "phrase": "a concise explanation",
+          "meaningVi": "lời giải thích ngắn gọn",
+          "example": "The manual starts with a concise explanation of how the tool works.",
+          "exampleVi": "Sách hướng dẫn mở đầu bằng lời giải thích ngắn gọn về cách công cụ hoạt động.",
+          "highlights": ["a concise explanation"]
+        },
+        {
+          "phrase": "keep it concise",
+          "meaningVi": "giữ cho ngắn gọn",
+          "example": "When you write to executives, keep it concise.",
+          "exampleVi": "Khi viết cho lãnh đạo cấp cao, hãy giữ cho ngắn gọn.",
+          "highlights": ["keep it concise"]
+        },
+        {
+          "phrase": "a concise report",
+          "meaningVi": "báo cáo súc tích",
+          "example": "The auditor produced a concise report of just two pages.",
+          "exampleVi": "Kiểm toán viên đưa ra một báo cáo súc tích chỉ dài hai trang.",
+          "highlights": ["a concise report"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Writing an email to a manager",
+          "en": "Your email was clear, but try to make it more concise so the key request is visible in the first line.",
+          "vi": "Email của bạn rõ ràng, nhưng hãy thử viết ngắn gọn hơn để yêu cầu chính hiện ra ngay ở dòng đầu.",
+          "highlights": ["concise"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "Let's keep our standup updates concise: what you finished, what you are doing, and what blocks you.",
+          "vi": "Hãy giữ phần cập nhật trong standup ngắn gọn: việc đã xong, việc đang làm và điều gì đang cản trở bạn.",
+          "highlights": ["concise"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Pull request description",
+          "en": "A concise pull request description helps reviewers understand the change in under a minute.",
+          "vi": "Mô tả pull request ngắn gọn giúp người review hiểu thay đổi trong chưa đầy một phút.",
+          "highlights": ["concise"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a teacher who influenced you",
+          "en": "What I admired about my physics teacher was that his explanations were always concise, so we never got lost.",
+          "vi": "Điều tôi ngưỡng mộ ở thầy dạy vật lý là phần giải thích của thầy luôn ngắn gọn nên chúng tôi không bao giờ bị lạc hướng.",
+          "highlights": ["concise"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Media and communication",
+          "en": "Because readers scroll quickly through headlines, news websites increasingly favour concise writing over long analysis.",
+          "vi": "Vì người đọc lướt nhanh qua các tiêu đề, các trang tin ngày càng ưu tiên lối viết ngắn gọn hơn là phân tích dài dòng.",
+          "highlights": ["concise"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Asking for directions",
+          "en": "The hotel receptionist gave me concise directions, and I found the market without any trouble.",
+          "vi": "Nhân viên lễ tân khách sạn chỉ đường rất ngắn gọn và tôi tìm được chợ mà không gặp khó khăn gì.",
+          "highlights": ["concise"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "wordy",
+          "meaningVi": "dài dòng",
+          "note": "Using more words than necessary."
+        },
+        {
+          "word": "long-winded",
+          "meaningVi": "dông dài, lan man",
+          "note": "Speaking or writing for too long and in a tiring way."
+        },
+        {
+          "word": "verbose",
+          "meaningVi": "rườm rà",
+          "note": "Formal; using far too many words."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "concise", "partOfSpeech": "ADJECTIVE", "meaningVi": "ngắn gọn" },
+    { "word": "concisely", "partOfSpeech": "ADVERB", "meaningVi": "một cách ngắn gọn" },
+    { "word": "conciseness", "partOfSpeech": "NOUN", "meaningVi": "sự ngắn gọn" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be + concise (in something)",
+      "example": "Try to be concise in your Slack messages.",
+      "exampleVi": "Hãy cố gắng viết ngắn gọn trong các tin nhắn Slack."
+    },
+    {
+      "pattern": "a concise + noun (summary / answer / description)",
+      "example": "She gave a concise answer and moved on to the next question.",
+      "exampleVi": "Cô ấy trả lời ngắn gọn rồi chuyển sang câu hỏi tiếp theo."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Please make your answer more concisely.",
+      "correct": "Please make your answer more concise. / Please answer more concisely.",
+      "explanationVi": "Sau make + tân ngữ cần tính từ (concise), không dùng trạng từ. Trạng từ concisely đi với động từ như answer, write, explain."
+    },
+    {
+      "incorrect": "My report is concise, so I only wrote one sentence about the results.",
+      "correct": "My report is short, so I only wrote one sentence about the results.",
+      "explanationVi": "Concise nghĩa là ngắn mà vẫn đủ ý. Nếu thiếu thông tin quan trọng thì đó chỉ là ngắn (short), không phải concise."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "precise",
+      "explanationVi": "Precise = chính xác, đúng đến từng chi tiết; concise = ngắn gọn. Hai từ có cách viết và âm tương tự nhưng khác nghĩa.",
+      "example": "The instructions were precise, but they were not concise."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Common in professional and academic English, especially when giving feedback on writing, emails and presentations. In casual speech people say \"short and sweet\" or \"to the point\".",
+  "ukUsNote": "No difference in spelling, meaning or pronunciation between British and American English.",
+  "mnemonic": "Liên tưởng \"con-cise\" ≈ \"cắt\" (cùng gốc với scissors, incision): cắt bỏ phần thừa, chỉ giữ lại ý chính.",
+  "usageNotes": [
+    "Concise là lời khen khi nhận xét bài viết hoặc bài thuyết trình; dùng nó để yêu cầu người khác viết gọn hơn thì nghe lịch sự hơn so với nói \"too long\".",
+    "Có thể nhấn mạnh bằng very, fairly, nicely: a nicely concise summary."
+  ],
+  "relatedWords": ["succinct", "brief", "to the point", "summarize", "elaborate"],
+  "tags": ["communication", "writing", "email"]
+}

@@ -1,0 +1,389 @@
+{
+  "headword": "dip",
+  "lemma": "dip",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "IELTS_WRITING",
+  "topic": "Describing trends",
+  "subtopic": "Small decreases",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/dɪp/",
+    "us": "/dɪp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "dips",
+          "pastSimple": "dipped",
+          "pastParticiple": "dipped",
+          "presentParticiple": "dipping",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to",
+          "below",
+          "from",
+          "by"
+        ],
+        "notesVi": "Nội động từ khi nói về số liệu: không có tân ngữ, không dùng bị động. Thường đi với to / below / by: dip to 8%, dip below 20 million, dip by 3%."
+      },
+      "meaningVi": "Giảm nhẹ trong thời gian ngắn (thường sau đó tăng lại).",
+      "definitionEn": "To go down a little, usually for a short time, and often before going up again.",
+      "senseNoteVi": "Dùng cho mức giảm nhỏ và tạm thời trong Task 1, nhẹ hơn nhiều so với plummet hay plunge. Nếu số liệu giảm liên tục và rõ rệt thì dùng decline; dip hợp với đường biểu đồ chỉ võng xuống một chút rồi hồi phục.",
+      "synonyms": [
+        {
+          "word": "fall slightly",
+          "meaningVi": "giảm nhẹ",
+          "partOfSpeech": "VERB",
+          "note": "A neutral, safe phrase; it does not say that the fall was short or that the figure recovered.",
+          "example": "The number of visitors fell slightly in March before rising again."
+        },
+        {
+          "word": "edge down",
+          "meaningVi": "nhích xuống",
+          "partOfSpeech": "VERB",
+          "note": "Even smaller and slower than dip, and often used for tiny changes of a fraction of a percent.",
+          "example": "Unemployment edged down to 4.9% in the final quarter."
+        },
+        {
+          "word": "dwindle",
+          "meaningVi": "teo dần",
+          "partOfSpeech": "VERB",
+          "note": "A slow, steady shrinking over a long time, not a short temporary drop.",
+          "example": "The village library's membership dwindled over the decade."
+        },
+        {
+          "word": "slip",
+          "meaningVi": "tụt nhẹ",
+          "partOfSpeech": "VERB",
+          "note": "Informal-neutral; suggests a small, almost unnoticed fall, often in rankings or percentages.",
+          "example": "Our market share slipped by one point last quarter."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "dip to",
+          "meaningVi": "giảm nhẹ xuống còn",
+          "example": "Rainfall dipped to 40 millimetres in July before recovering in August.",
+          "exampleVi": "Lượng mưa giảm nhẹ xuống còn 40 mi-li-mét vào tháng Bảy rồi hồi phục vào tháng Tám.",
+          "highlights": [
+            "dipped to"
+          ]
+        },
+        {
+          "phrase": "dip below",
+          "meaningVi": "tụt xuống dưới (một mức)",
+          "example": "The temperature rarely dips below ten degrees in this region.",
+          "exampleVi": "Nhiệt độ hiếm khi tụt xuống dưới mười độ ở vùng này.",
+          "highlights": [
+            "dips below"
+          ]
+        },
+        {
+          "phrase": "dip slightly",
+          "meaningVi": "giảm nhẹ",
+          "example": "Sales dipped slightly in the second quarter, then returned to their earlier level.",
+          "exampleVi": "Doanh số giảm nhẹ trong quý hai, rồi trở lại mức trước đó.",
+          "highlights": [
+            "dipped slightly"
+          ]
+        },
+        {
+          "phrase": "a brief dip",
+          "meaningVi": "một đợt giảm ngắn",
+          "example": "The chart shows a brief dip in 2015 that was soon reversed.",
+          "exampleVi": "Biểu đồ cho thấy một đợt giảm ngắn vào năm 2015 và nhanh chóng được đảo ngược.",
+          "highlights": [
+            "brief dip"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Dashboard review",
+          "en": "CPU usage dipped for a few minutes after the deploy, then went back to normal.",
+          "vi": "Mức sử dụng CPU giảm nhẹ trong vài phút sau khi deploy, rồi trở lại bình thường.",
+          "highlights": [
+            "dipped"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint retrospective",
+          "en": "Our velocity dipped slightly this sprint because two people were on leave.",
+          "vi": "Velocity của nhóm giảm nhẹ trong sprint này vì hai người nghỉ phép.",
+          "highlights": [
+            "dipped"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Weekly report to a manager",
+          "en": "Signups dip every August, so I would not read too much into this week's number.",
+          "vi": "Lượng đăng ký luôn giảm nhẹ vào mỗi tháng Tám, nên tôi sẽ không suy diễn nhiều từ con số tuần này.",
+          "highlights": [
+            "dip"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Weather",
+          "en": "In Da Nang the temperature rarely dips below twenty degrees, even in winter.",
+          "vi": "Ở Đà Nẵng nhiệt độ hiếm khi tụt xuống dưới hai mươi độ, kể cả vào mùa đông.",
+          "highlights": [
+            "dips"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Task 1 – Line graph on cinema attendance",
+          "en": "Attendance dipped to 1.8 million in 2009 but quickly recovered and reached 2.3 million by 2012.",
+          "vi": "Lượng khán giả giảm nhẹ xuống 1,8 triệu vào năm 2009 nhưng nhanh chóng phục hồi và đạt 2,3 triệu vào năm 2012.",
+          "highlights": [
+            "dipped"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shopping",
+          "en": "Prices dip a little after the holiday, so I usually wait to buy new shoes.",
+          "vi": "Giá giảm nhẹ sau kỳ nghỉ lễ, nên tôi thường đợi rồi mới mua giày mới.",
+          "highlights": [
+            "dip"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "rise",
+          "meaningVi": "tăng",
+          "note": "The general opposite direction."
+        },
+        {
+          "word": "recover",
+          "meaningVi": "phục hồi",
+          "note": "Often follows a dip in a Task 1 description."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "dips",
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "in",
+          "of",
+          "to"
+        ],
+        "notesVi": "Danh từ đếm được: a dip in + danh từ (a dip in sales), a dip of + số lượng, a dip to + mức mới. Thường có tính từ nhẹ đi kèm: slight, brief, temporary."
+      },
+      "meaningVi": "Một đợt giảm nhẹ, ngắn hạn.",
+      "definitionEn": "A small and short fall in the level of something.",
+      "senseNoteVi": "Danh từ rất hữu ích để viết câu \"danh từ hóa\" trong Task 1: There was a slight dip in … Thường xuất hiện cùng recovery hoặc rebound vì đợt giảm này được kỳ vọng là tạm thời.",
+      "synonyms": [
+        {
+          "word": "decrease",
+          "meaningVi": "sự giảm",
+          "partOfSpeech": "NOUN",
+          "note": "More general; does not suggest that the fall is brief or small.",
+          "example": "The report shows a decrease in the number of rural clinics."
+        },
+        {
+          "word": "downturn",
+          "meaningVi": "sự suy giảm",
+          "partOfSpeech": "NOUN",
+          "note": "Usually bigger and used for economies or industries, not for a small blip on a chart.",
+          "example": "The downturn in tourism lasted almost two years."
+        },
+        {
+          "word": "slight fall",
+          "meaningVi": "đợt giảm nhẹ",
+          "partOfSpeech": "NOUN",
+          "note": "A plain phrase with the same size of change, but lacking the idea of a temporary shape.",
+          "example": "There was a slight fall in the price of petrol in April."
+        },
+        {
+          "word": "blip",
+          "meaningVi": "sự giảm thoáng qua",
+          "partOfSpeech": "NOUN",
+          "note": "Informal; stresses that the change was minor and unimportant, so it is better in speech than in formal writing.",
+          "example": "The drop in downloads was just a blip caused by a holiday."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "a dip in",
+          "meaningVi": "một đợt giảm về",
+          "example": "There was a dip in demand during the summer months.",
+          "exampleVi": "Có một đợt giảm nhu cầu trong những tháng mùa hè.",
+          "highlights": [
+            "a dip in"
+          ]
+        },
+        {
+          "phrase": "a slight dip",
+          "meaningVi": "đợt giảm nhẹ",
+          "example": "A slight dip in 2018 interrupted an otherwise steady rise.",
+          "exampleVi": "Một đợt giảm nhẹ vào năm 2018 đã làm gián đoạn xu hướng tăng đều đặn.",
+          "highlights": [
+            "slight dip"
+          ]
+        },
+        {
+          "phrase": "a temporary dip",
+          "meaningVi": "đợt giảm tạm thời",
+          "example": "Analysts called the fall a temporary dip rather than a real change of direction.",
+          "exampleVi": "Các nhà phân tích gọi mức giảm này là đợt giảm tạm thời chứ không phải một đổi hướng thực sự.",
+          "highlights": [
+            "temporary dip"
+          ]
+        },
+        {
+          "phrase": "experience a dip",
+          "meaningVi": "trải qua một đợt giảm",
+          "example": "Most coastal towns experience a dip in visitors after the school holidays end.",
+          "exampleVi": "Hầu hết các thị trấn ven biển trải qua một đợt giảm lượng du khách sau khi kỳ nghỉ học kết thúc.",
+          "highlights": [
+            "experience a dip"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Client update",
+          "en": "We saw a dip in conversion right after the redesign, but it has already recovered.",
+          "vi": "Chúng tôi thấy tỷ lệ chuyển đổi giảm nhẹ ngay sau khi thiết kế lại, nhưng nó đã phục hồi rồi.",
+          "highlights": [
+            "a dip"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team meeting",
+          "en": "The dip in test coverage is only temporary because the new module is still being written.",
+          "vi": "Mức giảm độ phủ test chỉ là tạm thời vì module mới vẫn đang được viết.",
+          "highlights": [
+            "dip"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a sport you play",
+          "en": "There is always a dip in my energy around the third game, and then I get a second wind.",
+          "vi": "Năng lượng của tôi luôn giảm xuống khoảng ván thứ ba, rồi tôi lại lấy lại sức.",
+          "highlights": [
+            "dip"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Task 1 – Bar chart on household spending",
+          "en": "Despite a brief dip in 2010, spending on leisure rose steadily over the whole period.",
+          "vi": "Dù có một đợt giảm ngắn vào năm 2010, chi tiêu cho giải trí vẫn tăng đều trong suốt giai đoạn.",
+          "highlights": [
+            "dip"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Fitness",
+          "en": "I noticed a dip in my motivation during the rainy weeks, so I switched to indoor training.",
+          "vi": "Tôi nhận thấy động lực của mình giảm xuống trong những tuần mưa, nên đã chuyển sang tập trong nhà.",
+          "highlights": [
+            "a dip"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "peak",
+          "meaningVi": "đỉnh",
+          "note": "The highest point; a dip is a small fall, not the lowest point."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "dip",
+      "partOfSpeech": "VERB",
+      "meaningVi": "giảm nhẹ"
+    },
+    {
+      "word": "dip",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đợt giảm nhẹ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "S + dip + to + level",
+      "example": "Orders dipped to 300 a week in January.",
+      "exampleVi": "Số đơn hàng giảm nhẹ xuống 300 mỗi tuần vào tháng Một."
+    },
+    {
+      "pattern": "There was + a (slight) dip in + noun",
+      "example": "There was a slight dip in the number of students in 2014.",
+      "exampleVi": "Có một đợt giảm nhẹ về số sinh viên vào năm 2014."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The figure dipped sharply from 60% to 10%.",
+      "correct": "The figure plummeted from 60% to 10%.",
+      "explanationVi": "Dip chỉ mức giảm nhỏ, ngắn; với mức giảm rất lớn hãy dùng plummet hoặc plunge."
+    },
+    {
+      "incorrect": "The price was dipped in May.",
+      "correct": "The price dipped in May.",
+      "explanationVi": "Khi chỉ số liệu, dip là nội động từ nên không dùng bị động."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "dip vs. hit a low",
+      "explanationVi": "Dip là mức giảm nhỏ và tạm thời; hit a low nhấn mạnh điểm thấp nhất trong cả giai đoạn, dù mức giảm có thể lớn.",
+      "example": "Exports hit a low of 5 million in 2016, the lowest point of the decade."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phù hợp cả văn viết học thuật lẫn nói. Trong Task 1, dùng cho những đoạn đường đồ thị võng nhẹ rồi tăng lại.",
+  "ukUsNote": "Cách viết và nghĩa giống nhau trong Anh-Anh và Anh-Mỹ.",
+  "mnemonic": "Dip giống như bạn nhúng (dip) chân vào nước rồi rút ra ngay: chỉ xuống một chút rồi lên lại.",
+  "usageNotes": [
+    "Chỉ dùng cho mức giảm nhỏ và thường tạm thời; kết hợp tốt với but / before / then để nói số liệu hồi phục.",
+    "Có thể dùng như danh từ (a dip) để viết câu nhấn mạnh danh từ hóa."
+  ],
+  "relatedWords": [
+    "fall",
+    "decline",
+    "fluctuate",
+    "recover",
+    "hit a low"
+  ],
+  "tags": [
+    "trend",
+    "decrease",
+    "task 1"
+  ]
+}

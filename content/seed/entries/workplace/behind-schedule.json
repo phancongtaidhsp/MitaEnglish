@@ -1,0 +1,262 @@
+{
+  "headword": "behind schedule",
+  "lemma": "behind schedule",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stand-ups and updates",
+  "subtopic": "Reporting delays",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/bɪˌhaɪnd ˈʃed.juːl/",
+    "us": "/bɪˌhaɪnd ˈsked.ʒuːl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "by",
+          "on"
+        ],
+        "notesVi": "Cụm giới từ dùng như tính từ/trạng từ, đứng sau be / fall / run / get: The project is behind schedule. Có thể thêm khoảng thời gian trễ: two weeks behind schedule. Động từ hay gặp: fall behind schedule, run behind schedule (run behind). Sau \"behind schedule\" có thể nói nguyên nhân: behind schedule because of / due to + danh từ."
+      },
+      "meaningVi": "Chậm tiến độ: công việc hoặc dự án đang chậm hơn so với kế hoạch hay lịch đã đặt ra.",
+      "definitionEn": "Later than planned, so that less work has been done than the timetable said there should be by now.",
+      "senseNoteVi": "Dùng để báo cáo trung thực rằng có trễ so với kế hoạch; trung tính, không quá nặng nề. Thường đi kèm số liệu hoặc nguyên nhân và kế hoạch khắc phục. Không dùng cho người đi trễ giờ hẹn (xem running late); dùng cho dự án, công việc, chuyến tàu, giao hàng.",
+      "synonyms": [
+        {
+          "word": "delayed",
+          "meaningVi": "bị trì hoãn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Describes something that has been held up by a cause, often outside the team. It can be used for flights, trains and shipments, which behind schedule less often describes.",
+          "example": "The shipment of servers is delayed because of a customs problem."
+        },
+        {
+          "word": "running late",
+          "meaningVi": "đang trễ",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal. It is used for people, meetings and short tasks, and it suggests a small delay.",
+          "example": "I'm running late with the review, so I'll send it after lunch."
+        },
+        {
+          "word": "overdue",
+          "meaningVi": "quá hạn",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Means the deadline has already passed. A project can be behind schedule while the final deadline is still in the future.",
+          "example": "The security report is already two weeks overdue."
+        },
+        {
+          "word": "slipping",
+          "meaningVi": "đang trượt tiến độ",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Informal, usually in the continuous form (the date is slipping). It suggests the delay is getting worse step by step.",
+          "example": "The release date is slipping because testing found several major bugs."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "fall behind schedule",
+          "meaningVi": "bị chậm tiến độ",
+          "example": "We fell behind schedule when the vendor changed the API without warning.",
+          "exampleVi": "Chúng tôi bị chậm tiến độ khi nhà cung cấp thay đổi API mà không báo trước.",
+          "highlights": [
+            "fell behind schedule"
+          ]
+        },
+        {
+          "phrase": "run behind schedule",
+          "meaningVi": "đang chạy chậm so với lịch",
+          "example": "The project is running behind schedule, but we can still catch up before the demo.",
+          "exampleVi": "Dự án đang chạy chậm so với lịch, nhưng chúng ta vẫn có thể bắt kịp trước buổi demo.",
+          "highlights": [
+            "running behind schedule"
+          ]
+        },
+        {
+          "phrase": "weeks behind schedule",
+          "meaningVi": "chậm vài tuần so với kế hoạch",
+          "example": "The new office is already six weeks behind schedule because of the heavy rain.",
+          "exampleVi": "Văn phòng mới đã chậm sáu tuần so với kế hoạch vì mưa lớn.",
+          "highlights": [
+            "six weeks behind schedule"
+          ]
+        },
+        {
+          "phrase": "get back on schedule",
+          "meaningVi": "trở lại đúng lịch",
+          "example": "Adding two contractors should help us get back on schedule by March.",
+          "exampleVi": "Thêm hai nhân sự hợp đồng sẽ giúp chúng ta trở lại đúng lịch vào tháng Ba.",
+          "highlights": [
+            "get back on schedule"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily stand-up",
+          "en": "I'm about two days behind schedule on the search feature because the requirements changed on Monday.",
+          "vi": "Tôi đang chậm khoảng hai ngày so với kế hoạch ở tính năng tìm kiếm vì yêu cầu thay đổi hôm thứ Hai.",
+          "highlights": [
+            "behind schedule"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a client",
+          "en": "I want to be open with you: we are slightly behind schedule, but we have a plan to deliver the core features on time.",
+          "vi": "Tôi muốn nói thẳng với anh/chị: chúng tôi hơi chậm so với kế hoạch, nhưng chúng tôi có phương án để giao các tính năng cốt lõi đúng hạn.",
+          "highlights": [
+            "behind schedule"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project steering meeting",
+          "en": "The infrastructure work has fallen behind schedule, so we should decide what to cut before it affects the launch date.",
+          "vi": "Phần việc hạ tầng đã bị chậm tiến độ, nên chúng ta cần quyết định cắt bỏ gì trước khi nó ảnh hưởng đến ngày ra mắt.",
+          "highlights": [
+            "fallen behind schedule"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you were very busy",
+          "en": "Last year I was working on a big release and we fell behind schedule, so I stayed late for a week to catch up.",
+          "vi": "Năm ngoái tôi làm một bản phát hành lớn và chúng tôi bị chậm tiến độ, nên tôi ở lại làm muộn cả tuần để bắt kịp.",
+          "highlights": [
+            "fell behind schedule"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Urban development – large infrastructure projects",
+          "en": "Large infrastructure projects frequently run behind schedule, mainly because unexpected technical problems are not taken into account during the planning stage.",
+          "vi": "Các dự án hạ tầng lớn thường xuyên bị chậm tiến độ, chủ yếu vì những sự cố kỹ thuật bất ngờ không được tính đến ở giai đoạn lập kế hoạch.",
+          "highlights": [
+            "run behind schedule"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "Our train was forty minutes behind schedule, so we missed the last bus to the hotel.",
+          "vi": "Chuyến tàu của chúng tôi chậm bốn mươi phút so với lịch, nên chúng tôi lỡ chuyến xe buýt cuối đến khách sạn.",
+          "highlights": [
+            "behind schedule"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "ahead of schedule",
+          "meaningVi": "sớm hơn kế hoạch",
+          "note": "Finishing or progressing earlier than planned."
+        },
+        {
+          "word": "on schedule",
+          "meaningVi": "đúng lịch",
+          "note": "Exactly as planned. The similar phrase \"on track\" is more general."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "schedule",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lịch trình, kế hoạch thời gian"
+    },
+    {
+      "word": "schedule",
+      "partOfSpeech": "VERB",
+      "meaningVi": "lên lịch"
+    },
+    {
+      "word": "scheduled",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã lên lịch"
+    },
+    {
+      "word": "reschedule",
+      "partOfSpeech": "VERB",
+      "meaningVi": "dời lịch"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be / fall / run + behind schedule",
+      "example": "The integration work is behind schedule.",
+      "exampleVi": "Phần việc tích hợp đang chậm tiến độ."
+    },
+    {
+      "pattern": "+ time + behind schedule",
+      "example": "We are three days behind schedule.",
+      "exampleVi": "Chúng tôi đang chậm ba ngày so với kế hoạch."
+    },
+    {
+      "pattern": "behind schedule + due to / because of + cause",
+      "example": "The audit is behind schedule due to missing documents.",
+      "exampleVi": "Cuộc kiểm toán đang chậm tiến độ do thiếu tài liệu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We are behind the schedule.",
+      "correct": "We are behind schedule.",
+      "explanationVi": "Trong cụm cố định này không dùng \"the\". \"Behind the schedule\" nghe không tự nhiên."
+    },
+    {
+      "incorrect": "The project is late schedule.",
+      "correct": "The project is behind schedule.",
+      "explanationVi": "Người Việt hay nói \"trễ lịch\" thành \"late schedule\". Phải dùng cụm cố định behind schedule (hoặc \"late\" đứng một mình)."
+    },
+    {
+      "incorrect": "I'm behind schedule for the meeting. (đến họp trễ)",
+      "correct": "I'm running late for the meeting.",
+      "explanationVi": "Behind schedule dùng cho tiến độ công việc hoặc lịch của dự án; khi bạn đến trễ một cuộc hẹn thì dùng running late."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "on track",
+      "explanationVi": "Behind schedule = chậm so với kế hoạch. On track = đang đúng kế hoạch. Hai cụm ngược nhau.",
+      "example": "The design is on track, but the testing is behind schedule."
+    },
+    {
+      "word": "overdue",
+      "explanationVi": "Overdue = đã quá hạn chót (deadline đã qua). Behind schedule = chậm hơn kế hoạch nhưng hạn chót có thể còn ở phía trước.",
+      "example": "We're two weeks behind schedule, but the contract deadline in June is not overdue yet."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Natural in meetings, emails and project reports, and also in news about construction or transport. It is a direct but acceptable way of admitting a delay.",
+  "ukUsNote": "The word \"schedule\" is pronounced /ˈʃed.juːl/ in British English and /ˈsked.ʒuːl/ in American English. The phrase is used in the same way in both.",
+  "mnemonic": "Behind = phía sau, schedule = lịch. Bạn đang đứng \"sau\" cái lịch, trong khi lẽ ra phải ở ngang hoặc trước nó.",
+  "usageNotes": [
+    "Khi báo trễ, nên đi kèm ba thông tin: trễ bao lâu, vì sao, và bạn định làm gì để theo kịp.",
+    "Nếu mới có nguy cơ trễ thì nói \"at risk of falling behind schedule\" thay vì khẳng định đã trễ.",
+    "Cách nói mềm hơn: \"slightly behind\", \"a little behind schedule\"."
+  ],
+  "relatedWords": [
+    "on track",
+    "ahead of schedule",
+    "deadline",
+    "delay",
+    "slip"
+  ],
+  "tags": [
+    "delay",
+    "progress",
+    "project-management"
+  ]
+}

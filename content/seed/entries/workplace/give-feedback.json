@@ -1,0 +1,204 @@
+{
+  "headword": "give feedback",
+  "lemma": "give feedback",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Giving feedback",
+  "subtopic": "The act of giving feedback",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌɡɪv ˈfiːd.bæk/", "us": "/ˌɡɪv ˈfiːd.bæk/" },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "gives feedback",
+          "pastSimple": "gave feedback",
+          "pastParticiple": "given feedback",
+          "presentParticiple": "giving feedback",
+          "irregular": true
+        },
+        "prepositions": ["to", "on"],
+        "notesVi": "Give là động từ bất quy tắc: give – gave – given. Cấu trúc: give feedback to + người / on + việc: give feedback to a colleague on her design. Feedback không đếm được nên không nói \"give a feedback\"; có thể nói give someone feedback."
+      },
+      "meaningVi": "Đưa ra phản hồi, nhận xét cho ai đó về công việc hoặc cách làm của họ.",
+      "definitionEn": "To tell someone your opinion about how well they did something, so that they know what to keep doing or change.",
+      "senseNoteVi": "Chỉ hành động nói hoặc viết nhận xét cho người khác, có thể khen hoặc góp ý. Ngược lại là receive / get feedback (nhận phản hồi). Cách nói lịch sự: \"Can I give you some feedback?\".",
+      "synonyms": [
+        {
+          "word": "offer input",
+          "meaningVi": "đưa ra ý kiến đóng góp",
+          "partOfSpeech": "COLLOCATION",
+          "note": "A softer phrase for suggestions on a plan or idea; give feedback usually follows work that is already done.",
+          "example": "Could you offer input on the pricing page before we publish it?"
+        },
+        {
+          "word": "comment on",
+          "meaningVi": "nhận xét về",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Only says that you express an opinion; it does not say that the opinion is meant to help the person improve.",
+          "example": "She commented on the layout but did not say how to change it."
+        },
+        {
+          "word": "evaluate",
+          "meaningVi": "đánh giá",
+          "partOfSpeech": "VERB",
+          "note": "More formal and about judging quality or giving a rating, not about helping someone improve.",
+          "example": "Managers evaluate each engineer's work twice a year."
+        },
+        {
+          "word": "critique",
+          "meaningVi": "góp ý phê bình",
+          "partOfSpeech": "VERB",
+          "note": "Means a careful, detailed analysis of strengths and weaknesses, common for designs, writing or art.",
+          "example": "We took turns to critique each other's design drafts."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "give honest feedback",
+          "meaningVi": "đưa ra phản hồi thẳng thắn",
+          "example": "Please give honest feedback; I would rather hear problems now than after launch.",
+          "exampleVi": "Hãy cứ phản hồi thẳng thắn; tôi thà nghe vấn đề bây giờ còn hơn sau khi ra mắt.",
+          "highlights": ["give honest feedback"]
+        },
+        {
+          "phrase": "give feedback to",
+          "meaningVi": "phản hồi cho (ai đó)",
+          "example": "It is a lead's job to give feedback to the team every week, not only at review time.",
+          "exampleVi": "Công việc của một trưởng nhóm là phản hồi cho cả nhóm mỗi tuần chứ không chỉ vào dịp đánh giá.",
+          "highlights": ["give feedback to"]
+        },
+        {
+          "phrase": "give feedback on",
+          "meaningVi": "phản hồi về (một việc)",
+          "example": "Can you give feedback on the first draft of my proposal by Wednesday?",
+          "exampleVi": "Bạn có thể phản hồi về bản nháp đầu tiên của đề xuất của mình trước thứ Tư được không?",
+          "highlights": ["give feedback on"]
+        },
+        {
+          "phrase": "give immediate feedback",
+          "meaningVi": "phản hồi ngay lập tức",
+          "example": "Automated tests give immediate feedback when a change breaks something.",
+          "exampleVi": "Kiểm thử tự động phản hồi ngay lập tức khi một thay đổi làm hỏng thứ gì đó.",
+          "highlights": ["give immediate feedback"]
+        },
+        {
+          "phrase": "give someone feedback",
+          "meaningVi": "góp ý cho ai đó",
+          "example": "I would like to give you some feedback about the way you led the workshop.",
+          "exampleVi": "Mình muốn góp ý với bạn một chút về cách bạn dẫn dắt buổi workshop.",
+          "highlights": ["give", "feedback"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "One-to-one with a junior",
+          "en": "I try to give feedback within a day, while the task is still fresh in both our minds.",
+          "vi": "Mình cố gắng phản hồi trong vòng một ngày, khi công việc vẫn còn mới trong đầu cả hai.",
+          "highlights": ["give feedback"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Asking a teammate for a review",
+          "en": "Would you mind giving feedback on my architecture diagram before tomorrow's design meeting?",
+          "vi": "Bạn có phiền góp ý cho sơ đồ kiến trúc của mình trước buổi họp thiết kế ngày mai không?",
+          "highlights": ["giving feedback"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Cross-cultural team",
+          "en": "In our team, people give feedback directly, but they always start by naming something that worked well.",
+          "vi": "Trong nhóm chúng tôi, mọi người phản hồi khá thẳng thắn, nhưng luôn bắt đầu bằng việc nêu ra điều đã làm tốt.",
+          "highlights": ["give feedback"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you helped someone",
+          "en": "My cousin was preparing for a job interview, so I sat with her and gave feedback on her answers.",
+          "vi": "Em họ tôi đang chuẩn bị phỏng vấn xin việc nên tôi ngồi cùng em và góp ý cho các câu trả lời của em.",
+          "highlights": ["gave feedback"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Workplace and management",
+          "en": "Employers who regularly give feedback to their staff are better placed to retain talented people.",
+          "vi": "Những nhà tuyển dụng thường xuyên phản hồi cho nhân viên sẽ có lợi thế hơn trong việc giữ chân người tài.",
+          "highlights": ["give feedback"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Restaurant",
+          "en": "The waiter asked us to give feedback on the new menu using a short survey.",
+          "vi": "Người phục vụ đề nghị chúng tôi đóng góp ý kiến về thực đơn mới qua một bản khảo sát ngắn.",
+          "highlights": ["give feedback"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "receive feedback",
+          "meaningVi": "nhận phản hồi",
+          "note": "The opposite side of the same exchange: you are the person who hears the comments."
+        },
+        {
+          "word": "withhold feedback",
+          "meaningVi": "giữ lại ý kiến, không phản hồi",
+          "note": "To choose not to tell someone your opinion about their work."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "feedback", "partOfSpeech": "NOUN", "meaningVi": "phản hồi" },
+    { "word": "give", "partOfSpeech": "VERB", "meaningVi": "đưa ra, cho" },
+    { "word": "feed back", "partOfSpeech": "PHRASAL_VERB", "meaningVi": "phản hồi lại (thông tin)" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "give feedback to + person (on + something)",
+      "example": "He gives feedback to every new hire on their first project.",
+      "exampleVi": "Anh ấy phản hồi cho mọi nhân viên mới về dự án đầu tiên của họ."
+    },
+    {
+      "pattern": "give + person + feedback (on / about + something)",
+      "example": "Could you give me feedback about my pronunciation?",
+      "exampleVi": "Bạn có thể góp ý cho tôi về phát âm của tôi không?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Can you give me a feedback?",
+      "correct": "Can you give me some feedback? / Can you give me feedback?",
+      "explanationVi": "Feedback không đếm được nên không dùng a/an hoặc dạng số nhiều. Có thể dùng \"some feedback\" hoặc \"a piece of feedback\"."
+    },
+    {
+      "incorrect": "She gave feedbacks for my code.",
+      "correct": "She gave feedback on my code.",
+      "explanationVi": "Không thêm -s vào feedback, và giới từ thường dùng là on (về một sản phẩm / công việc) chứ không phải for."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "make a comment",
+      "explanationVi": "Make a comment chỉ là nói ra một nhận xét, không nhất thiết nhằm giúp người nghe cải thiện; give feedback có mục đích giúp người nhận biết nên giữ hay sửa điều gì.",
+      "example": "He made a comment about the colours, but he did not give any useful feedback."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and very common in professional settings. Culturally, how direct feedback can be differs: many Vietnamese engineers find British or American directness blunt, so softening phrases (\"One thing that could help...\") are useful.",
+  "ukUsNote": "Same in British and American English. In informal speech, both say \"give someone a heads-up\" for early warning, but this is not the same as feedback.",
+  "mnemonic": "Give + feed + back: \"cho ăn lại\" — bạn cho người khác thông tin quay ngược trở lại về việc họ vừa làm.",
+  "usageNotes": [
+    "Thường đi cùng các trạng từ hoặc tính từ chỉ cách phản hồi: give honest / direct / timely / regular feedback.",
+    "Khi xin phản hồi, dùng \"Could you give me some feedback on...?\"; khi muốn góp ý với người khác, hỏi trước: \"Would you like some feedback?\"."
+  ],
+  "relatedWords": ["receive feedback", "feedback session", "peer review", "mentor", "performance review"],
+  "tags": ["feedback", "communication", "leadership"]
+}

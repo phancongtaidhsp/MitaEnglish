@@ -1,0 +1,257 @@
+{
+  "headword": "decouple",
+  "lemma": "decouple",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌdiːˈkʌp.əl/",
+    "us": "/ˌdiˈkʌp.əl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "decouples",
+          "pastSimple": "decoupled",
+          "pastParticiple": "decoupled",
+          "presentParticiple": "decoupling"
+        },
+        "prepositions": [
+          "from"
+        ],
+        "notesVi": "Ngoại động từ: decouple A from B (tách A khỏi B). Danh từ tương ứng là decoupling (sự tách rời). Tính từ: decoupled (đã được tách rời), thường đi với loosely coupled."
+      },
+      "meaningVi": "Tách rời hai thành phần phần mềm (module, service, lớp…) để thay đổi cái này không kéo theo phải sửa hoặc triển khai lại cái kia.",
+      "definitionEn": "To separate two parts of a system so that a change in one does not force a change in the other.",
+      "senseNoteVi": "Thuật ngữ kiến trúc rất phổ biến trong design review và refactor. Cấu trúc hay gặp: decouple A from B. Thường dùng khi nói đến việc chèn một interface, hàng đợi hoặc event giữa hai bên để chúng không biết chi tiết của nhau.",
+      "synonyms": [
+        {
+          "word": "separate",
+          "meaningVi": "tách ra",
+          "partOfSpeech": "VERB",
+          "note": "General word for pulling two things apart. It does not say that the goal is to remove hidden dependencies, which is the special point of decoupling.",
+          "example": "We separated the billing code into its own package last month."
+        },
+        {
+          "word": "isolate",
+          "meaningVi": "cô lập",
+          "partOfSpeech": "VERB",
+          "note": "Stresses protecting one part from the rest (for example to test it or limit damage). Decoupling stresses cutting the links that make parts depend on each other.",
+          "example": "We isolated the flaky payment client behind a small adapter."
+        },
+        {
+          "word": "detach",
+          "meaningVi": "gỡ ra",
+          "partOfSpeech": "VERB",
+          "note": "Suggests physically or logically taking something off something else; less common in design talk and rarely used with abstract designs.",
+          "example": "Detach the worker from the web server so it can restart on its own."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "decouple A from B",
+          "meaningVi": "tách A khỏi B",
+          "example": "We need to decouple the notification logic from the order service.",
+          "exampleVi": "Chúng ta cần tách logic thông báo khỏi order service.",
+          "highlights": [
+            "decouple"
+          ]
+        },
+        {
+          "phrase": "decouple the front end from the back end",
+          "meaningVi": "tách giao diện khỏi phần backend",
+          "example": "A public API lets us decouple the front end from the back end and release them separately.",
+          "exampleVi": "Một API công khai cho phép chúng ta tách giao diện khỏi backend và phát hành riêng từng bên.",
+          "highlights": [
+            "decouple"
+          ]
+        },
+        {
+          "phrase": "help to decouple",
+          "meaningVi": "giúp tách rời",
+          "example": "Message queues help to decouple producers and consumers.",
+          "exampleVi": "Hàng đợi tin nhắn giúp tách rời bên gửi và bên nhận.",
+          "highlights": [
+            "decouple"
+          ]
+        },
+        {
+          "phrase": "decouple services",
+          "meaningVi": "tách rời các service",
+          "example": "Over the year we decoupled services that used to share a single database.",
+          "exampleVi": "Trong năm qua chúng tôi đã tách rời các service từng dùng chung một cơ sở dữ liệu.",
+          "highlights": [
+            "decoupled"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "If we decouple the pricing rules from the checkout flow, the sales team can change discounts without a full release.",
+          "vi": "Nếu tách các quy tắc giá khỏi luồng thanh toán, đội sales có thể đổi chiết khấu mà không cần phát hành cả hệ thống.",
+          "highlights": [
+            "decouple"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Refactoring discussion",
+          "en": "The goal of this pull request is to decouple the report generator from the database layer so we can unit test it.",
+          "vi": "Mục tiêu của pull request này là tách bộ tạo báo cáo khỏi tầng cơ sở dữ liệu để có thể viết unit test cho nó.",
+          "highlights": [
+            "decouple"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Post-incident review",
+          "en": "Because the email sender had been decoupled from the API, the outage in the mail provider didn't take our login page down.",
+          "vi": "Vì dịch vụ gửi email đã được tách khỏi API nên sự cố ở nhà cung cấp mail không làm sập trang đăng nhập.",
+          "highlights": [
+            "decoupled"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Teamwork",
+          "en": "In my team we try to decouple tasks so that two people aren't waiting for each other all the time.",
+          "vi": "Trong nhóm của tôi, chúng tôi cố tách các đầu việc ra để hai người không phải liên tục chờ nhau.",
+          "highlights": [
+            "decouple"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – modular systems",
+          "en": "Designers argue that decoupling the components of a large system makes it easier to repair and upgrade, because a fault in one part does not spread to the rest.",
+          "vi": "Các nhà thiết kế cho rằng việc tách rời các thành phần của một hệ thống lớn giúp sửa chữa và nâng cấp dễ hơn, vì lỗi ở một phần không lan sang phần còn lại.",
+          "highlights": [
+            "decoupling"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home appliances",
+          "en": "I decoupled the speaker from the old amplifier and now it works with any phone.",
+          "vi": "Tôi đã tách chiếc loa khỏi ampli cũ và giờ nó dùng được với bất kỳ điện thoại nào.",
+          "highlights": [
+            "decoupled"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "couple",
+          "meaningVi": "gắn kết chặt",
+          "note": "In software, to make two parts depend on each other; usually seen in the adjectives tightly coupled and loosely coupled."
+        },
+        {
+          "word": "entangle",
+          "meaningVi": "làm rối vào nhau",
+          "note": "Informal; describes parts that have become mixed up together by accident."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "decoupling",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tách rời"
+    },
+    {
+      "word": "decoupled",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã được tách rời"
+    },
+    {
+      "word": "couple",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gắn kết, liên kết"
+    },
+    {
+      "word": "coupling",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mức độ phụ thuộc giữa các module"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "decouple A from B",
+      "example": "We decoupled the cache from the database client.",
+      "exampleVi": "Chúng tôi đã tách cache khỏi database client."
+    },
+    {
+      "pattern": "decouple + plural noun",
+      "example": "Events decouple teams as well as code.",
+      "exampleVi": "Sự kiện tách rời cả các đội lẫn mã nguồn."
+    },
+    {
+      "pattern": "be decoupled from sth",
+      "example": "The UI should be decoupled from business rules.",
+      "exampleVi": "Giao diện nên được tách khỏi các quy tắc nghiệp vụ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We should decouple the service with the database.",
+      "correct": "We should decouple the service from the database.",
+      "explanationVi": "Giới từ đi với decouple là from, không phải with."
+    },
+    {
+      "incorrect": "The two modules are decoupling.",
+      "correct": "The two modules are decoupled.",
+      "explanationVi": "Mô tả trạng thái đã tách rời thì dùng quá khứ phân từ decoupled, không dùng dạng -ing."
+    },
+    {
+      "incorrect": "Decoupling means deleting the code.",
+      "correct": "Decoupling means removing the dependency between parts.",
+      "explanationVi": "Decouple không phải là xóa code mà là cắt sự phụ thuộc giữa các phần."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "separate",
+      "explanationVi": "Separate chỉ là tách ra nói chung (cả về vật lý lẫn tổ chức); decouple là tách để các phần không còn phụ thuộc vào nhau.",
+      "example": "They separated the repo into two, but the services are still tightly coupled."
+    },
+    {
+      "word": "decompose",
+      "explanationVi": "Decompose = chia hệ thống lớn thành các phần nhỏ; decouple = làm cho các phần nhỏ ít phụ thuộc nhau. Chia nhỏ chưa chắc đã giảm phụ thuộc.",
+      "example": "Splitting it into ten services decomposed the monolith, but we still have to decouple them."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Technical; common in engineering discussion, design documents and software books. Also appears in economics and physics with other meanings, but this entry covers the software sense.",
+  "ukUsNote": "Same in British and American English; only the vowel in the first syllable differs slightly in IPA.",
+  "mnemonic": "De- = bỏ, couple = cặp đôi. Decouple = cho một cặp đang dính vào nhau \"chia tay\" để mỗi bên tự do thay đổi.",
+  "usageNotes": [
+    "Thường đi cùng event, queue, interface, adapter: những công cụ để tạo ra sự tách rời.",
+    "Hay gặp trong cụm \"decoupling X from Y\" ở tiêu đề design doc.",
+    "Decouple không đồng nghĩa với microservices: một monolith cũng có thể được tách rời tốt."
+  ],
+  "relatedWords": [
+    "loosely coupled",
+    "tightly coupled",
+    "dependency",
+    "separation of concerns",
+    "abstraction",
+    "interface"
+  ],
+  "tags": [
+    "architecture",
+    "design",
+    "refactoring"
+  ]
+}

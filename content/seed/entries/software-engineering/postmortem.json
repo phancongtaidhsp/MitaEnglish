@@ -1,0 +1,243 @@
+{
+  "headword": "postmortem",
+  "lemma": "postmortem",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Incidents",
+  "subtopic": "Learning from failures",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌpəʊstˈmɔː.təm/",
+    "us": "/ˌpoʊstˈmɔːr.t̬əm/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": "postmortems",
+        "prepositions": [
+          "of",
+          "on",
+          "for"
+        ],
+        "notesVi": "Danh từ đếm được: a postmortem, postmortems. Mẫu: do/hold/write/run a postmortem, a postmortem of/on/for + sự cố. Cách viết: postmortem, post-mortem hoặc post mortem đều gặp; trong kỹ thuật phần mềm \"postmortem\" viết liền rất phổ biến. Có thể làm tính từ: a postmortem review."
+      },
+      "meaningVi": "Báo cáo hoặc buổi họp phân tích sau sự cố/dự án: xem điều gì đã xảy ra, nguyên nhân gốc, và cần làm gì để lần sau không lặp lại.",
+      "definitionEn": "A written report or meeting held after an incident or a project, to understand what happened, why it happened and how to prevent it from happening again.",
+      "senseNoteVi": "Trong văn hóa kỹ thuật hiện đại, postmortem thường là \"blameless\": tập trung vào hệ thống và quy trình, không đổ lỗi cho cá nhân. Gồm timeline, root cause, tác động, và action items. Cũng dùng sau một dự án thất bại hay thành công (project postmortem). Gốc nghĩa y khoa là khám nghiệm tử thi, nên ngoài kỹ thuật có thể nghe hơi nặng nề.",
+      "synonyms": [
+        {
+          "word": "retrospective",
+          "meaningVi": "buổi nhìn lại (retro)",
+          "partOfSpeech": "NOUN",
+          "note": "Looks back at a regular period such as a sprint to improve how the team works; it does not need a failure. A postmortem follows a specific incident.",
+          "example": "The sprint retrospective showed that our code reviews were too slow."
+        },
+        {
+          "word": "root cause analysis",
+          "meaningVi": "phân tích nguyên nhân gốc",
+          "partOfSpeech": "NOUN",
+          "note": "The technique or section that finds why something happened. A postmortem includes it, but also covers timeline, impact and actions.",
+          "example": "The root cause analysis pointed to a missing database index."
+        },
+        {
+          "word": "incident review",
+          "meaningVi": "buổi rà soát sự cố",
+          "partOfSpeech": "NOUN",
+          "note": "A near-synonym used in many companies; it can be a shorter meeting while a postmortem is usually a written document.",
+          "example": "The incident review is at 3 p.m. in the main meeting room."
+        },
+        {
+          "word": "debrief",
+          "meaningVi": "buổi họp tổng kết nhanh",
+          "partOfSpeech": "NOUN",
+          "note": "A short, informal conversation after an event to share what people saw. A postmortem is more formal and produces a record.",
+          "example": "After the demo we had a quick debrief over coffee."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "conduct / hold a postmortem",
+          "meaningVi": "tổ chức một buổi postmortem",
+          "example": "We will hold a postmortem on Thursday, once everyone has had time to rest.",
+          "exampleVi": "Chúng ta sẽ tổ chức buổi postmortem vào thứ Năm, khi mọi người đã được nghỉ ngơi.",
+          "highlights": [
+            "hold a postmortem"
+          ]
+        },
+        {
+          "phrase": "write a postmortem",
+          "meaningVi": "viết báo cáo postmortem",
+          "example": "The on-call engineer is expected to write a postmortem within five working days.",
+          "exampleVi": "Kỹ sư trực được kỳ vọng viết báo cáo postmortem trong vòng năm ngày làm việc.",
+          "highlights": [
+            "write a postmortem"
+          ]
+        },
+        {
+          "phrase": "a blameless postmortem",
+          "meaningVi": "postmortem không đổ lỗi",
+          "example": "A blameless postmortem asks what failed in the process, not who made the mistake.",
+          "exampleVi": "Một postmortem không đổ lỗi hỏi quy trình đã hỏng ở đâu, chứ không hỏi ai đã mắc lỗi.",
+          "highlights": [
+            "A blameless postmortem"
+          ]
+        },
+        {
+          "phrase": "postmortem action items",
+          "meaningVi": "các hạng mục hành động từ postmortem",
+          "example": "Half of the postmortem action items were never assigned to anyone.",
+          "exampleVi": "Một nửa số hạng mục hành động từ postmortem chưa bao giờ được giao cho ai.",
+          "highlights": [
+            "postmortem action items"
+          ]
+        },
+        {
+          "phrase": "share a postmortem",
+          "meaningVi": "chia sẻ báo cáo postmortem",
+          "example": "We share every postmortem with the whole company so other teams can learn from it.",
+          "exampleVi": "Chúng tôi chia sẻ mọi báo cáo postmortem với cả công ty để các team khác học hỏi.",
+          "highlights": [
+            "share every postmortem"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "After a production incident",
+          "en": "Let's schedule a postmortem for tomorrow afternoon; please add your notes to the timeline before then.",
+          "vi": "Hãy lên lịch buổi postmortem vào chiều mai; mọi người vui lòng thêm ghi chú của mình vào timeline trước đó.",
+          "highlights": [
+            "postmortem"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Writing the report",
+          "en": "In the postmortem I described the impact, the root cause and three follow-up actions with owners and due dates.",
+          "vi": "Trong báo cáo postmortem, tôi đã mô tả tác động, nguyên nhân gốc và ba hành động tiếp theo kèm người phụ trách và hạn chót.",
+          "highlights": [
+            "postmortem"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project closure",
+          "en": "Our team ran a postmortem on the failed launch and found that nobody had owned the rollout plan.",
+          "vi": "Team chúng tôi đã tổ chức postmortem cho đợt ra mắt thất bại và thấy rằng không ai chịu trách nhiệm kế hoạch triển khai.",
+          "highlights": [
+            "postmortem"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Learning from mistakes",
+          "en": "In my job we do a postmortem after every serious mistake, and I think schools could use the same idea to help students learn.",
+          "vi": "Ở chỗ làm của tôi, sau mỗi sai sót nghiêm trọng chúng tôi đều làm postmortem, và tôi nghĩ trường học cũng có thể dùng ý tưởng này để giúp học sinh học hỏi.",
+          "highlights": [
+            "postmortem"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Management and workplace culture",
+          "en": "A thorough postmortem after a failure turns a costly mistake into a lesson that the whole organisation can learn from.",
+          "vi": "Một buổi postmortem kỹ lưỡng sau thất bại biến một sai lầm đắt giá thành bài học mà cả tổ chức có thể rút ra.",
+          "highlights": [
+            "postmortem"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "pre-mortem",
+          "meaningVi": "buổi họp dự đoán rủi ro trước khi bắt đầu",
+          "note": "A meeting held before a project starts to imagine how it could fail; a preventive counterpart of a postmortem."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "postmortem",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "báo cáo/buổi phân tích sau sự cố"
+    },
+    {
+      "word": "post-mortem",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "sau khi chết, sau sự việc (post-mortem examination)"
+    },
+    {
+      "word": "pre-mortem",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "buổi dự đoán rủi ro trước dự án"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "do / hold / run / write + a postmortem + on / of / for + incident",
+      "example": "We ran a postmortem on the failed database upgrade.",
+      "exampleVi": "Chúng tôi đã tổ chức postmortem cho lần nâng cấp cơ sở dữ liệu thất bại."
+    },
+    {
+      "pattern": "in the postmortem",
+      "example": "In the postmortem, the team agreed to add alerts for disk usage.",
+      "exampleVi": "Trong postmortem, team đồng ý thêm cảnh báo cho mức dùng ổ đĩa."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We did the post mortem for blame the person.",
+      "correct": "We did a blameless postmortem to understand the process.",
+      "explanationVi": "Mục tiêu của postmortem là học hỏi, không phải quy trách nhiệm cá nhân; và \"for + V\" phải đổi thành \"to + V\" khi nói mục đích."
+    },
+    {
+      "incorrect": "We made a postmortem meeting yesterday.",
+      "correct": "We held a postmortem meeting yesterday.",
+      "explanationVi": "Với họp, dùng hold/have/run (hoặc \"do a postmortem\"), không dùng \"make a meeting\"."
+    },
+    {
+      "incorrect": "postmortem about the incident",
+      "correct": "postmortem of / on / for the incident",
+      "explanationVi": "Giới từ thường đi với postmortem là of, on hoặc for, ít khi dùng about."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "retrospective",
+      "explanationVi": "Retrospective (retro) là buổi nhìn lại định kỳ, ví dụ cuối mỗi sprint, kể cả khi không có sự cố. Postmortem gắn với một sự cố hoặc dự án cụ thể và thường có báo cáo bằng văn bản.",
+      "example": "We discuss process in the sprint retrospective and the outage in the postmortem."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard in engineering and operations. In general English, \"post-mortem\" can also mean any analysis of something that has already ended, such as an election or a match, and in medicine it means an autopsy.",
+  "ukUsNote": "Spelling varies: \"post-mortem\" (hyphenated) is more common in British English for the general sense; \"postmortem\" is common in American English and in tech writing. Pronunciation of the final /mɔː.təm/ differs by the US r sound.",
+  "mnemonic": "Post (sau) + mortem (cái chết, tiếng Latin) = \"sau cái chết\": mổ xẻ nguyên nhân sau khi hệ thống đã \"chết\". Postmortem tốt giúp hệ thống sống khỏe hơn lần sau.",
+  "usageNotes": [
+    "Một postmortem tốt thường gồm: tóm tắt, tác động, timeline, nguyên nhân gốc, điều làm tốt, điều chưa tốt, hành động tiếp theo.",
+    "Thường được viết và đọc trong vài ngày sau sự cố, khi ký ức còn mới nhưng đã bình tĩnh.",
+    "Từ \"postmortem\" đôi khi bị cho là nặng nề; một số team dùng \"incident review\" hoặc \"learning review\"."
+  ],
+  "relatedWords": [
+    "root cause",
+    "incident",
+    "retrospective",
+    "action item",
+    "blameless",
+    "timeline"
+  ],
+  "tags": [
+    "incident",
+    "process",
+    "team"
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "headword": "circle back",
+  "lemma": "circle back",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Meetings",
+  "subtopic": "Following up later",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌsɜː.kəl ˈbæk/", "us": "/ˌsɝː.kəl ˈbæk/" },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "circles back",
+          "pastSimple": "circled back",
+          "pastParticiple": "circled back",
+          "presentParticiple": "circling back",
+          "irregular": false
+        },
+        "prepositions": ["to", "on", "with"],
+        "notesVi": "Nội động từ, không tách được. Mẫu: circle back to + chủ đề / người (circle back to the budget), circle back on + vấn đề (circle back on the bug), circle back with + người (circle back with the client). Động từ có quy tắc: circle – circled – circled."
+      },
+      "meaningVi": "Quay lại bàn hoặc xử lý một vấn đề sau, khi đã có thêm thời gian hoặc thông tin.",
+      "definitionEn": "To return to a topic or person later, usually after you have more information or when you have time to deal with it properly.",
+      "senseNoteVi": "Từ thông dụng trong môi trường công sở Mỹ, hay dùng để hoãn một chủ đề mà không bỏ qua nó. Nghe hơi \"jargon\", nên dùng vừa phải; không dùng để chỉ hành động đi vòng quanh nghĩa đen ở nghĩa này.",
+      "synonyms": [
+        {
+          "word": "come back to",
+          "meaningVi": "quay lại với",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "More natural and less like business jargon; it is common in both speech and writing.",
+          "example": "Let's come back to the pricing question after lunch."
+        },
+        {
+          "word": "revisit",
+          "meaningVi": "xem xét lại",
+          "partOfSpeech": "VERB",
+          "note": "Often means to think about a decision again and possibly change it, not just return to a topic later.",
+          "example": "We should revisit the caching strategy once we have more traffic data."
+        },
+        {
+          "word": "follow up",
+          "meaningVi": "theo dõi tiếp, liên hệ lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Suggests contacting someone again about something already said or sent; circle back can also be about discussing a topic later in the same meeting.",
+          "example": "I'll follow up with the vendor about the contract tomorrow."
+        },
+        {
+          "word": "get back to",
+          "meaningVi": "trả lời lại cho",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Most often used with a person and a promised reply (get back to you); less often about returning to a topic.",
+          "example": "I'll check the logs and get back to you this afternoon."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "circle back to",
+          "meaningVi": "quay lại với (chủ đề)",
+          "example": "Let's park the security question and circle back to it at the end of the meeting.",
+          "exampleVi": "Hãy tạm gác câu hỏi về bảo mật và quay lại với nó vào cuối cuộc họp.",
+          "highlights": ["circle back to"]
+        },
+        {
+          "phrase": "circle back on",
+          "meaningVi": "quay lại xử lý (vấn đề)",
+          "example": "We'll circle back on the migration schedule when the vendor sends their estimate.",
+          "exampleVi": "Chúng tôi sẽ quay lại xử lý lịch di chuyển dữ liệu khi nhà cung cấp gửi bản ước tính.",
+          "highlights": ["circle back on"]
+        },
+        {
+          "phrase": "circle back with",
+          "meaningVi": "liên hệ lại với (ai đó)",
+          "example": "I'll circle back with the design team once I have the new numbers.",
+          "exampleVi": "Mình sẽ liên hệ lại với nhóm thiết kế khi có số liệu mới.",
+          "highlights": ["circle back with"]
+        },
+        {
+          "phrase": "circle back later",
+          "meaningVi": "quay lại sau",
+          "example": "I don't have the answer now, but I can circle back later today.",
+          "exampleVi": "Hiện giờ tôi chưa có câu trả lời, nhưng tôi có thể quay lại trả lời vào cuối ngày hôm nay.",
+          "highlights": ["circle back later"]
+        },
+        {
+          "phrase": "circle back next week",
+          "meaningVi": "quay lại bàn vào tuần sau",
+          "example": "Shall we circle back next week, after the release is out?",
+          "exampleVi": "Chúng ta quay lại bàn vào tuần sau, sau khi bản phát hành đã xong nhé?",
+          "highlights": ["circle back next week"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Running a meeting that goes off topic",
+          "en": "This is an important point, but it is off topic today, so let's circle back to it on Monday.",
+          "vi": "Đây là một ý quan trọng, nhưng hôm nay lạc đề rồi, nên hãy quay lại bàn vào thứ Hai.",
+          "highlights": ["circle back to"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a client",
+          "en": "Thanks for your patience; I will circle back with the final numbers as soon as finance confirms them.",
+          "vi": "Cảm ơn sự kiên nhẫn của anh; tôi sẽ liên hệ lại với số liệu cuối cùng ngay khi bộ phận tài chính xác nhận.",
+          "highlights": ["circle back with"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack thread about an unresolved bug",
+          "en": "I can't reproduce the crash right now, so I'll circle back on it after the deployment freeze ends.",
+          "vi": "Hiện giờ mình chưa tái hiện được lỗi crash, nên mình sẽ quay lại xử lý sau khi hết đợt đóng băng deploy.",
+          "highlights": ["circle back on"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Work and communication",
+          "en": "In my experience, good teams don't ignore hard questions; they say they'll circle back and then actually do it.",
+          "vi": "Theo kinh nghiệm của tôi, các nhóm tốt không bỏ qua những câu hỏi khó; họ nói sẽ quay lại bàn sau và thực sự làm điều đó.",
+          "highlights": ["circle back"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Decision-making and management",
+          "en": "Organisations that postpone complex decisions should set a date to circle back, otherwise the issue may be forgotten.",
+          "vi": "Các tổ chức hoãn những quyết định phức tạp nên đặt ra một ngày để quay lại bàn, nếu không vấn đề có thể bị lãng quên.",
+          "highlights": ["circle back"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a holiday with a friend",
+          "en": "I haven't decided about the Da Lat trip yet; can I circle back to you on Friday?",
+          "vi": "Mình chưa quyết định về chuyến đi Đà Lạt; mình trả lời bạn vào thứ Sáu được không?",
+          "highlights": ["circle back to"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "drop",
+          "meaningVi": "bỏ qua, không bàn nữa",
+          "note": "To stop talking about a topic completely, with no plan to return."
+        },
+        {
+          "word": "move on",
+          "meaningVi": "chuyển sang việc khác",
+          "note": "To leave a topic and start a new one."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "circle", "partOfSpeech": "VERB", "meaningVi": "đi vòng quanh" },
+    { "word": "circle", "partOfSpeech": "NOUN", "meaningVi": "hình tròn, vòng" },
+    { "word": "circle back", "partOfSpeech": "PHRASAL_VERB", "meaningVi": "quay lại bàn sau" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "circle back to + topic / person",
+      "example": "I'd like to circle back to your earlier question about testing.",
+      "exampleVi": "Mình muốn quay lại câu hỏi trước đó của bạn về kiểm thử."
+    },
+    {
+      "pattern": "circle back with + person + (on + topic)",
+      "example": "She will circle back with the legal team on the terms.",
+      "exampleVi": "Cô ấy sẽ liên hệ lại với nhóm pháp lý về các điều khoản."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will circle back you tomorrow.",
+      "correct": "I will circle back to you tomorrow. / I will circle back with you tomorrow.",
+      "explanationVi": "Circle back là nội động từ nên cần giới từ (to / with / on) trước người hoặc chủ đề; không thể đặt tân ngữ trực tiếp ngay sau."
+    },
+    {
+      "incorrect": "The bird circled back the lake.",
+      "correct": "The bird circled back to the lake.",
+      "explanationVi": "Ngay cả ở nghĩa đen (bay vòng trở lại), vẫn cần giới từ to trước nơi chốn."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "circle (a date / word)",
+      "explanationVi": "Circle là động từ có tân ngữ, nghĩa là khoanh tròn (circle the correct answer). Circle back không liên quan đến việc khoanh mà nghĩa là quay lại bàn sau.",
+      "example": "Please circle the date, then circle back to me if it changes."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Business jargon, popular in American corporate English and in international tech companies. Some people find it overused, so in formal writing prefer \"return to\" or \"revisit\".",
+  "ukUsNote": "Strongly associated with American business English, but widely understood in British workplaces, often with a little irony. British speakers may prefer \"come back to\".",
+  "mnemonic": "Hình dung bạn đi một vòng tròn (circle) rồi quay lại (back) đúng điểm xuất phát — nghĩa là quay lại chủ đề cũ sau một vòng.",
+  "usageNotes": [
+    "Khi nói \"let's circle back\", nên nêu thời điểm cụ thể (next week, after the demo) để không bị hiểu là hoãn vô thời hạn.",
+    "Thường dùng để lịch sự hoãn một câu hỏi chưa có đáp án thay vì nói \"I don't know\"."
+  ],
+  "relatedWords": ["parking lot", "follow up", "touch base", "offline", "take offline"],
+  "tags": ["meetings", "jargon", "follow-up"]
+}

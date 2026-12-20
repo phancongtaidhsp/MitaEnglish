@@ -1,0 +1,276 @@
+{
+  "headword": "flag",
+  "lemma": "flag",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stand-ups and updates",
+  "subtopic": "Raising issues to others",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/flæɡ/",
+    "us": "/flæɡ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "flags",
+          "pastSimple": "flagged",
+          "pastParticiple": "flagged",
+          "presentParticiple": "flagging",
+          "irregular": false
+        },
+        "prepositions": [
+          "to",
+          "as",
+          "for"
+        ],
+        "notesVi": "Ngoại động từ; gấp đôi phụ âm cuối khi thêm -ed/-ing (flagged, flagging). Mẫu: flag + vấn đề (+ to + người): flag the risk to the manager. Flag something as + tính từ/danh từ: flagged it as urgent. Cụm: flag up (chủ yếu Anh-Anh) cũng có nghĩa này, tách được: flag it up."
+      },
+      "meaningVi": "Đưa ra để mọi người chú ý: nêu hoặc đánh dấu một vấn đề, rủi ro hay điều cần xem xét cho người có trách nhiệm biết.",
+      "definitionEn": "To point out a problem, risk or item to the right person, or mark it, so that it gets attention.",
+      "senseNoteVi": "Trong công việc, flag là cách nhẹ nhàng, chuyên nghiệp để nói \"tôi muốn báo cho bạn biết có vấn đề này\" mà chưa nhất thiết đề xuất cách giải quyết. Cũng dùng khi hệ thống tự đánh dấu (a transaction flagged as suspicious) và khi bạn đánh dấu email/ticket (flag a message). Khác với \"blocker\" (thứ chặn việc) và \"heads-up\" (lời báo trước thân mật).",
+      "synonyms": [
+        {
+          "word": "raise",
+          "meaningVi": "nêu ra",
+          "partOfSpeech": "VERB",
+          "note": "A little more formal. Raise a concern or an issue means to bring it up in a discussion, while flag suggests drawing attention quickly.",
+          "example": "I'd like to raise a concern about the testing timeline."
+        },
+        {
+          "word": "highlight",
+          "meaningVi": "làm nổi bật, nhấn mạnh",
+          "partOfSpeech": "VERB",
+          "note": "Used when you make something stand out, for example in a presentation or a report. It does not always mean that someone must act.",
+          "example": "The report highlights several weaknesses in our onboarding process."
+        },
+        {
+          "word": "escalate",
+          "meaningVi": "báo lên cấp cao hơn",
+          "partOfSpeech": "VERB",
+          "note": "Stronger than flag: it means passing a problem to someone more senior because you cannot solve it at your level.",
+          "example": "Since the vendor ignored our emails, we escalated the issue to the director."
+        },
+        {
+          "word": "point out",
+          "meaningVi": "chỉ ra",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "General and neutral. It simply says that you mention a fact, not that you are warning someone or asking for action.",
+          "example": "Hoa pointed out that the deadline falls on a public holiday."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "flag an issue",
+          "meaningVi": "báo một vấn đề",
+          "example": "If you spot an issue in the spec, flag it before development starts.",
+          "exampleVi": "Nếu bạn thấy vấn đề trong tài liệu đặc tả, hãy báo trước khi bắt đầu phát triển.",
+          "highlights": [
+            "flag it"
+          ]
+        },
+        {
+          "phrase": "flag a risk",
+          "meaningVi": "nêu ra một rủi ro",
+          "example": "The security team flagged a risk in the way we store session tokens.",
+          "exampleVi": "Nhóm bảo mật đã nêu một rủi ro trong cách chúng ta lưu session token.",
+          "highlights": [
+            "flagged a risk"
+          ]
+        },
+        {
+          "phrase": "flag a concern",
+          "meaningVi": "nêu ra một mối lo ngại",
+          "example": "She flagged a concern that the new release process adds extra manual work.",
+          "exampleVi": "Cô ấy nêu một mối lo rằng quy trình phát hành mới thêm nhiều việc thủ công.",
+          "highlights": [
+            "flagged a concern"
+          ]
+        },
+        {
+          "phrase": "flag something as urgent",
+          "meaningVi": "đánh dấu là khẩn cấp",
+          "example": "Please flag the ticket as urgent so the on-call engineer sees it first.",
+          "exampleVi": "Hãy đánh dấu ticket là khẩn cấp để kỹ sư trực ca nhìn thấy nó đầu tiên.",
+          "highlights": [
+            "flag the ticket as urgent"
+          ]
+        },
+        {
+          "phrase": "flag up",
+          "meaningVi": "nêu ra, báo lên (Anh-Anh)",
+          "example": "Auditors flagged up several problems with the way expenses were recorded.",
+          "exampleVi": "Các kiểm toán viên nêu ra nhiều vấn đề trong cách ghi chép chi phí.",
+          "highlights": [
+            "flagged up"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily stand-up",
+          "en": "I want to flag that the staging data is out of date, which might affect tomorrow's demo.",
+          "vi": "Tôi muốn nêu ra là dữ liệu staging đã cũ, điều này có thể ảnh hưởng đến buổi demo ngày mai.",
+          "highlights": [
+            "flag"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I flagged a potential race condition in the queue consumer, so please take a look before we merge.",
+          "vi": "Tôi đã nêu ra một race condition tiềm ẩn ở queue consumer, nên hãy xem lại trước khi chúng ta merge.",
+          "highlights": [
+            "flagged"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a project manager",
+          "en": "I'm flagging this early because the vendor's delay may push back our go-live date by a week.",
+          "vi": "Tôi báo sớm việc này vì sự chậm trễ của nhà cung cấp có thể đẩy ngày go-live lùi lại một tuần.",
+          "highlights": [
+            "flagging"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Honesty and communication at work",
+          "en": "I think it's better to flag a problem as soon as you notice it, because small mistakes become expensive if nobody knows about them.",
+          "vi": "Tôi nghĩ tốt hơn là nên nêu vấn đề ngay khi bạn nhận ra, vì những sai sót nhỏ sẽ trở nên tốn kém nếu không ai biết.",
+          "highlights": [
+            "flag"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – social media and misinformation",
+          "en": "Social media companies should develop systems that automatically flag false claims, so that users can judge the reliability of what they read.",
+          "vi": "Các công ty mạng xã hội nên phát triển hệ thống tự động đánh dấu những thông tin sai lệch, để người dùng có thể đánh giá độ tin cậy của những gì họ đọc.",
+          "highlights": [
+            "flag"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Banking",
+          "en": "My bank flagged the payment as suspicious and sent me a message to confirm that it was really me.",
+          "vi": "Ngân hàng của tôi đánh dấu khoản thanh toán là đáng ngờ và gửi tin nhắn để xác nhận đó có đúng là tôi không.",
+          "highlights": [
+            "flagged"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "overlook",
+          "meaningVi": "bỏ sót, không để ý",
+          "note": "To fail to notice or deal with something."
+        },
+        {
+          "word": "ignore",
+          "meaningVi": "phớt lờ",
+          "note": "To deliberately pay no attention to something."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "flag",
+      "partOfSpeech": "VERB",
+      "meaningVi": "đánh dấu, nêu ra"
+    },
+    {
+      "word": "flag",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lá cờ; cờ đánh dấu (ví dụ feature flag)"
+    },
+    {
+      "word": "red flag",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "dấu hiệu cảnh báo"
+    },
+    {
+      "word": "flagged",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được đánh dấu"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "flag + issue / risk / concern (+ to + someone)",
+      "example": "I flagged the delay to the product owner.",
+      "exampleVi": "Tôi đã báo việc chậm trễ cho product owner."
+    },
+    {
+      "pattern": "flag + something + as + adjective / noun",
+      "example": "The system flagged the login as suspicious.",
+      "exampleVi": "Hệ thống đánh dấu lần đăng nhập là đáng ngờ."
+    },
+    {
+      "pattern": "flag + that + clause",
+      "example": "Let me flag that the budget hasn't been approved yet.",
+      "exampleVi": "Cho phép tôi nêu rằng ngân sách vẫn chưa được duyệt."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I flaged the problem to my manager.",
+      "correct": "I flagged the problem to my manager.",
+      "explanationVi": "Động từ ngắn tận cùng một nguyên âm + một phụ âm thì gấp đôi phụ âm cuối: flag → flagged, flagging."
+    },
+    {
+      "incorrect": "I flagged to my manager about the problem.",
+      "correct": "I flagged the problem to my manager.",
+      "explanationVi": "Flag là ngoại động từ, tân ngữ trực tiếp là vấn đề (flag the problem), người nhận đi sau \"to\". Không dùng \"flag about\"."
+    },
+    {
+      "incorrect": "I flagged about the risk in the meeting.",
+      "correct": "I flagged the risk in the meeting. / I raised the risk in the meeting.",
+      "explanationVi": "Flag là ngoại động từ nên không thêm \"about\" sau nó; vấn đề đi ngay sau động từ."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "blocker",
+      "explanationVi": "Flag là hành động nêu vấn đề; blocker là thứ đang chặn công việc. Bạn flag a blocker để người khác giúp gỡ.",
+      "example": "I'll flag the blocker in the stand-up so someone can unblock me."
+    },
+    {
+      "word": "heads-up",
+      "explanationVi": "Heads-up là lời báo trước thân mật (danh từ). Flag là động từ, mang sắc thái nêu rõ một vấn đề hay rủi ro cần được chú ý.",
+      "example": "I gave you a heads-up about the outage, and I flagged the risk to management."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Widely used in business and tech English, from chat to formal emails. As a verb it is clear and professional; it sounds softer than complain and less formal than escalate.",
+  "ukUsNote": "Both varieties use flag. British English often adds the particle: flag up a problem. American English more often uses flag on its own.",
+  "mnemonic": "Flag = lá cờ. Bạn \"phất cờ\" lên để mọi người nhìn thấy có chuyện cần chú ý, như trọng tài giơ cờ khi có lỗi.",
+  "usageNotes": [
+    "Trong tin nhắn làm việc: \"Flagging this for visibility\" nghĩa là \"báo để mọi người biết\", không nhất thiết cần xử lý ngay.",
+    "Khi nêu vấn đề, nên kèm theo tác động và đề xuất: \"I'm flagging X because Y; can we do Z?\".",
+    "Danh từ \"red flag\" là dấu hiệu cảnh báo: \"Missing tests are a red flag.\""
+  ],
+  "relatedWords": [
+    "blocker",
+    "heads-up",
+    "escalate",
+    "red flag",
+    "raise a concern"
+  ],
+  "tags": [
+    "communication",
+    "risk",
+    "escalation"
+  ]
+}

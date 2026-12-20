@@ -1,0 +1,222 @@
+{
+  "headword": "loosely coupled",
+  "lemma": "loosely coupled",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Architecture",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˌluːs.li ˈkʌp.əld/",
+    "us": "/ˌluːs.li ˈkʌp.əld/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [
+          "to",
+          "from"
+        ],
+        "notesVi": "Tính từ ghép (adverb + past participle), có thể so sánh: more loosely coupled. Dùng sau to be (The modules are loosely coupled) hoặc trước danh từ: a loosely coupled design / a loosely-coupled architecture (có gạch nối khi đứng trước danh từ). Phản nghĩa trực tiếp: tightly coupled.",
+        "comparative": "more loosely coupled",
+        "superlative": "most loosely coupled"
+      },
+      "meaningVi": "Mô tả các phần của hệ thống chỉ biết rất ít về nhau và giao tiếp qua giao diện đơn giản, nên có thể thay đổi riêng từng phần mà ít ảnh hưởng đến phần khác.",
+      "definitionEn": "Describes parts of a system that know very little about each other and talk through simple, stable connections, so one part can be changed with little effect on the others.",
+      "senseNoteVi": "Là lời khen trong design review: nói về chất lượng thiết kế. Thường gặp với services, modules, components, architecture. Dùng cả trong kinh doanh (loosely coupled teams, organisations) với nghĩa các nhóm làm việc khá độc lập.",
+      "synonyms": [
+        {
+          "word": "modular",
+          "meaningVi": "có tính mô-đun",
+          "partOfSpeech": "ADJECTIVE",
+          "note": "Means made of separate units. A modular system can still be tightly coupled; loosely coupled is about how weak the links between units are.",
+          "example": "The new codebase is modular, with one package per feature."
+        }
+      ],
+      "synonymException": "Only \"modular\" is close, and it is not exact: a system can be modular and still tightly coupled. Terms like \"independent\" or \"decoupled\" describe a similar result but are used with different grammar and strength.",
+      "collocations": [
+        {
+          "phrase": "a loosely coupled architecture",
+          "meaningVi": "kiến trúc ít phụ thuộc lẫn nhau",
+          "example": "A loosely coupled architecture lets each team deploy on its own schedule.",
+          "exampleVi": "Một kiến trúc ít phụ thuộc lẫn nhau cho phép mỗi đội triển khai theo lịch riêng.",
+          "highlights": [
+            "loosely coupled architecture"
+          ]
+        },
+        {
+          "phrase": "loosely coupled services",
+          "meaningVi": "các service ít phụ thuộc nhau",
+          "example": "Our loosely coupled services talk to each other only through events.",
+          "exampleVi": "Các service ít phụ thuộc nhau của chúng tôi chỉ giao tiếp qua event.",
+          "highlights": [
+            "loosely coupled services"
+          ]
+        },
+        {
+          "phrase": "remain loosely coupled",
+          "meaningVi": "giữ được sự ít phụ thuộc",
+          "example": "The modules should remain loosely coupled even as the product grows.",
+          "exampleVi": "Các module nên giữ được sự ít phụ thuộc kể cả khi sản phẩm lớn lên.",
+          "highlights": [
+            "remain loosely coupled"
+          ]
+        },
+        {
+          "phrase": "loosely coupled components",
+          "meaningVi": "các thành phần ít phụ thuộc nhau",
+          "example": "With loosely coupled components, you can swap the payment provider in a week.",
+          "exampleVi": "Với các thành phần ít phụ thuộc nhau, bạn có thể đổi nhà cung cấp thanh toán trong một tuần.",
+          "highlights": [
+            "loosely coupled components"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "I like this proposal because the notification service is loosely coupled to the rest of the platform; it only listens to events.",
+          "vi": "Tôi thích đề xuất này vì notification service ít phụ thuộc vào phần còn lại của nền tảng; nó chỉ lắng nghe event.",
+          "highlights": [
+            "loosely coupled"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design document",
+          "en": "We kept the plugins loosely coupled by giving them a tiny interface and nothing else to import.",
+          "vi": "Chúng tôi giữ các plugin ít phụ thuộc nhau bằng cách cho chúng một interface rất nhỏ và không có gì khác để import.",
+          "highlights": [
+            "loosely coupled"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "Being loosely coupled paid off during the outage: only the search page was affected.",
+          "vi": "Việc thiết kế ít phụ thuộc đã phát huy tác dụng trong sự cố: chỉ trang tìm kiếm bị ảnh hưởng.",
+          "highlights": [
+            "loosely coupled"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Teamwork at work",
+          "en": "I think the best teams are loosely coupled: everyone knows the goal, but people don't need to ask permission for every small step.",
+          "vi": "Tôi nghĩ những nhóm tốt nhất là nhóm ít ràng buộc nhau: ai cũng biết mục tiêu, nhưng không cần xin phép cho mỗi bước nhỏ.",
+          "highlights": [
+            "loosely coupled"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business – organisational structure",
+          "en": "A loosely coupled organisation lets each department adapt quickly to its own market, although it may find it harder to coordinate a shared strategy.",
+          "vi": "Một tổ chức ít ràng buộc cho phép mỗi phòng ban thích ứng nhanh với thị trường riêng, dù có thể khó phối hợp một chiến lược chung hơn.",
+          "highlights": [
+            "loosely coupled"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "tightly coupled",
+          "meaningVi": "gắn kết chặt",
+          "note": "The direct opposite: parts depend heavily on each other's internal details."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "loosely",
+      "partOfSpeech": "ADVERB",
+      "meaningVi": "một cách lỏng lẻo"
+    },
+    {
+      "word": "coupled",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được gắn kết"
+    },
+    {
+      "word": "coupling",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "mức độ gắn kết, phụ thuộc"
+    },
+    {
+      "word": "decouple",
+      "partOfSpeech": "VERB",
+      "meaningVi": "tách rời"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be loosely coupled (to/from sth)",
+      "example": "The cache layer is loosely coupled from the database.",
+      "exampleVi": "Tầng cache ít phụ thuộc vào cơ sở dữ liệu."
+    },
+    {
+      "pattern": "a loosely coupled + noun",
+      "example": "Teams need a loosely coupled design to move fast.",
+      "exampleVi": "Các đội cần một thiết kế ít phụ thuộc để di chuyển nhanh."
+    },
+    {
+      "pattern": "keep sth loosely coupled",
+      "example": "Keep the adapters loosely coupled.",
+      "exampleVi": "Hãy giữ các adapter ít phụ thuộc nhau."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The services are loosely couple.",
+      "correct": "The services are loosely coupled.",
+      "explanationVi": "Cần quá khứ phân từ coupled, không dùng động từ nguyên mẫu."
+    },
+    {
+      "incorrect": "The modules are loose coupled.",
+      "correct": "The modules are loosely coupled.",
+      "explanationVi": "Cần trạng từ loosely để bổ nghĩa cho phân từ coupled, không dùng tính từ loose."
+    },
+    {
+      "incorrect": "The design has low coupling, so it is loosely coupling.",
+      "correct": "The design has low coupling, so it is loosely coupled.",
+      "explanationVi": "Coupling là danh từ; tính từ cần dùng là coupled."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "loose",
+      "explanationVi": "Loose chỉ là lỏng, không chặt (a loose screw); loosely coupled là thuật ngữ chỉ sự phụ thuộc thấp giữa các phần, và đó là điều tốt.",
+      "example": "The screw is loose, but the architecture is loosely coupled."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Technical and positive; widely used in design reviews, architecture books and interviews. In business writing it describes organisations or teams with few formal ties.",
+  "ukUsNote": "Same in British and American English; \"organisation\" is the British spelling of \"organization\".",
+  "mnemonic": "Loosely = lỏng lẻo, coupled = nối với nhau. Hãy hình dung hai toa tàu nối bằng một sợi dây mềm: toa này dừng thì toa kia không bị giật.",
+  "usageNotes": [
+    "Đối lập trực tiếp với tightly coupled; thường được dùng cùng \"high cohesion\" (độ gắn kết nội bộ cao).",
+    "Loosely coupled không có nghĩa là \"không có liên kết\", chỉ là liên kết yếu và có hợp đồng rõ ràng.",
+    "Hàng đợi, event bus và API ổn định là cách phổ biến để đạt được trạng thái này."
+  ],
+  "relatedWords": [
+    "tightly coupled",
+    "decouple",
+    "coupling",
+    "cohesion",
+    "interface",
+    "event-driven"
+  ],
+  "tags": [
+    "architecture",
+    "design",
+    "adjective"
+  ]
+}

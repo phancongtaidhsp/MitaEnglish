@@ -1,0 +1,216 @@
+{
+  "headword": "blocker",
+  "lemma": "blocker",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stand-ups and updates",
+  "subtopic": "Obstacles to progress",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈblɒk.ər/", "us": "/ˈblɑː.kɚ/" },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": ["for", "on"],
+        "notesVi": "Danh từ đếm được: a blocker, two blockers. Mẫu: a blocker for + công việc/người (a blocker for the release), blocked on/by + nguyên nhân (blocked on the review, blocked by a missing key). Động từ liên quan: block (blocked), be blocked."
+      },
+      "meaningVi": "Vật cản, vướng mắc: một vấn đề hoặc việc chưa xong khiến bạn hoặc nhóm không thể tiếp tục làm công việc của mình.",
+      "definitionEn": "A problem or missing thing that stops you from moving forward with your work until it is dealt with.",
+      "senseNoteVi": "Thuật ngữ rất quen thuộc trong stand-up: \"Any blockers?\" hỏi xem có gì cản trở không. Thường là những thứ bạn không thể tự giải quyết: chờ review, thiếu quyền truy cập, chờ quyết định, phụ thuộc vào nhóm khác. Khác với \"flag\" (đưa vấn đề ra) và \"heads-up\" (báo trước).",
+      "synonyms": [
+        {
+          "word": "obstacle",
+          "meaningVi": "chướng ngại",
+          "partOfSpeech": "NOUN",
+          "note": "A general word for anything that makes progress difficult. An obstacle may still be possible to work around, while a blocker fully stops the work.",
+          "example": "The main obstacle to growth is the lack of experienced engineers."
+        },
+        {
+          "word": "impediment",
+          "meaningVi": "trở ngại",
+          "partOfSpeech": "NOUN",
+          "note": "More formal. It is the word used in Scrum for anything slowing the team down, so it is broader than blocker.",
+          "example": "The Scrum master's job is to remove impediments for the team."
+        },
+        {
+          "word": "roadblock",
+          "meaningVi": "rào cản",
+          "partOfSpeech": "NOUN",
+          "note": "Often a bigger obstacle, usually from outside the team, such as a policy or a decision. It is slightly more dramatic.",
+          "example": "Legal approval turned out to be a roadblock for the launch."
+        },
+        {
+          "word": "hurdle",
+          "meaningVi": "rào cản cần vượt qua",
+          "partOfSpeech": "NOUN",
+          "note": "Something difficult that can be overcome with effort. It is not an absolute stop.",
+          "example": "Getting the first customer was the biggest hurdle for the startup."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "have a blocker",
+          "meaningVi": "đang gặp một vướng mắc",
+          "example": "I have a blocker on the checkout page because the test API keeps returning errors.",
+          "exampleVi": "Tôi đang gặp vướng mắc ở trang thanh toán vì API thử nghiệm liên tục trả về lỗi.",
+          "highlights": ["have a blocker"]
+        },
+        {
+          "phrase": "remove a blocker",
+          "meaningVi": "gỡ bỏ vướng mắc",
+          "example": "The lead stepped in to remove the blocker by getting the access request approved.",
+          "exampleVi": "Trưởng nhóm đã vào cuộc gỡ vướng mắc bằng cách duyệt yêu cầu cấp quyền truy cập.",
+          "highlights": ["remove the blocker"]
+        },
+        {
+          "phrase": "a major blocker",
+          "meaningVi": "một vướng mắc lớn",
+          "example": "The missing certificate is a major blocker for the release.",
+          "exampleVi": "Chứng chỉ bị thiếu là một vướng mắc lớn cho đợt phát hành.",
+          "highlights": ["a major blocker"]
+        },
+        {
+          "phrase": "a blocker for",
+          "meaningVi": "vướng mắc đối với (việc gì)",
+          "example": "Slow code reviews have become a blocker for the whole team.",
+          "exampleVi": "Việc review code chậm đã trở thành một vướng mắc cho cả nhóm.",
+          "highlights": ["a blocker for"]
+        },
+        {
+          "phrase": "raise a blocker",
+          "meaningVi": "nêu ra một vướng mắc",
+          "example": "If something stops you for more than half a day, raise a blocker straight away.",
+          "exampleVi": "Nếu có gì chặn bạn hơn nửa ngày, hãy nêu vướng mắc ngay lập tức.",
+          "highlights": ["raise a blocker"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily stand-up",
+          "en": "No blockers on my side, but Hoa is waiting for the schema review, so that might become one for her.",
+          "vi": "Phía tôi không có vướng mắc nào, nhưng Hoa đang chờ review schema, nên đó có thể trở thành vướng mắc của cô ấy.",
+          "highlights": ["blockers", "one"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily stand-up",
+          "en": "My only blocker is access to the production logs; I've asked the platform team and I'm waiting for an answer.",
+          "vi": "Vướng mắc duy nhất của tôi là quyền truy cập log production; tôi đã hỏi nhóm platform và đang chờ trả lời.",
+          "highlights": ["blocker"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Before we commit to this story, let's check that there are no hidden blockers like missing test data.",
+          "vi": "Trước khi cam kết với story này, hãy kiểm tra xem có vướng mắc ẩn nào như thiếu dữ liệu kiểm thử không.",
+          "highlights": ["blockers"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Study and work",
+          "en": "When I get stuck on a task at work, I try for an hour on my own, and if it's a real blocker I ask a teammate for help.",
+          "vi": "Khi bị kẹt ở một công việc, tôi tự thử một tiếng, và nếu đó là vướng mắc thật sự thì tôi nhờ đồng nghiệp giúp.",
+          "highlights": ["blocker"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Business – innovation in companies",
+          "en": "Rigid approval procedures are a major blocker to innovation, as employees with new ideas are discouraged by long delays.",
+          "vi": "Các thủ tục phê duyệt cứng nhắc là một rào cản lớn đối với đổi mới, vì những nhân viên có ý tưởng mới bị nản lòng bởi sự chậm trễ kéo dài.",
+          "highlights": ["blocker"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a trip",
+          "en": "My passport renewal is the only blocker to booking the trip; once it arrives, we can buy the tickets.",
+          "vi": "Việc gia hạn hộ chiếu là vướng mắc duy nhất cho việc đặt chuyến đi; khi nó đến, chúng tôi có thể mua vé.",
+          "highlights": ["blocker"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "enabler",
+          "meaningVi": "yếu tố tạo điều kiện",
+          "note": "Something that makes progress possible or easier."
+        },
+        {
+          "word": "accelerator",
+          "meaningVi": "yếu tố thúc đẩy",
+          "note": "Something that speeds work up."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "block", "partOfSpeech": "VERB", "meaningVi": "chặn, cản trở" },
+    { "word": "blocker", "partOfSpeech": "NOUN", "meaningVi": "vướng mắc, thứ cản trở" },
+    { "word": "blocked", "partOfSpeech": "ADJECTIVE", "meaningVi": "bị chặn, bị kẹt" },
+    { "word": "blockage", "partOfSpeech": "NOUN", "meaningVi": "sự tắc nghẽn" },
+    { "word": "unblock", "partOfSpeech": "VERB", "meaningVi": "gỡ vướng, thông" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "have / hit a blocker",
+      "example": "We hit a blocker when the library turned out to be incompatible.",
+      "exampleVi": "Chúng tôi gặp vướng mắc khi thư viện hóa ra không tương thích."
+    },
+    {
+      "pattern": "be blocked on / by + cause",
+      "example": "I'm blocked on the approval from legal.",
+      "exampleVi": "Tôi đang bị kẹt vì chờ phê duyệt từ bộ phận pháp lý."
+    },
+    {
+      "pattern": "a blocker for + task / person",
+      "example": "This bug is a blocker for the whole release.",
+      "exampleVi": "Lỗi này là vướng mắc cho cả đợt phát hành."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I have a block in my task.",
+      "correct": "I have a blocker on my task. / I'm blocked on my task.",
+      "explanationVi": "Danh từ chỉ người/việc gây cản trở là blocker, không phải \"block\" (khối, tảng). Thêm vào đó \"on\" thường đi với task."
+    },
+    {
+      "incorrect": "I'm blocker by the review.",
+      "correct": "I'm blocked by the review.",
+      "explanationVi": "Dạng bị động dùng tính từ/phân từ \"blocked\"; \"blocker\" là danh từ."
+    },
+    {
+      "incorrect": "The blocker of the project is the budget.",
+      "correct": "The budget is a blocker for the project.",
+      "explanationVi": "Với blocker thường dùng \"a blocker for/to\" + việc bị chặn, đừng dịch \"cản trở của dự án\" bằng \"of\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "flag",
+      "explanationVi": "Blocker là cái đang cản trở. Flag là hành động nêu một vấn đề cho người khác biết. Bạn flag a blocker để mọi người biết bạn đang bị kẹt.",
+      "example": "I flagged the blocker in the channel, and the lead unblocked me within the hour."
+    },
+    {
+      "word": "heads-up",
+      "explanationVi": "Heads-up là thông báo trước về điều có thể xảy ra, chưa chắc đã cản trở công việc. Blocker là cái đã đang chặn công việc.",
+      "example": "Here's a heads-up that the staging server may go down; it isn't a blocker yet."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Common jargon in software and project teams, used in speech, stand-ups and tickets. In more formal writing, people often use obstacle, impediment or constraint.",
+  "ukUsNote": "Used the same way in British and American English. Only the pronunciation differs a little (/ˈblɒk.ər/ vs /ˈblɑː.kɚ/).",
+  "mnemonic": "Block = chặn, -er = người/vật làm việc đó. \"Blocker\" là thứ đứng chắn ngay giữa đường bạn đi.",
+  "usageNotes": [
+    "Trong stand-up, mẫu câu cố định: \"Any blockers?\" – \"No blockers\" hoặc \"I'm blocked on ...\".",
+    "Trong công cụ quản lý công việc, ticket có thể được gắn nhãn \"blocker\" hoặc \"blocked\".",
+    "Một số công cụ còn dùng \"blocker\" như mức độ nghiêm trọng cao nhất của lỗi (blocker bug)."
+  ],
+  "relatedWords": ["flag", "heads-up", "dependency", "impediment", "unblock"],
+  "tags": ["standup", "agile", "obstacle"]
+}

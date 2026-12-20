@@ -1,0 +1,278 @@
+{
+  "headword": "bandwidth",
+  "lemma": "bandwidth",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Planning",
+  "subtopic": "Capacity and workload",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˈbænd.wɪdθ/", "us": "/ˈbænd.wɪdθ/" },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": ["for", "to"],
+        "notesVi": "Danh từ không đếm được, thường không có \"a\" và không thêm -s. Hay đi với: have/lack bandwidth for something, have the bandwidth to do something."
+      },
+      "meaningVi": "Khả năng, quỹ thời gian và sức lực còn lại để nhận thêm việc.",
+      "definitionEn": "The amount of time, energy and attention a person or team has available to take on more work.",
+      "senseNoteVi": "Cách nói phổ biến trong môi trường công sở quốc tế, đặc biệt trong ngành công nghệ: \"I don't have the bandwidth\" là cách lịch sự để từ chối thêm việc mà không nói thẳng \"tôi không muốn\". Dùng cho người hoặc đội nhóm, ít khi dùng cho máy móc theo nghĩa này.",
+      "synonyms": [
+        {
+          "word": "capacity",
+          "meaningVi": "năng lực tiếp nhận (công việc)",
+          "partOfSpeech": "NOUN",
+          "note": "More neutral and formal; used for teams, departments and systems alike. Bandwidth sounds more informal and personal.",
+          "example": "The support team is at full capacity until the new hires start."
+        },
+        {
+          "word": "availability",
+          "meaningVi": "sự rảnh rỗi, có thể nhận việc",
+          "partOfSpeech": "NOUN",
+          "note": "Focuses on whether you are free at a certain time, not on how much energy you have left.",
+          "example": "Please check your availability before we schedule the workshop."
+        },
+        {
+          "word": "headroom",
+          "meaningVi": "khoảng dư (để nhận thêm việc)",
+          "partOfSpeech": "NOUN",
+          "note": "Suggests a spare margin below a limit; less common for people than bandwidth and often used for budgets or schedules.",
+          "example": "Our schedule has little headroom for unexpected requests."
+        },
+        {
+          "word": "time and energy",
+          "meaningVi": "thời gian và sức lực",
+          "partOfSpeech": "PHRASE",
+          "note": "A plain-English way to say the same thing; sounds more natural in everyday speech than bandwidth.",
+          "example": "I would love to help, but I have no time or energy left this week."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "have the bandwidth",
+          "meaningVi": "đủ sức/đủ quỹ thời gian để nhận việc",
+          "example": "I think Linh has the bandwidth to take over the onboarding project.",
+          "exampleVi": "Tôi nghĩ Linh còn đủ quỹ thời gian để nhận dự án onboarding.",
+          "highlights": ["has the bandwidth"]
+        },
+        {
+          "phrase": "lack the bandwidth",
+          "meaningVi": "không đủ sức/không đủ thời gian",
+          "example": "A small startup often lacks the bandwidth to maintain old internal tools.",
+          "exampleVi": "Một startup nhỏ thường không đủ nhân lực và thời gian để duy trì các công cụ nội bộ cũ.",
+          "highlights": ["lacks the bandwidth"]
+        },
+        {
+          "phrase": "limited bandwidth",
+          "meaningVi": "quỹ thời gian hạn chế",
+          "example": "Our team has limited bandwidth this quarter because of the migration.",
+          "exampleVi": "Quý này đội chúng tôi có quỹ thời gian hạn chế vì đang làm việc di chuyển hệ thống.",
+          "highlights": ["limited bandwidth"]
+        },
+        {
+          "phrase": "free up bandwidth",
+          "meaningVi": "giải phóng thêm thời gian và sức lực",
+          "example": "Automating the weekly report would free up bandwidth for design work.",
+          "exampleVi": "Tự động hóa báo cáo hằng tuần sẽ giải phóng thêm thời gian cho công việc thiết kế.",
+          "highlights": ["free up bandwidth"]
+        },
+        {
+          "phrase": "mental bandwidth",
+          "meaningVi": "sức lực tinh thần, khả năng tập trung còn lại",
+          "example": "Context switching drains my mental bandwidth by the afternoon.",
+          "exampleVi": "Việc chuyển đổi ngữ cảnh liên tục làm cạn sức lực tinh thần của tôi vào buổi chiều.",
+          "highlights": ["mental bandwidth"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "I'd like to help with the billing refactor, but I don't have the bandwidth until the release is out.",
+          "vi": "Tôi muốn giúp việc refactor phần thanh toán, nhưng tôi chưa đủ quỹ thời gian cho đến khi bản phát hành xong.",
+          "highlights": ["bandwidth"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "Before we commit to the new client, can we check whether the team has the bandwidth for it?",
+          "vi": "Trước khi nhận khách hàng mới, chúng ta có thể kiểm tra xem đội còn đủ sức để làm không?",
+          "highlights": ["bandwidth"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message",
+          "en": "Thanks for thinking of me! I'm stretched thin this sprint, so I don't have the bandwidth to review that PR.",
+          "vi": "Cảm ơn bạn đã nghĩ đến mình! Sprint này mình đang quá tải nên không đủ sức để review PR đó.",
+          "highlights": ["bandwidth"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Work or study",
+          "en": "At the moment I don't have much bandwidth for hobbies because my job is quite demanding.",
+          "vi": "Hiện tại tôi không còn nhiều sức lực cho sở thích vì công việc khá bận rộn.",
+          "highlights": ["bandwidth"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work-life balance",
+          "en": "Employees who work excessive hours often lack the mental bandwidth to make sound decisions.",
+          "vi": "Những nhân viên làm việc quá nhiều giờ thường không còn đủ sức lực tinh thần để đưa ra quyết định đúng đắn.",
+          "highlights": ["mental", "bandwidth"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family",
+          "en": "With a newborn at home, my sister has very little bandwidth for socialising.",
+          "vi": "Có em bé sơ sinh ở nhà, chị tôi gần như không còn sức để đi gặp gỡ bạn bè.",
+          "highlights": ["bandwidth"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "overloaded",
+          "meaningVi": "quá tải",
+          "note": "An adjective describing someone who has more work than they can handle."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": ["of"],
+        "notesVi": "Danh từ không đếm được. Thường đo bằng Mbps hoặc Gbps: a bandwidth of 100 Mbps."
+      },
+      "meaningVi": "Băng thông: lượng dữ liệu tối đa có thể truyền qua một kết nối trong một khoảng thời gian.",
+      "definitionEn": "The maximum amount of data that can pass through a network connection in a given time.",
+      "senseNoteVi": "Nghĩa kỹ thuật gốc của từ, dùng trong mạng, streaming và hạ tầng đám mây. Không nhầm với latency (độ trễ): băng thông là \"độ rộng ống\", latency là \"thời gian đi hết ống\".",
+      "synonyms": [
+        {
+          "word": "data capacity",
+          "meaningVi": "dung lượng truyền dữ liệu",
+          "partOfSpeech": "NOUN",
+          "note": "A general way to say how much data a link can carry; less precise than bandwidth in engineering talk.",
+          "example": "The old link has too little data capacity for video calls."
+        },
+        {
+          "word": "throughput",
+          "meaningVi": "thông lượng thực tế",
+          "partOfSpeech": "NOUN",
+          "note": "Not the same: bandwidth is the maximum possible, throughput is what is actually achieved in practice.",
+          "example": "Packet loss lowered the throughput well below the line's maximum."
+        },
+        {
+          "word": "data rate",
+          "meaningVi": "tốc độ truyền dữ liệu",
+          "partOfSpeech": "NOUN",
+          "note": "The speed at which data is sent; often used in specifications and close to bandwidth in meaning.",
+          "example": "The cable supports a data rate of ten gigabits per second."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "high bandwidth",
+          "meaningVi": "băng thông cao",
+          "example": "Streaming ultra-high-definition video requires a high bandwidth connection.",
+          "exampleVi": "Phát video siêu nét đòi hỏi kết nối có băng thông cao.",
+          "highlights": ["high bandwidth"]
+        },
+        {
+          "phrase": "network bandwidth",
+          "meaningVi": "băng thông mạng",
+          "example": "Large backups can use up the network bandwidth during working hours.",
+          "exampleVi": "Các bản sao lưu lớn có thể chiếm hết băng thông mạng trong giờ làm việc.",
+          "highlights": ["network bandwidth"]
+        },
+        {
+          "phrase": "consume bandwidth",
+          "meaningVi": "tiêu tốn băng thông",
+          "example": "Uncompressed images consume bandwidth and slow the page for mobile users.",
+          "exampleVi": "Hình ảnh chưa nén tiêu tốn băng thông và làm trang chậm đi với người dùng di động.",
+          "highlights": ["consume bandwidth"]
+        },
+        {
+          "phrase": "bandwidth limit",
+          "meaningVi": "giới hạn băng thông",
+          "example": "The hosting plan has a monthly bandwidth limit of two terabytes.",
+          "exampleVi": "Gói hosting có giới hạn băng thông hằng tháng là hai terabyte.",
+          "highlights": ["bandwidth limit"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture discussion",
+          "en": "Compressing the payload cut our bandwidth costs by almost a third.",
+          "vi": "Việc nén payload đã giảm chi phí băng thông của chúng tôi gần một phần ba.",
+          "highlights": ["bandwidth"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Video call",
+          "en": "The call keeps freezing, so someone on this network must be eating all the bandwidth.",
+          "vi": "Cuộc gọi cứ bị đứng, chắc có ai đó trong mạng này đang chiếm hết băng thông.",
+          "highlights": ["bandwidth"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "bandwidth", "partOfSpeech": "NOUN", "meaningVi": "băng thông; quỹ thời gian và sức lực" },
+    { "word": "broadband", "partOfSpeech": "NOUN", "meaningVi": "internet băng thông rộng" },
+    { "word": "wideband", "partOfSpeech": "ADJECTIVE", "meaningVi": "dải tần rộng" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "have/lack the bandwidth + to + infinitive",
+      "example": "We don't have the bandwidth to support another platform.",
+      "exampleVi": "Chúng tôi không đủ nguồn lực để hỗ trợ thêm một nền tảng nữa."
+    },
+    {
+      "pattern": "have (no/limited) bandwidth + for + noun",
+      "example": "She has limited bandwidth for new requests this week.",
+      "exampleVi": "Tuần này cô ấy còn rất ít quỹ thời gian cho các yêu cầu mới."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I have many bandwidths this week.",
+      "correct": "I have a lot of bandwidth this week.",
+      "explanationVi": "Bandwidth là danh từ không đếm được, không thêm -s. Dùng \"a lot of / more / less bandwidth\"."
+    },
+    {
+      "incorrect": "I don't have bandwidth to do it.",
+      "correct": "I don't have the bandwidth to do it.",
+      "explanationVi": "Trong cấu trúc này người bản ngữ thường dùng mạo từ \"the\" trước bandwidth khi nói về khả năng nhận một việc cụ thể."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "capacity",
+      "explanationVi": "Capacity trung tính và dùng được cho cả hệ thống lẫn con người; bandwidth mang sắc thái thân mật, nói về sức lực còn lại của một người hoặc đội trong công việc hằng ngày.",
+      "example": "The data centre is running at maximum capacity."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Business jargon, very common in tech and corporate settings. In formal writing prefer \"capacity\" or \"resources\".",
+  "ukUsNote": "Same spelling and pronunciation in British and American English. The workplace sense is especially common in American business English but is widely understood in international teams.",
+  "mnemonic": "Hình dung \"băng\" (band) là dải đường, \"width\" là chiều rộng: đường càng rộng thì chở được càng nhiều. Người cũng vậy, \"đường rộng\" thì nhận thêm được nhiều việc.",
+  "usageNotes": [
+    "Nói \"I don't have the bandwidth\" nghe mềm hơn và chuyên nghiệp hơn \"I'm too busy\" hoặc \"I can't\".",
+    "Nghĩa kỹ thuật (băng thông mạng) và nghĩa công sở (quỹ thời gian) cùng tồn tại; ngữ cảnh luôn cho biết đang nói nghĩa nào."
+  ],
+  "relatedWords": ["capacity", "workload", "throughput", "latency", "overloaded"],
+  "tags": ["workload", "planning", "networking"]
+}

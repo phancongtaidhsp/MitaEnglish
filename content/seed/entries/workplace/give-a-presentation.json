@@ -1,0 +1,193 @@
+{
+  "headword": "give a presentation",
+  "lemma": "give a presentation",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Presentations",
+  "subtopic": "Speaking to an audience",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌɡɪv ə ˌprez.ənˈteɪ.ʃən/", "us": "/ˌɡɪv ə ˌprez.ənˈteɪ.ʃən/" },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "gives a presentation",
+          "pastSimple": "gave a presentation",
+          "pastParticiple": "given a presentation",
+          "presentParticiple": "giving a presentation",
+          "irregular": true
+        },
+        "prepositions": ["on", "about", "to"],
+        "notesVi": "Give là động từ bất quy tắc: give – gave – given. Giới từ: give a presentation on/about a topic, give a presentation to the board. Cũng có thể nói \"make a presentation\" hoặc \"deliver a presentation\"; \"do a presentation\" thân mật hơn."
+      },
+      "meaningVi": "Thuyết trình, trình bày một bài nói có chuẩn bị (thường kèm slide) trước người nghe.",
+      "definitionEn": "To stand in front of a group and talk about a subject you have prepared, often with slides.",
+      "senseNoteVi": "Cách nói tự nhiên và phổ biến nhất cho hành động thuyết trình trong công việc và học tập. Đi với chủ đề: give a presentation on cloud costs. Người nghe là to + audience. Không nói \"do a presentation\" trong văn viết trang trọng.",
+      "synonyms": [
+        {
+          "word": "deliver a presentation",
+          "meaningVi": "trình bày bài thuyết trình",
+          "partOfSpeech": "COLLOCATION",
+          "note": "More formal; stresses the performance of the talk. Common in written reports and job descriptions.",
+          "example": "She will deliver a presentation to the board next Thursday."
+        },
+        {
+          "word": "make a presentation",
+          "meaningVi": "thực hiện bài thuyết trình",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Very close in meaning; British English often prefers \"give\", while \"make\" is common in business American English too.",
+          "example": "Each team must make a presentation at the end of the workshop."
+        },
+        {
+          "word": "present",
+          "meaningVi": "trình bày",
+          "partOfSpeech": "VERB",
+          "note": "A single verb with the same idea; can also take an object directly (present the results) which \"give a presentation\" cannot.",
+          "example": "I will present the new architecture at tomorrow's demo."
+        },
+        {
+          "word": "do a talk",
+          "meaningVi": "nói chuyện, thuyết trình",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Informal and often shorter or less structured than a presentation; not suitable for formal writing.",
+          "example": "Minh agreed to do a talk about observability at the meetup."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "give a presentation on",
+          "meaningVi": "thuyết trình về (chủ đề)",
+          "example": "Hana gave a presentation on how we cut our cloud bill.",
+          "exampleVi": "Hana đã thuyết trình về cách chúng tôi cắt giảm hóa đơn đám mây.",
+          "highlights": ["gave a presentation on"]
+        },
+        {
+          "phrase": "give a presentation to",
+          "meaningVi": "thuyết trình trước (người nghe)",
+          "example": "I'm giving a presentation to the product team after lunch.",
+          "exampleVi": "Sau bữa trưa tôi sẽ thuyết trình trước nhóm sản phẩm.",
+          "highlights": ["giving a presentation to"]
+        },
+        {
+          "phrase": "give a short presentation",
+          "meaningVi": "thuyết trình ngắn",
+          "example": "Each candidate has to give a short presentation as part of the interview.",
+          "exampleVi": "Mỗi ứng viên phải thuyết trình ngắn như một phần của buổi phỏng vấn.",
+          "highlights": ["give a short presentation"]
+        },
+        {
+          "phrase": "give a live presentation",
+          "meaningVi": "thuyết trình trực tiếp",
+          "example": "It is more stressful to give a live presentation than to record a video.",
+          "exampleVi": "Thuyết trình trực tiếp căng thẳng hơn là quay video.",
+          "highlights": ["give a live presentation"]
+        },
+        {
+          "phrase": "prepare for a presentation",
+          "meaningVi": "chuẩn bị cho một bài thuyết trình",
+          "example": "I spent two evenings preparing for a presentation that only lasted ten minutes.",
+          "exampleVi": "Tôi mất hai buổi tối chuẩn bị cho bài thuyết trình chỉ kéo dài mười phút.",
+          "highlights": ["preparing for a presentation"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team meeting",
+          "en": "Could you give a presentation on the incident at Friday's engineering all-hands?",
+          "vi": "Bạn có thể thuyết trình về sự cố đó trong buổi all-hands kỹ thuật hôm thứ Sáu không?",
+          "highlights": ["give a presentation"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "My manager asked me to give a presentation to the client about our rollout plan.",
+          "vi": "Quản lý đã nhờ tôi thuyết trình trước khách hàng về kế hoạch triển khai của chúng tôi.",
+          "highlights": ["give a presentation"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint demo",
+          "en": "Whoever gave the presentation last sprint should share the slides in the channel.",
+          "vi": "Ai thuyết trình ở sprint trước thì nên chia sẻ slide trong kênh chung.",
+          "highlights": ["gave the presentation"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you spoke in front of people",
+          "en": "I once had to give a presentation to about fifty colleagues, and my hands were shaking at the start.",
+          "vi": "Có lần tôi phải thuyết trình trước khoảng năm mươi đồng nghiệp, và lúc đầu tay tôi run.",
+          "highlights": ["give a presentation"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education",
+          "en": "Students who give regular presentations in class tend to build confidence in public speaking.",
+          "vi": "Những sinh viên thường xuyên thuyết trình trên lớp có xu hướng xây dựng được sự tự tin khi nói trước đám đông.",
+          "highlights": ["give", "presentations"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "School and family",
+          "en": "My niece is nervous because she has to give a presentation about volcanoes tomorrow.",
+          "vi": "Cháu gái tôi đang lo vì ngày mai bạn ấy phải thuyết trình về núi lửa.",
+          "highlights": ["give a presentation"]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    { "word": "present", "partOfSpeech": "VERB", "meaningVi": "trình bày, thuyết trình" },
+    { "word": "presentation", "partOfSpeech": "NOUN", "meaningVi": "bài thuyết trình; sự trình bày" },
+    { "word": "presenter", "partOfSpeech": "NOUN", "meaningVi": "người thuyết trình" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "give a presentation + on/about + topic",
+      "example": "She gave a presentation on accessibility.",
+      "exampleVi": "Cô ấy đã thuyết trình về khả năng tiếp cận."
+    },
+    {
+      "pattern": "give + audience + a presentation",
+      "example": "Can you give the new hires a presentation about our tools?",
+      "exampleVi": "Bạn có thể thuyết trình cho các nhân viên mới về công cụ của chúng ta không?"
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will give presentation tomorrow.",
+      "correct": "I will give a presentation tomorrow.",
+      "explanationVi": "Presentation ở nghĩa này là danh từ đếm được nên cần mạo từ (a/the) hoặc dạng số nhiều. Tiếng Việt không có mạo từ nên người học hay bỏ sót."
+    },
+    {
+      "incorrect": "Yesterday I gave a presentation about to our new project.",
+      "correct": "Yesterday I gave a presentation about our new project.",
+      "explanationVi": "Sau \"about\" là danh từ chỉ chủ đề, không thêm \"to\". Người nghe mới đi với \"to\": gave a presentation to the board about our new project."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "give a speech",
+      "explanationVi": "A speech là bài phát biểu thường không có slide, nặng về cảm xúc hoặc nghi lễ (đám cưới, lễ tốt nghiệp). A presentation thiên về thông tin, dữ liệu, thường dùng slide.",
+      "example": "He gave a short speech at his sister's wedding."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and suitable for every situation. \"Deliver a presentation\" is slightly more formal; \"do a presentation\" is casual.",
+  "ukUsNote": "Both varieties use \"give a presentation\". In American English \"make a presentation\" and \"do a presentation\" are a little more common than in British English.",
+  "mnemonic": "\"Give\" = trao tặng: bạn đang \"trao\" thông tin cho khán giả, nên động từ đi với presentation là give chứ không phải do hay make trong văn trang trọng.",
+  "usageNotes": [
+    "Cấu trúc thường gặp trong lịch họp: \"Who is giving the presentation?\" và \"I'll give you a quick presentation of the results.\"",
+    "Thêm tính từ mô tả độ dài hoặc kiểu: short, brief, live, technical, 10-minute."
+  ],
+  "relatedWords": ["slide deck", "audience", "speaker notes", "demo", "keynote"],
+  "tags": ["presentation", "communication"]
+}

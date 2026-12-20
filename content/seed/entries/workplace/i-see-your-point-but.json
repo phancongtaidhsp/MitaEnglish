@@ -1,0 +1,228 @@
+{
+  "headword": "I see your point, but",
+  "lemma": "I see your point, but",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Disagreeing politely",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/aɪ ˌsiː jɔː ˈpɔɪnt bət/",
+    "us": "/aɪ ˌsiː jɚ ˈpɔɪnt bət/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": [],
+        "notesVi": "Cụm cố định dùng khi mở đầu câu phản biện. Có thể thêm yes/well ở đầu và chuyển I thành \"I do see your point\" để nhấn mạnh. Theo sau but là quan điểm khác hoặc lo ngại."
+      },
+      "meaningVi": "Tôi hiểu ý bạn, nhưng... (công nhận ý kiến người kia trước khi đưa ra ý kiến khác).",
+      "definitionEn": "A phrase used to show that you understand someone's argument before politely giving a different view.",
+      "senseNoteVi": "Dùng trong họp và thảo luận để phản biện một cách mềm mỏng: công nhận trước, rồi đưa ra lo ngại hoặc giải pháp khác. Gần với I take your point, but nhưng phổ biến hơn trong hội thoại hằng ngày ở công sở.",
+      "synonyms": [
+        {
+          "word": "That's a fair point, but",
+          "meaningVi": "Đó là ý hợp lý, nhưng...",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Slightly stronger acknowledgement; it says the point is reasonable, not only understood.",
+          "example": "That's a fair point, but we still need a rollback plan."
+        },
+        {
+          "word": "I hear what you're saying, but",
+          "meaningVi": "Tôi nghe bạn nói, nhưng...",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Conversational and friendly; in some settings it can sound as if you are not really convinced.",
+          "example": "I hear what you're saying, but the timeline is very tight."
+        },
+        {
+          "word": "I understand where you're coming from, but",
+          "meaningVi": "Tôi hiểu lập trường của bạn, nhưng...",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Warmer and more personal because it shows you understand the reasons behind the view.",
+          "example": "I understand where you're coming from, but the client has already approved the old design."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "I see your point, but I think...",
+          "meaningVi": "Tôi hiểu ý bạn, nhưng tôi nghĩ...",
+          "example": "I see your point, but I think we should test it first.",
+          "exampleVi": "Tôi hiểu ý bạn, nhưng tôi nghĩ chúng ta nên thử trước.",
+          "highlights": [
+            "I see your point, but I think"
+          ]
+        },
+        {
+          "phrase": "I do see your point, but",
+          "meaningVi": "Tôi thực sự hiểu ý bạn, nhưng",
+          "example": "I do see your point, but the budget is fixed.",
+          "exampleVi": "Tôi thực sự hiểu ý bạn, nhưng ngân sách đã cố định.",
+          "highlights": [
+            "I do see your point, but"
+          ]
+        },
+        {
+          "phrase": "I see your point, but the problem is...",
+          "meaningVi": "Tôi hiểu ý bạn, nhưng vấn đề là...",
+          "example": "I see your point, but the problem is the deadline.",
+          "exampleVi": "Tôi hiểu ý bạn, nhưng vấn đề là hạn chót.",
+          "highlights": [
+            "I see your point, but the problem is"
+          ]
+        },
+        {
+          "phrase": "Yes, I see your point, but...",
+          "meaningVi": "Vâng, tôi hiểu ý bạn, nhưng...",
+          "example": "Yes, I see your point, but have we checked the cost?",
+          "exampleVi": "Vâng, tôi hiểu ý bạn, nhưng chúng ta đã kiểm tra chi phí chưa?",
+          "highlights": [
+            "Yes, I see your point, but"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "I see your point, but if we skip the load test, we may only find the bottleneck after the launch.",
+          "vi": "Tôi hiểu ý anh, nhưng nếu bỏ qua bài load test, có thể chúng ta chỉ phát hiện ra điểm nghẽn sau khi ra mắt.",
+          "highlights": [
+            "I see your point, but"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Client meeting",
+          "en": "I see your point, but the client asked for the report by Thursday, so we can't wait for the new data.",
+          "vi": "Tôi hiểu ý chị, nhưng khách hàng yêu cầu báo cáo vào thứ Năm, nên chúng ta không thể chờ dữ liệu mới.",
+          "highlights": [
+            "I see your point, but"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Transport",
+          "en": "I see your point, but I'd say taking the bus is still cheaper than owning a motorbike in a city like Da Nang.",
+          "vi": "Tôi hiểu ý bạn, nhưng tôi cho rằng đi xe buýt vẫn rẻ hơn sở hữu một chiếc xe máy ở thành phố như Đà Nẵng.",
+          "highlights": [
+            "I see your point, but"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Travel and environment",
+          "en": "Some people will respond, \"I see your point, but cheap flights make travel affordable for everyone,\" and this concern deserves attention.",
+          "vi": "Một số người sẽ đáp: \"Tôi hiểu ý bạn, nhưng vé máy bay giá rẻ giúp mọi người có thể đi du lịch\", và mối quan ngại này đáng được quan tâm.",
+          "highlights": [
+            "I see your point, but"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Friends",
+          "en": "I see your point, but we've eaten there twice this week, so let's try somewhere new.",
+          "vi": "Tôi hiểu ý bạn, nhưng tuần này mình đã ăn ở đó hai lần rồi, nên hãy thử chỗ khác đi.",
+          "highlights": [
+            "I see your point, but"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "I couldn't agree more",
+          "meaningVi": "Tôi hoàn toàn đồng ý",
+          "note": "Used to show total agreement."
+        },
+        {
+          "word": "Exactly",
+          "meaningVi": "Chính xác",
+          "note": "Used to confirm that you share the same view."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "point",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "ý kiến, luận điểm"
+    },
+    {
+      "word": "see",
+      "partOfSpeech": "VERB",
+      "meaningVi": "hiểu, nhìn thấy"
+    },
+    {
+      "word": "pointed",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "sắc bén, thẳng thắn"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "I see your point, but + clause",
+      "example": "I see your point, but it will cost more.",
+      "exampleVi": "Tôi hiểu ý bạn, nhưng nó sẽ tốn kém hơn."
+    },
+    {
+      "pattern": "I see your / that point, but + I'd suggest...",
+      "example": "I see that point, but I'd suggest a smaller pilot.",
+      "exampleVi": "Tôi hiểu ý đó, nhưng tôi đề xuất một đợt thử nhỏ hơn."
+    },
+    {
+      "pattern": "I do see your point, but...",
+      "example": "I do see your point, but time is limited.",
+      "exampleVi": "Tôi thực sự hiểu ý bạn, nhưng thời gian có hạn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I see your point but.",
+      "correct": "I see your point, but we need more time.",
+      "explanationVi": "But cần một mệnh đề theo sau; nếu dừng ở but thì câu chưa hoàn chỉnh."
+    },
+    {
+      "incorrect": "I see you point, but",
+      "correct": "I see your point, but",
+      "explanationVi": "Dùng your (sở hữu), không dùng you."
+    },
+    {
+      "incorrect": "I saw your point, but I disagree to it.",
+      "correct": "I see your point, but I disagree with it.",
+      "explanationVi": "Dùng thì hiện tại đơn khi đang thảo luận, và disagree đi với with."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "I take your point, but",
+      "explanationVi": "Nghĩa gần như tương đương nhưng I take your point trang trọng hơn và hơi mang sắc thái Anh; I see your point phổ biến hơn trong họp hằng ngày.",
+      "example": "Cả hai dùng để công nhận trước khi phản biện, nhưng chọn cụm phù hợp mức độ trang trọng của cuộc họp."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Phù hợp họp, email và hội thoại hằng ngày. Hiệu quả khi theo sau là một lý do cụ thể thay vì chỉ phản đối chung chung.",
+  "ukUsNote": "Dùng được cả ở Anh và Mỹ; người Anh có thể ưa I take your point hơn trong bối cảnh trang trọng.",
+  "mnemonic": "See (thấy) your point (ý của bạn): bạn thừa nhận mình đã thấy ý đó, rồi dùng but để quay sang ý khác.",
+  "usageNotes": [
+    "Cấu trúc hiệu quả: công nhận (I see your point) + but + lý do + đề xuất.",
+    "Đừng lạm dụng: nếu nói liên tục, đối phương có thể cảm thấy bạn không thực sự lắng nghe."
+  ],
+  "relatedWords": [
+    "I take your point, but",
+    "fair enough",
+    "I hear you",
+    "push back"
+  ],
+  "tags": [
+    "meetings",
+    "disagreement",
+    "expression"
+  ]
+}

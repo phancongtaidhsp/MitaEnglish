@@ -1,0 +1,248 @@
+{
+  "headword": "edge case",
+  "lemma": "edge case",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Testing",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈedʒ ˌkeɪs/",
+    "us": "/ˈedʒ ˌkeɪs/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "of",
+          "for",
+          "in"
+        ],
+        "notesVi": "Danh từ đếm được: an edge case / edge cases. Hay dùng: handle an edge case, an edge case for/in + chức năng. Có thể viết dạng gạch nối khi làm tính từ: an edge-case scenario.",
+        "plural": "edge cases"
+      },
+      "meaningVi": "Trường hợp biên: tình huống hiếm hoặc cực đoan, nằm ở giới hạn của những gì hệ thống được thiết kế để xử lý, nên dễ phát sinh lỗi.",
+      "definitionEn": "An unusual situation at the extreme limit of what a system or rule is expected to handle, which people often forget to consider.",
+      "senseNoteVi": "Trong lập trình thường là giá trị đầu vào ở biên (danh sách rỗng, số 0, chuỗi rất dài, ngày 29/2). Ngoài lập trình, dùng cho tình huống hiếm gặp không nằm trong quy tắc thông thường.",
+      "synonyms": [
+        {
+          "word": "corner case",
+          "meaningVi": "trường hợp góc",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Often a combination of several unusual conditions at once, while an edge case usually involves one extreme value; many engineers use them interchangeably.",
+          "example": "The crash only appears in a corner case where the user is offline and changes timezone."
+        },
+        {
+          "word": "boundary case",
+          "meaningVi": "trường hợp ở ranh giới",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Stresses a value exactly on the border of an allowed range, such as 0 or the maximum; narrower than an edge case.",
+          "example": "Test the boundary case where the discount is exactly 100 percent."
+        },
+        {
+          "word": "special case",
+          "meaningVi": "trường hợp đặc biệt",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Any situation that needs different handling from the normal one; it does not have to be rare or extreme.",
+          "example": "Orders from government clients are a special case with their own tax rules."
+        },
+        {
+          "word": "outlier",
+          "meaningVi": "giá trị ngoại lai",
+          "partOfSpeech": "NOUN",
+          "note": "A data point far from the rest, used mainly in statistics; an edge case is a situation to be handled, not just a number.",
+          "example": "One outlier in the data pushed the average response time way up."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "handle edge cases",
+          "meaningVi": "xử lý các trường hợp biên",
+          "example": "Good error handling means we can handle edge cases without crashing.",
+          "exampleVi": "Xử lý lỗi tốt nghĩa là chúng ta có thể xử lý các trường hợp biên mà không bị crash.",
+          "highlights": [
+            "handle edge cases"
+          ]
+        },
+        {
+          "phrase": "cover edge cases",
+          "meaningVi": "bao phủ các trường hợp biên (trong test)",
+          "example": "The unit tests cover the main flow but not the edge cases.",
+          "exampleVi": "Các unit test bao phủ luồng chính nhưng chưa bao phủ các trường hợp biên.",
+          "highlights": [
+            "edge cases"
+          ]
+        },
+        {
+          "phrase": "an obscure edge case",
+          "meaningVi": "một trường hợp biên rất hiếm gặp",
+          "example": "The bug turned out to be an obscure edge case that only happens on leap days.",
+          "exampleVi": "Hóa ra lỗi là một trường hợp biên rất hiếm, chỉ xảy ra vào ngày nhuận.",
+          "highlights": [
+            "an obscure edge case"
+          ]
+        },
+        {
+          "phrase": "miss an edge case",
+          "meaningVi": "bỏ sót một trường hợp biên",
+          "example": "I think we missed an edge case when the cart is empty.",
+          "exampleVi": "Mình nghĩ chúng ta đã bỏ sót một trường hợp biên khi giỏ hàng trống.",
+          "highlights": [
+            "missed an edge case"
+          ]
+        },
+        {
+          "phrase": "think of edge cases",
+          "meaningVi": "nghĩ ra các trường hợp biên",
+          "example": "Can you think of any edge cases we haven't discussed yet?",
+          "exampleVi": "Bạn có nghĩ ra trường hợp biên nào mà chúng ta chưa bàn tới không?",
+          "highlights": [
+            "edge cases"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "This works for normal input, but what happens in the edge case where the list is empty?",
+          "vi": "Đoạn này chạy ổn với dữ liệu bình thường, nhưng điều gì xảy ra trong trường hợp biên khi danh sách rỗng?",
+          "highlights": [
+            "edge case"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement clarification",
+          "en": "Before we estimate, can we list the edge cases, such as refunds after the billing date?",
+          "vi": "Trước khi ước lượng, chúng ta liệt kê các trường hợp biên được không, ví dụ hoàn tiền sau ngày thanh toán?",
+          "highlights": [
+            "edge cases"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Bug triage",
+          "en": "Most users never see this error; it's an edge case, so I'd fix it after the release.",
+          "vi": "Hầu hết người dùng không bao giờ gặp lỗi này; đây là trường hợp biên nên tôi sẽ sửa sau khi release.",
+          "highlights": [
+            "edge case"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a problem you solved",
+          "en": "The hardest part was an edge case I hadn't imagined, a customer whose name contained only one letter.",
+          "vi": "Phần khó nhất là một trường hợp biên mà tôi chưa hề tưởng tượng ra: một khách hàng có tên chỉ gồm một chữ cái.",
+          "highlights": [
+            "edge case"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Law and public policy",
+          "en": "Laws cannot anticipate every edge case, so judges need some flexibility to interpret them fairly.",
+          "vi": "Luật không thể lường trước mọi trường hợp biên, vì vậy thẩm phán cần có sự linh hoạt để diễn giải công bằng.",
+          "highlights": [
+            "edge case"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel planning",
+          "en": "Our flight times were an edge case for the airport shuttle, which stops running at midnight.",
+          "vi": "Giờ bay của chúng tôi là một trường hợp đặc biệt đối với xe đưa đón sân bay, vì xe ngừng chạy lúc nửa đêm.",
+          "highlights": [
+            "edge case"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "common case",
+          "meaningVi": "trường hợp phổ biến",
+          "note": "The typical situation that most users meet."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "edge case",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "trường hợp biên"
+    },
+    {
+      "word": "edge",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "rìa, biên"
+    },
+    {
+      "word": "case",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "trường hợp"
+    },
+    {
+      "word": "boundary",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "ranh giới"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "an edge case + where/when + clause",
+      "example": "It's an edge case where two users book the last seat at the same time.",
+      "exampleVi": "Đó là trường hợp biên khi hai người dùng đặt chiếc ghế cuối cùng cùng lúc."
+    },
+    {
+      "pattern": "handle/cover/miss + edge cases",
+      "example": "The validation layer should cover the edge cases we found during testing.",
+      "exampleVi": "Lớp kiểm tra dữ liệu nên bao phủ các trường hợp biên mà chúng ta tìm thấy khi test."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This is an edge-case. (as a noun)",
+      "correct": "This is an edge case.",
+      "explanationVi": "Khi là danh từ viết rời: edge case. Chỉ dùng gạch nối khi đứng trước danh từ khác: an edge-case scenario."
+    },
+    {
+      "incorrect": "We tested all the edges case.",
+      "correct": "We tested all the edge cases.",
+      "explanationVi": "Edge là danh từ bổ nghĩa nên giữ dạng số ít; chỉ case có -s: edge cases."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "use case",
+      "explanationVi": "Use case là một kịch bản sử dụng bình thường của sản phẩm, còn edge case là tình huống hiếm hoặc cực đoan.",
+      "example": "Searching by name is the main use case; searching with emoji is an edge case."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard in engineering, QA and product discussions; also understood in business and law to mean a rare situation a rule did not foresee.",
+  "ukUsNote": "No difference between British and American English.",
+  "mnemonic": "Edge = mép, rìa. Hãy tưởng tượng một chiếc bàn: dữ liệu bình thường nằm giữa bàn, còn edge case là thứ đặt sát mép và dễ rơi xuống nhất.",
+  "usageNotes": [
+    "Khi review code, hỏi \"What about the edge cases?\" là cách lịch sự để nhắc đồng nghiệp kiểm tra giá trị rỗng, âm, rất lớn.",
+    "Edge case khác với bug: nó là tình huống cần xem xét, có thể gây ra bug nếu bị bỏ sót."
+  ],
+  "relatedWords": [
+    "corner case",
+    "boundary value",
+    "unit test",
+    "validation"
+  ],
+  "tags": [
+    "testing",
+    "qa",
+    "quality"
+  ]
+}

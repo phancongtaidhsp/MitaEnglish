@@ -1,0 +1,206 @@
+{
+  "headword": "negotiate",
+  "lemma": "negotiate",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Negotiation",
+  "subtopic": "Reaching an agreement",
+  "priority": 5,
+  "pronunciation": { "uk": "/nɪˈɡəʊ.ʃi.eɪt/", "us": "/nɪˈɡoʊ.ʃi.eɪt/" },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "negotiates",
+          "pastSimple": "negotiated",
+          "pastParticiple": "negotiated",
+          "presentParticiple": "negotiating",
+          "irregular": false
+        },
+        "prepositions": ["with", "for", "over"],
+        "notesVi": "Vừa là ngoại động từ (negotiate a contract / the terms) vừa là nội động từ (negotiate with the supplier). Giới từ: negotiate with + người, negotiate for + thứ muốn đạt được, negotiate over + vấn đề đang tranh luận. Không nói \"negotiate about\" cho tân ngữ trực tiếp."
+      },
+      "meaningVi": "Đàm phán, thương lượng với người khác để đạt được thỏa thuận mà cả hai bên chấp nhận.",
+      "definitionEn": "To talk with another person or group in order to reach an agreement about the terms of something, such as a price, a plan or a deadline.",
+      "senseNoteVi": "Tập trung vào quá trình trao đổi qua lại để đi đến thỏa thuận (hợp đồng, điều khoản, giá, thời hạn). Nói chung hơn nhiều so với cụm cố định negotiate a salary. Mỗi bên thường phải nhượng bộ một phần.",
+      "synonyms": [
+        {
+          "word": "bargain",
+          "meaningVi": "mặc cả",
+          "partOfSpeech": "VERB",
+          "note": "Usually about price in trading or shopping; it sounds informal and less serious than negotiating a contract.",
+          "example": "She bargained with the stallholder until he lowered the price."
+        },
+        {
+          "word": "haggle",
+          "meaningVi": "kỳ kèo mặc cả",
+          "partOfSpeech": "VERB",
+          "note": "Informal and suggests a long, sometimes annoying argument about a small price difference.",
+          "example": "We haggled over the cost of the motorbike rental."
+        },
+        {
+          "word": "broker",
+          "meaningVi": "môi giới, làm trung gian để đạt thỏa thuận",
+          "partOfSpeech": "VERB",
+          "note": "Means to arrange a deal between other people or groups, often in politics or business, not to take part in the talks yourself.",
+          "example": "The UN helped to broker a ceasefire between the two sides."
+        },
+        {
+          "word": "hammer out",
+          "meaningVi": "bàn bạc để chốt được",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; focuses on the effort of working out the final details of a deal after hard discussion.",
+          "example": "After two long meetings, they hammered out an agreement on the delivery dates."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "negotiate a contract",
+          "meaningVi": "đàm phán hợp đồng",
+          "example": "Our legal team is negotiating a contract with the cloud provider.",
+          "exampleVi": "Nhóm pháp lý của chúng tôi đang đàm phán hợp đồng với nhà cung cấp đám mây.",
+          "highlights": ["negotiating a contract"]
+        },
+        {
+          "phrase": "negotiate the terms",
+          "meaningVi": "đàm phán các điều khoản",
+          "example": "We can negotiate the terms of the licence once you have seen the demo.",
+          "exampleVi": "Chúng ta có thể đàm phán các điều khoản của giấy phép sau khi bạn xem bản demo.",
+          "highlights": ["negotiate the terms"]
+        },
+        {
+          "phrase": "negotiate with",
+          "meaningVi": "đàm phán với",
+          "example": "It took three weeks to negotiate with the landlord about the lease.",
+          "exampleVi": "Mất ba tuần để thương lượng với chủ nhà về hợp đồng thuê.",
+          "highlights": ["negotiate with"]
+        },
+        {
+          "phrase": "negotiate a deal",
+          "meaningVi": "thương lượng một thỏa thuận",
+          "example": "She negotiated a deal that gives us a discount if we pay annually.",
+          "exampleVi": "Cô ấy đã thương lượng được một thỏa thuận cho chúng tôi giảm giá nếu trả theo năm.",
+          "highlights": ["negotiated a deal"]
+        },
+        {
+          "phrase": "willing to negotiate",
+          "meaningVi": "sẵn sàng thương lượng",
+          "example": "The supplier is willing to negotiate if we order in bulk.",
+          "exampleVi": "Nhà cung cấp sẵn sàng thương lượng nếu chúng ta đặt hàng số lượng lớn.",
+          "highlights": ["willing to negotiate"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a vendor",
+          "en": "We would like to negotiate the support terms before signing, because four-hour response times are too slow for us.",
+          "vi": "Chúng tôi muốn đàm phán điều khoản hỗ trợ trước khi ký, vì thời gian phản hồi bốn giờ là quá chậm với chúng tôi.",
+          "highlights": ["negotiate"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project management",
+          "en": "I negotiated a two-week extension with the client by showing them what we could deliver safely.",
+          "vi": "Tôi đã thương lượng gia hạn hai tuần với khách hàng bằng cách cho họ thấy những gì chúng ta có thể bàn giao an toàn.",
+          "highlights": ["negotiated"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Requirement clarification",
+          "en": "If the scope is too big, we can negotiate with the product owner and move some features to the next release.",
+          "vi": "Nếu phạm vi quá lớn, chúng ta có thể thương lượng với product owner và chuyển một vài tính năng sang bản phát hành tiếp theo.",
+          "highlights": ["negotiate"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Skills for work",
+          "en": "I think negotiating is a skill you learn by practice, like when I bargain for a better price at the market.",
+          "vi": "Tôi nghĩ đàm phán là kỹ năng học được qua thực hành, như khi tôi mặc cả để có giá tốt hơn ở chợ.",
+          "highlights": ["negotiating"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "International relations",
+          "en": "Countries that negotiate openly over trade disputes are less likely to damage their long-term partnerships.",
+          "vi": "Những quốc gia đàm phán cởi mở về các tranh chấp thương mại ít có khả năng làm tổn hại quan hệ đối tác lâu dài.",
+          "highlights": ["negotiate"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Parenting",
+          "en": "My little brother tried to negotiate an extra hour of gaming time by promising to finish his homework first.",
+          "vi": "Em trai tôi cố thương lượng thêm một tiếng chơi game bằng cách hứa làm xong bài tập trước.",
+          "highlights": ["negotiate"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "refuse to talk",
+          "meaningVi": "từ chối đàm phán",
+          "note": "To decline to discuss the issue at all."
+        },
+        {
+          "word": "dictate",
+          "meaningVi": "áp đặt",
+          "note": "To decide the terms alone and tell the other side to accept them."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "negotiate", "partOfSpeech": "VERB", "meaningVi": "đàm phán" },
+    { "word": "negotiation", "partOfSpeech": "NOUN", "meaningVi": "cuộc đàm phán" },
+    { "word": "negotiator", "partOfSpeech": "NOUN", "meaningVi": "người đàm phán" },
+    { "word": "negotiable", "partOfSpeech": "ADJECTIVE", "meaningVi": "có thể thương lượng" },
+    { "word": "non-negotiable", "partOfSpeech": "ADJECTIVE", "meaningVi": "không thể thương lượng" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "negotiate + (the) terms / a deal / a contract + with + person",
+      "example": "They negotiated a new contract with their biggest customer.",
+      "exampleVi": "Họ đã đàm phán một hợp đồng mới với khách hàng lớn nhất."
+    },
+    {
+      "pattern": "negotiate with + person + over / for + something",
+      "example": "The union is negotiating with management over working hours.",
+      "exampleVi": "Công đoàn đang đàm phán với ban quản lý về giờ làm việc."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We need to negotiate about the contract.",
+      "correct": "We need to negotiate the contract. / We need to negotiate about the contract terms with them.",
+      "explanationVi": "Negotiate là ngoại động từ nên có thể đi thẳng với tân ngữ (negotiate the contract); thêm about không sai hoàn toàn nhưng dễ gây lỗi và nghe thiếu tự nhiên."
+    },
+    {
+      "incorrect": "I will negotiate to him tomorrow.",
+      "correct": "I will negotiate with him tomorrow.",
+      "explanationVi": "Người cùng đàm phán đi với giới từ with, không dùng to."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "discuss",
+      "explanationVi": "Discuss chỉ là trao đổi, bàn luận; negotiate có mục tiêu đạt một thỏa thuận và thường kèm sự nhượng bộ hai bên.",
+      "example": "We discussed the new schedule, but we have not negotiated the deadline yet."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and widely used in business, politics and everyday life. In daily life people also use \"bargain\" or \"haggle\" for price talks.",
+  "ukUsNote": "No difference in meaning. The US pronunciation of the vowel in the second syllable is /oʊ/, the UK one is /əʊ/.",
+  "mnemonic": "Negotiate: \"nê-gô-shi-ết\" — hình dung hai bên cùng \"gô\" (đi) về phía nhau để gặp nhau ở giữa.",
+  "usageNotes": [
+    "Dạng tính từ negotiable thường dùng với giá: \"The price is negotiable.\"; non-negotiable nói về điều không thể thay đổi: \"Safety is non-negotiable.\"",
+    "Negotiate cũng có nghĩa là vượt qua chỗ khó (negotiate a sharp bend), nhưng nghĩa này ít dùng trong công việc."
+  ],
+  "relatedWords": ["negotiation", "compromise", "concession", "bargain", "bottom line"],
+  "tags": ["negotiation", "business", "agreement"]
+}

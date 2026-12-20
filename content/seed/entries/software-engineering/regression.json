@@ -1,0 +1,402 @@
+{
+  "headword": "regression",
+  "lemma": "regression",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Testing",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/rɪˈɡreʃ.ən/",
+    "us": "/rɪˈɡreʃ.ən/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "in",
+          "of",
+          "from"
+        ],
+        "notesVi": "Đếm được khi chỉ một lỗi cụ thể: a regression in the search feature / regressions after the upgrade. Bổ nghĩa: a regression bug, regression testing. Động từ liên quan: regress (ít dùng); phổ biến hơn: \"introduce a regression\".",
+        "plural": "regressions"
+      },
+      "meaningVi": "Lỗi hồi quy: một chức năng từng hoạt động đúng nay hỏng lại sau khi có thay đổi mới trong code hoặc hệ thống.",
+      "definitionEn": "A fault in software where something that worked correctly before stops working after a change was made.",
+      "senseNoteVi": "Khác với bug thông thường: regression nghĩa là lỗi quay lại hoặc xuất hiện do thay đổi mới. Kiểm thử hồi quy (regression testing) chạy lại các test cũ để chắc không có regression.",
+      "synonyms": [
+        {
+          "word": "breakage",
+          "meaningVi": "sự hỏng hóc",
+          "partOfSpeech": "NOUN",
+          "note": "Broader and informal: anything that stops working after a change, including things that were never tested; regression emphasises that it worked before.",
+          "example": "The upgrade caused some breakage in older mobile apps."
+        },
+        {
+          "word": "regression bug",
+          "meaningVi": "lỗi hồi quy",
+          "partOfSpeech": "COLLOCATION",
+          "note": "The same idea written in full; common when people want to separate it from bugs in brand new features.",
+          "example": "QA labelled it a regression bug because checkout worked in the previous release."
+        },
+        {
+          "word": "backslide",
+          "meaningVi": "thụt lùi",
+          "partOfSpeech": "NOUN",
+          "note": "General for returning to a worse state; it is not a technical term in testing.",
+          "example": "Any backslide in quality will show up in our dashboard."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "introduce a regression",
+          "meaningVi": "vô tình gây ra lỗi hồi quy",
+          "example": "My refactor introduced a regression in the password reset flow.",
+          "exampleVi": "Lần refactor của tôi vô tình gây ra lỗi hồi quy ở luồng đặt lại mật khẩu.",
+          "highlights": [
+            "introduced a regression"
+          ]
+        },
+        {
+          "phrase": "a performance regression",
+          "meaningVi": "sự suy giảm hiệu năng",
+          "example": "The profiler showed a performance regression after we added the new logging.",
+          "exampleVi": "Công cụ profiling cho thấy hiệu năng bị suy giảm sau khi chúng tôi thêm logging mới.",
+          "highlights": [
+            "performance regression"
+          ]
+        },
+        {
+          "phrase": "catch a regression",
+          "meaningVi": "phát hiện lỗi hồi quy",
+          "example": "Automated tests helped us catch a regression before it reached users.",
+          "exampleVi": "Test tự động giúp chúng tôi phát hiện lỗi hồi quy trước khi nó đến tay người dùng.",
+          "highlights": [
+            "catch a regression"
+          ]
+        },
+        {
+          "phrase": "regression testing",
+          "meaningVi": "kiểm thử hồi quy",
+          "example": "We run regression testing every night on the main branch.",
+          "exampleVi": "Chúng tôi chạy kiểm thử hồi quy mỗi đêm trên nhánh chính.",
+          "highlights": [
+            "regression testing"
+          ]
+        },
+        {
+          "phrase": "fix a regression",
+          "meaningVi": "sửa lỗi hồi quy",
+          "example": "We had to ship a hotfix to fix a regression in the payment screen.",
+          "exampleVi": "Chúng tôi phải đẩy một bản hotfix để sửa lỗi hồi quy ở màn hình thanh toán.",
+          "highlights": [
+            "fix a regression"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "The outage was a regression: the same query worked in version 2.3 but timed out after the schema change.",
+          "vi": "Sự cố là một lỗi hồi quy: cùng truy vấn đó chạy tốt ở phiên bản 2.3 nhưng bị timeout sau khi đổi schema.",
+          "highlights": [
+            "regression"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "QA handover",
+          "en": "Please add a test for this bug, so a future change doesn't cause the same regression.",
+          "vi": "Hãy thêm test cho bug này để lần thay đổi sau không gây ra lỗi hồi quy tương tự.",
+          "highlights": [
+            "regression"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "We'll freeze new features on Thursday and spend Friday on regression testing before the release.",
+          "vi": "Chúng ta sẽ đóng băng tính năng mới vào thứ Năm và dành thứ Sáu cho kiểm thử hồi quy trước khi release.",
+          "highlights": [
+            "regression testing"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a mistake you made at work",
+          "en": "I once pushed a small change that caused a regression in a feature everyone used, and I learned to write tests first.",
+          "vi": "Có lần tôi đẩy một thay đổi nhỏ gây ra lỗi hồi quy ở tính năng ai cũng dùng, và tôi học được cách viết test trước.",
+          "highlights": [
+            "regression"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and quality",
+          "en": "Without thorough testing, each update may cause a regression that harms users who depended on the older version.",
+          "vi": "Nếu không kiểm thử kỹ, mỗi bản cập nhật có thể gây ra lỗi hồi quy làm hại những người dùng từng dựa vào phiên bản cũ.",
+          "highlights": [
+            "regression"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone update",
+          "en": "After the update my phone's battery got worse, which feels like a regression to me.",
+          "vi": "Sau bản cập nhật, pin điện thoại của tôi tệ hơn, và với tôi đó giống như một sự thụt lùi.",
+          "highlights": [
+            "regression"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "improvement",
+          "meaningVi": "sự cải thiện",
+          "note": "A change that makes something work better."
+        },
+        {
+          "word": "progress",
+          "meaningVi": "tiến bộ",
+          "note": "Movement towards a better state."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "to",
+          "into",
+          "from"
+        ],
+        "notesVi": "Thường không đếm được: regression to an earlier stage. Hay đi với: economic regression, regression in skills, regression to a childhood state. Từ gốc: regress /rɪˈɡres/ (động từ, trang trọng).",
+        "plural": null
+      },
+      "meaningVi": "Sự thụt lùi, quay về trạng thái kém hơn hoặc non nớt hơn trước, nhất là trong sức khỏe, kinh tế, tâm lý hay phát triển.",
+      "definitionEn": "A return to an earlier, worse or less developed state or way of behaving.",
+      "senseNoteVi": "Dùng trong tâm lý (trẻ nhỏ thụt lùi hành vi sau khi có em), y học, kinh tế và xã hội. Trang trọng hơn khi dùng trong báo cáo, bài viết học thuật.",
+      "synonyms": [
+        {
+          "word": "relapse",
+          "meaningVi": "tái phát, sự trở lại tình trạng xấu",
+          "partOfSpeech": "NOUN",
+          "note": "Mostly about illness or bad habits returning after improvement; regression is wider and includes skills and development.",
+          "example": "After months without smoking, he suffered a relapse during a stressful week."
+        },
+        {
+          "word": "decline",
+          "meaningVi": "sự suy giảm",
+          "partOfSpeech": "NOUN",
+          "note": "A gradual fall in quality or number; it does not imply returning to an earlier state.",
+          "example": "The decline in reading habits worries many teachers."
+        },
+        {
+          "word": "deterioration",
+          "meaningVi": "sự xuống cấp, sự tệ đi",
+          "partOfSpeech": "NOUN",
+          "note": "Emphasises getting steadily worse, often in health, conditions or relationships.",
+          "example": "Doctors noticed a deterioration in her condition overnight."
+        },
+        {
+          "word": "backsliding",
+          "meaningVi": "sự tái phạm, thụt lùi",
+          "partOfSpeech": "NOUN",
+          "note": "Suggests going back to bad behaviour after progress, often with a moral tone about rules or reforms.",
+          "example": "Critics warned of backsliding on environmental promises."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "regression to",
+          "meaningVi": "sự thụt lùi về (trạng thái)",
+          "example": "The psychologist described the child's behaviour as a regression to an earlier stage.",
+          "exampleVi": "Nhà tâm lý mô tả hành vi của đứa trẻ là sự thụt lùi về một giai đoạn trước đó.",
+          "highlights": [
+            "regression to"
+          ]
+        },
+        {
+          "phrase": "economic regression",
+          "meaningVi": "sự suy thoái, thụt lùi kinh tế",
+          "example": "Prolonged unemployment can lead to economic regression in small towns.",
+          "exampleVi": "Thất nghiệp kéo dài có thể dẫn đến sự thụt lùi kinh tế ở các thị trấn nhỏ.",
+          "highlights": [
+            "economic regression"
+          ]
+        },
+        {
+          "phrase": "signs of regression",
+          "meaningVi": "dấu hiệu thụt lùi",
+          "example": "Parents should watch for signs of regression when a baby brother arrives.",
+          "exampleVi": "Cha mẹ nên để ý các dấu hiệu thụt lùi khi em bé chào đời.",
+          "highlights": [
+            "signs of regression"
+          ]
+        },
+        {
+          "phrase": "a period of regression",
+          "meaningVi": "giai đoạn thụt lùi",
+          "example": "Many language learners go through a period of regression before they improve again.",
+          "exampleVi": "Nhiều người học ngoại ngữ trải qua một giai đoạn thụt lùi trước khi tiến bộ trở lại.",
+          "highlights": [
+            "a period of regression"
+          ]
+        },
+        {
+          "phrase": "social regression",
+          "meaningVi": "sự thụt lùi về mặt xã hội",
+          "example": "Some historians fear that censorship leads to social regression.",
+          "exampleVi": "Một số nhà sử học lo rằng kiểm duyệt dẫn đến sự thụt lùi về mặt xã hội.",
+          "highlights": [
+            "social regression"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Management meeting",
+          "en": "If we cut training budgets now, we risk a regression in the skills we built over three years.",
+          "vi": "Nếu cắt ngân sách đào tạo bây giờ, chúng ta có nguy cơ thụt lùi về các kỹ năng đã xây dựng suốt ba năm.",
+          "highlights": [
+            "regression"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Quarterly report",
+          "en": "The report warns of regression in customer satisfaction if support staff keep leaving.",
+          "vi": "Báo cáo cảnh báo sự thụt lùi về mức độ hài lòng của khách hàng nếu nhân viên hỗ trợ tiếp tục nghỉ việc.",
+          "highlights": [
+            "regression"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Learning languages",
+          "en": "When I stopped practising English for a month, I noticed a clear regression in my speaking.",
+          "vi": "Khi tôi ngừng luyện tiếng Anh một tháng, tôi nhận thấy khả năng nói bị thụt lùi rõ rệt.",
+          "highlights": [
+            "regression"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society and government",
+          "en": "Weak enforcement of environmental laws may result in a regression to harmful industrial practices.",
+          "vi": "Việc thực thi yếu kém luật môi trường có thể dẫn đến sự quay lại các thực hành công nghiệp có hại.",
+          "highlights": [
+            "regression"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family",
+          "en": "My nephew showed some regression, wanting a bottle again, when his sister was born.",
+          "vi": "Cháu trai tôi có biểu hiện thụt lùi, đòi bú bình trở lại, khi em gái ra đời.",
+          "highlights": [
+            "regression"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "progress",
+          "meaningVi": "tiến bộ",
+          "note": "Gradual improvement or development."
+        },
+        {
+          "word": "advancement",
+          "meaningVi": "sự tiến triển",
+          "note": "Movement forward to a better or higher level."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "regression",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "lỗi hồi quy; sự thụt lùi"
+    },
+    {
+      "word": "regress",
+      "partOfSpeech": "VERB",
+      "meaningVi": "thụt lùi, quay về trạng thái cũ"
+    },
+    {
+      "word": "regressive",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thụt lùi, bảo thủ"
+    },
+    {
+      "word": "progression",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự tiến triển (trái nghĩa)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "a regression in + feature/area",
+      "example": "We saw a regression in the export feature after the library upgrade.",
+      "exampleVi": "Chúng tôi thấy lỗi hồi quy ở tính năng xuất file sau khi nâng cấp thư viện."
+    },
+    {
+      "pattern": "regression to + earlier state",
+      "example": "The data show a regression to pre-pandemic habits.",
+      "exampleVi": "Dữ liệu cho thấy sự quay về thói quen trước đại dịch."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "This is a new bug, not a regression, because it was in the last version.",
+      "correct": "This is a regression only if it worked in the last version.",
+      "explanationVi": "Regression nghĩa là chức năng từng chạy đúng trước đây. Lỗi có từ lâu không phải regression."
+    },
+    {
+      "incorrect": "We did the regression for the new feature.",
+      "correct": "We did regression testing on the existing features.",
+      "explanationVi": "Regression testing kiểm tra các chức năng cũ vẫn ổn sau thay đổi, không phải test cho tính năng mới."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "regression analysis",
+      "explanationVi": "Trong thống kê, regression analysis (phân tích hồi quy) là phương pháp mô hình hóa mối quan hệ giữa các biến — không liên quan đến lỗi phần mềm.",
+      "example": "The analyst used regression analysis to predict sales from advertising spend."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard technical term in software, QA and release notes; the general sense of going backwards is more formal and appears in academic and news writing.",
+  "ukUsNote": "No difference between British and American English.",
+  "mnemonic": "Re- (lại) + gress (bước đi) = bước lùi lại. Phần mềm \"bước lùi\": thứ từng chạy giờ hỏng; con người thì thụt lùi về trạng thái cũ.",
+  "usageNotes": [
+    "Trong release notes: \"Fixed a regression where…\" nghĩa là sửa lỗi do bản trước gây ra.",
+    "Cụm regression test suite là bộ test chạy lại sau mỗi thay đổi để chắc không có gì bị hỏng."
+  ],
+  "relatedWords": [
+    "regression testing",
+    "hotfix",
+    "rollback",
+    "bisect"
+  ],
+  "tags": [
+    "testing",
+    "qa",
+    "release"
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "headword": "technical debt",
+  "lemma": "technical debt",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "SOFTWARE_ENGINEERING",
+  "topic": "Technical debt",
+  "priority": 5,
+  "pronunciation": {
+    "uk": "/ˈtek.nɪ.kəl ˈdet/",
+    "us": "/ˈtek.nɪ.kəl ˈdet/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "UNCOUNTABLE",
+        "verbForms": null,
+        "prepositions": [
+          "in",
+          "of"
+        ],
+        "notesVi": "Danh từ không đếm được: không nói \"a technical debt\" hay \"technical debts\" khi nói chung (we have a lot of technical debt). \"Debt\" đọc là /det/, chữ b câm. Cách nói tắt thân mật: tech debt.",
+        "plural": null
+      },
+      "meaningVi": "Nợ kỹ thuật: hậu quả về sau của việc chọn cách làm nhanh, tạm bợ thay vì cách làm đúng, khiến việc sửa và mở rộng hệ thống ngày càng tốn công.",
+      "definitionEn": "The extra work a team must do later because it chose a quick, imperfect solution in the past instead of a better one.",
+      "senseNoteVi": "Ẩn dụ từ nợ tài chính: đi đường tắt giống như vay tiền, sau này phải trả \"lãi\" bằng thời gian sửa lỗi và khó thêm tính năng. Không phải mọi code xấu đều là nợ kỹ thuật; nợ thường là quyết định có chủ đích để kịp deadline.",
+      "synonyms": [
+        {
+          "word": "tech debt",
+          "meaningVi": "nợ kỹ thuật (nói tắt)",
+          "partOfSpeech": "COLLOCATION",
+          "note": "The everyday short form used in standups and Slack; the meaning is identical, only less formal.",
+          "example": "Let's add the cleanup to the backlog so tech debt doesn't pile up."
+        },
+        {
+          "word": "code debt",
+          "meaningVi": "nợ về mặt code",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Narrower: it points only to messy or outdated code, while technical debt also covers weak architecture, missing tests and old tools.",
+          "example": "Years of copy-pasted logic have left us with a lot of code debt in the billing module."
+        },
+        {
+          "word": "design debt",
+          "meaningVi": "nợ thiết kế",
+          "partOfSpeech": "COLLOCATION",
+          "note": "A kind of technical debt: shortcuts in system design or architecture, not in individual lines of code.",
+          "example": "The shared database between services is design debt we will have to unwind."
+        }
+      ],
+      "synonymException": "Only two or three informal variants exist, and they are narrower or less formal than the full term (tech debt is just shorter; code debt and design debt are kinds of it), so a wide set of true synonyms is not possible.",
+      "collocations": [
+        {
+          "phrase": "accumulate technical debt",
+          "meaningVi": "tích tụ nợ kỹ thuật",
+          "example": "If we keep skipping refactoring, we will accumulate technical debt very quickly.",
+          "exampleVi": "Nếu cứ bỏ qua việc refactor, chúng ta sẽ tích tụ nợ kỹ thuật rất nhanh.",
+          "highlights": [
+            "accumulate technical debt"
+          ]
+        },
+        {
+          "phrase": "pay down technical debt",
+          "meaningVi": "trả bớt nợ kỹ thuật",
+          "example": "We set aside every second Friday to pay down technical debt.",
+          "exampleVi": "Cứ thứ Sáu cách tuần chúng tôi dành riêng để trả bớt nợ kỹ thuật.",
+          "highlights": [
+            "pay down technical debt"
+          ]
+        },
+        {
+          "phrase": "take on technical debt",
+          "meaningVi": "chấp nhận gánh nợ kỹ thuật",
+          "example": "We chose to take on some technical debt to hit the launch date.",
+          "exampleVi": "Chúng tôi chọn gánh một ít nợ kỹ thuật để kịp ngày ra mắt.",
+          "highlights": [
+            "take on some technical debt"
+          ]
+        },
+        {
+          "phrase": "reduce technical debt",
+          "meaningVi": "giảm nợ kỹ thuật",
+          "example": "Upgrading the old framework should reduce technical debt across the whole platform.",
+          "exampleVi": "Nâng cấp framework cũ sẽ giúp giảm nợ kỹ thuật trên toàn nền tảng.",
+          "highlights": [
+            "reduce technical debt"
+          ]
+        },
+        {
+          "phrase": "a mountain of technical debt",
+          "meaningVi": "một núi nợ kỹ thuật",
+          "example": "The new tech lead inherited a mountain of technical debt from the startup days.",
+          "exampleVi": "Trưởng nhóm kỹ thuật mới thừa hưởng cả một núi nợ kỹ thuật từ thời startup.",
+          "highlights": [
+            "a mountain of technical debt"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "Before we promise this feature, we need to be honest about how much technical debt is slowing us down.",
+          "vi": "Trước khi hứa làm tính năng này, chúng ta cần thành thật về việc nợ kỹ thuật đang làm chậm chúng ta đến mức nào.",
+          "highlights": [
+            "technical debt"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "I'd like to propose a two-week cleanup sprint because our technical debt is making every release riskier.",
+          "vi": "Tôi muốn đề xuất một sprint dọn dẹp hai tuần vì nợ kỹ thuật đang khiến mỗi lần release rủi ro hơn.",
+          "highlights": [
+            "technical debt"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "I'm fine merging this hack, but please log it as technical debt so we come back to it.",
+          "vi": "Tôi đồng ý merge đoạn xử lý tạm này, nhưng hãy ghi nó vào danh sách nợ kỹ thuật để chúng ta quay lại sửa.",
+          "highlights": [
+            "technical debt"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a time you made a quick decision",
+          "en": "Once we rushed a release to meet a client's deadline, and the shortcuts we took became technical debt that cost us weeks later.",
+          "vi": "Có lần chúng tôi làm gấp một bản phát hành cho kịp hạn của khách hàng, và những lối tắt đó trở thành nợ kỹ thuật khiến chúng tôi mất nhiều tuần về sau.",
+          "highlights": [
+            "technical debt"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology and business",
+          "en": "Companies that prioritise speed over quality often build up technical debt, which eventually reduces their ability to innovate.",
+          "vi": "Những công ty ưu tiên tốc độ hơn chất lượng thường tích tụ nợ kỹ thuật, và điều này cuối cùng làm giảm khả năng đổi mới của họ.",
+          "highlights": [
+            "technical debt"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Chatting with a friend outside work",
+          "en": "My old flat is a bit like technical debt: I kept patching small leaks instead of fixing the roof.",
+          "vi": "Căn hộ cũ của tôi hơi giống nợ kỹ thuật: tôi cứ vá những chỗ dột nhỏ thay vì sửa hẳn mái nhà.",
+          "highlights": [
+            "technical debt"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "clean codebase",
+          "meaningVi": "codebase sạch",
+          "note": "A well-structured, tested codebase with few shortcuts left in it."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "technical debt",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "nợ kỹ thuật"
+    },
+    {
+      "word": "technical",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thuộc về kỹ thuật"
+    },
+    {
+      "word": "debt",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khoản nợ"
+    },
+    {
+      "word": "indebted",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "mắc nợ, biết ơn"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "have/carry + (a lot of) technical debt",
+      "example": "Our payment service carries a lot of technical debt.",
+      "exampleVi": "Dịch vụ thanh toán của chúng tôi gánh rất nhiều nợ kỹ thuật."
+    },
+    {
+      "pattern": "technical debt + in/from + system or decision",
+      "example": "Most of the technical debt in this repo comes from the first rushed prototype.",
+      "exampleVi": "Phần lớn nợ kỹ thuật trong repo này đến từ bản prototype làm vội ban đầu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We have many technical debts.",
+      "correct": "We have a lot of technical debt.",
+      "explanationVi": "Technical debt là danh từ không đếm được, không thêm -s và không dùng \"many\"."
+    },
+    {
+      "incorrect": "Technical debt means code with bugs.",
+      "correct": "Technical debt means shortcuts that make future changes harder.",
+      "explanationVi": "Nợ kỹ thuật không đồng nghĩa với bug: code vẫn có thể chạy đúng nhưng khó bảo trì và mở rộng."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "legacy code",
+      "explanationVi": "Legacy code là code cũ đang chạy trong hệ thống, còn technical debt là chi phí phải trả thêm do những lựa chọn tạm bợ; code mới viết vội cũng có thể là nợ kỹ thuật.",
+      "example": "Legacy code is not always technical debt if it is stable and well tested."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Standard in engineering and product teams, including meetings with non-technical managers. In casual chat people say tech debt.",
+  "ukUsNote": "No difference between British and American English.",
+  "mnemonic": "Debt = nợ. Đi đường tắt = vay nợ: hôm nay tiết kiệm thời gian, ngày mai phải trả cả vốn lẫn lãi bằng công sửa code.",
+  "usageNotes": [
+    "Hay đi cùng động từ về tiền: incur, pay down, pay off, accumulate, take on.",
+    "Khi nói với quản lý, giải thích bằng ẩn dụ nợ tài chính giúp họ hiểu vì sao cần dành thời gian cho refactor."
+  ],
+  "relatedWords": [
+    "refactoring",
+    "legacy code",
+    "code smell",
+    "quick fix"
+  ],
+  "tags": [
+    "debt",
+    "maintenance",
+    "refactoring"
+  ]
+}

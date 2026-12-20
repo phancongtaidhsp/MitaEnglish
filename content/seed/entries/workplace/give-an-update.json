@@ -1,0 +1,208 @@
+{
+  "headword": "give an update",
+  "lemma": "give an update",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Stand-ups and updates",
+  "subtopic": "Reporting progress in speech",
+  "priority": 5,
+  "pronunciation": { "uk": "/ˌɡɪv ən ˈʌp.deɪt/", "us": "/ˌɡɪv ən ˈʌp.deɪt/" },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "gives an update",
+          "pastSimple": "gave an update",
+          "pastParticiple": "given an update",
+          "presentParticiple": "giving an update",
+          "irregular": true
+        },
+        "prepositions": ["on", "to"],
+        "notesVi": "Give là động từ bất quy tắc (give – gave – given). Mẫu: give (someone) an update on + chủ đề (give the team an update on the migration). Có thể bỏ \"an\" khi nói chung chung: give updates. Cụm tương đương nhưng thân mật hơn: update someone on something. Thường dùng với quá khứ/ tương lai: I'll give you an update tomorrow."
+      },
+      "meaningVi": "Cập nhật tình hình cho ai đó: nói hoặc báo cho người khác biết điều mới nhất về một công việc đang diễn ra.",
+      "definitionEn": "To tell someone the latest news about something that is still in progress, usually by speaking.",
+      "senseNoteVi": "Tập trung vào hành động báo tin trực tiếp (trong stand-up, cuộc họp, cuộc gọi). Khác với \"status update\" là danh từ chỉ bản báo cáo/ thông điệp cụ thể, thường viết ra. Dùng được cả khi chưa có gì mới: \"I'll give you an update when I hear back.\"",
+      "synonyms": [
+        {
+          "word": "brief",
+          "meaningVi": "thông báo ngắn gọn cho ai",
+          "partOfSpeech": "VERB",
+          "note": "Used when giving someone the key facts before a meeting or decision. It sounds more formal and one-directional, so it is not used in casual chat.",
+          "example": "Could you brief the new hire on the on-call process before Monday?"
+        },
+        {
+          "word": "keep someone posted",
+          "meaningVi": "luôn cập nhật cho ai",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal and about repeated updates over time. Give an update can be a single report.",
+          "example": "I'll keep you posted as soon as the vendor replies."
+        },
+        {
+          "word": "fill someone in",
+          "meaningVi": "kể cho ai nghe những gì họ chưa biết",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Casual. It is for telling someone what they missed, not necessarily about progress of a task.",
+          "example": "I missed the call, so can you fill me in on what was decided?"
+        },
+        {
+          "word": "report back",
+          "meaningVi": "báo cáo lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Suggests that someone went away to do or find something, and now returns with the result.",
+          "example": "I'll look into the memory leak and report back this afternoon."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "give a quick update",
+          "meaningVi": "cập nhật nhanh",
+          "example": "Let me give a quick update on the release before we move to the next item.",
+          "exampleVi": "Để tôi cập nhật nhanh về đợt phát hành trước khi chúng ta chuyển sang mục tiếp theo.",
+          "highlights": ["give a quick update"]
+        },
+        {
+          "phrase": "give the team an update",
+          "meaningVi": "cập nhật cho cả nhóm",
+          "example": "Once we find the cause, I'll give the team an update in the channel.",
+          "exampleVi": "Khi tìm ra nguyên nhân, tôi sẽ cập nhật cho cả nhóm trong kênh chat.",
+          "highlights": ["give the team an update"]
+        },
+        {
+          "phrase": "give an update on",
+          "meaningVi": "cập nhật về (vấn đề gì)",
+          "example": "Maria will give an update on the hiring plan at the end of the meeting.",
+          "exampleVi": "Maria sẽ cập nhật về kế hoạch tuyển dụng vào cuối cuộc họp.",
+          "highlights": ["give an update on"]
+        },
+        {
+          "phrase": "give a progress update",
+          "meaningVi": "báo cáo tiến độ",
+          "example": "The client asked us to give a progress update every Friday.",
+          "exampleVi": "Khách hàng yêu cầu chúng tôi báo cáo tiến độ vào mỗi thứ Sáu.",
+          "highlights": ["give a progress update"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily stand-up",
+          "en": "Yesterday I finished the retry logic, so today I'll give an update on how the load tests went.",
+          "vi": "Hôm qua tôi đã hoàn thành logic thử lại, nên hôm nay tôi sẽ cập nhật kết quả các bài kiểm thử tải.",
+          "highlights": ["give an update"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident call",
+          "en": "I can't promise a fix yet, but I'll give you an update in thirty minutes either way.",
+          "vi": "Tôi chưa thể hứa là sửa xong, nhưng dù thế nào tôi cũng sẽ cập nhật cho bạn sau ba mươi phút.",
+          "highlights": ["give you an update"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint review",
+          "en": "Would you mind giving the stakeholders an update on the performance work, since you led it?",
+          "vi": "Bạn có thể cập nhật cho các bên liên quan về phần việc hiệu năng không, vì bạn là người dẫn dắt nó?",
+          "highlights": ["giving the stakeholders an update"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Communication with family",
+          "en": "When I travel for work, I call my parents every evening to give them an update on where I am and how I'm doing.",
+          "vi": "Khi đi công tác, mỗi tối tôi gọi cho bố mẹ để cập nhật cho họ biết tôi đang ở đâu và mình thế nào.",
+          "highlights": ["give them an update"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – communication in the workplace",
+          "en": "Remote employees should be encouraged to give regular updates, which would reduce the misunderstandings that often arise in distributed teams.",
+          "vi": "Nhân viên làm việc từ xa nên được khuyến khích cập nhật thường xuyên, điều này sẽ giảm những hiểu lầm hay xảy ra trong các nhóm phân tán.",
+          "highlights": ["give regular updates"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Friends and plans",
+          "en": "I'm still waiting for the clinic to confirm, but I'll give you an update tomorrow morning.",
+          "vi": "Tôi vẫn đang chờ phòng khám xác nhận, nhưng sáng mai tôi sẽ cho bạn biết tình hình.",
+          "highlights": ["give you an update"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "keep someone in the dark",
+          "meaningVi": "giấu không cho ai biết, để ai không hay biết gì",
+          "note": "Informal idiom: not telling someone what is happening."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "update", "partOfSpeech": "NOUN", "meaningVi": "bản cập nhật, thông tin mới nhất" },
+    { "word": "update", "partOfSpeech": "VERB", "meaningVi": "cập nhật" },
+    { "word": "updated", "partOfSpeech": "ADJECTIVE", "meaningVi": "đã được cập nhật" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "give + someone + an update + on + topic",
+      "example": "Can you give the client an update on the bug before lunch?",
+      "exampleVi": "Bạn có thể cập nhật cho khách hàng về lỗi đó trước giờ ăn trưa không?"
+    },
+    {
+      "pattern": "give an update + to + someone",
+      "example": "He gave an update to the whole department at the all-hands.",
+      "exampleVi": "Anh ấy đã cập nhật cho cả phòng trong buổi họp toàn công ty."
+    },
+    {
+      "pattern": "I'll give you an update + when / by + time",
+      "example": "I'll give you an update by end of day.",
+      "exampleVi": "Tôi sẽ cập nhật cho bạn trước khi hết ngày."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will update you about the migration.",
+      "correct": "I will update you on the migration.",
+      "explanationVi": "Với update và give an update, giới từ thông dụng nhất là \"on\" (cập nhật về một chủ đề), không dùng \"about\" trong ngữ cảnh báo cáo công việc."
+    },
+    {
+      "incorrect": "I will do an update for you tomorrow.",
+      "correct": "I will give you an update tomorrow.",
+      "explanationVi": "Người Việt hay dịch \"làm cập nhật\" thành \"do an update\". Cách nói tự nhiên là \"give an update\" (hoặc \"send an update\" nếu viết)."
+    },
+    {
+      "incorrect": "Please give me the update of the project.",
+      "correct": "Please give me an update on the project.",
+      "explanationVi": "Dùng \"an update on\" + chủ đề. Giới từ \"of\" không tự nhiên trong cấu trúc này."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "status update",
+      "explanationVi": "Give an update là hành động (động từ + danh từ), thường bằng lời. Status update là một danh từ chỉ chính bản cập nhật, thường có cấu trúc và được gửi đi định kỳ.",
+      "example": "I'll give you an update on the call; the formal status update goes out on Friday."
+    },
+    {
+      "word": "upgrade",
+      "explanationVi": "Update = cập nhật thông tin hoặc phiên bản mới; upgrade = nâng cấp lên bản tốt hơn. Hai từ này dễ nhầm trong tiếng Việt.",
+      "example": "Please update me on the schedule; it's not an upgrade of the plan."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Natural in speech and writing at work, from stand-ups to emails with clients. In very informal chat people shorten it to \"update you\" or \"keep you posted\".",
+  "ukUsNote": "No difference in meaning. Both varieties say give an update; British English may also use \"give a progress report\" slightly more often.",
+  "mnemonic": "Give = trao, update = điều mới nhất. Bạn \"trao\" cho người khác một gói tin mới nhất như đưa một món quà nhỏ.",
+  "usageNotes": [
+    "Trong stand-up, mẫu hay dùng: \"Quick update from me: …\" hoặc \"Just to give an update on …\".",
+    "Khi chưa có tiến triển, vẫn nên nói: \"No update yet, I'll let you know when I hear back.\" để tránh người khác phải hỏi lại.",
+    "Hạn chế dùng \"give an update\" với số nhiều khi nói về một lần duy nhất; dùng \"give updates\" khi báo định kỳ."
+  ],
+  "relatedWords": ["status update", "progress report", "keep someone posted", "stand-up", "sync"],
+  "tags": ["standup", "communication", "progress"]
+}
