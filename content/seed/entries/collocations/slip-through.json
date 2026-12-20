@@ -1,0 +1,224 @@
+{
+  "headword": "slip through",
+  "lemma": "slip through",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Work and projects",
+  "subtopic": "Errors and oversights",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌslɪp ˈθruː/",
+    "us": "/ˌslɪp ˈθruː/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "slips through",
+          "pastSimple": "slipped through",
+          "pastParticiple": "slipped through",
+          "presentParticiple": "slipping through",
+          "irregular": false
+        },
+        "prepositions": [
+          "to"
+        ],
+        "notesVi": "Nội động từ hoặc đi với tân ngữ không tách: slip through the net / the cracks / our fingers. Giới từ gắn liền: through + danh từ."
+      },
+      "meaningVi": "Lọt qua, không bị phát hiện hoặc chặn lại (lỗi, kẻ gian, trường hợp bị bỏ sót); cũng nói về cơ hội tuột mất.",
+      "definitionEn": "To pass without being noticed, stopped or caught by a check, a system or a person.",
+      "senseNoteVi": "Thường nói về lỗi lọt qua kiểm tra, người bị hệ thống bỏ sót (slip through the cracks), hoặc cơ hội vuột mất (slip through your fingers).",
+      "synonyms": [
+        {
+          "word": "get past",
+          "meaningVi": "lọt qua",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Plain and neutral; the thing gets by a check but the phrase has no idea of an accident.",
+          "example": "A few spelling mistakes got past the proofreader."
+        },
+        {
+          "word": "escape notice",
+          "meaningVi": "không bị chú ý",
+          "partOfSpeech": "PHRASE",
+          "note": "Formal; says that nobody saw it, often followed by a noun as subject.",
+          "example": "The small change escaped notice during the review."
+        },
+        {
+          "word": "fall through the cracks",
+          "meaningVi": "rơi vào kẽ hở",
+          "partOfSpeech": "IDIOM",
+          "note": "Used for people or tasks forgotten by a system; slip through the cracks is a common variant.",
+          "example": "Some customer requests fell through the cracks after the staff change."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "slip through the net",
+          "meaningVi": "lọt lưới",
+          "example": "A few dangerous bugs managed to slip through the net before the release.",
+          "exampleVi": "Một vài lỗi nguy hiểm đã lọt lưới trước ngày phát hành.",
+          "highlights": [
+            "slip through the net"
+          ]
+        },
+        {
+          "phrase": "slip through the cracks",
+          "meaningVi": "bị bỏ sót",
+          "example": "Without a clear owner, small tasks tend to slip through the cracks.",
+          "exampleVi": "Khi không có người chịu trách nhiệm rõ ràng, những việc nhỏ dễ bị bỏ sót.",
+          "highlights": [
+            "slip through the cracks"
+          ]
+        },
+        {
+          "phrase": "slip through your fingers",
+          "meaningVi": "tuột khỏi tầm tay",
+          "example": "Don't let a good job offer slip through your fingers.",
+          "exampleVi": "Đừng để một lời mời làm việc tốt tuột khỏi tay bạn.",
+          "highlights": [
+            "slip through your fingers"
+          ]
+        },
+        {
+          "phrase": "slip through security",
+          "meaningVi": "lọt qua kiểm soát an ninh",
+          "example": "No one should be able to slip through security with a fake badge.",
+          "exampleVi": "Không ai có thể lọt qua kiểm soát an ninh bằng thẻ giả.",
+          "highlights": [
+            "slip through security"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "The null-pointer bug slipped through two rounds of code review and only appeared in production.",
+          "vi": "Lỗi null-pointer đã lọt qua hai vòng code review và chỉ xuất hiện trên production.",
+          "highlights": [
+            "slipped through"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident postmortem",
+          "en": "We added a linting rule so that this kind of mistake cannot slip through again.",
+          "vi": "Chúng tôi thêm một quy tắc lint để kiểu lỗi này không thể lọt qua lần nữa.",
+          "highlights": [
+            "slip through"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Education",
+          "en": "In a very big class, quiet students can slip through the cracks because the teacher cannot notice everyone.",
+          "vi": "Trong một lớp rất đông, những học sinh ít nói có thể bị bỏ sót vì giáo viên không thể để ý tới tất cả mọi người.",
+          "highlights": [
+            "slip through the cracks"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology",
+          "en": "Automated filters are useful, but harmful content can still slip through the net before it is removed.",
+          "vi": "Bộ lọc tự động rất hữu ích, nhưng nội dung có hại vẫn có thể lọt lưới trước khi bị gỡ.",
+          "highlights": [
+            "slip through the net"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel",
+          "en": "I almost let the cheap flight slip through my fingers because I waited a day to book it.",
+          "vi": "Tôi suýt để chuyến bay giá rẻ tuột mất vì chờ thêm một ngày mới đặt.",
+          "highlights": [
+            "slip through my fingers"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "catch",
+          "meaningVi": "bắt được",
+          "note": "To notice and stop something."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "slip through",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "lọt qua"
+    },
+    {
+      "word": "slip",
+      "partOfSpeech": "VERB",
+      "meaningVi": "trượt; lọt"
+    },
+    {
+      "word": "slip",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sơ suất"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "slip through + the net/cracks",
+      "example": "One invoice slipped through the cracks.",
+      "exampleVi": "Một hóa đơn đã bị bỏ sót."
+    },
+    {
+      "pattern": "something + slips through + a check",
+      "example": "Errors slip through when tests are weak.",
+      "exampleVi": "Lỗi lọt qua khi bộ test yếu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "slip in the cracks",
+      "correct": "slip through the cracks",
+      "explanationVi": "Giới từ cố định là through, không phải in."
+    },
+    {
+      "incorrect": "The error slipped from the review.",
+      "correct": "The error slipped through the review.",
+      "explanationVi": "Dùng through, không dùng from, khi nói lỗi lọt qua một khâu kiểm tra."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "fall through",
+      "explanationVi": "Fall through nói về kế hoạch bị hủy; slip through nói về thứ lọt qua kiểm tra.",
+      "example": "Our plan fell through at the last minute."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Trung tính; rất phổ biến trong báo cáo sự cố, quản lý chất lượng và tin tức.",
+  "ukUsNote": "Giống nhau ở Anh và Mỹ. Cụm slip through the net là cách nói đặc trưng hơn ở Anh; Mỹ hay dùng fall/slip through the cracks.",
+  "mnemonic": "slip (trượt) + through (xuyên qua): trượt qua kẽ lưới mà không bị bắt.",
+  "usageNotes": [
+    "Hay đi với net, cracks, fingers, security.",
+    "Chủ ngữ thường là thứ không mong muốn (lỗi, kẻ gian) hoặc cơ hội.",
+    "Đừng nhầm với fall through (kế hoạch thất bại)."
+  ],
+  "relatedWords": [
+    "fall through the cracks",
+    "get past",
+    "escape notice",
+    "miss",
+    "overlook"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "quality",
+    "risk"
+  ]
+}

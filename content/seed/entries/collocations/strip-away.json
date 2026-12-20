@@ -1,0 +1,249 @@
+{
+  "headword": "strip away",
+  "lemma": "strip away",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Information and analysis",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌstrɪp əˈweɪ/",
+    "us": "/ˌstrɪp əˈweɪ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "strips away",
+          "pastSimple": "stripped away",
+          "pastParticiple": "stripped away",
+          "presentParticiple": "stripping away",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "from",
+          "of"
+        ],
+        "notesVi": "Ngoại động từ, tách được: strip away the layers hoặc strip the layers away; với đại từ: strip it away. Thường dùng bị động: Rights were stripped away. Cũng có thể dùng strip something of something: strip him of his title."
+      },
+      "meaningVi": "Bóc đi, gỡ bỏ, loại bỏ hết lớp ngoài hoặc những thứ không cần thiết để lộ ra điều cốt lõi; tước đi (quyền, vị thế).",
+      "definitionEn": "To remove an outer layer, extra parts or something valuable completely, so that only the basic part is left.",
+      "senseNoteVi": "Nghĩa đen là bóc lớp ngoài (sơn, vỏ). Nghĩa bóng hay gặp: loại hết chi tiết thừa để thấy bản chất (strip away the jargon), hoặc tước mất quyền lợi, phẩm giá (strip away rights, dignity).",
+      "synonyms": [
+        {
+          "word": "remove",
+          "meaningVi": "loại bỏ",
+          "partOfSpeech": "VERB",
+          "note": "The general and neutral word; it does not say that the removal is complete or reveals the core.",
+          "example": "Please remove unused code from the module."
+        },
+        {
+          "word": "peel away",
+          "meaningVi": "bóc ra",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Mostly for thin layers that come off one by one, such as skin or paint, and less often for rights.",
+          "example": "Peel away the old wallpaper first."
+        },
+        {
+          "word": "take away",
+          "meaningVi": "lấy đi",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very general; it says nothing about layers or about leaving only the basic part.",
+          "example": "The new law takes away some of their freedoms."
+        },
+        {
+          "word": "eliminate",
+          "meaningVi": "loại trừ",
+          "partOfSpeech": "VERB",
+          "note": "Formal and means to get rid of something completely, especially a problem; it does not suggest peeling layers.",
+          "example": "The update eliminates most of the manual steps."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "strip away the layers",
+          "meaningVi": "bóc đi các lớp",
+          "example": "Strip away the layers of paint and you will find the original wood.",
+          "exampleVi": "Bóc các lớp sơn đi và bạn sẽ thấy lớp gỗ gốc.",
+          "highlights": [
+            "Strip away"
+          ]
+        },
+        {
+          "phrase": "strip away the jargon",
+          "meaningVi": "bỏ hết thuật ngữ",
+          "example": "Strip away the jargon and the idea is quite simple.",
+          "exampleVi": "Bỏ hết thuật ngữ đi thì ý tưởng khá đơn giản.",
+          "highlights": [
+            "Strip away"
+          ]
+        },
+        {
+          "phrase": "strip away rights",
+          "meaningVi": "tước quyền",
+          "example": "The proposal would strip away basic workers' rights.",
+          "exampleVi": "Đề xuất này sẽ tước đi các quyền cơ bản của người lao động.",
+          "highlights": [
+            "strip away"
+          ]
+        },
+        {
+          "phrase": "strip away unnecessary detail",
+          "meaningVi": "loại chi tiết không cần thiết",
+          "example": "The summary strips away unnecessary detail.",
+          "exampleVi": "Bản tóm tắt loại bỏ các chi tiết không cần thiết.",
+          "highlights": [
+            "strips away"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "If we strip away the extra features, the core product is still very useful.",
+          "vi": "Nếu bỏ các tính năng thừa đi, sản phẩm cốt lõi vẫn rất hữu ích.",
+          "highlights": [
+            "strip away"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Presenting to executives",
+          "en": "I stripped away the technical details so that the finance team could follow the proposal.",
+          "vi": "Tôi lược bỏ các chi tiết kỹ thuật để đội tài chính theo kịp đề xuất.",
+          "highlights": [
+            "stripped away"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Refactoring",
+          "en": "The refactor strips the old wrapper classes away and leaves a much simpler API.",
+          "vi": "Việc refactor gỡ các lớp bọc cũ đi và để lại một API đơn giản hơn nhiều.",
+          "highlights": [
+            "strips",
+            "away"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Minimalism",
+          "en": "I think if you strip away everything you don't need, you often find you are happier with less.",
+          "vi": "Tôi nghĩ nếu loại bỏ mọi thứ mình không cần, bạn thường thấy mình hạnh phúc hơn với ít đồ hơn.",
+          "highlights": [
+            "strip away"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Human rights",
+          "en": "Authoritarian governments often strip away the rights of citizens in the name of security.",
+          "vi": "Các chính phủ độc đoán thường tước đi quyền của công dân nhân danh an ninh.",
+          "highlights": [
+            "strip away"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Renovating a house",
+          "en": "We stripped away the old paint and found a beautiful wooden door underneath.",
+          "vi": "Chúng tôi bóc lớp sơn cũ và tìm thấy một cánh cửa gỗ rất đẹp bên dưới.",
+          "highlights": [
+            "stripped away"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "add",
+          "meaningVi": "thêm vào",
+          "note": null
+        },
+        {
+          "word": "cover",
+          "meaningVi": "che phủ",
+          "note": null
+        }
+      ]
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "strip away + noun / strip + noun + away",
+      "example": "She stripped the paint away.",
+      "exampleVi": "Cô ấy bóc lớp sơn đi."
+    },
+    {
+      "pattern": "strip away + noun + from + noun",
+      "example": "The scandal stripped away trust from the brand.",
+      "exampleVi": "Vụ bê bối làm mất niềm tin vào thương hiệu."
+    },
+    {
+      "pattern": "strip away to reveal + noun",
+      "example": "Strip away the noise to reveal the signal.",
+      "exampleVi": "Bỏ nhiễu đi để thấy tín hiệu thật."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "They stripped away him of his job.",
+      "correct": "They stripped him of his job.",
+      "explanationVi": "Mẫu strip someone of something không dùng away khi có người làm tân ngữ."
+    },
+    {
+      "incorrect": "Strip away it.",
+      "correct": "Strip it away.",
+      "explanationVi": "Đại từ làm tân ngữ phải đứng giữa strip và away."
+    },
+    {
+      "incorrect": "The rights were strip away.",
+      "correct": "The rights were stripped away.",
+      "explanationVi": "Bị động phải dùng quá khứ phân từ stripped."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "strip off",
+      "explanationVi": "Strip off thường là cởi quần áo hoặc bóc một lớp bề mặt; strip away rộng hơn, hay dùng nghĩa bóng.",
+      "example": "He stripped off his wet jacket."
+    },
+    {
+      "word": "tear away",
+      "explanationVi": "Tear away là xé hoặc rời bỏ bằng sức mạnh; không có ý chỉ lộ ra phần cốt lõi.",
+      "example": "She couldn't tear herself away from the screen."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to slightly literary in figurative use; acceptable in essays and presentations.",
+  "ukUsNote": "Used the same way in British and American English.",
+  "mnemonic": "Strip là lột, away là đi: lột hết lớp vỏ cho trôi đi, chỉ còn lại cái lõi.",
+  "usageNotes": [
+    "Hay đi cùng jargon, pretence, layers, noise, detail khi nói về việc làm rõ vấn đề.",
+    "Nghĩa tước quyền thường dùng bị động và có sắc thái tiêu cực mạnh."
+  ],
+  "relatedWords": [
+    "strip off",
+    "peel away",
+    "remove",
+    "eliminate",
+    "boil down",
+    "lay bare"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "removing",
+    "clarity",
+    "rights"
+  ],
+  "wordFamily": []
+}

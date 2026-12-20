@@ -1,0 +1,233 @@
+{
+  "headword": "bounce off",
+  "lemma": "bounce off",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Communication",
+  "subtopic": "Testing ideas with other people",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈbaʊns ɒf/",
+    "us": "/ˈbaʊns ɔːf/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "bounces off",
+          "pastSimple": "bounced off",
+          "pastParticiple": "bounced off",
+          "presentParticiple": "bouncing off",
+          "irregular": false
+        },
+        "prepositions": [
+          "off",
+          "with"
+        ],
+        "notesVi": "Cấu trúc thường gặp: bounce ideas off somebody (không đảo ngược). Tân ngữ trực tiếp là ý tưởng, người nghe đi sau \"off\". Không tách giữa bounce và off khi có tân ngữ người: bounce ideas off me, không nói \"bounce off ideas me\"."
+      },
+      "meaningVi": "Trao đổi, thử ý tưởng với ai để xem phản ứng hoặc nhận góp ý.",
+      "definitionEn": "To tell someone your ideas so that you can hear what they think and improve them.",
+      "senseNoteVi": "Dùng khi muốn nói chuyện nhanh, thân mật để thử một ý tưởng chưa chín, chứ chưa phải thuyết trình chính thức. Ngụ ý người nghe là sounding board giúp bạn nghĩ rõ hơn.",
+      "synonyms": [
+        {
+          "word": "run something by",
+          "meaningVi": "hỏi ý kiến ai về",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; you check a plan or idea with someone, often to get approval or quick feedback.",
+          "example": "Can I run my proposal by you before the meeting?"
+        },
+        {
+          "word": "float",
+          "meaningVi": "đưa ra thăm dò",
+          "partOfSpeech": "VERB",
+          "note": "You mention an idea publicly to see how people react, without committing to it.",
+          "example": "The manager floated the idea of a four-day week."
+        },
+        {
+          "word": "talk through",
+          "meaningVi": "trao đổi chi tiết",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Means discussing something step by step, not necessarily to test an idea.",
+          "example": "She talked through the plan with her team."
+        },
+        {
+          "word": "brainstorm",
+          "meaningVi": "động não",
+          "partOfSpeech": "VERB",
+          "note": "Usually done by a group together to produce many ideas, not by one person testing an idea on another.",
+          "example": "We brainstormed ten names for the app."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "bounce ideas off someone",
+          "meaningVi": "trao đổi ý tưởng với ai",
+          "example": "I like to bounce ideas off my colleagues before I write the design document.",
+          "exampleVi": "Tôi thích trao đổi ý tưởng với đồng nghiệp trước khi viết tài liệu thiết kế.",
+          "highlights": [
+            "bounce ideas off"
+          ]
+        },
+        {
+          "phrase": "bounce thoughts off",
+          "meaningVi": "thử suy nghĩ với ai",
+          "example": "Can I bounce a few thoughts off you about the new logo?",
+          "exampleVi": "Tôi thử vài suy nghĩ với bạn về logo mới được không?",
+          "highlights": [
+            "bounce a few thoughts off"
+          ]
+        },
+        {
+          "phrase": "someone to bounce ideas off",
+          "meaningVi": "người để trao đổi ý tưởng",
+          "example": "Working alone is hard because there is nobody to bounce ideas off.",
+          "exampleVi": "Làm việc một mình khó vì không có ai để trao đổi ý tưởng.",
+          "highlights": [
+            "bounce ideas off"
+          ]
+        },
+        {
+          "phrase": "bounce a plan off",
+          "meaningVi": "thử kế hoạch với ai",
+          "example": "He bounced his business plan off an old mentor.",
+          "exampleVi": "Anh ấy thử kế hoạch kinh doanh của mình với một người cố vấn cũ.",
+          "highlights": [
+            "bounced his business plan off"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Informal chat with a senior engineer",
+          "en": "I'd like to bounce an idea off you about splitting the monolith before I put it in the proposal.",
+          "vi": "Tôi muốn trao đổi một ý tưởng với anh về việc tách monolith trước khi đưa vào đề xuất.",
+          "highlights": [
+            "bounce an idea off"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Remote team chat",
+          "en": "It really helps to have a teammate you can bounce ideas off when you are stuck on a design.",
+          "vi": "Có một đồng đội để trao đổi ý tưởng thật sự hữu ích khi bạn bị mắc kẹt ở phần thiết kế.",
+          "highlights": [
+            "bounce ideas off"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a person who helps you",
+          "en": "My mentor is someone I can bounce ideas off, and he always asks questions that make me see things differently.",
+          "vi": "Người cố vấn của tôi là người tôi có thể trao đổi ý tưởng, và anh ấy luôn đặt những câu hỏi giúp tôi nhìn mọi thứ khác đi.",
+          "highlights": [
+            "bounce ideas off"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Essay on collaboration",
+          "en": "Employees who can bounce ideas off their colleagues tend to produce more creative solutions than those who work in isolation.",
+          "vi": "Nhân viên có thể trao đổi ý tưởng với đồng nghiệp thường tạo ra giải pháp sáng tạo hơn những người làm việc biệt lập.",
+          "highlights": [
+            "bounce ideas off"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a holiday",
+          "en": "I bounced a few destinations off my sister before booking, and she talked me out of the rainy one.",
+          "vi": "Tôi thử vài điểm đến với chị gái trước khi đặt, và chị ấy đã khuyên tôi bỏ nơi hay mưa.",
+          "highlights": [
+            "bounced",
+            "off"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "keep to oneself",
+          "meaningVi": "giữ cho riêng mình",
+          "note": "To not share ideas or plans with anyone."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "bounce",
+      "partOfSpeech": "VERB",
+      "meaningVi": "nảy, bật"
+    },
+    {
+      "word": "bounce",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cú nảy"
+    },
+    {
+      "word": "sounding board",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người để thử ý tưởng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "bounce + ideas / thoughts + off + somebody",
+      "example": "She bounced her draft off two friends before submitting it.",
+      "exampleVi": "Cô ấy thử bản nháp với hai người bạn trước khi nộp."
+    },
+    {
+      "pattern": "somebody to bounce ideas off",
+      "example": "I need somebody to bounce ideas off.",
+      "exampleVi": "Tôi cần một người để trao đổi ý tưởng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I bounced off ideas with my boss.",
+      "correct": "I bounced ideas off my boss.",
+      "explanationVi": "Ý tưởng là tân ngữ trực tiếp; người nghe đi sau \"off\", không dùng \"with\"."
+    },
+    {
+      "incorrect": "Can I bounce off you an idea?",
+      "correct": "Can I bounce an idea off you?",
+      "explanationVi": "Thứ tự đúng: bounce + ý tưởng + off + người."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "bounce back",
+      "explanationVi": "Bounce back = hồi phục sau thất bại hoặc khó khăn; khác hoàn toàn với bounce off.",
+      "example": "The company bounced back after a difficult year."
+    }
+  ],
+  "formality": "INFORMAL",
+  "registerNote": "Informal to neutral; common in workplace talk and spoken English. In formal writing use \"discuss\" or \"consult\".",
+  "ukUsNote": "Same in British and American English; the US pronunciation of \"off\" is /ɔːf/.",
+  "mnemonic": "Hình dung quả bóng nảy vào tường rồi dội lại: ý tưởng đập vào người nghe và bạn nhận lại phản hồi.",
+  "usageNotes": [
+    "Thường chỉ dùng với ý tưởng, suy nghĩ, kế hoạch, không dùng với vật thể trong nghĩa này.",
+    "Nghĩa đen \"bounce off\" (nảy khỏi bề mặt) cũng có: The ball bounced off the wall."
+  ],
+  "relatedWords": [
+    "sounding board",
+    "brainstorm",
+    "run by",
+    "feedback",
+    "float an idea"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "collaboration",
+    "work",
+    "c1"
+  ]
+}

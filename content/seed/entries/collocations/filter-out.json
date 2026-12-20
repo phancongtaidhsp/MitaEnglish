@@ -1,0 +1,409 @@
+{
+  "headword": "filter out",
+  "lemma": "filter out",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Information and analysis",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌfɪltər ˈaʊt/",
+    "us": "/ˌfɪltɚ ˈaʊt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "filters out",
+          "pastSimple": "filtered out",
+          "pastParticiple": "filtered out",
+          "presentParticiple": "filtering out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Tách được: filter out duplicates / filter duplicates out. Đại từ đứng giữa: filter them out. Thường dùng bị động: be filtered out. Hay đi với data, results, records, noise."
+      },
+      "meaningVi": "Lọc bỏ (dữ liệu, thông tin, nhiễu) không cần thiết hoặc không phù hợp bằng một điều kiện hay quy tắc.",
+      "definitionEn": "To remove unwanted items from a set of data, results or signals by using a rule or a condition.",
+      "senseNoteVi": "Dùng trong xử lý dữ liệu, tìm kiếm, tín hiệu: giữ lại phần cần, bỏ phần không cần. Gần với screen out ở nghĩa loại bỏ, nhưng filter out nghiêng về dữ liệu và điều kiện lọc, không phải sàng lọc con người.",
+      "synonyms": [
+        {
+          "word": "exclude",
+          "meaningVi": "loại trừ",
+          "partOfSpeech": "VERB",
+          "note": "More formal and general: to leave something out for any reason. Filter out suggests an automatic rule or condition.",
+          "example": "The query excludes records older than a year."
+        },
+        {
+          "word": "strip out",
+          "meaningVi": "gỡ bỏ, loại bỏ",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "To remove something completely from a text, a file or a system, often all of one kind. Filter out keeps the rest according to a rule.",
+          "example": "The script strips out all the comments from the file."
+        },
+        {
+          "word": "discard",
+          "meaningVi": "bỏ đi",
+          "partOfSpeech": "VERB",
+          "note": "Just throws away what is not wanted; it does not say a condition or filter decides which items go.",
+          "example": "The program discards invalid entries."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "filter out noise",
+          "meaningVi": "lọc bỏ nhiễu",
+          "example": "The algorithm filters out background noise from the recording.",
+          "exampleVi": "Thuật toán lọc bỏ tiếng ồn nền khỏi bản ghi âm.",
+          "highlights": [
+            "filters out background noise"
+          ]
+        },
+        {
+          "phrase": "filter out duplicates",
+          "meaningVi": "lọc bỏ dữ liệu trùng",
+          "example": "We filter out duplicates before importing the file.",
+          "exampleVi": "Chúng tôi lọc bỏ dữ liệu trùng trước khi nhập tệp.",
+          "highlights": [
+            "filter out duplicates"
+          ]
+        },
+        {
+          "phrase": "filter out irrelevant results",
+          "meaningVi": "lọc bỏ kết quả không liên quan",
+          "example": "You can filter out irrelevant results with one click.",
+          "exampleVi": "Bạn có thể lọc bỏ kết quả không liên quan chỉ bằng một cú nhấp.",
+          "highlights": [
+            "filter out irrelevant results"
+          ]
+        },
+        {
+          "phrase": "filter out spam",
+          "meaningVi": "lọc bỏ thư rác",
+          "example": "Most email services filter out spam automatically.",
+          "exampleVi": "Hầu hết dịch vụ email tự động lọc bỏ thư rác.",
+          "highlights": [
+            "filter out spam"
+          ]
+        },
+        {
+          "phrase": "filter out null values",
+          "meaningVi": "lọc bỏ giá trị rỗng",
+          "example": "Remember to filter out null values before you calculate the average.",
+          "exampleVi": "Nhớ lọc bỏ các giá trị rỗng trước khi tính trung bình.",
+          "highlights": [
+            "filter out null values"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Writing a report query",
+          "en": "Add a condition to filter out inactive accounts before you calculate the metrics.",
+          "vi": "Hãy thêm điều kiện để lọc bỏ các tài khoản không hoạt động trước khi tính chỉ số.",
+          "highlights": [
+            "filter out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "The script filters out duplicate events, so each order is counted only once.",
+          "vi": "Script lọc bỏ các sự kiện trùng nên mỗi đơn hàng chỉ được tính một lần.",
+          "highlights": [
+            "filters out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Monitoring setup",
+          "en": "We raised the alert threshold to filter harmless warnings out of the on-call channel.",
+          "vi": "Chúng tôi nâng ngưỡng cảnh báo để lọc những cảnh báo vô hại ra khỏi kênh on-call.",
+          "highlights": [
+            "filter",
+            "out"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – The internet",
+          "en": "When I search for information online, I try to filter out advertisements and look for trusted sources.",
+          "vi": "Khi tìm thông tin trên mạng, mình cố lọc bỏ quảng cáo và tìm các nguồn đáng tin.",
+          "highlights": [
+            "filter out"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Technology – Information overload",
+          "en": "Students must learn to filter out unreliable information, since the internet contains a mixture of facts and rumours.",
+          "vi": "Học sinh phải học cách lọc bỏ thông tin không đáng tin vì internet chứa lẫn lộn sự thật và tin đồn.",
+          "highlights": [
+            "filter out"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Phone",
+          "en": "I use a browser extension to filter out pop-up ads.",
+          "vi": "Mình dùng một tiện ích trình duyệt để lọc bỏ quảng cáo bật lên.",
+          "highlights": [
+            "filter out"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "include",
+          "meaningVi": "bao gồm",
+          "note": "To keep something in a set."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "filters out",
+          "pastSimple": "filtered out",
+          "pastParticiple": "filtered out",
+          "presentParticiple": "filtering out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Tách được: filter out impurities / filter impurities out. Chủ ngữ thường là bộ lọc, vật liệu, cây cối: a mask, a filter, wetlands, sunglasses."
+      },
+      "meaningVi": "Giữ lại, loại bỏ hạt bụi, tạp chất, ánh sáng có hại khi cho nước, không khí hay ánh sáng đi qua bộ lọc.",
+      "definitionEn": "To remove solid particles, harmful substances or light from water, air or other material by passing it through a filter.",
+      "senseNoteVi": "Nghĩa vật lý: có một bộ lọc thật. Hay dùng với nước, không khí, ánh sáng, chất ô nhiễm. Khác nghĩa 1: tân ngữ là chất/vật lý, không phải dữ liệu.",
+      "synonyms": [
+        {
+          "word": "strain out",
+          "meaningVi": "lọc bỏ (bằng rây, lọc)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used for separating solids from a liquid with a sieve or cloth (strain out the seeds). Filter out is wider and can refer to air, light and machines.",
+          "example": "Strain out the vegetables and keep the soup."
+        },
+        {
+          "word": "sift out",
+          "meaningVi": "sàng bỏ",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "For separating solid pieces from powder or sand with a sieve. Not used for liquids or air.",
+          "example": "She sifted out the lumps from the flour."
+        },
+        {
+          "word": "separate out",
+          "meaningVi": "tách ra",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "A neutral, general phrase that does not say a filter is used.",
+          "example": "The machine separates out the metal from the waste."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "filter out impurities",
+          "meaningVi": "lọc bỏ tạp chất",
+          "example": "The system filters out impurities from the drinking water.",
+          "exampleVi": "Hệ thống lọc bỏ tạp chất khỏi nước uống.",
+          "highlights": [
+            "filters out impurities"
+          ]
+        },
+        {
+          "phrase": "filter out bacteria",
+          "meaningVi": "lọc bỏ vi khuẩn",
+          "example": "This device filters out bacteria and viruses.",
+          "exampleVi": "Thiết bị này lọc bỏ vi khuẩn và vi-rút.",
+          "highlights": [
+            "filters out bacteria"
+          ]
+        },
+        {
+          "phrase": "filter out dust",
+          "meaningVi": "lọc bỏ bụi",
+          "example": "A good mask filters out fine dust.",
+          "exampleVi": "Một chiếc khẩu trang tốt lọc bỏ bụi mịn.",
+          "highlights": [
+            "filters out fine dust"
+          ]
+        },
+        {
+          "phrase": "filter out pollutants",
+          "meaningVi": "lọc bỏ chất ô nhiễm",
+          "example": "Wetlands naturally filter out pollutants from rivers.",
+          "exampleVi": "Đất ngập nước tự nhiên lọc bỏ chất ô nhiễm khỏi sông.",
+          "highlights": [
+            "filter out pollutants"
+          ]
+        },
+        {
+          "phrase": "filter out UV rays",
+          "meaningVi": "lọc bỏ tia cực tím",
+          "example": "These lenses filter out UV rays.",
+          "exampleVi": "Những tròng kính này lọc bỏ tia cực tím.",
+          "highlights": [
+            "filter out UV rays"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Data centre maintenance",
+          "en": "Our air system filters out fine dust, which is important for the server room.",
+          "vi": "Hệ thống thông gió của chúng tôi lọc bỏ bụi mịn, điều quan trọng với phòng máy chủ.",
+          "highlights": [
+            "filters out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Facilities report",
+          "en": "The facilities team replaced the filters so that they filter out more dust and pollen.",
+          "vi": "Đội quản lý cơ sở vật chất đã thay bộ lọc để lọc bỏ nhiều bụi và phấn hoa hơn.",
+          "highlights": [
+            "filter out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Visit to a water plant",
+          "en": "The new plant filters out microplastics before the water enters the pipes.",
+          "vi": "Nhà máy mới lọc bỏ vi nhựa trước khi nước vào đường ống.",
+          "highlights": [
+            "filters out"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Home",
+          "en": "We have a water purifier at home that filters out chemicals from tap water.",
+          "vi": "Nhà mình có máy lọc nước giúp lọc bỏ hóa chất khỏi nước máy.",
+          "highlights": [
+            "filters out"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – Natural protection",
+          "en": "Wetlands naturally filter out pollutants, which is one reason why they should be protected from urban development.",
+          "vi": "Vùng đất ngập nước lọc bỏ chất ô nhiễm một cách tự nhiên, đó là một lý do cần bảo vệ chúng khỏi quá trình đô thị hóa.",
+          "highlights": [
+            "filter out"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Making coffee",
+          "en": "A paper filter filters out the grounds, so my coffee comes out clear.",
+          "vi": "Giấy lọc giữ lại bã nên cà phê của mình trong veo.",
+          "highlights": [
+            "filters out"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "let through",
+          "meaningVi": "cho đi qua",
+          "note": "To allow something to pass."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "filter",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bộ lọc"
+    },
+    {
+      "word": "filter",
+      "partOfSpeech": "VERB",
+      "meaningVi": "lọc"
+    },
+    {
+      "word": "filtration",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự lọc"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "filter out + noun (noise / duplicates)",
+      "example": "The tool filters out error messages.",
+      "exampleVi": "Công cụ lọc bỏ các thông báo lỗi."
+    },
+    {
+      "pattern": "filter + noun + out",
+      "example": "She filtered the weak results out.",
+      "exampleVi": "Cô ấy lọc bỏ những kết quả yếu."
+    },
+    {
+      "pattern": "be filtered out (by + filter/rule)",
+      "example": "Spam is filtered out by the server.",
+      "exampleVi": "Thư rác bị máy chủ lọc bỏ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Filter out the records by status.",
+      "correct": "Filter the records by status.",
+      "explanationVi": "Filter + by dùng để lọc theo tiêu chí; filter out nghĩa là bỏ đi những mục không cần."
+    },
+    {
+      "incorrect": "The program filtered out the results which are active.",
+      "correct": "The program filtered out the results which are inactive.",
+      "explanationVi": "Filter out bỏ thứ không cần; thứ được giữ lại là phần còn lại. Hãy chắc chắn nói đúng thứ bị bỏ."
+    },
+    {
+      "incorrect": "We need to filter out them.",
+      "correct": "We need to filter them out.",
+      "explanationVi": "Đại từ tân ngữ đứng giữa filter và out."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "filter (by)",
+      "explanationVi": "Filter by = chỉ hiển thị mục thỏa điều kiện. Filter out = bỏ mục không thỏa điều kiện.",
+      "example": "Filter the list by country; filter out test users."
+    },
+    {
+      "word": "screen out",
+      "explanationVi": "Screen out thường dùng để loại người hoặc thứ không đạt sau một bước kiểm tra, hoặc chặn ánh sáng, tiếng ồn. Filter out nghiêng về dữ liệu và chất lỏng/không khí.",
+      "example": "The test screens out weak applicants, while the query filters out inactive rows."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; dùng nhiều trong công nghệ, khoa học và đời sống.",
+  "ukUsNote": "Dùng giống nhau trong tiếng Anh Anh và Mỹ.",
+  "mnemonic": "filter = bộ lọc, out = ra ngoài: cho qua bộ lọc để những thứ không cần bị giữ lại bên ngoài.",
+  "usageNotes": [
+    "Nghĩa 1 hay dùng với data, noise, spam.",
+    "Nghĩa 2 hay dùng với nước, không khí, tia UV."
+  ],
+  "relatedWords": [
+    "screen out",
+    "weed out",
+    "strain out",
+    "exclude",
+    "filter"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "separable",
+    "multi-sense",
+    "information-analysis"
+  ]
+}

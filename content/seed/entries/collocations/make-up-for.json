@@ -1,0 +1,370 @@
+{
+  "headword": "make up for",
+  "lemma": "make up for",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Study and learning",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌmeɪk ˈʌp fɔː/",
+    "us": "/ˌmeɪk ˈʌp fɔːr/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "makes up for",
+          "pastSimple": "made up for",
+          "pastParticiple": "made up for",
+          "presentParticiple": "making up for",
+          "irregular": true
+        },
+        "prepositions": [],
+        "notesVi": "Không tách được: make up for + danh từ / V-ing. Có thể thêm to + người: make up for it to her. Make là bất quy tắc: make – made – made."
+      },
+      "meaningVi": "Bù đắp cho lỗi lầm, sự vắng mặt hoặc thời gian đã mất bằng một hành động khác.",
+      "definitionEn": "To do something good in order to replace something lost or to repair a mistake or disappointment you caused.",
+      "senseNoteVi": "Dùng khi xin lỗi bằng hành động hoặc khi bù lại việc đã bỏ lỡ: make up for lost time, make up for a mistake, make up for missing a class. Chủ ngữ là người làm việc bù đắp.",
+      "synonyms": [
+        {
+          "word": "compensate for",
+          "meaningVi": "bù đắp cho",
+          "partOfSpeech": "VERB",
+          "note": "More formal; often about money or a loss that someone suffered.",
+          "example": "The airline will compensate passengers for the delay."
+        },
+        {
+          "word": "atone for",
+          "meaningVi": "chuộc lỗi",
+          "partOfSpeech": "VERB",
+          "note": "Formal and serious; about a moral wrong, not just missing a lesson.",
+          "example": "He tried to atone for his earlier dishonesty."
+        },
+        {
+          "word": "redeem",
+          "meaningVi": "gỡ lại (danh dự, sai sót)",
+          "partOfSpeech": "VERB",
+          "note": "Slightly literary; improving your reputation after failing once.",
+          "example": "A strong final answer redeemed his weak start."
+        },
+        {
+          "word": "catch up on",
+          "meaningVi": "bắt kịp phần đã bỏ lỡ",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Focuses on doing the work you missed, not on repairing a bad feeling.",
+          "example": "I need to catch up on the lessons I missed."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "make up for lost time",
+          "meaningVi": "bù lại thời gian đã mất",
+          "example": "After two weeks of illness, she studied hard to make up for lost time.",
+          "exampleVi": "Sau hai tuần ốm, cô ấy học chăm chỉ để bù lại thời gian đã mất.",
+          "highlights": [
+            "make up for lost time"
+          ]
+        },
+        {
+          "phrase": "make up for a mistake",
+          "meaningVi": "sửa chữa một sai sót",
+          "example": "He worked late all week to make up for a careless mistake.",
+          "exampleVi": "Anh ấy làm muộn cả tuần để bù cho một sai sót bất cẩn.",
+          "highlights": [
+            "make up for a careless mistake"
+          ]
+        },
+        {
+          "phrase": "make up for missing a class",
+          "meaningVi": "bù buổi học đã nghỉ",
+          "example": "I will join the Saturday session to make up for missing Tuesday's class.",
+          "exampleVi": "Mình sẽ tham gia buổi thứ Bảy để bù cho buổi học thứ Ba mình đã nghỉ.",
+          "highlights": [
+            "make up for missing Tuesday's class"
+          ]
+        },
+        {
+          "phrase": "make it up to someone",
+          "meaningVi": "đền bù cho ai",
+          "example": "I'm sorry I forgot your birthday; I'll make it up to you this weekend.",
+          "exampleVi": "Xin lỗi vì mình quên sinh nhật bạn; cuối tuần này mình sẽ bù cho bạn.",
+          "highlights": [
+            "make it up to you"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "After missing a deadline",
+          "en": "I'm sorry the report was late; I'll stay tonight to make up for it and send the final version by morning.",
+          "vi": "Xin lỗi vì báo cáo bị trễ; tối nay mình sẽ ở lại để bù và gửi bản cuối trước sáng.",
+          "highlights": [
+            "make up for it"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Absence from training",
+          "en": "Since I missed the onboarding session, my mentor offered a private walkthrough to make up for it.",
+          "vi": "Vì mình lỡ buổi onboarding, người hướng dẫn đề nghị một buổi giải thích riêng để bù lại.",
+          "highlights": [
+            "make up for it"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Service outage",
+          "en": "We are offering free credits to make up for the inconvenience caused by yesterday's downtime.",
+          "vi": "Chúng tôi tặng credit miễn phí để bù đắp cho sự bất tiện do thời gian ngừng dịch vụ hôm qua.",
+          "highlights": [
+            "make up for the inconvenience"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Study habits",
+          "en": "If I skip my English practice on weekdays, I try to make up for it on Sunday by watching two videos and writing a short summary.",
+          "vi": "Nếu ngày thường bỏ buổi luyện tiếng Anh, tôi cố bù vào Chủ nhật bằng cách xem hai video và viết một bản tóm tắt ngắn.",
+          "highlights": [
+            "make up for it"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Online and distance learning",
+          "en": "Extra tutorials can make up for the lack of face-to-face contact in distance education.",
+          "vi": "Các buổi phụ đạo thêm có thể bù đắp cho việc thiếu tiếp xúc trực tiếp trong giáo dục từ xa.",
+          "highlights": [
+            "make up for the lack"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family life",
+          "en": "Dad worked long hours all month, so he took us to the beach to make up for it.",
+          "vi": "Bố làm việc nhiều giờ cả tháng nên đưa cả nhà ra biển để bù lại.",
+          "highlights": [
+            "make up for it"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "makes up for",
+          "pastSimple": "made up for",
+          "pastParticiple": "made up for",
+          "presentParticiple": "making up for",
+          "irregular": true
+        },
+        "prepositions": [],
+        "notesVi": "Không tách được. Chủ ngữ thường là sự vật/đặc điểm bù cho nhược điểm: Her enthusiasm makes up for her lack of experience. Hay đi với lack of / shortage of."
+      },
+      "meaningVi": "Cân bằng, làm cho một thiếu sót hoặc bất lợi không còn quan trọng nhờ một ưu điểm khác.",
+      "definitionEn": "To balance a weakness or disadvantage by having a good quality or a larger amount of something else.",
+      "senseNoteVi": "Chủ ngữ là ưu điểm, tân ngữ là nhược điểm: sự nhiệt tình bù cho kinh nghiệm thiếu, chất lượng bù cho số lượng ít. Dùng nhiều trong bài so sánh, nhận xét, IELTS Writing.",
+      "synonyms": [
+        {
+          "word": "offset",
+          "meaningVi": "bù trừ",
+          "partOfSpeech": "VERB",
+          "note": "Formal; used for costs, losses or negative effects balanced by something else.",
+          "example": "Higher sales offset the rise in costs."
+        },
+        {
+          "word": "compensate for",
+          "meaningVi": "bù đắp",
+          "partOfSpeech": "VERB",
+          "note": "Formal; slightly stronger sense of replacing something missing.",
+          "example": "Speed cannot compensate for poor accuracy."
+        },
+        {
+          "word": "counterbalance",
+          "meaningVi": "làm đối trọng",
+          "partOfSpeech": "VERB",
+          "note": "Formal and written; two opposite effects that cancel each other.",
+          "example": "The benefits of the new law counterbalance its cost."
+        },
+        {
+          "word": "outweigh",
+          "meaningVi": "vượt trội hơn",
+          "partOfSpeech": "VERB",
+          "note": "Not interchangeable: it says one thing is greater than the other, not that it repairs a weakness.",
+          "example": "For most people, the advantages outweigh the risks."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "make up for a lack of",
+          "meaningVi": "bù cho việc thiếu",
+          "example": "Her energy makes up for a lack of experience.",
+          "exampleVi": "Năng lượng của cô ấy bù cho việc thiếu kinh nghiệm.",
+          "highlights": [
+            "makes up for a lack of experience"
+          ]
+        },
+        {
+          "phrase": "more than make up for",
+          "meaningVi": "bù đắp nhiều hơn mức cần",
+          "example": "The low rent more than makes up for the long journey to work.",
+          "exampleVi": "Tiền thuê rẻ bù đắp thừa cho quãng đường đi làm xa.",
+          "highlights": [
+            "more than makes up for the long journey"
+          ]
+        },
+        {
+          "phrase": "make up for the shortage",
+          "meaningVi": "bù cho sự thiếu hụt",
+          "example": "Online courses help make up for the shortage of teachers in rural areas.",
+          "exampleVi": "Các khóa học trực tuyến giúp bù cho sự thiếu giáo viên ở vùng nông thôn.",
+          "highlights": [
+            "make up for the shortage"
+          ]
+        },
+        {
+          "phrase": "make up for it in",
+          "meaningVi": "bù lại ở mặt khác",
+          "example": "The cafe is small, but it makes up for it in friendly service.",
+          "exampleVi": "Quán nhỏ nhưng bù lại bằng sự phục vụ thân thiện.",
+          "highlights": [
+            "makes up for it in friendly service"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Evaluating a candidate",
+          "en": "His limited cloud experience is made up for by a very strong grasp of fundamentals and a fast learning pace.",
+          "vi": "Việc ít kinh nghiệm cloud của anh ấy được bù lại bằng nền tảng vững và tốc độ học nhanh.",
+          "highlights": [
+            "made up for"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Choosing a tool",
+          "en": "The new framework is less mature, but its clear documentation makes up for that.",
+          "vi": "Framework mới chưa trưởng thành bằng, nhưng tài liệu rõ ràng bù lại điều đó.",
+          "highlights": [
+            "makes up for that"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a place you like",
+          "en": "The flat is small, but the view of the river makes up for it, and I never get tired of the evening light.",
+          "vi": "Căn hộ nhỏ, nhưng cảnh nhìn ra sông bù lại, và tôi không bao giờ chán ánh chiều tà.",
+          "highlights": [
+            "makes up for it"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Cost of tertiary education",
+          "en": "Higher lifetime earnings of graduates may make up for the high cost of tuition fees.",
+          "vi": "Thu nhập cả đời cao hơn của sinh viên tốt nghiệp có thể bù đắp cho học phí cao.",
+          "highlights": [
+            "make up for the high cost"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Travel plans",
+          "en": "The hotel is far from the centre, but the free breakfast makes up for it.",
+          "vi": "Khách sạn xa trung tâm, nhưng bữa sáng miễn phí bù lại.",
+          "highlights": [
+            "makes up for it"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "disadvantage",
+          "meaningVi": "bất lợi",
+          "note": "A weakness that is not balanced."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "make up for + noun / V-ing",
+      "example": "The warm welcome made up for the delay.",
+      "exampleVi": "Sự đón tiếp ấm áp bù lại sự chậm trễ."
+    },
+    {
+      "pattern": "make it up to + someone",
+      "example": "I'll make it up to you.",
+      "exampleVi": "Mình sẽ bù cho bạn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I will make up it.",
+      "correct": "I will make up for it.",
+      "explanationVi": "Thiếu for: make up for it, không phải make up it."
+    },
+    {
+      "incorrect": "She made up with the lost time.",
+      "correct": "She made up for the lost time.",
+      "explanationVi": "Dùng for, không dùng with: make up with là làm lành với ai."
+    },
+    {
+      "incorrect": "Her skills make up her lack of experience.",
+      "correct": "Her skills make up for her lack of experience.",
+      "explanationVi": "Make up + noun nghĩa là cấu thành hoặc bịa; muốn nói bù đắp phải có for."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "make up",
+      "explanationVi": "Make up có nhiều nghĩa (bịa, trang điểm, cấu thành, làm lành); make up for chỉ là bù đắp.",
+      "example": "They made up after the argument."
+    },
+    {
+      "word": "catch up on",
+      "explanationVi": "Catch up on là làm bù phần việc đã bỏ lỡ; make up for còn bao gồm việc đền bù cảm xúc hoặc cân bằng nhược điểm.",
+      "example": "I'm catching up on emails after the trip."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; frequent in speech, emails and essays. In formal writing you may prefer \"compensate for\" or \"offset\".",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "make up for = làm đầy lại chỗ thiếu: có một lỗ hổng (lỗi, thời gian, nhược điểm) và bạn lấp nó bằng điều tốt khác.",
+  "usageNotes": [
+    "Make up for lost time là cụm cố định rất hay gặp trong cả văn nói và văn viết.",
+    "Cụm \"make it up to someone\" mang sắc thái xin lỗi, đền bù về mặt tình cảm."
+  ],
+  "relatedWords": [
+    "compensate for",
+    "offset",
+    "atone for",
+    "catch up on",
+    "make up",
+    "lack"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "inseparable",
+    "multi-sense",
+    "study",
+    "workplace"
+  ]
+}

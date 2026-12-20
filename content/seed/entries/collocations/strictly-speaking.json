@@ -1,0 +1,215 @@
+{
+  "headword": "strictly speaking",
+  "lemma": "strictly speaking",
+  "type": "PHRASE",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Linking and discourse phrases",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌstrɪktli ˈspiːkɪŋ/",
+    "us": "/ˌstrɪktli ˈspiːkɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASE",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Trạng ngữ câu (disjunct): thường đứng đầu câu kèm dấu phẩy, hoặc chen giữa câu giữa hai dấu phẩy. Báo hiệu rằng điều sắp nói đúng theo nghĩa chặt chẽ, nhưng thực tế có thể khác."
+      },
+      "meaningVi": "Nói chính xác thì, theo nghĩa chặt chẽ thì.",
+      "definitionEn": "Used to say what is true when words, rules or facts are understood in their exact sense.",
+      "senseNoteVi": "Dùng khi bạn sửa lại, làm rõ hoặc nêu ngoại lệ so với cách nói thông thường, thường kèm ý 'nhưng trong thực tế thì ...'. Hay đi trước một câu phủ định hoặc một ngoại lệ.",
+      "synonyms": [
+        {
+          "word": "technically",
+          "meaningVi": "về mặt kỹ thuật",
+          "partOfSpeech": "ADVERB",
+          "note": "The closest single word; often implies the rule or fact is true on paper but not important in practice.",
+          "example": "Technically, the café is closed, but they'll serve you if you ask."
+        },
+        {
+          "word": "technically speaking",
+          "meaningVi": "nói về mặt kỹ thuật",
+          "partOfSpeech": "PHRASE",
+          "note": "The same idea as technically; fine in speech.",
+          "example": "Technically speaking, a whale is not a fish."
+        },
+        {
+          "word": "to be precise",
+          "meaningVi": "nói cho chính xác",
+          "partOfSpeech": "PHRASE",
+          "note": "Used to add an exact detail to a vague statement, not to correct a common idea.",
+          "example": "It took three years, or 38 months to be precise."
+        },
+        {
+          "word": "in the strict sense",
+          "meaningVi": "theo nghĩa chặt",
+          "partOfSpeech": "PHRASE",
+          "note": "Formal and written; often followed by of the word or of the term.",
+          "example": "It is not a company in the strict sense of the word."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "strictly speaking, it is not",
+          "meaningVi": "nói chính xác thì nó không phải",
+          "example": "Strictly speaking, it is not a bug; it is a missing feature.",
+          "exampleVi": "Nói chính xác thì đó không phải lỗi, mà là một tính năng còn thiếu.",
+          "highlights": [
+            "Strictly speaking"
+          ]
+        },
+        {
+          "phrase": "not, strictly speaking, a …",
+          "meaningVi": "không hẳn là một …",
+          "example": "This is not, strictly speaking, a meeting; it is just a quick sync.",
+          "exampleVi": "Đây không hẳn là một cuộc họp; chỉ là buổi trao đổi nhanh.",
+          "highlights": [
+            "strictly speaking"
+          ]
+        },
+        {
+          "phrase": "strictly speaking, you should",
+          "meaningVi": "nói chính xác thì bạn nên",
+          "example": "Strictly speaking, you should wear a helmet on a motorbike at all times.",
+          "exampleVi": "Nói chính xác thì bạn nên đội mũ bảo hiểm mọi lúc khi đi xe máy.",
+          "highlights": [
+            "Strictly speaking"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Bug triage",
+          "en": "Strictly speaking, this isn't a bug: the endpoint behaves exactly as the documentation describes.",
+          "vi": "Nói chính xác thì đây không phải lỗi: endpoint hoạt động đúng như tài liệu mô tả.",
+          "highlights": [
+            "Strictly speaking"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Compliance briefing",
+          "en": "We are not, strictly speaking, allowed to share customer data with partners without written consent.",
+          "vi": "Nói chính xác thì chúng ta không được phép chia sẻ dữ liệu khách hàng với đối tác nếu không có văn bản đồng ý.",
+          "highlights": [
+            "strictly speaking"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Hometown",
+          "en": "Strictly speaking, my hometown is a village, but everyone calls it a small town these days.",
+          "vi": "Nói chính xác thì quê mình là một ngôi làng, nhưng dạo này ai cũng gọi là thị trấn nhỏ.",
+          "highlights": [
+            "Strictly speaking"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Tourism and economy",
+          "en": "Strictly speaking, tourism does not create wealth but redistributes income from visitors, although the effect on local communities is still real.",
+          "vi": "Nói chính xác thì du lịch không tạo ra của cải mà phân phối lại thu nhập từ du khách, dù tác động đến cộng đồng địa phương vẫn có thật.",
+          "highlights": [
+            "Strictly speaking"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Parking",
+          "en": "Strictly speaking, we're not supposed to park here, but everybody does.",
+          "vi": "Nói chính xác thì chúng ta không được đỗ xe ở đây, nhưng ai cũng làm vậy.",
+          "highlights": [
+            "Strictly speaking"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "Strictly speaking, + clause",
+      "example": "Strictly speaking, the shop opens at nine.",
+      "exampleVi": "Nói chính xác thì cửa hàng mở lúc chín giờ."
+    },
+    {
+      "pattern": "be + not, strictly speaking, + noun",
+      "example": "It is not, strictly speaking, my job.",
+      "exampleVi": "Nói chính xác thì đó không phải việc của tôi."
+    },
+    {
+      "pattern": "strictly speaking + adjective",
+      "example": "Strictly speaking illegal, but common.",
+      "exampleVi": "Nói chính xác thì là bất hợp pháp, nhưng phổ biến."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "Strictly speak, it is wrong.",
+      "correct": "Strictly speaking, it is wrong.",
+      "explanationVi": "Phải dùng dạng -ing: strictly speaking (cụm cố định)."
+    },
+    {
+      "incorrect": "Strictly speaking that is wrong.",
+      "correct": "Strictly speaking, that is wrong.",
+      "explanationVi": "Cần dấu phẩy sau cụm này vì nó là trạng ngữ nối."
+    },
+    {
+      "incorrect": "Smoking is strictly speaking forbidden here.",
+      "correct": "Smoking is strictly forbidden here.",
+      "explanationVi": "Strictly forbidden = bị cấm tuyệt đối (strictly là trạng từ mức độ). Strictly speaking mang nghĩa 'nói chính xác thì'."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "generally speaking",
+      "explanationVi": "Generally speaking = nói chung, đúng trong đa số trường hợp. Strictly speaking = nói chính xác, thường chỉ ra ngoại lệ.",
+      "example": "Generally speaking, trains here run on time."
+    },
+    {
+      "word": "frankly speaking",
+      "explanationVi": "Frankly speaking = nói thẳng, nói thật; thể hiện thái độ chứ không làm rõ nghĩa.",
+      "example": "Frankly speaking, I didn't enjoy the film."
+    },
+    {
+      "word": "strictly",
+      "explanationVi": "Strictly một mình = nghiêm ngặt, tuyệt đối (strictly forbidden, strictly confidential), không có nghĩa 'nói chính xác thì'.",
+      "example": "The documents are strictly confidential."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; trong tiếng Anh viết trang trọng thường thấy cụm in the strict sense.",
+  "ukUsNote": "Không khác biệt giữa Anh và Mỹ.",
+  "mnemonic": "Strict = chặt chẽ; speaking = khi nói: nói theo nghĩa chặt chẽ nhất.",
+  "usageNotes": [
+    "Thường theo sau là 'but' hoặc 'however' để nói thực tế khác đi.",
+    "Dùng để sửa nhẹ nhàng một cách nói phổ biến mà không chính xác hẳn."
+  ],
+  "relatedWords": [
+    "technically",
+    "technically speaking",
+    "to be precise",
+    "in the strict sense",
+    "generally speaking",
+    "properly speaking"
+  ],
+  "tags": [
+    "discourse-marker",
+    "accuracy",
+    "adverbial",
+    "ielts"
+  ],
+  "wordFamily": []
+}

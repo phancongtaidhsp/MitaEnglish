@@ -1,0 +1,413 @@
+{
+  "headword": "stack up",
+  "lemma": "stack up",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Work and projects",
+  "subtopic": "Comparing; accumulating; adding up",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌstæk ˈʌp/",
+    "us": "/ˌstæk ˈʌp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "stacks up",
+          "pastSimple": "stacked up",
+          "pastParticiple": "stacked up",
+          "presentParticiple": "stacking up",
+          "irregular": false
+        },
+        "prepositions": [
+          "against",
+          "to",
+          "with"
+        ],
+        "notesVi": "Nội động từ: stack up against/to/with + so sánh; thường đi với well, favourably, badly."
+      },
+      "meaningVi": "So sánh với cái khác (tốt hơn, thua kém hay tương đương).",
+      "definitionEn": "To be as good as, better than or worse than something or someone else when they are compared.",
+      "senseNoteVi": "Thường dùng khi đánh giá sản phẩm, đối thủ, kết quả: how does X stack up against Y? Trạng từ well/favourably/poorly hay đi kèm.",
+      "synonyms": [
+        {
+          "word": "compare",
+          "meaningVi": "so sánh",
+          "partOfSpeech": "VERB",
+          "note": "The usual word; compare with / compare to. Stack up is more informal and always about relative quality.",
+          "example": "How does our app compare with the competitor's?"
+        },
+        {
+          "word": "measure up",
+          "meaningVi": "đạt tiêu chuẩn",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used when something is judged against a standard; it often needs to or against.",
+          "example": "The new hire measured up to every expectation."
+        },
+        {
+          "word": "hold up",
+          "meaningVi": "đứng vững khi so sánh",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Suggests that something still looks good when tested or compared.",
+          "example": "The old design still holds up against the new ones."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "stack up well",
+          "meaningVi": "sánh được, không thua kém",
+          "example": "Our response times stack up well against the industry average.",
+          "exampleVi": "Thời gian phản hồi của chúng tôi không thua kém mức trung bình ngành.",
+          "highlights": [
+            "stack up well"
+          ]
+        },
+        {
+          "phrase": "stack up against",
+          "meaningVi": "so với",
+          "example": "How does the new framework stack up against the old one?",
+          "exampleVi": "Framework mới so với cái cũ thế nào?",
+          "highlights": [
+            "stack up against"
+          ]
+        },
+        {
+          "phrase": "stack up favourably",
+          "meaningVi": "có lợi thế khi so sánh",
+          "example": "The candidate's experience stacks up favourably next to the other applicants.",
+          "exampleVi": "Kinh nghiệm của ứng viên này nổi bật khi so với các ứng viên khác.",
+          "highlights": [
+            "stacks up favourably"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Vendor comparison",
+          "en": "Before we sign the contract, let's see how this vendor stacks up against the other two quotes.",
+          "vi": "Trước khi ký hợp đồng, hãy xem nhà cung cấp này so với hai báo giá còn lại thế nào.",
+          "highlights": [
+            "stacks up against"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance benchmark",
+          "en": "The latest build stacks up well against last year's version, with a thirty percent faster start-up time.",
+          "vi": "Bản build mới nhất không thua kém phiên bản năm ngoái, với thời gian khởi động nhanh hơn ba mươi phần trăm.",
+          "highlights": [
+            "stacks up well"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fall short",
+          "meaningVi": "không đạt",
+          "note": "To be worse than expected."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "stacks up",
+          "pastSimple": "stacked up",
+          "pastParticiple": "stacked up",
+          "presentParticiple": "stacking up",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Dùng được cả hai: stack up the boxes / stack the boxes up (tách được); tasks stack up (nội động từ)."
+      },
+      "meaningVi": "Chất chồng lên, tích tụ lại (đồ vật, công việc, hóa đơn).",
+      "definitionEn": "To make a pile of things, or to become a growing pile as more are added.",
+      "senseNoteVi": "Nghĩa đen là xếp chồng đồ vật; nghĩa bóng là việc, email, nợ chất đống khi không xử lý kịp.",
+      "synonyms": [
+        {
+          "word": "pile up",
+          "meaningVi": "chất đống",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very close; pile up often sounds more untidy, while stack up suggests neat layers.",
+          "example": "Unread emails piled up during the holiday."
+        },
+        {
+          "word": "accumulate",
+          "meaningVi": "tích lũy",
+          "partOfSpeech": "VERB",
+          "note": "Formal and used for gradual build-up of money, data or problems.",
+          "example": "Technical debt accumulates when deadlines come first."
+        },
+        {
+          "word": "mount up",
+          "meaningVi": "tăng dần lên",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Used for amounts such as bills or debts that become larger over time.",
+          "example": "The costs mounted up faster than we expected."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "work stacks up",
+          "meaningVi": "công việc chất đống",
+          "example": "If you skip the weekly review, tickets quickly stack up in the backlog.",
+          "exampleVi": "Nếu bạn bỏ buổi review hằng tuần, các ticket sẽ nhanh chóng chất đống trong backlog.",
+          "highlights": [
+            "stack up"
+          ]
+        },
+        {
+          "phrase": "stack up boxes",
+          "meaningVi": "xếp chồng các thùng",
+          "example": "Please stack up the boxes near the door so the movers can reach them.",
+          "exampleVi": "Làm ơn xếp chồng các thùng gần cửa để người chuyển nhà lấy được.",
+          "highlights": [
+            "stack up the boxes"
+          ]
+        },
+        {
+          "phrase": "bills stack up",
+          "meaningVi": "hóa đơn chồng chất",
+          "example": "Bills stack up fast when you travel often.",
+          "exampleVi": "Hóa đơn chồng chất rất nhanh khi bạn đi lại thường xuyên.",
+          "highlights": [
+            "stack up"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Workload discussion",
+          "en": "Review requests started to stack up while half the team was on leave.",
+          "vi": "Các yêu cầu review bắt đầu chất đống trong lúc nửa nhóm đang nghỉ phép.",
+          "highlights": [
+            "stack up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Office",
+          "en": "Could you stack the spare monitors up in the storage room before Friday?",
+          "vi": "Bạn có thể xếp chồng các màn hình dự phòng trong phòng kho trước thứ Sáu được không?",
+          "highlights": [
+            "stack",
+            "up"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Home",
+          "en": "Dirty dishes stack up in the sink whenever I cook for friends.",
+          "vi": "Bát đĩa bẩn chất đống trong bồn rửa mỗi khi tôi nấu cho bạn bè.",
+          "highlights": [
+            "stack up"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "clear",
+          "meaningVi": "dọn sạch",
+          "note": "To remove something that has built up."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "stacks up",
+          "pastSimple": "stacked up",
+          "pastParticiple": "stacked up",
+          "presentParticiple": "stacking up",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Nội động từ; thường ở dạng phủ định: it doesn't stack up. Chủ ngữ là story, facts, numbers, evidence."
+      },
+      "meaningVi": "Hợp lý, khớp với sự thật, đáng tin (khi nói về lời giải thích, dữ liệu).",
+      "definitionEn": "To seem true or reasonable when the facts are checked.",
+      "senseNoteVi": "Thường dùng với dạng phủ định để nói điều gì đó không hợp lý: the numbers don't stack up.",
+      "synonyms": [
+        {
+          "word": "add up",
+          "meaningVi": "hợp lý",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very close in this meaning; add up is used with a number of facts that fit together.",
+          "example": "The figures don't add up."
+        },
+        {
+          "word": "make sense",
+          "meaningVi": "có lý",
+          "partOfSpeech": "PHRASE",
+          "note": "A plain expression; it is not limited to facts that can be checked.",
+          "example": "Her explanation makes sense."
+        },
+        {
+          "word": "hold water",
+          "meaningVi": "đứng vững",
+          "partOfSpeech": "IDIOM",
+          "note": "Used for arguments or excuses that can be defended; mostly in negative sentences.",
+          "example": "His excuse does not hold water."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "the facts stack up",
+          "meaningVi": "các dữ kiện khớp nhau",
+          "example": "Everything we know about the outage stacks up with the logs.",
+          "exampleVi": "Mọi điều chúng ta biết về sự cố đều khớp với log.",
+          "highlights": [
+            "stacks up"
+          ]
+        },
+        {
+          "phrase": "the story doesn't stack up",
+          "meaningVi": "câu chuyện không khớp",
+          "example": "The vendor's story doesn't stack up when we compare it with the invoices.",
+          "exampleVi": "Câu chuyện của nhà cung cấp không khớp khi chúng ta đối chiếu với hóa đơn.",
+          "highlights": [
+            "doesn't stack up"
+          ]
+        },
+        {
+          "phrase": "the numbers stack up",
+          "meaningVi": "các con số hợp lý",
+          "example": "The numbers stack up, so I'm happy to approve the budget.",
+          "exampleVi": "Các con số hợp lý, nên tôi sẵn lòng duyệt ngân sách.",
+          "highlights": [
+            "numbers stack up"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Root cause analysis",
+          "en": "The timeline doesn't stack up: the alert fired ten minutes after the deployment finished.",
+          "vi": "Dòng thời gian không khớp: cảnh báo kêu mười phút sau khi việc triển khai kết thúc.",
+          "highlights": [
+            "doesn't stack up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Vendor evaluation",
+          "en": "The supplier's delivery dates sound impressive, but they don't stack up with what their other customers told us.",
+          "vi": "Các mốc giao hàng của nhà cung cấp nghe rất ấn tượng, nhưng chúng không khớp với những gì các khách hàng khác của họ nói với chúng tôi.",
+          "highlights": [
+            "stack up"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Advertising",
+          "en": "If an advert makes a huge promise, I check whether the claim really stacks up.",
+          "vi": "Nếu một quảng cáo hứa hẹn quá lớn, tôi kiểm tra xem lời khẳng định đó có thực sự hợp lý không.",
+          "highlights": [
+            "stacks up"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Media",
+          "en": "Readers should check whether the figures quoted in a news story actually stack up before they share it.",
+          "vi": "Người đọc nên kiểm tra xem các con số được trích trong một bản tin có thực sự hợp lý không trước khi chia sẻ.",
+          "highlights": [
+            "stack up"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "stack up",
+      "partOfSpeech": "PHRASAL_VERB",
+      "meaningVi": "so sánh; chất đống; hợp lý"
+    },
+    {
+      "word": "stack",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "chồng, đống"
+    },
+    {
+      "word": "stacked",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được xếp chồng; (bất lợi) bị dàn xếp"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "stack up against/to + something",
+      "example": "Our results stack up against theirs.",
+      "exampleVi": "Kết quả của chúng ta không thua kém họ."
+    },
+    {
+      "pattern": "something + stacks up",
+      "example": "Orders stacked up over the weekend.",
+      "exampleVi": "Đơn hàng chất đống suốt cuối tuần."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "How does it stack up with?",
+      "correct": "How does it stack up against it?",
+      "explanationVi": "Stack up thường đi với against; to và with cũng được nhưng against phổ biến nhất."
+    },
+    {
+      "incorrect": "The books stacked up themselves.",
+      "correct": "The books stacked up.",
+      "explanationVi": "Không cần tân ngữ phản thân; stack up đã có nghĩa chất đống tự nhiên."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "measure up",
+      "explanationVi": "Measure up đo bằng một tiêu chuẩn cố định; stack up so với đối thủ cụ thể.",
+      "example": "The prototype measured up to our standards."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Trung tính đến thân mật; rất phổ biến trong tiếng Anh Mỹ về so sánh sản phẩm.",
+  "ukUsNote": "Nghĩa so sánh (stack up against) phổ biến hơn trong tiếng Anh Mỹ; người Anh hay dùng compare with.",
+  "mnemonic": "stack (chồng) + up: xếp các thứ lên nhau rồi so cao thấp — hoặc để chúng chất lên cao.",
+  "usageNotes": [
+    "Ba nghĩa: so sánh, chất đống, hợp lý.",
+    "Nghĩa 3 hay xuất hiện ở dạng phủ định.",
+    "Stack up against = so với."
+  ],
+  "relatedWords": [
+    "compare",
+    "measure up",
+    "pile up",
+    "add up",
+    "hold up"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "multi-sense",
+    "work",
+    "comparison"
+  ]
+}

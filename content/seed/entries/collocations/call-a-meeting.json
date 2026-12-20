@@ -1,0 +1,249 @@
+{
+  "headword": "call a meeting",
+  "lemma": "call a meeting",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Decision making and planning",
+  "subtopic": null,
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌkɔːl ə ˈmiːtɪŋ/",
+    "us": "/ˌkɔːl ə ˈmiːt̬ɪŋ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "calls a meeting",
+          "pastSimple": "called a meeting",
+          "pastParticiple": "called a meeting",
+          "presentParticiple": "calling a meeting",
+          "irregular": false
+        },
+        "prepositions": [
+          "about",
+          "for",
+          "to"
+        ],
+        "notesVi": "Call + a meeting: động từ thường. Chủ ngữ là người có quyền hoặc lý do triệu tập. Hay đi với giới từ about/to + động từ: called a meeting to discuss … Bị động: A meeting was called."
+      },
+      "meaningVi": "Triệu tập một cuộc họp: quyết định rằng cần họp và yêu cầu mọi người tham dự.",
+      "definitionEn": "To decide that a gathering of people is needed and ask them to come, usually at short notice or for a specific purpose.",
+      "senseNoteVi": "Nhấn vào hành động KHỞI XƯỚNG: ai đó thấy cần họp và gọi mọi người đến, thường khi có việc khẩn hoặc quan trọng (sự cố, quyết định lớn). Người triệu tập không nhất thiết là người điều hành (chair) buổi họp, cũng không phải người tổ chức địa điểm (hold).",
+      "synonyms": [
+        {
+          "word": "convene",
+          "meaningVi": "triệu tập",
+          "partOfSpeech": "VERB",
+          "note": "More formal; used for committees, boards and councils. Convene also works without an object: the board will convene on Monday.",
+          "example": "The chairman convened the committee to review the complaint."
+        },
+        {
+          "word": "summon",
+          "meaningVi": "triệu tập (mạnh)",
+          "partOfSpeech": "VERB",
+          "note": "Stronger and more authoritative; summon suggests an order that people must obey, often to one person.",
+          "example": "The director summoned the managers to her office."
+        },
+        {
+          "word": "arrange a meeting",
+          "meaningVi": "sắp xếp cuộc họp",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Focuses on organising time and place for something planned, not on urgent action.",
+          "example": "I will arrange a meeting with the supplier next week."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "call an emergency meeting",
+          "meaningVi": "triệu tập cuộc họp khẩn",
+          "example": "The CTO called an emergency meeting after the outage.",
+          "exampleVi": "Giám đốc kỹ thuật đã triệu tập cuộc họp khẩn sau sự cố ngừng hoạt động.",
+          "highlights": [
+            "called an emergency meeting"
+          ]
+        },
+        {
+          "phrase": "call a meeting to discuss",
+          "meaningVi": "triệu tập họp để bàn",
+          "example": "She called a meeting to discuss the new safety rules.",
+          "exampleVi": "Cô ấy triệu tập cuộc họp để bàn về các quy định an toàn mới.",
+          "highlights": [
+            "called a meeting to discuss"
+          ]
+        },
+        {
+          "phrase": "call a meeting of",
+          "meaningVi": "triệu tập cuộc họp của",
+          "example": "The union called a meeting of all members on Friday.",
+          "exampleVi": "Công đoàn triệu tập cuộc họp của toàn thể thành viên vào thứ Sáu.",
+          "highlights": [
+            "called a meeting of"
+          ]
+        },
+        {
+          "phrase": "call a last-minute meeting",
+          "meaningVi": "triệu tập họp vào phút chót",
+          "example": "My boss called a last-minute meeting just before lunch.",
+          "exampleVi": "Sếp tôi triệu tập một cuộc họp phút chót ngay trước giờ ăn trưa.",
+          "highlights": [
+            "called a last-minute meeting"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Production incident",
+          "en": "Payments are failing in two regions, so I'm going to call a meeting with the on-call team right now.",
+          "vi": "Thanh toán đang lỗi ở hai khu vực, nên tôi sẽ triệu tập họp ngay với nhóm trực.",
+          "highlights": [
+            "call a meeting"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message",
+          "en": "Anyone on the team can call a meeting if they think a decision is blocked, but please include a short reason in the invite.",
+          "vi": "Bất kỳ ai trong nhóm cũng có thể triệu tập họp nếu thấy một quyết định bị kẹt, nhưng hãy ghi lý do ngắn gọn trong lời mời.",
+          "highlights": [
+            "call a meeting"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project management",
+          "en": "The product owner called a meeting after two stakeholders sent conflicting requirements.",
+          "vi": "Product owner đã triệu tập họp sau khi hai bên liên quan gửi yêu cầu mâu thuẫn nhau.",
+          "highlights": [
+            "called a meeting"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Teamwork",
+          "en": "In a school club, any member can call a meeting if they have a serious problem, and that makes people feel heard.",
+          "vi": "Trong một câu lạc bộ ở trường, bất kỳ thành viên nào cũng có thể triệu tập họp khi có vấn đề nghiêm trọng, và điều đó khiến mọi người cảm thấy được lắng nghe.",
+          "highlights": [
+            "call a meeting"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – Management",
+          "en": "When conflict arises between departments, a responsible leader should call a meeting early rather than allow the dispute to grow.",
+          "vi": "Khi xung đột nảy sinh giữa các phòng ban, người lãnh đạo có trách nhiệm nên triệu tập họp sớm thay vì để tranh chấp lớn dần.",
+          "highlights": [
+            "call a meeting"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Apartment building",
+          "en": "The residents called a meeting in the lobby because the lift had been broken for two weeks.",
+          "vi": "Các cư dân đã triệu tập họp ở sảnh vì thang máy hỏng suốt hai tuần.",
+          "highlights": [
+            "called a meeting"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "call",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gọi; triệu tập"
+    },
+    {
+      "word": "meeting",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cuộc họp"
+    },
+    {
+      "word": "call-in",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "cuộc gọi vào chương trình"
+    },
+    {
+      "word": "meet",
+      "partOfSpeech": "VERB",
+      "meaningVi": "gặp, họp"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "call a meeting + to + verb",
+      "example": "He called a meeting to agree on the release date.",
+      "exampleVi": "Anh ấy triệu tập họp để thống nhất ngày phát hành."
+    },
+    {
+      "pattern": "call a meeting + for + time",
+      "example": "She called a meeting for Monday at nine.",
+      "exampleVi": "Cô ấy triệu tập cuộc họp vào thứ Hai lúc chín giờ."
+    },
+    {
+      "pattern": "A meeting was called + to + verb",
+      "example": "A meeting was called to address the complaints.",
+      "exampleVi": "Một cuộc họp đã được triệu tập để giải quyết các khiếu nại."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "make a meeting",
+      "correct": "call a meeting / arrange a meeting",
+      "explanationVi": "Tiếng Việt nói làm một cuộc họp nhưng tiếng Anh không dùng make cho trường hợp này."
+    },
+    {
+      "incorrect": "call for a meeting",
+      "correct": "call a meeting / call for a meeting (đòi hỏi)",
+      "explanationVi": "Call a meeting là triệu tập trực tiếp; call for a meeting là yêu cầu hoặc kêu gọi ai đó tổ chức."
+    },
+    {
+      "incorrect": "call to a meeting",
+      "correct": "call a meeting",
+      "explanationVi": "Không thêm giới từ to trước meeting khi triệu tập."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "chair a meeting",
+      "explanationVi": "Chair là người điều hành khi buổi họp đang diễn ra; call là người quyết định họp trước khi nó bắt đầu.",
+      "example": "Priya called the meeting, but Tom chaired it."
+    },
+    {
+      "word": "hold a meeting",
+      "explanationVi": "Hold là tổ chức cho buổi họp diễn ra (thời gian, nơi chốn).",
+      "example": "We hold a meeting every Tuesday."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; common in business, clubs and community groups. Slightly more urgent than schedule a meeting.",
+  "ukUsNote": "No difference between British and American English.",
+  "mnemonic": "call = gọi, meeting = cuộc họp: bạn 'gọi' mọi người đến, như gọi họ ra khỏi việc đang làm.",
+  "usageNotes": [
+    "Call = KHỞI XƯỚNG buổi họp (ai cần họp thì gọi).",
+    "Chair = điều hành khi đang họp; hold = tổ chức cho buổi họp diễn ra."
+  ],
+  "relatedWords": [
+    "convene",
+    "chair a meeting",
+    "hold a meeting",
+    "agenda",
+    "emergency",
+    "stakeholder"
+  ],
+  "tags": [
+    "collocation",
+    "meetings",
+    "management"
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "headword": "drill down",
+  "lemma": "drill down",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Information and analysis",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌdrɪl ˈdaʊn/",
+    "us": "/ˌdrɪl ˈdaʊn/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "drills down",
+          "pastSimple": "drilled down",
+          "pastParticiple": "drilled down",
+          "presentParticiple": "drilling down",
+          "irregular": false
+        },
+        "prepositions": [
+          "into",
+          "to",
+          "on"
+        ],
+        "notesVi": "Nội động từ, không tách. Hay đi với into (drill down into the data), to (drill down to the root cause) hoặc on. Cũng là danh từ drill-down (một tính năng báo cáo)."
+      },
+      "meaningVi": "Đi sâu vào chi tiết, đào sâu (dữ liệu, vấn đề) từng lớp để hiểu rõ hơn.",
+      "definitionEn": "To look at something in more and more detail, moving from a general view to the smaller parts that explain it.",
+      "senseNoteVi": "Rất phổ biến trong phân tích dữ liệu, dashboard, họp rà soát: từ tổng thể (tháng) đi xuống chi tiết (từng giao dịch). Hàm ý đi từng cấp, có hệ thống.",
+      "synonyms": [
+        {
+          "word": "delve into",
+          "meaningVi": "đào sâu vào",
+          "partOfSpeech": "VERB",
+          "note": "Slightly literary: to search deeply for information. Drill down suggests going through levels, as in data.",
+          "example": "The report delves into the reasons for the decline."
+        },
+        {
+          "word": "dig deeper",
+          "meaningVi": "đào sâu hơn",
+          "partOfSpeech": "PHRASE",
+          "note": "Informal and very common in speech. It has no idea of levels or layers as drill down does.",
+          "example": "We need to dig deeper before we blame the database."
+        },
+        {
+          "word": "zoom in",
+          "meaningVi": "phóng to vào, tập trung vào",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Means to focus on a smaller part, like a camera. Drill down means to go deeper through layers of information.",
+          "example": "Let's zoom in on the checkout step."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "drill down into the data",
+          "meaningVi": "đi sâu vào dữ liệu",
+          "example": "The tool lets you drill down into the data by country.",
+          "exampleVi": "Công cụ cho phép đi sâu vào dữ liệu theo từng quốc gia.",
+          "highlights": [
+            "drill down into the data"
+          ]
+        },
+        {
+          "phrase": "drill down to the root cause",
+          "meaningVi": "đi sâu tìm nguyên nhân gốc",
+          "example": "We drilled down to the root cause of the crash.",
+          "exampleVi": "Chúng tôi đi sâu tìm ra nguyên nhân gốc của sự cố.",
+          "highlights": [
+            "drilled down to the root cause"
+          ]
+        },
+        {
+          "phrase": "drill down into the details",
+          "meaningVi": "đi sâu vào chi tiết",
+          "example": "Let's drill down into the details after the meeting.",
+          "exampleVi": "Hãy đi sâu vào chi tiết sau cuộc họp.",
+          "highlights": [
+            "drill down into the details"
+          ]
+        },
+        {
+          "phrase": "drill down by region",
+          "meaningVi": "đi sâu theo khu vực",
+          "example": "You can drill down by region to see where sales are falling.",
+          "exampleVi": "Bạn có thể đi sâu theo khu vực để thấy doanh số giảm ở đâu.",
+          "highlights": [
+            "drill down by region"
+          ]
+        },
+        {
+          "phrase": "drill down further",
+          "meaningVi": "đi sâu hơn nữa",
+          "example": "If the error rate is still high, we will drill down further.",
+          "exampleVi": "Nếu tỷ lệ lỗi vẫn cao, chúng ta sẽ đi sâu hơn nữa.",
+          "highlights": [
+            "drill down further"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Debugging session",
+          "en": "Let's drill down into the error logs to see which endpoint is failing.",
+          "vi": "Hãy đi sâu vào log lỗi để xem endpoint nào đang lỗi.",
+          "highlights": [
+            "drill down"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Dashboard demo",
+          "en": "From this dashboard you can drill down from monthly totals to individual transactions.",
+          "vi": "Từ dashboard này bạn có thể đi từ tổng theo tháng xuống từng giao dịch riêng lẻ.",
+          "highlights": [
+            "drill down"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "In the retro, we drilled down on why the same bug kept coming back.",
+          "vi": "Trong buổi retro, chúng tôi đi sâu tìm lý do cùng một lỗi cứ quay lại.",
+          "highlights": [
+            "drilled down"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Education and research",
+          "en": "When I research a topic, I like to start with the big picture and then drill down into the details that matter to me.",
+          "vi": "Khi tìm hiểu một chủ đề, mình thích bắt đầu từ bức tranh tổng thể rồi đi sâu vào những chi tiết mình quan tâm.",
+          "highlights": [
+            "drill down"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Education – Academic results",
+          "en": "Before blaming individual teachers, researchers should drill down into the data to see whether poor results are linked to class size or funding.",
+          "vi": "Trước khi đổ lỗi cho từng giáo viên, các nhà nghiên cứu nên đi sâu vào dữ liệu để xem kết quả kém có liên quan đến sĩ số lớp hay ngân sách không.",
+          "highlights": [
+            "drill down"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Fitness app",
+          "en": "My fitness app lets me drill down from the weekly summary to each individual run.",
+          "vi": "Ứng dụng thể dục của mình cho phép đi từ tóm tắt theo tuần xuống từng buổi chạy riêng lẻ.",
+          "highlights": [
+            "drill down"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "zoom out",
+          "meaningVi": "thu nhỏ để nhìn tổng thể",
+          "note": "To look at the overall picture instead of details."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "drill",
+      "partOfSpeech": "VERB",
+      "meaningVi": "khoan; luyện tập"
+    },
+    {
+      "word": "drill-down",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "chức năng xem chi tiết từng cấp"
+    },
+    {
+      "word": "drill",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "máy khoan; bài luyện tập"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "drill down into + noun",
+      "example": "We drilled down into customer complaints.",
+      "exampleVi": "Chúng tôi đi sâu vào các khiếu nại của khách hàng."
+    },
+    {
+      "pattern": "drill down to + noun",
+      "example": "He drilled down to the key issue.",
+      "exampleVi": "Anh ấy đi sâu tìm đến vấn đề cốt lõi."
+    },
+    {
+      "pattern": "drill down (on) + topic",
+      "example": "The team drilled down on the cost problem.",
+      "exampleVi": "Nhóm đi sâu vào vấn đề chi phí."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We drilled down the data.",
+      "correct": "We drilled down into the data.",
+      "explanationVi": "Drill down là nội động từ, cần giới từ into/to/on trước tân ngữ."
+    },
+    {
+      "incorrect": "Let's drill the data down.",
+      "correct": "Let's drill down into the data.",
+      "explanationVi": "Cụm không tách."
+    },
+    {
+      "incorrect": "He drilled down the wall.",
+      "correct": "He drilled a hole in the wall.",
+      "explanationVi": "Nghĩa đen khoan tường dùng drill, không phải drill down; drill down chỉ việc tìm hiểu sâu."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "drill into",
+      "explanationVi": "Drill into = khoan vào (vật), hoặc dạy đi dạy lại (drill a rule into someone). Không phải phân tích dữ liệu.",
+      "example": "The teacher drilled the rule into us."
+    },
+    {
+      "word": "dig into",
+      "explanationVi": "Dig into = đào sâu một vấn đề, hoặc bắt tay vào; ít hàm ý đi từng cấp như drill down.",
+      "example": "Let's dig into the issue tomorrow."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; thuật ngữ nghề nghiệp phổ biến trong phân tích dữ liệu, kinh doanh và công nghệ.",
+  "ukUsNote": "Dùng giống nhau trong tiếng Anh Anh và Mỹ; phổ biến hơn trong tiếng Anh Mỹ.",
+  "mnemonic": "drill = khoan, down = xuống: khoan xuống từng lớp dữ liệu như khoan xuống lòng đất.",
+  "usageNotes": [
+    "Rất hay đi với data, details, root cause.",
+    "Thường nói trong họp rà soát số liệu hoặc khi dùng dashboard."
+  ],
+  "relatedWords": [
+    "delve into",
+    "dig into",
+    "zoom in",
+    "granular",
+    "root cause"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "data-analysis",
+    "information-analysis"
+  ]
+}

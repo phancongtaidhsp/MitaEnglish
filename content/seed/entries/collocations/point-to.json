@@ -1,0 +1,339 @@
+{
+  "headword": "point to",
+  "lemma": "point to",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Money and business",
+  "subtopic": "Evidence and indications",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈpɔɪnt tuː/",
+    "us": "/ˈpɔɪnt tuː/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "points to",
+          "pastSimple": "pointed to",
+          "pastParticiple": "pointed to",
+          "presentParticiple": "pointing to",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to"
+        ],
+        "notesVi": "Không tách. Chủ ngữ thường là dữ liệu, bằng chứng, dấu hiệu (the data, the figures, evidence); tân ngữ là kết luận hoặc nguyên nhân. Có thể dùng bị động hiếm: be pointed to."
+      },
+      "meaningVi": "Cho thấy, chỉ ra, gợi ý rằng (bằng chứng hoặc dữ liệu chỉ về một kết luận).",
+      "definitionEn": "To show, as facts or signs do, that something is probably true or likely to happen.",
+      "senseNoteVi": "Rất hay dùng trong báo cáo, bài viết học thuật và phân tích. Mức chắc chắn trung bình: mạnh hơn \"suggest\", yếu hơn \"prove\".",
+      "synonyms": [
+        {
+          "word": "indicate",
+          "meaningVi": "chỉ ra, cho thấy",
+          "partOfSpeech": "VERB",
+          "note": "Slightly more formal; can be followed by a clause (indicate that...), while point to is followed by a noun.",
+          "example": "The results indicate a clear improvement."
+        },
+        {
+          "word": "suggest",
+          "meaningVi": "gợi ý",
+          "partOfSpeech": "VERB",
+          "note": "A little weaker; it admits more doubt. It also takes a that-clause.",
+          "example": "The numbers suggest that demand is falling."
+        },
+        {
+          "word": "signal",
+          "meaningVi": "báo hiệu",
+          "partOfSpeech": "VERB",
+          "note": "Stresses a warning or a coming change.",
+          "example": "The drop in orders signals a slower year."
+        },
+        {
+          "word": "imply",
+          "meaningVi": "ngụ ý",
+          "partOfSpeech": "VERB",
+          "note": "Hints at something not said directly; point to means there is visible evidence.",
+          "example": "The silence implies disagreement."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "point to a problem",
+          "meaningVi": "cho thấy một vấn đề",
+          "example": "The error logs point to a problem in the database layer.",
+          "exampleVi": "Nhật ký lỗi cho thấy có vấn đề ở tầng cơ sở dữ liệu.",
+          "highlights": [
+            "point to a problem"
+          ]
+        },
+        {
+          "phrase": "all the evidence points to",
+          "meaningVi": "mọi bằng chứng đều chỉ về",
+          "example": "All the evidence points to a failed deployment script.",
+          "exampleVi": "Mọi bằng chứng đều chỉ về một script triển khai bị lỗi.",
+          "highlights": [
+            "points to"
+          ]
+        },
+        {
+          "phrase": "point to the fact that",
+          "meaningVi": "nêu ra thực tế rằng",
+          "example": "Critics point to the fact that costs doubled.",
+          "exampleVi": "Những người phê bình nêu ra thực tế là chi phí đã tăng gấp đôi.",
+          "highlights": [
+            "point to the fact that"
+          ]
+        },
+        {
+          "phrase": "point to a decline / a rise",
+          "meaningVi": "cho thấy sự giảm / tăng",
+          "example": "The latest figures point to a decline in sales.",
+          "exampleVi": "Số liệu mới nhất cho thấy doanh số đang giảm.",
+          "highlights": [
+            "point to a decline"
+          ]
+        },
+        {
+          "phrase": "point to a link between",
+          "meaningVi": "cho thấy mối liên hệ giữa",
+          "example": "Studies point to a link between sleep and memory.",
+          "exampleVi": "Các nghiên cứu cho thấy có mối liên hệ giữa giấc ngủ và trí nhớ.",
+          "highlights": [
+            "point to a link between"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Incident review",
+          "en": "Everything in the metrics points to a memory leak rather than a network issue.",
+          "vi": "Mọi thứ trong các chỉ số đều cho thấy đây là rò rỉ bộ nhớ chứ không phải sự cố mạng.",
+          "highlights": [
+            "points to"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Quarterly business review",
+          "en": "The survey results point to a growing need for better onboarding.",
+          "vi": "Kết quả khảo sát cho thấy nhu cầu về quy trình hòa nhập tốt hơn đang tăng.",
+          "highlights": [
+            "point to"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and society",
+          "en": "Research points to the fact that people spend more time on their phones than they realise.",
+          "vi": "Nghiên cứu cho thấy thực tế là mọi người dùng điện thoại nhiều hơn họ nghĩ.",
+          "highlights": [
+            "points to"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health and lifestyle",
+          "en": "Recent studies point to a strong link between regular exercise and better mental health.",
+          "vi": "Các nghiên cứu gần đây cho thấy mối liên hệ chặt chẽ giữa tập thể dục đều đặn và sức khỏe tinh thần tốt hơn.",
+          "highlights": [
+            "point to"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Weather",
+          "en": "The dark clouds point to a storm later this afternoon.",
+          "vi": "Những đám mây đen báo hiệu một cơn bão vào chiều nay.",
+          "highlights": [
+            "point to"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "points to",
+          "pastSimple": "pointed to",
+          "pastParticiple": "pointed to",
+          "presentParticiple": "pointing to",
+          "irregular": false
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "to"
+        ],
+        "notesVi": "Dùng với người làm chủ ngữ: point to + vật/hướng. Khác point at (chỉ thẳng vào, đôi khi bất lịch sự khi chỉ vào người)."
+      },
+      "meaningVi": "Chỉ tay về phía, chỉ vào (một vật, một hướng); viện dẫn để minh họa.",
+      "definitionEn": "To use your finger, hand or an object to show where something is, or to mention something as an example.",
+      "senseNoteVi": "Nghĩa đen là hành động chỉ tay; nghĩa mở rộng là viện dẫn một ví dụ hay sự việc để chứng minh quan điểm.",
+      "synonyms": [
+        {
+          "word": "indicate",
+          "meaningVi": "chỉ ra",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and more formal; can use a gesture or a word.",
+          "example": "The guide indicated the exit with a nod."
+        },
+        {
+          "word": "gesture to",
+          "meaningVi": "ra hiệu về phía",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Uses the whole hand or head, not only a finger.",
+          "example": "She gestured to the empty chair."
+        },
+        {
+          "word": "direct attention to",
+          "meaningVi": "hướng sự chú ý vào",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Formal; used in presentations and writing.",
+          "example": "The speaker directed attention to the bottom of the chart."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "point to the screen",
+          "meaningVi": "chỉ vào màn hình",
+          "example": "He pointed to the screen and asked what the red line meant.",
+          "exampleVi": "Anh ấy chỉ vào màn hình và hỏi đường đỏ có nghĩa là gì.",
+          "highlights": [
+            "pointed to the screen"
+          ]
+        },
+        {
+          "phrase": "point to a map",
+          "meaningVi": "chỉ vào bản đồ",
+          "example": "The guide pointed to the map to show our route.",
+          "exampleVi": "Hướng dẫn viên chỉ vào bản đồ để cho thấy lộ trình của chúng tôi.",
+          "highlights": [
+            "pointed to the map"
+          ]
+        },
+        {
+          "phrase": "point to an example",
+          "meaningVi": "nêu một ví dụ",
+          "example": "Supporters often point to Singapore as an example.",
+          "exampleVi": "Những người ủng hộ thường nêu Singapore làm ví dụ.",
+          "highlights": [
+            "point to Singapore"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Presentation",
+          "en": "During the demo, she pointed to the dashboard and explained each metric.",
+          "vi": "Trong buổi demo, cô ấy chỉ vào dashboard và giải thích từng chỉ số.",
+          "highlights": [
+            "pointed to"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "When the manager pointed to the second mock-up, we knew which layout he preferred.",
+          "vi": "Khi quản lý chỉ vào bản dựng thứ hai, chúng tôi biết anh ấy thích bố cục nào.",
+          "highlights": [
+            "pointed to"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Asking for directions",
+          "en": "The old man pointed to the bridge and told us to turn left after it.",
+          "vi": "Ông cụ chỉ về phía cây cầu và bảo chúng tôi rẽ trái sau đó.",
+          "highlights": [
+            "pointed to"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "X points to Y",
+      "example": "The data points to a recovery.",
+      "exampleVi": "Dữ liệu cho thấy sự phục hồi."
+    },
+    {
+      "pattern": "point to + the fact that + clause",
+      "example": "She pointed to the fact that sales had grown.",
+      "exampleVi": "Cô ấy nêu ra việc doanh số đã tăng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The data point to that sales will fall.",
+      "correct": "The data point to a fall in sales.",
+      "explanationVi": "Sau point to là cụm danh từ, không phải that-clause; dùng suggest/indicate that nếu muốn mệnh đề."
+    },
+    {
+      "incorrect": "The report pointed at a problem.",
+      "correct": "The report pointed to a problem.",
+      "explanationVi": "Với nghĩa \"cho thấy\" ưu tiên to; point at thiên về chỉ thẳng hoặc chỉ trích."
+    },
+    {
+      "incorrect": "The study points the cause.",
+      "correct": "The study points to the cause.",
+      "explanationVi": "Thiếu to."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "point at",
+      "explanationVi": "Point at = chỉ thẳng vào (thường là hành động cụ thể, đôi khi chỉ trích); không nghĩa là \"cho thấy bằng chứng\".",
+      "example": "Don't point at people."
+    },
+    {
+      "word": "point out",
+      "explanationVi": "Point out = chỉ ra, lưu ý ai đó về điều gì; chủ ngữ là người.",
+      "example": "She pointed out a bug in the plan."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; very common in reports, analysis and academic writing.",
+  "ukUsNote": null,
+  "mnemonic": "Mũi tên chỉ về hướng nào thì bằng chứng cũng chỉ về kết luận đó.",
+  "usageNotes": [
+    "Trong IELTS Writing, \"the data point(s) to\" là cách dẫn số liệu tự nhiên.",
+    "Chủ ngữ số nhiều dữ liệu (data) dùng points hoặc point tùy văn phong; cả hai chấp nhận được."
+  ],
+  "relatedWords": [
+    "indicate",
+    "suggest",
+    "signal",
+    "point out",
+    "point at"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "evidence",
+    "analysis",
+    "academic"
+  ],
+  "wordFamily": []
+}

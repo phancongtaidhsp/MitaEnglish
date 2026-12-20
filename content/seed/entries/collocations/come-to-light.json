@@ -1,0 +1,252 @@
+{
+  "headword": "come to light",
+  "lemma": "come to light",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Information and analysis",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌkʌm tə ˈlaɪt/",
+    "us": "/ˌkʌm tə ˈlaɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "comes to light",
+          "pastSimple": "came to light",
+          "pastParticiple": "come to light",
+          "presentParticiple": "coming to light",
+          "irregular": true
+        },
+        "prepositions": [],
+        "notesVi": "Nội động từ, không dùng bị động. Chủ ngữ là thông tin, bằng chứng, sự thật: new evidence / the truth / details / a problem. Mẫu hay gặp: It came to light that + mệnh đề. Dạng ngoại động từ tương ứng: bring something to light."
+      },
+      "meaningVi": "Bị phát hiện, lộ ra, được đưa ra ánh sáng (điều trước đó chưa ai biết hoặc bị giấu).",
+      "definitionEn": "To become known or noticed after being hidden or unknown.",
+      "senseNoteVi": "Thường nói về sự thật, sai sót hay bí mật được biết đến sau một thời gian. Không dùng cho vật thể bình thường được tìm thấy; dùng cho thông tin, bằng chứng, vấn đề.",
+      "synonyms": [
+        {
+          "word": "emerge",
+          "meaningVi": "lộ ra, nổi lên",
+          "partOfSpeech": "VERB",
+          "note": "Neutral and very common for facts or results that gradually become clear. Come to light suggests that something was hidden before.",
+          "example": "Fresh details emerged after the investigation."
+        },
+        {
+          "word": "surface",
+          "meaningVi": "lộ diện, nổi lên",
+          "partOfSpeech": "VERB",
+          "note": "Informal-neutral: something appears again after being hidden or forgotten. Less formal than come to light.",
+          "example": "Old complaints surfaced when the new manager arrived."
+        },
+        {
+          "word": "transpire",
+          "meaningVi": "hóa ra là, lộ ra",
+          "partOfSpeech": "VERB",
+          "note": "Formal: used with it (It transpired that...). It focuses on facts that become known, often in a surprising way.",
+          "example": "It transpired that the data had never been backed up."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "new evidence comes to light",
+          "meaningVi": "bằng chứng mới được phát hiện",
+          "example": "New evidence came to light and the case was reopened.",
+          "exampleVi": "Bằng chứng mới được phát hiện và vụ án được mở lại.",
+          "highlights": [
+            "came to light"
+          ]
+        },
+        {
+          "phrase": "details come to light",
+          "meaningVi": "các chi tiết lộ ra",
+          "example": "More details came to light during the interview.",
+          "exampleVi": "Nhiều chi tiết hơn được hé lộ trong buổi phỏng vấn.",
+          "highlights": [
+            "came to light"
+          ]
+        },
+        {
+          "phrase": "the truth comes to light",
+          "meaningVi": "sự thật được phơi bày",
+          "example": "In the end, the truth came to light.",
+          "exampleVi": "Cuối cùng, sự thật được phơi bày.",
+          "highlights": [
+            "came to light"
+          ]
+        },
+        {
+          "phrase": "it came to light that",
+          "meaningVi": "người ta phát hiện ra rằng",
+          "example": "It came to light that the company had hidden the data breach.",
+          "exampleVi": "Người ta phát hiện ra rằng công ty đã che giấu vụ rò rỉ dữ liệu.",
+          "highlights": [
+            "came to light"
+          ]
+        },
+        {
+          "phrase": "come to light later",
+          "meaningVi": "mãi sau mới lộ ra",
+          "example": "Several errors only came to light later, during testing.",
+          "exampleVi": "Một số lỗi mãi sau mới lộ ra, trong lúc kiểm thử.",
+          "highlights": [
+            "came to light later"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Release planning",
+          "en": "A serious bug came to light during the final regression test, so we postponed the release.",
+          "vi": "Một lỗi nghiêm trọng bị phát hiện trong lần regression test cuối nên chúng tôi hoãn việc phát hành.",
+          "highlights": [
+            "came to light"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Security review",
+          "en": "It came to light that two services were sharing one database password, so we rotated all the credentials today.",
+          "vi": "Hóa ra có hai service dùng chung một mật khẩu cơ sở dữ liệu, nên hôm nay chúng tôi đã đổi toàn bộ thông tin xác thực.",
+          "highlights": [
+            "came to light"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Data migration",
+          "en": "More problems came to light as soon as we started migrating the legacy data.",
+          "vi": "Nhiều vấn đề hơn lộ ra ngay khi chúng tôi bắt đầu chuyển dữ liệu cũ.",
+          "highlights": [
+            "came to light"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – News and honesty",
+          "en": "I remember a story that came to light a few years ago about a company selling food past its expiry date.",
+          "vi": "Tôi nhớ một câu chuyện bị phanh phui vài năm trước về một công ty bán thực phẩm quá hạn.",
+          "highlights": [
+            "came to light"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Society – Trust in institutions",
+          "en": "When corruption comes to light, public trust in institutions often falls sharply.",
+          "vi": "Khi tham nhũng bị phơi bày, niềm tin của công chúng vào các thể chế thường giảm mạnh.",
+          "highlights": [
+            "comes to light"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family",
+          "en": "The truth about the surprise party came to light when my cousin mentioned it at dinner.",
+          "vi": "Chuyện về bữa tiệc bất ngờ bị lộ khi anh họ mình lỡ nhắc đến trong bữa tối.",
+          "highlights": [
+            "came to light"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "remain hidden",
+          "meaningVi": "vẫn bị giấu kín",
+          "note": "To stay unknown."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "light",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "ánh sáng; sự làm rõ"
+    },
+    {
+      "word": "bring to light",
+      "partOfSpeech": "PHRASE",
+      "meaningVi": "đưa ra ánh sáng, làm lộ ra"
+    },
+    {
+      "word": "enlighten",
+      "partOfSpeech": "VERB",
+      "meaningVi": "giúp hiểu rõ"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "Something comes to light (+ during / after + noun)",
+      "example": "The fault came to light after the launch.",
+      "exampleVi": "Lỗi được phát hiện sau khi ra mắt."
+    },
+    {
+      "pattern": "It comes to light that + clause",
+      "example": "It came to light that the report was incomplete.",
+      "exampleVi": "Người ta phát hiện bản báo cáo chưa đầy đủ."
+    },
+    {
+      "pattern": "bring + something + to light",
+      "example": "The journalist brought the scandal to light.",
+      "exampleVi": "Nhà báo đã phơi bày vụ bê bối."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The police came to light the evidence.",
+      "correct": "The evidence came to light.",
+      "explanationVi": "Come to light là nội động từ: chủ ngữ là thứ được phát hiện. Muốn người làm chủ ngữ, dùng bring to light."
+    },
+    {
+      "incorrect": "The truth was come to light.",
+      "correct": "The truth came to light.",
+      "explanationVi": "Không dùng bị động."
+    },
+    {
+      "incorrect": "Some new information came on light.",
+      "correct": "Some new information came to light.",
+      "explanationVi": "Giới từ cố định là to."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "bring to light",
+      "explanationVi": "Bring to light có người/vật gây ra việc phát hiện (ngoại động từ); come to light tự lộ ra.",
+      "example": "The audit brought several errors to light."
+    },
+    {
+      "word": "come to mind",
+      "explanationVi": "Come to mind = chợt nghĩ ra, nảy ra trong đầu; không liên quan đến việc bị phát hiện.",
+      "example": "A better idea came to mind."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral đến hơi trang trọng; rất hay dùng trong báo chí, báo cáo điều tra, họp sự cố.",
+  "ukUsNote": "Dùng giống nhau trong tiếng Anh Anh và Mỹ.",
+  "mnemonic": "come = đến, light = ánh sáng: điều bị giấu trong bóng tối \"đi ra\" chỗ có ánh sáng nên ai cũng thấy.",
+  "usageNotes": [
+    "Hay dùng cho sự thật, lỗi, bằng chứng bị phát hiện muộn.",
+    "Mẫu \"It came to light that...\" thường gặp trong tin tức."
+  ],
+  "relatedWords": [
+    "emerge",
+    "surface",
+    "transpire",
+    "bring to light",
+    "reveal"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "information-analysis"
+  ]
+}

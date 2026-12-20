@@ -1,0 +1,252 @@
+{
+  "headword": "upskill",
+  "lemma": "upskill",
+  "type": "WORD",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Career conversations",
+  "subtopic": "Learning new skills",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌʌpˈskɪl/",
+    "us": "/ˌʌpˈskɪl/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "BOTH",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "upskills",
+          "pastSimple": "upskilled",
+          "pastParticiple": "upskilled",
+          "presentParticiple": "upskilling",
+          "irregular": false
+        },
+        "prepositions": [
+          "in"
+        ],
+        "notesVi": "Dùng được cả ngoại động từ (upskill the team) lẫn nội động từ (we need to upskill). Thường đi với in + lĩnh vực: upskill in data engineering."
+      },
+      "meaningVi": "Nâng cao kỹ năng; học hoặc dạy thêm kỹ năng mới để làm tốt công việc hiện tại hoặc việc tương lai.",
+      "definitionEn": "To learn new skills or to teach new skills to someone, especially to keep up with changes at work.",
+      "senseNoteVi": "Từ phổ biến trong môn quản trị nhân sự và tin tức kinh tế. Upskill là học thêm trong cùng nghề; reskill là học kỹ năng khác hẳn để đổi nghề.",
+      "synonyms": [
+        {
+          "word": "train",
+          "meaningVi": "đào tạo",
+          "partOfSpeech": "VERB",
+          "note": "A general word with any kind of teaching; upskill always means adding skills that are new or higher level.",
+          "example": "We train new hires during their first month."
+        },
+        {
+          "word": "retrain",
+          "meaningVi": "đào tạo lại",
+          "partOfSpeech": "VERB",
+          "note": "Often means learning skills for a different job, which is closer to reskill than to upskill.",
+          "example": "Factory workers retrained as drone technicians."
+        },
+        {
+          "word": "reskill",
+          "meaningVi": "học kỹ năng mới (để đổi nghề)",
+          "partOfSpeech": "VERB",
+          "note": "Learn skills for a different role; upskill means improving within your current direction.",
+          "example": "The programme helps bank clerks reskill for software testing."
+        },
+        {
+          "word": "brush up on",
+          "meaningVi": "ôn lại, trau dồi",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Means refreshing a skill you already have, not gaining new ones.",
+          "example": "I need to brush up on my SQL before the interview."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "upskill employees",
+          "meaningVi": "nâng cao kỹ năng cho nhân viên",
+          "example": "Many firms now upskill employees through online courses.",
+          "exampleVi": "Nhiều công ty giờ nâng cao kỹ năng cho nhân viên qua các khoá học trực tuyến.",
+          "highlights": [
+            "upskill employees"
+          ]
+        },
+        {
+          "phrase": "upskill the workforce",
+          "meaningVi": "nâng cao kỹ năng lực lượng lao động",
+          "example": "The government plans to upskill the workforce for the green economy.",
+          "exampleVi": "Chính phủ có kế hoạch nâng cao kỹ năng lực lượng lao động cho nền kinh tế xanh.",
+          "highlights": [
+            "upskill the workforce"
+          ]
+        },
+        {
+          "phrase": "upskill and reskill",
+          "meaningVi": "nâng và học kỹ năng mới",
+          "example": "Workers must upskill and reskill as automation spreads.",
+          "exampleVi": "Người lao động phải nâng cao và học thêm kỹ năng mới khi tự động hoá lan rộng.",
+          "highlights": [
+            "upskill and reskill"
+          ]
+        },
+        {
+          "phrase": "upskill in",
+          "meaningVi": "nâng cao kỹ năng về",
+          "example": "She took a six-month course to upskill in cloud security.",
+          "exampleVi": "Cô ấy học một khoá sáu tháng để nâng cao kỹ năng về bảo mật cloud.",
+          "highlights": [
+            "upskill in"
+          ]
+        },
+        {
+          "phrase": "need to upskill",
+          "meaningVi": "cần nâng cao kỹ năng",
+          "example": "If you want to join the AI team, you will need to upskill.",
+          "exampleVi": "Nếu muốn vào nhóm AI, bạn sẽ cần nâng cao kỹ năng.",
+          "highlights": [
+            "need to upskill"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "One-to-one with a manager",
+          "en": "I would like to upskill in system design, so could the company cover a course this year?",
+          "vi": "Tôi muốn nâng cao kỹ năng thiết kế hệ thống, vậy công ty có thể hỗ trợ chi phí một khoá học trong năm nay không?",
+          "highlights": [
+            "upskill"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team planning",
+          "en": "We are upskilling the support team so they can handle simple database queries themselves.",
+          "vi": "Chúng tôi đang nâng cao kỹ năng cho nhóm hỗ trợ để họ tự xử lý được những truy vấn cơ sở dữ liệu đơn giản.",
+          "highlights": [
+            "upskilling"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Budget meeting",
+          "en": "The learning budget is meant to help engineers upskill, not just attend conferences.",
+          "vi": "Ngân sách học tập nhằm giúp kỹ sư nâng cao kỹ năng, không chỉ để đi hội nghị.",
+          "highlights": [
+            "upskill"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a skill you would like to learn",
+          "en": "I want to upskill in data analysis because most of my colleagues already use it to make decisions.",
+          "vi": "Tôi muốn nâng cao kỹ năng phân tích dữ liệu vì hầu hết đồng nghiệp đã dùng nó để ra quyết định.",
+          "highlights": [
+            "upskill"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – Automation",
+          "en": "Governments should help older employees to upskill so that automation does not leave them unemployed.",
+          "vi": "Chính phủ nên giúp người lao động lớn tuổi nâng cao kỹ năng để tự động hoá không khiến họ thất nghiệp.",
+          "highlights": [
+            "upskill"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Hobbies",
+          "en": "I upskilled my photo editing by watching tutorials during the holiday.",
+          "vi": "Tôi đã nâng cao kỹ năng chỉnh ảnh bằng cách xem hướng dẫn trong kỳ nghỉ.",
+          "highlights": [
+            "upskilled"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "deskill",
+          "meaningVi": "làm mất kỹ năng",
+          "note": "To reduce the amount of skill needed for a job, often through automation."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "upskill",
+      "partOfSpeech": "VERB",
+      "meaningVi": "nâng cao kỹ năng"
+    },
+    {
+      "word": "upskilling",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "việc nâng cao kỹ năng"
+    },
+    {
+      "word": "skill",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "kỹ năng"
+    },
+    {
+      "word": "skilled",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "có kỹ năng"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "upskill + people",
+      "example": "The programme upskills junior staff.",
+      "exampleVi": "Chương trình nâng cao kỹ năng cho nhân viên cấp dưới."
+    },
+    {
+      "pattern": "upskill in + subject",
+      "example": "He upskilled in Rust last year.",
+      "exampleVi": "Năm ngoái anh ấy nâng cao kỹ năng về Rust."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I upskill myself English.",
+      "correct": "I upskill my English. / I am upskilling in English.",
+      "explanationVi": "Không đặt hai tân ngữ liên tiếp; dùng upskill + kỹ năng, hoặc upskill in + lĩnh vực."
+    },
+    {
+      "incorrect": "She upskilled to a new career.",
+      "correct": "She reskilled for a new career.",
+      "explanationVi": "Đổi sang nghề khác là reskill; upskill là nâng cao kỹ năng trong hướng hiện tại."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "reskill",
+      "explanationVi": "Reskill là học kỹ năng khác hẳn để làm việc khác; upskill là học thêm kỹ năng cao hơn.",
+      "example": "Coal miners reskilled as solar installers."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "A modern business word, common in HR, news and LinkedIn-style writing; acceptable in IELTS Writing about work, but avoid in very formal academic prose.",
+  "ukUsNote": "Dùng giống nhau ở Anh–Anh và Anh–Mỹ; phát âm giống nhau.",
+  "mnemonic": "up (lên) + skill (kỹ năng): đưa kỹ năng lên một bậc.",
+  "usageNotes": [
+    "Rất hay gặp trong cụm upskilling and reskilling.",
+    "Có thể dùng bị động: staff were upskilled."
+  ],
+  "relatedWords": [
+    "reskill",
+    "training",
+    "professional development",
+    "lifelong learning"
+  ],
+  "tags": [
+    "career",
+    "learning",
+    "hr"
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "headword": "pore over",
+  "lemma": "pore over",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Study and learning",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌpɔː ˈəʊvə/",
+    "us": "/ˌpɔːr ˈoʊvɚ/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "pores over",
+          "pastSimple": "pored over",
+          "pastParticiple": "pored over",
+          "presentParticiple": "poring over",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Không tách được: pore over + tân ngữ (pore over the data). Đừng viết nhầm thành pour. Chia động từ có quy tắc: pored, poring (bỏ e)."
+      },
+      "meaningVi": "Đọc hoặc xem rất kỹ, rất chăm chú và trong thời gian dài.",
+      "definitionEn": "To read or study something very carefully and with deep concentration, often for a long time.",
+      "senseNoteVi": "Dùng với tài liệu cần ngẫm kỹ: bản đồ, hợp đồng, sách dày, dữ liệu, báo cáo. Hàm ý chăm chú và dành nhiều thời gian, khác với đọc lướt (skim through) hay đọc để tìm hiểu về một chủ đề (read up on).",
+      "synonyms": [
+        {
+          "word": "study",
+          "meaningVi": "nghiên cứu, học kỹ",
+          "partOfSpeech": "VERB",
+          "note": "Neutral; no special feeling of long, intense attention.",
+          "example": "She studied the map before the trip."
+        },
+        {
+          "word": "scrutinise",
+          "meaningVi": "xem xét kỹ lưỡng",
+          "partOfSpeech": "VERB",
+          "note": "Formal; looking for faults or details, often critically.",
+          "example": "Auditors scrutinised every receipt."
+        },
+        {
+          "word": "peruse",
+          "meaningVi": "xem xét, đọc kỹ",
+          "partOfSpeech": "VERB",
+          "note": "Formal and literary; can also mean to read lightly, so context matters.",
+          "example": "He perused the contract before signing."
+        },
+        {
+          "word": "pick apart",
+          "meaningVi": "phân tích tỉ mỉ",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal; usually criticising each small part.",
+          "example": "Critics picked apart the author's argument."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "pore over a book",
+          "meaningVi": "chăm chú đọc sách",
+          "example": "She spent the afternoon poring over a thick history book.",
+          "exampleVi": "Cô ấy dành cả buổi chiều chăm chú đọc một cuốn sách lịch sử dày.",
+          "highlights": [
+            "poring over a thick history book"
+          ]
+        },
+        {
+          "phrase": "pore over the data",
+          "meaningVi": "xem kỹ dữ liệu",
+          "example": "The researchers pored over the data for any sign of error.",
+          "exampleVi": "Các nhà nghiên cứu xem kỹ dữ liệu để tìm dấu hiệu sai sót.",
+          "highlights": [
+            "pored over the data"
+          ]
+        },
+        {
+          "phrase": "pore over a map",
+          "meaningVi": "chăm chú xem bản đồ",
+          "example": "We pored over a map to plan our route through the mountains.",
+          "exampleVi": "Chúng tôi chăm chú xem bản đồ để lên lộ trình qua núi.",
+          "highlights": [
+            "pored over a map"
+          ]
+        },
+        {
+          "phrase": "pore over the details",
+          "meaningVi": "xem kỹ chi tiết",
+          "example": "Lawyers pore over the details of every clause before approving a deal.",
+          "exampleVi": "Luật sư xem kỹ chi tiết từng điều khoản trước khi chấp thuận giao dịch.",
+          "highlights": [
+            "pore over the details"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Reading a legal agreement",
+          "en": "Our legal team pored over the licence agreement for two days before we signed.",
+          "vi": "Đội pháp lý của chúng tôi đọc rất kỹ thỏa thuận cấp phép suốt hai ngày trước khi chúng tôi ký.",
+          "highlights": [
+            "pored over"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Investigating a bug",
+          "en": "I've been poring over the stack traces all morning, but the root cause is still unclear.",
+          "vi": "Mình đã chăm chú xem các stack trace cả buổi sáng, nhưng nguyên nhân gốc vẫn chưa rõ.",
+          "highlights": [
+            "poring over"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Performance analysis",
+          "en": "The analysts pore over the monthly figures to spot even small changes in user behaviour.",
+          "vi": "Các nhà phân tích xem kỹ số liệu hàng tháng để phát hiện cả những thay đổi nhỏ trong hành vi người dùng.",
+          "highlights": [
+            "pore over"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a book you enjoyed",
+          "en": "I remember poring over the pictures in that book for hours, trying to guess the story before I could read the words.",
+          "vi": "Tôi nhớ đã chăm chú ngắm các bức tranh trong cuốn sách đó hàng giờ, cố đoán câu chuyện trước khi đọc được chữ.",
+          "highlights": [
+            "poring over"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Academic research",
+          "en": "Doctoral students often spend months poring over archives to find primary sources that support their argument.",
+          "vi": "Nghiên cứu sinh tiến sĩ thường dành hàng tháng chăm chú xem lưu trữ để tìm nguồn gốc hỗ trợ lập luận.",
+          "highlights": [
+            "poring over"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a holiday",
+          "en": "My sister pored over travel blogs for a week before booking the trip.",
+          "vi": "Chị tôi chăm chú đọc các blog du lịch cả tuần trước khi đặt chuyến đi.",
+          "highlights": [
+            "pored over"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "skim",
+          "meaningVi": "đọc lướt",
+          "note": "To read quickly without attention."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [],
+  "grammarPatterns": [
+    {
+      "pattern": "pore over + document / data / map / book",
+      "example": "She pored over the notes all night.",
+      "exampleVi": "Cô ấy chăm chú xem ghi chú suốt đêm."
+    },
+    {
+      "pattern": "spend + time + poring over + noun",
+      "example": "He spent hours poring over his results.",
+      "exampleVi": "Anh ấy dành hàng giờ xem kỹ kết quả."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "She poured over the report.",
+      "correct": "She pored over the report.",
+      "explanationVi": "Pore (đọc kỹ) khác pour (rót); cả hai phát âm gần giống nhau."
+    },
+    {
+      "incorrect": "He pores the data over.",
+      "correct": "He pores over the data.",
+      "explanationVi": "Pore over không tách được."
+    },
+    {
+      "incorrect": "I pore on the book.",
+      "correct": "I pore over the book.",
+      "explanationVi": "Giới từ cố định là over, không phải on."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "skim through",
+      "explanationVi": "Skim through là đọc lướt nhanh để nắm ý; pore over là đọc rất kỹ và lâu — hai cực đối lập.",
+      "example": "I skimmed through the email in a few seconds."
+    },
+    {
+      "word": "read up on",
+      "explanationVi": "Read up on là đọc để tìm hiểu về một chủ đề từ nhiều nguồn; pore over là đọc kỹ một tài liệu cụ thể.",
+      "example": "I'm reading up on container security."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral to slightly literary; natural in written English and in careful speech. It suggests patient attention to detail.",
+  "ukUsNote": "Same in British and American English. Pronounced like \"pour\" in most accents; do not confuse the spelling.",
+  "mnemonic": "pore = lỗ chân lông: mắt \"chui\" vào từng lỗ nhỏ của trang giấy để đọc kỹ từng chi tiết.",
+  "usageNotes": [
+    "Hay đi với các từ chỉ thời gian dài: for hours, all night.",
+    "Chỉ dùng cho đọc/xem bằng mắt (tài liệu, bản đồ, ảnh), không dùng cho nghe."
+  ],
+  "relatedWords": [
+    "study",
+    "scrutinise",
+    "peruse",
+    "skim through",
+    "read up on",
+    "examine"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "inseparable",
+    "study",
+    "reading",
+    "academic"
+  ]
+}

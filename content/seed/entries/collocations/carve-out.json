@@ -1,0 +1,388 @@
+{
+  "headword": "carve out",
+  "lemma": "carve out",
+  "type": "PHRASAL_VERB",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Information and analysis",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌkɑːv ˈaʊt/",
+    "us": "/ˌkɑrv ˈaʊt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "carves out",
+          "pastSimple": "carved out",
+          "pastParticiple": "carved out",
+          "presentParticiple": "carving out",
+          "irregular": false
+        },
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Tách được: carve out time / carve time out. Hay đi với for: carve out time for something; carve out a niche in a market. Có thể thêm yourself: carve out a role for yourself."
+      },
+      "meaningVi": "Tạo ra, giành được cho mình (thời gian, chỗ đứng, vai trò, sự nghiệp) bằng nỗ lực.",
+      "definitionEn": "To create or win something for yourself, such as time, a position or a place in a market, with effort and skill.",
+      "senseNoteVi": "Hàm ý phải cố gắng mới có được, nhất là khi có nhiều cản trở. Rất hay gặp: carve out time (dành riêng thời gian), carve out a niche (tạo chỗ đứng riêng), carve out a career.",
+      "synonyms": [
+        {
+          "word": "forge",
+          "meaningVi": "tạo dựng (bằng nỗ lực)",
+          "partOfSpeech": "VERB",
+          "note": "Also means to build something strong with effort (forge a career, forge links). It sounds a bit more formal and serious than carve out.",
+          "example": "She forged a successful career in data science."
+        },
+        {
+          "word": "establish",
+          "meaningVi": "thiết lập",
+          "partOfSpeech": "VERB",
+          "note": "General and formal: to set something up so that it is accepted. It does not suggest that you had to fight for space.",
+          "example": "The company established itself as a leader in payments."
+        },
+        {
+          "word": "set aside",
+          "meaningVi": "dành riêng",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Close only for time and money (set aside an hour). It does not work for niches, roles or careers.",
+          "example": "I set aside an hour every morning to study English."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "carve out time",
+          "meaningVi": "dành riêng thời gian",
+          "example": "Try to carve out time for exercise even when work is busy.",
+          "exampleVi": "Hãy cố dành riêng thời gian tập thể dục dù công việc bận.",
+          "highlights": [
+            "carve out time"
+          ]
+        },
+        {
+          "phrase": "carve out a niche",
+          "meaningVi": "tạo chỗ đứng riêng",
+          "example": "The small firm carved out a niche in the market for translation tools.",
+          "exampleVi": "Công ty nhỏ đó tạo được chỗ đứng riêng trên thị trường công cụ dịch thuật.",
+          "highlights": [
+            "carved out a niche"
+          ]
+        },
+        {
+          "phrase": "carve out a career",
+          "meaningVi": "gây dựng sự nghiệp",
+          "example": "He carved out a career as a travel photographer.",
+          "exampleVi": "Anh ấy gây dựng sự nghiệp làm nhiếp ảnh gia du lịch.",
+          "highlights": [
+            "carved out a career"
+          ]
+        },
+        {
+          "phrase": "carve out a role for yourself",
+          "meaningVi": "tạo vai trò riêng cho mình",
+          "example": "She carved out a role for herself as the link between design and engineering.",
+          "exampleVi": "Cô ấy tạo cho mình vai trò là cầu nối giữa thiết kế và kỹ thuật.",
+          "highlights": [
+            "carved out a role for herself"
+          ]
+        },
+        {
+          "phrase": "carve out a space",
+          "meaningVi": "tạo ra một khoảng không gian",
+          "example": "They carved out a space in the garden for a small vegetable patch.",
+          "exampleVi": "Họ dành ra một khoảng trong vườn cho một luống rau nhỏ.",
+          "highlights": [
+            "carved out a space"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team planning",
+          "en": "I try to carve out two hours every Friday for refactoring work.",
+          "vi": "Mình cố dành riêng hai tiếng mỗi thứ Sáu cho việc refactor.",
+          "highlights": [
+            "carve out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Company strategy",
+          "en": "Our small startup has carved out a niche by building logistics software for local companies.",
+          "vi": "Startup nhỏ của chúng tôi đã tạo được chỗ đứng riêng nhờ làm phần mềm logistics cho các công ty trong nước.",
+          "highlights": [
+            "carved out a niche"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Career conversation",
+          "en": "She carved out a role for herself as the person who connects the backend and design teams.",
+          "vi": "Cô ấy tạo cho mình vai trò là người kết nối nhóm backend và nhóm thiết kế.",
+          "highlights": [
+            "carved out a role"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Free time",
+          "en": "Even with a busy job, I try to carve out an hour in the evening to play badminton with my friends.",
+          "vi": "Dù công việc bận, tôi vẫn cố dành ra một tiếng buổi tối để chơi cầu lông với bạn bè.",
+          "highlights": [
+            "carve out"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Family – Work-life balance",
+          "en": "Parents who work long hours must find ways to carve out quality time with their children.",
+          "vi": "Cha mẹ làm việc nhiều giờ phải tìm cách dành ra khoảng thời gian chất lượng bên con cái.",
+          "highlights": [
+            "carve out"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "At home",
+          "en": "She carved out a little corner of the living room for her sewing desk.",
+          "vi": "Cô ấy dành ra một góc nhỏ trong phòng khách cho bàn may.",
+          "highlights": [
+            "carved out"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "carves out",
+          "pastSimple": "carved out",
+          "pastParticiple": "carved out",
+          "presentParticiple": "carving out",
+          "irregular": false
+        },
+        "prepositions": [],
+        "notesVi": "Tách được: carve out a hole / carve a hole out. Chủ ngữ có thể là người hoặc lực tự nhiên (a river, glaciers, wind)."
+      },
+      "meaningVi": "Đẽo, khoét, tạo hình (một hố, thung lũng, vật dụng) bằng cách cắt bỏ vật liệu; cũng dùng cho sông, sông băng tạo nên địa hình.",
+      "definitionEn": "To make a hollow shape or a space by cutting away material, or by natural forces slowly wearing it away.",
+      "senseNoteVi": "Nghĩa đen: điêu khắc, khoét gỗ, đá. Với thiên nhiên: river carved out a valley (dòng sông khoét nên thung lũng qua hàng triệu năm).",
+      "synonyms": [
+        {
+          "word": "hollow out",
+          "meaningVi": "khoét rỗng",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Focuses on making the inside empty (hollow out a log). Carve out can also describe making a whole shape.",
+          "example": "The villagers hollowed out a tree trunk to make a boat."
+        },
+        {
+          "word": "excavate",
+          "meaningVi": "đào, khai quật",
+          "partOfSpeech": "VERB",
+          "note": "Formal: to dig out earth with tools or machines, or to dig up a site for study. Not used for wood.",
+          "example": "Workers excavated a large pit for the building's foundations."
+        },
+        {
+          "word": "cut out",
+          "meaningVi": "cắt ra",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Removes a piece or shape from something; it does not suggest a hollow or a slow natural process.",
+          "example": "She cut out a circle from the cardboard."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "carve out a valley",
+          "meaningVi": "khoét nên thung lũng",
+          "example": "The river carved out a deep valley over millions of years.",
+          "exampleVi": "Dòng sông khoét nên một thung lũng sâu qua hàng triệu năm.",
+          "highlights": [
+            "carved out a deep valley"
+          ]
+        },
+        {
+          "phrase": "carve out a canyon",
+          "meaningVi": "khoét nên hẻm núi",
+          "example": "Water has carved out a canyon in the red rock.",
+          "exampleVi": "Nước đã khoét nên một hẻm núi trong đá đỏ.",
+          "highlights": [
+            "carved out a canyon"
+          ]
+        },
+        {
+          "phrase": "carve out a hole",
+          "meaningVi": "khoét một cái lỗ",
+          "example": "He carved out a hole in the block of wood for the lamp.",
+          "exampleVi": "Anh ấy khoét một cái lỗ trên khối gỗ để gắn đèn.",
+          "highlights": [
+            "carved out a hole"
+          ]
+        },
+        {
+          "phrase": "carve out a canoe",
+          "meaningVi": "đẽo thuyền độc mộc",
+          "example": "They carved out a canoe from a single tree trunk.",
+          "exampleVi": "Họ đẽo một chiếc thuyền độc mộc từ một thân cây duy nhất.",
+          "highlights": [
+            "carved out a canoe"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Construction site visit",
+          "en": "The crew carved out a space in the rock for the building's backup generators.",
+          "vi": "Đội thi công khoét một khoảng trong đá để đặt máy phát điện dự phòng của tòa nhà.",
+          "highlights": [
+            "carved out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Visit to a craft workshop",
+          "en": "The carpenters carve out the centre of each log before they shape it into a bowl.",
+          "vi": "Các thợ mộc khoét phần giữa của mỗi khúc gỗ trước khi tạo hình thành chiếc bát.",
+          "highlights": [
+            "carve out"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Product design review",
+          "en": "The designer carved out a small recess in the wooden frame so the camera sits flush.",
+          "vi": "Nhà thiết kế khoét một chỗ lõm nhỏ trên khung gỗ để camera nằm phẳng.",
+          "highlights": [
+            "carved out"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a place you visited",
+          "en": "The guide told us that the river carved out the cave over millions of years.",
+          "vi": "Hướng dẫn viên nói rằng dòng sông đã khoét nên hang động qua hàng triệu năm.",
+          "highlights": [
+            "carved out"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Environment – Landscapes",
+          "en": "Over thousands of years, glaciers carved out valleys that now shape farming in northern Europe.",
+          "vi": "Qua hàng nghìn năm, các sông băng khoét nên những thung lũng mà ngày nay định hình nông nghiệp ở Bắc Âu.",
+          "highlights": [
+            "carved out"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family story",
+          "en": "My grandfather carved out a small boat from a single piece of wood.",
+          "vi": "Ông mình đẽo một chiếc thuyền nhỏ từ một khối gỗ duy nhất.",
+          "highlights": [
+            "carved out"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "carve",
+      "partOfSpeech": "VERB",
+      "meaningVi": "chạm, khắc, thái"
+    },
+    {
+      "word": "carving",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "tác phẩm chạm khắc"
+    },
+    {
+      "word": "carve-out",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khoản loại trừ, phần tách riêng (trong hợp đồng, kinh doanh)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "carve out + time / a niche / a role (+ for)",
+      "example": "He carved out time for his studies.",
+      "exampleVi": "Anh ấy dành riêng thời gian cho việc học."
+    },
+    {
+      "pattern": "carve + noun + out (of + material)",
+      "example": "She carved a bowl out of a block of wood.",
+      "exampleVi": "Cô ấy đẽo một chiếc bát từ khối gỗ."
+    },
+    {
+      "pattern": "carve out a niche in + market",
+      "example": "They carved out a niche in the e-learning market.",
+      "exampleVi": "Họ tạo chỗ đứng riêng trong thị trường học trực tuyến."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I carve out for time to study.",
+      "correct": "I carve out time to study.",
+      "explanationVi": "Time là tân ngữ trực tiếp của carve out, không cần for đứng trước nó."
+    },
+    {
+      "incorrect": "She carved out her career.",
+      "correct": "She carved out a career for herself.",
+      "explanationVi": "Thường nói carve out a career (for yourself); his/her career làm câu nghe thiếu tự nhiên."
+    },
+    {
+      "incorrect": "He carved out the time from the project.",
+      "correct": "He carved out time for the project.",
+      "explanationVi": "Dùng for để chỉ mục đích; from chỉ nguồn khoét (carve out of)."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "set aside",
+      "explanationVi": "Set aside chỉ đơn giản dành ra thời gian, tiền. Carve out nhấn mạnh phải nỗ lực để có được khoảng đó.",
+      "example": "I set aside 30 minutes for emails."
+    },
+    {
+      "word": "carve up",
+      "explanationVi": "Carve up = chia nhỏ (lãnh thổ, thị trường) giữa nhiều bên, hoặc cắt thịt.",
+      "example": "The two firms carved up the market between them."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; nghĩa bóng phổ biến trong kinh doanh và phát triển bản thân, nghĩa đen trong địa lý và thủ công.",
+  "ukUsNote": "Dùng giống nhau trong tiếng Anh Anh và Mỹ.",
+  "mnemonic": "carve = đẽo, out = ra: bạn \"đẽo\" ra một khoảng thời gian hay chỗ đứng từ một khối đặc.",
+  "usageNotes": [
+    "Nghĩa 1 hay gặp trong lời khuyên quản lý thời gian và kinh doanh.",
+    "Nghĩa 2 gặp trong mô tả địa hình: carve out a valley."
+  ],
+  "relatedWords": [
+    "carve up",
+    "forge",
+    "set aside",
+    "niche",
+    "hollow out"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "multi-sense",
+    "information-analysis"
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "headword": "peak hours",
+  "lemma": "peak hours",
+  "type": "COLLOCATION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Society and environment",
+  "subtopic": "Traffic, demand and services",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈpiːk ˌaʊəz/",
+    "us": "/ˈpik ˌaʊɚz/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "during",
+          "in",
+          "at",
+          "outside"
+        ],
+        "notesVi": "Cụm danh từ số nhiều, thường đi với in/during/at/outside: during peak hours, outside peak hours. Peak làm tính từ bổ nghĩa cho hours; cũng có peak time, peak season. Không nói \"peak hour\" cho khoảng thời gian dài nhiều giờ trừ khi nói về một giờ cụ thể."
+      },
+      "meaningVi": "Giờ cao điểm: khoảng thời gian trong ngày khi nhu cầu, lượng người dùng hoặc giao thông ở mức cao nhất.",
+      "definitionEn": "The times of day when the most people are using a service, a road, or a system.",
+      "senseNoteVi": "Dùng cho giao thông (đường sá, tàu điện), điện, nước, mạng, cuộc gọi, cửa hàng. Trái nghĩa là off-peak hours. Thường kèm giá khác nhau: peak rate / off-peak rate.",
+      "synonyms": [
+        {
+          "word": "rush hour",
+          "meaningVi": "giờ cao điểm (giao thông)",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Mostly about roads and public transport when people travel to and from work; peak hours is wider and also fits electricity, internet or shops.",
+          "example": "Our bus is always full during the morning rush hour."
+        },
+        {
+          "word": "busiest period",
+          "meaningVi": "khoảng thời gian bận nhất",
+          "partOfSpeech": "NOUN",
+          "note": "A plain, descriptive phrase; it does not suggest a fixed daily pattern as strongly as peak hours.",
+          "example": "The busiest period at our café is just after lunch."
+        },
+        {
+          "word": "peak time",
+          "meaningVi": "thời điểm cao điểm",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Singular and more general; it can mean a time of day or a point in a season.",
+          "example": "Tourist boats are hard to book at peak time."
+        },
+        {
+          "word": "high-demand period",
+          "meaningVi": "giai đoạn nhu cầu cao",
+          "partOfSpeech": "NOUN",
+          "note": "More technical and formal; common in reports on energy or services.",
+          "example": "The grid needs extra capacity during high-demand periods."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "avoid peak hours",
+          "meaningVi": "tránh giờ cao điểm",
+          "example": "I leave home at six to avoid peak hours on the bridge.",
+          "exampleVi": "Tôi ra khỏi nhà lúc sáu giờ để tránh giờ cao điểm trên cầu.",
+          "highlights": [
+            "avoid peak hours"
+          ]
+        },
+        {
+          "phrase": "during peak hours",
+          "meaningVi": "trong giờ cao điểm",
+          "example": "The app slows down during peak hours, usually around nine at night.",
+          "exampleVi": "Ứng dụng chạy chậm vào giờ cao điểm, thường quanh chín giờ tối.",
+          "highlights": [
+            "during peak hours"
+          ]
+        },
+        {
+          "phrase": "outside peak hours",
+          "meaningVi": "ngoài giờ cao điểm",
+          "example": "Electricity is cheaper outside peak hours.",
+          "exampleVi": "Điện rẻ hơn ngoài giờ cao điểm.",
+          "highlights": [
+            "outside peak hours"
+          ]
+        },
+        {
+          "phrase": "peak hours traffic",
+          "meaningVi": "giao thông giờ cao điểm",
+          "example": "Peak hours traffic in Hanoi can double the length of a short trip.",
+          "exampleVi": "Giao thông giờ cao điểm ở Hà Nội có thể làm một chuyến đi ngắn lâu gấp đôi.",
+          "highlights": [
+            "Peak hours traffic"
+          ]
+        },
+        {
+          "phrase": "peak hours pricing",
+          "meaningVi": "giá giờ cao điểm",
+          "example": "Some ride apps use peak hours pricing when many people need a car.",
+          "exampleVi": "Một số ứng dụng gọi xe áp dụng giá giờ cao điểm khi nhiều người cần xe.",
+          "highlights": [
+            "peak hours pricing"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Capacity planning",
+          "en": "Our API receives most requests during peak hours, so we scale the servers up at seven in the morning.",
+          "vi": "API của chúng tôi nhận phần lớn yêu cầu vào giờ cao điểm, nên chúng tôi tăng số máy chủ lúc bảy giờ sáng.",
+          "highlights": [
+            "peak hours"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Deployment discussion",
+          "en": "Let's schedule the migration outside peak hours so customers are not affected.",
+          "vi": "Hãy lên lịch di chuyển dữ liệu ngoài giờ cao điểm để khách hàng không bị ảnh hưởng.",
+          "highlights": [
+            "outside peak hours"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Customer support meeting",
+          "en": "Call volume jumps in peak hours, so we ask two extra agents to join the shift.",
+          "vi": "Lượng cuộc gọi tăng vọt vào giờ cao điểm, nên chúng tôi nhờ thêm hai nhân viên vào ca.",
+          "highlights": [
+            "peak hours"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a city you know well",
+          "en": "In Da Nang the roads are fine most of the day, but during peak hours the main bridges get really crowded.",
+          "vi": "Ở Đà Nẵng đường khá thoáng gần như cả ngày, nhưng vào giờ cao điểm những cây cầu chính rất đông.",
+          "highlights": [
+            "during peak hours"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Transport and cities",
+          "en": "Charging higher fares during peak hours could encourage commuters to travel at quieter times and ease pressure on the network.",
+          "vi": "Thu giá vé cao hơn vào giờ cao điểm có thể khuyến khích người đi làm đi vào lúc vắng hơn và giảm áp lực lên hệ thống.",
+          "highlights": [
+            "during peak hours"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Shopping",
+          "en": "The supermarket is calmer on weekday mornings, so I never go in the peak hours after work.",
+          "vi": "Siêu thị vắng hơn vào buổi sáng ngày thường nên tôi không bao giờ đi vào giờ cao điểm sau giờ làm.",
+          "highlights": [
+            "peak hours"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "off-peak hours",
+          "meaningVi": "giờ thấp điểm",
+          "note": "The quiet times when demand is low."
+        },
+        {
+          "word": "quiet period",
+          "meaningVi": "khoảng thời gian vắng",
+          "note": "A time with few users or visitors."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "peak",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "đỉnh, mức cao nhất"
+    },
+    {
+      "word": "peak",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "cao điểm, ở mức cao nhất"
+    },
+    {
+      "word": "off-peak",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "thấp điểm"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "during/in/at peak hours",
+      "example": "Fares rise at peak hours.",
+      "exampleVi": "Giá vé tăng vào giờ cao điểm."
+    },
+    {
+      "pattern": "peak hours + noun (traffic/rates/demand)",
+      "example": "Peak hours demand strains the network.",
+      "exampleVi": "Nhu cầu giờ cao điểm gây áp lực lên mạng lưới."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I avoid the peak hour traffic every day.",
+      "correct": "I avoid peak hours traffic every day. / I avoid rush-hour traffic.",
+      "explanationVi": "Cụm thường dùng là peak hours (số nhiều) hoặc rush hour, không trộn peak hour với nghĩa chung chung."
+    },
+    {
+      "incorrect": "The shop is crowded in peak hours of the lunch.",
+      "correct": "The shop is crowded during the lunchtime peak.",
+      "explanationVi": "Không nói peak hours of the lunch; dùng the lunchtime peak hoặc peak hours around lunch."
+    },
+    {
+      "incorrect": "We travel in off-peak hour.",
+      "correct": "We travel in off-peak hours.",
+      "explanationVi": "Off-peak hours cũng ở dạng số nhiều và cần giới từ in/during hoặc dùng outside peak hours."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "rush hour",
+      "explanationVi": "Rush hour chủ yếu nói về giao thông; peak hours dùng rộng hơn: điện, internet, dịch vụ, cửa hàng.",
+      "example": "The train is packed at rush hour."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral; common in news, business and service contexts and suitable for IELTS Speaking and Writing about cities and transport.",
+  "ukUsNote": "Giống nhau ở Anh–Anh và Anh–Mỹ; người Mỹ cũng hay nói rush hour.",
+  "mnemonic": "peak = đỉnh núi; giờ nhu cầu leo lên đỉnh chính là giờ cao điểm.",
+  "usageNotes": [
+    "Hay đi với traffic, demand, electricity, rates, pricing.",
+    "Đối lập: off-peak hours, thường rẻ hơn hoặc vắng hơn."
+  ],
+  "relatedWords": [
+    "rush hour",
+    "off-peak",
+    "congestion",
+    "peak season",
+    "demand"
+  ],
+  "tags": [
+    "traffic",
+    "cities",
+    "demand"
+  ]
+}

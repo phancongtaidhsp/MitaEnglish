@@ -1,0 +1,509 @@
+{
+  "headword": "write off",
+  "lemma": "write off",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Money and business",
+  "subtopic": "Accounting and loss",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌraɪt ˈɒf/",
+    "us": "/ˌraɪt ˈɔːf/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "writes off",
+          "pastSimple": "wrote off",
+          "pastParticiple": "written off",
+          "presentParticiple": "writing off",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "as"
+        ],
+        "notesVi": "Tách được: write off a debt = write a debt off; đại từ ở giữa: write it off. Bất quy tắc: write – wrote – written. Tân ngữ thường là a debt, a loan, an asset, a loss. Danh từ: a write-off (khoản xóa sổ)."
+      },
+      "meaningVi": "Xóa sổ một khoản nợ hoặc tài sản vì không còn hy vọng thu hồi hoặc không còn giá trị.",
+      "definitionEn": "To officially accept in the accounts that a debt or an asset has lost its value and cannot be recovered.",
+      "senseNoteVi": "Nghĩa kế toán và tài chính: ghi nhận một khoản (nợ khó đòi, hàng tồn, tài sản) là tổn thất để loại khỏi sổ sách. Thường đi với debt, loan, asset, inventory, investment. Trong thuế, write off còn có thể là khấu trừ một chi phí.",
+      "synonyms": [
+        {
+          "word": "cancel",
+          "meaningVi": "hủy bỏ",
+          "partOfSpeech": "VERB",
+          "note": "Used when a debt is formally removed, often by the lender; write off focuses on accepting the loss in the accounts.",
+          "example": "The bank cancelled the remaining loan."
+        },
+        {
+          "word": "write down",
+          "meaningVi": "giảm giá trị trên sổ sách",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Reduces the recorded value of an asset but not to zero; write off removes it fully.",
+          "example": "The company wrote down the value of its old servers."
+        },
+        {
+          "word": "forgive",
+          "meaningVi": "miễn (nợ)",
+          "partOfSpeech": "VERB",
+          "note": "Used when the lender chooses not to ask for repayment; write off is an accounting action and may not be a favour.",
+          "example": "The lender forgave part of the debt."
+        },
+        {
+          "word": "abandon",
+          "meaningVi": "bỏ, từ bỏ",
+          "partOfSpeech": "VERB",
+          "note": "Means to give something up completely; it does not describe the accounting treatment.",
+          "example": "They abandoned the project after two years."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "write off a debt",
+          "meaningVi": "xóa một khoản nợ",
+          "example": "The bank wrote off a debt of two million dollars.",
+          "exampleVi": "Ngân hàng đã xóa một khoản nợ hai triệu đô la.",
+          "highlights": [
+            "wrote off a debt"
+          ]
+        },
+        {
+          "phrase": "write off a loan",
+          "meaningVi": "xóa một khoản vay",
+          "example": "The government agreed to write off the loan.",
+          "exampleVi": "Chính phủ đồng ý xóa khoản vay đó.",
+          "highlights": [
+            "write off the loan"
+          ]
+        },
+        {
+          "phrase": "write off an asset",
+          "meaningVi": "xóa sổ một tài sản",
+          "example": "The firm had to write off an asset that no longer worked.",
+          "exampleVi": "Công ty buộc phải xóa sổ một tài sản không còn hoạt động.",
+          "highlights": [
+            "write off an asset"
+          ]
+        },
+        {
+          "phrase": "write off the cost",
+          "meaningVi": "ghi nhận khoản chi phí là tổn thất",
+          "example": "They wrote off the cost of the failed trial.",
+          "exampleVi": "Họ ghi nhận chi phí của đợt thử nghiệm thất bại là tổn thất.",
+          "highlights": [
+            "wrote off the cost"
+          ]
+        },
+        {
+          "phrase": "write off a loss",
+          "meaningVi": "xóa sổ một khoản lỗ",
+          "example": "The company chose to write off a large loss in one quarter.",
+          "exampleVi": "Công ty chọn ghi nhận một khoản lỗ lớn trong một quý.",
+          "highlights": [
+            "write off a large loss"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Finance review",
+          "en": "The finance team decided to write off the unpaid invoices from the client that went bankrupt.",
+          "vi": "Đội tài chính quyết định xóa sổ các hóa đơn chưa thanh toán của khách hàng đã phá sản.",
+          "highlights": [
+            "write",
+            "off"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Quarterly report",
+          "en": "We wrote off the old test devices last month because none of them could run the latest build.",
+          "vi": "Tháng trước chúng tôi đã xóa sổ các thiết bị test cũ vì không cái nào chạy được bản build mới nhất.",
+          "highlights": [
+            "wrote",
+            "off"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Government and debt",
+          "en": "Wealthy nations could write off the debts of the poorest countries so that they can invest in schools and hospitals.",
+          "vi": "Các nước giàu có thể xóa nợ cho những quốc gia nghèo nhất để họ đầu tư vào trường học và bệnh viện.",
+          "highlights": [
+            "write",
+            "off"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "writes off",
+          "pastSimple": "wrote off",
+          "pastParticiple": "written off",
+          "presentParticiple": "writing off",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "as"
+        ],
+        "notesVi": "Tách được: write someone off = write off someone; đại từ ở giữa: write him off. Thường dùng với as: write him off as a failure. Hay dùng ở bị động: He was written off by critics. Không dùng cho thứ vô tri khi nghĩa là khoản nợ (đó là nghĩa 1)."
+      },
+      "meaningVi": "Cho rằng ai đó hoặc điều gì đó không có hy vọng, không đáng kể; xem nhẹ, gạt đi.",
+      "definitionEn": "To decide that a person or thing is a failure or is not worth any more attention or hope.",
+      "senseNoteVi": "Nghĩa bóng: kết luận quá sớm rằng ai đó sẽ thất bại hoặc không có giá trị. Hay dùng cho đội thể thao, doanh nghiệp, chính trị gia: Don't write them off yet. Mang sắc thái hơi tiêu cực, hay xuất hiện trong lời khuyên đừng bỏ cuộc.",
+      "synonyms": [
+        {
+          "word": "dismiss",
+          "meaningVi": "gạt đi, xem nhẹ",
+          "partOfSpeech": "VERB",
+          "note": "Used when you refuse to take something seriously; write off often means you believe it has no chance.",
+          "example": "The manager dismissed the idea."
+        },
+        {
+          "word": "give up on",
+          "meaningVi": "từ bỏ hy vọng ở (ai/cái gì)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Focuses on losing hope and stopping effort; write off suggests a judgement that it will fail.",
+          "example": "Don't give up on the project yet."
+        },
+        {
+          "word": "rule out",
+          "meaningVi": "loại trừ",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Means to decide that something is impossible; write off means to decide that something has little value or hope.",
+          "example": "The doctor ruled out a serious illness."
+        },
+        {
+          "word": "discount",
+          "meaningVi": "coi nhẹ, không tính đến",
+          "partOfSpeech": "VERB",
+          "note": "Formal; it means to treat an idea as not worth considering.",
+          "example": "Investigators discounted the first theory."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "write someone off as",
+          "meaningVi": "coi ai là",
+          "example": "Critics wrote him off as a one-hit wonder.",
+          "exampleVi": "Các nhà phê bình coi anh ta chỉ là người nổi tiếng nhờ một bài hát.",
+          "highlights": [
+            "wrote him off as"
+          ]
+        },
+        {
+          "phrase": "write off the idea",
+          "meaningVi": "gạt bỏ ý tưởng",
+          "example": "Don't write off the idea before you test it.",
+          "exampleVi": "Đừng gạt bỏ ý tưởng đó trước khi thử nghiệm.",
+          "highlights": [
+            "write off the idea"
+          ]
+        },
+        {
+          "phrase": "write off the team",
+          "meaningVi": "xem nhẹ đội",
+          "example": "Nobody should write off the new team this early.",
+          "exampleVi": "Không ai nên xem nhẹ đội mới khi còn quá sớm như vậy.",
+          "highlights": [
+            "write off the new team"
+          ]
+        },
+        {
+          "phrase": "be written off",
+          "meaningVi": "bị coi là hết hy vọng",
+          "example": "The old company was written off by analysts.",
+          "exampleVi": "Công ty cũ đã bị các nhà phân tích coi là hết hy vọng.",
+          "highlights": [
+            "was written off"
+          ]
+        },
+        {
+          "phrase": "never write someone off",
+          "meaningVi": "đừng bao giờ bỏ rơi ai",
+          "example": "I would never write her off; she always comes back stronger.",
+          "exampleVi": "Mình sẽ không bao giờ xem nhẹ cô ấy; cô ấy luôn quay lại mạnh mẽ hơn.",
+          "highlights": [
+            "never write her off"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Hiring discussion",
+          "en": "Let's not write off the candidate just because he was nervous in the first interview.",
+          "vi": "Chúng ta đừng gạt ứng viên đó chỉ vì anh ấy căng thẳng trong buổi phỏng vấn đầu.",
+          "highlights": [
+            "write",
+            "off"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Competitor analysis",
+          "en": "Many people wrote off the small startup, but its product now leads the market.",
+          "vi": "Nhiều người đã xem nhẹ startup nhỏ đó, nhưng sản phẩm của họ giờ dẫn đầu thị trường.",
+          "highlights": [
+            "wrote",
+            "off"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a person you admire",
+          "en": "Everyone wrote him off after his first business failed, but he started again and now runs a successful company.",
+          "vi": "Ai cũng cho rằng anh ấy hết hy vọng sau khi việc kinh doanh đầu tiên thất bại, nhưng anh ấy làm lại và giờ điều hành một công ty thành công.",
+          "highlights": [
+            "wrote",
+            "off"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Badminton",
+          "en": "Our team was written off before the tournament, yet we reached the semi-finals.",
+          "vi": "Đội mình bị coi là không có cửa trước giải đấu, vậy mà vẫn vào đến bán kết.",
+          "highlights": [
+            "written",
+            "off"
+          ]
+        }
+      ],
+      "antonyms": []
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "writes off",
+          "pastSimple": "wrote off",
+          "pastParticiple": "written off",
+          "presentParticiple": "writing off",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Tách được: write off a car = write a car off. Rất thường dùng ở bị động: The car was written off. Thường dùng trong tiếng Anh Anh (bảo hiểm, tai nạn). Danh từ: a write-off (xe hỏng nặng)."
+      },
+      "meaningVi": "Làm hỏng một phương tiện đến mức không thể sửa được hoặc không đáng sửa.",
+      "definitionEn": "To damage a vehicle so badly that it is not worth repairing.",
+      "senseNoteVi": "Dùng chủ yếu với xe cộ trong tai nạn, đặc biệt trong tiếng Anh Anh và ngành bảo hiểm: công ty bảo hiểm tuyên bố xe là a write-off. Có thể nói be written off hoặc total a car trong tiếng Anh Mỹ.",
+      "synonyms": [
+        {
+          "word": "total",
+          "meaningVi": "phá hỏng hoàn toàn (xe)",
+          "partOfSpeech": "VERB",
+          "note": "Mostly American and informal; it means to destroy a vehicle completely in an accident.",
+          "example": "He totalled his father's car on the motorway."
+        },
+        {
+          "word": "wreck",
+          "meaningVi": "làm hỏng nặng",
+          "partOfSpeech": "VERB",
+          "note": "Used for destroying many kinds of things; write off specifically says it is not worth repairing.",
+          "example": "The storm wrecked the boat."
+        },
+        {
+          "word": "destroy",
+          "meaningVi": "phá hủy",
+          "partOfSpeech": "VERB",
+          "note": "General; it does not mention repair costs or insurance.",
+          "example": "The crash destroyed the vehicle."
+        },
+        {
+          "word": "smash up",
+          "meaningVi": "đập nát",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Informal and mostly British; it describes violent damage but not the decision that the car is a loss.",
+          "example": "He smashed up his motorbike."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "write off a car",
+          "meaningVi": "làm hỏng nặng một chiếc xe",
+          "example": "He wrote off his car in a crash on the ring road.",
+          "exampleVi": "Anh ấy làm hỏng nặng chiếc xe trong một vụ va chạm trên đường vành đai.",
+          "highlights": [
+            "wrote off his car"
+          ]
+        },
+        {
+          "phrase": "the car was written off",
+          "meaningVi": "xe bị coi là hỏng hoàn toàn",
+          "example": "The car was written off after the flood.",
+          "exampleVi": "Chiếc xe bị coi là hỏng hoàn toàn sau trận lụt.",
+          "highlights": [
+            "was written off"
+          ]
+        },
+        {
+          "phrase": "be written off by the insurer",
+          "meaningVi": "bị công ty bảo hiểm tuyên bố hỏng hoàn toàn",
+          "example": "The van was written off by the insurer last week.",
+          "exampleVi": "Chiếc xe tải nhỏ đã bị công ty bảo hiểm tuyên bố hỏng hoàn toàn vào tuần trước.",
+          "highlights": [
+            "was written off by the insurer"
+          ]
+        },
+        {
+          "phrase": "a complete write-off",
+          "meaningVi": "xe/thứ hỏng hoàn toàn",
+          "example": "After the accident, the scooter was a complete write-off.",
+          "exampleVi": "Sau vụ tai nạn, chiếc xe tay ga hỏng hoàn toàn.",
+          "highlights": [
+            "complete write-off"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Fleet management",
+          "en": "The delivery van was written off after the collision, so we need a replacement by Monday.",
+          "vi": "Chiếc xe giao hàng bị coi là hỏng hoàn toàn sau vụ va chạm, nên chúng ta cần xe thay thế trước thứ Hai.",
+          "highlights": [
+            "written",
+            "off"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Insurance claim",
+          "en": "The insurer wrote off both company cars after the hailstorm, and it paid out within a week.",
+          "vi": "Công ty bảo hiểm đã tuyên bố cả hai xe công ty hỏng hoàn toàn sau trận mưa đá, và đã bồi thường trong vòng một tuần.",
+          "highlights": [
+            "wrote",
+            "off"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 1 – Transport",
+          "en": "My cousin wrote off his motorbike in a crash last year, and since then he always wears a helmet.",
+          "vi": "Anh họ mình làm hỏng nặng chiếc xe máy trong một vụ tai nạn năm ngoái, và từ đó anh luôn đội mũ bảo hiểm.",
+          "highlights": [
+            "wrote",
+            "off"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "write off + noun (debt/asset)",
+      "example": "They wrote off the loan.",
+      "exampleVi": "Họ xóa khoản vay."
+    },
+    {
+      "pattern": "write + someone + off + as + noun",
+      "example": "Don't write her off as a beginner.",
+      "exampleVi": "Đừng coi cô ấy chỉ là người mới."
+    },
+    {
+      "pattern": "be written off",
+      "example": "The car was written off.",
+      "exampleVi": "Chiếc xe bị coi là hỏng hoàn toàn."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "They writed off the debt.",
+      "correct": "They wrote off the debt.",
+      "explanationVi": "Write là động từ bất quy tắc: write – wrote – written."
+    },
+    {
+      "incorrect": "They wrote the debt of.",
+      "correct": "They wrote off the debt.",
+      "explanationVi": "Cụm đúng là write off (có off), không phải write of."
+    },
+    {
+      "incorrect": "Don't write off to him.",
+      "correct": "Don't write him off.",
+      "explanationVi": "Write off không đi với to; tân ngữ đứng sau write hoặc sau off."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "write down",
+      "explanationVi": "Write down là ghi lại ra giấy hoặc giảm giá trị ghi sổ một phần; write off là xóa hẳn.",
+      "example": "Write down your password."
+    },
+    {
+      "word": "write up",
+      "explanationVi": "Write up là viết lại thành văn bản đầy đủ.",
+      "example": "Write up the minutes after the meeting."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Nghĩa kế toán khá chuyên môn; nghĩa dùng cho xe và nghĩa xem nhẹ ai đó rất phổ biến trong đời sống.",
+  "ukUsNote": "In American English, total is the usual verb for a car damaged beyond repair; write off a car is mainly British.",
+  "mnemonic": "Viết (write) tên khoản đó vào dòng 'đã mất' (off) rồi gạch nó khỏi sổ.",
+  "usageNotes": [
+    "Danh từ a write-off dùng được cho cả khoản xóa sổ lẫn xe hỏng hoàn toàn.",
+    "Thành ngữ hay dùng: Never write them off."
+  ],
+  "relatedWords": [
+    "write down",
+    "write up",
+    "dismiss",
+    "give up on",
+    "total",
+    "bad debt"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "separable",
+    "accounting",
+    "finance"
+  ],
+  "wordFamily": [
+    {
+      "word": "write-off",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "khoản xóa sổ; xe hỏng hoàn toàn"
+    },
+    {
+      "word": "write",
+      "partOfSpeech": "VERB",
+      "meaningVi": "viết"
+    },
+    {
+      "word": "written-off",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "đã bị xóa sổ"
+    }
+  ]
+}

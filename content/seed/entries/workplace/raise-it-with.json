@@ -1,0 +1,247 @@
+{
+  "headword": "raise it with",
+  "lemma": "raise it with",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Conflict and escalation",
+  "subtopic": "Bringing a problem to someone",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈreɪz ɪt wɪð/",
+    "us": "/ˈreɪz ɪt wɪð/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "raises it with",
+          "pastSimple": "raised it with",
+          "pastParticiple": "raised it with",
+          "presentParticiple": "raising it with",
+          "irregular": false
+        },
+        "prepositions": [
+          "with"
+        ],
+        "notesVi": "Cấu trúc: raise + vấn đề (it / the issue / the matter) + with + người. Tân ngữ nằm giữa raise và with; it chỉ vấn đề vừa được nhắc ở câu trước."
+      },
+      "meaningVi": "Đưa vấn đề ra nói với ai (thường là người có thẩm quyền) để họ biết và xử lý.",
+      "definitionEn": "To mention a problem or subject to someone, usually a person who can do something about it.",
+      "senseNoteVi": "Thường dùng khi cần nói với quản lý, HR hoặc đồng nghiệp về một vấn đề chưa được giải quyết. Lịch sự và trực tiếp hơn so với phàn nàn. Khác với raise concerns (tự nêu mối lo ngại), raise it with nhấn vào người nhận.",
+      "synonyms": [
+        {
+          "word": "bring it up with",
+          "meaningVi": "đưa chuyện này với",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Slightly more informal and also used for casual topics, not only problems.",
+          "example": "I'll bring it up with the team on Monday."
+        },
+        {
+          "word": "take it up with",
+          "meaningVi": "trình bày với (để xử lý)",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Suggests going to a specific person who has the authority to act; often used as advice.",
+          "example": "If you disagree, take it up with your manager."
+        },
+        {
+          "word": "mention it to",
+          "meaningVi": "đề cập với",
+          "partOfSpeech": "VERB",
+          "note": "Softer and less formal; it may just be passing information, with no request for action.",
+          "example": "I mentioned it to Lan in passing."
+        },
+        {
+          "word": "flag it to",
+          "meaningVi": "báo cho, báo trước",
+          "partOfSpeech": "VERB",
+          "note": "Workplace slang for informing someone about a risk or problem so they can act.",
+          "example": "Please flag it to the on-call engineer."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "raise it with your manager",
+          "meaningVi": "nói vấn đề với quản lý",
+          "example": "If the workload is too heavy, raise it with your manager.",
+          "exampleVi": "Nếu khối lượng công việc quá nặng, hãy nói với quản lý.",
+          "highlights": [
+            "raise it with your manager"
+          ]
+        },
+        {
+          "phrase": "raise it with HR",
+          "meaningVi": "đưa vấn đề lên bộ phận nhân sự",
+          "example": "She felt uncomfortable and decided to raise it with HR.",
+          "exampleVi": "Cô ấy thấy không thoải mái và quyết định đưa vấn đề lên bộ phận nhân sự.",
+          "highlights": [
+            "raise it with HR"
+          ]
+        },
+        {
+          "phrase": "raise the issue with",
+          "meaningVi": "nêu vấn đề với",
+          "example": "I will raise the issue with the vendor tomorrow.",
+          "exampleVi": "Ngày mai tôi sẽ nêu vấn đề với nhà cung cấp.",
+          "highlights": [
+            "raise the issue with"
+          ]
+        },
+        {
+          "phrase": "raise the matter with",
+          "meaningVi": "nêu vụ việc với",
+          "example": "He raised the matter with the committee at its next meeting.",
+          "exampleVi": "Anh ấy nêu vụ việc với ủy ban trong cuộc họp kế tiếp.",
+          "highlights": [
+            "raised the matter with"
+          ]
+        },
+        {
+          "phrase": "feel able to raise it with",
+          "meaningVi": "cảm thấy có thể nói với",
+          "example": "Everyone should feel able to raise it with their lead.",
+          "exampleVi": "Mọi người nên cảm thấy có thể nói thẳng với trưởng nhóm của mình.",
+          "highlights": [
+            "able to raise it with"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message to a colleague",
+          "en": "The build keeps failing on Fridays, and I think we should raise it with the platform team.",
+          "vi": "Bản build cứ lỗi vào các ngày thứ Sáu, và tôi nghĩ chúng ta nên nói chuyện này với nhóm platform.",
+          "highlights": [
+            "raise it with"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Talking to a manager",
+          "en": "I didn't want to complain in public, so I'm raising it with you privately.",
+          "vi": "Tôi không muốn than phiền trước mọi người nên đang nói riêng chuyện này với anh.",
+          "highlights": [
+            "raising it with"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Retrospective",
+          "en": "Whenever someone is unsure about the schedule, they should raise it with the project manager early.",
+          "vi": "Bất cứ khi nào ai đó chưa chắc về tiến độ, họ nên sớm nói với quản lý dự án.",
+          "highlights": [
+            "raise it with"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Problems at work",
+          "en": "If I have a problem with a coworker, I usually try to raise it with them directly before involving anyone else.",
+          "vi": "Nếu có vấn đề với đồng nghiệp, tôi thường cố nói trực tiếp với họ trước khi nhờ ai khác.",
+          "highlights": [
+            "raise it with"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Work – Workplace issues",
+          "en": "Employees are more likely to raise it with management when they trust that no punishment will follow.",
+          "vi": "Nhân viên có nhiều khả năng nói chuyện này với ban quản lý hơn khi họ tin rằng sẽ không bị trừng phạt.",
+          "highlights": [
+            "raise it with"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Neighbours",
+          "en": "The noise upstairs was too much, so I raised it with the landlord.",
+          "vi": "Tiếng ồn trên lầu quá lớn nên tôi đã nói với chủ nhà.",
+          "highlights": [
+            "raised it with"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "keep it to yourself",
+          "meaningVi": "giữ trong lòng",
+          "note": "Not to tell anyone about a problem."
+        },
+        {
+          "word": "let it go",
+          "meaningVi": "bỏ qua",
+          "note": "To stop worrying about something and not mention it."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "raise",
+      "partOfSpeech": "VERB",
+      "meaningVi": "nêu ra"
+    },
+    {
+      "word": "raiser",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "người nêu vấn đề (hiếm)"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "raise + [the issue / it] + with + person",
+      "example": "I raised the issue with our director.",
+      "exampleVi": "Tôi đã nêu vấn đề với giám đốc."
+    },
+    {
+      "pattern": "raise it with + person + first",
+      "example": "Raise it with the owner first.",
+      "exampleVi": "Hãy nói với chủ sở hữu trước."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I raised with my boss it.",
+      "correct": "I raised it with my boss.",
+      "explanationVi": "Tân ngữ it đứng ngay sau raise, rồi mới tới with + người."
+    },
+    {
+      "incorrect": "I raised to my manager the problem.",
+      "correct": "I raised the problem with my manager.",
+      "explanationVi": "Giới từ đúng là with, không phải to."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "rise / arise",
+      "explanationVi": "Raise cần tân ngữ (raise a problem); rise và arise là nội động từ (a problem arises).",
+      "example": "A new problem arose yesterday."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and polite; the standard way to describe taking a problem to a manager or team in professional English.",
+  "ukUsNote": "Giống nhau ở Anh–Anh và Anh–Mỹ; Anh–Anh hay dùng raise it with trong tình huống chính thức hơn.",
+  "mnemonic": "raise (nâng lên) + with someone: nâng vấn đề lên để người khác nhìn thấy.",
+  "usageNotes": [
+    "Thường đi với manager, HR, the team, the client.",
+    "Dùng it khi vấn đề đã được nhắc ở câu trước."
+  ],
+  "relatedWords": [
+    "bring up",
+    "escalate",
+    "flag",
+    "raise concerns"
+  ],
+  "tags": [
+    "communication",
+    "escalation",
+    "phrasal-verb"
+  ]
+}
