@@ -1,0 +1,516 @@
+{
+  "headword": "hold up",
+  "lemma": "hold up",
+  "type": "PHRASAL_VERB",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "COLLOCATIONS_PHRASAL",
+  "topic": "Travel and transport",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˌhəʊld ˈʌp/",
+    "us": "/ˌhoʊld ˈʌp/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "holds",
+          "pastSimple": "held",
+          "pastParticiple": "held",
+          "presentParticiple": "holding",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [],
+        "notesVi": "Tách được: hold up the traffic / hold the traffic up / hold them up. Đại từ đứng giữa. Thường ở bị động: be held up (by/at/in). Hold là động từ bất quy tắc: hold – held – held. Danh từ holdup (hoặc hold-up) = sự chậm trễ."
+      },
+      "meaningVi": "Làm chậm trễ, làm kẹt lại, khiến ai hoặc việc gì không đi tiếp được đúng giờ.",
+      "definitionEn": "To cause a person, vehicle or process to be late or to move more slowly than planned.",
+      "senseNoteVi": "Rất hay gặp khi nói về giao thông, chuyến bay, giao hàng, dự án. Bị động chỉ lý do chậm: I was held up in traffic. Trong họp/công việc: What's holding things up?",
+      "synonyms": [
+        {
+          "word": "delay",
+          "meaningVi": "làm chậm",
+          "partOfSpeech": "VERB",
+          "note": "General and neutral; works for both people and processes.",
+          "example": "Heavy fog delayed the ferry for two hours."
+        },
+        {
+          "word": "slow down",
+          "meaningVi": "làm chậm lại",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Focuses on lower speed rather than waiting; informal.",
+          "example": "Roadworks slowed down the buses."
+        },
+        {
+          "word": "detain",
+          "meaningVi": "giữ lại",
+          "partOfSpeech": "VERB",
+          "note": "Formal; often means keeping someone by force or authority, so not interchangeable in everyday talk.",
+          "example": "Officials detained the passengers for questioning."
+        },
+        {
+          "word": "hamper",
+          "meaningVi": "cản trở",
+          "partOfSpeech": "VERB",
+          "note": "Stresses making progress difficult, not only late.",
+          "example": "Bad weather hampered the rescue."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "held up in traffic",
+          "meaningVi": "bị kẹt xe",
+          "example": "Sorry I'm late, I was held up in traffic on the Hai Van road.",
+          "exampleVi": "Xin lỗi tôi đến trễ, tôi bị kẹt xe trên đường Hải Vân.",
+          "highlights": [
+            "held up in traffic"
+          ]
+        },
+        {
+          "phrase": "hold up the process",
+          "meaningVi": "làm chậm quy trình",
+          "example": "One missing signature is holding up the whole process.",
+          "exampleVi": "Chỉ một chữ ký còn thiếu đang làm chậm cả quy trình.",
+          "highlights": [
+            "holding up the whole process"
+          ]
+        },
+        {
+          "phrase": "hold up a flight",
+          "meaningVi": "làm chậm chuyến bay",
+          "example": "A technical fault held up the flight for an hour.",
+          "exampleVi": "Một lỗi kỹ thuật làm chuyến bay chậm một tiếng.",
+          "highlights": [
+            "held up the flight"
+          ]
+        },
+        {
+          "phrase": "hold up delivery",
+          "meaningVi": "làm chậm giao hàng",
+          "example": "Customs checks are holding up deliveries from abroad.",
+          "exampleVi": "Việc kiểm tra hải quan đang làm chậm các đơn hàng nước ngoài.",
+          "highlights": [
+            "holding up deliveries"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Daily standup",
+          "en": "Are you blocked, or is something holding up the review?",
+          "vi": "Bạn đang bị chặn, hay có gì làm chậm việc review vậy?",
+          "highlights": [
+            "holding up the review"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Project status update",
+          "en": "The security approval is holding the release up, so we cannot deploy until Monday.",
+          "vi": "Việc phê duyệt bảo mật đang làm chậm bản phát hành nên chúng ta không thể deploy trước thứ Hai.",
+          "highlights": [
+            "holding the release up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack message",
+          "en": "Sorry for the late reply, I got held up in a client call.",
+          "vi": "Xin lỗi vì trả lời muộn, tôi bị kẹt trong một cuộc gọi với khách hàng.",
+          "highlights": [
+            "got held up"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a journey that took longer than planned",
+          "en": "Our bus was held up for three hours by a landslide, so we reached Hue after midnight.",
+          "vi": "Xe buýt của chúng tôi bị chặn ba tiếng vì sạt lở, nên chúng tôi đến Huế sau nửa đêm.",
+          "highlights": [
+            "was held up"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Transport – Urban congestion",
+          "en": "Traffic that is held up by too many private cars costs cities millions in lost working hours.",
+          "vi": "Giao thông bị kẹt do quá nhiều ô tô cá nhân khiến các thành phố mất hàng triệu giờ làm việc.",
+          "highlights": [
+            "held up"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "speed up",
+          "meaningVi": "đẩy nhanh",
+          "note": "Make something happen faster."
+        },
+        {
+          "word": "expedite",
+          "meaningVi": "xúc tiến nhanh",
+          "note": "Formal; make a process quicker."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "holds",
+          "pastSimple": "held",
+          "pastParticiple": "held",
+          "presentParticiple": "holding",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "under",
+          "against"
+        ],
+        "notesVi": "Nội động từ, không có tân ngữ: The argument doesn't hold up. Thường đi với under (chịu được tác động): hold up under pressure / under scrutiny. Hold là động từ bất quy tắc."
+      },
+      "meaningVi": "Vẫn đứng vững, còn đúng hoặc còn tốt khi bị thử thách hay kiểm tra.",
+      "definitionEn": "To stay strong, true or in good condition when tested or examined closely.",
+      "senseNoteVi": "Dùng cho lập luận, bằng chứng, đồ vật bền, và cả người chịu được áp lực. Hay đi sau will/does/did not: The story did not hold up. How are you holding up? = Bạn vẫn ổn chứ (hỏi thăm lúc khó khăn).",
+      "synonyms": [
+        {
+          "word": "stand up",
+          "meaningVi": "đứng vững",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very close, especially stand up to scrutiny; slightly more common in British English.",
+          "example": "Her theory stands up to close examination."
+        },
+        {
+          "word": "withstand",
+          "meaningVi": "chịu được",
+          "partOfSpeech": "VERB",
+          "note": "Formal and transitive; needs an object, unlike hold up.",
+          "example": "The bridge can withstand strong storms."
+        },
+        {
+          "word": "endure",
+          "meaningVi": "chịu đựng",
+          "partOfSpeech": "VERB",
+          "note": "Stresses lasting through a hard time, mostly for people and long periods.",
+          "example": "The old building has endured many typhoons."
+        },
+        {
+          "word": "remain valid",
+          "meaningVi": "vẫn còn hiệu lực",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Neutral phrase for ideas and rules, not for physical objects.",
+          "example": "The warranty remains valid for two years."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "hold up under pressure",
+          "meaningVi": "chịu được áp lực",
+          "example": "The new database held up under pressure during the sale.",
+          "exampleVi": "Cơ sở dữ liệu mới chịu được tải lớn trong đợt giảm giá.",
+          "highlights": [
+            "held up under pressure"
+          ]
+        },
+        {
+          "phrase": "hold up to scrutiny",
+          "meaningVi": "chịu được sự soi xét",
+          "example": "The report did not hold up to scrutiny.",
+          "exampleVi": "Báo cáo không chịu nổi sự soi xét kỹ.",
+          "highlights": [
+            "hold up to scrutiny"
+          ]
+        },
+        {
+          "phrase": "hold up in court",
+          "meaningVi": "đứng vững trước tòa",
+          "example": "The evidence will not hold up in court.",
+          "exampleVi": "Bằng chứng này sẽ không đứng vững trước tòa.",
+          "highlights": [
+            "hold up in court"
+          ]
+        },
+        {
+          "phrase": "hold up well",
+          "meaningVi": "giữ được tốt",
+          "example": "These hiking boots have held up well after two seasons.",
+          "exampleVi": "Đôi giày leo núi này vẫn bền sau hai mùa.",
+          "highlights": [
+            "held up well"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "I'm not sure the design will hold up once traffic grows tenfold.",
+          "vi": "Tôi không chắc thiết kế này còn đứng vững khi lưu lượng tăng gấp mười.",
+          "highlights": [
+            "hold up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Load-test results",
+          "en": "The service held up well during the load test, with no errors at peak.",
+          "vi": "Dịch vụ chịu tải tốt trong đợt load test, không có lỗi ở mức cao điểm.",
+          "highlights": [
+            "held up well"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Checking in on a colleague",
+          "en": "It has been a tough release month, so how are you holding up?",
+          "vi": "Tháng phát hành này vất vả quá, bạn vẫn ổn chứ?",
+          "highlights": [
+            "holding up"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Opinions and evidence",
+          "en": "If a claim is made online, I think we should ask whether it would hold up if real experts checked it.",
+          "vi": "Nếu một tuyên bố được đăng trên mạng, tôi nghĩ ta nên hỏi liệu nó có đứng vững khi chuyên gia kiểm tra không.",
+          "highlights": [
+            "hold up"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Science – Research evidence",
+          "en": "Findings from very small studies often fail to hold up when the experiment is repeated on a larger scale.",
+          "vi": "Kết quả từ các nghiên cứu rất nhỏ thường không còn đúng khi thí nghiệm được lặp lại ở quy mô lớn hơn.",
+          "highlights": [
+            "hold up"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "fall apart",
+          "meaningVi": "sụp đổ",
+          "note": "Fail completely under examination."
+        },
+        {
+          "word": "collapse",
+          "meaningVi": "sụp đổ",
+          "note": "Fail suddenly."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "PHRASAL_VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "holds",
+          "pastSimple": "held",
+          "pastParticiple": "held",
+          "presentParticiple": "holding",
+          "irregular": true
+        },
+        "plural": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "at"
+        ],
+        "notesVi": "Tách được: hold up a bank / hold the bank up. Hay ở bị động và trong tin tức. Danh từ holdup = vụ cướp có vũ khí. Hold là động từ bất quy tắc."
+      },
+      "meaningVi": "Cướp (có dùng vũ khí hoặc đe dọa) một nơi hoặc một người.",
+      "definitionEn": "To steal from a place or person by threatening to hurt them, often with a weapon.",
+      "senseNoteVi": "Thường gặp trong tin tức hoặc truyện. Bị động: The shop was held up at gunpoint. Nghĩa này khác hẳn hai nghĩa trên; đừng nhầm với hold up = làm chậm.",
+      "synonyms": [
+        {
+          "word": "rob",
+          "meaningVi": "cướp",
+          "partOfSpeech": "VERB",
+          "note": "General word for stealing from a place or person; does not always involve a weapon.",
+          "example": "Two men robbed a jewellery shop in the city centre."
+        },
+        {
+          "word": "mug",
+          "meaningVi": "cướp giật ngoài đường",
+          "partOfSpeech": "VERB",
+          "note": "Only for attacking a person in a public place, not a shop or bank.",
+          "example": "He was mugged on his way home."
+        },
+        {
+          "word": "stick up",
+          "meaningVi": "cướp bằng vũ khí",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Very informal, mostly American, and mainly in films and old-style crime stories.",
+          "example": "Armed men stuck up a gas station."
+        },
+        {
+          "word": "raid",
+          "meaningVi": "đột kích cướp",
+          "partOfSpeech": "VERB",
+          "note": "Stresses a sudden attack on a place by a group.",
+          "example": "Thieves raided the warehouse overnight."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "hold up a bank",
+          "meaningVi": "cướp ngân hàng",
+          "example": "Two men held up a bank in the town centre on Friday.",
+          "exampleVi": "Hai người đàn ông cướp một ngân hàng ở trung tâm thị trấn hôm thứ Sáu.",
+          "highlights": [
+            "held up a bank"
+          ]
+        },
+        {
+          "phrase": "hold up a shop",
+          "meaningVi": "cướp cửa hàng",
+          "example": "The cashier was threatened when someone held up the shop.",
+          "exampleVi": "Nhân viên thu ngân bị đe dọa khi có kẻ cướp cửa hàng.",
+          "highlights": [
+            "held up the shop"
+          ]
+        },
+        {
+          "phrase": "hold up a train",
+          "meaningVi": "chặn cướp tàu",
+          "example": "The film is about a gang who hold up a train in the Wild West.",
+          "exampleVi": "Bộ phim kể về băng cướp chặn cướp một đoàn tàu ở miền Tây hoang dã.",
+          "highlights": [
+            "hold up a train"
+          ]
+        },
+        {
+          "phrase": "held up at gunpoint",
+          "meaningVi": "bị cướp bằng súng",
+          "example": "The driver was held up at gunpoint near the border.",
+          "exampleVi": "Tài xế bị cướp bằng súng gần biên giới.",
+          "highlights": [
+            "held up at gunpoint"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Security briefing",
+          "en": "The branch was held up last year, so every cashier now follows the new safety training.",
+          "vi": "Chi nhánh bị cướp năm ngoái, nên mọi nhân viên thu ngân giờ đều theo khóa đào tạo an toàn mới.",
+          "highlights": [
+            "was held up"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Travel risk email",
+          "en": "Staff travelling to the capital should avoid carrying cash, as tourists are sometimes held up at night.",
+          "vi": "Nhân viên đi công tác thủ đô nên tránh mang tiền mặt vì du khách đôi khi bị cướp vào ban đêm.",
+          "highlights": [
+            "held up"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "News at home",
+          "en": "Dad was reading that a gang held up a jeweller's in broad daylight.",
+          "vi": "Bố đang đọc tin một băng nhóm cướp một tiệm vàng giữa ban ngày.",
+          "highlights": [
+            "held up a jeweller's"
+          ]
+        }
+      ],
+      "antonyms": []
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "holdup",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "sự chậm trễ; vụ cướp có vũ khí"
+    },
+    {
+      "word": "hold",
+      "partOfSpeech": "VERB",
+      "meaningVi": "giữ, cầm"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "be held up (in/by/at) + place or cause",
+      "example": "We were held up at the airport.",
+      "exampleVi": "Chúng tôi bị chậm lại ở sân bay."
+    },
+    {
+      "pattern": "hold up under / to + pressure / scrutiny",
+      "example": "The data holds up to scrutiny.",
+      "exampleVi": "Dữ liệu chịu được sự soi xét."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I was hold up by traffic.",
+      "correct": "I was held up by traffic.",
+      "explanationVi": "Bị động cần quá khứ phân từ held (bất quy tắc), không phải hold."
+    },
+    {
+      "incorrect": "She held up it.",
+      "correct": "She held it up.",
+      "explanationVi": "Hold up tách được; tân ngữ là đại từ phải đứng giữa."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "hold on",
+      "explanationVi": "Hold on là chờ một chút hoặc bám chắc, không phải làm chậm.",
+      "example": "Hold on, I'll check the schedule."
+    },
+    {
+      "word": "hold back",
+      "explanationVi": "Hold back là kìm lại, ngăn không cho tiến; hold up chỉ làm chậm, không nhất thiết ngăn.",
+      "example": "Fear held him back."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and very common in speech; all three senses are everyday English, and sense 3 appears mostly in news.",
+  "ukUsNote": "The noun holdup is common in both; British English often writes hold-up. The robbery sense is more common in American English.",
+  "mnemonic": "Hold (giữ) + up (lên): giữ ai đó lại → chậm trễ; giữ vững một lập luận lên → đứng vững; giơ tay lên giữ ai đó lại → cướp.",
+  "usageNotes": [
+    "Ba nghĩa chính: làm chậm; đứng vững; cướp.",
+    "Nói How are you holding up? để hỏi thăm ai đó đang trải qua giai đoạn khó khăn."
+  ],
+  "relatedWords": [
+    "delay",
+    "hold back",
+    "hold on",
+    "stand up",
+    "withstand",
+    "rob"
+  ],
+  "tags": [
+    "phrasal-verb",
+    "multi-sense",
+    "separable",
+    "transport",
+    "delay"
+  ]
+}

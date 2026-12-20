@@ -1,0 +1,202 @@
+{
+  "headword": "have reservations about",
+  "lemma": "have reservations about",
+  "type": "COLLOCATION",
+  "cefr": "C1",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Disagreeing politely",
+  "priority": 4,
+  "pronunciation": { "uk": "/hæv ˌrezəˈveɪʃənz əˈbaʊt/", "us": "/hæv ˌrezɚˈveɪʃənz əˈbaʊt/" },
+  "senses": [
+    {
+      "partOfSpeech": "COLLOCATION",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "has reservations about",
+          "pastSimple": "had reservations about",
+          "pastParticiple": "had reservations about",
+          "presentParticiple": "having reservations about",
+          "irregular": true
+        },
+        "prepositions": ["about"],
+        "notesVi": "Reservations dùng số nhiều; theo sau là about + danh từ hoặc V-ing: have reservations about the plan / about using this tool. Cũng có thể nói \"reservations over/regarding\" trong văn trang trọng."
+      },
+      "meaningVi": "Còn e dè, có băn khoăn về điều gì (kế hoạch, ý tưởng, con người) dù chưa hoàn toàn phản đối.",
+      "definitionEn": "To feel doubt or worry about whether a plan, idea or person is good or right.",
+      "senseNoteVi": "Lịch sự và hơi trang trọng: bạn nói mình có điều lo ngại nhưng chưa phản đối thẳng. Mạnh hơn \"not sure\" nhưng nhẹ hơn \"oppose\". Hay dùng trong họp, đánh giá đề xuất và email với khách hàng hoặc cấp trên.",
+      "synonyms": [
+        {
+          "word": "have doubts about",
+          "meaningVi": "có nghi ngờ về",
+          "partOfSpeech": "COLLOCATION",
+          "note": "More direct and a little more personal. Doubts suggests you are unsure whether something will work; reservations suggests more careful, polite hesitation.",
+          "example": "I have doubts about whether the vendor can deliver on time."
+        },
+        {
+          "word": "have concerns about",
+          "meaningVi": "có lo ngại về",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Very common at work; it points to specific problems you worry about. Reservations is slightly more formal and more about hesitation.",
+          "example": "We have concerns about the security of the new integration."
+        },
+        {
+          "word": "be uneasy about",
+          "meaningVi": "cảm thấy không yên tâm về",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Emphasizes a feeling of discomfort and not necessarily clear reasons.",
+          "example": "I'm uneasy about releasing on a Friday afternoon."
+        },
+        {
+          "word": "be sceptical about",
+          "meaningVi": "hoài nghi về",
+          "partOfSpeech": "COLLOCATION",
+          "note": "Stronger: you do not believe a claim or promise is true. Reservations still allows that the idea might work.",
+          "example": "Many engineers are sceptical about promises of a perfect rewrite."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "have serious reservations",
+          "meaningVi": "có những băn khoăn nghiêm túc",
+          "example": "I have serious reservations about moving the whole system in one release.",
+          "exampleVi": "Tôi có những băn khoăn nghiêm túc về việc chuyển toàn bộ hệ thống trong một lần phát hành.",
+          "highlights": ["have serious reservations"]
+        },
+        {
+          "phrase": "have some reservations",
+          "meaningVi": "có đôi chút e ngại",
+          "example": "I have some reservations about the timeline, but I'm happy to try.",
+          "exampleVi": "Tôi có đôi chút e ngại về tiến độ, nhưng tôi sẵn sàng thử.",
+          "highlights": ["have some reservations"]
+        },
+        {
+          "phrase": "voice reservations",
+          "meaningVi": "nêu lên sự e ngại",
+          "example": "Two reviewers voiced reservations about the amount of manual work in the process.",
+          "exampleVi": "Hai người review nêu lên sự e ngại về lượng việc thủ công trong quy trình.",
+          "highlights": ["voiced reservations"]
+        },
+        {
+          "phrase": "harbour reservations",
+          "meaningVi": "ôm giữ sự e ngại (trong lòng)",
+          "example": "Several team members harbour reservations about the new on-call schedule.",
+          "exampleVi": "Một vài thành viên trong nhóm vẫn ôm sự e ngại về lịch trực mới.",
+          "highlights": ["harbour reservations"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Architecture review",
+          "en": "I have reservations about splitting the service now, because we don't yet understand the boundaries between the modules.",
+          "vi": "Tôi còn e ngại về việc tách service ngay bây giờ, vì chúng ta chưa hiểu rõ ranh giới giữa các module.",
+          "highlights": ["have reservations about"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Management meeting",
+          "en": "I'd like to be open: some of us have reservations about the new performance review process.",
+          "vi": "Tôi muốn nói thẳng: một số người trong chúng tôi còn băn khoăn về quy trình đánh giá hiệu suất mới.",
+          "highlights": ["have reservations about"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Email to a client",
+          "en": "Our team has some reservations about the proposed deadline, so we would like to discuss a phased delivery.",
+          "vi": "Nhóm chúng tôi có đôi chút e ngại về thời hạn đề xuất, nên chúng tôi muốn trao đổi về việc giao hàng theo từng giai đoạn.",
+          "highlights": ["has some reservations about"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Online shopping",
+          "en": "I think many older people have reservations about paying online because they worry about scams.",
+          "vi": "Tôi nghĩ nhiều người lớn tuổi còn e ngại việc thanh toán trực tuyến vì họ lo bị lừa đảo.",
+          "highlights": ["have reservations about"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Essay on genetically modified food",
+          "en": "Although the technology offers clear benefits, many consumers have reservations about eating genetically modified products.",
+          "vi": "Mặc dù công nghệ này mang lại lợi ích rõ ràng, nhiều người tiêu dùng vẫn còn e ngại việc ăn các sản phẩm biến đổi gen.",
+          "highlights": ["have reservations about"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Buying a second-hand motorbike",
+          "en": "I had reservations about the seller, so I asked a mechanic to check the bike before I paid.",
+          "vi": "Tôi còn e dè về người bán, nên tôi nhờ thợ kiểm tra chiếc xe trước khi trả tiền.",
+          "highlights": ["had reservations about"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "be confident about",
+          "meaningVi": "tự tin, yên tâm về",
+          "note": "Feeling sure that something is good or will work."
+        },
+        {
+          "word": "wholeheartedly support",
+          "meaningVi": "ủng hộ hết lòng",
+          "note": "To back something with no doubts at all."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "reservation", "partOfSpeech": "NOUN", "meaningVi": "sự e ngại; việc đặt chỗ trước" },
+    { "word": "reserve", "partOfSpeech": "VERB", "meaningVi": "đặt trước, giữ lại" },
+    { "word": "reserved", "partOfSpeech": "ADJECTIVE", "meaningVi": "dè dặt, kín đáo; đã được đặt trước" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "have (some/serious/major) reservations about + noun/V-ing",
+      "example": "I have some reservations about using a new database for this feature.",
+      "exampleVi": "Tôi có đôi chút e ngại về việc dùng một cơ sở dữ liệu mới cho tính năng này."
+    },
+    {
+      "pattern": "without reservation = completely, with no doubts",
+      "example": "I can recommend her without reservation.",
+      "exampleVi": "Tôi có thể giới thiệu cô ấy mà không chút e dè."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I have a reservation about this plan.",
+      "correct": "I have reservations about this plan.",
+      "explanationVi": "Khi nói về sự e ngại, người bản xứ gần như luôn dùng số nhiều \"reservations\". Số ít \"a reservation\" thường nghĩa là đặt chỗ (nhà hàng, khách sạn)."
+    },
+    {
+      "incorrect": "I have reservations with the new design.",
+      "correct": "I have reservations about the new design.",
+      "explanationVi": "Giới từ đúng là \"about\" (hoặc \"over/regarding\" trong văn trang trọng), không dùng \"with\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "make a reservation",
+      "explanationVi": "Make a reservation nghĩa là đặt chỗ trước (bàn ăn, phòng, vé). Have reservations (số nhiều) nghĩa là có điều e ngại. Cùng từ gốc nhưng nghĩa hoàn toàn khác.",
+      "example": "I made a reservation for six people at 7 p.m."
+    },
+    {
+      "word": "have concerns about",
+      "explanationVi": "Have concerns about thường chỉ ra vấn đề cụ thể cần xử lý; have reservations about thiên về sự do dự, chưa chắc nên làm, và lịch sự hơn.",
+      "example": "We have concerns about the cost of the new licence."
+    }
+  ],
+  "formality": "FORMAL",
+  "registerNote": "Formal and polite; typical of meetings, reviews, emails and academic writing. In casual conversation people say \"I'm not sure about it\" or \"I'm a bit worried about it\".",
+  "ukUsNote": "Same in both varieties, but the verb is harbour in British and harbor in American English; sceptical (UK) is skeptical (US).",
+  "mnemonic": "Reservation còn có nghĩa là \"giữ lại\" (reserve): bạn giữ lại một phần sự ủng hộ của mình, chưa dốc hết niềm tin vào đề xuất đó.",
+  "usageNotes": [
+    "Nên đi kèm lời giải thích cụ thể: \"I have some reservations about X, mainly because …\".",
+    "Các mức độ: slight / some < serious / major / grave. Cách nói mềm hơn: \"I have a few reservations\".",
+    "Có thể đứng sau động từ khác: express / voice / raise / harbour reservations."
+  ],
+  "relatedWords": ["have doubts about", "have concerns about", "misgivings", "second thoughts"],
+  "tags": ["meeting", "disagreement", "formal"]
+}

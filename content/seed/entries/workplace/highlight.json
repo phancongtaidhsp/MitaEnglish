@@ -1,0 +1,420 @@
+{
+  "headword": "highlight",
+  "lemma": "highlight",
+  "type": "WORD",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Presentations",
+  "subtopic": "Drawing attention",
+  "priority": 4,
+  "pronunciation": {
+    "uk": "/ˈhaɪ.laɪt/",
+    "us": "/ˈhaɪ.laɪt/"
+  },
+  "senses": [
+    {
+      "partOfSpeech": "VERB",
+      "grammar": {
+        "transitivity": "TRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "highlights",
+          "pastSimple": "highlighted",
+          "pastParticiple": "highlighted",
+          "presentParticiple": "highlighting",
+          "irregular": false
+        },
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "for"
+        ],
+        "notesVi": "Ngoại động từ: highlight + tân ngữ (highlight the main risks). Cấu trúc hay gặp: highlight the need for / importance of something; highlight how/that + mệnh đề."
+      },
+      "meaningVi": "Nhấn mạnh, làm nổi bật: chủ ý hướng sự chú ý của người nghe hoặc người đọc vào một điểm quan trọng.",
+      "definitionEn": "To make people notice something important by drawing special attention to it.",
+      "senseNoteVi": "Dùng khi thuyết trình, viết báo cáo, họp: chỉ ra điểm quan trọng nhất trong nhiều thông tin. Cũng dùng theo nghĩa đen khi tô sáng văn bản bằng bút dạ hoặc công cụ soạn thảo.",
+      "synonyms": [
+        {
+          "word": "emphasize",
+          "meaningVi": "nhấn mạnh",
+          "partOfSpeech": "VERB",
+          "note": "Stronger and more deliberate; you emphasize a point you want nobody to miss, while highlight simply points it out.",
+          "example": "The manager emphasized that security reviews cannot be skipped."
+        },
+        {
+          "word": "point out",
+          "meaningVi": "chỉ ra",
+          "partOfSpeech": "PHRASAL_VERB",
+          "note": "Less formal; often introduces a fact or a problem that someone had not seen.",
+          "example": "Mai pointed out that the invoice had the wrong date."
+        },
+        {
+          "word": "spotlight",
+          "meaningVi": "làm nổi bật, đưa lên hàng đầu",
+          "partOfSpeech": "VERB",
+          "note": "More dramatic; used when a whole report or event puts one issue in the centre of attention.",
+          "example": "The survey spotlights how many staff struggle with long commutes."
+        },
+        {
+          "word": "underline",
+          "meaningVi": "nhấn mạnh",
+          "partOfSpeech": "VERB",
+          "note": "Used for abstract points, often for a fact that proves something; it does not describe the physical act of marking text here.",
+          "example": "These results underline the need for better training."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "highlight the importance of",
+          "meaningVi": "nhấn mạnh tầm quan trọng của",
+          "example": "The trainer highlighted the importance of writing clear commit messages.",
+          "exampleVi": "Người hướng dẫn nhấn mạnh tầm quan trọng của việc viết commit message rõ ràng.",
+          "highlights": [
+            "highlighted the importance of"
+          ]
+        },
+        {
+          "phrase": "highlight the need for",
+          "meaningVi": "nhấn mạnh sự cần thiết của",
+          "example": "The outage highlighted the need for better monitoring.",
+          "exampleVi": "Sự cố ngừng hoạt động cho thấy rõ sự cần thiết của việc giám sát tốt hơn.",
+          "highlights": [
+            "highlighted the need for"
+          ]
+        },
+        {
+          "phrase": "highlight key points",
+          "meaningVi": "làm nổi bật các điểm chính",
+          "example": "Use bold text to highlight key points in your slides.",
+          "exampleVi": "Hãy dùng chữ đậm để làm nổi bật các điểm chính trên slide.",
+          "highlights": [
+            "highlight key points"
+          ]
+        },
+        {
+          "phrase": "highlight a problem",
+          "meaningVi": "chỉ ra một vấn đề",
+          "example": "The audit highlighted a problem with how we store old logs.",
+          "exampleVi": "Cuộc kiểm toán đã chỉ ra một vấn đề trong cách chúng ta lưu log cũ.",
+          "highlights": [
+            "highlighted a problem"
+          ]
+        },
+        {
+          "phrase": "highlight the fact that",
+          "meaningVi": "nhấn mạnh việc",
+          "example": "I'd like to highlight the fact that two teams share the same database.",
+          "exampleVi": "Tôi muốn nhấn mạnh việc hai nhóm đang dùng chung một cơ sở dữ liệu.",
+          "highlights": [
+            "highlight the fact that"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint demo",
+          "en": "In the demo, I highlighted the three features that customers asked for most.",
+          "vi": "Trong buổi demo, tôi đã làm nổi bật ba tính năng mà khách hàng yêu cầu nhiều nhất.",
+          "highlights": [
+            "highlighted"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Quarterly review",
+          "en": "Could you highlight the biggest risks on the first slide so the directors see them straight away?",
+          "vi": "Bạn có thể làm nổi bật những rủi ro lớn nhất ở slide đầu tiên để các giám đốc thấy ngay không?",
+          "highlights": [
+            "highlight"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review",
+          "en": "The reviewer highlighted a race condition that none of us had noticed.",
+          "vi": "Người review đã chỉ ra một race condition mà không ai trong chúng tôi để ý.",
+          "highlights": [
+            "highlighted"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – News and media",
+          "en": "I think good journalists should highlight both sides of a story, not just the dramatic one.",
+          "vi": "Tôi nghĩ những nhà báo giỏi nên làm nổi bật cả hai mặt của câu chuyện, chứ không chỉ mặt kịch tính.",
+          "highlights": [
+            "highlight"
+          ]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Health and education",
+          "en": "Recent research has highlighted the link between sleep and exam performance.",
+          "vi": "Nghiên cứu gần đây đã nhấn mạnh mối liên hệ giữa giấc ngủ và kết quả thi.",
+          "highlights": [
+            "highlighted"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Studying",
+          "en": "I highlighted the new words in yellow so I could find them before the test.",
+          "vi": "Tôi tô các từ mới bằng màu vàng để dễ tìm lại trước bài kiểm tra.",
+          "highlights": [
+            "highlighted"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "downplay",
+          "meaningVi": "làm nhẹ đi, xem nhẹ",
+          "note": "To make something seem less important than it is."
+        },
+        {
+          "word": "overlook",
+          "meaningVi": "bỏ sót, không để ý",
+          "note": "To fail to notice or consider something."
+        }
+      ]
+    },
+    {
+      "partOfSpeech": "NOUN",
+      "grammar": {
+        "transitivity": null,
+        "countability": "COUNTABLE",
+        "verbForms": null,
+        "comparative": null,
+        "superlative": null,
+        "prepositions": [
+          "of"
+        ],
+        "notesVi": "Danh từ đếm được: the highlight of the day / the highlights of the quarter. Thường dùng số nhiều (highlights) khi tóm tắt: match highlights, key highlights."
+      },
+      "meaningVi": "Điểm nổi bật, phần hay nhất của một sự kiện, quãng thời gian hoặc bài trình bày.",
+      "definitionEn": "The most interesting, exciting or important part of an event, period or piece of work.",
+      "senseNoteVi": "Dùng khi tóm tắt: những điều đáng nhớ nhất của quý, chuyến đi, buổi hội thảo. Trong báo cáo hay mở đầu bằng 'Key highlights'.",
+      "synonyms": [
+        {
+          "word": "high point",
+          "meaningVi": "thời điểm đỉnh cao",
+          "partOfSpeech": "NOUN",
+          "note": "Often means a moment of greatest success in a longer period; highlight can be any very good part.",
+          "example": "Winning the regional award was the high point of our year."
+        },
+        {
+          "word": "best part",
+          "meaningVi": "phần hay nhất",
+          "partOfSpeech": "NOUN",
+          "note": "Plain and spoken; it fits conversation better than reports.",
+          "example": "The best part of the trip was the night market."
+        },
+        {
+          "word": "main attraction",
+          "meaningVi": "điểm thu hút chính",
+          "partOfSpeech": "NOUN",
+          "note": "Used for a person, place or event that draws the crowd, not for a point in a report.",
+          "example": "The live demo was the main attraction of the conference."
+        },
+        {
+          "word": "standout",
+          "meaningVi": "điểm nổi trội",
+          "partOfSpeech": "NOUN",
+          "note": "Informal and used for the one item that is clearly better than the others in a group.",
+          "example": "Among the candidates, her portfolio was the standout."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "the highlight of",
+          "meaningVi": "điểm nhấn của",
+          "example": "The highlight of the workshop was a live debugging session.",
+          "exampleVi": "Điểm nhấn của buổi workshop là phần debug trực tiếp.",
+          "highlights": [
+            "the highlight of"
+          ]
+        },
+        {
+          "phrase": "key highlights",
+          "meaningVi": "những điểm nổi bật chính",
+          "example": "Here are the key highlights from this month's report.",
+          "exampleVi": "Sau đây là những điểm nổi bật chính trong báo cáo tháng này.",
+          "highlights": [
+            "key highlights"
+          ]
+        },
+        {
+          "phrase": "a career highlight",
+          "meaningVi": "điểm sáng trong sự nghiệp",
+          "example": "Leading the migration was a career highlight for her.",
+          "exampleVi": "Dẫn dắt việc di chuyển hệ thống là một điểm sáng trong sự nghiệp của cô ấy.",
+          "highlights": [
+            "a career highlight"
+          ]
+        },
+        {
+          "phrase": "the highlights reel",
+          "meaningVi": "đoạn tổng hợp những phần hay nhất",
+          "example": "He showed a highlights reel of our best moments at the party.",
+          "exampleVi": "Anh ấy chiếu một đoạn tổng hợp những khoảnh khắc đẹp nhất của chúng tôi tại buổi tiệc.",
+          "highlights": [
+            "highlights reel"
+          ]
+        },
+        {
+          "phrase": "a highlight of the year",
+          "meaningVi": "điểm sáng của năm",
+          "example": "The company retreat was a highlight of the year.",
+          "exampleVi": "Chuyến đi nghỉ của công ty là một điểm sáng trong năm.",
+          "highlights": [
+            "a highlight of the year"
+          ]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Monthly email",
+          "en": "Before the details, here are the highlights of the month: two launches and no major incidents.",
+          "vi": "Trước phần chi tiết, đây là những điểm nổi bật của tháng: hai lần ra mắt và không có sự cố lớn nào.",
+          "highlights": [
+            "highlights"
+          ]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Team retrospective",
+          "en": "For me, the highlight of the sprint was seeing the new onboarding flow work on the first try.",
+          "vi": "Với tôi, điểm sáng của sprint là thấy luồng onboarding mới chạy được ngay từ lần đầu.",
+          "highlights": [
+            "highlight"
+          ]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a trip",
+          "en": "The highlight of that trip was watching the sunrise from a mountain top.",
+          "vi": "Điểm nhấn của chuyến đi đó là ngắm bình minh từ đỉnh núi.",
+          "highlights": [
+            "highlight"
+          ]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Football",
+          "en": "We missed the game, so I watched the highlights on my phone.",
+          "vi": "Chúng tôi lỡ trận đấu nên tôi xem lại những pha hay nhất trên điện thoại.",
+          "highlights": [
+            "highlights"
+          ]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "low point",
+          "meaningVi": "thời điểm tồi tệ nhất",
+          "note": "The worst moment in a period of time."
+        },
+        {
+          "word": "lowlight",
+          "meaningVi": "điểm tệ nhất (cách nói đùa)",
+          "note": "Informal word for the worst part of an event."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    {
+      "word": "highlight",
+      "partOfSpeech": "VERB",
+      "meaningVi": "làm nổi bật, nhấn mạnh"
+    },
+    {
+      "word": "highlight",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "điểm nổi bật"
+    },
+    {
+      "word": "highlighted",
+      "partOfSpeech": "ADJECTIVE",
+      "meaningVi": "được tô sáng, được làm nổi bật"
+    },
+    {
+      "word": "highlighter",
+      "partOfSpeech": "NOUN",
+      "meaningVi": "bút dạ quang"
+    }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "highlight + the importance/need/fact + …",
+      "example": "The report highlights the need for stronger passwords.",
+      "exampleVi": "Báo cáo nhấn mạnh sự cần thiết của mật khẩu mạnh hơn."
+    },
+    {
+      "pattern": "highlight + how/that + clause",
+      "example": "The chart highlights how quickly the traffic grew.",
+      "exampleVi": "Biểu đồ cho thấy rõ lưu lượng tăng nhanh thế nào."
+    },
+    {
+      "pattern": "the highlight of + noun",
+      "example": "The highlight of my week was a call with an old friend.",
+      "exampleVi": "Điểm sáng trong tuần của tôi là cuộc gọi với một người bạn cũ."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "The report highlighted about the budget problem.",
+      "correct": "The report highlighted the budget problem.",
+      "explanationVi": "Highlight là ngoại động từ, theo sau là tân ngữ trực tiếp, không thêm giới từ \"about\"."
+    },
+    {
+      "incorrect": "I want to highlight to you the schedule.",
+      "correct": "I want to point out the schedule to you. / I want to highlight the schedule.",
+      "explanationVi": "Không dùng highlight + to + người như tell. Dùng 'highlight + điều cần nhấn mạnh' hoặc 'point out … to you'."
+    },
+    {
+      "incorrect": "The highlights of the trip is the food.",
+      "correct": "The highlight of the trip is the food.",
+      "explanationVi": "Khi chỉ một điểm nổi bật duy nhất dùng số ít: the highlight; dùng số nhiều khi nói về nhiều điểm."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "underline",
+      "explanationVi": "Underline là gạch chân; nghĩa bóng là nhấn mạnh rằng một sự thật chứng minh điều gì đó, thường dùng với kết quả hoặc số liệu.",
+      "example": "The incident underlines why we need backups."
+    },
+    {
+      "word": "emphasize",
+      "explanationVi": "Emphasize mạnh và có chủ ý hơn; highlight thường chỉ là chỉ ra điểm đáng chú ý.",
+      "example": "She emphasized that nobody should deploy on Friday."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Dùng được cả trong văn nói lẫn văn viết trang trọng (báo cáo, bài thuyết trình, bài luận). Trong lời nói hằng ngày, người ta thường nói 'point out' hoặc 'the best part'.",
+  "ukUsNote": "Cùng chính tả và cách dùng ở Anh và Mỹ. Cả hai cách đọc đều là /ˈhaɪ.laɪt/.",
+  "mnemonic": "Liên tưởng: \"high\" (cao) + \"light\" (ánh sáng) — chiếu một luồng sáng cao lên điều quan trọng để ai cũng nhìn thấy.",
+  "usageNotes": [
+    "Trong thuyết trình, 'highlight' thường dùng ở đầu phần nội dung chính: 'I'd like to highlight three points.'",
+    "Đừng nhầm danh từ highlight (điểm nổi bật) với highlights trong thể thao (đoạn tóm tắt những pha hay)."
+  ],
+  "relatedWords": [
+    "emphasize",
+    "point out",
+    "stress",
+    "key takeaway",
+    "stand out"
+  ],
+  "tags": [
+    "presentation",
+    "reporting"
+  ]
+}

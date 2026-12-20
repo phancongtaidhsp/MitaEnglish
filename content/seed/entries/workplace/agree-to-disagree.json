@@ -1,0 +1,182 @@
+{
+  "headword": "agree to disagree",
+  "lemma": "agree to disagree",
+  "type": "IDIOM",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Disagreeing politely",
+  "priority": 4,
+  "pronunciation": { "uk": "/əˌɡriː tə ˌdɪsəˈɡriː/", "us": "/əˌɡriː tə ˌdɪsəˈɡriː/" },
+  "senses": [
+    {
+      "partOfSpeech": "IDIOM",
+      "grammar": {
+        "transitivity": "INTRANSITIVE",
+        "countability": null,
+        "verbForms": {
+          "thirdPerson": "agrees to disagree",
+          "pastSimple": "agreed to disagree",
+          "pastParticiple": "agreed to disagree",
+          "presentParticiple": "agreeing to disagree",
+          "irregular": false
+        },
+        "prepositions": ["on", "about"],
+        "notesVi": "Nội động từ, thường chia ở \"we/they\" hoặc \"let's\": we agreed to disagree, let's agree to disagree. Chủ đề đi sau on/about: agree to disagree on the naming."
+      },
+      "meaningVi": "Đồng ý là mỗi bên giữ ý kiến riêng và thôi tranh luận về vấn đề đó.",
+      "definitionEn": "To stop arguing about a topic because neither person will change their opinion, and to accept that you hold different views.",
+      "senseNoteVi": "Thường dùng để kết thúc cuộc tranh luận lịch sự khi không bên nào thuyết phục được bên kia. Ở nơi làm việc, chỉ hợp với những chuyện không cần quyết định chung (sở thích, phong cách). Với quyết định kỹ thuật bắt buộc phải chọn, nhóm vẫn cần một người quyết.",
+      "synonyms": [
+        {
+          "word": "drop the subject",
+          "meaningVi": "bỏ chủ đề đó đi",
+          "partOfSpeech": "PHRASE",
+          "note": "Only means stopping the discussion. It does not say that both sides accept their differences, and it can sound abrupt.",
+          "example": "We kept arguing about tabs and spaces, so we finally decided to drop the subject."
+        }
+      ],
+      "synonymException": "Không có từ đồng nghĩa hoàn toàn chính xác: các cách nói khác như \"let it go\" hay \"leave it there\" chỉ diễn tả việc dừng tranh luận, không thể hiện việc chấp nhận hai quan điểm khác nhau nên không thể thay thế hoàn toàn. Chỉ liệt kê cụm gần nghĩa nhất.",
+      "collocations": [
+        {
+          "phrase": "agree to disagree on",
+          "meaningVi": "đồng ý là mỗi bên giữ ý kiến riêng về",
+          "example": "We agreed to disagree on the choice of framework and moved on to the schedule.",
+          "exampleVi": "Chúng tôi thống nhất là mỗi bên giữ ý kiến riêng về việc chọn framework rồi chuyển sang lịch trình.",
+          "highlights": ["agreed to disagree on"]
+        },
+        {
+          "phrase": "have to agree to disagree",
+          "meaningVi": "đành phải chấp nhận là mỗi người một ý",
+          "example": "On the best programming language, I think we'll just have to agree to disagree.",
+          "exampleVi": "Về ngôn ngữ lập trình tốt nhất, tôi nghĩ chúng ta đành chấp nhận là mỗi người một ý.",
+          "highlights": ["have to agree to disagree"]
+        },
+        {
+          "phrase": "let's agree to disagree",
+          "meaningVi": "thôi thì mỗi người giữ ý mình",
+          "example": "Let's agree to disagree about the office music and ask the team to vote.",
+          "exampleVi": "Thôi mỗi người giữ ý mình về chuyện nhạc trong văn phòng và nhờ cả nhóm bỏ phiếu.",
+          "highlights": ["Let's agree to disagree"]
+        },
+        {
+          "phrase": "simply agree to disagree",
+          "meaningVi": "đơn giản là chấp nhận mỗi người một ý",
+          "example": "Sometimes it is healthier to simply agree to disagree than to keep debating.",
+          "exampleVi": "Đôi khi chấp nhận mỗi người một ý còn tốt hơn là cứ tranh luận mãi.",
+          "highlights": ["simply agree to disagree"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Team retrospective",
+          "en": "Minh and I couldn't settle the naming debate, so we agreed to disagree and left the decision to the tech lead.",
+          "vi": "Minh và tôi không giải quyết xong cuộc tranh luận về cách đặt tên, nên chúng tôi để mỗi người giữ ý riêng và giao việc quyết định cho tech lead.",
+          "highlights": ["agreed to disagree"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Design discussion",
+          "en": "We can agree to disagree on the editor setup, but we all need to follow the same lint rules.",
+          "vi": "Chúng ta có thể mỗi người giữ ý riêng về cách thiết lập editor, nhưng tất cả phải tuân theo cùng các quy tắc lint.",
+          "highlights": ["agree to disagree"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Client negotiation",
+          "en": "We clearly see the scope differently, so let's agree to disagree for now and ask the project sponsor to decide.",
+          "vi": "Rõ ràng hai bên nhìn phạm vi dự án khác nhau, nên tạm thời cứ mỗi bên giữ ý mình và nhờ nhà tài trợ dự án quyết định.",
+          "highlights": ["agree to disagree"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 2 – Describe a disagreement with a friend",
+          "en": "My best friend loves rainy weather and I hate it, so after a long debate we just agreed to disagree.",
+          "vi": "Bạn thân của tôi thích trời mưa còn tôi thì ghét, nên sau một hồi tranh luận dài chúng tôi đành mỗi người giữ ý mình.",
+          "highlights": ["agreed to disagree"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Essay on tolerance in society",
+          "en": "In a diverse society, citizens will not share every belief, so learning to agree to disagree is essential for peaceful coexistence.",
+          "vi": "Trong một xã hội đa dạng, công dân sẽ không chia sẻ mọi niềm tin, vì vậy học cách chấp nhận sự khác biệt là điều thiết yếu cho sự chung sống hòa bình.",
+          "highlights": ["agree to disagree"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Family conversation",
+          "en": "My dad thinks pineapple belongs on pizza and I don't, so we agree to disagree.",
+          "vi": "Bố tôi nghĩ dứa hợp với pizza còn tôi thì không, nên bố con tôi mỗi người giữ khẩu vị của mình.",
+          "highlights": ["agree to disagree"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "reach a consensus",
+          "meaningVi": "đạt được sự đồng thuận",
+          "note": "The opposite result: everyone ends up with a shared position."
+        },
+        {
+          "word": "see eye to eye",
+          "meaningVi": "đồng quan điểm",
+          "note": "An idiom for having the same opinion as someone."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "agree", "partOfSpeech": "VERB", "meaningVi": "đồng ý" },
+    { "word": "disagree", "partOfSpeech": "VERB", "meaningVi": "không đồng ý" },
+    { "word": "agreement", "partOfSpeech": "NOUN", "meaningVi": "sự đồng ý, thỏa thuận" },
+    { "word": "disagreement", "partOfSpeech": "NOUN", "meaningVi": "sự bất đồng" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "(We) agree to disagree + on/about + topic",
+      "example": "We agreed to disagree about the release date.",
+      "exampleVi": "Chúng tôi chấp nhận mỗi bên giữ ý kiến riêng về ngày phát hành."
+    },
+    {
+      "pattern": "Let's agree to disagree. / I think we'll have to agree to disagree.",
+      "example": "I think we'll have to agree to disagree on this one.",
+      "exampleVi": "Tôi nghĩ ta đành chấp nhận mỗi người một ý về chuyện này."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "We agree to disagreeing on this.",
+      "correct": "We agree to disagree on this.",
+      "explanationVi": "Sau \"agree to\" dùng động từ nguyên mẫu: agree to disagree, không dùng dạng -ing."
+    },
+    {
+      "incorrect": "Let's agree to disagree, and then I will do it my way without telling you.",
+      "correct": "Let's agree to disagree. I will follow the team decision.",
+      "explanationVi": "Cụm này nghĩa là chấp nhận có khác biệt chứ không cho phép bạn làm theo ý riêng khi cả nhóm đã có quyết định chung. Ở công việc, quyết định xong thì vẫn phải cùng thực hiện."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "disagree and commit",
+      "explanationVi": "Disagree and commit là nguyên tắc trong nhiều công ty công nghệ: bạn nêu rõ sự không đồng ý, nhưng khi quyết định đã chốt thì vẫn cùng thực hiện hết mình. Agree to disagree chỉ là dừng tranh luận, không nói gì đến hành động sau đó.",
+      "example": "I still have doubts, but I'll disagree and commit and help us ship it."
+    },
+    {
+      "word": "compromise",
+      "explanationVi": "Compromise là mỗi bên nhường một phần để tìm ra giải pháp chung. Agree to disagree thì không ai nhường, hai bên giữ nguyên quan điểm.",
+      "example": "We reached a compromise: a short beta first, then the full launch."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Neutral and widely used in speech, chat and writing. It ends a debate politely, but some people hear it as a way to avoid a real answer, so use it only when the topic does not need one shared decision.",
+  "ukUsNote": "Same in British and American English.",
+  "mnemonic": "Hai người \"đồng ý\" (agree) với nhau một việc duy nhất: là sẽ \"không đồng ý\" (disagree). Một thỏa thuận về sự bất đồng.",
+  "usageNotes": [
+    "Dùng để khép lại cuộc tranh luận lịch sự, đặc biệt với chủ đề không có đáp án đúng (sở thích, quan điểm cá nhân).",
+    "Trong dự án, quyết định kỹ thuật vẫn cần người chốt; sau khi chốt, nên nói \"I disagree, but I'll commit to the decision\" thay vì chỉ \"agree to disagree\".",
+    "Hay đi với: we'll have to, let's, we agreed to, we can always."
+  ],
+  "relatedWords": ["disagree and commit", "compromise", "see eye to eye", "common ground"],
+  "tags": ["meeting", "disagreement", "idiom"]
+}

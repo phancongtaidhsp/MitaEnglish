@@ -1,0 +1,192 @@
+{
+  "headword": "that's a fair point",
+  "lemma": "that's a fair point",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Disagreeing politely",
+  "priority": 4,
+  "pronunciation": { "uk": "/ðæts ə ˈfeə pɔɪnt/", "us": "/ðæts ə ˈfer pɔɪnt/" },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": ["about"],
+        "notesVi": "Thường đứng một mình hoặc kèm \"about + chủ đề\": that's a fair point about the cost. Danh từ \"a fair point\" đếm được: make / raise / concede a fair point."
+      },
+      "meaningVi": "Bạn nói có lý (thừa nhận điều người khác vừa nói là hợp lý, nhất là khi nó phản bác ý bạn).",
+      "definitionEn": "A phrase you use to accept that what someone has just said is reasonable, especially when it challenges your own view.",
+      "senseNoteVi": "Thân thiện, hơi thân mật và rất hay dùng trong họp và chat. Thường là bước nhượng bộ trước khi bạn đưa ra ý kiến của mình hoặc đổi hướng. Khác với \"a valid point\" (trang trọng, hay gặp trong văn viết), câu này thiên về lời nói.",
+      "synonyms": [
+        {
+          "word": "good point",
+          "meaningVi": "ý hay đấy",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Shorter and more enthusiastic; it can praise a useful idea. A fair point sounds a little more reluctant when it follows an objection.",
+          "example": "Good point, I forgot that the batch job runs at midnight."
+        },
+        {
+          "word": "you have a point",
+          "meaningVi": "bạn nói có lý",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Similar to fair point, but often used when you did not expect the other person to be right.",
+          "example": "You have a point; we never tested the failure case."
+        },
+        {
+          "word": "fair enough",
+          "meaningVi": "được rồi, cũng hợp lý",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Accepts a decision or explanation and ends the discussion. It does not say that the other person made a strong argument.",
+          "example": "Fair enough, we can leave the refactoring until next quarter."
+        },
+        {
+          "word": "I take your point",
+          "meaningVi": "tôi hiểu ý bạn",
+          "partOfSpeech": "EXPRESSION",
+          "note": "More formal and common in British English. It often comes before a but.",
+          "example": "I take your point about the budget, but the risk is still too high."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "make a fair point",
+          "meaningVi": "đưa ra một ý hợp lý",
+          "example": "Hana makes a fair point about the extra maintenance cost.",
+          "exampleVi": "Hana đưa ra một ý hợp lý về chi phí bảo trì phát sinh.",
+          "highlights": ["makes a fair point"]
+        },
+        {
+          "phrase": "raise a fair point",
+          "meaningVi": "nêu lên một ý hợp lý",
+          "example": "Someone raised a fair point about who will own the new service.",
+          "exampleVi": "Có người nêu lên một ý hợp lý về việc ai sẽ sở hữu service mới.",
+          "highlights": ["raised a fair point"]
+        },
+        {
+          "phrase": "concede a fair point",
+          "meaningVi": "thừa nhận một ý hợp lý",
+          "example": "I have to concede a fair point: the old API was easier to document.",
+          "exampleVi": "Tôi phải thừa nhận một ý hợp lý: API cũ dễ viết tài liệu hơn.",
+          "highlights": ["concede a fair point"]
+        },
+        {
+          "phrase": "that's a fair point, but",
+          "meaningVi": "bạn nói có lý, nhưng",
+          "example": "That's a fair point, but we still need approval from legal.",
+          "exampleVi": "Bạn nói có lý, nhưng chúng ta vẫn cần bộ phận pháp lý chấp thuận.",
+          "highlights": ["That's a fair point"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Design review",
+          "en": "That's a fair point, Lena. Let's add a short section on rollback to the proposal before we circulate it.",
+          "vi": "Bạn nói có lý, Lena. Hãy thêm một mục ngắn về rollback vào đề xuất trước khi gửi đi.",
+          "highlights": ["That's a fair point"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Stakeholder meeting",
+          "en": "That's a fair point about the timeline, but I think we can still hit the first milestone if we cut one feature.",
+          "vi": "Bạn nói có lý về tiến độ, nhưng tôi nghĩ ta vẫn đạt được cột mốc đầu nếu cắt một tính năng.",
+          "highlights": ["That's a fair point"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack thread",
+          "en": "Ah, that's a fair point. I hadn't considered how the change would affect the mobile team.",
+          "vi": "À, bạn nói có lý. Tôi chưa nghĩ đến việc thay đổi này sẽ ảnh hưởng thế nào đến nhóm mobile.",
+          "highlights": ["that's a fair point"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Public transport",
+          "en": "Some people might say buses are slow, and that's a fair point, but they are far cheaper than taxis for most families.",
+          "vi": "Có người sẽ nói xe buýt chậm, và đó là ý hợp lý, nhưng chúng rẻ hơn taxi rất nhiều với đa số gia đình.",
+          "highlights": ["that's a fair point"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Essay on remote work",
+          "en": "Opponents make a fair point when they say that isolation harms creativity; however, flexible schedules still offer clear benefits.",
+          "vi": "Những người phản đối nêu ra một ý hợp lý khi nói rằng sự cô lập làm giảm tính sáng tạo; tuy nhiên, lịch làm việc linh hoạt vẫn mang lại lợi ích rõ ràng.",
+          "highlights": ["make a fair point"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Choosing a restaurant",
+          "en": "You said the soup place is too far, and that's a fair point, so let's try the one near the park.",
+          "vi": "Bạn nói quán súp quá xa, cũng có lý, vậy mình thử quán gần công viên đi.",
+          "highlights": ["that's a fair point"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "that doesn't hold up",
+          "meaningVi": "lập luận đó không đứng vững",
+          "note": "Rejects someone's argument as weak; stronger than simply disagreeing."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "fair", "partOfSpeech": "ADJECTIVE", "meaningVi": "công bằng, hợp lý" },
+    { "word": "fairly", "partOfSpeech": "ADVERB", "meaningVi": "một cách công bằng; khá" },
+    { "word": "fairness", "partOfSpeech": "NOUN", "meaningVi": "sự công bằng" },
+    { "word": "point", "partOfSpeech": "NOUN", "meaningVi": "ý, luận điểm" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "That's a fair point + (about/on + topic), (but/and) + your view",
+      "example": "That's a fair point about the schedule, but we can't skip the review.",
+      "exampleVi": "Bạn nói có lý về lịch trình, nhưng ta không thể bỏ qua bước review."
+    },
+    {
+      "pattern": "someone + makes/raises a fair point (that + clause)",
+      "example": "Rin raised a fair point that nobody had tested the backup.",
+      "exampleVi": "Rin nêu một ý hợp lý rằng chưa ai kiểm tra bản sao lưu."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "That's a fair point of view.",
+      "correct": "That's a fair point.",
+      "explanationVi": "Cụm cố định là \"a fair point\". \"Point of view\" là quan điểm, không đi với \"fair\" theo nghĩa nhượng bộ này."
+    },
+    {
+      "incorrect": "That is a fairly point.",
+      "correct": "That's a fair point.",
+      "explanationVi": "Sau mạo từ \"a\" cần tính từ \"fair\", không phải trạng từ \"fairly\". Fairly + tính từ nghĩa là \"khá\"."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "a valid point",
+      "explanationVi": "A valid point trang trọng hơn và hay dùng trong văn viết, nhấn mạnh lập luận đúng về mặt lô-gic. That's a fair point mang tính nói chuyện, thường là nhượng bộ khi đang tranh luận.",
+      "example": "You raise a valid point about the data."
+    },
+    {
+      "word": "fair enough",
+      "explanationVi": "Fair enough nghĩa là \"được, tôi chấp nhận\" và thường kết thúc cuộc trao đổi. That's a fair point khen cụ thể ý kiến vừa nêu và thường mở ra một câu \"nhưng\".",
+      "example": "Fair enough, let's do it your way."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Friendly and neutral; common in spoken English, meetings and chat. In a formal essay you would normally write a valid point or a reasonable argument.",
+  "ukUsNote": "Common in both British and American English. The vowel in fair is /eə/ in British and /er/ in American English.",
+  "mnemonic": "\"Fair\" = công bằng: bạn trọng tài cho đối phương một điểm vì họ nói đúng, rồi mới nói điều của mình.",
+  "usageNotes": [
+    "Cấu trúc hay gặp: That's a fair point, but … để thừa nhận trước rồi đưa quan điểm của mình.",
+    "Nên dùng khi bạn thực sự thấy ý kia hợp lý; dùng quá nhiều mà không thay đổi gì có thể bị coi là qua loa.",
+    "Giọng điệu quyết định nghĩa: nếu nói với giọng miễn cưỡng, câu này có thể nghe như bạn không muốn thừa nhận."
+  ],
+  "relatedWords": ["good point", "you have a point", "fair enough", "valid point"],
+  "tags": ["meeting", "disagreement", "slack"]
+}

@@ -1,0 +1,197 @@
+{
+  "headword": "I'm not sure I agree",
+  "lemma": "I'm not sure I agree",
+  "type": "EXPRESSION",
+  "cefr": "B2",
+  "cefrSource": "ESTIMATED",
+  "category": "WORKPLACE",
+  "topic": "Disagreeing politely",
+  "priority": 4,
+  "pronunciation": { "uk": "/aɪm ˌnɒt ˈʃɔː aɪ əˈɡriː/", "us": "/aɪm ˌnɑːt ˈʃʊr aɪ əˈɡriː/" },
+  "senses": [
+    {
+      "partOfSpeech": "EXPRESSION",
+      "grammar": {
+        "transitivity": null,
+        "countability": null,
+        "verbForms": null,
+        "prepositions": ["with", "that"],
+        "notesVi": "Cấu trúc: I'm not sure I agree + with + người/ý kiến, hoặc + that + mệnh đề. Có thể nói \"I'm not sure I agree with you on this\" hay \"I'm not sure I fully agree\"."
+      },
+      "meaningVi": "Tôi không chắc là mình đồng ý (cách nhẹ nhàng để nói rằng bạn có ý kiến khác).",
+      "definitionEn": "A soft way to say that you hold a different opinion from the one just stated, without sounding rude.",
+      "senseNoteVi": "Trung tính, lịch sự, dùng được trong họp, Slack và email. Nói \"không chắc\" nhưng thực tế thường nghĩa là \"tôi không đồng ý\". Nên theo sau bằng lý do hoặc một đề xuất để cuộc thảo luận tiếp tục.",
+      "synonyms": [
+        {
+          "word": "I don't quite agree",
+          "meaningVi": "tôi không hoàn toàn đồng ý",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Very close in meaning and politeness. It sounds a little more definite because it states the disagreement instead of doubt.",
+          "example": "I don't quite agree that we need a separate service for notifications."
+        },
+        {
+          "word": "I'm afraid I disagree",
+          "meaningVi": "tiếc là tôi không đồng ý",
+          "partOfSpeech": "EXPRESSION",
+          "note": "More formal and clearer; the word afraid shows regret. Better when you need to be firm but still polite.",
+          "example": "I'm afraid I disagree with the estimate for the testing phase."
+        },
+        {
+          "word": "I see it differently",
+          "meaningVi": "tôi nhìn nhận khác",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Focuses on your own point of view and sounds less like a rejection of the other person's idea.",
+          "example": "I see it differently: the delay came from unclear requirements, not from the team."
+        },
+        {
+          "word": "I'm not so sure",
+          "meaningVi": "tôi không chắc lắm",
+          "partOfSpeech": "EXPRESSION",
+          "note": "Shows doubt but does not say which opinion you hold. It is vaguer than not sure I agree.",
+          "example": "I'm not so sure that the vendor can meet the date."
+        }
+      ],
+      "synonymException": null,
+      "collocations": [
+        {
+          "phrase": "not sure I agree with that",
+          "meaningVi": "không chắc là tôi đồng ý với điều đó",
+          "example": "I'm not sure I agree with that, because the logs show the opposite.",
+          "exampleVi": "Tôi không chắc là mình đồng ý với điều đó, vì log cho thấy điều ngược lại.",
+          "highlights": ["I'm not sure I agree with that"]
+        },
+        {
+          "phrase": "not sure I agree that",
+          "meaningVi": "không chắc là tôi đồng ý rằng",
+          "example": "I'm not sure I agree that more meetings will solve the communication problem.",
+          "exampleVi": "Tôi không chắc là mình đồng ý rằng thêm họp sẽ giải quyết được vấn đề giao tiếp.",
+          "highlights": ["I'm not sure I agree that"]
+        },
+        {
+          "phrase": "not sure I agree with you on",
+          "meaningVi": "không chắc là tôi đồng ý với bạn về",
+          "example": "I'm not sure I agree with you on the priority of this ticket.",
+          "exampleVi": "Tôi không chắc là mình đồng ý với bạn về mức ưu tiên của ticket này.",
+          "highlights": ["I'm not sure I agree with you on"]
+        },
+        {
+          "phrase": "not sure I fully agree",
+          "meaningVi": "không chắc là tôi hoàn toàn đồng ý",
+          "example": "I'm not sure I fully agree, although I like the general direction.",
+          "exampleVi": "Tôi không chắc là mình hoàn toàn đồng ý, dù tôi thích hướng đi chung.",
+          "highlights": ["I'm not sure I fully agree"]
+        }
+      ],
+      "collocationException": null,
+      "examples": [
+        {
+          "kind": "WORKPLACE",
+          "context": "Sprint planning",
+          "en": "I'm not sure I agree that we can finish all eight stories this sprint, since two of them depend on the payment team.",
+          "vi": "Tôi không chắc là mình đồng ý rằng ta có thể xong cả tám story trong sprint này, vì hai story phụ thuộc vào nhóm thanh toán.",
+          "highlights": ["I'm not sure I agree"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Code review comment",
+          "en": "I'm not sure I agree with moving this logic into the controller; it would make the tests much harder to write.",
+          "vi": "Tôi không chắc là mình đồng ý với việc chuyển logic này vào controller; nó sẽ khiến việc viết test khó hơn nhiều.",
+          "highlights": ["I'm not sure I agree"]
+        },
+        {
+          "kind": "WORKPLACE",
+          "context": "Slack discussion",
+          "en": "Thanks for the suggestion, Tom. I'm not sure I agree, though. Could we try the simpler option first and measure?",
+          "vi": "Cảm ơn gợi ý của Tom. Nhưng tôi không chắc là mình đồng ý. Ta có thể thử phương án đơn giản hơn trước rồi đo đạc không?",
+          "highlights": ["I'm not sure I agree"]
+        },
+        {
+          "kind": "IELTS_SPEAKING",
+          "context": "Part 3 – Technology and children",
+          "en": "Some people say kids should have smartphones early, but I'm not sure I agree, because they can get distracted from their homework.",
+          "vi": "Một số người nói trẻ nên có điện thoại sớm, nhưng tôi không chắc là mình đồng ý, vì các em có thể xao nhãng việc học.",
+          "highlights": ["I'm not sure I agree"]
+        },
+        {
+          "kind": "IELTS_WRITING",
+          "context": "Essay on university education",
+          "en": "While many claim that a degree guarantees a good career, I am not sure I agree, as practical skills often matter more to employers.",
+          "vi": "Trong khi nhiều người cho rằng bằng đại học đảm bảo một sự nghiệp tốt, tôi không chắc là mình đồng ý, vì kỹ năng thực tế thường quan trọng hơn với nhà tuyển dụng.",
+          "highlights": ["I am not sure I agree"]
+        },
+        {
+          "kind": "DAILY",
+          "context": "Planning a trip",
+          "en": "I'm not sure I agree that Hoi An is too crowded; if we go early in the morning, it's lovely.",
+          "vi": "Tôi không chắc là mình đồng ý rằng Hội An quá đông; nếu đi sớm vào buổi sáng thì rất đẹp.",
+          "highlights": ["I'm not sure I agree"]
+        }
+      ],
+      "antonyms": [
+        {
+          "word": "I couldn't agree more",
+          "meaningVi": "tôi hoàn toàn đồng ý",
+          "note": "Expresses strong agreement."
+        },
+        {
+          "word": "absolutely",
+          "meaningVi": "hoàn toàn đúng",
+          "note": "A short, strong reply that shows full agreement."
+        }
+      ]
+    }
+  ],
+  "wordFamily": [
+    { "word": "agree", "partOfSpeech": "VERB", "meaningVi": "đồng ý" },
+    { "word": "agreement", "partOfSpeech": "NOUN", "meaningVi": "sự đồng ý, thỏa thuận" },
+    { "word": "disagree", "partOfSpeech": "VERB", "meaningVi": "không đồng ý" },
+    { "word": "disagreement", "partOfSpeech": "NOUN", "meaningVi": "sự bất đồng" }
+  ],
+  "grammarPatterns": [
+    {
+      "pattern": "I'm not sure I agree with + noun/pronoun",
+      "example": "I'm not sure I agree with this approach.",
+      "exampleVi": "Tôi không chắc là mình đồng ý với cách tiếp cận này."
+    },
+    {
+      "pattern": "I'm not sure I agree that + clause",
+      "example": "I'm not sure I agree that the bug is critical.",
+      "exampleVi": "Tôi không chắc là mình đồng ý rằng lỗi này nghiêm trọng."
+    }
+  ],
+  "commonMistakes": [
+    {
+      "incorrect": "I'm not agree with you.",
+      "correct": "I don't agree with you. / I'm not sure I agree.",
+      "explanationVi": "Agree là động từ, không phải tính từ nên không dùng sau \"am/is/are not\". Phủ định bằng \"don't agree\" hoặc dùng cụm \"I'm not sure I agree\"."
+    },
+    {
+      "incorrect": "I'm not sure I agree to your idea.",
+      "correct": "I'm not sure I agree with your idea.",
+      "explanationVi": "Agree with + người/ý kiến. Agree to + đề xuất/kế hoạch (nghĩa là chấp thuận làm theo): agree to the plan."
+    }
+  ],
+  "confusedWith": [
+    {
+      "word": "I'm not entirely convinced",
+      "explanationVi": "Not entirely convinced nói về việc bạn chưa bị thuyết phục bởi lập luận hoặc bằng chứng; I'm not sure I agree nói thẳng hơn rằng quan điểm của bạn khác, và hợp để đáp lại một ý kiến vừa được nêu.",
+      "example": "I'm not entirely convinced the new tool will save us time."
+    },
+    {
+      "word": "I'm not sure",
+      "explanationVi": "Đứng một mình, I'm not sure chỉ nghĩa là bạn thiếu chắc chắn (chưa biết). Thêm \"I agree\" thì mới nghĩa là bạn đang lịch sự phản đối.",
+      "example": "I'm not sure when the release is scheduled."
+    }
+  ],
+  "formality": "NEUTRAL",
+  "registerNote": "Polite and neutral; suitable for meetings, chat and email. It is softer than I disagree, so it works well with managers and international clients.",
+  "ukUsNote": "Used equally in British and American English; the stress on sure and the vowel differ (UK /ʃɔː/, US /ʃʊr/).",
+  "mnemonic": "\"Không chắc\" là cái cớ lịch sự: thực ra bạn khá chắc là mình không đồng ý, nhưng để chỗ cho người kia giải thích thêm.",
+  "usageNotes": [
+    "Nên đi kèm lý do hoặc câu hỏi mở: \"I'm not sure I agree. What if we …?\" để cuộc thảo luận không bị căng.",
+    "Trong tiếng Anh viết trang trọng, dạng đầy đủ I am not sure I agree thường được dùng thay cho dạng rút gọn.",
+    "Người Việt dễ nói quá thẳng (\"I don't agree\"); câu này giúp giữ hòa khí khi làm việc với đồng nghiệp quốc tế."
+  ],
+  "relatedWords": ["I see it differently", "I'm afraid I disagree", "I'm not entirely convinced", "push back"],
+  "tags": ["meeting", "disagreement", "slack"]
+}
