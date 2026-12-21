@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, Loader2, Plus } from "lucide-react";
+import { ArrowRight, Loader2, Plus, RotateCcw } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { toast } from "sonner";
@@ -47,6 +47,27 @@ export function DailyStart({ resumeId, hasWork }: { resumeId: string | null; has
         <Plus /> Learn extra words
       </Button>
     </div>
+  );
+}
+
+/** "Review these words": a practice session over the given words (a day's words, for example). */
+export function ReviewWordsButton({ ids, label }: { ids: string[]; label?: string }) {
+  const { start, busy } = useStartSession();
+  return (
+    <Button
+      disabled={busy || ids.length === 0}
+      onClick={() =>
+        start({
+          type: "PRACTICE",
+          source: "selected",
+          types: [],
+          vocabularyIds: ids.slice(0, 200),
+          count: Math.min(40, Math.max(10, ids.length * 2)),
+        })
+      }
+    >
+      {busy ? <Loader2 className="animate-spin" /> : <RotateCcw />} {label ?? "Review these words"}
+    </Button>
   );
 }
 

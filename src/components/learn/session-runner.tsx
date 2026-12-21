@@ -260,8 +260,8 @@ export function SessionRunner({ initial }: { initial: SessionState }) {
         <AlertDialogHeader>
           <AlertDialogTitle>Restart this session?</AlertDialogTitle>
           <AlertDialogDescription>
-            You will go through every step again from the beginning, with the same words. Reviews and answers you already gave stay in
-            your history, and your review schedule is not reset: rating a card again counts as an extra review.
+            You will go through every step again from the beginning, with the same words. Reviews and answers you already gave stay in your
+            history, and your review schedule is not reset: rating a card again counts as an extra review.
           </AlertDialogDescription>
         </AlertDialogHeader>
         <AlertDialogFooter>

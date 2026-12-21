@@ -58,10 +58,7 @@ export interface DailyPlan {
  * Today's reviews (up to the daily review limit) and new words: the daily new-word target minus the
  * words already learned today. Chosen by number of words, never by study time.
  */
-export async function planDailySession(
-  userId: string,
-  opts: { now?: Date; newTarget?: number; extra?: boolean } = {},
-): Promise<DailyPlan> {
+export async function planDailySession(userId: string, opts: { now?: Date; newTarget?: number; extra?: boolean } = {}): Promise<DailyPlan> {
   const settings = await getSettings(userId);
   const now = opts.now ?? new Date();
   const today = dayKey(now, settings.timezone);
@@ -356,19 +353,20 @@ async function createSession(
   );
 }
 
-/** The resumable session (active or paused), most recent first. */
-export async function getResumableSession(userId: string) {
+/**
+ * The resumable session (active or paused), most recent first. A daily session only resumes on its own
+ * day: from the next day "Today's learning" starts a fresh one (and closes the old one, see below).
+ */
+export async function getResumableSession(userId: string, now = new Date()) {
+  const { timezone } = await getSettings(userId);
   return prisma.learningSession.findFirst({
-    where: { userId, status: { in: ["ACTIVE", "PAUSED"] } },
+    where: { userId, status: { in: ["ACTIVE", "PAUSED"] }, OR: [{ type: { not: "DAILY" } }, { dayKey: dayKey(now, timezone) }] },
     orderBy: { updatedAt: "desc" },
     include: { _count: { select: { items: true } } },
   });
 }
 
-export async function startDailySession(
-  actor: Actor,
-  opts: { now?: Date; newTarget?: number; extra?: boolean } = {},
-) {
+export async function startDailySession(actor: Actor, opts: { now?: Date; newTarget?: number; extra?: boolean } = {}) {
   // Under the (re-entrant) write lock so two concurrent requests cannot both create today's session.
   return withWriteLock(() => startDailySessionLocked(actor, opts));
 }
@@ -381,6 +379,12 @@ async function startDailySessionLocked(actor: Actor, opts: { now?: Date; newTarg
     where: { userId: actor.id, type: "DAILY", status: { in: ["ACTIVE", "PAUSED"] }, dayKey: today },
   });
   if (existing && !opts.extra) return existing;
+  // Unfinished daily sessions of earlier days are closed: their review list and plan are out of date.
+  // What was answered in them stays recorded.
+  await prisma.learningSession.updateMany({
+    where: { userId: actor.id, type: "DAILY", status: { in: ["ACTIVE", "PAUSED"] }, dayKey: { lt: today } },
+    data: { status: "ABANDONED", completedAt: now },
+  });
 
   const plan = await planDailySession(actor.id, { ...opts, now });
   const [newIds, pool, { cards }] = await Promise.all([
@@ -1208,7 +1212,14 @@ export async function rewindSession(userId: string, sessionId: string, to: "star
     const reopens = { ...config.reopens };
     for (const id of reopen) reopens[id] = (reopens[id] ?? 0) + 1;
     const nextConfig: SessionConfig = restart
-      ? { ...config, reopens, mistakesGenerated: false, retries: {}, extra: {}, completedOnce: !!config.completedOnce || session.status === "COMPLETED" }
+      ? {
+          ...config,
+          reopens,
+          mistakesGenerated: false,
+          retries: {},
+          extra: {},
+          completedOnce: !!config.completedOnce || session.status === "COMPLETED",
+        }
       : { ...config, reopens };
     await prisma.$transaction(async (tx) => {
       if (dropped.length) await tx.learningSessionItem.deleteMany({ where: { sessionId, id: { in: dropped } } });

@@ -413,8 +413,7 @@ describe("back and restart", () => {
   });
 
   const step = async (id: string) => (await getSessionState(user.id, id)).current?.step;
-  const patch = (id: string, action: string) =>
-    sessionPatch(authedRequest(user, "PATCH", `/api/sessions/${id}`, { action }), ctx({ id }));
+  const patch = (id: string, action: string) => sessionPatch(authedRequest(user, "PATCH", `/api/sessions/${id}`, { action }), ctx({ id }));
 
   it("goes back from Immediate recall to New vocabulary and records the answers again", async () => {
     const { id } = await startDailySession(user);

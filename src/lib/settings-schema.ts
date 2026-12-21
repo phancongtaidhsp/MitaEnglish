@@ -47,7 +47,7 @@ export const learningPathSchema = z.object({
 /** Per-user settings: stored in `Setting(userId, "app")`. */
 export const userSettingsSchema = z.object({
   // Learning goals
-  dailyNewTarget: z.number().int().min(0).max(50).default(10),
+  dailyNewTarget: z.number().int().min(0).max(50).default(30),
   dailyReviewLimit: z.number().int().min(10).max(1000).default(200),
   newWordGroupSize: z.number().int().min(2).max(10).default(5),
   weeklyGoalDays: z.number().int().min(1).max(7).default(5),

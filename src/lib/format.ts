@@ -17,3 +17,13 @@ export function formatDate(
 export function formatDateTime(value: string | Date | null | undefined, timeZone: string): string {
   return formatDate(value, timeZone, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
 }
+
+/** A day key (YYYY-MM-DD, already in the learner's timezone) as "Mon, 21 Dec" (add `year` for "Mon, 21 Dec 2026"). */
+export function formatDayKey(key: string, opts: { year?: boolean; long?: boolean } = {}): string {
+  return formatDate(`${key}T12:00:00Z`, "UTC", {
+    weekday: opts.long ? "long" : "short",
+    day: "numeric",
+    month: opts.long ? "long" : "short",
+    ...(opts.year ? { year: "numeric" } : {}),
+  });
+}

@@ -59,7 +59,7 @@ const learnerVocabulary = (actor: Awaited<ReturnType<typeof actorById>>): Prisma
 export async function recommendNextAction(userId: string, now = new Date()): Promise<Recommendation> {
   const actor = await actorById(userId);
   const [resumable, queue, plan, weak, readyLeft] = await Promise.all([
-    getResumableSession(userId),
+    getResumableSession(userId, now),
     getReviewQueue(userId, { now }),
     planDailySession(userId, { now }),
     prisma.vocabularyProgress.count({ where: { userId, isWeak: true, vocabulary: learnerVocabulary(actor) } }),

@@ -47,7 +47,7 @@ describe("per-user settings and profile", () => {
     await updateProfile(a.id, { ...DEFAULT_PROFILE, displayName: "Alice" });
     expect((await getSettings(a.id)).timezone).toBe("Europe/London");
     expect((await getSettings(b.id)).timezone).toBe("Asia/Ho_Chi_Minh");
-    expect((await getSettings(b.id)).dailyNewTarget).toBe(10);
+    expect((await getSettings(b.id)).dailyNewTarget).toBe(30);
     expect((await getProfile(a.id)).displayName).toBe("Alice");
     expect((await getProfile(b.id)).displayName).toBe("Learner");
   });
@@ -60,7 +60,7 @@ describe("per-user settings and profile", () => {
     const getA = await (await getSettingsRoute(authedRequest(a, "GET", "/api/settings"), ctx)).json();
     const getB = await (await getSettingsRoute(authedRequest(b, "GET", "/api/settings"), ctx)).json();
     expect(getA.dailyNewTarget).toBe(4);
-    expect(getB.dailyNewTarget).toBe(10);
+    expect(getB.dailyNewTarget).toBe(30);
     const pp = await putProfileRoute(authedRequest(a, "PUT", "/api/profile", { ...DEFAULT_PROFILE, displayName: "Zed" }), ctx);
     expect(pp.status).toBe(200);
     expect((await (await getProfileRoute(authedRequest(a, "GET", "/api/profile"), ctx)).json()).displayName).toBe("Zed");
