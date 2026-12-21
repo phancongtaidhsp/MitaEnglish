@@ -12,6 +12,7 @@ import {
   Loader2,
   Lock,
   Palette,
+  RotateCcw,
   Save,
   Target,
   Upload,
@@ -69,6 +70,7 @@ const SECTIONS = [
   { id: "reminders", label: "Reminders", icon: Bell },
   { id: "ai", label: "AI features", icon: Bot },
   { id: "data", label: "Backup & data", icon: Lock },
+  { id: "reset", label: "Start from the beginning", icon: RotateCcw },
 ];
 
 function Card({
@@ -412,6 +414,88 @@ function BackupSection({ safetyBackups }: { safetyBackups: { file: string; size:
   );
 }
 
+/** "Start from the beginning": erase the learner's own learning progress after a typed confirmation. */
+function ResetProgressSection() {
+  const router = useRouter();
+  const [open, setOpen] = useState(false);
+  const [typed, setTyped] = useState("");
+  const [busy, setBusy] = useState(false);
+
+  const reset = async () => {
+    setBusy(true);
+    try {
+      const r = await api<{ words: number }>("/api/progress/reset", { method: "POST", body: { confirm: "RESET" } });
+      toast.success("Your learning progress was reset", {
+        description: `${r.words} learned word${r.words === 1 ? "" : "s"} cleared. Your journey starts again from the first word.`,
+      });
+      setOpen(false);
+      setTyped("");
+      router.push("/learn");
+      router.refresh();
+    } catch (e) {
+      toast.error(errorMessage(e));
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <Card
+      id="reset"
+      title="Start from the beginning"
+      description="Erase your learning progress and learn every word again from zero. Download a backup first if you may want it back."
+    >
+      <ul className="text-muted-foreground list-disc space-y-1 pl-5 text-[13px]">
+        <li>
+          Removed: learned words, review cards and their schedule, review and practice history, sessions, daily statistics, streak, XP and
+          achievements.
+        </li>
+        <li>Kept: your account, settings and profile, your own words, collections, favourites, personal notes and hidden words.</li>
+      </ul>
+      <div className="flex flex-wrap gap-2">
+        <Button asChild variant="outline">
+          <a href="/api/backup">
+            <Download /> Download my backup
+          </a>
+        </Button>
+        <Button variant="destructive" onClick={() => setOpen(true)}>
+          <RotateCcw /> Reset my learning progress…
+        </Button>
+      </div>
+      <AlertDialog
+        open={open}
+        onOpenChange={(v) => {
+          setOpen(v);
+          if (!v) setTyped("");
+        }}
+      >
+        <AlertDialogContent>
+          <AlertDialogHeader>
+            <AlertDialogTitle>Reset all your learning progress?</AlertDialogTitle>
+            <AlertDialogDescription>
+              Every learned word, review schedule, history, streak and XP will be erased, and today&apos;s learning starts again from the
+              first word. This cannot be undone from the app. Type <b>RESET</b> to confirm.
+            </AlertDialogDescription>
+          </AlertDialogHeader>
+          <Input
+            value={typed}
+            onChange={(e) => setTyped(e.target.value)}
+            placeholder="RESET"
+            aria-label="Type RESET to confirm"
+            autoFocus
+          />
+          <AlertDialogFooter>
+            <AlertDialogCancel disabled={busy}>Cancel</AlertDialogCancel>
+            <Button variant="destructive" disabled={busy || typed !== "RESET"} onClick={reset}>
+              {busy ? <Loader2 className="animate-spin" /> : <RotateCcw />} Reset progress
+            </Button>
+          </AlertDialogFooter>
+        </AlertDialogContent>
+      </AlertDialog>
+    </Card>
+  );
+}
+
 export function SettingsView({
   settings: initial,
   profile,
@@ -729,6 +813,7 @@ export function SettingsView({
         </Card>
 
         <BackupSection safetyBackups={safetyBackups} />
+        <ResetProgressSection />
       </div>
     </div>
   );

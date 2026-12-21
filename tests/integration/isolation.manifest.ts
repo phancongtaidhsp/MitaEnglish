@@ -595,4 +595,7 @@ export const MANIFEST: IsolationCase[] = [
     note: "update the shared word A annotated",
     body: (fx) => ({ action: "update", ids: [fx.sharedId], favorite: true, addToCollection: MARKERS.collection }),
   },
+
+  // ── start from the beginning (last: it erases B's own learning progress) ──
+  { route: "/api/progress/reset", method: "POST", kind: "own-list", body: () => ({ confirm: "RESET" }) },
 ];
