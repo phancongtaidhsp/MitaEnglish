@@ -15,7 +15,6 @@ export const GET = route(async (_req, _params, user) => ({ session: await getRes
 const schema = z.discriminatedUnion("type", [
   z.object({
     type: z.literal("DAILY"),
-    availableMinutes: z.number().int().min(5).max(240).optional(),
     newTarget: z.number().int().min(0).max(50).optional(),
     extra: z.boolean().optional(),
   }),

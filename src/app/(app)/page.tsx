@@ -116,7 +116,7 @@ export default async function DashboardPage() {
                 hint: t.overdue ? `${t.overdue} overdue` : t.learning ? `${t.learning} in learning` : "on track",
               },
               { label: "Reviews done", value: t.completedReviews, hint: "today" },
-              { label: "Study time", value: formatDuration(t.studyMs), hint: `goal ${t.dailyMinutes} min` },
+              { label: "Study time", value: formatDuration(t.studyMs), hint: "today" },
             ].map((s) => (
               <div key={s.label}>
                 <dt className="text-muted-foreground text-[12.5px]">{s.label}</dt>
@@ -259,8 +259,7 @@ export default async function DashboardPage() {
             <li className="flex items-center gap-3">
               <CalendarClock className="text-muted-foreground size-4 shrink-0" />
               <span>
-                About <span className="font-semibold">{t.estimatedMinutes} min</span> to finish today&apos;s plan ({t.dailyMinutes} min
-                goal).
+                About <span className="font-semibold">{t.estimatedMinutes} min</span> to finish today&apos;s plan.
               </span>
             </li>
             <li className="flex items-center gap-3">

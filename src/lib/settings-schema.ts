@@ -49,10 +49,7 @@ export const userSettingsSchema = z.object({
   // Learning goals
   dailyNewTarget: z.number().int().min(0).max(50).default(10),
   dailyReviewLimit: z.number().int().min(10).max(1000).default(200),
-  dailyMinutes: z.number().int().min(5).max(240).default(30),
   newWordGroupSize: z.number().int().min(2).max(10).default(5),
-  /** Reduce new words automatically when the review load is heavy. */
-  adaptiveNewWords: z.boolean().default(true),
   weeklyGoalDays: z.number().int().min(1).max(7).default(5),
   // FSRS
   desiredRetention: z.number().min(0.7).max(0.97).default(0.9),

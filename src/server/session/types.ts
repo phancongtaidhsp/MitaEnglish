@@ -23,7 +23,6 @@ export type ItemPayload =
 export interface SessionConfig {
   newWordIds: string[];
   groupSize: number;
-  availableMinutes: number;
   mistakesGenerated: boolean;
   categoryKey?: string | null;
   topic?: string | null;

@@ -25,9 +25,9 @@ describe("statistics overview: all-time range, calendar, records, weekly goal", 
     await seedTestData(12);
     alice = await createTestUser({ email: "alice@example.com" });
     bob = await createTestUser({ email: "bob@example.com" });
-    await updateSettings(alice.id, { timezone: "Asia/Ho_Chi_Minh", gamification: true, weeklyGoalDays: 3, dailyMinutes: 30 });
+    await updateSettings(alice.id, { timezone: "Asia/Ho_Chi_Minh", gamification: true, weeklyGoalDays: 3 });
     const old = addDaysToKey(TODAY, -800);
-    await updateSettings(bob.id, { timezone: "Asia/Ho_Chi_Minh", gamification: true, weeklyGoalDays: 3, dailyMinutes: 30 });
+    await updateSettings(bob.id, { timezone: "Asia/Ho_Chi_Minh", gamification: true, weeklyGoalDays: 3 });
     const a = alice.id;
     await prisma.dailyProgress.createMany({
       data: [
@@ -119,7 +119,7 @@ describe("statistics overview: all-time range, calendar, records, weekly goal", 
     }
     const rec = await recommendNextAction(alice.id, NOW);
     expect(["daily", "overdue"]).toContain(rec.kind);
-    expect(rec.description).toMatch(/30-min daily goal/);
+    expect(rec.description).toMatch(/· about \d+ min\.$/);
     expect(rec.secondary).toMatchObject({ title: "Strengthen 5 weak words", href: "/practice?mode=weak" });
   });
 

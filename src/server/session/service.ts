@@ -49,16 +49,18 @@ export interface DailyPlan {
   newCount: number;
   newTarget: number;
   learnedToday: number;
+  /** Rough time estimate for the plan (information only: it never limits the plan). */
   estimatedMinutes: number;
-  availableMinutes: number;
-  reducedForWorkload: boolean;
   notes: string[];
 }
 
-/** Decide how many reviews and new words fit today's available time. */
+/**
+ * Today's reviews (up to the daily review limit) and new words: the daily new-word target minus the
+ * words already learned today. Chosen by number of words, never by study time.
+ */
 export async function planDailySession(
   userId: string,
-  opts: { now?: Date; availableMinutes?: number; newTarget?: number; extra?: boolean } = {},
+  opts: { now?: Date; newTarget?: number; extra?: boolean } = {},
 ): Promise<DailyPlan> {
   const settings = await getSettings(userId);
   const now = opts.now ?? new Date();
@@ -73,30 +75,14 @@ export async function planDailySession(
   const reviewCount = Math.min(summary.total, settings.dailyReviewLimit);
   const learnedToday = progress?.newWords ?? 0;
   const target = opts.newTarget ?? settings.dailyNewTarget;
-  const availableMinutes = opts.availableMinutes ?? settings.dailyMinutes;
   const notes: string[] = [];
   let newCount = opts.extra
     ? Math.min(target || settings.newWordGroupSize, settings.newWordGroupSize * 2)
     : Math.max(0, target - learnedToday);
-  let reduced = false;
-  if (settings.adaptiveNewWords && !opts.extra) {
-    const reviewMinutes = (reviewCount * SECONDS_PER_REVIEW) / 60;
-    const fit = Math.max(0, Math.floor((availableMinutes - reviewMinutes - 2) / MINUTES_PER_NEW_WORD));
-    if (fit < newCount) {
-      newCount = fit;
-      reduced = true;
-      notes.push(`New words reduced to ${fit} so reviews fit in ${availableMinutes} minutes.`);
-    }
-    if (reviewCount > 150 && newCount > 3) {
-      newCount = 3;
-      reduced = true;
-      notes.push("Heavy review backlog: limiting new words to 3 today.");
-    }
-  }
   newCount = Math.min(newCount, available);
   if (available === 0) notes.push("No READY vocabulary left to introduce. Add or complete entries in the library.");
   const estimatedMinutes = Math.round((reviewCount * SECONDS_PER_REVIEW) / 60 + newCount * MINUTES_PER_NEW_WORD + 2);
-  return { reviewCount, newCount, newTarget: target, learnedToday, estimatedMinutes, availableMinutes, reducedForWorkload: reduced, notes };
+  return { reviewCount, newCount, newTarget: target, learnedToday, estimatedMinutes, notes };
 }
 
 /**
@@ -381,13 +367,13 @@ export async function getResumableSession(userId: string) {
 
 export async function startDailySession(
   actor: Actor,
-  opts: { now?: Date; availableMinutes?: number; newTarget?: number; extra?: boolean } = {},
+  opts: { now?: Date; newTarget?: number; extra?: boolean } = {},
 ) {
   // Under the (re-entrant) write lock so two concurrent requests cannot both create today's session.
   return withWriteLock(() => startDailySessionLocked(actor, opts));
 }
 
-async function startDailySessionLocked(actor: Actor, opts: { now?: Date; availableMinutes?: number; newTarget?: number; extra?: boolean }) {
+async function startDailySessionLocked(actor: Actor, opts: { now?: Date; newTarget?: number; extra?: boolean }) {
   const settings = await getSettings(actor.id);
   const now = opts.now ?? new Date();
   const today = dayKey(now, settings.timezone);
@@ -414,7 +400,6 @@ async function startDailySessionLocked(actor: Actor, opts: { now?: Date; availab
   const config: SessionConfig = {
     newWordIds: newIds,
     groupSize: settings.newWordGroupSize,
-    availableMinutes: plan.availableMinutes,
     mistakesGenerated: false,
     plannedReviews: cards.length,
   };
@@ -434,7 +419,6 @@ export async function startTopicSession(
   const config: SessionConfig = {
     newWordIds: ids,
     groupSize: settings.newWordGroupSize,
-    availableMinutes: settings.dailyMinutes,
     mistakesGenerated: false,
     plannedReviews: 0,
     categoryKey: opts.categoryKey ?? null,
@@ -537,7 +521,7 @@ export async function startPracticeSession(
     const ex = generateExercise(type, t, { ...ctx, seed: `${ctx.seed}:${guard}` });
     if (ex) drafts.push(exerciseDraft("CONTEXT", ex, false));
   }
-  const config: SessionConfig = { newWordIds: [], groupSize: 0, availableMinutes: 0, mistakesGenerated: false, plannedReviews: 0 };
+  const config: SessionConfig = { newWordIds: [], groupSize: 0, mistakesGenerated: false, plannedReviews: 0 };
   return createSession(
     actor.id,
     opts.source === "weak" ? "WEAK" : "PRACTICE",
@@ -609,7 +593,7 @@ export async function startWeakSession(actor: Actor, opts: { vocabularyIds?: str
   }
   const sentence = targets[0] && generateExercise("SENTENCE_BUILD", targets[0], ctx);
   if (sentence) drafts.push(exerciseDraft("PRODUCTION", sentence, true));
-  const config: SessionConfig = { newWordIds: [], groupSize: 0, availableMinutes: 0, mistakesGenerated: false, plannedReviews: 0 };
+  const config: SessionConfig = { newWordIds: [], groupSize: 0, mistakesGenerated: false, plannedReviews: 0 };
   return createSession(actor.id, "WEAK", "Weak words", config, drafts, now, settings.timezone);
 }
 

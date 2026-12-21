@@ -474,20 +474,14 @@ export function SettingsView({
         <ProfileForm profile={profile} />
 
         <Card id="goals" title="Goals & sessions" footer={saveButton}>
-          <Row label="New words per day" hint="Daily new vocabulary target">
+          <Row label="New words per day" hint="Today's session teaches this many new words (minus those already learned today)">
             <NumberInput value={s.dailyNewTarget} min={0} max={50} onChange={(v) => set("dailyNewTarget", v ?? 0)} />
           </Row>
           <Row label="Daily review limit">
             <NumberInput value={s.dailyReviewLimit} min={10} max={1000} onChange={(v) => set("dailyReviewLimit", v ?? 200)} />
           </Row>
-          <Row label="Daily learning time (minutes)">
-            <NumberInput value={s.dailyMinutes} min={5} max={240} onChange={(v) => set("dailyMinutes", v ?? 30)} />
-          </Row>
           <Row label="New-word group size" hint="Words introduced together before recall practice">
             <NumberInput value={s.newWordGroupSize} min={2} max={10} onChange={(v) => set("newWordGroupSize", v ?? 5)} />
-          </Row>
-          <Row label="Adapt new words to review workload" hint="Fewer new words on heavy review days">
-            <Switch checked={s.adaptiveNewWords} onCheckedChange={(v) => set("adaptiveNewWords", v)} />
           </Row>
           <Row label="Weekly goal (active days)">
             <NumberInput value={s.weeklyGoalDays} min={1} max={7} onChange={(v) => set("weeklyGoalDays", v ?? 5)} />

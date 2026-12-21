@@ -17,7 +17,6 @@ import { DailyStart, TopicStartButton } from "@/components/learn/start-session";
 import { requirePageUser } from "@/server/auth/current-user";
 import { getRoadmap } from "@/server/roadmap/service";
 import { getResumableSession, planDailySession } from "@/server/session/service";
-import { getSettings } from "@/server/settings/service";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Today's Learning" };
@@ -35,19 +34,14 @@ const STEPS = [
 
 export default async function LearnPage() {
   const user = await requirePageUser();
-  const [plan, resumable, settings, roadmap] = await Promise.all([
-    planDailySession(user.id),
-    getResumableSession(user.id),
-    getSettings(user.id),
-    getRoadmap(user.id),
-  ]);
+  const [plan, resumable, roadmap] = await Promise.all([planDailySession(user.id), getResumableSession(user.id), getRoadmap(user.id)]);
   const hasWork = plan.newCount > 0 || plan.reviewCount > 0;
   const resumeDaily = resumable?.type === "DAILY" ? resumable : null;
   return (
     <PageContainer>
       <PageHeader
         title="Today's Learning"
-        description="A guided ~30-minute session that balances reviews, new words and active practice."
+        description="A guided session that balances reviews, new words and active practice. Set how many new words per day in Settings."
       />
       <div className="grid gap-4 lg:grid-cols-[1.3fr_1fr]">
         <Section title={resumeDaily ? "You have a session in progress" : hasWork ? "Ready when you are" : "You're all caught up"}>
@@ -73,7 +67,7 @@ export default async function LearnPage() {
               moment to remember.
             </p>
           )}
-          <DailyStart defaultMinutes={settings.dailyMinutes} resumeId={resumeDaily?.id ?? null} hasWork={hasWork} />
+          <DailyStart resumeId={resumeDaily?.id ?? null} hasWork={hasWork} />
           {resumable && resumable.type !== "DAILY" && (
             <p className="text-muted-foreground mt-4 text-[13px]">
               Paused:{" "}

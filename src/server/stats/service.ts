@@ -47,12 +47,8 @@ const MINUTES_PER_WEAK_WORD = 2.5;
 
 const minutesLabel = (m: number) => `${Math.max(1, Math.round(m))} min`;
 
-/** Time-budget phrase relative to the learner's daily goal. */
-function budgetPhrase(estimated: number, dailyMinutes: number): string {
-  return estimated <= dailyMinutes
-    ? `about ${minutesLabel(estimated)} of your ${dailyMinutes}-min daily goal`
-    : `about ${minutesLabel(estimated)}, more than your ${dailyMinutes}-min daily goal`;
-}
+/** Rough time estimate, for information only (plans are chosen by number of words, not time). */
+const aboutMinutes = (estimated: number) => `about ${minutesLabel(estimated)}`;
 
 /** Entries that count in a learner's numbers: not archived, and readable by them. */
 const learnerVocabulary = (actor: Awaited<ReturnType<typeof actorById>>): Prisma.VocabularyWhereInput => ({
@@ -62,8 +58,7 @@ const learnerVocabulary = (actor: Awaited<ReturnType<typeof actorById>>): Prisma
 /** Deterministic "what should I do next" (no AI). */
 export async function recommendNextAction(userId: string, now = new Date()): Promise<Recommendation> {
   const actor = await actorById(userId);
-  const [settings, resumable, queue, plan, weak, readyLeft] = await Promise.all([
-    getSettings(userId),
+  const [resumable, queue, plan, weak, readyLeft] = await Promise.all([
     getResumableSession(userId),
     getReviewQueue(userId, { now }),
     planDailySession(userId, { now }),
@@ -78,17 +73,13 @@ export async function recommendNextAction(userId: string, now = new Date()): Pro
       },
     }),
   ]);
-  const dailyMinutes = settings.dailyMinutes;
   const weakMinutes = Math.min(weak, WEAK_ROUND_WORDS) * MINUTES_PER_WEAK_WORD;
   const weakTitle = `Strengthen ${weak} weak word${weak > 1 ? "s" : ""}`;
-  const weakHint = (afterMinutes: number): RecommendationHint | null =>
+  const weakHint = (): RecommendationHint | null =>
     weak >= WEAK_SUGGESTION_MIN
       ? {
           title: weakTitle,
-          description:
-            afterMinutes + weakMinutes <= dailyMinutes
-              ? `A ${minutesLabel(weakMinutes)} remedial round still fits in your ${dailyMinutes}-min daily goal afterwards.`
-              : `A ${minutesLabel(weakMinutes)} remedial round — worth doing once today's reviews are done, or tomorrow.`,
+          description: `A ${minutesLabel(weakMinutes)} remedial round — worth doing once today's reviews are done, or tomorrow.`,
           href: "/practice?mode=weak",
           cta: "Practise weak words",
         }
@@ -109,10 +100,10 @@ export async function recommendNextAction(userId: string, now = new Date()): Pro
     return {
       kind: "overdue",
       title: `Clear ${queue.summary.overdue} overdue reviews`,
-      description: `Overdue cards are the fastest way to protect long-term memory — ${budgetPhrase(overdueMinutes, dailyMinutes)}. New words are reduced today.`,
+      description: `Overdue cards are the fastest way to protect long-term memory — ${aboutMinutes(overdueMinutes)}.`,
       href: "/review",
       cta: "Review now",
-      secondary: weakHint(overdueMinutes),
+      secondary: weakHint(),
     };
   }
   if (queue.summary.total > 0 || plan.newCount > 0) {
@@ -123,17 +114,17 @@ export async function recommendNextAction(userId: string, now = new Date()): Pro
     return {
       kind: "daily",
       title: "Start today's learning",
-      description: `${parts.join(" and ")} · ${budgetPhrase(plan.estimatedMinutes, dailyMinutes)}.`,
+      description: `${parts.join(" and ")} · ${aboutMinutes(plan.estimatedMinutes)}.`,
       href: "/learn",
       cta: "Continue learning",
-      secondary: weakHint(plan.estimatedMinutes),
+      secondary: weakHint(),
     };
   }
   if (weak > 0) {
     return {
       kind: "weak",
       title: weakTitle,
-      description: `Short remedial practice with new examples and different question types · ${budgetPhrase(weakMinutes, dailyMinutes)}.`,
+      description: `Short remedial practice with new examples and different question types · ${aboutMinutes(weakMinutes)}.`,
       href: "/practice?mode=weak",
       cta: "Practise weak words",
       secondary: null,
@@ -280,7 +271,6 @@ export async function getDashboard(userId: string, now = new Date()) {
       learning: queue.summary.learning,
       completedReviews: reviewsToday,
       studyMs: progressToday?.studyMs ?? 0,
-      dailyMinutes: settings.dailyMinutes,
       estimatedMinutes: plan.estimatedMinutes,
       planNotes: plan.notes,
     },

@@ -31,7 +31,7 @@ describe("daily learning session", () => {
   beforeAll(async () => {
     await seedTestData(20);
     user = await createTestUser();
-    await updateSettings(user.id, { dailyNewTarget: 5, newWordGroupSize: 5, dailyMinutes: 30 });
+    await updateSettings(user.id, { dailyNewTarget: 5, newWordGroupSize: 5 });
   });
 
   it("builds a guided session with the expected steps", async () => {
@@ -142,7 +142,7 @@ describe("sessions are private to their owner", () => {
     await seedTestData(14);
     alice = await createTestUser({ email: "alice-sessions@example.com" });
     bob = await createTestUser({ email: "bob-sessions@example.com" });
-    await updateSettings(alice.id, { dailyNewTarget: 4, newWordGroupSize: 4, dailyMinutes: 30 });
+    await updateSettings(alice.id, { dailyNewTarget: 4, newWordGroupSize: 4 });
     sessionId = (await startDailySession(alice)).id;
   });
 
@@ -222,7 +222,7 @@ describe("new-word selection is per user", () => {
     for (const w of mine) await prisma.vocabulary.update({ where: { id: w.id }, data: { ownerId: bob.id, ownerScope: bob.id } });
     const privateIds = new Set(mine.map((w) => w.id));
     try {
-      await updateSettings(alice.id, { dailyNewTarget: 10, newWordGroupSize: 5, dailyMinutes: 120 });
+      await updateSettings(alice.id, { dailyNewTarget: 10, newWordGroupSize: 5 });
       const session = await startDailySession(alice);
       const items = await prisma.learningSessionItem.findMany({ where: { sessionId: session.id, vocabularyId: { not: null } } });
       expect(items.length).toBeGreaterThan(0);
@@ -390,12 +390,26 @@ describe("practice sources read the user's own progress", () => {
   });
 });
 
+describe("daily plan is chosen by number of words", () => {
+  it("gives the full new-word target, minus words learned today, whatever the time it takes", async () => {
+    await seedTestData(30);
+    const user = await createTestUser();
+    // 20 new words take ~50 minutes: the old time-based planner cut this to 11 for a 30-minute day.
+    await updateSettings(user.id, { dailyNewTarget: 20, newWordGroupSize: 5 });
+    const plan = await planDailySession(user.id);
+    expect(plan.newCount).toBe(20);
+    expect(plan.notes).toEqual([]);
+    await introduceVocabulary(user.id, await vocabId("mitigate"));
+    expect((await planDailySession(user.id)).newCount).toBe(19);
+  });
+});
+
 describe("back and restart", () => {
   let user: TestUser;
   beforeAll(async () => {
     await seedTestData(20);
     user = await createTestUser();
-    await updateSettings(user.id, { dailyNewTarget: 5, newWordGroupSize: 5, dailyMinutes: 30 });
+    await updateSettings(user.id, { dailyNewTarget: 5, newWordGroupSize: 5 });
   });
 
   const step = async (id: string) => (await getSessionState(user.id, id)).current?.step;

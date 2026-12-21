@@ -23,7 +23,7 @@ describe("daily session: context step, extra practice, previous words, exact XP"
   beforeAll(async () => {
     await seedTestData(16);
     user = await createTestUser();
-    await updateSettings(user.id, { dailyNewTarget: 6, newWordGroupSize: 3, dailyMinutes: 30, gamification: true });
+    await updateSettings(user.id, { dailyNewTarget: 6, newWordGroupSize: 3, gamification: true });
     sessionId = (await startDailySession(user)).id;
   });
 
