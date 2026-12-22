@@ -18,7 +18,6 @@ export function DashboardCharts({ data }: { data: DashboardData }) {
             { key: "day", label: "Day" },
             { key: "reviews", label: "Reviews" },
             { key: "newWords", label: "New words" },
-            { key: "minutes", label: "Minutes" },
           ]}
           empty={hasActivity ? undefined : "No activity this week yet. Your first session will show up here."}
         >

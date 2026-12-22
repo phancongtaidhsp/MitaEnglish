@@ -394,13 +394,13 @@ export const MANIFEST: IsolationCase[] = [
     body: (fx) => ({ type: "WEAK", vocabularyIds: [fx.privateId] }),
   },
   { route: "/api/sessions/[id]", method: "GET", kind: "by-id", params: (fx) => ({ id: fx.sessionId }) },
-  ...(["pause", "heartbeat", "finish", "abandon"] as const).map((action): IsolationCase => ({
+  ...(["pause", "finish", "abandon"] as const).map((action): IsolationCase => ({
     route: "/api/sessions/[id]",
     method: "PATCH",
     kind: "by-id",
     note: action,
     params: (fx) => ({ id: fx.sessionId }),
-    body: () => ({ action, activeMs: 1000 }),
+    body: () => ({ action }),
   })),
   ...(
     [

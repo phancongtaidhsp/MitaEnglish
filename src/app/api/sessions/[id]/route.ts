@@ -5,12 +5,11 @@ import { getSessionState, rewindSession, sessionControl } from "@/server/session
 export const GET = route<{ id: string }>(async (_req, { id }, user) => getSessionState(user.id, id));
 
 const schema = z.object({
-  action: z.enum(["pause", "resume", "heartbeat", "finish", "abandon", "back", "restart"]),
-  activeMs: z.number().int().min(0).max(600_000).optional(),
+  action: z.enum(["pause", "resume", "finish", "abandon", "back", "restart"]),
 });
 
 export const PATCH = route<{ id: string }>(async (req, { id }, user) => {
-  const { action, activeMs } = await readJson(req, schema);
+  const { action } = await readJson(req, schema);
   if (action === "back" || action === "restart") return rewindSession(user.id, id, action === "back" ? "previous-step" : "start");
-  return sessionControl(user.id, id, { action, activeMs });
+  return sessionControl(user.id, id, { action });
 });

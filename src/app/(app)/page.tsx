@@ -1,4 +1,4 @@
-import { ArrowRight, Brain, CalendarClock, Clock, Flame, Layers, Sparkles, Target, Trophy, TriangleAlert, Zap } from "lucide-react";
+import { ArrowRight, Brain, Clock, Flame, Layers, Sparkles, Target, Trophy, TriangleAlert, Zap } from "lucide-react";
 import Link from "next/link";
 import { cn } from "cn";
 import { Button } from "@/components/ui/button";
@@ -8,7 +8,6 @@ import { WeeklyGoalCard } from "@/components/stats/records";
 import { CefrBadge } from "@/components/vocab/primitives";
 import { requirePageUser } from "@/server/auth/current-user";
 import { getDashboard } from "@/server/stats/service";
-import { formatDuration } from "@/lib/time";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Dashboard" };
@@ -58,9 +57,7 @@ export default async function DashboardPage() {
         eyebrow={dateLabel}
         title={d.greeting}
         description={
-          isNewLearner
-            ? "Welcome to VocabFlow. Your first session takes about 30 minutes and starts with 10 carefully chosen words."
-            : undefined
+          isNewLearner ? "Welcome to VocabFlow. Your first session starts with today's new words, introduced in small groups." : undefined
         }
         actions={
           <Button asChild size="lg" className="h-10 px-4">
@@ -116,7 +113,6 @@ export default async function DashboardPage() {
                 hint: t.overdue ? `${t.overdue} overdue` : t.learning ? `${t.learning} in learning` : "on track",
               },
               { label: "Reviews done", value: t.completedReviews, hint: "today" },
-              { label: "Study time", value: formatDuration(t.studyMs), hint: "today" },
             ].map((s) => (
               <div key={s.label}>
                 <dt className="text-muted-foreground text-[12.5px]">{s.label}</dt>
@@ -254,14 +250,8 @@ export default async function DashboardPage() {
             </ul>
           )}
         </Section>
-        <Section title="Plan your time" description="Today's workload at a glance">
+        <Section title="Coming up" description="Reviews scheduled for the next days">
           <ul className="space-y-3 text-[14px]">
-            <li className="flex items-center gap-3">
-              <CalendarClock className="text-muted-foreground size-4 shrink-0" />
-              <span>
-                About <span className="font-semibold">{t.estimatedMinutes} min</span> to finish today&apos;s plan.
-              </span>
-            </li>
             <li className="flex items-center gap-3">
               <Clock className="text-muted-foreground size-4 shrink-0" />
               <span>

@@ -1,13 +1,12 @@
 "use client";
 
-import { ArrowRight, CalendarClock, Clock, Layers, PartyPopper, RotateCcw, Sparkles, Target, TriangleAlert } from "lucide-react";
+import { ArrowRight, CalendarClock, Layers, PartyPopper, RotateCcw, Sparkles, Target, TriangleAlert } from "lucide-react";
 import Link from "next/link";
 import { motion } from "motion/react";
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { usePreferences } from "@/components/preferences";
 import { ACHIEVEMENTS } from "@/lib/gamification";
-import { formatDuration } from "@/lib/time";
 
 export interface SessionSummary {
   newWords: { id: string; headword: string }[];
@@ -96,12 +95,11 @@ export function SessionSummaryView({
         <p className="text-muted-foreground mt-1">Consistency beats intensity. See you at your next review.</p>
       </motion.div>
 
-      <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <div className="mt-8 grid grid-cols-3 gap-3">
         {[
           { icon: Sparkles, label: "New words", value: summary.newWords.length },
           { icon: Layers, label: "Reviews", value: summary.reviews },
           { icon: Target, label: "Accuracy", value: summary.accuracy !== null ? `${Math.round(summary.accuracy * 100)}%` : "—" },
-          { icon: Clock, label: "Learning time", value: formatDuration(summary.learningMs) },
         ].map((s) => (
           <div key={s.label} className="bg-card rounded-2xl border p-4 text-center">
             <s.icon className="text-primary mx-auto size-4" />

@@ -14,12 +14,11 @@ const dayLabel = (k: string) =>
   new Date(`${k}T00:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
 
 function describe(c: CalendarCell): string {
-  if (c.value === 0 && c.minutes === 0) return `${dayLabel(c.day)}: no activity`;
+  if (c.value === 0) return `${dayLabel(c.day)}: no activity`;
   const parts = [
     c.reviews ? `${c.reviews} review${c.reviews === 1 ? "" : "s"}` : null,
     c.newWords ? `${c.newWords} new word${c.newWords === 1 ? "" : "s"}` : null,
     c.attempts ? `${c.attempts} exercise${c.attempts === 1 ? "" : "s"}` : null,
-    c.minutes ? `${c.minutes} min` : null,
   ].filter(Boolean);
   return `${dayLabel(c.day)}: ${parts.join(" · ")}`;
 }
@@ -123,7 +122,6 @@ export function MonthCalendarView({ initial, className }: { initial: MonthCalend
           <span className="text-muted-foreground">
             <b className="text-foreground tabular">{cal.totals.activeDays}</b> active day{cal.totals.activeDays === 1 ? "" : "s"} ·{" "}
             <span className="tabular">{cal.totals.reviews}</span> reviews · <span className="tabular">{cal.totals.newWords}</span> new words
-            · <span className="tabular">{cal.totals.minutes}</span> min
           </span>
           <span className="text-muted-foreground flex items-center gap-1.5 text-[11px]">
             Less

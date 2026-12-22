@@ -1143,26 +1143,12 @@ async function generateMistakeItems(actor: Actor, sessionId: string) {
 
 // ───────────────────────── Lifecycle ─────────────────────────
 
-const MAX_HEARTBEAT_MS = 60_000;
-
-export async function sessionControl(
-  userId: string,
-  sessionId: string,
-  input: { action: "pause" | "resume" | "heartbeat" | "finish" | "abandon"; activeMs?: number },
-) {
-  const settings = await getSettings(userId);
+export async function sessionControl(userId: string, sessionId: string, input: { action: "pause" | "resume" | "finish" | "abandon" }) {
   return withWriteLock(async () => {
     const session = await prisma.learningSession.findFirst({ where: { id: sessionId, userId } });
     if (!session) throw notFound("Session");
     const now = new Date();
-    const delta = Math.max(0, Math.min(input.activeMs ?? 0, MAX_HEARTBEAT_MS));
     const closed = session.status === "COMPLETED" || session.status === "ABANDONED";
-    if (delta > 0 && !closed) {
-      await prisma.$transaction(async (tx) => {
-        await tx.learningSession.update({ where: { id: sessionId }, data: { activeMs: { increment: delta } } });
-        await bumpDailyProgress(tx, userId, dayKey(now, settings.timezone), { studyMs: delta });
-      });
-    }
     switch (input.action) {
       case "pause":
         if (!closed) await prisma.learningSession.update({ where: { id: sessionId }, data: { status: "PAUSED", pausedAt: now } });
@@ -1175,8 +1161,6 @@ export async function sessionControl(
         break;
       case "finish":
         if (!closed) return completeSession(userId, sessionId, now);
-        break;
-      case "heartbeat":
         break;
     }
     return { ok: true };

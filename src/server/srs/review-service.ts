@@ -21,7 +21,6 @@ import {
 } from "./fsrs";
 
 type Tx = Prisma.TransactionClient;
-const MAX_COUNTED_DURATION_MS = 120_000;
 
 export interface SubmitReviewInput {
   cardId: string;
@@ -150,7 +149,6 @@ export async function submitReview(userId: string, input: SubmitReviewInput): Pr
           reviews: 1,
           correctReviews: recalled ? 1 : 0,
           productionSuccesses: card.kind === "PRODUCTION" && isConfidentRecall(input.rating) ? 1 : 0,
-          studyMs: Math.min(input.durationMs ?? 0, MAX_COUNTED_DURATION_MS),
         });
         const xp = !recalled ? XP_RULES.reviewAgain : card.kind === "PRODUCTION" ? XP_RULES.productionPass : XP_RULES.reviewPass;
         const xpAwarded = await awardXp(tx, userId, `review:${log.id}`, xp, "Review", now);
@@ -220,7 +218,6 @@ export async function undoLastReview(userId: string, opts: { sessionId?: string 
           reviews: { decrement: 1 },
           correctReviews: { decrement: isRecalled(log.rating) ? 1 : 0 },
           productionSuccesses: { decrement: log.kind === "PRODUCTION" && isConfidentRecall(log.rating) ? 1 : 0 },
-          studyMs: { decrement: Math.min(log.durationMs ?? 0, MAX_COUNTED_DURATION_MS) },
         },
       });
       await recomputeVocabularyProgress(tx, userId, log.vocabularyId);

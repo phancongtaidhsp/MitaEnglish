@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { toast } from "sonner";
 import { cn } from "cn";
 import {
@@ -78,7 +78,6 @@ export interface SessionState {
     title: string;
     status: string;
     startedAt: string;
-    activeMs: number;
     totalItems: number;
     doneItems: number;
   };
@@ -96,47 +95,18 @@ export interface SessionState {
   summary: SessionSummary | null;
 }
 
-const HEARTBEAT_MS = 15_000;
-
-function useActiveTime(sessionId: string, paused: boolean) {
-  const last = useRef(0);
-  const [elapsed, setElapsed] = useState(0);
-  const flush = useCallback(
-    async (action: "heartbeat" | "pause" | "finish" | "resume" = "heartbeat") => {
-      const now = Date.now();
-      const delta = last.current && !paused && document.visibilityState === "visible" ? now - last.current : 0;
-      last.current = now;
+/** Session lifecycle calls (pause, resume, finish). Study time is not recorded. */
+function useSessionControl(sessionId: string) {
+  return useCallback(
+    async (action: "pause" | "finish" | "resume") => {
       try {
-        await api(`/api/sessions/${sessionId}`, { method: "PATCH", body: { action, activeMs: Math.min(delta, 60_000) } });
+        await api(`/api/sessions/${sessionId}`, { method: "PATCH", body: { action } });
       } catch {
-        /* heartbeat failures are non-fatal */
+        /* failures are non-fatal: the next action or page load catches up */
       }
     },
-    [sessionId, paused],
+    [sessionId],
   );
-  useEffect(() => {
-    last.current = Date.now();
-    const tick = setInterval(() => {
-      if (!paused && document.visibilityState === "visible") setElapsed((e) => e + 1000);
-    }, 1000);
-    const beat = setInterval(() => void flush(), HEARTBEAT_MS);
-    const onVis = () => {
-      if (document.visibilityState === "hidden") void flush();
-      else last.current = Date.now();
-    };
-    document.addEventListener("visibilitychange", onVis);
-    return () => {
-      clearInterval(tick);
-      clearInterval(beat);
-      document.removeEventListener("visibilitychange", onVis);
-    };
-  }, [flush, paused]);
-  return { elapsed, flush };
-}
-
-function fmtClock(ms: number) {
-  const s = Math.floor(ms / 1000);
-  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 }
 
 function StepProgress({ steps, current }: { steps: StepInfo[]; current: string | null }) {
@@ -174,7 +144,7 @@ export function SessionRunner({ initial }: { initial: SessionState }) {
   const [finishing, setFinishing] = useState(false);
   const [confirmRestart, setConfirmRestart] = useState(false);
   const id = state.session.id;
-  const { elapsed, flush } = useActiveTime(id, paused || state.finished);
+  const flush = useSessionControl(id);
 
   const reload = useCallback(async () => {
     const next = await api<SessionState>(`/api/sessions/${id}`);
@@ -302,7 +272,7 @@ export function SessionRunner({ initial }: { initial: SessionState }) {
             <div className="mb-1.5 flex items-center justify-between gap-2 text-[12.5px]">
               <span className="truncate font-medium">{state.session.title}</span>
               <span className="tabular text-muted-foreground shrink-0">
-                {state.session.doneItems}/{state.session.totalItems} · {fmtClock(state.session.activeMs + elapsed)}
+                {state.session.doneItems}/{state.session.totalItems}
               </span>
             </div>
             {state.steps.length > 1 ? (

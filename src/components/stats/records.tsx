@@ -1,4 +1,4 @@
-import { CalendarCheck, Check, Clock, Flame, Repeat, Sprout, Target, Trophy } from "lucide-react";
+import { CalendarCheck, Check, Flame, Repeat, Sprout, Target, Trophy } from "lucide-react";
 import { cn } from "cn";
 import { EmptyState, Section } from "@/components/common/page";
 import type { WeeklyGoalProgress } from "@/lib/gamification";
@@ -139,12 +139,6 @@ export function PersonalRecords({ records, className }: { records: PersonalRecor
                 ? `${fmtDay(r.bestAccuracyDay.day)} · ${r.bestAccuracyDay.reviews} reviews`
                 : `needs a day with ≥${r.minAccuracySample} reviews`
             }
-          />
-          <RecordTile
-            icon={Clock}
-            label="Longest learning day"
-            value={r.longestStudyDay ? `${r.longestStudyDay.minutes} min` : "—"}
-            hint={r.longestStudyDay ? fmtDay(r.longestStudyDay.day) : "no study time yet"}
           />
           {r.totalXp !== null && <RecordTile icon={Trophy} label="Total XP" value={r.totalXp.toLocaleString("en-US")} hint="all time" />}
         </div>

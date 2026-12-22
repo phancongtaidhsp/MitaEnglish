@@ -53,7 +53,7 @@ describe("daily learning session", () => {
   });
 
   it("supports pause and resume", async () => {
-    await sessionControl(user.id, sessionId, { action: "pause", activeMs: 5000 });
+    await sessionControl(user.id, sessionId, { action: "pause" });
     expect((await prisma.learningSession.findUniqueOrThrow({ where: { id: sessionId } })).status).toBe("PAUSED");
     await sessionControl(user.id, sessionId, { action: "resume" });
     expect((await prisma.learningSession.findUniqueOrThrow({ where: { id: sessionId } })).status).toBe("ACTIVE");

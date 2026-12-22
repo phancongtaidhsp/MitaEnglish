@@ -5,7 +5,6 @@ import { requirePageUser } from "@/server/auth/current-user";
 import { prisma } from "@/server/db";
 import { readableVocabularyWhere } from "@/server/vocabulary/access";
 import { getSettings } from "@/server/settings/service";
-import { formatDuration } from "@/lib/time";
 import Link from "next/link";
 
 export const dynamic = "force-dynamic";
@@ -27,7 +26,7 @@ export default async function PracticePage({ searchParams }: { searchParams: Pro
       where: { userId: user.id, type: { in: ["PRACTICE", "WEAK", "TOPIC"] } },
       orderBy: { startedAt: "desc" },
       take: 8,
-      select: { id: true, title: true, status: true, startedAt: true, activeMs: true, summary: true },
+      select: { id: true, title: true, status: true, startedAt: true, summary: true },
     }),
     prisma.vocabularyProgress.findMany({
       where: { userId: user.id, introducedAt: { not: null }, vocabulary: ready },
@@ -71,8 +70,7 @@ export default async function PracticePage({ searchParams }: { searchParams: Pro
                     {new Date(h.startedAt).toLocaleDateString("en-GB", { day: "numeric", month: "short" })} ·{" "}
                     {h.status === "COMPLETED"
                       ? `${s?.exercises ?? 0} exercises · ${s?.accuracy != null ? `${Math.round(s.accuracy * 100)}%` : "—"}`
-                      : h.status.toLowerCase()}{" "}
-                    · {formatDuration(h.activeMs)}
+                      : h.status.toLowerCase()}
                   </span>
                 </li>
               );

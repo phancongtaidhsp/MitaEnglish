@@ -1,6 +1,6 @@
 "use client";
 
-import { Brain, CalendarCheck, Clock, Layers, Sparkles, Target } from "lucide-react";
+import { Brain, CalendarCheck, Layers, Sparkles, Target } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
@@ -160,7 +160,7 @@ export function StatsView({ stats, preset, children }: { stats: StatisticsData; 
           }
           hint={`${stats.estimatedRetention.sample} review cards · a prediction, not a measurement`}
         />
-        <StatTile icon={Clock} label="Learning time" value={`${stats.totals.minutes} min`} hint={`${stats.totals.newWords} new words`} />
+        <StatTile icon={Sparkles} label="New words" value={stats.totals.newWords} hint="learned in this range" />
         <StatTile
           icon={CalendarCheck}
           tone="success"
@@ -201,7 +201,6 @@ export function StatsView({ stats, preset, children }: { stats: StatisticsData; 
             { key: "reviews", label: "Reviews" },
             { key: "newWords", label: "New words" },
             { key: "attempts", label: "Exercises" },
-            { key: "minutes", label: "Minutes" },
           ]}
           empty={hasDaily ? undefined : "No activity in this range."}
         >
@@ -236,25 +235,12 @@ export function StatsView({ stats, preset, children }: { stats: StatisticsData; 
           />
         </ChartFrame>
         <ChartFrame
-          title="Learning duration"
-          description={`Minutes studied ${perUnit}`}
-          data={stats.daily}
-          columns={[
-            { key: "day", label: bucketLabel },
-            { key: "minutes", label: "Minutes" },
-          ]}
-          empty={stats.daily.some((d) => d.minutes) ? undefined : "No study time recorded in this range."}
-        >
-          <BarSeriesChart data={stats.daily} xKey="day" xFormatter={bucketFormat} series={[{ key: "minutes", label: "Minutes" }]} />
-        </ChartFrame>
-        <ChartFrame
           title="Weekly activity"
           data={stats.weekly}
           columns={[
             { key: "week", label: "Week of" },
             { key: "reviews", label: "Reviews" },
             { key: "newWords", label: "New words" },
-            { key: "minutes", label: "Minutes" },
           ]}
           empty={stats.weekly.some((w) => w.reviews || w.newWords) ? undefined : "No activity."}
         >
@@ -275,7 +261,6 @@ export function StatsView({ stats, preset, children }: { stats: StatisticsData; 
             { key: "month", label: "Month" },
             { key: "reviews", label: "Reviews" },
             { key: "newWords", label: "New words" },
-            { key: "minutes", label: "Minutes" },
           ]}
           empty={stats.monthly.some((w) => w.reviews || w.newWords) ? undefined : "No activity."}
         >
