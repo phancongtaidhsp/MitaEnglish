@@ -43,10 +43,22 @@ export function AudioButton({
           size={size}
           className={cn("text-muted-foreground hover:text-primary", playing && "text-primary", className)}
           aria-label={name}
-          disabled={!supported}
           onClick={(e) => {
             e.stopPropagation();
-            const r = speak(text, { accent, id });
+            if (!supported) {
+              toast.error("This browser cannot play pronunciation", {
+                description: "Open VocabFlow in Chrome or Safari (not inside another app such as Zalo or Facebook).",
+              });
+              return;
+            }
+            const r = speak(text, {
+              accent,
+              id,
+              onFail: () =>
+                toast.error("The pronunciation did not play", {
+                  description: "Check that an English voice is installed in your phone's text-to-speech settings, then try again.",
+                }),
+            });
             if (r.ok && accent && !r.accentAvailable && !warned.has(accent)) {
               warned.add(accent);
               toast.info(`${accent === "UK" ? "British" : "American"} English voice is not available in this browser`, {

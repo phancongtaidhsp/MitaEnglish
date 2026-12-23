@@ -1,7 +1,8 @@
 "use client";
 
-import { useCallback, useEffect, useState, useSyncExternalStore } from "react";
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { usePreferences } from "@/components/preferences";
+import { playUtterance } from "@/lib/client/speech";
 
 /**
  * Browser speech synthesis (Web Speech API).
@@ -71,38 +72,37 @@ export function useSpeech() {
   const { voices, supported } = useVoices();
   const [speakingId, setSpeakingId] = useState<string | null>(null);
 
-  useEffect(
-    () => () => {
-      if (speechSupported()) window.speechSynthesis.cancel();
-    },
-    [],
-  );
+  const stopRef = useRef<(() => void) | null>(null);
+
+  // Stop only what this component started: other buttons unmount while a word is being read.
+  useEffect(() => () => stopRef.current?.(), []);
 
   const speak = useCallback(
-    (text: string, opts: { accent?: Accent; rate?: number; id?: string } = {}) => {
+    (text: string, opts: { accent?: Accent; rate?: number; id?: string; onFail?: () => void } = {}) => {
       if (!speechSupported() || !text.trim()) return { ok: false as const, reason: "unsupported" as const };
       const accent = opts.accent ?? prefs.preferredAccent;
       const synth = window.speechSynthesis;
-      synth.cancel();
       const utterance = new SpeechSynthesisUtterance(text);
       const voice = pickVoice(voices.length ? voices : synth.getVoices(), accent);
       utterance.lang = LANG[accent];
       if (voice) utterance.voice = voice;
       utterance.rate = opts.rate ?? prefs.speechRate;
       const id = opts.id ?? text;
-      utterance.onstart = () => setSpeakingId(id);
-      utterance.onend = () => setSpeakingId((cur) => (cur === id ? null : cur));
-      utterance.onerror = () => setSpeakingId(null);
-      synth.speak(utterance);
+      const clear = () => setSpeakingId((cur) => (cur === id ? null : cur));
+      stopRef.current = playUtterance(synth, utterance, {
+        onStart: () => setSpeakingId(id),
+        onEnd: clear,
+        onFail: () => {
+          clear();
+          opts.onFail?.();
+        },
+      });
       return { ok: true as const, accentAvailable: voice !== null };
     },
     [prefs.preferredAccent, prefs.speechRate, voices],
   );
 
-  const stop = useCallback(() => {
-    if (speechSupported()) window.speechSynthesis.cancel();
-    setSpeakingId(null);
-  }, []);
+  const stop = useCallback(() => stopRef.current?.(), []);
 
   return { supported, speak, stop, speakingId, voices };
 }
