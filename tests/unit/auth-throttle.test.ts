@@ -49,28 +49,29 @@ describe("clientIp", () => {
 
 describe("retryAfterSeconds", () => {
   const now = new Date("2026-12-18T10:00:00Z");
+  const limit = { max: 5, windowMs: 15 * 60_000 };
   const minutesAgo = (m: number) => new Date(now.getTime() - m * 60_000);
 
   it("is zero below the limit", () => {
-    expect(retryAfterSeconds([minutesAgo(1), minutesAgo(2)], THROTTLE_LIMITS.LOGIN_PAIR, now)).toBe(0);
+    expect(retryAfterSeconds([minutesAgo(1), minutesAgo(2)], limit, now)).toBe(0);
   });
 
   it("waits until the oldest attempt that keeps the count at the limit leaves the window", () => {
     // 5 failures in 15 minutes: the 5th most recent (10 min ago) leaves the window in 5 minutes.
     const attempts = [1, 2, 3, 4, 10, 14].map(minutesAgo);
-    expect(retryAfterSeconds(attempts, THROTTLE_LIMITS.LOGIN_PAIR, now)).toBe(5 * 60);
+    expect(retryAfterSeconds(attempts, limit, now)).toBe(5 * 60);
   });
 
   it("ignores attempts outside the window", () => {
     const attempts = [1, 2, 3, 4, 16, 20].map(minutesAgo);
-    expect(retryAfterSeconds(attempts, THROTTLE_LIMITS.LOGIN_PAIR, now)).toBe(0);
+    expect(retryAfterSeconds(attempts, limit, now)).toBe(0);
   });
 
   it("defines the documented limits", () => {
     expect(THROTTLE_LIMITS).toEqual({
-      LOGIN_PAIR: { max: 5, windowMs: 15 * 60_000 },
-      LOGIN_EMAIL: { max: 50, windowMs: 15 * 60_000 },
-      LOGIN_IP: { max: 20, windowMs: 15 * 60_000 },
+      LOGIN_PAIR: { max: 20, windowMs: 5 * 60_000 },
+      LOGIN_EMAIL: { max: 50, windowMs: 5 * 60_000 },
+      LOGIN_IP: { max: 60, windowMs: 5 * 60_000 },
       REGISTER_IP: { max: 10, windowMs: 60 * 60_000 },
       RESET_EMAIL: { max: 5, windowMs: 60 * 60_000 },
       RESET_IP: { max: 10, windowMs: 60 * 60_000 },

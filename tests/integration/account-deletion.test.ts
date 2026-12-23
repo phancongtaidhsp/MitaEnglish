@@ -3,6 +3,7 @@ import { beforeEach, describe, expect, it } from "vitest";
 import { DELETE as accountDELETE } from "@/app/api/account/route";
 import { DELETE as adminUserDELETE } from "@/app/api/admin/users/[id]/route";
 import { GET as meGET } from "@/app/api/auth/me/route";
+import { THROTTLE_LIMITS } from "@/server/auth/throttle";
 import { prisma } from "@/server/db";
 import { listSafetyBackups, writeSafetyBackup } from "@/server/backup/service";
 import { LEGACY_OWNER_ID } from "@/server/auth/constants";
@@ -124,7 +125,7 @@ describe("deleting your own account", () => {
 
   it("refuses a wrong password, deletes nothing, and throttles repeated guesses", async () => {
     const alice = await createTestUser({ email: "alice@example.com" });
-    for (let i = 0; i < 5; i++) {
+    for (let i = 0; i < THROTTLE_LIMITS.LOGIN_PAIR.max; i++) {
       const res = await deleteOwn(alice, { password: "not-the-password" });
       expect(res.status).toBe(400);
       expect(res.body?.error?.code).toBe("INVALID_PASSWORD");

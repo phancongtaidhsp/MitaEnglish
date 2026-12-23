@@ -4,11 +4,14 @@ import { POST as loginPOST } from "@/app/api/auth/login/route";
 import { POST as registerPOST } from "@/app/api/auth/register/route";
 import { PUT as passwordPUT } from "@/app/api/auth/password/route";
 import { prisma } from "@/server/db";
-import { hashKey, MAX_ATTEMPT_ROWS, pruneAttempts } from "@/server/auth/throttle";
+import { hashKey, MAX_ATTEMPT_ROWS, pruneAttempts, THROTTLE_LIMITS } from "@/server/auth/throttle";
 import { authedRequest, createTestUser, resetDatabase, TEST_USER_PASSWORD } from "./helpers";
 
 const ORIGIN = "http://127.0.0.1:3000";
 const PASSWORD = "correct-horse-battery";
+
+const PAIR_MAX = THROTTLE_LIMITS.LOGIN_PAIR.max;
+const IP_MAX = THROTTLE_LIMITS.LOGIN_IP.max;
 
 type Handler = (req: NextRequest, ctx: { params: Promise<Record<string, string>> }) => Promise<Response>;
 
@@ -41,24 +44,24 @@ beforeEach(async () => {
 });
 
 describe("sign-in throttling", () => {
-  it("blocks an (email, address) pair after 5 failures, even with the right password, and says when to retry", async () => {
+  it("blocks an (email, address) pair after 20 failures, even with the right password, and says when to retry", async () => {
     await register({ email: "victim@example.com", password: PASSWORD }, "198.51.100.1");
-    for (let i = 0; i < 5; i++) expect((await login("victim@example.com", "wrong-password", "192.0.2.7")).status).toBe(401);
+    for (let i = 0; i < PAIR_MAX; i++) expect((await login("victim@example.com", "wrong-password", "192.0.2.7")).status).toBe(401);
 
     const blocked = await login("Victim@Example.com ", PASSWORD, "192.0.2.7");
     expect(blocked.status).toBe(429);
     expect(blocked.body?.error?.code).toBe("TOO_MANY_ATTEMPTS");
-    expect(blocked.body?.error?.message).toMatch(/Try again in 15 minutes\./);
-    // Counted from the first failure, so a slow machine (5 scrypt checks) can shave off a few seconds.
+    expect(blocked.body?.error?.message).toMatch(/Try again in 5 minutes\./);
+    // Counted from the first failure, so a slow machine (20 scrypt checks) can shave off a few seconds.
     const retryAfter = Number(blocked.res.headers.get("retry-after"));
-    expect(retryAfter).toBeGreaterThan(870);
-    expect(retryAfter).toBeLessThanOrEqual(900);
+    expect(retryAfter).toBeGreaterThan(240);
+    expect(retryAfter).toBeLessThanOrEqual(300);
     expect(blocked.res.headers.getSetCookie().some((c) => c.startsWith("vf_session="))).toBe(false);
   });
 
   it("does not lock the owner out from their own address when someone guesses from another one", async () => {
     await register({ email: "owner2@example.com", password: PASSWORD }, "198.51.100.3");
-    for (let i = 0; i < 5; i++) await login("owner2@example.com", "wrong-password", "6.6.6.6");
+    for (let i = 0; i < PAIR_MAX; i++) await login("owner2@example.com", "wrong-password", "6.6.6.6");
     expect((await login("owner2@example.com", PASSWORD, "6.6.6.6")).status).toBe(429);
     expect((await login("owner2@example.com", PASSWORD, "198.51.100.3")).status).toBe(200);
   });
@@ -71,36 +74,38 @@ describe("sign-in throttling", () => {
 
   it("lets the pair sign in again once the window has passed, and clears its counter on success", async () => {
     await register({ email: "later@example.com", password: PASSWORD });
-    for (let i = 0; i < 5; i++) await login("later@example.com", "wrong-password");
-    await prisma.authAttempt.updateMany({ data: { createdAt: new Date(Date.now() - 16 * 60_000) } });
+    for (let i = 0; i < PAIR_MAX; i++) await login("later@example.com", "wrong-password");
+    await prisma.authAttempt.updateMany({ data: { createdAt: new Date(Date.now() - 6 * 60_000) } });
     expect((await login("later@example.com", PASSWORD)).status).toBe(200);
     const pairKey = hashKey("later@example.com|203.0.113.10");
     expect(await prisma.authAttempt.count({ where: { kind: "LOGIN_PAIR", key: pairKey } })).toBe(0);
   });
 
   it("throttles unknown emails the same way (no account enumeration)", async () => {
-    for (let i = 0; i < 5; i++) expect((await login("nobody@example.com", "x", "192.0.2.8")).status).toBe(401);
+    for (let i = 0; i < PAIR_MAX; i++) expect((await login("nobody@example.com", "x", "192.0.2.8")).status).toBe(401);
     expect((await login("nobody@example.com", "x", "192.0.2.8")).status).toBe(429);
   });
 
-  it("blocks one IP after 20 failures across different emails", async () => {
+  it("blocks one IP after 60 failures across different emails", async () => {
     await register({ email: "real@example.com", password: PASSWORD }, "198.51.100.2");
-    for (let i = 0; i < 20; i++) expect((await login(`guess${i}@example.com`, "x", "203.0.113.66")).status).toBe(401);
+    for (let i = 0; i < IP_MAX; i++) expect((await login(`guess${i}@example.com`, "x", "203.0.113.66")).status).toBe(401);
     expect((await login("real@example.com", PASSWORD, "203.0.113.66")).status).toBe(429);
     expect((await login("real@example.com", PASSWORD, "203.0.113.67")).status).toBe(200);
   });
 
   it("does not let a parallel burst get past the limit", async () => {
     await register({ email: "burst@example.com", password: PASSWORD }, "198.51.100.5");
-    const results = await Promise.all(Array.from({ length: 12 }, () => login("burst@example.com", "wrong-password", "192.0.2.9")));
+    const results = await Promise.all(
+      Array.from({ length: PAIR_MAX + 7 }, () => login("burst@example.com", "wrong-password", "192.0.2.9")),
+    );
     const statuses = results.map((r) => r.status);
-    expect(statuses.filter((s) => s === 401)).toHaveLength(5);
+    expect(statuses.filter((s) => s === 401)).toHaveLength(PAIR_MAX);
     expect(statuses.filter((s) => s === 429)).toHaveLength(7);
   });
 
   it("does not count a successful sign-in as a failure", async () => {
     await register({ email: "fine@example.com", password: PASSWORD });
-    for (let i = 0; i < 8; i++) expect((await login("fine@example.com", PASSWORD)).status).toBe(200);
+    for (let i = 0; i <= PAIR_MAX; i++) expect((await login("fine@example.com", PASSWORD)).status).toBe(200);
     expect(await prisma.authAttempt.count({ where: { kind: { in: ["LOGIN_PAIR", "LOGIN_EMAIL", "LOGIN_IP"] } } })).toBe(0);
   });
 
@@ -116,7 +121,7 @@ describe("sign-in throttling", () => {
 
   it("counts a wrong current password on the password-change form against the account", async () => {
     const user = await createTestUser({ email: "changer@example.com" });
-    for (let i = 0; i < 5; i++) {
+    for (let i = 0; i < PAIR_MAX; i++) {
       const res = await call(
         passwordPUT as Handler,
         authedRequest(user, "PUT", "/api/auth/password", { current: "nope-nope-nope", next: "brand-new-password" }),

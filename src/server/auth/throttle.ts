@@ -11,14 +11,14 @@ import { AppError } from "@/server/errors";
  * more attempts inside its sliding window, and the block lifts on its own.
  *
  * The tight limit is on the (email, IP) pair: someone guessing a password from one address is
- * stopped after 5 tries, while the real owner signing in from their own address is not affected.
+ * stopped after 20 tries in 5 minutes, while the real owner signing in from their own address is not affected.
  * The email-only limit is a looser backstop against guessing from many addresses; keeping a person
- * out of their account that way takes a sustained flood rather than 5 wrong passwords.
+ * out of their account that way takes a sustained flood rather than a few wrong passwords.
  */
 export const THROTTLE_LIMITS = {
-  LOGIN_PAIR: { max: 5, windowMs: 15 * 60_000 },
-  LOGIN_EMAIL: { max: 50, windowMs: 15 * 60_000 },
-  LOGIN_IP: { max: 20, windowMs: 15 * 60_000 },
+  LOGIN_PAIR: { max: 20, windowMs: 5 * 60_000 },
+  LOGIN_EMAIL: { max: 50, windowMs: 5 * 60_000 },
+  LOGIN_IP: { max: 60, windowMs: 5 * 60_000 },
   REGISTER_IP: { max: 10, windowMs: 60 * 60_000 },
   // Emails (phase 2b): every request counts, sent or not, so nobody can flood an inbox.
   RESET_EMAIL: { max: 5, windowMs: 60 * 60_000 },
