@@ -61,6 +61,7 @@ export const TABLES: { name: string }[] = [
   "learningSession",
   "learningSessionItem",
   "dailyProgress",
+  "grammarProgress",
   "xpEvent",
   "userAchievement",
   "aIConversation",

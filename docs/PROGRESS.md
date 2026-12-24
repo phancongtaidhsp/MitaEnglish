@@ -1,6 +1,6 @@
 # VocabFlow — Progress
 
-_Last updated: 2026-12-20 (seed expanded to 2,094 READY entries)_
+_Last updated: 2026-12-24 (Grammar section with 30 lessons)_
 
 ## Current phase
 
@@ -50,6 +50,13 @@ the live site through the container's idempotent seed on each release.
 Fixed the same day: once the library passed 999 entries every new session failed ("query parameter limit exceeded"), because the better-sqlite3 adapter reports no bind limit and Prisma fell back to 999 for its relation `IN (…)` queries; `src/server/db-factory.ts` now reports SQLite's real 32,766 (regression test in `tests/integration/session.test.ts`, "large libraries").
 Release note: the server's 19 GB disk filled up with old images (each ~2.1 GB) and an image pull stalled the SSM
 command; keep only the running and previous image (`docker rmi` older tags, they stay in ECR).
+
+**Grammar (2026-12-24):** a separate Grammar section (`/grammar`): 30 lessons for IELTS 6.5–7.5 (B1–C1) explained in
+Vietnamese, each with examples, common Vietnamese-learner mistakes, an IELTS tip and 10 exercises. 80% passes; passed
+lessons come back after 3, 7, 21, 60 and 120 days, a failed one the next day (nav badge and a card on Today's Learning).
+Lessons are files (`content/grammar/lessons`, guide `content/grammar/AUTHORING_GUIDE.md`, `pnpm grammar:validate`);
+the `GrammarProgress` table holds scores and is part of backups and of the progress reset. Every exercise was solved
+once more without the key and matched it; no person has reviewed the lessons yet.
 
 The single-user app before it was complete and **re-audited against the original specification** (every bullet
 of §4–§27, checked in code). Those results are in `docs/VERIFICATION_REPORT.md` and the re-audit section below.

@@ -1,0 +1,77 @@
+{
+  "key": "future-forms",
+  "title": "Future forms",
+  "titleVi": "Các cách nói về tương lai",
+  "cefr": "B2",
+  "summaryVi": "Chọn đúng giữa will, going to, hiện tại tiếp diễn, hiện tại đơn và tương lai hoàn thành. Tiếng Việt chỉ cần \"sẽ\", còn tiếng Anh chọn theo tình huống.",
+  "sections": [
+    {
+      "headingVi": "will và be going to",
+      "bodyVi": "Dùng will khi bạn quyết định ngay lúc nói, đề nghị giúp, hứa, hoặc dự đoán theo ý kiến của mình (I think, probably).\nDùng be going to khi đã có ý định từ trước, hoặc khi bây giờ đã thấy dấu hiệu rõ ràng của việc sắp xảy ra.\nNgười Việt hay dùng will cho mọi thứ vì nghĩ will là \"sẽ\". Khi dự đoán chung chung thì will và going to nhiều lúc đều được; khác biệt rõ nhất là quyết định tức thì (will) và ý định có sẵn (going to).",
+      "patterns": [
+        { "pattern": "will / won't + V", "useVi": "Quyết định ngay lúc nói, đề nghị, hứa, dự đoán theo ý kiến" },
+        { "pattern": "am / is / are going to + V", "useVi": "Ý định có sẵn, hoặc dự đoán có dấu hiệu rõ" }
+      ],
+      "examples": [
+        { "en": "Those boxes look heavy. I'll carry one for you.", "vi": "Mấy cái thùng đó trông nặng quá. Để tôi bê giúp một cái.", "highlights": ["I'll carry"] },
+        { "en": "I think most people will work fewer hours in the future.", "vi": "Tôi nghĩ sau này phần lớn mọi người sẽ làm việc ít giờ hơn.", "highlights": ["will work"] },
+        { "en": "We've bought the paint, and we're going to redecorate the living room.", "vi": "Chúng tôi mua sơn rồi, sắp trang trí lại phòng khách.", "highlights": ["we're going to redecorate"] }
+      ]
+    },
+    {
+      "headingVi": "Hiện tại tiếp diễn và hiện tại đơn cho tương lai",
+      "bodyVi": "Dùng hiện tại tiếp diễn cho lịch hẹn cá nhân đã sắp xếp xong với người khác: đã hẹn giờ, đặt vé, đặt bàn. Trong câu thường có thời gian: tonight, on Friday.\nDùng hiện tại đơn cho lịch cố định do nơi khác đặt ra: giờ tàu, giờ mở cửa, lịch học.",
+      "patterns": [
+        { "pattern": "am / is / are + V-ing + tonight / on Friday", "useVi": "Lịch hẹn đã sắp xếp xong" },
+        { "pattern": "hiện tại đơn + giờ giấc", "useVi": "Giờ tàu xe, lịch chiếu, lịch học" }
+      ],
+      "examples": [
+        { "en": "I'm seeing the dentist at three this afternoon.", "vi": "Ba giờ chiều nay tôi có hẹn với nha sĩ.", "highlights": ["I'm seeing"] },
+        { "en": "Our flight takes off at 6:25 tomorrow morning.", "vi": "Chuyến bay của chúng tôi cất cánh lúc 6 giờ 25 sáng mai.", "highlights": ["takes off"] },
+        { "en": "The new term begins on 5 September.", "vi": "Học kỳ mới bắt đầu vào ngày 5 tháng 9.", "highlights": ["begins"] }
+      ]
+    },
+    {
+      "headingVi": "Sau when, if, as soon as, until: không dùng will",
+      "bodyVi": "Trong mệnh đề thời gian và điều kiện nói về tương lai, tiếng Anh dùng thì hiện tại, còn will nằm ở mệnh đề chính. Tiếng Việt cũng nói \"khi nào anh về\", không nói \"khi nào anh sẽ về thì gọi tôi\", nên bạn chỉ cần nhớ bỏ will ở vế này.",
+      "patterns": [
+        { "pattern": "will + V + when / as soon as / until + hiện tại đơn", "useVi": "Việc tương lai phụ thuộc vào một việc khác" }
+      ],
+      "examples": [
+        { "en": "I'll send you the photos when I get home.", "vi": "Về đến nhà tôi sẽ gửi ảnh cho bạn.", "highlights": ["when I get"] },
+        { "en": "We won't start until everyone is here.", "vi": "Chúng ta sẽ không bắt đầu cho đến khi mọi người có mặt đông đủ.", "highlights": ["until everyone is"] }
+      ]
+    },
+    {
+      "headingVi": "Tương lai hoàn thành: đến lúc đó thì đã xong",
+      "bodyVi": "Dùng will have + V3 khi bạn đứng ở một mốc trong tương lai nhìn lại và nói việc đó đã xong trước mốc ấy. Dấu hiệu là by: by Friday, by 2040, by the time you arrive.\nChú ý by và until: by là \"muộn nhất là lúc đó\", còn until là \"kéo dài cho đến lúc đó\".",
+      "patterns": [
+        { "pattern": "By + mốc tương lai, will have + V3", "useVi": "Việc sẽ xong trước mốc đó" },
+        { "pattern": "won't have + V3 + by ...", "useVi": "Đến lúc đó vẫn chưa xong" }
+      ],
+      "examples": [
+        { "en": "By next June, I will have finished my master's degree.", "vi": "Đến tháng Sáu năm sau tôi sẽ học xong thạc sĩ.", "highlights": ["will have finished"] },
+        { "en": "Hurry up, or the shops will have closed by the time we get there.", "vi": "Nhanh lên, không thì lúc mình đến nơi cửa hàng đã đóng cửa mất rồi.", "highlights": ["will have closed"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "I will call you when I will arrive.", "correct": "I will call you when I arrive.", "explanationVi": "Sau when nói về tương lai thì dùng hiện tại đơn, không dùng will." },
+    { "incorrect": "She will goes to Hue next week.", "correct": "She will go to Hue next week.", "explanationVi": "Sau will luôn là động từ nguyên mẫu, không thêm -s." },
+    { "incorrect": "I going to change my job next year.", "correct": "I'm going to change my job next year.", "explanationVi": "Going to luôn cần am/is/are ở trước." },
+    { "incorrect": "By 2035, they will finished the bridge.", "correct": "By 2035, they will have finished the bridge.", "explanationVi": "Tương lai hoàn thành cần đủ will + have + V3." }
+  ],
+  "ieltsTipVi": "Speaking Part 3 hay hỏi về tương lai: \"How will cities change?\". Dùng will kèm mức độ chắc chắn (\"will probably\", \"I doubt it will\") cho dự đoán, và thêm một câu tương lai hoàn thành: \"By 2050, many jobs will have disappeared\". Khi nói về kế hoạch của mình ở Part 1, dùng going to hoặc hiện tại tiếp diễn sẽ tự nhiên hơn will.",
+  "exercises": [
+    { "type": "choice", "prompt": "A: Oh no, I've left my umbrella at home. B: Don't worry, I ___ you mine.", "options": ["lend", "'m lending", "'ve lent", "'ll lend"], "answer": 3, "explanationVi": "B vừa mới nghe và đề nghị giúp ngay lúc nói nên dùng will." },
+    { "type": "choice", "prompt": "Look at those black clouds! It ___ any minute now.", "options": ["rains", "is going to rain", "will have rained", "is going to raining"], "answer": 1, "explanationVi": "Đã thấy dấu hiệu rõ ràng (mây đen) nên dùng be going to + động từ nguyên mẫu." },
+    { "type": "gap", "prompt": "I'm sorry I'm late. I promise it ___ again.", "cue": "will / not / happen", "accepted": ["won't happen", "will not happen", "'ll not happen"], "explanationVi": "Lời hứa dùng will; dạng phủ định là won't + động từ nguyên mẫu." },
+    { "type": "choice", "prompt": "According to the timetable, the first train tomorrow ___ at 5:40.", "options": ["leaves", "leave", "is leave", "has left"], "answer": 0, "explanationVi": "Giờ tàu là lịch cố định nên dùng hiện tại đơn; the first train là số ít nên có -s." },
+    { "type": "choice", "prompt": "I can't come on Friday evening. I ___ a client at seven, and we've already booked the table.", "options": ["'m meet", "met", "'m meeting", "'ll have met"], "answer": 2, "explanationVi": "Đã hẹn và đặt bàn xong nên dùng hiện tại tiếp diễn: am + V-ing. \"'ll have met\" nghĩa là đến bảy giờ đã gặp xong, không hợp với việc đặt bàn lúc bảy giờ." },
+    { "type": "gap", "prompt": "They'll text us as soon as they ___ at the airport tomorrow.", "cue": "arrive", "accepted": ["arrive", "have arrived", "'ve arrived"], "explanationVi": "Sau as soon as nói về tương lai thì dùng thì hiện tại, không dùng will." },
+    { "type": "choice", "prompt": "We made up our minds months ago: we ___ our flat and move to the countryside.", "options": ["sell", "'re going to sell", "'ll have sold", "'re going sell"], "answer": 1, "explanationVi": "Ý định đã có từ mấy tháng trước nên dùng be going to + động từ nguyên mẫu." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Ba câu đúng, một câu sai:", "options": ["She's starting her new job on Monday.", "The museum opens at nine tomorrow.", "We'll discuss it when he will come back.", "I'll help you with those bags."], "answer": 2, "explanationVi": "Sau when không dùng will: We'll discuss it when he comes back." },
+    { "type": "choice", "prompt": "I save a little every month. By the end of next year, I ___ enough to buy a new laptop.", "options": ["will have saved", "have saved", "am saving", "save"], "answer": 0, "explanationVi": "By + mốc tương lai, việc sẽ xong trước mốc đó, nên dùng will have + V3." },
+    { "type": "gap", "prompt": "Don't ring me at two. Ring me at four, because my exam ___ by then.", "cue": "finish / future perfect", "accepted": ["will have finished", "'ll have finished"], "explanationVi": "Đến bốn giờ thì bài thi đã xong: will have + V3." }
+  ]
+}

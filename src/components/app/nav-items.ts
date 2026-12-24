@@ -10,6 +10,7 @@ import {
   Library,
   Map,
   Settings,
+  SpellCheck,
   type LucideIcon,
 } from "lucide-react";
 
@@ -19,13 +20,14 @@ export interface NavItem {
   icon: LucideIcon;
   /** Matching path prefixes for the active state. */
   match: string[];
-  badge?: "due" | "weak";
+  badge?: "due" | "weak" | "grammar";
 }
 
 export const MAIN_NAV: NavItem[] = [
   { href: "/", label: "Dashboard", icon: LayoutDashboard, match: ["/"] },
   { href: "/learn", label: "Today's Learning", icon: BookOpenText, match: ["/learn"] },
   { href: "/review", label: "Review", icon: Layers, match: ["/review"], badge: "due" },
+  { href: "/grammar", label: "Grammar", icon: SpellCheck, match: ["/grammar"], badge: "grammar" },
   { href: "/practice", label: "Practice", icon: Dumbbell, match: ["/practice"] },
   { href: "/library", label: "Vocabulary Library", icon: Library, match: ["/library"] },
   { href: "/tutor", label: "AI Tutor", icon: Bot, match: ["/tutor"] },

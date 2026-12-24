@@ -1,0 +1,72 @@
+{
+  "key": "reporting-passives",
+  "title": "Reporting passives: It is said that…, He is said to…",
+  "titleVi": "Bị động tường thuật: It is said that…, He is said to…",
+  "cefr": "C1",
+  "summaryVi": "Nêu ý kiến hoặc thông tin chung mà không cần nói ai là nguồn, bằng hai mẫu câu It is said that… và He is believed to…",
+  "sections": [
+    {
+      "headingVi": "It + be + V3 + that + mệnh đề",
+      "bodyVi": "Tiếng Việt hay nói \"Người ta nói rằng...\", \"Nhiều người tin rằng...\". Trong văn viết trang trọng, tiếng Anh thường dùng It is said that..., It is believed that... It ở đây là chủ ngữ giả, không chỉ vật nào cả.\nCác động từ hay gặp: say, believe, think, know, report, expect, estimate, claim. Sau that là một mệnh đề đầy đủ, chia thì bình thường.",
+      "patterns": [
+        { "pattern": "It is said / believed / thought that + S + V", "useVi": "Nêu điều nhiều người nói hoặc nghĩ" },
+        { "pattern": "It is estimated / expected / reported that + S + V", "useVi": "Nêu ước tính, dự đoán hoặc tin tức" },
+        { "pattern": "It is widely / generally believed that…", "useVi": "Nhấn mạnh rằng nhiều người đồng ý" }
+      ],
+      "examples": [
+        { "en": "It is widely believed that breakfast improves concentration.", "vi": "Nhiều người tin rằng bữa sáng giúp tập trung tốt hơn.", "highlights": ["It is widely believed that"] },
+        { "en": "It is expected that demand for housing will keep growing.", "vi": "Người ta dự đoán nhu cầu nhà ở sẽ tiếp tục tăng.", "highlights": ["It is expected that"] },
+        { "en": "It was reported that several roads were flooded.", "vi": "Có tin cho biết nhiều con đường đã bị ngập.", "highlights": ["It was reported that"] }
+      ]
+    },
+    {
+      "headingVi": "Chủ ngữ thật + be + V3 + to-infinitive",
+      "bodyVi": "Bạn có thể đưa người hoặc vật được nói đến lên đầu câu. Khi đó that biến mất và động từ chuyển thành to-infinitive: It is said that he lives abroad → He is said to live abroad.\nBe chia theo chủ ngữ mới: They are said to... Nếu hành động đang diễn ra, dùng to be + V-ing. Với there, dùng there is/are said to be.",
+      "patterns": [
+        { "pattern": "S + is/are said + to V", "useVi": "Việc ở hiện tại hoặc việc thường xuyên" },
+        { "pattern": "S + is/are said + to be V-ing", "useVi": "Việc đang diễn ra" },
+        { "pattern": "S + is/are expected + to V", "useVi": "Việc được dự đoán sẽ xảy ra" },
+        { "pattern": "There is/are said + to be + N", "useVi": "Người ta nói là có cái gì đó" }
+      ],
+      "examples": [
+        { "en": "Green tea is said to help people relax.", "vi": "Người ta nói trà xanh giúp thư giãn.", "highlights": ["is said to help"] },
+        { "en": "The two firms are reported to be discussing a partnership.", "vi": "Có tin hai công ty đang bàn chuyện hợp tác.", "highlights": ["are reported to be discussing"] },
+        { "en": "The new hospital is expected to open in June.", "vi": "Bệnh viện mới dự kiến mở cửa vào tháng Sáu.", "highlights": ["is expected to open"] },
+        { "en": "There are thought to be only a few hundred of these birds left.", "vi": "Người ta cho rằng loài chim này chỉ còn vài trăm con.", "highlights": ["There are thought to be"] }
+      ]
+    },
+    {
+      "headingVi": "to have + V3: việc xảy ra trước",
+      "bodyVi": "Nếu việc được nói đến xảy ra trước lúc người ta nói hoặc tin, dùng to have + V3. So sánh: He is believed to live in Paris (hiện đang sống) và He is believed to have lived in Paris (đã từng sống).\nBe cho biết người ta tin vào lúc nào. The Earth was once thought to be flat: ngày xưa người ta nghĩ vậy, bây giờ thì không.",
+      "patterns": [
+        { "pattern": "S + is/are believed + to have V3", "useVi": "Bây giờ người ta tin rằng việc đó đã xảy ra" },
+        { "pattern": "S + is/are believed + to have been V3", "useVi": "Như trên, nhưng việc đó ở dạng bị động" },
+        { "pattern": "S + was/were thought + to V", "useVi": "Trước đây người ta từng nghĩ như vậy" }
+      ],
+      "examples": [
+        { "en": "The writer is believed to have lived in this street as a child.", "vi": "Người ta tin rằng nhà văn từng sống ở con phố này khi còn nhỏ.", "highlights": ["is believed to have lived"] },
+        { "en": "The temple is thought to have been built in the eleventh century.", "vi": "Ngôi đền được cho là xây vào thế kỷ mười một.", "highlights": ["is thought to have been built"] },
+        { "en": "The Earth was once thought to be flat.", "vi": "Ngày xưa người ta từng nghĩ Trái Đất phẳng.", "highlights": ["was once thought to be"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "It is said that he to be very rich.", "correct": "It is said that he is very rich.", "explanationVi": "Sau that là mệnh đề đầy đủ có động từ chia thì. To-infinitive chỉ dùng khi he đứng đầu câu: He is said to be very rich." },
+    { "incorrect": "She is said that she speaks six languages.", "correct": "She is said to speak six languages.", "explanationVi": "Khi người được nói đến làm chủ ngữ, dùng to-infinitive chứ không dùng that." },
+    { "incorrect": "He is believed to leave the country last week.", "correct": "He is believed to have left the country last week.", "explanationVi": "Việc rời đi xảy ra trước (last week) nên cần to have + V3." },
+    { "incorrect": "It believes that exercise reduces stress.", "correct": "It is believed that exercise reduces stress.", "explanationVi": "\"Người ta tin rằng\" là bị động: It is believed that. It believes nghĩa là \"nó tin rằng\"." }
+  ],
+  "ieltsTipVi": "Trong Writing Task 2, mẫu It is often argued that... hoặc Technology is widely believed to... giúp bạn mở bài và nêu quan điểm của người khác một cách khách quan, thay cho People say that... Dùng một hoặc hai lần là đủ, rồi nói rõ quan điểm của chính bạn. Đừng dùng It is estimated that kèm con số bạn tự nghĩ ra.",
+  "exercises": [
+    { "type": "choice", "prompt": "___ that more than half of the world's population now lives in urban areas.", "options": ["People are estimated", "It is estimated", "It is estimating", "There is estimated"], "answer": 1, "explanationVi": "Trước that + mệnh đề, dùng chủ ngữ giả it và bị động: It is estimated that." },
+    { "type": "gap", "prompt": "It ___ that the new metro line will open next spring.", "cue": "expect (present simple, passive)", "accepted": ["is expected", "'s expected"], "explanationVi": "It + is + V3 + that: người ta dự đoán rằng." },
+    { "type": "choice", "prompt": "The owner of the building ___ in Singapore.", "options": ["is believed to live", "is believed that he lives", "believes to live", "is believed living"], "answer": 0, "explanationVi": "Chủ ngữ thật + is believed + to V. Không dùng that sau chủ ngữ thật." },
+    { "type": "gap", "taskVi": "Viết lại câu, giữ nguyên nghĩa.", "prompt": "People say that the director speaks five languages. → The director ___ five languages.", "cue": "say / speak", "accepted": ["is said to speak", "'s said to speak"], "explanationVi": "People say ở hiện tại nên dùng is said. Speaks là việc ở hiện tại nên dùng to speak." },
+    { "type": "choice", "prompt": "There ___ hundreds of empty offices in the city centre.", "options": ["is said that", "say to be", "are said to be", "are said being"], "answer": 2, "explanationVi": "There + are said + to be. Dùng are vì hundreds of empty offices là số nhiều." },
+    { "type": "choice", "prompt": "The thieves are thought ___ the country late last night.", "options": ["to leave", "leaving", "that they left", "to have left"], "answer": 3, "explanationVi": "Việc rời đi xảy ra trước hiện tại (last night) nên dùng to have + V3." },
+    { "type": "gap", "taskVi": "Viết lại câu, giữ nguyên nghĩa.", "prompt": "Investigators believe that the fire started in the kitchen. → The fire ___ in the kitchen.", "cue": "believe / start", "accepted": ["is believed to have started", "'s believed to have started"], "explanationVi": "Believe ở hiện tại: is believed. Started xảy ra trước đó: to have started." },
+    { "type": "choice", "prompt": "In the 1990s this painting ___ a copy, but experts now agree that it is genuine.", "options": ["was thought to be", "is thought to be", "thought to be", "was thought that it was"], "answer": 0, "explanationVi": "Người ta nghĩ vậy trong những năm 1990, nên be ở quá khứ: was thought to be. Bây giờ họ nghĩ khác nên không dùng is thought." },
+    { "type": "gap", "taskVi": "Viết lại câu, giữ nguyên nghĩa.", "prompt": "Journalists report that the two banks are planning a merger. → The two banks ___ a merger.", "cue": "report / plan", "accepted": ["are reported to be planning"], "explanationVi": "Are planning là việc đang diễn ra nên dùng to be + V-ing. Chủ ngữ số nhiều: are reported." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Một trong bốn câu dưới đây sai cấu trúc tường thuật:", "options": ["It is known that regular exercise improves sleep.", "She is reported to be working on a second novel.", "The old bridge is said that it is unsafe.", "The talks are expected to end tomorrow."], "answer": 2, "explanationVi": "Có hai cách viết đúng: It is said that the old bridge is unsafe, hoặc The old bridge is said to be unsafe." }
+  ]
+}

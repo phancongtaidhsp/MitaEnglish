@@ -1,0 +1,71 @@
+{
+  "key": "run-ons-fragments",
+  "title": "Run-on sentences and fragments",
+  "titleVi": "Câu dính liền và câu cụt",
+  "cefr": "B2",
+  "summaryVi": "Viết câu trọn vẹn: không nối hai câu chỉ bằng dấu phẩy, không thiếu chủ ngữ hay động từ, không để mệnh đề phụ đứng một mình.",
+  "sections": [
+    {
+      "headingVi": "Đừng nối hai câu chỉ bằng dấu phẩy",
+      "bodyVi": "Tiếng Việt viết \"Trời mưa, tôi ở nhà\" là bình thường. Trong tiếng Anh chuẩn, hai mệnh đề độc lập (mỗi mệnh đề có chủ ngữ và động từ riêng, tự đứng thành câu được) không thể nối chỉ bằng dấu phẩy, càng không thể viết liền nhau không có dấu.\nCó ba cách sửa: tách thành hai câu, dùng dấu chấm phẩy, hoặc thêm liên từ như and, but, so, because.\nCẩn thận với however, therefore, as a result: đây là trạng từ, không phải liên từ. Trước chúng cần dấu chấm hoặc dấu chấm phẩy khi nối hai câu.",
+      "patterns": [
+        { "pattern": "Câu 1. Câu 2.", "useVi": "Tách hẳn thành hai câu, cách an toàn nhất" },
+        { "pattern": "Câu 1; câu 2.", "useVi": "Hai ý gắn chặt với nhau" },
+        { "pattern": "Câu 1, and / but / so + câu 2", "useVi": "Nối bằng liên từ, có dấu phẩy phía trước" },
+        { "pattern": "Câu 1. However, / Therefore, + câu 2", "useVi": "Trạng từ nối: đứng sau dấu chấm hoặc dấu chấm phẩy" }
+      ],
+      "examples": [
+        { "en": "The lift was broken, so we took the stairs.", "vi": "Thang máy hỏng nên chúng tôi đi thang bộ.", "highlights": [", so"] },
+        { "en": "The flat is expensive; it has a view of the river.", "vi": "Căn hộ đắt tiền; nó nhìn ra sông.", "highlights": [";"] },
+        { "en": "The plan looks good. However, it will take a long time.", "vi": "Kế hoạch trông ổn. Tuy nhiên, sẽ mất nhiều thời gian.", "highlights": [". However,"] }
+      ]
+    },
+    {
+      "headingVi": "Câu nào cũng cần chủ ngữ và động từ",
+      "bodyVi": "Tiếng Việt có thể bỏ chủ ngữ (\"Khó tìm chỗ đậu xe\") và không cần động từ trước tính từ (\"Cô ấy rất bận\"). Tiếng Anh thì không: phải có chủ ngữ và một động từ đã chia.\nKhi không có chủ ngữ cụ thể, dùng it (thời tiết, thời gian, nhận xét) hoặc there (có cái gì đó). Trước tính từ phải có be. Dạng V-ing hoặc to V đứng một mình không phải là động từ đã chia.",
+      "patterns": [
+        { "pattern": "It is + tính từ + to V", "useVi": "Nhận xét chung: khó, dễ, quan trọng" },
+        { "pattern": "There is / There are + danh từ", "useVi": "Nói \"có\" cái gì đó tồn tại" },
+        { "pattern": "chủ ngữ + be + tính từ", "useVi": "Tính từ luôn cần be, không đứng ngay sau chủ ngữ" }
+      ],
+      "examples": [
+        { "en": "It is hard to concentrate in a noisy room.", "vi": "Khó mà tập trung trong căn phòng ồn ào.", "highlights": ["It is"] },
+        { "en": "There are three parks near my house.", "vi": "Gần nhà tôi có ba công viên.", "highlights": ["There are"] },
+        { "en": "My colleagues are very supportive.", "vi": "Đồng nghiệp của tôi rất nhiệt tình hỗ trợ.", "highlights": ["are"] }
+      ]
+    },
+    {
+      "headingVi": "Mệnh đề phụ không đứng một mình",
+      "bodyVi": "Mệnh đề bắt đầu bằng because, although, when, if, while, which chỉ là một nửa câu. Viết hoa rồi chấm hết ngay sau đó sẽ thành câu cụt. Khi nói thì câu cụt nghe tự nhiên, nhất là khi trả lời câu hỏi, nhưng trong bài viết trang trọng thì phải gắn nó vào mệnh đề chính.\nCụm bắt đầu bằng for example, such as, especially cũng hay bị viết thành câu cụt vì không có động từ chính.",
+      "patterns": [
+        { "pattern": "Mệnh đề chính + because ...", "useVi": "Mệnh đề phụ đứng sau, thường không cần dấu phẩy" },
+        { "pattern": "Because ..., + mệnh đề chính", "useVi": "Mệnh đề phụ đứng trước, có dấu phẩy ở giữa" },
+        { "pattern": "danh từ, such as A and B", "useVi": "Ví dụ nằm trong cùng một câu" }
+      ],
+      "examples": [
+        { "en": "Because the road was flooded, the bus took a different route.", "vi": "Vì đường bị ngập nên xe buýt đi đường khác.", "highlights": ["Because the road was flooded,"] },
+        { "en": "She changed jobs because she wanted more free time.", "vi": "Cô ấy đổi việc vì muốn có nhiều thời gian rảnh hơn.", "highlights": ["because she wanted more free time"] },
+        { "en": "Some sports, such as tennis and golf, can be expensive.", "vi": "Một số môn thể thao như quần vợt và golf có thể tốn kém.", "highlights": [", such as tennis and golf,"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "I was tired, I went to bed early.", "correct": "I was tired, so I went to bed early.", "explanationVi": "Hai mệnh đề độc lập không nối chỉ bằng dấu phẩy. Thêm so, hoặc tách thành hai câu." },
+    { "incorrect": "In my company has fifty employees.", "correct": "My company has fifty employees.", "explanationVi": "\"In my company\" là cụm giới từ, không làm chủ ngữ được. Bỏ in, hoặc viết There are fifty employees in my company." },
+    { "incorrect": "Many people live in the city centre. Because it is convenient.", "correct": "Many people live in the city centre because it is convenient.", "explanationVi": "Mệnh đề because phải gắn với mệnh đề chính trong cùng một câu." },
+    { "incorrect": "The traffic in big cities very bad.", "correct": "The traffic in big cities is very bad.", "explanationVi": "Trong tiếng Anh, tính từ bad cần có be phía trước." }
+  ],
+  "ieltsTipVi": "Tiêu chí ngữ pháp của IELTS Writing xét cả số câu không có lỗi và cách dùng dấu câu, nên lỗi dấu phẩy lặp lại nhiều lần sẽ kéo điểm xuống. Khi soát bài, dừng ở từng dấu phẩy: nếu hai bên đều là câu trọn vẹn và không có liên từ, hãy sửa. Sau đó kiểm tra những câu mở đầu bằng Because, Although, Which, For example xem đã có mệnh đề chính chưa.",
+  "exercises": [
+    { "type": "choice", "taskVi": "Chọn cách viết đúng dấu câu trong văn viết trang trọng.", "prompt": "Trời mưa to. Chúng tôi ở nhà.", "options": ["It was raining hard, we stayed at home.", "It was raining hard. We stayed at home.", "It was raining hard we stayed at home."], "answer": 1, "explanationVi": "Đây là hai mệnh đề độc lập, nên tách bằng dấu chấm. Chỉ có dấu phẩy, hoặc không có dấu gì, đều sai." },
+    { "type": "gap", "prompt": "My new flat is small, but ___ is close to the office.", "cue": "đại từ thay cho \"my new flat\"", "accepted": ["it"], "explanationVi": "Mệnh đề sau but cần chủ ngữ. My new flat là vật, số ít nên dùng it." },
+    { "type": "choice", "taskVi": "Chọn từ đúng chuẩn văn viết trang trọng. Chú ý dấu phẩy trước chỗ trống.", "prompt": "The train was late, ___ we missed the start of the film.", "options": ["therefore", "as a result", "consequently", "so"], "answer": 3, "explanationVi": "Phía trước chỉ có dấu phẩy nên cần liên từ: so. Therefore, as a result và consequently là trạng từ, phải đứng sau dấu chấm hoặc dấu chấm phẩy." },
+    { "type": "choice", "taskVi": "Chọn câu trọn vẹn, đúng chuẩn văn viết trang trọng.", "prompt": "Chỉ một dòng là câu trọn vẹn:", "options": ["Because the internet connection was slow.", "The main reason for the delay.", "The meeting started late.", "Which made everyone angry."], "answer": 2, "explanationVi": "Dòng này có chủ ngữ (the meeting) và động từ đã chia (started). Các dòng khác là mệnh đề phụ hoặc cụm danh từ đứng một mình." },
+    { "type": "gap", "prompt": "In many big cities, the streets ___ very noisy at night.", "cue": "be, hiện tại đơn", "accepted": ["are"], "explanationVi": "Trước tính từ noisy phải có be. Chủ ngữ the streets là số nhiều nên dùng are." },
+    { "type": "choice", "taskVi": "Chọn cách sửa đúng cho đoạn viết sau.", "prompt": "Many students work part-time. Because tuition fees are high.", "options": ["Many students work part-time because tuition fees are high.", "Many students work part-time; because tuition fees are high.", "Because tuition fees are high. Many students work part-time.", "Many students work part-time, tuition fees are high."], "answer": 0, "explanationVi": "Mệnh đề because phải nằm chung câu với mệnh đề chính. Dấu chấm phẩy hay dấu chấm đều làm nó bị tách ra; còn bỏ because thì hai câu chỉ nối bằng dấu phẩy." },
+    { "type": "gap", "prompt": "___ are several reasons why people move to the city.", "cue": "chủ ngữ giả, nghĩa là \"có\"", "accepted": ["There"], "explanationVi": "Nói \"có nhiều lý do\" thì dùng There are, không viết Have several reasons." },
+    { "type": "choice", "taskVi": "Tìm câu SAI về dấu câu.", "prompt": "Ba câu đúng, một câu sai:", "options": ["Online courses are cheap. However, many learners never finish them.", "Online courses are cheap, however, many learners never finish them.", "Online courses are cheap; however, many learners never finish them.", "Online courses are cheap, but many learners never finish them."], "answer": 1, "explanationVi": "However là trạng từ, không nối được hai câu chỉ với dấu phẩy. Trước nó phải là dấu chấm hoặc dấu chấm phẩy." },
+    { "type": "gap", "prompt": "We hired a designer, ___ had worked on similar projects before.", "cue": "đại từ quan hệ thay cho \"a designer\"", "accepted": ["who"], "explanationVi": "Who biến phần sau thành mệnh đề quan hệ nên dấu phẩy là đúng. Nếu viết she hoặc he thì thành hai câu nối bằng dấu phẩy. Sau dấu phẩy không dùng that." },
+    { "type": "choice", "taskVi": "Tìm dòng KHÔNG phải là câu trọn vẹn.", "prompt": "Một đoạn viết gồm bốn dòng:", "options": ["Public transport in the city has improved a lot.", "Buses now run every ten minutes.", "Especially in the districts near the river.", "As a result, fewer people drive to work."], "answer": 2, "explanationVi": "Dòng bắt đầu bằng Especially không có chủ ngữ và động từ. Nên gắn vào câu trước: Buses now run every ten minutes, especially in the districts near the river." }
+  ]
+}

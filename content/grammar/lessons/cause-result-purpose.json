@@ -1,0 +1,70 @@
+{
+  "key": "cause-result-purpose",
+  "title": "Cause, result and purpose",
+  "titleVi": "Nguyên nhân, kết quả và mục đích",
+  "cefr": "B2",
+  "summaryVi": "Giải thích vì sao, dẫn đến đâu và để làm gì bằng đúng từ nối, và bỏ được lỗi because ... so.",
+  "sections": [
+    {
+      "headingVi": "Nguyên nhân: because, because of, due to",
+      "bodyVi": "Because đi với mệnh đề (có chủ ngữ và động từ). Because of và due to đi với danh từ hoặc cụm danh từ. Due to trang trọng hơn, hay gặp trong bài viết và thông báo.\nTiếng Việt nói \"vì ... nên\", còn tiếng Anh chỉ cần một từ nối: đã có because thì không có so.",
+      "patterns": [
+        { "pattern": "because + chủ ngữ + động từ", "useVi": "Vì ai đó làm gì, vì điều gì xảy ra" },
+        { "pattern": "because of / due to + danh từ", "useVi": "Vì điều gì, do cái gì" },
+        { "pattern": "be due to + danh từ", "useVi": "Kết quả là chủ ngữ: The delay was due to ..." }
+      ],
+      "examples": [
+        { "en": "We cancelled the picnic because the forecast was bad.", "vi": "Chúng tôi hủy buổi dã ngoại vì dự báo thời tiết xấu.", "highlights": ["because the forecast was"] },
+        { "en": "Because of the bus strike, many people walked to work.", "vi": "Vì xe buýt đình công, nhiều người đi bộ đi làm.", "highlights": ["Because of the bus strike"] },
+        { "en": "The delay was due to a technical fault.", "vi": "Sự chậm trễ là do lỗi kỹ thuật.", "highlights": ["due to a technical fault"] }
+      ]
+    },
+    {
+      "headingVi": "Kết quả: so, therefore, as a result",
+      "bodyVi": "So nối hai mệnh đề trong một câu, đứng sau dấu phẩy. Therefore và as a result thường mở đầu câu mới, có dấu phẩy theo sau và trang trọng hơn so. Therefore hợp với kết luận suy ra từ lý lẽ; as a result hợp với hệ quả thực tế.\nĐừng nhầm as a result (kết quả là) với as a result of + danh từ (do, vì).",
+      "patterns": [
+        { "pattern": "mệnh đề, so + mệnh đề", "useVi": "Nên, trong cùng một câu" },
+        { "pattern": "Câu 1. Therefore, / As a result, câu 2.", "useVi": "Vì vậy, kết quả là; sang câu mới" },
+        { "pattern": "as a result of + danh từ", "useVi": "Do điều gì" }
+      ],
+      "examples": [
+        { "en": "The bridge is closed, so we have to take the ferry.", "vi": "Cầu đang đóng nên chúng tôi phải đi phà.", "highlights": ["so we have to"] },
+        { "en": "The café raised its prices. As a result, it lost many regular customers.", "vi": "Quán cà phê tăng giá. Kết quả là quán mất nhiều khách quen.", "highlights": ["As a result,"] },
+        { "en": "Dirty air harms children's lungs. Therefore, schools should not be built next to busy roads.", "vi": "Không khí bẩn gây hại cho phổi trẻ em. Vì vậy, không nên xây trường cạnh đường đông xe.", "highlights": ["Therefore,"] }
+      ]
+    },
+    {
+      "headingVi": "Mục đích: to, in order to, so that",
+      "bodyVi": "Nói \"để làm gì\" bằng to + động từ. In order to và so as to có cùng nghĩa nhưng trang trọng hơn. Không dùng for + động từ để nói mục đích của một hành động.\nSo that đi với mệnh đề, thường có can, could, will, would. Dùng so that khi hai vế khác chủ ngữ hoặc khi muốn nói rõ \"để có thể\".\nDạng phủ định: in order not to, so as not to + động từ.",
+      "patterns": [
+        { "pattern": "to / in order to / so as to + động từ", "useVi": "Để làm gì" },
+        { "pattern": "so that + chủ ngữ + can / could / will / would + động từ", "useVi": "Để ai đó có thể, để điều gì xảy ra" },
+        { "pattern": "in order not to / so as not to + động từ", "useVi": "Để không làm gì" }
+      ],
+      "examples": [
+        { "en": "She moved to Melbourne to study architecture.", "vi": "Cô ấy chuyển đến Melbourne để học kiến trúc.", "highlights": ["to study"] },
+        { "en": "He took notes so that he could review the lesson later.", "vi": "Anh ấy ghi chép để sau này ôn lại bài.", "highlights": ["so that he could review"] },
+        { "en": "They spoke quietly in order not to wake the baby.", "vi": "Họ nói khẽ để không đánh thức em bé.", "highlights": ["in order not to wake"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "Because he was ill, so he stayed at home.", "correct": "Because he was ill, he stayed at home.", "explanationVi": "Đã có because thì bỏ so, hoặc bỏ because và giữ so. Tiếng Anh không dùng cả hai như \"vì ... nên\"." },
+    { "incorrect": "The flight was delayed because of there was a storm.", "correct": "The flight was delayed because there was a storm.", "explanationVi": "Because of chỉ đi với danh từ (because of a storm). Có mệnh đề thì dùng because." },
+    { "incorrect": "I study English for get a better job.", "correct": "I study English to get a better job.", "explanationVi": "Nói mục đích của hành động thì dùng to + động từ, không dùng for." },
+    { "incorrect": "Due to the road was flooded, we turned back.", "correct": "Because the road was flooded, we turned back.", "explanationVi": "Sau due to là danh từ, không phải mệnh đề." }
+  ],
+  "ieltsTipVi": "Task 2 dạng Causes and Solutions hoặc Problems cần rất nhiều câu nguyên nhân, kết quả. Hãy đổi giữa because + mệnh đề, due to + danh từ và As a result + câu mới thay vì lặp lại so. Không mở đầu mọi câu bằng Therefore; chỉ dùng khi câu sau thật sự là kết luận từ câu trước.",
+  "exercises": [
+    { "type": "choice", "prompt": "The match was cancelled ___ the pitch was under water.", "options": ["because of", "due to", "because", "in order to"], "answer": 2, "explanationVi": "The pitch was under water là mệnh đề nên dùng because. Because of và due to cần danh từ." },
+    { "type": "choice", "prompt": "___ the heavy fog, the airport closed for three hours.", "options": ["Because", "Because of", "So that", "Therefore"], "answer": 1, "explanationVi": "The heavy fog là cụm danh từ nên dùng because of." },
+    { "type": "choice", "prompt": "Because the lift was broken, ___.", "options": ["we used the stairs", "so we used the stairs", "and we used the stairs", "that we used the stairs"], "answer": 0, "explanationVi": "Đã có because thì vế sau là mệnh đề bình thường, không thêm so hay từ nối khác." },
+    { "type": "gap", "prompt": "They saved money for ten years in order ___ a house.", "cue": "buy", "accepted": ["to buy"], "explanationVi": "In order to + động từ nguyên mẫu dùng để nói mục đích." },
+    { "type": "choice", "prompt": "I'm writing the address down so that I ___ it.", "options": ["not forget", "not to forget", "forgetting", "don't forget"], "answer": 3, "explanationVi": "Sau so that là mệnh đề có chủ ngữ và động từ đã chia. Not to forget chỉ đi sau so as hoặc in order." },
+    { "type": "gap", "prompt": "Heavy rain fell for three days. ___ a result, the river flooded several villages.", "cue": "one word", "accepted": ["As"], "explanationVi": "Cụm cố định là as a result (kết quả là)." },
+    { "type": "choice", "prompt": "More people are working from home. ___, demand for office space has fallen.", "options": ["So that", "Because", "Therefore", "Due to"], "answer": 2, "explanationVi": "Chỗ trống mở đầu câu mới và có dấu phẩy theo sau, nên dùng therefore. So that chỉ mục đích, due to cần danh từ." },
+    { "type": "gap", "prompt": "He took off his shoes at the door so as ___ the floor dirty.", "cue": "not / make", "accepted": ["not to make", "to not make"], "explanationVi": "Mục đích phủ định: so as not to + động từ." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Nguyên nhân, kết quả, mục đích: ba câu đúng, một câu sai.", "options": ["The shop closed due to poor sales.", "He went to the supermarket for buy some milk.", "I went to the bank to open an account.", "It was late, so we took a taxi."], "answer": 1, "explanationVi": "Mục đích dùng to + động từ: He went to the supermarket to buy some milk." },
+    { "type": "gap", "taskVi": "Viết lại câu, giữ nguyên nghĩa.", "prompt": "She was late because the traffic was heavy. → She was late because of the ___.", "cue": "heavy / traffic", "accepted": ["heavy traffic"], "explanationVi": "Because of cần cụm danh từ, nên the traffic was heavy đổi thành the heavy traffic." }
+  ]
+}

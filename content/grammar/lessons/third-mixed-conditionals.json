@@ -1,0 +1,64 @@
+{
+  "key": "third-mixed-conditionals",
+  "title": "Third and mixed conditionals",
+  "titleVi": "Câu điều kiện loại 3 và hỗn hợp",
+  "cefr": "C1",
+  "summaryVi": "Nói về điều đã không xảy ra trong quá khứ và hệ quả của nó, kể cả khi hai vế thuộc hai thời điểm khác nhau.",
+  "sections": [
+    {
+      "headingVi": "Loại 3: trái với quá khứ",
+      "bodyVi": "Dùng khi nhìn lại một việc đã xong và tưởng tượng nó khác đi. Sự thật luôn ngược với câu: If I had studied nghĩa là tôi đã không học. Tiếng Việt chỉ nói \"nếu lúc đó tôi học\", còn tiếng Anh phải đổi cả hai động từ.\nVế if dùng had + V3. Vế kết quả dùng would have + V3; thay would bằng could have (đã có thể) hoặc might have (có lẽ đã) khi không chắc.\nTrong văn viết chuẩn, không dùng would have ở vế if.",
+      "patterns": [
+        { "pattern": "If + had + V3, would have + V3", "useVi": "Điều kiện và kết quả đều ở quá khứ" },
+        { "pattern": "If + had + V3, could / might have + V3", "useVi": "Kết quả đã có thể, hoặc có lẽ đã xảy ra" }
+      ],
+      "examples": [
+        { "en": "If I had set an alarm, I wouldn't have missed the flight.", "vi": "Nếu tôi đặt báo thức thì đã không lỡ chuyến bay.", "highlights": ["had set", "wouldn't have missed"] },
+        { "en": "We could have finished on time if the client had replied sooner.", "vi": "Chúng tôi đã có thể xong đúng hạn nếu khách hàng trả lời sớm hơn.", "highlights": ["could have finished", "had replied"] },
+        { "en": "If he hadn't been wearing a helmet, he might have been badly hurt.", "vi": "Nếu lúc đó anh ấy không đội mũ bảo hiểm thì có lẽ đã bị thương nặng.", "highlights": ["hadn't been wearing", "might have been"] }
+      ]
+    },
+    {
+      "headingVi": "Hỗn hợp: quá khứ khác đi, hiện tại khác đi",
+      "bodyVi": "Dùng khi một việc trong quá khứ vẫn ảnh hưởng đến bây giờ. Vế if giống loại 3 (had + V3), vế kết quả giống loại 2 (would + động từ nguyên mẫu). Dấu hiệu thường gặp ở vế kết quả: now, today, still.",
+      "patterns": [
+        { "pattern": "If + had + V3, would + động từ (now)", "useVi": "Việc quá khứ, kết quả hiện tại" },
+        { "pattern": "If + had + V3, would be + V-ing (now)", "useVi": "Kết quả là việc đang diễn ra lúc này" }
+      ],
+      "examples": [
+        { "en": "If I had studied medicine, I would be a doctor now.", "vi": "Nếu ngày trước học y thì giờ tôi đã là bác sĩ.", "highlights": ["had studied", "would be"] },
+        { "en": "If the city had built a metro twenty years ago, the roads would be less crowded today.", "vi": "Nếu thành phố xây tàu điện ngầm từ hai mươi năm trước thì ngày nay đường đã bớt đông.", "highlights": ["had built", "would be"] }
+      ]
+    },
+    {
+      "headingVi": "Hỗn hợp: hiện tại khác đi, quá khứ khác đi",
+      "bodyVi": "Dùng khi điều kiện là một đặc điểm hoặc tình trạng vẫn đúng đến bây giờ (tính cách, khả năng, nghề nghiệp), còn kết quả là việc đã xảy ra. Vế if giống loại 2 (quá khứ đơn, were), vế kết quả giống loại 3 (would have + V3).\nMuốn chọn đúng, hỏi riêng từng vế: vế này nói về bây giờ hay về quá khứ?",
+      "patterns": [
+        { "pattern": "If + quá khứ đơn, would have + V3", "useVi": "Đặc điểm chung hoặc hiện tại, kết quả quá khứ" }
+      ],
+      "examples": [
+        { "en": "If she weren't so patient, she would have quit teaching years ago.", "vi": "Nếu không kiên nhẫn như vậy thì chị ấy đã bỏ nghề dạy từ nhiều năm trước.", "highlights": ["weren't", "would have quit"] },
+        { "en": "If I spoke Japanese, I would have applied for that job in Osaka last month.", "vi": "Nếu biết tiếng Nhật thì tháng trước tôi đã nộp đơn cho công việc ở Osaka đó.", "highlights": ["spoke", "would have applied"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "If she would have taken the earlier bus, she would have arrived on time.", "correct": "If she had taken the earlier bus, she would have arrived on time.", "explanationVi": "Would have chỉ dùng ở vế kết quả. Vế if dùng had + V3." },
+    { "incorrect": "If he had left earlier, he would arrived on time.", "correct": "If he had left earlier, he would have arrived on time.", "explanationVi": "Kết quả trong quá khứ cần đủ would + have + V3, không bỏ have." },
+    { "incorrect": "If I had saved more in my twenties, I would have owned a house now.", "correct": "If I had saved more in my twenties, I would own a house now.", "explanationVi": "Có now nên kết quả ở hiện tại: would + động từ nguyên mẫu." },
+    { "incorrect": "If we had knew the price, we wouldn't have ordered it.", "correct": "If we had known the price, we wouldn't have ordered it.", "explanationVi": "Sau had phải là V3 (known), không phải quá khứ đơn (knew)." }
+  ],
+  "ieltsTipVi": "Speaking Part 2 hay yêu cầu kể một quyết định hoặc một kỷ niệm. Thêm một câu nhìn lại như \"If I hadn't taken that course, I wouldn't be working here now\" là cách tự nhiên để cho giám khảo thấy bạn dùng được cấu trúc phức tạp. Khi nói nhanh, nhớ giữ đủ have: would've, wouldn't have.",
+  "exercises": [
+    { "type": "choice", "prompt": "I didn't know you were in hospital. If I had known, I ___ you last week.", "options": ["would visit", "will visit", "had visited", "would have visited"], "answer": 3, "explanationVi": "Kết quả thuộc về quá khứ (last week) nên dùng would have + V3." },
+    { "type": "gap", "prompt": "She didn't see the warning sign. If she ___ it, she would have stopped.", "cue": "see", "accepted": ["had seen", "'d seen"], "explanationVi": "Sự thật là cô ấy đã không thấy biển báo, nên vế if dùng had + V3." },
+    { "type": "choice", "prompt": "I turned down a job in Singapore in 2019. If I had accepted it, I ___ there now.", "options": ["would have lived", "lived", "would be living", "will live"], "answer": 2, "explanationVi": "Việc quá khứ nhưng kết quả là now, nên dùng would + động từ; ở đây là would be living. Would have lived chỉ nói về quá khứ." },
+    { "type": "choice", "prompt": "It took us two hours to find the hotel last night. We ___ it much sooner if someone had brought a map.", "options": ["could have found", "could find", "had found", "can find"], "answer": 0, "explanationVi": "Vế if có had brought, kết quả cũng ở quá khứ, nên dùng could have + V3." },
+    { "type": "gap", "prompt": "My laptop died and my essay disappeared. If I had made a copy, I ___ the whole text.", "cue": "would / not / lose", "accepted": ["wouldn't have lost", "would not have lost", "'d not have lost"], "explanationVi": "Việc mất bài đã xảy ra, nên vế kết quả là would not have + V3." },
+    { "type": "choice", "prompt": "He is terrified of flying. If he ___ so scared of planes, he would have come to Canada with us last summer.", "options": ["isn't", "weren't", "won't be", "wouldn't be"], "answer": 1, "explanationVi": "Nỗi sợ vẫn đúng ở hiện tại nên vế if dùng were; kết quả ở mùa hè năm ngoái nên dùng would have come." },
+    { "type": "choice", "taskVi": "Chọn câu diễn đạt đúng sự thật đằng sau câu này.", "prompt": "If Minh had taken the medicine, he would feel better now.", "options": ["Minh took the medicine and feels better now.", "Minh didn't take the medicine, but he feels better now.", "Minh didn't take the medicine, and he still feels unwell."], "answer": 2, "explanationVi": "Cả hai vế đều trái với sự thật: Minh đã không uống thuốc và bây giờ chưa khỏe hơn." },
+    { "type": "gap", "prompt": "They didn't repair the roof last year. If they ___ it then, the house would be dry now.", "cue": "repair", "accepted": ["had repaired", "'d repaired"], "explanationVi": "Điều kiện thuộc về năm ngoái (then) nên dùng had + V3, dù kết quả là hiện tại." },
+    { "type": "choice", "taskVi": "Chọn câu đúng.", "prompt": "Nói về việc bạn đã không nhờ tôi hôm qua:", "options": ["If you had ask me, I would have helped you.", "If you had asked me, I would had helped you.", "If you have asked me, I would have helped you.", "If you had asked me, I would have helped you."], "answer": 3, "explanationVi": "Loại 3: had + V3 ở vế if, would have + V3 ở vế kết quả. Sau would luôn là have, không phải had." },
+    { "type": "gap", "prompt": "My brother has never learned to drive. If he ___ drive, he would have picked us up from the airport last night.", "cue": "can (one word)", "accepted": ["could"], "explanationVi": "Không biết lái xe là tình trạng vẫn đúng ở hiện tại, nên can chuyển thành could; kết quả ở tối qua dùng would have picked." }
+  ]
+}

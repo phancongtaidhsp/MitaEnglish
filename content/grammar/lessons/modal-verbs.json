@@ -1,0 +1,83 @@
+{
+  "key": "modal-verbs",
+  "title": "Modal verbs: ability, advice, obligation",
+  "titleVi": "Động từ khuyết thiếu: khả năng, lời khuyên, bắt buộc",
+  "cefr": "B1",
+  "summaryVi": "Nói về khả năng, xin phép, khuyên bảo và quy định. Phân biệt mustn't (cấm) với don't have to (không bắt buộc).",
+  "sections": [
+    {
+      "headingVi": "Khả năng và xin phép: can, could, be able to",
+      "bodyVi": "Sau can, could, should, must, may luôn là động từ nguyên mẫu không to, và không thêm s cho he, she, it.\nCan nói khả năng hiện tại, could nói khả năng chung trong quá khứ. Khi kể một lần cụ thể làm được việc gì, dùng was/were able to. Trong câu phủ định thì couldn't dùng được cho cả hai.\nKhi xin phép, can thân mật, could lịch sự hơn, may trang trọng.",
+      "patterns": [
+        { "pattern": "can / could + V", "useVi": "Khả năng hiện tại / khả năng chung trong quá khứ" },
+        { "pattern": "was / were able to + V", "useVi": "Đã làm được trong một lần cụ thể" },
+        { "pattern": "Can / Could / May I + V?", "useVi": "Xin phép, từ thân mật đến trang trọng" }
+      ],
+      "examples": [
+        { "en": "My grandfather could speak French when he was young.", "vi": "Hồi trẻ ông tôi nói được tiếng Pháp.", "highlights": ["could speak"] },
+        { "en": "The firefighters were able to rescue everyone.", "vi": "Lính cứu hỏa đã cứu được tất cả mọi người.", "highlights": ["were able to rescue"] },
+        { "en": "Could I leave a little early today?", "vi": "Hôm nay em xin về sớm một chút được không ạ?", "highlights": ["Could I leave"] }
+      ]
+    },
+    {
+      "headingVi": "Lời khuyên: should, ought to, had better",
+      "bodyVi": "Should là cách khuyên thông dụng nhất. Ought to cùng nghĩa nhưng ít gặp hơn, và là từ có to. Had better mạnh hơn: nên làm ngay, không thì có chuyện. Dù có chữ had, nó nói về hiện tại hoặc tương lai.",
+      "patterns": [
+        { "pattern": "should / shouldn't + V", "useVi": "Nên / không nên" },
+        { "pattern": "ought to + V", "useVi": "Nên, giống should" },
+        { "pattern": "had better (not) + V", "useVi": "Tốt nhất là nên (không nên), kèm ý cảnh báo" }
+      ],
+      "examples": [
+        { "en": "You should see a dentist about that tooth.", "vi": "Bạn nên đi nha sĩ khám cái răng đó.", "highlights": ["should see"] },
+        { "en": "We had better leave now or we will miss the flight.", "vi": "Mình nên đi ngay, không là lỡ chuyến bay.", "highlights": ["had better leave"] },
+        { "en": "Schools should teach children how to manage money.", "vi": "Trường học nên dạy trẻ cách quản lý tiền.", "highlights": ["should teach"] }
+      ]
+    },
+    {
+      "headingVi": "Bắt buộc: must và have to",
+      "bodyVi": "Cả hai đều nghĩa là \"phải\". Must thường là người nói tự thấy cần, hoặc quy định viết trên giấy tờ. Have to thường là do hoàn cảnh hay người khác đặt ra. Trong hội thoại, have to phổ biến hơn, và nhiều khi dùng từ nào cũng được.\nMust không có dạng quá khứ khi nói về nghĩa vụ: dùng had to. Câu hỏi thường dùng do/does ... have to.",
+      "patterns": [
+        { "pattern": "must + V", "useVi": "Người nói thấy cần, hoặc quy định viết" },
+        { "pattern": "have to / has to + V", "useVi": "Phải làm vì hoàn cảnh, quy định" },
+        { "pattern": "had to + V", "useVi": "Đã phải làm trong quá khứ" }
+      ],
+      "examples": [
+        { "en": "I must phone my mother tonight.", "vi": "Tối nay tôi phải gọi cho mẹ mới được.", "highlights": ["must phone"] },
+        { "en": "She has to wear a uniform at work.", "vi": "Cô ấy phải mặc đồng phục khi đi làm.", "highlights": ["has to wear"] },
+        { "en": "We had to cancel the trip because of the storm.", "vi": "Chúng tôi đã phải hủy chuyến đi vì bão.", "highlights": ["had to cancel"] }
+      ]
+    },
+    {
+      "headingVi": "mustn't khác don't have to",
+      "bodyVi": "Ở dạng khẳng định must và have to gần nghĩa, nhưng ở dạng phủ định thì khác hẳn. Mustn't nghĩa là cấm: đừng làm. Don't have to nghĩa là không bắt buộc: làm cũng được, không làm cũng được. Needn't có nghĩa giống don't have to.",
+      "patterns": [
+        { "pattern": "mustn't + V", "useVi": "Không được làm, cấm" },
+        { "pattern": "don't / doesn't have to + V", "useVi": "Không cần phải làm" }
+      ],
+      "examples": [
+        { "en": "You mustn't use your phone during the exam.", "vi": "Bạn không được dùng điện thoại trong lúc thi.", "highlights": ["mustn't use"] },
+        { "en": "You don't have to bring anything to the party.", "vi": "Bạn không cần mang gì đến bữa tiệc đâu.", "highlights": ["don't have to bring"] },
+        { "en": "He works from home, so he doesn't have to commute.", "vi": "Anh ấy làm việc ở nhà nên không phải đi lại.", "highlights": ["doesn't have to commute"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "She can speaks Japanese.", "correct": "She can speak Japanese.", "explanationVi": "Sau can luôn là động từ nguyên mẫu, không thêm s." },
+    { "incorrect": "You should to drink more water.", "correct": "You should drink more water.", "explanationVi": "Sau should không có to. Trong bài này chỉ ought to, have to và be able to mới có to." },
+    { "incorrect": "Yesterday I must stay late at work.", "correct": "Yesterday I had to stay late at work.", "explanationVi": "Nghĩa vụ trong quá khứ dùng had to, không dùng must." },
+    { "incorrect": "The museum is free, so you mustn't buy a ticket.", "correct": "The museum is free, so you don't have to buy a ticket.", "explanationVi": "Ý là \"không cần mua\". Mustn't lại có nghĩa \"cấm mua\"." }
+  ],
+  "ieltsTipVi": "Trong Writing Task 2, khi đề xuất giải pháp, should vừa đủ: \"Governments should invest in public transport\". Must rất mạnh, chỉ nên dùng khi việc đó thật sự bắt buộc. Trong Speaking, dùng have to và had to để kể về công việc hay trường học: \"I had to wear a uniform\", \"I don't have to work on Saturdays\".",
+  "exercises": [
+    { "type": "choice", "prompt": "My sister ___ three languages.", "options": ["can speaks", "cans speak", "can to speak", "can speak"], "answer": 3, "explanationVi": "Can không thêm s, và động từ phía sau là nguyên mẫu không to." },
+    { "type": "choice", "prompt": "___ I borrow your pen for a moment? I left mine at home.", "options": ["Can", "Must", "Would"], "answer": 0, "explanationVi": "Đây là câu xin phép nên dùng can (hoặc could, may). Must và would không dùng để xin phép." },
+    { "type": "choice", "prompt": "You look exhausted. You ___ a day off.", "options": ["should to take", "should take", "ought take", "had better to take"], "answer": 1, "explanationVi": "Should và had better đi với động từ nguyên mẫu không to; riêng ought cần to: ought to take." },
+    { "type": "gap", "prompt": "Last week I ___ work every evening because two colleagues were ill.", "cue": "have to, past simple", "accepted": ["had to"], "explanationVi": "Nghĩa vụ trong quá khứ là had to." },
+    { "type": "gap", "prompt": "When I was a child, I ___ run for hours without getting tired.", "cue": "the past form of can", "accepted": ["could"], "explanationVi": "Khả năng chung trong quá khứ dùng could." },
+    { "type": "choice", "prompt": "Don't go near that wire! You ___ touch it. It could kill you.", "options": ["don't have to", "needn't", "mustn't"], "answer": 2, "explanationVi": "Đây là lời cấm nên dùng mustn't. Don't have to và needn't chỉ có nghĩa là không cần." },
+    { "type": "choice", "prompt": "Tomorrow is a holiday, so I can stay in bed. I ___ get up early.", "options": ["mustn't", "don't have to", "must", "have to"], "answer": 1, "explanationVi": "Ngày nghỉ nên không cần dậy sớm: don't have to. Mustn't nghĩa là bị cấm dậy sớm." },
+    { "type": "gap", "prompt": "Visitors ___ pay. The exhibition is free for everyone.", "cue": "not / have to, present simple", "accepted": ["don't have to", "do not have to"], "explanationVi": "Triển lãm miễn phí nên không cần trả tiền: don't have to." },
+    { "type": "choice", "prompt": "The door was stuck, but after ten minutes we ___ open it.", "options": ["can", "were able to", "could to", "must"], "answer": 1, "explanationVi": "Kể một lần cụ thể đã làm được việc gì thì dùng were able to." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Ba câu đúng, một câu sai:", "options": ["Do we have to sign the form today?", "You ought to apologise to her.", "All drivers must to carry a licence.", "He couldn't read until he was seven."], "answer": 2, "explanationVi": "Sau must không có to: All drivers must carry a licence." }
+  ]
+}

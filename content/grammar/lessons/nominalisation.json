@@ -1,0 +1,72 @@
+{
+  "key": "nominalisation",
+  "title": "Nominalisation",
+  "titleVi": "Danh từ hoá",
+  "cefr": "C1",
+  "summaryVi": "Biến động từ và tính từ thành danh từ (decide → decision) để viết cô đọng, trang trọng hơn trong bài luận.",
+  "sections": [
+    {
+      "headingVi": "Từ động từ sang danh từ",
+      "bodyVi": "Trong văn nói ta kể ai làm gì: \"The city built a new airport\". Văn học thuật thường gói hành động thành danh từ để nói tiếp về nó: \"The construction of the airport created jobs\". Cách này giống \"việc xây dựng\", \"sự phát triển\" trong tiếng Việt, nhưng tiếng Anh phải đổi hẳn dạng từ chứ không chỉ thêm một chữ phía trước.\nKhông có quy tắc chung cho đuôi từ, nên hãy học theo cặp: decide/decision, develop/development, fail/failure, grow/growth, analyse/analysis. Một số từ giữ nguyên dạng: increase, rise, change.",
+      "patterns": [
+        { "pattern": "-tion / -sion: reduce → reduction, decide → decision", "useVi": "Đuôi hay gặp nhất" },
+        { "pattern": "-ment: develop → development", "useVi": "achieve, invest, improve cũng vậy" },
+        { "pattern": "-al / -ure / -th: arrive → arrival, fail → failure, grow → growth", "useVi": "Nhóm nhỏ hơn, cần nhớ từng từ" },
+        { "pattern": "-ance / -ence: perform → performance, exist → existence", "useVi": "rely → reliance cũng thuộc nhóm này" }
+      ],
+      "examples": [
+        { "en": "The development of new medicines takes many years.", "vi": "Việc phát triển thuốc mới mất nhiều năm.", "highlights": ["The development of new medicines"] },
+        { "en": "His sudden arrival surprised the whole family.", "vi": "Việc anh ấy đến bất ngờ làm cả nhà ngạc nhiên.", "highlights": ["arrival"] },
+        { "en": "The rapid growth of online shopping has changed the high street.", "vi": "Mua sắm trực tuyến tăng nhanh đã làm thay đổi các phố mua sắm.", "highlights": ["growth"] }
+      ]
+    },
+    {
+      "headingVi": "Từ tính từ sang danh từ",
+      "bodyVi": "Tính từ cũng đổi được thành danh từ để làm chủ ngữ hoặc tân ngữ: important → importance, able → ability, poor → poverty. Thay vì \"People are poor, and this often leads to crime\", bạn viết \"Poverty often leads to crime\", gọn hơn hẳn.\nCác danh từ này phần lớn không đếm được khi nói về khái niệm chung.",
+      "patterns": [
+        { "pattern": "-ity: able → ability, secure → security", "useVi": "Hay gặp với tính từ đuôi -able, -al, -ive" },
+        { "pattern": "-ness: aware → awareness, ill → illness", "useVi": "Thường ghép với tính từ ngắn, thông dụng" },
+        { "pattern": "-ce / -cy: important → importance, efficient → efficiency", "useVi": "Từ tính từ đuôi -ant, -ent" }
+      ],
+      "examples": [
+        { "en": "Awareness of mental health has improved in recent years.", "vi": "Nhận thức về sức khoẻ tinh thần đã được cải thiện trong những năm gần đây.", "highlights": ["Awareness"] },
+        { "en": "Few people question the importance of clean water.", "vi": "Ít ai nghi ngờ tầm quan trọng của nước sạch.", "highlights": ["the importance"] },
+        { "en": "Better insulation increases the efficiency of the heating system.", "vi": "Cách nhiệt tốt hơn làm tăng hiệu quả của hệ thống sưởi.", "highlights": ["the efficiency"] }
+      ]
+    },
+    {
+      "headingVi": "Ghép cụm danh từ cho đúng",
+      "bodyVi": "Sau khi đổi sang danh từ, các từ xung quanh phải đổi theo. Trạng từ thành tính từ: prices rose sharply → a sharp rise in prices. Tân ngữ của động từ thường đi sau of: reduce waste → the reduction of waste.\nVới danh từ chỉ tăng giảm, dùng in để nói cái gì tăng giảm. Một số danh từ có giới từ hoặc cấu trúc riêng: reliance on, a decision to do, access to.\nĐừng lạm dụng. Câu toàn danh từ trừu tượng rất khó đọc; một, hai cụm trong một câu là đủ.",
+      "patterns": [
+        { "pattern": "a rise / fall / increase / improvement in + danh từ", "useVi": "Cái gì tăng, giảm, cải thiện" },
+        { "pattern": "the + danh từ + of + đối tượng", "useVi": "the destruction of forests" },
+        { "pattern": "a decision / failure / ability + to V", "useVi": "Danh từ giữ to V của từ gốc" },
+        { "pattern": "lead to / result in + danh từ", "useVi": "Nối nguyên nhân với kết quả" }
+      ],
+      "examples": [
+        { "en": "A sharp rise in fuel prices has affected everyone.", "vi": "Giá nhiên liệu tăng mạnh đã ảnh hưởng đến tất cả mọi người.", "highlights": ["A sharp rise in fuel prices"] },
+        { "en": "The destruction of forests threatens many species.", "vi": "Việc phá rừng đe doạ nhiều loài.", "highlights": ["The destruction of forests"] },
+        { "en": "The mayor defended the decision to raise bus fares.", "vi": "Thị trưởng bảo vệ quyết định tăng giá vé xe buýt.", "highlights": ["the decision to raise"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "There was an increase of the number of tourists.", "correct": "There was an increase in the number of tourists.", "explanationVi": "Nói cái gì tăng thì dùng in. Of chỉ đi với mức tăng: an increase of 10%." },
+    { "incorrect": "The develop of technology has changed our lives.", "correct": "The development of technology has changed our lives.", "explanationVi": "Sau the cần danh từ. Develop là động từ, danh từ là development." },
+    { "incorrect": "There was a sharply fall in sales.", "correct": "There was a sharp fall in sales.", "explanationVi": "Fall ở đây là danh từ nên cần tính từ sharp, không dùng trạng từ sharply." },
+    { "incorrect": "Success depends on the able of the team to work together.", "correct": "Success depends on the ability of the team to work together.", "explanationVi": "Sau the và trước of cần danh từ. Able là tính từ, danh từ là ability." }
+  ],
+  "ieltsTipVi": "Danh từ hoá rất tiện để nối câu: nêu một hành động ở câu trước, rồi gói lại thành danh từ ở câu sau. Ví dụ: \"Many cities have banned cars from their centres. This ban has improved air quality.\" Trong Task 1, luân phiên \"prices rose sharply\" và \"there was a sharp rise in prices\" giúp cấu trúc câu đa dạng hơn. Đừng nhồi vào mọi câu.",
+  "exercises": [
+    { "type": "choice", "prompt": "The company announced its ___ to move to a smaller building.", "options": ["decide", "decision", "decisive", "decisively"], "answer": 1, "explanationVi": "Sau its cần danh từ. Decision là danh từ của decide." },
+    { "type": "gap", "prompt": "The ___ of the new bridge took three years.", "cue": "construct", "accepted": ["construction"], "explanationVi": "Sau The và trước of cần danh từ: construct → construction." },
+    { "type": "gap", "prompt": "There has been a sharp rise ___ the cost of housing.", "cue": "giới từ", "accepted": ["in"], "explanationVi": "A rise in + thứ tăng lên. Of chỉ dùng trước mức tăng, ví dụ a rise of 5%." },
+    { "type": "choice", "taskVi": "Chọn câu viết lại đúng ngữ pháp và giữ nguyên nghĩa.", "prompt": "People are using more energy, and this has pushed prices up.", "options": ["The increase of use energy has led to higher prices.", "Higher prices have led to an increase in energy use.", "The increase in energy use has led to higher prices."], "answer": 2, "explanationVi": "\"The increase in energy use\" gói cả mệnh đề đầu thành một cụm danh từ. Câu mở đầu bằng Higher prices đảo ngược nguyên nhân và kết quả; The increase of use energy sai giới từ và trật tự từ." },
+    { "type": "gap", "prompt": "The ___ of clear road signs confused many drivers.", "cue": "danh từ của tính từ: absent", "accepted": ["absence"], "explanationVi": "Tính từ đuôi -ent thường đổi thành danh từ đuôi -ence: absent → absence." },
+    { "type": "choice", "prompt": "The city's heavy ___ on private cars causes traffic jams.", "options": ["reliance", "reliant", "rely", "reliable"], "answer": 0, "explanationVi": "Sau tính từ heavy cần danh từ. Danh từ của rely là reliance, đi với on." },
+    { "type": "choice", "taskVi": "Chọn câu diễn đạt việc giảm giá vé bằng một danh từ làm chủ ngữ.", "prompt": "Bốn cách nói về giá vé xe buýt:", "options": ["The council reduced bus fares, which helped local shops.", "When bus fares fell, local shops did better.", "Local shops did better because buses were cheaper.", "The reduction in bus fares helped local shops."], "answer": 3, "explanationVi": "Reduction là danh từ của reduce và làm chủ ngữ của helped. Các câu khác diễn đạt việc giảm giá bằng động từ hoặc tính từ." },
+    { "type": "gap", "prompt": "The ___ of electric cars has grown quickly in recent years.", "cue": "danh từ của tính từ: popular", "accepted": ["popularity"], "explanationVi": "Sau The và trước of cần danh từ: popular → popularity." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Ba câu đúng, một câu sai:", "options": ["The failure of the project surprised everyone.", "There was a significant improve in air quality.", "Her ability to explain complex ideas is impressive.", "The discovery of the error delayed the launch."], "answer": 1, "explanationVi": "Improve chỉ là động từ. Sau a significant cần danh từ: a significant improvement in air quality." },
+    { "type": "choice", "prompt": "___ led to long queues at the airport.", "options": ["The cancellation of several flights", "Several flights were cancelled", "Because several flights were cancelled", "Cancel several flights"], "answer": 0, "explanationVi": "Trước led cần một cụm danh từ làm chủ ngữ. Các lựa chọn khác là câu hoàn chỉnh, mệnh đề phụ hoặc động từ nguyên thể, không làm chủ ngữ ở đây được." }
+  ]
+}

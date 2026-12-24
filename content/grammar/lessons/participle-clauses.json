@@ -1,0 +1,79 @@
+{
+  "key": "participle-clauses",
+  "title": "Participle clauses",
+  "titleVi": "Mệnh đề phân từ",
+  "cefr": "C1",
+  "summaryVi": "Rút gọn câu bằng V-ing và V3 để viết gọn và trang trọng hơn, đồng thời tránh lỗi phân từ không khớp chủ ngữ.",
+  "sections": [
+    {
+      "headingVi": "Rút gọn mệnh đề quan hệ",
+      "bodyVi": "Khi đại từ quan hệ là chủ ngữ, bạn thường có thể bỏ nó cùng với be. Nghĩa chủ động dùng V-ing, nghĩa bị động dùng V3. Động từ thường cũng chuyển sang V-ing: anyone who wishes → anyone wishing.\nHãy hỏi: danh từ đó tự làm hay được/bị làm? Tiếng Việt nói \"sản phẩm làm ở Nhật\" không có \"được\", nên người học dễ viết nhầm products making in Japan.",
+      "patterns": [
+        { "pattern": "N + V-ing", "useVi": "Chủ động: the people who are waiting → the people waiting" },
+        { "pattern": "N + V3", "useVi": "Bị động: the car which was stolen → the car stolen" }
+      ],
+      "examples": [
+        { "en": "Anyone wishing to join the club should email the secretary.", "vi": "Ai muốn tham gia câu lạc bộ thì gửi email cho thư ký.", "highlights": ["wishing to join the club"] },
+        { "en": "The road leading to the village is very narrow.", "vi": "Con đường dẫn vào làng rất hẹp.", "highlights": ["leading to the village"] },
+        { "en": "The data collected in the survey will remain private.", "vi": "Dữ liệu thu thập trong khảo sát sẽ được giữ kín.", "highlights": ["collected in the survey"] }
+      ]
+    },
+    {
+      "headingVi": "Mệnh đề phân từ chỉ thời gian và lý do",
+      "bodyVi": "Khi hai mệnh đề có cùng chủ ngữ, bạn có thể thay mệnh đề có when, while, because, as bằng một mệnh đề phân từ.\nV-ing dùng cho nghĩa chủ động, V3 cho nghĩa bị động. Phủ định thì đặt not ở đầu: Not wanting to be late, ... Kiểu câu này chủ yếu dùng trong văn viết.",
+      "patterns": [
+        { "pattern": "V-ing ..., S + V", "useVi": "Chủ động: Living alone, she cooks for herself" },
+        { "pattern": "Not + V-ing ..., S + V", "useVi": "Phủ định, thường chỉ lý do" },
+        { "pattern": "V3 ..., S + V", "useVi": "Bị động: Surrounded by hills, the town is quiet" }
+      ],
+      "examples": [
+        { "en": "Walking through the market, I met an old classmate.", "vi": "Khi đi qua chợ, tôi gặp lại một người bạn học cũ.", "highlights": ["Walking through the market"] },
+        { "en": "Not wanting to wake the baby, he closed the door quietly.", "vi": "Không muốn làm em bé thức giấc, anh ấy khép cửa thật khẽ.", "highlights": ["Not wanting to wake the baby"] },
+        { "en": "Written in clear language, the report is easy to follow.", "vi": "Vì được viết bằng ngôn ngữ rõ ràng, bản báo cáo rất dễ hiểu.", "highlights": ["Written in clear language"] }
+      ]
+    },
+    {
+      "headingVi": "Having + V3: việc xong trước",
+      "bodyVi": "Dùng having + V3 khi muốn nói rõ một việc đã hoàn tất trước việc kia, hoặc là nguyên nhân từ trước. Dạng bị động là having been + V3.\nNếu hai việc xảy ra gần như cùng lúc, V-ing là đủ: Opening the door, he saw a parcel.",
+      "patterns": [
+        { "pattern": "Having + V3 ..., S + V", "useVi": "Sau khi đã làm xong, hoặc vì đã làm" },
+        { "pattern": "Having been + V3 ..., S + V", "useVi": "Sau khi đã được/bị..., hoặc vì đã được/bị..." }
+      ],
+      "examples": [
+        { "en": "Having finished her degree, she moved to Hanoi.", "vi": "Học xong đại học, cô ấy chuyển ra Hà Nội.", "highlights": ["Having finished her degree"] },
+        { "en": "Having been warned about the traffic, we left early.", "vi": "Vì đã được báo trước về tình hình giao thông, chúng tôi đi sớm.", "highlights": ["Having been warned about the traffic"] }
+      ]
+    },
+    {
+      "headingVi": "Tránh phân từ lạc chủ ngữ",
+      "bodyVi": "Chủ ngữ hiểu ngầm của mệnh đề phân từ phải chính là chủ ngữ của mệnh đề chính. Nếu không, câu sẽ có nghĩa buồn cười: Driving home, a dog ran across the road nghe như con chó đang lái xe.\nCó hai cách sửa: đổi chủ ngữ của mệnh đề chính, hoặc viết lại thành mệnh đề đầy đủ với when, while, because.",
+      "patterns": [
+        { "pattern": "V-ing ..., + người thực hiện V-ing + V", "useVi": "Driving home, I saw a dog" },
+        { "pattern": "While + S + V ..., S khác + V", "useVi": "Dùng khi hai chủ ngữ khác nhau: While I was driving home, a dog ran out" }
+      ],
+      "examples": [
+        { "en": "Looking out of the window, we saw a rainbow.", "vi": "Nhìn ra cửa sổ, chúng tôi thấy cầu vồng.", "highlights": ["Looking out of the window, we"] },
+        { "en": "While I was having a shower, the phone rang.", "vi": "Khi tôi đang tắm thì điện thoại reo.", "highlights": ["While I was having a shower"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "Cooking dinner, the lights went out.", "correct": "While I was cooking dinner, the lights went out.", "explanationVi": "Đèn không nấu ăn. Hai chủ ngữ khác nhau nên phải viết mệnh đề đầy đủ." },
+    { "incorrect": "The goods producing in this region are exported to Europe.", "correct": "The goods produced in this region are exported to Europe.", "explanationVi": "Hàng hóa được sản xuất, nghĩa bị động, nên dùng V3." },
+    { "incorrect": "The girl is talking to the teacher is my cousin.", "correct": "The girl talking to the teacher is my cousin.", "explanationVi": "Câu đã có động từ chính là is my cousin. Khi rút gọn phải bỏ is trước talking." },
+    { "incorrect": "Don't having enough money, he sold his car.", "correct": "Not having enough money, he sold his car.", "explanationVi": "Phủ định của mệnh đề phân từ là not + V-ing, không dùng don't." }
+  ],
+  "ieltsTipVi": "Trong Writing, mệnh đề phân từ giúp câu gọn và đa dạng hơn: people living in cities, the money spent on roads. Dạng rút gọn sau danh từ là an toàn và hữu ích nhất. Với mệnh đề phân từ ở đầu câu, hãy kiểm tra chủ ngữ ngay sau dấu phẩy có đúng là người thực hiện hành động không. Khi nói, dùng câu đầy đủ với when hay because tự nhiên hơn.",
+  "exercises": [
+    { "type": "choice", "prompt": "The man ___ next to the window is our new manager.", "options": ["sitting", "sits", "is sitting", "who sitting"], "answer": 0, "explanationVi": "Rút gọn của who is sitting là sitting. Bỏ cả who và is, không bỏ một nửa." },
+    { "type": "choice", "prompt": "Shoes ___ in this factory are sold all over the world.", "options": ["making", "make", "made", "are made"], "answer": 2, "explanationVi": "Giày được làm ra, nghĩa bị động, nên dùng V3. Are made sẽ làm câu có hai động từ chính." },
+    { "type": "gap", "prompt": "The bridge ___ by last year's storm is open again.", "cue": "damage (one word)", "accepted": ["damaged"], "explanationVi": "Cây cầu bị bão làm hỏng: rút gọn của which was damaged là damaged." },
+    { "type": "gap", "prompt": "___ tired after the long flight, she went straight to bed.", "cue": "feel (one word)", "accepted": ["Feeling"], "explanationVi": "She vừa là người thấy mệt vừa là người đi ngủ, nghĩa chủ động, nên dùng V-ing." },
+    { "type": "choice", "prompt": "___ what to say, he stayed silent.", "options": ["Didn't know", "Not known", "Don't knowing", "Not knowing"], "answer": 3, "explanationVi": "Lý do ở dạng phủ định: not + V-ing." },
+    { "type": "gap", "prompt": "___ in 1911, the building is now a museum.", "cue": "build (one word)", "accepted": ["Built"], "explanationVi": "Tòa nhà được xây, nghĩa bị động, nên mở đầu bằng V3." },
+    { "type": "choice", "prompt": "___ the contract, the two directors shook hands and left.", "options": ["Signed", "Having signed", "Have signed", "Being signed"], "answer": 1, "explanationVi": "Họ ký xong rồi mới bắt tay: having + V3. Signed là bị động, mà hai giám đốc là người ký." },
+    { "type": "gap", "taskVi": "Viết lại câu bằng mệnh đề phân từ hoàn thành (hai từ).", "prompt": "Because he had lost his key, he had to call his landlord. → ___ his key, he had to call his landlord.", "cue": "have / lose", "accepted": ["Having lost"], "explanationVi": "Việc mất chìa khóa xảy ra trước và là nguyên nhân: having + V3." },
+    { "type": "choice", "taskVi": "Chọn câu đúng.", "prompt": "Bạn đang đi bộ đi làm thì trời mưa:", "options": ["Walked to work, I got caught in the rain.", "Walking to work, I got caught in the rain.", "Walking to work, the rain started.", "Walking to work, my umbrella broke in the rain."], "answer": 1, "explanationVi": "Người đi bộ là I nên I phải là chủ ngữ của mệnh đề chính. The rain và my umbrella không đi bộ. Walked thì sai dạng: nghĩa chủ động cần V-ing." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Một trong bốn câu dưới đây có phân từ không khớp chủ ngữ:", "options": ["Opening the fridge, the milk smelled bad.", "Having checked the figures, she sent the report.", "Painted white, the room looks bigger.", "The passengers waiting at gate 12 were tired."], "answer": 0, "explanationVi": "Sữa không mở tủ lạnh. Viết: Opening the fridge, I noticed that the milk smelled bad." }
+  ]
+}

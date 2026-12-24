@@ -29,6 +29,7 @@ Read `AGENTS.md` too: this is Next.js 16 — check `node_modules/next/dist/docs/
 | Prisma client / migrations                 | `pnpm db:generate`, `pnpm db:migrate` (deploy), `pnpm db:migrate:dev` (create)           |
 | Seed (idempotent)                          | `pnpm db:seed`                                                                           |
 | Validate seed content                      | `pnpm db:validate` (`--verbose`), report: `pnpm db:report`                               |
+| Validate grammar lessons                   | `pnpm grammar:validate [files]` (guide: `content/grammar/AUTHORING_GUIDE.md`)            |
 | Types / lint / format                      | `pnpm typecheck`, `pnpm lint`, `pnpm format`                                             |
 | Unit / integration tests                   | `pnpm test`, `pnpm test:integration` (`INTEGRATION_DB_NAME=x.db` for a separate test DB) |
 | E2E (builds if needed)                     | `pnpm test:e2e` (visual capture: `pnpm test:visual`)                                     |

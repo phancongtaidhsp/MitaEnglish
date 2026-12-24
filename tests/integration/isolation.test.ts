@@ -54,6 +54,7 @@ const PER_USER: Record<string, Where> = {
   learningSession: byUser,
   learningSessionItem: (userId) => ({ session: { userId } }),
   dailyProgress: byUser,
+  grammarProgress: byUser,
   xpEvent: byUser,
   userAchievement: byUser,
   aIConversation: byUser,

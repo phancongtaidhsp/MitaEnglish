@@ -4,7 +4,7 @@ import { writeSafetyBackup } from "@/server/backup/service";
 /**
  * "Start from the beginning": erase one learner's learning progress so their journey restarts at zero.
  *
- * Removed: flashcards and their review history, practice attempts, learning sessions, daily statistics,
+ * Removed: flashcards and their review history, practice attempts, learning sessions, daily statistics, grammar progress,
  * XP and achievements, and the learning fields of every word's progress (learned, known, status,
  * accuracy, schedule). Kept: the account, settings and profile, private vocabulary, collections,
  * AI tutor conversations, and per-word preferences (favourite, personal notes, source context,
@@ -22,6 +22,7 @@ export async function resetLearningProgress(userId: string): Promise<{ safetyBac
         await tx.exerciseAttempt.deleteMany({ where: { userId } });
         await tx.learningSession.deleteMany({ where: { userId } });
         await tx.dailyProgress.deleteMany({ where: { userId } });
+        await tx.grammarProgress.deleteMany({ where: { userId } });
         await tx.xpEvent.deleteMany({ where: { userId } });
         await tx.userAchievement.deleteMany({ where: { userId } });
         // Rows that only carried learning state go; rows with a preference keep it, with learning reset.

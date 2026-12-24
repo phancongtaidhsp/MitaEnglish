@@ -1,0 +1,91 @@
+{
+  "key": "reported-speech",
+  "title": "Reported speech",
+  "titleVi": "Câu tường thuật",
+  "cefr": "B2",
+  "summaryVi": "Kể lại lời người khác: lùi thì, đổi từ chỉ thời gian, tường thuật câu hỏi và chọn đúng cấu trúc sau suggest, deny, advise.",
+  "sections": [
+    {
+      "headingVi": "Lùi thì khi động từ tường thuật ở quá khứ",
+      "bodyVi": "Khi kể lại bằng said hoặc told, động từ trong lời nói thường lùi một bậc về quá khứ. Tiếng Việt giữ nguyên động từ nên bước này rất dễ quên. Could, would, should, might giữ nguyên.\nNếu điều được nói vẫn đúng đến bây giờ, không bắt buộc lùi thì: He said he lives in Hue hoặc he lived in Hue đều được. Nếu lời nói đã cũ hoặc không còn đúng, hãy lùi thì.\nTell cần người nghe ngay sau (told me); say thì không (said, hoặc said to me).",
+      "patterns": [
+        { "pattern": "am / is / are → was / were", "useVi": "Hiện tại thành quá khứ: \"I'm tired\" → she said she was tired" },
+        { "pattern": "hiện tại đơn → quá khứ đơn", "useVi": "\"I need help\" → he said he needed help" },
+        { "pattern": "quá khứ đơn, hiện tại hoàn thành → had + V3", "useVi": "\"I've lost it\", \"I lost it\" → she said she had lost it" },
+        { "pattern": "will → would, can → could, must → had to", "useVi": "Động từ khuyết thiếu cũng lùi" },
+        { "pattern": "say (that) ... / tell + người + (that) ...", "useVi": "Tell luôn cần người nghe, say thì không" }
+      ],
+      "examples": [
+        { "en": "She said she was too tired to cook.", "vi": "Cô ấy nói mệt quá không nấu ăn nổi.", "highlights": ["said she was"] },
+        { "en": "He told me that he had lost his keys.", "vi": "Anh ấy bảo tôi là đã làm mất chìa khóa.", "highlights": ["told me that he had lost"] },
+        { "en": "The doctor said the results would take a week.", "vi": "Bác sĩ nói một tuần mới có kết quả.", "highlights": ["said the results would take"] },
+        { "en": "Our teacher told us that water expands when it freezes.", "vi": "Thầy giáo nói với chúng tôi là nước nở ra khi đóng băng.", "highlights": ["told us that water expands"] }
+      ]
+    },
+    {
+      "headingVi": "Đổi từ chỉ thời gian và nơi chốn",
+      "bodyVi": "Khi bạn kể lại vào lúc khác hoặc ở chỗ khác, tomorrow, yesterday, here không còn đúng nữa nên phải đổi theo góc nhìn của người kể. Đại từ cũng đổi theo: \"my car\" thành his car.\nNếu bạn kể lại ngay trong ngày thì không cần đổi.",
+      "patterns": [
+        { "pattern": "tomorrow → the next day / the following day", "useVi": "Ngày sau hôm nói" },
+        { "pattern": "yesterday → the day before / the previous day", "useVi": "Ngày trước hôm nói" },
+        { "pattern": "today → that day; now → then", "useVi": "Thời điểm nói" },
+        { "pattern": "next week → the following week; ago → before", "useVi": "Khoảng thời gian" },
+        { "pattern": "here → there; this → that", "useVi": "Nơi chốn, vật được nhắc tới" }
+      ],
+      "examples": [
+        { "en": "In his last email, he promised he would call me the next day, but he never did.", "vi": "Trong email cuối, anh ấy hứa hôm sau sẽ gọi cho tôi, nhưng chẳng bao giờ gọi.", "highlights": ["the next day"] },
+        { "en": "When we met in Hue, she said she had arrived the day before.", "vi": "Lúc chúng tôi gặp nhau ở Huế, cô ấy nói là mới đến hôm trước.", "highlights": ["had arrived the day before"] }
+      ]
+    },
+    {
+      "headingVi": "Tường thuật câu hỏi và mệnh lệnh",
+      "bodyVi": "Câu hỏi được kể lại không còn là câu hỏi nữa: chủ ngữ đứng trước động từ, bỏ do/does/did và bỏ dấu hỏi. Câu hỏi yes/no thì thêm if hoặc whether.\nVới lời yêu cầu, ra lệnh, dùng ask/tell + người + to + động từ. Dạng phủ định đặt not trước to.",
+      "patterns": [
+        { "pattern": "ask (+ người) + từ để hỏi + chủ ngữ + động từ", "useVi": "Câu hỏi có what, where, when..." },
+        { "pattern": "ask (+ người) + if / whether + chủ ngữ + động từ", "useVi": "Câu hỏi yes/no" },
+        { "pattern": "tell / ask + người + (not) to + động từ", "useVi": "Yêu cầu, mệnh lệnh" }
+      ],
+      "examples": [
+        { "en": "The officer asked me where I was staying.", "vi": "Nhân viên an ninh hỏi tôi đang ở đâu.", "highlights": ["asked me where I was staying"] },
+        { "en": "The waiter asked whether we had booked a table.", "vi": "Người phục vụ hỏi chúng tôi đã đặt bàn chưa.", "highlights": ["asked whether we had booked"] },
+        { "en": "The guide told us not to touch the paintings.", "vi": "Hướng dẫn viên dặn chúng tôi không chạm vào tranh.", "highlights": ["told us not to touch"] }
+      ]
+    },
+    {
+      "headingVi": "Động từ tường thuật: suggest, deny, advise...",
+      "bodyVi": "Thay vì dùng say mãi, chọn động từ nói rõ ý định của người nói. Mỗi động từ có cấu trúc riêng, phải học cả cụm.\nChú ý suggest: tiếng Việt nói \"gợi ý tôi làm\", nhưng tiếng Anh không có suggest me to do.",
+      "patterns": [
+        { "pattern": "suggest / deny / admit + V-ing", "useVi": "Gợi ý, phủ nhận, thừa nhận làm việc gì" },
+        { "pattern": "suggest that + chủ ngữ + (should) + động từ nguyên mẫu", "useVi": "Gợi ý người khác làm gì" },
+        { "pattern": "advise / remind / warn + người + (not) to + động từ", "useVi": "Khuyên, nhắc, cảnh báo ai" },
+        { "pattern": "promise / refuse / offer / agree + to + động từ", "useVi": "Hứa, từ chối, đề nghị giúp, đồng ý" }
+      ],
+      "examples": [
+        { "en": "My colleague suggested taking the stairs.", "vi": "Đồng nghiệp của tôi gợi ý đi cầu thang bộ.", "highlights": ["suggested taking"] },
+        { "en": "He denied breaking the window.", "vi": "Cậu ấy chối là không làm vỡ cửa sổ.", "highlights": ["denied breaking"] },
+        { "en": "The dentist advised me to eat less sugar.", "vi": "Nha sĩ khuyên tôi ăn ít đường lại.", "highlights": ["advised me to eat"] },
+        { "en": "She refused to sign the agreement.", "vi": "Cô ấy từ chối ký thỏa thuận.", "highlights": ["refused to sign"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "She said me that she was busy.", "correct": "She told me that she was busy.", "explanationVi": "Say không đi thẳng với người nghe. Dùng tell + người, hoặc said (that)." },
+    { "incorrect": "He asked me where did I live.", "correct": "He asked me where I lived.", "explanationVi": "Câu hỏi tường thuật không đảo trợ động từ: chủ ngữ đứng trước động từ." },
+    { "incorrect": "My friend suggested me to see a doctor.", "correct": "My friend suggested that I see a doctor.", "explanationVi": "Suggest không đi với người + to. Dùng suggest that + mệnh đề, hoặc suggest + V-ing." },
+    { "incorrect": "The manager told us don't use our phones.", "correct": "The manager told us not to use our phones.", "explanationVi": "Mệnh lệnh phủ định được tường thuật bằng not to + động từ." },
+    { "incorrect": "The man denied to take the money.", "correct": "The man denied taking the money.", "explanationVi": "Sau deny là V-ing, không phải to + động từ." }
+  ],
+  "ieltsTipVi": "Speaking Part 2 hay yêu cầu kể về một lời khuyên hoặc một cuộc trò chuyện. Dùng advised me to, suggested, warned me not to thay cho said liên tục sẽ giúp bạn ghi điểm cả từ vựng lẫn ngữ pháp. Trong Writing Task 2, tránh kể lời cá nhân; nếu cần nêu ý kiến người khác, viết Some people argue that ... và giữ thì hiện tại.",
+  "exercises": [
+    { "type": "choice", "prompt": "Linh ___ me that the meeting had been cancelled.", "options": ["said", "told", "explained", "spoke"], "answer": 1, "explanationVi": "Chỉ tell đi thẳng với người nghe. Said và explained cần to me." },
+    { "type": "gap", "taskVi": "Kể lại câu nói, nhớ lùi thì.", "prompt": "\"I am too busy to come out tonight.\" → Last Friday, Tom said he ___ too busy to come out that night.", "cue": "be", "accepted": ["was"], "explanationVi": "Said ở quá khứ và chuyện đã qua, nên am lùi thành was." },
+    { "type": "choice", "prompt": "At the interview last month, they asked me ___.", "options": ["where did I work", "where do I work", "where I worked", "where was I working"], "answer": 2, "explanationVi": "Câu hỏi tường thuật dùng trật tự chủ ngữ + động từ, không có did và không đảo ngữ." },
+    { "type": "choice", "prompt": "When I met Hoa two years ago, she told me she would move house ___.", "options": ["the following week", "next week", "tomorrow", "yesterday"], "answer": 0, "explanationVi": "Lời nói từ hai năm trước nên next week phải đổi thành the following week. Next week là tuần sau tính từ bây giờ." },
+    { "type": "gap", "taskVi": "Kể lại câu nói, nhớ lùi thì.", "prompt": "\"I have sold my motorbike.\" → When we spoke last year, he said he ___ his motorbike.", "cue": "sell", "accepted": ["had sold", "'d sold"], "explanationVi": "Hiện tại hoàn thành (have sold) lùi thành had + V3." },
+    { "type": "choice", "prompt": "The student denied ___ the answers from a website.", "options": ["to copy", "copy", "copied", "copying"], "answer": 3, "explanationVi": "Sau deny là V-ing." },
+    { "type": "gap", "taskVi": "Kể lại lời dặn.", "prompt": "\"Don't move your arm.\" → The nurse told me ___ my arm.", "cue": "not / to / move", "accepted": ["not to move", "to not move"], "explanationVi": "Mệnh lệnh phủ định: tell + người + not to + động từ." },
+    { "type": "choice", "prompt": "It was hot, so Mai suggested ___ to the beach.", "options": ["to go", "us to go", "going", "go"], "answer": 2, "explanationVi": "Suggest + V-ing. Không dùng suggest to do hoặc suggest somebody to do." },
+    { "type": "gap", "taskVi": "Kể lại câu hỏi.", "prompt": "\"Do you have any children?\" → The woman next to me asked ___ I had any children.", "cue": "one word: a yes/no question", "accepted": ["if", "whether"], "explanationVi": "Câu hỏi yes/no được nối bằng if hoặc whether, bỏ do." },
+    { "type": "choice", "taskVi": "Chọn câu tường thuật đúng.", "prompt": "\"You should talk to a lawyer.\"", "options": ["My aunt advised me to talk to a lawyer.", "My aunt suggested me to talk to a lawyer.", "My aunt said me to talk to a lawyer.", "My aunt advised me talk to a lawyer."], "answer": 0, "explanationVi": "Advise + người + to + động từ. Suggest và say không dùng được với cấu trúc này." }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "key": "articles",
+  "title": "Articles: a, an, the and no article",
+  "titleVi": "Mạo từ: a, an, the và không dùng mạo từ",
+  "cefr": "B1",
+  "summaryVi": "Chọn đúng a/an, the hoặc bỏ trống trước danh từ. Tiếng Việt không có mạo từ, nên đây là lỗi người Việt gặp nhiều nhất khi viết.",
+  "sections": [
+    {
+      "headingVi": "a / an: một người hoặc vật chưa xác định",
+      "bodyVi": "Dùng a/an trước danh từ đếm được số ít khi người nghe chưa biết đó là người hay vật nào, thường là khi nhắc đến lần đầu. Danh từ đếm được số ít không bao giờ đứng một mình: luôn cần a/an, the hoặc một từ như my, this.\nChọn a hay an theo âm đầu, không theo chữ cái: a university (âm /j/), an hour (chữ h câm).",
+      "patterns": [
+        { "pattern": "a + phụ âm: a report, a university", "useVi": "Nhắc đến lần đầu, hoặc nói về một cái bất kỳ" },
+        { "pattern": "an + nguyên âm: an issue, an hour", "useVi": "Như trên, khi từ đứng ngay sau bắt đầu bằng âm nguyên âm" },
+        { "pattern": "be + a/an + nghề nghiệp", "useVi": "Nói ai đó làm nghề gì" }
+      ],
+      "examples": [
+        { "en": "We found a bug in the payment page this morning.", "vi": "Sáng nay chúng tôi phát hiện một lỗi ở trang thanh toán.", "highlights": ["a bug"] },
+        { "en": "My sister is an accountant in Da Nang.", "vi": "Chị tôi là kế toán ở Đà Nẵng.", "highlights": ["an accountant"] },
+        { "en": "The meeting lasted for an hour.", "vi": "Cuộc họp kéo dài một tiếng.", "highlights": ["an hour"] }
+      ]
+    },
+    {
+      "headingVi": "the: cả hai bên đều biết là cái nào",
+      "bodyVi": "Dùng the khi người nghe biết chính xác bạn nói về cái nào: đã nhắc trước đó, chỉ có một, hoặc được xác định bằng cụm từ theo sau (the cost of living). Dùng the với so sánh nhất và số thứ tự.",
+      "patterns": [
+        { "pattern": "the + danh từ + of ...", "useVi": "Cụm sau xác định rõ danh từ" },
+        { "pattern": "the + so sánh nhất / first, second", "useVi": "Chỉ có một đối tượng như vậy" }
+      ],
+      "examples": [
+        { "en": "I bought a laptop and a monitor, but the monitor arrived broken.", "vi": "Tôi mua một chiếc laptop và một màn hình, nhưng màn hình bị vỡ khi giao đến.", "highlights": ["the monitor"] },
+        { "en": "The cost of living has risen sharply in large cities.", "vi": "Chi phí sinh hoạt đã tăng mạnh ở các thành phố lớn.", "highlights": ["The cost of living"] },
+        { "en": "This is the most useful feature in the new version.", "vi": "Đây là tính năng hữu ích nhất trong phiên bản mới.", "highlights": ["the most useful feature"] }
+      ]
+    },
+    {
+      "headingVi": "Không dùng mạo từ: nói chung",
+      "bodyVi": "Khi nói chung về mọi người, mọi vật hoặc một khái niệm, dùng danh từ số nhiều hoặc danh từ không đếm được mà không có mạo từ. Đây là trường hợp rất hay gặp trong IELTS Writing Task 2.",
+      "patterns": [
+        { "pattern": "danh từ số nhiều, không mạo từ", "useVi": "Nói về cả nhóm: Children need sleep" },
+        { "pattern": "danh từ không đếm được, không mạo từ", "useVi": "Nói về khái niệm chung: Education matters" }
+      ],
+      "examples": [
+        { "en": "Teenagers spend too much time on social media.", "vi": "Thanh thiếu niên dành quá nhiều thời gian cho mạng xã hội.", "highlights": ["Teenagers", "social media"] },
+        { "en": "Pollution is a serious problem in many countries.", "vi": "Ô nhiễm là một vấn đề nghiêm trọng ở nhiều quốc gia.", "highlights": ["Pollution"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "She is engineer.", "correct": "She is an engineer.", "explanationVi": "Trước tên nghề nghiệp số ít phải có a/an, dù tiếng Việt chỉ nói \"là kỹ sư\"." },
+    { "incorrect": "The education is important for the children.", "correct": "Education is important for children.", "explanationVi": "Đang nói chung về giáo dục và trẻ em nên không dùng the." },
+    { "incorrect": "He works for an European company.", "correct": "He works for a European company.", "explanationVi": "European bắt đầu bằng âm /j/ (phụ âm), nên dùng a." }
+  ],
+  "ieltsTipVi": "Trong Writing Task 2, bạn thường nói về cả nhóm người hoặc khái niệm chung: viết \"Young people\", \"Technology\", \"Governments\" mà không có the. Khi soát bài, tìm từng danh từ đếm được số ít và kiểm tra xem phía trước đã có a, an, the hoặc my, this chưa.",
+  "exercises": [
+    { "type": "choice", "prompt": "My brother is ___ architect.", "options": ["a", "an", "the", "(no article)"], "answer": 1, "explanationVi": "Nghề nghiệp số ít cần a/an. Architect bắt đầu bằng âm nguyên âm nên dùng an." },
+    { "type": "choice", "prompt": "In general, ___ exercise is good for your health.", "options": ["an", "the", "a", "(no article)"], "answer": 3, "explanationVi": "Exercise ở đây là danh từ không đếm được, nói chung về việc tập luyện, nên không dùng mạo từ." },
+    { "type": "choice", "prompt": "There is a café and a bookshop on my street. ___ café opens at seven.", "options": ["The", "A", "An", "(no article)"], "answer": 0, "explanationVi": "Quán cà phê đã được nhắc ở câu trước nên lần này dùng the." },
+    { "type": "gap", "prompt": "She has ___ university degree in physics.", "cue": "a / an / the", "accepted": ["a"], "explanationVi": "University bắt đầu bằng âm /j/, là phụ âm, nên dùng a." },
+    { "type": "choice", "taskVi": "Chọn câu đúng.", "prompt": "Nói chung về người trẻ và công nghệ:", "options": ["The young people often adapt to the technology quickly.", "Young people often adapt to a technology quickly.", "Young people often adapt to technology quickly."], "answer": 2, "explanationVi": "Khi nói chung, danh từ số nhiều (young people) và danh từ không đếm được (technology) không cần mạo từ." },
+    { "type": "gap", "prompt": "This is ___ best restaurant in the city.", "cue": "a / an / the", "accepted": ["the"], "explanationVi": "So sánh nhất luôn đi với the." },
+    { "type": "choice", "prompt": "___ quality of the air in this area has improved.", "options": ["A", "The", "(no article)"], "answer": 1, "explanationVi": "Cụm \"of the air in this area\" xác định rõ là chất lượng nào, nên dùng the." },
+    { "type": "gap", "prompt": "It took me ___ hour to fix the server.", "cue": "a / an / the", "accepted": ["an"], "explanationVi": "Chữ h trong hour câm, từ bắt đầu bằng âm nguyên âm nên dùng an." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Ba câu đúng, một câu sai:", "options": ["I need a new keyboard.", "She sent me an email.", "He is good developer.", "Water boils at 100 degrees Celsius."], "answer": 2, "explanationVi": "Developer là danh từ đếm được số ít nên cần a: He is a good developer." },
+    { "type": "gap", "prompt": "Neil Armstrong was ___ first person to walk on the Moon.", "cue": "a / an / the", "accepted": ["the"], "explanationVi": "Số thứ tự (first) đi với the vì chỉ có một người đầu tiên." }
+  ]
+}

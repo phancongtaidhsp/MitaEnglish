@@ -1,9 +1,10 @@
-import { ChevronRight, Flag } from "lucide-react";
+import { ChevronRight, Flag, SpellCheck } from "lucide-react";
 import Link from "next/link";
 import { PageContainer, PageHeader, Section } from "@/components/common/page";
 import { DailyStart } from "@/components/learn/start-session";
 import { Progress } from "@/components/ui/progress";
 import { requirePageUser } from "@/server/auth/current-user";
+import { getGrammarOverview } from "@/server/grammar/service";
 import { getLearningJourney, listLearningDays } from "@/server/progress/journey";
 import { getResumableSession, planDailySession } from "@/server/session/service";
 import { formatDayKey } from "@/lib/format";
@@ -21,11 +22,12 @@ const plural = (n: number, word: string) => `${n.toLocaleString("en-US")} ${word
 
 export default async function LearnPage() {
   const user = await requirePageUser();
-  const [plan, resumable, journey, days] = await Promise.all([
+  const [plan, resumable, journey, days, grammar] = await Promise.all([
     planDailySession(user.id),
     getResumableSession(user.id),
     getLearningJourney(user),
     listLearningDays(user),
+    getGrammarOverview(user.id),
   ]);
   const hasWork = plan.newCount > 0 || plan.reviewCount > 0;
   const resumeDaily = resumable?.type === "DAILY" ? resumable : null;
@@ -66,6 +68,22 @@ export default async function LearnPage() {
             </p>
           )}
         </Section>
+
+        {grammar.next && (
+          <Link
+            href={`/grammar/${grammar.next.key}`}
+            className="bg-card hover:bg-muted/50 flex items-center gap-3 rounded-2xl border p-4 transition-colors sm:p-5"
+          >
+            <SpellCheck className="text-primary size-5 shrink-0" />
+            <div className="min-w-0 flex-1">
+              <div className="text-[14.5px] font-medium">
+                {grammar.next.state === "NEW" ? "Grammar: next lesson" : "Grammar: time to review"}
+              </div>
+              <div className="text-muted-foreground truncate text-[13.5px]">{grammar.next.titleVi}</div>
+            </div>
+            <ChevronRight className="text-muted-foreground size-4 shrink-0" />
+          </Link>
+        )}
 
         <Section title="Your journey" description="Every word in the library, learned day by day.">
           <div className="flex items-baseline justify-between gap-3">

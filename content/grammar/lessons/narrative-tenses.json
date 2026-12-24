@@ -1,0 +1,67 @@
+{
+  "key": "narrative-tenses",
+  "title": "Narrative tenses: past simple, past continuous, past perfect",
+  "titleVi": "Các thì kể chuyện: quá khứ đơn, quá khứ tiếp diễn, quá khứ hoàn thành",
+  "cefr": "B2",
+  "summaryVi": "Kể một câu chuyện rõ ràng: việc nào xảy ra lần lượt, việc nào đang diễn ra làm nền, việc nào đã xảy ra trước đó.",
+  "sections": [
+    {
+      "headingVi": "Quá khứ đơn: các sự việc chính, lần lượt",
+      "bodyVi": "Quá khứ đơn là khung của câu chuyện. Dùng nó cho các việc nối tiếp nhau: việc này xong rồi đến việc kia. Khi bạn kể đúng thứ tự thời gian thì chỉ cần thì này, không cần quá khứ hoàn thành.\nTiếng Việt thường chỉ cần nói \"hôm qua\" một lần rồi để động từ như cũ. Tiếng Anh thì mọi động từ trong câu chuyện đều phải ở quá khứ.",
+      "patterns": [
+        { "pattern": "V2, V2 and V2", "useVi": "Các việc xảy ra lần lượt" },
+        { "pattern": "When + V2, V2", "useVi": "Việc này xảy ra, rồi ngay sau đó đến việc kia" }
+      ],
+      "examples": [
+        { "en": "He locked the shop, got on his motorbike and rode home.", "vi": "Anh ấy khóa cửa tiệm, lên xe máy rồi chạy về nhà.", "highlights": ["locked", "got on", "rode"] },
+        { "en": "When the teacher came in, everyone stood up.", "vi": "Khi thầy giáo bước vào, mọi người đứng dậy.", "highlights": ["came in", "stood up"] }
+      ]
+    },
+    {
+      "headingVi": "Quá khứ tiếp diễn: phần nền của câu chuyện",
+      "bodyVi": "Dùng was/were + V-ing cho việc đang diễn ra dở dang vào một thời điểm trong quá khứ. Thường có một việc ngắn xen vào, và việc ngắn đó dùng quá khứ đơn: \"I was having a shower when the phone rang\".\nThì này cũng dùng để tả bối cảnh lúc mở đầu: trời đang mưa, mọi người đang làm gì.\nĐộng từ trạng thái như know, want, need vẫn dùng dạng đơn: \"I knew\", không phải \"I was knowing\".",
+      "patterns": [
+        { "pattern": "was / were + V-ing + when + V2", "useVi": "Việc đang diễn ra thì việc khác xen vào" },
+        { "pattern": "While + was / were + V-ing, V2", "useVi": "Trong lúc đang làm việc này thì việc kia xảy ra" }
+      ],
+      "examples": [
+        { "en": "I was walking home when I heard a strange noise.", "vi": "Tôi đang đi bộ về nhà thì nghe thấy một tiếng động lạ.", "highlights": ["was walking", "heard"] },
+        { "en": "While she was giving her talk, the projector broke down.", "vi": "Cô ấy đang thuyết trình thì máy chiếu bị hỏng.", "highlights": ["was giving", "broke down"] },
+        { "en": "The sun was shining and people were eating ice cream on the beach.", "vi": "Trời nắng đẹp, mọi người ngồi ăn kem trên bãi biển.", "highlights": ["was shining", "were eating"] }
+      ]
+    },
+    {
+      "headingVi": "Quá khứ hoàn thành: chuyện xảy ra trước đó",
+      "bodyVi": "Khi đang kể ở quá khứ mà muốn nhắc lại một việc đã xảy ra trước đó nữa, dùng had + V3. So sánh: \"When I arrived, she left\" (tôi đến rồi cô ấy mới đi) và \"When I arrived, she had left\" (cô ấy đi trước, tôi không gặp).\nThì này hay đi với by the time, already, never before, because. Đừng dùng had cho mọi việc trong quá khứ: chỉ dùng khi cần nói rõ việc nào xảy ra trước. Với before và after, thứ tự đã rõ nên quá khứ đơn cũng được.",
+      "patterns": [
+        { "pattern": "had + V3", "useVi": "Việc xảy ra trước một việc khác trong quá khứ" },
+        { "pattern": "By the time + V2, had + V3", "useVi": "Đến lúc đó thì việc kia đã xong" },
+        { "pattern": "V2 + because + had + V3", "useVi": "Nguyên nhân xảy ra trước kết quả" }
+      ],
+      "examples": [
+        { "en": "I couldn't pay because I had left my wallet at home.", "vi": "Tôi không trả tiền được vì đã để quên ví ở nhà.", "highlights": ["had left"] },
+        { "en": "By the time the firefighters arrived, the neighbours had put out the fire.", "vi": "Khi lính cứu hỏa đến nơi thì hàng xóm đã dập xong lửa.", "highlights": ["had put out"] },
+        { "en": "She was excited because she had never seen snow before.", "vi": "Cô ấy rất háo hức vì trước đó chưa từng thấy tuyết.", "highlights": ["had never seen"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "Yesterday I go to the market and buy some fish.", "correct": "Yesterday I went to the market and bought some fish.", "explanationVi": "Có yesterday rồi vẫn phải chia mọi động từ ở quá khứ." },
+    { "incorrect": "I watched TV when suddenly the lights went out, so I missed the end of the film.", "correct": "I was watching TV when suddenly the lights went out, so I missed the end of the film.", "explanationVi": "Việc xem TV đang dở dang thì mất điện, nên dùng quá khứ tiếp diễn." },
+    { "incorrect": "When we arrived, the shop has already closed.", "correct": "When we arrived, the shop had already closed.", "explanationVi": "Câu chuyện ở quá khứ nên việc xảy ra trước dùng had, không dùng has." },
+    { "incorrect": "They was sleeping when the storm hit.", "correct": "They were sleeping when the storm hit.", "explanationVi": "They, we, you đi với were." }
+  ],
+  "ieltsTipVi": "Speaking Part 2 thường yêu cầu kể một trải nghiệm. Hãy mở bằng bối cảnh (\"I was travelling with two friends...\"), kể các sự việc chính bằng quá khứ đơn, rồi thêm một câu quá khứ hoàn thành để giải thích (\"I had never done that before\"). Dùng đủ ba thì như vậy giúp tăng điểm Grammatical Range mà vẫn tự nhiên.",
+  "exercises": [
+    { "type": "choice", "prompt": "She came in, ___ her coat and sat down by the window.", "options": ["takes off", "was taking off", "took off", "had taken off"], "answer": 2, "explanationVi": "Ba việc xảy ra lần lượt nên đều dùng quá khứ đơn." },
+    { "type": "gap", "prompt": "First he checked the cables, and then he ___ the computer.", "cue": "restart", "accepted": ["restarted"], "explanationVi": "First... then kể các việc theo thứ tự nên chỉ cần quá khứ đơn." },
+    { "type": "choice", "prompt": "I ___ dinner when the power went off, so I had to finish it by candlelight.", "options": ["was cooking", "cooked", "had cooked", "have cooked"], "answer": 0, "explanationVi": "Đang nấu dở thì mất điện (phải nấu nốt sau đó) nên dùng quá khứ tiếp diễn." },
+    { "type": "choice", "prompt": "A: What ___ when I called you last night? B: I was cleaning the bathroom.", "options": ["did you do", "were you doing", "you were doing", "are you doing"], "answer": 1, "explanationVi": "Hỏi việc đang diễn ra lúc gọi điện nên dùng were you doing. Câu trả lời cũng ở quá khứ tiếp diễn." },
+    { "type": "gap", "prompt": "The students ___ an exam when the fire alarm rang, so they had to stop writing and leave the room.", "cue": "take / past simple, past continuous or past perfect", "accepted": ["were taking"], "explanationVi": "Bài thi đang dở dang thì chuông báo cháy reo, nên dùng were + V-ing." },
+    { "type": "choice", "prompt": "When we got to the cinema, the film ___, so we missed the first ten minutes.", "options": ["started", "was starting", "has started", "had started"], "answer": 3, "explanationVi": "Phim bắt đầu trước khi họ đến nên dùng had + V3. \"Started\" nghĩa là họ đến rồi phim mới bắt đầu, vậy thì không lỡ mười phút đầu." },
+    { "type": "gap", "prompt": "Hoa was nervous on the plane because she ___ before.", "cue": "never / fly", "accepted": ["had never flown", "'d never flown"], "explanationVi": "Tính đến lúc đó trong quá khứ cô ấy chưa từng đi máy bay nên dùng had never + V3. V3 của fly là flown." },
+    { "type": "choice", "taskVi": "Câu nào diễn tả đúng tình huống?", "prompt": "Cô ấy đến quá muộn nên không dự được phút nào của cuộc họp.", "options": ["When she arrived, the meeting ended.", "When she arrived, the meeting had ended.", "When she arrived, the meeting was ending."], "answer": 1, "explanationVi": "Had ended cho biết cuộc họp kết thúc trước khi cô ấy đến. Ended là cô ấy đến rồi họp mới kết thúc; was ending là họp sắp xong." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Ba câu đúng, một câu sai:", "options": ["It was raining when we left the office.", "He fell off his bike and broke his arm.", "By midnight, all the guests had gone home.", "I was knowing the answer, but I didn't say anything."], "answer": 3, "explanationVi": "Know là động từ chỉ trạng thái nên phải là: I knew the answer." },
+    { "type": "gap", "prompt": "By the time I reached the station, the last train ___, so I took a taxi home.", "cue": "leave", "accepted": ["had left", "'d left", "had already left", "'d already left"], "explanationVi": "Tàu chạy trước khi tôi đến ga nên dùng had + V3. By the time là dấu hiệu quen thuộc của thì này." }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "key": "relative-clauses",
+  "title": "Relative clauses",
+  "titleVi": "Mệnh đề quan hệ",
+  "cefr": "B2",
+  "summaryVi": "Nối thêm thông tin vào danh từ bằng who, which, that, whose, where, đặt dấu phẩy đúng chỗ và biết khi nào được bỏ đại từ quan hệ.",
+  "sections": [
+    {
+      "headingVi": "who, which, that, whose, where",
+      "bodyVi": "Tiếng Việt thường dùng \"mà\" cho mọi trường hợp. Tiếng Anh chọn từ theo danh từ đứng trước và vai trò của từ đó trong mệnh đề.\nWho cho người, which cho vật, that cho cả hai. Whose chỉ sở hữu và luôn có danh từ ngay sau. Where thay cho \"ở nơi đó\" nên sau where là mệnh đề đã đủ chủ ngữ và tân ngữ. Không dùng what để nối vào danh từ.",
+      "patterns": [
+        { "pattern": "người + who/that + V", "useVi": "the woman who called" },
+        { "pattern": "vật + which/that + V", "useVi": "the app which tracks sleep" },
+        { "pattern": "danh từ + whose + danh từ", "useVi": "a man whose car broke down" },
+        { "pattern": "nơi chốn + where + S + V", "useVi": "the town where I grew up" }
+      ],
+      "examples": [
+        { "en": "People who live near airports often sleep badly.", "vi": "Những người sống gần sân bay thường ngủ không ngon.", "highlights": ["who live near airports"] },
+        { "en": "She works for a company that makes medical equipment.", "vi": "Cô ấy làm cho một công ty sản xuất thiết bị y tế.", "highlights": ["that makes medical equipment"] },
+        { "en": "Children whose parents read to them learn new words faster.", "vi": "Trẻ được bố mẹ đọc sách cho nghe học từ mới nhanh hơn.", "highlights": ["whose parents read to them"] },
+        { "en": "The street where I live is very noisy.", "vi": "Con phố tôi ở rất ồn.", "highlights": ["where I live"] }
+      ]
+    },
+    {
+      "headingVi": "Có hay không có dấu phẩy",
+      "bodyVi": "Mệnh đề xác định cho biết đang nói về ai hay cái nào. Bỏ nó đi thì câu mất nghĩa hoặc đổi nghĩa, nên không có dấu phẩy.\nMệnh đề không xác định chỉ thêm thông tin phụ về một đối tượng đã rõ, như tên riêng hay my mother. Mệnh đề này cần dấu phẩy và không dùng that.\nSau dấu phẩy, which còn có thể chỉ cả ý phía trước.",
+      "patterns": [
+        { "pattern": "N + who/which/that ... (không dấu phẩy)", "useVi": "Xác định đúng đối tượng nào" },
+        { "pattern": "N, who/which ..., (có dấu phẩy)", "useVi": "Thêm thông tin phụ, không dùng that" },
+        { "pattern": "Mệnh đề, which + V", "useVi": "Which chỉ cả sự việc vừa nói" }
+      ],
+      "examples": [
+        { "en": "Students who miss the deadline will lose marks.", "vi": "Sinh viên nào trễ hạn sẽ bị trừ điểm.", "highlights": ["who miss the deadline"] },
+        { "en": "My mother, who is a nurse, often works at night.", "vi": "Mẹ tôi, là y tá, thường phải làm ca đêm.", "highlights": [", who is a nurse,"] },
+        { "en": "He passed the exam, which surprised everyone.", "vi": "Anh ấy thi đỗ, điều này làm mọi người ngạc nhiên.", "highlights": [", which surprised everyone"] }
+      ]
+    },
+    {
+      "headingVi": "Khi nào bỏ được who, which, that",
+      "bodyVi": "Trong mệnh đề xác định, nếu ngay sau đại từ quan hệ là một chủ ngữ khác (I, we, the team...), đại từ đó là tân ngữ và có thể bỏ. Nếu ngay sau nó là động từ, nó là chủ ngữ và phải giữ lại.\nĐại từ quan hệ đã thay cho tân ngữ rồi, nên không thêm it, him, them ở cuối mệnh đề.",
+      "patterns": [
+        { "pattern": "N + (that) + S + V", "useVi": "Bỏ được: the film (that) we watched" },
+        { "pattern": "N + that + V", "useVi": "Không bỏ được: the film that won the prize" }
+      ],
+      "examples": [
+        { "en": "The course I took last year was free.", "vi": "Khóa học tôi học năm ngoái là miễn phí.", "highlights": ["I took last year"] },
+        { "en": "The advice that she gave me was very useful.", "vi": "Lời khuyên cô ấy cho tôi rất hữu ích.", "highlights": ["that she gave me"] },
+        { "en": "The bus that goes to the beach leaves at nine.", "vi": "Chuyến xe buýt đi ra biển khởi hành lúc chín giờ.", "highlights": ["that goes to the beach"] }
+      ]
+    },
+    {
+      "headingVi": "Giới từ + which / whom",
+      "bodyVi": "Trong văn viết trang trọng, giới từ thường đứng trước which (vật) hoặc whom (người). Sau giới từ không dùng that hay who, và cũng không được bỏ đại từ.\nKhi nói, người ta thường để giới từ ở cuối: the topic we talked about.",
+      "patterns": [
+        { "pattern": "N + giới từ + which + S + V", "useVi": "Vật, trang trọng: the topic about which we talked" },
+        { "pattern": "N + giới từ + whom + S + V", "useVi": "Người, trang trọng: the client to whom I spoke" },
+        { "pattern": "N + S + V + giới từ", "useVi": "Tự nhiên khi nói: the client I spoke to" }
+      ],
+      "examples": [
+        { "en": "The conditions in which they work are dangerous.", "vi": "Điều kiện làm việc của họ rất nguy hiểm.", "highlights": ["in which they work"] },
+        { "en": "The colleague to whom I sent the file is on holiday.", "vi": "Đồng nghiệp tôi gửi tệp cho đang đi nghỉ.", "highlights": ["to whom I sent the file"] },
+        { "en": "The flat we looked at was too small.", "vi": "Căn hộ chúng tôi đi xem quá nhỏ.", "highlights": ["we looked at"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "The film that I watched it last night was boring.", "correct": "The film that I watched last night was boring.", "explanationVi": "That đã thay cho bộ phim rồi, thêm it là thừa." },
+    { "incorrect": "Hanoi, that is the capital of Vietnam, has a long history.", "correct": "Hanoi, which is the capital of Vietnam, has a long history.", "explanationVi": "Hanoi là tên riêng, đã xác định, nên mệnh đề có dấu phẩy. Sau dấu phẩy dùng which, không dùng that." },
+    { "incorrect": "There are many people work at night.", "correct": "There are many people who work at night.", "explanationVi": "Who là chủ ngữ của work nên không bỏ được. Tiếng Việt nói \"có nhiều người làm đêm\" nên rất dễ quên." },
+    { "incorrect": "I have a friend who his father is a pilot.", "correct": "I have a friend whose father is a pilot.", "explanationVi": "Quan hệ sở hữu dùng whose + danh từ, không dùng who his." }
+  ],
+  "ieltsTipVi": "Mệnh đề quan hệ là cách dễ nhất để có câu phức trong Writing và Speaking. Trong Speaking Part 2, thêm một ý về người hay nơi chốn: my uncle, who lives in Hue, ... Trong Writing, một hoặc hai lần dùng in which hay for whom sẽ làm câu trang trọng hơn. Khi soát bài, kiểm tra dấu phẩy: tên riêng thì có phẩy và không dùng that.",
+  "exercises": [
+    { "type": "choice", "prompt": "The technician ___ fixed our heating lives next door.", "options": ["who", "which", "whose", "where"], "answer": 0, "explanationVi": "Technician là người và là chủ ngữ của fixed nên dùng who." },
+    { "type": "choice", "prompt": "I work with a designer ___ drawings have won several awards.", "options": ["who", "that", "whose", "which"], "answer": 2, "explanationVi": "Tranh vẽ là của người thiết kế: whose + danh từ." },
+    { "type": "gap", "prompt": "This is the café ___ we first met.", "cue": "where / which / whose", "accepted": ["where"], "explanationVi": "We first met đã là mệnh đề đủ ý, chỉ thiếu nơi chốn nên dùng where. Which phải có giới từ: in which." },
+    { "type": "choice", "prompt": "Da Lat, ___ is about 1,500 metres above sea level, stays cool all year.", "options": ["that", "which", "where", "what"], "answer": 1, "explanationVi": "Mệnh đề có dấu phẩy sau tên riêng nên không dùng that. Từ cần điền là chủ ngữ của is nên không dùng where." },
+    { "type": "choice", "taskVi": "Chọn câu đúng.", "prompt": "Nói về cuốn sách bạn đã mượn:", "options": ["The book which I borrowed it was very useful.", "The book what I borrowed was very useful.", "The book was very useful that I borrowed it.", "The book I borrowed was very useful."], "answer": 3, "explanationVi": "That/which là tân ngữ của borrowed nên bỏ được. Không thêm it và không dùng what." },
+    { "type": "choice", "taskVi": "Trong câu nào có thể bỏ that?", "prompt": "Chỉ một câu vẫn đúng khi bỏ that:", "options": ["The train that goes to the airport is late.", "The photos that you took are beautiful.", "The woman that lives upstairs is a nurse.", "People that exercise regularly sleep better."], "answer": 1, "explanationVi": "Sau that là chủ ngữ you, nên that là tân ngữ và bỏ được. Ở ba câu còn lại, that là chủ ngữ của động từ ngay sau nó." },
+    { "type": "gap", "prompt": "The last train was cancelled, ___ meant that we had to take a taxi.", "cue": "that / what / which", "accepted": ["which"], "explanationVi": "Which sau dấu phẩy chỉ cả sự việc tàu bị hủy. That không đứng sau dấu phẩy như vậy, còn what không nối vào ý phía trước." },
+    { "type": "choice", "prompt": "The people with ___ I share an office are very quiet.", "options": ["whom", "that", "which", "them"], "answer": 0, "explanationVi": "Sau giới từ, chỉ người thì dùng whom. That không đứng ngay sau giới từ." },
+    { "type": "gap", "prompt": "The project ___ she is responsible has a budget of two million dollars.", "cue": "for + that / which / whom", "accepted": ["for which"], "explanationVi": "Responsible đi với for. Project là vật và đại từ đứng sau giới từ nên dùng for which." },
+    { "type": "choice", "taskVi": "Chọn câu đúng với tình huống.", "prompt": "Công ty có nhiều kỹ sư, một số người làm việc từ xa. Chỉ những người này được nhận laptop mới.", "options": ["The engineers, who work remotely, will get new laptops.", "The engineers which work remotely will get new laptops.", "The engineers who work remotely will get new laptops.", "The engineers, that work remotely, will get new laptops."], "answer": 2, "explanationVi": "Mệnh đề cho biết nhóm kỹ sư nào nên không có dấu phẩy. Có dấu phẩy thì câu có nghĩa là tất cả kỹ sư đều làm từ xa và đều được nhận." }
+  ]
+}

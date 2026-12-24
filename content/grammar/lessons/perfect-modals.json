@@ -1,0 +1,80 @@
+{
+  "key": "perfect-modals",
+  "title": "Perfect modals: must have, might have, should have",
+  "titleVi": "Modal + have + V3: suy đoán và tiếc nuối về quá khứ",
+  "cefr": "B2",
+  "summaryVi": "Suy đoán điều đã xảy ra, và nói về việc đáng lẽ nên làm, có thể đã làm hoặc không cần làm trong quá khứ.",
+  "sections": [
+    {
+      "headingVi": "must have và can't have: gần như chắc chắn",
+      "bodyVi": "Khi nhìn dấu hiệu hiện tại rồi suy ra chuyện đã qua, dùng must have + V3 với nghĩa \"chắc hẳn đã\". Nếu tin chắc là chuyện đó không xảy ra, dùng can't have hoặc couldn't have + V3, không dùng mustn't have.\nHave giữ nguyên với mọi chủ ngữ: she must have left, không phải must has left.",
+      "patterns": [
+        { "pattern": "must have + V3", "useVi": "Chắc hẳn đã" },
+        { "pattern": "can't have / couldn't have + V3", "useVi": "Chắc chắn đã không, không thể nào đã" }
+      ],
+      "examples": [
+        { "en": "You must have worked hard to get that score.", "vi": "Chắc hẳn bạn đã học rất chăm mới được điểm đó.", "highlights": ["must have worked"] },
+        { "en": "She can't have finished the book already; it has 900 pages.", "vi": "Cô ấy không thể nào đã đọc xong cuốn sách được, nó dày 900 trang.", "highlights": ["can't have finished"] },
+        { "en": "The road is flooded. It must have rained heavily.", "vi": "Đường ngập rồi. Chắc hẳn đã mưa to.", "highlights": ["must have rained"] }
+      ]
+    },
+    {
+      "headingVi": "might have, may have, could have: có lẽ đã",
+      "bodyVi": "Khi chỉ đoán và không chắc, dùng might have, may have hoặc could have + V3. Phủ định \"có lẽ đã không\" là might not have hoặc may not have.\nCẩn thận: couldn't have không phải \"có lẽ đã không\" mà là \"không thể nào đã\".",
+      "patterns": [
+        { "pattern": "might / may / could have + V3", "useVi": "Có lẽ đã, có thể đã" },
+        { "pattern": "might not / may not have + V3", "useVi": "Có lẽ đã không" }
+      ],
+      "examples": [
+        { "en": "He is late. He might have missed the bus.", "vi": "Anh ấy đến muộn. Có lẽ anh ấy đã lỡ xe buýt.", "highlights": ["might have missed"] },
+        { "en": "They may not have received our invitation.", "vi": "Có lẽ họ chưa nhận được lời mời của chúng ta.", "highlights": ["may not have received"] }
+      ]
+    },
+    {
+      "headingVi": "should have: đáng lẽ nên",
+      "bodyVi": "Should have + V3 nghĩa là đáng lẽ nên làm nhưng thực tế đã không làm. Shouldn't have + V3 thì ngược lại: đáng lẽ không nên, nhưng đã lỡ làm. Dùng để tiếc cho mình hoặc trách người khác, nên với người khác hãy cẩn thận giọng điệu. Ought to have có nghĩa tương tự.",
+      "patterns": [
+        { "pattern": "should have + V3", "useVi": "Đáng lẽ nên, nhưng đã không làm" },
+        { "pattern": "shouldn't have + V3", "useVi": "Đáng lẽ không nên, nhưng đã làm" }
+      ],
+      "examples": [
+        { "en": "I should have booked the hotel earlier. Now it is full.", "vi": "Đáng lẽ tôi nên đặt khách sạn sớm hơn. Giờ thì hết phòng rồi.", "highlights": ["should have booked"] },
+        { "en": "The city should have built more cycle lanes years ago.", "vi": "Đáng lẽ thành phố nên làm thêm làn xe đạp từ nhiều năm trước.", "highlights": ["should have built"] },
+        { "en": "We shouldn't have ignored the warning.", "vi": "Đáng lẽ chúng ta không nên bỏ qua lời cảnh báo.", "highlights": ["shouldn't have ignored"] }
+      ]
+    },
+    {
+      "headingVi": "could have và needn't have: đã khác thực tế",
+      "bodyVi": "Could have + V3 còn nói về việc có khả năng hoặc cơ hội làm nhưng đã không làm.\nNeedn't have + V3 nghĩa là đã làm rồi mới biết là không cần. Nó khác với didn't need to: câu này chỉ nói là không cần, còn có làm hay không thì tùy tình huống.",
+      "patterns": [
+        { "pattern": "could have + V3", "useVi": "Đã có thể (nhưng không làm)" },
+        { "pattern": "needn't have + V3", "useVi": "Đã làm nhưng hóa ra không cần" },
+        { "pattern": "didn't need to + V", "useVi": "Không cần, thường là đã không làm" }
+      ],
+      "examples": [
+        { "en": "She could have studied abroad, but she stayed to look after her parents.", "vi": "Cô ấy đã có thể đi du học, nhưng cô ở lại để chăm sóc bố mẹ.", "highlights": ["could have studied"] },
+        { "en": "I needn't have taken an umbrella; it was sunny all day.", "vi": "Hóa ra tôi không cần mang ô, trời nắng cả ngày.", "highlights": ["needn't have taken"] },
+        { "en": "It was a public holiday, so I didn't need to go to work.", "vi": "Hôm đó là ngày lễ nên tôi không cần đi làm.", "highlights": ["didn't need to go"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "She must has forgotten the meeting.", "correct": "She must have forgotten the meeting.", "explanationVi": "Sau modal luôn là have nguyên mẫu, kể cả với he, she, it." },
+    { "incorrect": "I should have went to bed earlier.", "correct": "I should have gone to bed earlier.", "explanationVi": "Sau have là V3 (gone), không phải quá khứ đơn (went)." },
+    { "incorrect": "You should told me yesterday.", "correct": "You should have told me yesterday.", "explanationVi": "Nói về quá khứ phải có have giữa should và V3." },
+    { "incorrect": "I should of checked the address.", "correct": "I should have checked the address.", "explanationVi": "Should've đọc nghe giống \"should of\", nhưng khi viết phải là should have hoặc should've." }
+  ],
+  "ieltsTipVi": "Trong Speaking Part 2, khi kể về một lần mắc lỗi hoặc một quyết định, thêm một câu nhìn lại như \"I should have asked for help earlier\" hay \"It could have been much worse\". Câu này tự nhiên và cho thấy bạn dùng được cấu trúc khó. Khi nói nhanh, have đọc nhẹ thành /əv/: should've, must've.",
+  "exercises": [
+    { "type": "choice", "prompt": "All the lights are off and nobody is answering the door. They ___ gone out.", "options": ["must has", "must", "must have"], "answer": 2, "explanationVi": "Suy đoán chắc chắn về quá khứ: must have + V3. Have không đổi thành has." },
+    { "type": "gap", "prompt": "I'm sorry I forgot. I should ___ you last night.", "cue": "have / call", "accepted": ["have called", "'ve called"], "explanationVi": "Đáng lẽ nên gọi nhưng đã quên: should have + V3." },
+    { "type": "choice", "taskVi": "Chọn câu cùng nghĩa với câu đã cho.", "prompt": "Perhaps Tom missed his train.", "options": ["Tom must have missed his train.", "Tom might have missed his train.", "Tom should have missed his train.", "Tom can't have missed his train."], "answer": 1, "explanationVi": "Perhaps là đoán, không chắc, nên dùng might have. Must have là gần như chắc chắn, can't have là chắc chắn không." },
+    { "type": "choice", "prompt": "Anna had her back to us and was wearing headphones. She ___ have heard us.", "options": ["can't", "must", "needn't"], "answer": 0, "explanationVi": "Mọi dấu hiệu cho thấy cô ấy không nghe được, nên dùng can't have. Must have có nghĩa ngược lại." },
+    { "type": "gap", "prompt": "There is no cake left. The children must ___ it all.", "cue": "have / eat", "accepted": ["have eaten", "'ve eaten"], "explanationVi": "Bánh đã hết nên suy ra chuyện đã xảy ra: must have + V3 (eat, ate, eaten)." },
+    { "type": "gap", "prompt": "You ___ so much ice cream. No wonder you feel sick now.", "cue": "should / not / have / eat", "accepted": ["shouldn't have eaten", "should not have eaten", "shouldn't've eaten"], "explanationVi": "Đã lỡ ăn nhiều và giờ thấy khó chịu: shouldn't have + V3." },
+    { "type": "choice", "prompt": "We ___ so much food. Half of it is still on the table.", "options": ["mustn't have cooked", "needn't cooked", "didn't need cook", "needn't have cooked"], "answer": 3, "explanationVi": "Đã nấu rồi mới thấy không cần nhiều như vậy: needn't have + V3." },
+    { "type": "choice", "prompt": "He ___ a professional footballer, but he chose to study medicine instead.", "options": ["could have become", "must have become", "can't have become", "could became"], "answer": 0, "explanationVi": "Đã có khả năng nhưng không làm: could have + V3. Must have become nghĩa là chắc hẳn đã trở thành, trái với vế sau." },
+    { "type": "gap", "prompt": "He ___ my email yet. I only sent it two seconds ago.", "cue": "can / not / have / read", "accepted": ["can't have read", "cannot have read", "can not have read", "can't've read"], "explanationVi": "Mới gửi hai giây nên chắc chắn chưa đọc: can't have + V3." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Ba câu đúng, một câu sai:", "options": ["He may have misunderstood the question.", "They could have won, but they missed a penalty.", "You should have tell me about the change.", "The parcel can't have arrived yet."], "answer": 2, "explanationVi": "Sau have phải là V3: You should have told me about the change." }
+  ]
+}

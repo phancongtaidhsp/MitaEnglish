@@ -1,0 +1,66 @@
+{
+  "key": "conditionals-0-1-2",
+  "title": "Conditionals: zero, first and second",
+  "titleVi": "Câu điều kiện loại 0, 1 và 2",
+  "cefr": "B1",
+  "summaryVi": "Nói về điều luôn đúng, điều có thể xảy ra và điều không có thật ở hiện tại bằng if và unless.",
+  "sections": [
+    {
+      "headingVi": "Loại 0: điều luôn đúng",
+      "bodyVi": "Dùng khi cứ có A thì có B: quy luật tự nhiên, thói quen, cách một thứ hoạt động. Cả hai vế đều dùng thì hiện tại đơn. Ở đây if gần giống when.\nNếu vế if đứng trước, đặt dấu phẩy sau vế đó. Nếu vế if đứng sau thì không cần dấu phẩy.",
+      "patterns": [
+        { "pattern": "If + hiện tại đơn, hiện tại đơn", "useVi": "Sự thật hoặc thói quen: cứ A thì B" }
+      ],
+      "examples": [
+        { "en": "If I drink coffee after four, I sleep badly.", "vi": "Cứ uống cà phê sau bốn giờ chiều là tôi ngủ không ngon.", "highlights": ["If I drink", "I sleep"] },
+        { "en": "Most plants die if they don't get enough water.", "vi": "Hầu hết cây cối sẽ chết nếu không đủ nước.", "highlights": ["die if they don't get"] }
+      ]
+    },
+    {
+      "headingVi": "Loại 1: có thể xảy ra trong tương lai",
+      "bodyVi": "Dùng khi điều kiện có khả năng xảy ra thật. Vế if dùng hiện tại đơn dù đang nói về tương lai; will chỉ nằm ở vế kết quả. Tiếng Việt nói \"nếu mai trời mưa\" không có \"sẽ\", tiếng Anh cũng vậy: if it rains tomorrow.\nVế kết quả có thể dùng will (chắc chắn), can (được phép, có thể), may/might (có lẽ), hoặc câu mệnh lệnh.\nUnless nghĩa là \"trừ khi\", gần như if ... not. Vì unless đã mang nghĩa phủ định, động từ theo sau thường ở dạng khẳng định.",
+      "patterns": [
+        { "pattern": "If + hiện tại đơn, will / can / may + động từ", "useVi": "Điều kiện có thể xảy ra và kết quả của nó" },
+        { "pattern": "If + hiện tại đơn, câu mệnh lệnh", "useVi": "Dặn dò, hướng dẫn" },
+        { "pattern": "unless + hiện tại đơn (khẳng định)", "useVi": "Trừ khi = nếu không" }
+      ],
+      "examples": [
+        { "en": "If the rain stops, we'll walk to the restaurant.", "vi": "Nếu tạnh mưa, chúng ta sẽ đi bộ đến nhà hàng.", "highlights": ["If the rain stops", "we'll walk"] },
+        { "en": "If you have any questions, send me a message.", "vi": "Nếu có gì thắc mắc, cứ nhắn cho tôi.", "highlights": ["If you have", "send"] },
+        { "en": "Unless we book today, the tickets will sell out.", "vi": "Nếu hôm nay không đặt thì vé sẽ hết mất.", "highlights": ["Unless we book", "will sell out"] }
+      ]
+    },
+    {
+      "headingVi": "Loại 2: không có thật ở hiện tại hoặc khó xảy ra",
+      "bodyVi": "Dùng để tưởng tượng một tình huống trái với hiện tại, hoặc rất khó xảy ra. Vế if dùng quá khứ đơn, nhưng nghĩa là hiện tại hoặc tương lai chứ không phải quá khứ. Vế kết quả dùng would, could hoặc might + động từ nguyên mẫu.\nVới be, dùng were cho mọi ngôi trong văn viết: if I were, if it were. Khi nói, was cũng rất phổ biến, trừ cụm cố định If I were you dùng để khuyên.\nSo sánh: If I get the job (tôi có cơ hội thật) và If I got the job (tôi nghĩ khó mà được).",
+      "patterns": [
+        { "pattern": "If + quá khứ đơn, would / could / might + động từ", "useVi": "Tưởng tượng về hiện tại hoặc tương lai" },
+        { "pattern": "If I were you, I would + động từ", "useVi": "Đưa ra lời khuyên" }
+      ],
+      "examples": [
+        { "en": "If I had more free time, I would learn to play the piano.", "vi": "Nếu có nhiều thời gian rảnh hơn, tôi sẽ học chơi piano.", "highlights": ["If I had", "would learn"] },
+        { "en": "If public transport were cheaper, fewer people would drive to work.", "vi": "Nếu giao thông công cộng rẻ hơn, sẽ ít người lái xe đi làm hơn.", "highlights": ["were", "would drive"] },
+        { "en": "If I were you, I would talk to her first.", "vi": "Nếu là bạn, tôi sẽ nói chuyện với cô ấy trước.", "highlights": ["If I were you, I would talk"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "If it will rain tomorrow, we will stay at home.", "correct": "If it rains tomorrow, we will stay at home.", "explanationVi": "Vế if nói về tương lai vẫn dùng hiện tại đơn, không dùng will." },
+    { "incorrect": "If I would have more money, I would travel more.", "correct": "If I had more money, I would travel more.", "explanationVi": "Would chỉ nằm ở vế kết quả. Vế if của loại 2 dùng quá khứ đơn." },
+    { "incorrect": "Unless you don't hurry, you will miss the train.", "correct": "Unless you hurry, you will miss the train.", "explanationVi": "Unless đã có nghĩa \"nếu không\", thêm don't là phủ định hai lần." },
+    { "incorrect": "If I were you, I will take the job.", "correct": "If I were you, I would take the job.", "explanationVi": "Vế if là tưởng tượng (were) nên vế kết quả dùng would, không dùng will." }
+  ],
+  "ieltsTipVi": "Trong Writing Task 2, dùng loại 1 để nêu hệ quả thực tế của một chính sách (If governments invest in railways, traffic will fall) và loại 2 cho giả định khó xảy ra (If cars were banned completely, many businesses would suffer). Trong Speaking Part 3, câu hỏi \"What would happen if ...?\" cần trả lời bằng would, đừng chuyển sang will.",
+  "exercises": [
+    { "type": "choice", "prompt": "If you mix blue and yellow paint, you ___ green.", "options": ["got", "get", "would get", "getting"], "answer": 1, "explanationVi": "Đây là điều luôn đúng nên cả hai vế dùng hiện tại đơn." },
+    { "type": "choice", "prompt": "If the train ___ late tomorrow, I'll call you from the station.", "options": ["will be", "was", "is", "would be"], "answer": 2, "explanationVi": "Có tomorrow nhưng vế if vẫn dùng hiện tại đơn, không dùng will." },
+    { "type": "gap", "prompt": "The film starts at eight. We'll miss the beginning if we ___ right now.", "cue": "not / leave", "accepted": ["don't leave", "do not leave"], "explanationVi": "Vế if của loại 1 dùng hiện tại đơn dạng phủ định, không dùng won't." },
+    { "type": "choice", "prompt": "The shop is very strict: it won't give you a refund ___ you show the receipt.", "options": ["if", "because", "when", "unless"], "answer": 3, "explanationVi": "Unless = trừ khi: không hoàn tiền nếu bạn không đưa hóa đơn. Dùng if hoặc when thì nghĩa bị ngược." },
+    { "type": "gap", "prompt": "I don't have a car. If I ___ one, I would drive to the coast every weekend.", "cue": "have (one word)", "accepted": ["had"], "explanationVi": "Tôi không có xe nên đây là giả định trái với hiện tại: vế if dùng quá khứ đơn." },
+    { "type": "choice", "prompt": "If I were you, I ___ the contract again before signing it.", "options": ["will read", "would read", "am reading", "read"], "answer": 1, "explanationVi": "If I were you là lời khuyên theo loại 2, vế kết quả dùng would + động từ." },
+    { "type": "choice", "prompt": "The company has stopped hiring until next year. If it ___ new people now, I would apply.", "options": ["hired", "hires", "will hire", "would hire"], "answer": 0, "explanationVi": "Công ty đang ngừng tuyển và vế kết quả có would, nên vế if dùng quá khứ đơn." },
+    { "type": "gap", "prompt": "Rents are very high here. If they were lower, more young people ___ in the city centre.", "cue": "would / live", "accepted": ["would live", "would be living", "'d live"], "explanationVi": "Vế if có were (loại 2), nên vế kết quả dùng would + động từ nguyên mẫu." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Câu điều kiện loại 0, 1, 2: ba câu đúng, một câu sai.", "options": ["If you press this button, the doors open.", "If she studied harder, she would pass the exam.", "I'll send you the photos if I'll find them.", "Unless it rains, we'll eat outside."], "answer": 2, "explanationVi": "Không dùng will trong vế if: I'll send you the photos if I find them." },
+    { "type": "gap", "prompt": "What would you do if you ___ your passport on a trip abroad?", "cue": "lose (one word)", "accepted": ["lost"], "explanationVi": "Vế chính có would nên đây là loại 2: vế if dùng quá khứ đơn của lose là lost." }
+  ]
+}

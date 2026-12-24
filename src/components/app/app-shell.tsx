@@ -19,6 +19,8 @@ export type { ShellUser };
 export interface ShellStats {
   due: number;
   weak: number;
+  /** Grammar lessons to review or retry today. */
+  grammar: number;
   streak: number;
   level: number | null;
   xpProgress: number | null;
@@ -70,7 +72,7 @@ function NavLink({
 }) {
   const pathname = usePathname();
   const active = isActive(pathname, item);
-  const count = item.badge === "due" ? stats.due : item.badge === "weak" ? stats.weak : 0;
+  const count = item.badge ? stats[item.badge] : 0;
   const link = (
     <Link
       href={item.href}

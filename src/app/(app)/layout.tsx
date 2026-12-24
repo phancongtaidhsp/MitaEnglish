@@ -5,6 +5,7 @@ import { requirePageUser } from "@/server/auth/current-user";
 import type { AuthUser } from "@/server/auth/types";
 import { prisma } from "@/server/db";
 import { emailEnabled } from "@/server/email/config";
+import { countGrammarDue } from "@/server/grammar/service";
 import { getClientPreferences } from "@/server/preferences";
 import { activeDayKeys, computeStreaks } from "@/server/progress/service";
 import { getSettings } from "@/server/settings/service";
@@ -16,9 +17,11 @@ export const dynamic = "force-dynamic";
 
 async function shellStats(userId: string): Promise<ShellStats> {
   const settings = await getSettings(userId);
-  const [queue, weak, days, xp] = await Promise.all([
+  const today = dayKey(new Date(), settings.timezone);
+  const [queue, weak, grammar, days, xp] = await Promise.all([
     getReviewQueue(userId),
     prisma.vocabularyProgress.count({ where: { userId, isWeak: true, vocabulary: { contentStatus: { not: "ARCHIVED" } } } }),
+    countGrammarDue(userId, today),
     activeDayKeys(userId),
     prisma.xpEvent.aggregate({ where: { userId }, _sum: { amount: true } }),
   ]);
@@ -26,7 +29,8 @@ async function shellStats(userId: string): Promise<ShellStats> {
   return {
     due: queue.summary.total,
     weak,
-    streak: computeStreaks(days, dayKey(new Date(), settings.timezone)).current,
+    grammar,
+    streak: computeStreaks(days, today).current,
     level: settings.gamification ? level.level : null,
     xpProgress: settings.gamification ? level.progress : null,
   };

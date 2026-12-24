@@ -19,6 +19,7 @@
     "db:seed": "tsx --conditions=react-server prisma/seed.ts",
     "db:validate": "tsx scripts/validate-seed.ts",
     "db:report": "tsx scripts/validate-seed.ts --report",
+    "grammar:validate": "tsx scripts/validate-grammar.ts",
     "admin:promote": "tsx scripts/admin-promote.ts",
     "db:setup": "tsx scripts/backup-db.ts && prisma generate && prisma migrate deploy && pnpm db:seed",
     "test": "vitest run --project unit",

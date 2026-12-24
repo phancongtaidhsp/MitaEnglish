@@ -1,0 +1,82 @@
+{
+  "key": "subject-verb-agreement",
+  "title": "Subject–verb agreement",
+  "titleVi": "Sự hòa hợp giữa chủ ngữ và động từ",
+  "cefr": "B2",
+  "summaryVi": "Chia đúng động từ số ít hay số nhiều, kể cả khi chủ ngữ dài hoặc bắt đầu bằng the number of, a number of, each, every, there is/are.",
+  "sections": [
+    {
+      "headingVi": "Chủ ngữ dài: tìm danh từ chính",
+      "bodyVi": "Động từ chia theo danh từ chính, không theo danh từ đứng gần nó nhất. Danh từ chính thường đứng trước of, in, with, from. Hãy tạm che phần đi sau giới từ rồi mới chia: The cost (of these repairs) is high.\nCụm chen giữa như along with, as well as, together with cũng không làm đổi số của chủ ngữ.\nĐộng từ tiếng Việt không đổi theo chủ ngữ, nên khi viết câu dài ta rất hay quên bước này.",
+      "patterns": [
+        { "pattern": "danh từ chính + of / in / with ... + động từ", "useVi": "Chia động từ theo danh từ chính" },
+        { "pattern": "one of the + số nhiều + động từ số ít", "useVi": "Chủ ngữ thật là one" },
+        { "pattern": "V-ing ... + động từ số ít", "useVi": "Cả cụm V-ing là một việc: Reading books helps" }
+      ],
+      "examples": [
+        { "en": "The cost of these repairs is higher than we expected.", "vi": "Chi phí cho những sửa chữa này cao hơn chúng tôi dự tính.", "highlights": ["The cost", "is"] },
+        { "en": "The students in the front row look bored.", "vi": "Các sinh viên ngồi hàng đầu trông có vẻ chán.", "highlights": ["The students", "look"] },
+        { "en": "One of the windows was open all night.", "vi": "Một trong mấy cái cửa sổ đã mở suốt đêm.", "highlights": ["One of the windows was"] },
+        { "en": "Growing vegetables at home saves money.", "vi": "Tự trồng rau ở nhà giúp tiết kiệm tiền.", "highlights": ["Growing vegetables", "saves"] }
+      ]
+    },
+    {
+      "headingVi": "the number of và a number of",
+      "bodyVi": "Hai cụm này chỉ khác một chữ nhưng nghĩa khác hẳn. The number of nói về một con số, nên động từ số ít. A number of nghĩa là \"một số, khá nhiều\", nên động từ số nhiều. Sau cả hai cụm đều là danh từ số nhiều.",
+      "patterns": [
+        { "pattern": "the number of + số nhiều + động từ số ít", "useVi": "Số lượng ... (là, tăng, giảm)" },
+        { "pattern": "a number of + số nhiều + động từ số nhiều", "useVi": "Một số ... / khá nhiều ..." }
+      ],
+      "examples": [
+        { "en": "The number of electric buses in the city has doubled since 2020.", "vi": "Số lượng xe buýt điện trong thành phố đã tăng gấp đôi kể từ năm 2020.", "highlights": ["The number of", "has"] },
+        { "en": "A number of shops have closed on this street.", "vi": "Một số cửa hàng trên con phố này đã đóng cửa.", "highlights": ["A number of shops have"] }
+      ]
+    },
+    {
+      "headingVi": "each, every, everyone, nobody",
+      "bodyVi": "Each và every đi với danh từ số ít và động từ số ít, dù nghĩa tiếng Việt là \"mỗi\" hay \"mọi\". Các từ everyone, everybody, everything, someone, anyone, nobody, nothing cũng chia số ít.\nEach of the đi với danh từ số nhiều, nhưng trong văn viết động từ vẫn là số ít.",
+      "patterns": [
+        { "pattern": "each / every + danh từ số ít + động từ số ít", "useVi": "Every room has a desk" },
+        { "pattern": "each of the + số nhiều + động từ số ít", "useVi": "Each of the rooms has a desk" },
+        { "pattern": "everyone / nobody / something + động từ số ít", "useVi": "Mọi người, không ai, điều gì đó" }
+      ],
+      "examples": [
+        { "en": "Every employee gets twenty days of paid leave.", "vi": "Mỗi nhân viên được nghỉ hai mươi ngày phép có lương.", "highlights": ["Every employee gets"] },
+        { "en": "Each of the candidates was interviewed twice.", "vi": "Mỗi ứng viên đều được phỏng vấn hai lần.", "highlights": ["Each of the candidates was"] },
+        { "en": "Nobody knows why the lift stopped.", "vi": "Không ai biết vì sao thang máy dừng.", "highlights": ["Nobody knows"] }
+      ]
+    },
+    {
+      "headingVi": "there is và there are",
+      "bodyVi": "Với there, chủ ngữ thật đứng sau động từ. Danh từ số ít hoặc không đếm được dùng there is; danh từ số nhiều dùng there are. Quy tắc này áp dụng cho mọi thì: there was/were, there has been/have been.\nVới a lot of, nhìn danh từ phía sau: there is a lot of noise, there are a lot of cars. Đừng dịch \"có\" thành have ở đầu câu.",
+      "patterns": [
+        { "pattern": "there is / was / has been + số ít, không đếm được", "useVi": "There is a problem, there was some rain" },
+        { "pattern": "there are / were / have been + số nhiều", "useVi": "There are two problems" }
+      ],
+      "examples": [
+        { "en": "There are several reasons for this change.", "vi": "Có một vài lý do cho sự thay đổi này.", "highlights": ["There are several reasons"] },
+        { "en": "There is a lot of noise outside.", "vi": "Bên ngoài có nhiều tiếng ồn.", "highlights": ["There is a lot of noise"] },
+        { "en": "There have been two accidents here this month.", "vi": "Tháng này ở đây đã xảy ra hai vụ tai nạn.", "highlights": ["There have been two accidents"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "The price of the tickets are too high.", "correct": "The price of the tickets is too high.", "explanationVi": "Danh từ chính là price (số ít), không phải tickets đứng sát động từ." },
+    { "incorrect": "The number of cars have increased.", "correct": "The number of cars has increased.", "explanationVi": "The number of nói về một con số nên động từ chia số ít." },
+    { "incorrect": "Everyone want to live in a clean city.", "correct": "Everyone wants to live in a clean city.", "explanationVi": "\"Mọi người\" nghe như số nhiều, nhưng everyone luôn chia số ít." },
+    { "incorrect": "Have many parks in my city.", "correct": "There are many parks in my city.", "explanationVi": "Câu tiếng Việt \"có nhiều công viên\" phải mở đầu bằng there are, không dùng have." }
+  ],
+  "ieltsTipVi": "Writing Task 1 gần như bài nào cũng có the number of, the percentage of, the amount of: danh từ chính là number, percentage, amount nên viết \"The number of visitors was\", \"The amount of waste has\". Khi soát bài, gạch chân danh từ chính và động từ trong từng câu rồi kiểm tra một cặp đó, bỏ qua mọi thứ ở giữa.",
+  "exercises": [
+    { "type": "choice", "prompt": "Every student ___ a library card.", "options": ["have", "are having", "has"], "answer": 2, "explanationVi": "Every đi với danh từ số ít và động từ số ít: has." },
+    { "type": "gap", "prompt": "The quality of these photos ___ very poor.", "cue": "be, present simple", "accepted": ["is"], "explanationVi": "Danh từ chính là quality (số ít), nên dùng is dù photos đứng ngay trước chỗ trống." },
+    { "type": "choice", "prompt": "One of my colleagues ___ in a small village by the sea.", "options": ["live", "lives", "are living", "have lived"], "answer": 1, "explanationVi": "Chủ ngữ thật là one nên động từ chia số ít: lives." },
+    { "type": "choice", "prompt": "Learning new languages ___ time and patience.", "options": ["takes", "take", "are taking"], "answer": 0, "explanationVi": "Cả cụm Learning new languages là một việc nên động từ số ít: takes." },
+    { "type": "choice", "prompt": "The number of tourists ___ every summer.", "options": ["rise", "are rising", "have risen", "rises"], "answer": 3, "explanationVi": "The number of đi với động từ số ít: rises. Ba lựa chọn còn lại đều là dạng số nhiều." },
+    { "type": "gap", "prompt": "A number of residents ___ complained about the noise.", "cue": "have / has", "accepted": ["have"], "explanationVi": "A number of nghĩa là \"một số\", đi với động từ số nhiều: have." },
+    { "type": "gap", "prompt": "___ there a lot of people at the concert last night?", "cue": "be, past simple", "accepted": ["were"], "explanationVi": "Chủ ngữ thật là people (số nhiều) nên dùng were. A lot of không quyết định số của động từ." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Ba câu đúng, một câu sai:", "options": ["Everything in this shop is handmade.", "The children in my class come from six countries.", "The results of the survey was surprising.", "There was some rain yesterday."], "answer": 2, "explanationVi": "Danh từ chính là results (số nhiều): The results of the survey were surprising." },
+    { "type": "gap", "prompt": "The manager, along with her two assistants, ___ the office at six every day.", "cue": "leave, present simple", "accepted": ["leaves"], "explanationVi": "Cụm along with her two assistants chỉ chen vào giữa. Chủ ngữ là The manager (số ít) nên dùng leaves." },
+    { "type": "choice", "prompt": "The increase in house prices in big cities ___ young families the most.", "options": ["affect", "affects", "are affecting", "have affected"], "answer": 1, "explanationVi": "Danh từ chính là increase (số ít), nên dùng affects. Prices và cities chỉ nằm trong cụm giới từ." }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "key": "parallel-structure",
+  "title": "Parallel structure",
+  "titleVi": "Cấu trúc song song",
+  "cefr": "B2",
+  "summaryVi": "Giữ các phần trong danh sách, cặp liên từ và phép so sánh ở cùng một dạng ngữ pháp, để câu dài vẫn rõ và đúng.",
+  "sections": [
+    {
+      "headingVi": "Danh sách: cùng một dạng",
+      "bodyVi": "Các phần nối bằng and, or, but phải cùng loại: danh từ với danh từ, tính từ với tính từ, V-ing với V-ing, to V với to V. Tiếng Việt không chia dạng từ nên người học hay trộn lẫn, ví dụ viết \"reading and to swim\".\nMẹo kiểm tra: bỏ các phần khác đi và ghép từng phần với đoạn đầu câu. Phần nào ghép vào nghe sai thì phần đó lệch dạng.\nVới to V, bạn có thể viết to một lần cho cả danh sách, hoặc lặp lại trước mọi phần.",
+      "patterns": [
+        { "pattern": "V-ing, V-ing and V-ing", "useVi": "Sau enjoy, involve, giới từ..." },
+        { "pattern": "to V, V and V / to V, to V and to V", "useVi": "Viết to một lần, hoặc viết ở mọi phần" },
+        { "pattern": "tính từ, tính từ and tính từ", "useVi": "Sau be, seem, become..." }
+      ],
+      "examples": [
+        { "en": "Her job involves planning events, booking venues and managing budgets.", "vi": "Công việc của cô ấy gồm lên kế hoạch sự kiện, đặt địa điểm và quản lý ngân sách.", "highlights": ["planning", "booking", "managing"] },
+        { "en": "I want to save money, travel more and learn Japanese.", "vi": "Tôi muốn tiết kiệm tiền, đi du lịch nhiều hơn và học tiếng Nhật.", "highlights": ["save", "travel", "learn"] },
+        { "en": "The new library is spacious, quiet and well lit.", "vi": "Thư viện mới rộng rãi, yên tĩnh và đủ ánh sáng.", "highlights": ["spacious, quiet and well lit"] }
+      ]
+    },
+    {
+      "headingVi": "Cặp liên từ: both ... and, not only ... but also",
+      "bodyVi": "Phần đứng ngay sau từ nối thứ nhất và phần đứng ngay sau từ nối thứ hai phải cùng dạng. Hãy nhìn vào vị trí: nếu sau not only là động từ thì sau but also cũng là động từ; nếu sau not only là in + danh từ thì sau but also cũng là in + danh từ.\nBoth luôn đi với and, either đi với or, neither đi với nor.",
+      "patterns": [
+        { "pattern": "both A and B", "useVi": "Cả hai" },
+        { "pattern": "not only A but also B", "useVi": "Không chỉ A mà còn B, nhấn vào B" },
+        { "pattern": "either A or B", "useVi": "Một trong hai" },
+        { "pattern": "neither A nor B", "useVi": "Không cái nào trong hai" }
+      ],
+      "examples": [
+        { "en": "The festival attracts both local families and foreign tourists.", "vi": "Lễ hội thu hút cả gia đình địa phương lẫn du khách nước ngoài.", "highlights": ["both", "and"] },
+        { "en": "Cycling not only saves money but also keeps you fit.", "vi": "Đạp xe không chỉ tiết kiệm tiền mà còn giúp bạn khoẻ mạnh.", "highlights": ["not only saves", "but also keeps"] },
+        { "en": "You can apply either online or by post.", "vi": "Bạn có thể nộp đơn trực tuyến hoặc qua bưu điện.", "highlights": ["either", "or"] }
+      ]
+    },
+    {
+      "headingVi": "So sánh: so hai thứ cùng loại",
+      "bodyVi": "Hai vế trước và sau than, as phải cùng dạng và cùng loại đối tượng: V-ing so với V-ing, giá so với giá.\nĐể khỏi lặp lại danh từ, dùng that of (số ít hoặc không đếm được) và those of (số nhiều). \"The weather in Hanoi is colder than Da Nang\" là so thời tiết với một thành phố, nên cần viết than that in Da Nang.",
+      "patterns": [
+        { "pattern": "V-ing ... than V-ing", "useVi": "So sánh hai hoạt động" },
+        { "pattern": "the + danh từ số ít ... than that of / in ...", "useVi": "that thay cho danh từ số ít hoặc không đếm được" },
+        { "pattern": "danh từ số nhiều ... than those of / in ...", "useVi": "those thay cho danh từ số nhiều" }
+      ],
+      "examples": [
+        { "en": "Cooking at home is healthier than eating out.", "vi": "Nấu ăn ở nhà tốt cho sức khoẻ hơn ăn ngoài.", "highlights": ["Cooking", "eating"] },
+        { "en": "The climate of the north is cooler than that of the south.", "vi": "Khí hậu miền Bắc mát hơn khí hậu miền Nam.", "highlights": ["that of"] },
+        { "en": "Houses in the suburbs are bigger than those in the centre.", "vi": "Nhà ở ngoại ô rộng hơn nhà ở trung tâm.", "highlights": ["those"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "I like reading books and to play chess.", "correct": "I like reading books and playing chess.", "explanationVi": "Hai hoạt động sau like nối bằng and phải cùng dạng: reading và playing." },
+    { "incorrect": "She is intelligent, hard-working and experience.", "correct": "She is intelligent, hard-working and experienced.", "explanationVi": "Sau is là danh sách tính từ, nên phần cuối cũng phải là tính từ experienced, không phải danh từ experience." },
+    { "incorrect": "The rent in Hanoi is higher than Hue.", "correct": "The rent in Hanoi is higher than that in Hue.", "explanationVi": "Phải so tiền thuê với tiền thuê, không so tiền thuê với thành phố." },
+    { "incorrect": "Exercise not only improves health but also reducing stress.", "correct": "Exercise not only improves health but also reduces stress.", "explanationVi": "Sau not only là động từ đã chia (improves), nên sau but also cũng vậy." }
+  ],
+  "ieltsTipVi": "Trong Writing Task 2, câu nêu ý chính thường liệt kê hai, ba lý do: hãy viết chúng cùng một dạng, ví dụ \"by raising taxes, improving public transport and limiting parking\". Trong Task 1, khi so sánh số liệu, dùng that of và those of để câu gọn mà vẫn so đúng đối tượng.",
+  "exercises": [
+    { "type": "choice", "prompt": "She enjoys reading, cooking and ___.", "options": ["to swim", "swimming", "swims", "swam"], "answer": 1, "explanationVi": "Reading và cooking là V-ing, nên phần thứ ba cũng là V-ing." },
+    { "type": "gap", "prompt": "The job involves answering emails, ___ meetings and writing reports.", "cue": "organise", "accepted": ["organising", "organizing"], "explanationVi": "Các phần trong danh sách sau involves đều là V-ing: answering, organising, writing." },
+    { "type": "choice", "prompt": "The app is both fast ___ easy to use.", "options": ["and", "or", "but", "also"], "answer": 0, "explanationVi": "Both luôn đi với and. Hai vế fast và easy đều là tính từ." },
+    { "type": "choice", "taskVi": "Chọn câu có hai vế song song (phần ngay sau not only và phần ngay sau but also cùng dạng).", "prompt": "Khoá học cải thiện tiếng Anh và cho tôi sự tự tin:", "options": ["The course improved not only my English but also gave me confidence.", "The course not only improved my English but also giving me confidence.", "The course not only improved my English but also gave me confidence."], "answer": 2, "explanationVi": "Ngay sau not only là improved, ngay sau but also là gave: cùng là động từ quá khứ. Trong câu dùng improved not only my English, sau not only là danh từ (my English) nhưng sau but also lại là động từ." },
+    { "type": "gap", "prompt": "The report must be checked, ___ and sent to the client before Friday.", "cue": "sign", "accepted": ["signed"], "explanationVi": "Danh sách sau must be gồm các phân từ hai: checked, signed, sent." },
+    { "type": "gap", "taskVi": "Viết dạng song song với hoạt động ở đầu câu.", "prompt": "Working from home is often cheaper than ___ to an office every day.", "cue": "travel", "accepted": ["travelling", "traveling"], "explanationVi": "Vế trước là Working (V-ing), nên vế sau than cũng là V-ing." },
+    { "type": "choice", "prompt": "The population of the capital is larger than ___ the second city.", "options": ["of", "those of", "it of", "that of"], "answer": 3, "explanationVi": "That thay cho the population (số ít). Those chỉ thay cho danh từ số nhiều." },
+    { "type": "choice", "taskVi": "Tìm câu SAI về cấu trúc song song.", "prompt": "Ba câu đúng, một câu sai:", "options": ["The teacher asked us to read the text, underline new words and write a summary.", "The doctor told him to eat less, sleep more and that he should exercise.", "The museum is free, modern and close to the station.", "We can meet either on Monday or on Thursday."], "answer": 1, "explanationVi": "Hai phần đầu là to V (to eat, sleep) nhưng phần cuối lại là mệnh đề that. Sửa: to eat less, sleep more and exercise." },
+    { "type": "gap", "prompt": "Governments should focus not only on building new roads but also ___ improving public transport.", "cue": "giới từ", "accepted": ["on"], "explanationVi": "Sau not only là on + V-ing, nên sau but also cũng cần on + V-ing." },
+    { "type": "choice", "taskVi": "Chọn câu có danh sách song song.", "prompt": "Ba lý do người ta chuyển lên thành phố:", "options": ["People move to cities to find work, to study or to be near their families.", "People move to cities to find work, studying or to be near their families.", "People move to cities to find work, to study or being near their families.", "People move to cities for work, to study or being near their families."], "answer": 0, "explanationVi": "Cả ba lý do đều là to V: to find, to study, to be. Các câu khác trộn to V với V-ing hoặc danh từ." }
+  ]
+}

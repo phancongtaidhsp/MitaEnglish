@@ -1,0 +1,71 @@
+{
+  "key": "present-simple-continuous",
+  "title": "Present simple and present continuous",
+  "titleVi": "Hiện tại đơn và hiện tại tiếp diễn",
+  "cefr": "B1",
+  "summaryVi": "Phân biệt việc lặp lại hoặc luôn đúng với việc đang diễn ra hoặc chỉ tạm thời, và biết những động từ không dùng ở dạng tiếp diễn.",
+  "sections": [
+    {
+      "headingVi": "Hiện tại đơn: thói quen và điều luôn đúng",
+      "bodyVi": "Dùng hiện tại đơn cho việc lặp đi lặp lại, sự thật và tình trạng lâu dài. Các từ hay đi kèm là always, usually, often, every day, twice a week.\nĐộng từ tiếng Việt không đổi theo chủ ngữ nên người Việt rất hay quên -s. Với he, she, it và danh từ số ít, động từ phải thêm -s/-es. Trong câu phủ định và câu hỏi, does đã mang -s rồi nên động từ chính trở về nguyên mẫu.",
+      "patterns": [
+        { "pattern": "I / you / we / they + V", "useVi": "Thói quen, sự thật với chủ ngữ số nhiều, I, you" },
+        { "pattern": "he / she / it + V-s/-es", "useVi": "Thói quen, sự thật với chủ ngữ số ít" },
+        { "pattern": "don't / doesn't + V", "useVi": "Phủ định; sau doesn't là động từ nguyên mẫu" },
+        { "pattern": "do / does + chủ ngữ + V?", "useVi": "Câu hỏi" }
+      ],
+      "examples": [
+        { "en": "My father gets up at five every morning.", "vi": "Bố tôi sáng nào cũng dậy lúc năm giờ.", "highlights": ["gets up"] },
+        { "en": "This bus doesn't stop near the hospital.", "vi": "Tuyến xe buýt này không dừng gần bệnh viện.", "highlights": ["doesn't stop"] },
+        { "en": "How often do you back up your files?", "vi": "Bao lâu bạn sao lưu dữ liệu một lần?", "highlights": ["do you back up"] }
+      ]
+    },
+    {
+      "headingVi": "Hiện tại tiếp diễn: đang diễn ra, tạm thời, đang thay đổi",
+      "bodyVi": "Dùng am/is/are + V-ing cho việc đang xảy ra ngay lúc nói, hoặc việc chỉ kéo dài trong một giai đoạn (this week, at the moment), kể cả khi ngay lúc nói bạn không làm việc đó.\nThì này cũng dùng cho xu hướng đang thay đổi: become, grow, get better. Bạn sẽ cần nó khi nói về xã hội trong IELTS.\nTiếng Việt có thể bỏ chữ \"đang\", nhưng tiếng Anh thì không được bỏ am/is/are.",
+      "patterns": [
+        { "pattern": "am / is / are + V-ing", "useVi": "Việc đang xảy ra hoặc chỉ tạm thời" },
+        { "pattern": "am / is / are + not + V-ing", "useVi": "Phủ định" },
+        { "pattern": "be + becoming / growing / getting ...", "useVi": "Xu hướng đang thay đổi" }
+      ],
+      "examples": [
+        { "en": "Can I call you back? I'm driving.", "vi": "Tôi gọi lại sau nhé? Tôi đang lái xe.", "highlights": ["I'm driving"] },
+        { "en": "Hung is staying with his cousin until he finds a flat.", "vi": "Hùng đang ở tạm nhà anh họ cho đến khi tìm được căn hộ.", "highlights": ["is staying"] },
+        { "en": "Online courses are becoming more popular among older adults.", "vi": "Các khóa học trực tuyến đang ngày càng được người lớn tuổi ưa chuộng.", "highlights": ["are becoming"] }
+      ]
+    },
+    {
+      "headingVi": "Động từ chỉ trạng thái: không dùng -ing",
+      "bodyVi": "Một số động từ nói về trạng thái chứ không phải hành động: know, understand, believe, want, need, like, belong, own, contain, depend. Chúng dùng hiện tại đơn ngay cả khi bạn đang nói về lúc này.\nVài động từ có hai nghĩa. Think nghĩa là \"cho rằng\" thì dùng dạng đơn, nghĩa là \"đang suy nghĩ\" thì dùng được tiếp diễn. Have nghĩa là \"sở hữu\" thì dùng dạng đơn, còn have lunch, have a meeting là hành động nên dùng được tiếp diễn.",
+      "patterns": [
+        { "pattern": "know / need / want / belong + dạng đơn", "useVi": "Trạng thái, kể cả khi đang nói về lúc này" },
+        { "pattern": "I think (that) ... / I'm thinking about ...", "useVi": "Nêu ý kiến / đang suy nghĩ về việc gì" },
+        { "pattern": "have a car / be having lunch", "useVi": "Sở hữu / đang ăn trưa" }
+      ],
+      "examples": [
+        { "en": "I need a quiet place to study right now.", "vi": "Ngay lúc này tôi cần một chỗ yên tĩnh để học.", "highlights": ["need"] },
+        { "en": "She thinks the rent is too high.", "vi": "Cô ấy cho rằng tiền thuê quá cao.", "highlights": ["thinks"] },
+        { "en": "We're thinking about moving closer to the city centre.", "vi": "Chúng tôi đang tính chuyển đến gần trung tâm hơn.", "highlights": ["We're thinking"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "She work in a bank.", "correct": "She works in a bank.", "explanationVi": "Chủ ngữ là she nên động từ phải có -s. Tiếng Việt không chia động từ nên lỗi này rất phổ biến." },
+    { "incorrect": "He doesn't likes spicy food.", "correct": "He doesn't like spicy food.", "explanationVi": "Doesn't đã mang -s, động từ sau nó giữ nguyên mẫu." },
+    { "incorrect": "I am agree with this opinion.", "correct": "I agree with this opinion.", "explanationVi": "Agree là động từ, không phải tính từ, nên không thêm am ở trước." },
+    { "incorrect": "Sorry, I can't talk now. I cooking.", "correct": "Sorry, I can't talk now. I'm cooking.", "explanationVi": "Tiếp diễn luôn cần am/is/are trước V-ing." }
+  ],
+  "ieltsTipVi": "Trong Speaking Part 1, dùng hiện tại đơn để nói về thói quen (\"I usually cycle to work\") và hiện tại tiếp diễn cho giai đoạn này (\"I'm preparing for an exam at the moment\"). Trong Writing Task 2, hiện tại tiếp diễn rất hợp để nêu xu hướng: \"Cities are growing rapidly\". Khi soát bài, kiểm tra -s của mọi động từ có chủ ngữ số ít.",
+  "exercises": [
+    { "type": "choice", "prompt": "The Earth ___ around the Sun.", "options": ["is move", "move", "moves", "moving"], "answer": 2, "explanationVi": "Đây là sự thật luôn đúng nên dùng hiện tại đơn, và the Earth là số ít nên cần -s." },
+    { "type": "choice", "prompt": "Please speak quietly. The baby ___.", "options": ["sleeps", "is sleeping", "sleep", "sleeping"], "answer": 1, "explanationVi": "Em bé đang ngủ ngay lúc này nên dùng is + V-ing. \"Sleeping\" một mình thì thiếu is." },
+    { "type": "gap", "prompt": "My neighbour ___ meat. She has been a vegetarian for years.", "cue": "not / eat", "accepted": ["doesn't eat", "does not eat"], "explanationVi": "Đây là thói quen lâu dài nên dùng hiện tại đơn. Chủ ngữ số ít dùng doesn't + động từ nguyên mẫu." },
+    { "type": "choice", "prompt": "I normally work from home, but I ___ at the office this week while the builders repair my flat.", "options": ["am working", "work", "works", "am work"], "answer": 0, "explanationVi": "Việc chỉ tạm thời trong tuần này nên dùng tiếp diễn. \"Work\" chỉ hợp với thói quen, như vế đầu của câu." },
+    { "type": "gap", "prompt": "Listen! The children ___ in the next room.", "cue": "sing", "accepted": ["are singing", "'re singing"], "explanationVi": "\"Listen!\" cho biết việc đang diễn ra ngay lúc nói. The children là số nhiều nên dùng are." },
+    { "type": "choice", "prompt": "I ___ your point now, but I still disagree.", "options": ["am understanding", "am understand", "understands", "understand"], "answer": 3, "explanationVi": "Understand chỉ trạng thái nên không dùng -ing, dù trong câu có now." },
+    { "type": "gap", "prompt": "Please put that laptop back. It ___ to my manager.", "cue": "belong", "accepted": ["belongs"], "explanationVi": "Belong chỉ trạng thái nên dùng hiện tại đơn; chủ ngữ it cần -s." },
+    { "type": "choice", "prompt": "Mai is very quiet at the moment because she ___ about tomorrow's interview.", "options": ["thinks", "is thinking", "think"], "answer": 1, "explanationVi": "Think ở đây là hành động đang suy nghĩ, không phải nêu ý kiến, nên dùng tiếp diễn." },
+    { "type": "gap", "prompt": "A: What ___ right now? B: I'm writing an email to the bank.", "cue": "you / do", "accepted": ["are you doing", "'re you doing"], "explanationVi": "Hỏi về việc đang làm ngay lúc này nên dùng are you doing. \"What do you do?\" là hỏi về nghề nghiệp." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Ba câu đúng, một câu sai:", "options": ["The number of electric cars is growing fast.", "My parents are having dinner at the moment.", "This bottle is containing two litres of water.", "We have two team meetings every Monday."], "answer": 2, "explanationVi": "Contain chỉ trạng thái nên phải là: This bottle contains two litres of water. \"Are having dinner\" đúng vì have dinner là hành động." }
+  ]
+}

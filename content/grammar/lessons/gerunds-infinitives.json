@@ -1,0 +1,84 @@
+{
+  "key": "gerunds-infinitives",
+  "title": "Gerunds and infinitives",
+  "titleVi": "V-ing và to-infinitive",
+  "cefr": "B2",
+  "summaryVi": "Chọn đúng V-ing hay to V sau động từ và giới từ, và hiểu vì sao stop doing khác stop to do.",
+  "sections": [
+    {
+      "headingVi": "Động từ + V-ing",
+      "bodyVi": "Tiếng Việt đặt hai động từ cạnh nhau: \"thích đọc\", \"tránh nói\". Tiếng Anh thì động từ đầu quyết định dạng của động từ sau.\nCác động từ sau đi với V-ing: enjoy, avoid, finish, consider, suggest, mind, keep, practise, risk, admit, delay. Phủ định thì thêm not trước V-ing.",
+      "patterns": [
+        { "pattern": "enjoy / avoid / finish / mind + V-ing", "useVi": "Thích, tránh, làm xong, thấy phiền" },
+        { "pattern": "suggest / consider + V-ing", "useVi": "Gợi ý, cân nhắc làm gì (không dùng to V)" }
+      ],
+      "examples": [
+        { "en": "I avoid checking my phone before bed.", "vi": "Tôi tránh xem điện thoại trước khi ngủ.", "highlights": ["avoid checking"] },
+        { "en": "Have you considered studying abroad?", "vi": "Bạn đã từng nghĩ đến chuyện du học chưa?", "highlights": ["considered studying"] },
+        { "en": "She suggested taking the train instead.", "vi": "Cô ấy gợi ý đi tàu hỏa thay vào đó.", "highlights": ["suggested taking"] }
+      ]
+    },
+    {
+      "headingVi": "Động từ + to V, và động từ + người + to V",
+      "bodyVi": "Nhiều động từ nói về ý định, quyết định hoặc khả năng đi với to V: decide, plan, hope, agree, refuse, promise, offer, manage, afford, tend.\nMột nhóm khác cần có người đứng giữa: allow, encourage, ask, advise, want + người + to V. Tiếng Việt nói \"muốn anh ấy giúp\", tiếng Anh là want him to help, không phải want that he helps.",
+      "patterns": [
+        { "pattern": "decide / plan / refuse / manage + to V", "useVi": "Quyết định, dự định, từ chối, xoay xở làm được" },
+        { "pattern": "allow / encourage / ask / want + người + to V", "useVi": "Cho phép, khuyến khích, nhờ, muốn ai làm gì" }
+      ],
+      "examples": [
+        { "en": "They managed to finish the race despite the heat.", "vi": "Họ vẫn chạy hết cuộc đua dù trời nóng.", "highlights": ["managed to finish"] },
+        { "en": "Older people tend to save more money.", "vi": "Người lớn tuổi thường tiết kiệm nhiều tiền hơn.", "highlights": ["tend to save"] },
+        { "en": "The school allows students to bring their own laptops.", "vi": "Trường cho phép học sinh mang laptop cá nhân.", "highlights": ["allows students to bring"] }
+      ]
+    },
+    {
+      "headingVi": "Giới từ + V-ing",
+      "bodyVi": "Sau giới từ (in, of, for, without, by, about, after, before...), động từ luôn ở dạng V-ing.\nChú ý chữ to. Trong look forward to, be used to và object to, to là giới từ nên theo sau là V-ing. Đừng nhầm với used to V, nghĩa là \"trước đây từng\".",
+      "patterns": [
+        { "pattern": "giới từ + V-ing", "useVi": "interested in learning, good at listening, without asking" },
+        { "pattern": "look forward to / be used to / object to + V-ing", "useVi": "Mong chờ, quen với, phản đối việc gì" }
+      ],
+      "examples": [
+        { "en": "You can save money by cooking at home.", "vi": "Bạn có thể tiết kiệm bằng cách nấu ăn ở nhà.", "highlights": ["by cooking"] },
+        { "en": "He is interested in learning Japanese.", "vi": "Anh ấy muốn học tiếng Nhật.", "highlights": ["in learning"] },
+        { "en": "I am used to getting up early.", "vi": "Tôi quen dậy sớm rồi.", "highlights": ["used to getting up"] }
+      ]
+    },
+    {
+      "headingVi": "stop, remember, forget, try: đổi dạng là đổi nghĩa",
+      "bodyVi": "Với remember và forget, V-ing nhìn về việc đã xảy ra, còn to V nhìn về việc cần làm. Với stop, V-ing là việc bị ngừng, còn to V là mục đích của việc dừng lại. Với try, V-ing là làm thử xem có hiệu quả không, còn to V là cố gắng làm một việc khó.",
+      "patterns": [
+        { "pattern": "stop + V-ing / stop + to V", "useVi": "Ngừng việc đang làm / dừng lại để làm việc khác" },
+        { "pattern": "remember + V-ing / remember + to V", "useVi": "Nhớ là đã làm / nhớ để làm, không quên" },
+        { "pattern": "forget + V-ing / forget + to V", "useVi": "Quên chuyện đã trải qua (thường là never forget) / quên không làm" },
+        { "pattern": "try + V-ing / try + to V", "useVi": "Làm thử một cách / cố gắng làm" }
+      ],
+      "examples": [
+        { "en": "My father stopped smoking ten years ago.", "vi": "Bố tôi bỏ thuốc lá mười năm trước.", "highlights": ["stopped smoking"] },
+        { "en": "We stopped to buy some water on the way.", "vi": "Trên đường đi chúng tôi dừng lại để mua nước.", "highlights": ["stopped to buy"] },
+        { "en": "I remember meeting her at a party in 2020.", "vi": "Tôi nhớ đã gặp cô ấy ở một bữa tiệc năm 2020.", "highlights": ["remember meeting"] },
+        { "en": "Remember to back up your files tonight.", "vi": "Tối nay nhớ sao lưu dữ liệu nhé.", "highlights": ["Remember to back up"] },
+        { "en": "If you can't sleep, try reading for a few minutes.", "vi": "Nếu không ngủ được, bạn thử đọc sách vài phút xem.", "highlights": ["try reading"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "He suggested me to apply for the job.", "correct": "He suggested that I apply for the job.", "explanationVi": "Suggest không đi với người + to V. Dùng suggest + V-ing hoặc suggest that + mệnh đề." },
+    { "incorrect": "I look forward to hear from you.", "correct": "I look forward to hearing from you.", "explanationVi": "To ở đây là giới từ nên theo sau là V-ing." },
+    { "incorrect": "My parents want that I become a doctor.", "correct": "My parents want me to become a doctor.", "explanationVi": "Want đi với người + to V, không đi với mệnh đề that." },
+    { "incorrect": "She is good at solve problems.", "correct": "She is good at solving problems.", "explanationVi": "Sau giới từ at phải là V-ing." }
+  ],
+  "ieltsTipVi": "Trong Speaking Part 1, bạn hay nói về sở thích: I enjoy cooking, I'm keen on running. Trong Writing Task 2, các mẫu encourage people to use, prevent people from driving, be responsible for protecting xuất hiện rất nhiều, nên hãy học cả cụm. Khi soát bài, nhìn từng giới từ và kiểm tra động từ theo sau có đuôi -ing chưa.",
+  "exercises": [
+    { "type": "choice", "prompt": "I enjoy ___ to podcasts on the way to work.", "options": ["to listen", "listening", "listen", "listened"], "answer": 1, "explanationVi": "Enjoy luôn đi với V-ing." },
+    { "type": "gap", "prompt": "We can't afford ___ a bigger flat this year.", "cue": "rent (-ing or to-infinitive)", "accepted": ["to rent"], "explanationVi": "Afford đi với to V: không đủ tiền để thuê." },
+    { "type": "choice", "prompt": "She left the room without ___ goodbye.", "options": ["say", "to say", "said", "saying"], "answer": 3, "explanationVi": "Without là giới từ nên theo sau là V-ing." },
+    { "type": "gap", "prompt": "The city council is considering ___ cars from the old quarter.", "cue": "ban (-ing or to-infinitive)", "accepted": ["banning"], "explanationVi": "Consider đi với V-ing. Nhớ gấp đôi chữ n: banning." },
+    { "type": "choice", "prompt": "My manager encouraged me ___ for the position.", "options": ["to apply", "applying", "apply", "to applying"], "answer": 0, "explanationVi": "Encourage + người + to V." },
+    { "type": "gap", "prompt": "I'm really looking forward to ___ you at the conference next month.", "cue": "meet", "accepted": ["meeting"], "explanationVi": "To trong look forward to là giới từ nên dùng V-ing." },
+    { "type": "choice", "prompt": "After two hours of driving, my back was sore, so I stopped ___ my legs.", "options": ["stretching", "stretch", "to stretch", "for stretching"], "answer": 2, "explanationVi": "Dừng lại để làm việc khác: stop + to V chỉ mục đích. Stopped stretching nghĩa là ngừng duỗi chân, không hợp ngữ cảnh." },
+    { "type": "choice", "prompt": "I clearly remember ___ the door, because the key got stuck in the lock.", "options": ["to lock", "locking", "lock"], "answer": 1, "explanationVi": "Nhớ lại việc đã làm: remember + V-ing. Remember to lock nghĩa là nhớ để khóa, việc chưa xảy ra." },
+    { "type": "gap", "prompt": "Please remember ___ your laptop tonight, because the battery is almost empty.", "cue": "charge (-ing or to-infinitive)", "accepted": ["to charge"], "explanationVi": "Đây là việc cần làm, chưa xảy ra: remember + to V." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Một trong bốn câu dưới đây dùng sai V-ing hoặc to V:", "options": ["They agreed to lower the price.", "She is good at explaining difficult ideas.", "I finished writing the essay at midnight.", "He suggested to meet on Friday."], "answer": 3, "explanationVi": "Suggest không đi với to V. Viết: He suggested meeting on Friday." }
+  ]
+}

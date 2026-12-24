@@ -1,0 +1,72 @@
+{
+  "key": "inversion",
+  "title": "Inversion for emphasis",
+  "titleVi": "Đảo ngữ để nhấn mạnh",
+  "cefr": "C1",
+  "summaryVi": "Đưa trợ động từ lên trước chủ ngữ sau Never, Not only, Only when… và thay if bằng Had, Were, Should trong văn trang trọng.",
+  "sections": [
+    {
+      "headingVi": "Sau trạng từ phủ định ở đầu câu",
+      "bodyVi": "Khi đưa never, rarely, seldom, at no time, under no circumstances lên đầu câu để nhấn mạnh, phần sau phải theo trật tự câu hỏi: trợ động từ + chủ ngữ + động từ chính. Nếu câu gốc không có trợ động từ, thêm do, does, did và đưa động từ chính về nguyên thể.\nTiếng Việt chỉ cần nói \"Chưa bao giờ tôi thấy...\", trật tự không đổi, nên người Việt hay quên bước đảo.\nHardly ... when và No sooner ... than nghĩa là \"vừa mới ... thì\", thường đi với quá khứ hoàn thành ở vế đầu.",
+      "patterns": [
+        { "pattern": "Never / Rarely / Seldom + trợ động từ + S + V", "useVi": "Nhấn mạnh mức độ hiếm" },
+        { "pattern": "Under no circumstances + trợ động từ + S + V", "useVi": "Cấm hoặc từ chối dứt khoát" },
+        { "pattern": "Hardly had + S + V3 + when ...", "useVi": "Vừa mới ... thì ..." },
+        { "pattern": "No sooner had + S + V3 + than ...", "useVi": "Cùng nghĩa, nhưng đi với than" }
+      ],
+      "examples": [
+        { "en": "Never have I felt so nervous before an interview.", "vi": "Chưa bao giờ tôi thấy hồi hộp đến vậy trước một buổi phỏng vấn.", "highlights": ["Never have I felt"] },
+        { "en": "Rarely does a single change solve the whole problem.", "vi": "Hiếm khi một thay đổi đơn lẻ giải quyết được toàn bộ vấn đề.", "highlights": ["Rarely does a single change solve"] },
+        { "en": "No sooner had the film started than the power went off.", "vi": "Phim vừa bắt đầu thì mất điện.", "highlights": ["No sooner had the film started than"] }
+      ]
+    },
+    {
+      "headingVi": "Not only ... và Only when / after / by ...",
+      "bodyVi": "Khi Not only đứng đầu câu, đảo ngữ ở vế có not only; vế but ... also giữ trật tự bình thường.\nVới Only when, Only after, Not until + mệnh đề, chỗ đảo nằm ở mệnh đề chính, không nằm trong mệnh đề thời gian ngay sau only. Hãy tìm mệnh đề chính trước rồi mới đảo.",
+      "patterns": [
+        { "pattern": "Not only + trợ động từ + S + V, but S also V", "useVi": "Đảo ở vế đầu" },
+        { "pattern": "Only when / after + S + V + trợ động từ + S + V", "useVi": "Đảo ở mệnh đề chính" },
+        { "pattern": "Only by + V-ing + trợ động từ + S + V", "useVi": "Chỉ bằng cách ..." },
+        { "pattern": "Not until + thời điểm + trợ động từ + S + V", "useVi": "Mãi đến khi ... mới ..." }
+      ],
+      "examples": [
+        { "en": "Not only does the park clean the air, but it also gives people a place to relax.", "vi": "Công viên không chỉ làm sạch không khí mà còn cho mọi người chỗ thư giãn.", "highlights": ["Not only does the park clean"] },
+        { "en": "Only when I moved abroad did I learn to cook.", "vi": "Chỉ khi ra nước ngoài sống tôi mới học nấu ăn.", "highlights": ["did I learn"] },
+        { "en": "Only by working together can countries reduce emissions.", "vi": "Chỉ bằng cách hợp tác, các nước mới có thể giảm phát thải.", "highlights": ["can countries reduce"] }
+      ]
+    },
+    {
+      "headingVi": "Câu điều kiện không có if: Had, Were, Should",
+      "bodyVi": "Trong văn trang trọng, bạn có thể bỏ if và đưa had, were, should lên trước chủ ngữ. Nghĩa không đổi.\nHad dùng cho điều kiện loại 3, were cho loại 2 (dùng were cho mọi ngôi), should cho điều có thể xảy ra, hay gặp trong thư từ công việc. Ở dạng phủ định, not đứng sau chủ ngữ: Had it not rained, không viết Hadn't it rained.",
+      "patterns": [
+        { "pattern": "Had + S + V3, S would have V3", "useVi": "= If S had V3" },
+        { "pattern": "Were + S + to V / tính từ / danh từ, S would V", "useVi": "= If S were (to) ..." },
+        { "pattern": "Should + S + V, ...", "useVi": "= If S should V, lịch sự" }
+      ],
+      "examples": [
+        { "en": "Had we left earlier, we would have caught the ferry.", "vi": "Nếu đi sớm hơn thì chúng tôi đã kịp chuyến phà.", "highlights": ["Had we left"] },
+        { "en": "Were I in your position, I would accept the offer.", "vi": "Nếu ở vị trí của bạn, tôi sẽ nhận lời đề nghị.", "highlights": ["Were I"] },
+        { "en": "Should you have any questions, please contact our office.", "vi": "Nếu có câu hỏi nào, xin vui lòng liên hệ văn phòng chúng tôi.", "highlights": ["Should you have"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "Never I have eaten such good noodles.", "correct": "Never have I eaten such good noodles.", "explanationVi": "Never đứng đầu câu thì phải đưa have lên trước chủ ngữ." },
+    { "incorrect": "Only when did I read the email, I understood the problem.", "correct": "Only when I read the email did I understand the problem.", "explanationVi": "Chỗ đảo là mệnh đề chính, không phải mệnh đề sau when." },
+    { "incorrect": "Not only did she passed the exam, but she also got the top score.", "correct": "Not only did she pass the exam, but she also got the top score.", "explanationVi": "Đã có did thì động từ chính về nguyên thể." },
+    { "incorrect": "Had I knew the answer, I would have told you.", "correct": "Had I known the answer, I would have told you.", "explanationVi": "Had đi với quá khứ phân từ: known." }
+  ],
+  "ieltsTipVi": "Đảo ngữ cho thấy bạn dùng được cấu trúc phức tạp, nhưng một câu trong bài Task 2 là đủ. \"Not only does ..., but it also ...\" và \"Only by ... can governments ...\" dễ dùng nhất vì hợp với hầu hết các đề. Nếu chưa chắc, hãy viết trật tự thường: câu đơn giản mà đúng tốt hơn câu đảo ngữ sai.",
+  "exercises": [
+    { "type": "choice", "prompt": "Never ___ such a beautiful sunset.", "options": ["have I seen", "I have seen", "I saw", "did I saw"], "answer": 0, "explanationVi": "Never đứng đầu câu nên đảo have lên trước I. \"Did I saw\" sai vì sau did phải là see." },
+    { "type": "gap", "prompt": "Not only ___ the meeting, but he also forgot his laptop.", "cue": "he / miss (quá khứ đơn)", "accepted": ["did he miss"], "explanationVi": "Not only đứng đầu câu thì đảo ngữ. Quá khứ đơn cần did, động từ chính về nguyên thể miss." },
+    { "type": "choice", "prompt": "Only when the lights went out ___ how late it was.", "options": ["we realised", "did we realise", "we did realise", "realised we"], "answer": 1, "explanationVi": "Với Only when, đảo ngữ ở mệnh đề chính: did we realise." },
+    { "type": "gap", "prompt": "___ I known about the strike, I would have taken a taxi.", "cue": "một từ, thay cho If + trợ động từ", "accepted": ["Had"], "explanationVi": "Known và would have taken cho biết đây là điều kiện loại 3: If I had known → Had I known." },
+    { "type": "choice", "taskVi": "Chọn câu đúng.", "prompt": "Nói về sinh viên và phần hướng dẫn:", "options": ["Rarely students read the instructions carefully.", "Rarely do students reads the instructions carefully.", "Rarely do students read the instructions carefully."], "answer": 2, "explanationVi": "Rarely đứng đầu câu cần do trước chủ ngữ, và động từ chính giữ nguyên thể read." },
+    { "type": "choice", "prompt": "No sooner had we sat down ___ the phone rang.", "options": ["then", "that", "and", "than"], "answer": 3, "explanationVi": "No sooner đi với than, vì sooner là dạng so sánh hơn. Đừng nhầm với then (sau đó)." },
+    { "type": "gap", "prompt": "___ the factory to close, hundreds of people would lose their jobs.", "cue": "be, đảo ngữ thay cho If", "accepted": ["Were"], "explanationVi": "If the factory were to close → Were the factory to close. Cấu trúc này dùng were cho mọi ngôi." },
+    { "type": "choice", "prompt": "Under no circumstances ___ your password with anyone.", "options": ["you should share", "should you share", "you share", "should share you"], "answer": 1, "explanationVi": "Under no circumstances mang nghĩa phủ định nên đảo should lên trước you." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Ba câu đúng, một câu sai:", "options": ["Only after the exam did she relax.", "Not until midnight did the rain stop.", "Not only the food was cheap, but it was also delicious.", "Seldom have I met such a patient teacher."], "answer": 2, "explanationVi": "Not only đứng đầu và bổ nghĩa cho cả mệnh đề nên phải đảo: Not only was the food cheap, but it was also delicious." },
+    { "type": "gap", "prompt": "Hardly ___ the house when it started to rain.", "cue": "I / leave (quá khứ hoàn thành)", "accepted": ["had I left"], "explanationVi": "Hardly ... when đi với quá khứ hoàn thành ở vế đầu và đảo had lên trước chủ ngữ." }
+  ]
+}

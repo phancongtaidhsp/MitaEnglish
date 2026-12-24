@@ -76,6 +76,7 @@ const V2_KEYS: Record<string, string[]> = {
   learningSession: ["id"],
   learningSessionItem: ["id"],
   dailyProgress: ["dayKey"],
+  grammarProgress: ["lessonKey"],
   xpEvent: ["id"],
   userAchievement: ["achievementKey"],
   aIConversation: ["id"],

@@ -1,0 +1,82 @@
+{
+  "key": "comparisons",
+  "title": "Comparisons",
+  "titleVi": "So sánh hơn, so sánh nhất, as ... as",
+  "cefr": "B1",
+  "summaryVi": "So sánh người, vật và số liệu: hơn, nhất, bằng, càng ... càng, và nói rõ hơn nhiều hay chỉ hơn một chút.",
+  "sections": [
+    {
+      "headingVi": "So sánh hơn: -er hoặc more",
+      "bodyVi": "Tính từ một âm tiết thêm er: cheap, cheaper (big gấp đôi phụ âm cuối: bigger). Tính từ hai âm tiết tận cùng bằng y đổi thành ier: easy, easier. Phần lớn tính từ dài dùng more: more expensive. Đã có er thì không thêm more nữa.\nMột số từ bất quy tắc: good thành better, bad thành worse, far thành further hoặc farther.\nTrước đối tượng được so sánh, dùng than.",
+      "patterns": [
+        { "pattern": "tính từ ngắn + -er + than", "useVi": "cheaper than, bigger than, easier than" },
+        { "pattern": "more / less + tính từ dài + than", "useVi": "more useful than, less expensive than" }
+      ],
+      "examples": [
+        { "en": "Living in the suburbs is cheaper than living in the centre.", "vi": "Sống ở ngoại ô rẻ hơn sống ở trung tâm.", "highlights": ["cheaper than"] },
+        { "en": "Online courses are more flexible than evening classes.", "vi": "Khóa học trực tuyến linh hoạt hơn lớp học buổi tối.", "highlights": ["more flexible than"] },
+        { "en": "The traffic was worse than usual this morning.", "vi": "Sáng nay giao thông tệ hơn mọi khi.", "highlights": ["worse than"] }
+      ]
+    },
+    {
+      "headingVi": "Hơn nhiều hay hơn một chút",
+      "bodyVi": "Để nói mức độ chênh lệch, đặt một từ trước dạng so sánh hơn. Chênh nhiều: much, far, a lot. Chênh ít: slightly, a little, a bit.\nKhông dùng very trước so sánh hơn: nói much bigger, không nói very bigger.",
+      "patterns": [
+        { "pattern": "much / far / a lot + so sánh hơn", "useVi": "Hơn nhiều: far more expensive" },
+        { "pattern": "slightly / a little / a bit + so sánh hơn", "useVi": "Hơn một chút: slightly higher" }
+      ],
+      "examples": [
+        { "en": "Flying is far more expensive than taking the bus.", "vi": "Đi máy bay đắt hơn đi xe buýt rất nhiều.", "highlights": ["far more expensive"] },
+        { "en": "Sales were slightly higher in March than in February.", "vi": "Doanh số tháng Ba cao hơn tháng Hai một chút.", "highlights": ["slightly higher"] },
+        { "en": "I feel much better today.", "vi": "Hôm nay tôi thấy khỏe hơn nhiều.", "highlights": ["much better"] }
+      ]
+    },
+    {
+      "headingVi": "So sánh nhất: the -est hoặc the most",
+      "bodyVi": "Dùng khi một người hoặc vật đứng đầu trong nhóm từ ba trở lên. Tính từ ngắn: the + est. Tính từ dài: the most. Bất quy tắc: the best, the worst.\nTrước tính từ phải có the, trừ khi đã có my, his, our: my best friend. Sau đó dùng in với nơi chốn hoặc tổ chức (in the world, in the class), dùng of với nhóm (of the three).",
+      "patterns": [
+        { "pattern": "the + tính từ ngắn + -est", "useVi": "the tallest building in the city" },
+        { "pattern": "the most / the least + tính từ dài", "useVi": "the most popular sport" },
+        { "pattern": "the + so sánh nhất ... + have ever + V3", "useVi": "Nhất từ trước đến nay trong trải nghiệm của ai đó" }
+      ],
+      "examples": [
+        { "en": "Russia is the largest country in the world.", "vi": "Nga là quốc gia lớn nhất thế giới.", "highlights": ["the largest country in"] },
+        { "en": "This is the most comfortable chair I have ever sat in.", "vi": "Đây là chiếc ghế thoải mái nhất tôi từng ngồi.", "highlights": ["the most comfortable"] },
+        { "en": "February is the shortest month of the year.", "vi": "Tháng Hai là tháng ngắn nhất trong năm.", "highlights": ["the shortest"] }
+      ]
+    },
+    {
+      "headingVi": "as ... as và the more ... the more",
+      "bodyVi": "As + tính từ gốc + as nghĩa là \"bằng nhau\". Dạng phủ định not as ... as nghĩa là \"không bằng\". Thêm twice, three times ở trước để nói gấp mấy lần. Giữa hai chữ as không dùng er hay more, và chữ thứ hai là as, không phải than.\nCâu \"càng ... càng\" cần the ở cả hai vế, mỗi vế có một dạng so sánh hơn rồi mới đến chủ ngữ và động từ.",
+      "patterns": [
+        { "pattern": "(not) as + tính từ / trạng từ + as", "useVi": "Bằng, hoặc không bằng" },
+        { "pattern": "twice / three times as + tính từ + as", "useVi": "Gấp hai, gấp ba lần" },
+        { "pattern": "the + so sánh hơn + S + V, the + so sánh hơn + S + V", "useVi": "Càng ... càng ..." }
+      ],
+      "examples": [
+        { "en": "The sequel is not as good as the first film.", "vi": "Phần hai không hay bằng phần đầu.", "highlights": ["not as good as"] },
+        { "en": "The new bridge is twice as long as the old one.", "vi": "Cây cầu mới dài gấp đôi cây cầu cũ.", "highlights": ["twice as long as"] },
+        { "en": "The older I get, the more I value my free time.", "vi": "Càng lớn tuổi, tôi càng quý thời gian rảnh.", "highlights": ["The older", "the more"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "This laptop is more cheaper than mine.", "correct": "This laptop is cheaper than mine.", "explanationVi": "Cheaper đã có nghĩa \"rẻ hơn\", không thêm more." },
+    { "incorrect": "Hanoi is very colder than Ho Chi Minh City in winter.", "correct": "Hanoi is much colder than Ho Chi Minh City in winter.", "explanationVi": "Trước so sánh hơn dùng much, far hoặc a lot, không dùng very." },
+    { "incorrect": "She is most experienced engineer in our office.", "correct": "She is the most experienced engineer in our office.", "explanationVi": "So sánh nhất trước danh từ cần the. Tiếng Việt không có mạo từ nên rất hay quên." },
+    { "incorrect": "More you read, more you learn.", "correct": "The more you read, the more you learn.", "explanationVi": "Cấu trúc \"càng ... càng\" cần the ở cả hai vế." }
+  ],
+  "ieltsTipVi": "Trong Writing Task 1, đừng chỉ viết higher: thêm mức độ như \"slightly higher\", \"far higher\", hoặc bội số như \"twice as high as\" để so sánh số liệu chính xác hơn. Trong Speaking, cấu trúc \"The more ..., the more ...\" là cách nói tự nhiên khi bạn giải thích một xu hướng hoặc kinh nghiệm của mình.",
+  "exercises": [
+    { "type": "choice", "prompt": "On this route, the train is ___ than the bus.", "options": ["more fast", "fastest", "faster", "more faster"], "answer": 2, "explanationVi": "Fast là tính từ ngắn nên thêm er. Không dùng more cùng với er." },
+    { "type": "gap", "prompt": "This winter is ___ than last winter.", "cue": "cold", "accepted": ["colder"], "explanationVi": "Cold có một âm tiết nên so sánh hơn là colder." },
+    { "type": "gap", "prompt": "Your phone takes ___ photos than mine.", "cue": "good", "accepted": ["better"], "explanationVi": "Good là từ bất quy tắc: so sánh hơn là better." },
+    { "type": "choice", "prompt": "It was ___ film I have ever seen. I left after twenty minutes.", "options": ["the worst", "the worse", "worst", "the most bad"], "answer": 0, "explanationVi": "Có \"I have ever seen\" nên dùng so sánh nhất: bad thành the worst." },
+    { "type": "choice", "prompt": "Our new flat is ___ more spacious than the old one.", "options": ["very", "much", "too"], "answer": 1, "explanationVi": "Trước so sánh hơn dùng much để nói \"hơn nhiều\". Very và too không đi với more spacious." },
+    { "type": "gap", "prompt": "Lan and Minh are both thirty. Lan is ___ Minh.", "cue": "old (three words)", "accepted": ["as old as"], "explanationVi": "Hai người bằng tuổi nên dùng as + tính từ gốc + as." },
+    { "type": "choice", "prompt": "Cycling to work is not ___ driving, but it is healthier.", "options": ["as fast than", "as faster as", "so fast than", "as fast as"], "answer": 3, "explanationVi": "Cấu trúc là not as + tính từ gốc + as. Than chỉ đi với so sánh hơn." },
+    { "type": "choice", "prompt": "The more you practise, ___ you become.", "options": ["more confident", "the more confident", "the most confident", "the confident more"], "answer": 1, "explanationVi": "Vế thứ hai cũng cần the + so sánh hơn, và more đứng ngay trước confident." },
+    { "type": "gap", "prompt": "The ___ we leave, the sooner we will get there.", "cue": "early", "accepted": ["earlier"], "explanationVi": "Cấu trúc \"càng ... càng\" dùng the + so sánh hơn: early thành earlier." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Ba câu đúng, một câu sai:", "options": ["Rents are slightly lower outside the city.", "This is the busiest street in the district.", "Today's test was more easier than the last one.", "Gold is far heavier than aluminium."], "answer": 2, "explanationVi": "Easier đã là so sánh hơn, không thêm more: Today's test was easier than the last one." }
+  ]
+}

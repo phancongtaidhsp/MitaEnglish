@@ -1,0 +1,67 @@
+{
+  "key": "wishes",
+  "title": "Wishes and regrets: wish and if only",
+  "titleVi": "Câu ước và tiếc nuối: wish, if only",
+  "cefr": "B2",
+  "summaryVi": "Nói điều bạn ước khác đi ở hiện tại, tiếc nuối về quá khứ, và phàn nàn khi muốn người khác thay đổi.",
+  "sections": [
+    {
+      "headingVi": "wish + quá khứ đơn: ước hiện tại khác đi",
+      "bodyVi": "Dùng khi hiện tại không như ý bạn. Động từ lùi về quá khứ đơn nhưng nghĩa là bây giờ: I wish I had a car nghĩa là tôi không có xe. Tiếng Việt nói \"ước gì tôi có\", động từ không đổi, nên người Việt rất hay viết nhầm I wish I have.\nVới be, dùng were cho mọi ngôi trong văn viết; was phổ biến khi nói. Nói về khả năng thì dùng could.\nIf only có cùng cấu trúc nhưng cảm xúc mạnh hơn, và có thể đứng thành một câu riêng.",
+      "patterns": [
+        { "pattern": "wish / if only + quá khứ đơn", "useVi": "Ước hiện tại khác đi" },
+        { "pattern": "wish / if only + could + động từ", "useVi": "Ước mình làm được điều gì" }
+      ],
+      "examples": [
+        { "en": "I wish I had a balcony.", "vi": "Ước gì nhà tôi có ban công.", "highlights": ["wish I had"] },
+        { "en": "He wishes his office were closer to home.", "vi": "Anh ấy ước văn phòng gần nhà hơn.", "highlights": ["wishes his office were"] },
+        { "en": "If only I could remember her name!", "vi": "Giá mà tôi nhớ được tên cô ấy!", "highlights": ["If only I could remember"] }
+      ]
+    },
+    {
+      "headingVi": "wish + had + V3: tiếc về quá khứ",
+      "bodyVi": "Dùng khi tiếc một việc đã xảy ra hoặc đã không xảy ra. Sự thật ngược với câu: I wish I hadn't gone nghĩa là tôi đã đi, và giờ tôi tiếc.\nSo sánh: I wish I knew (bây giờ tôi không biết) và I wish I had known (lúc đó tôi không biết).",
+      "patterns": [
+        { "pattern": "wish / if only + had + V3", "useVi": "Tiếc điều đã không xảy ra" },
+        { "pattern": "wish / if only + hadn't + V3", "useVi": "Tiếc điều đã lỡ xảy ra" }
+      ],
+      "examples": [
+        { "en": "She wishes she had learned to swim as a child.", "vi": "Cô ấy tiếc là hồi nhỏ không học bơi.", "highlights": ["wishes she had learned"] },
+        { "en": "If only we had left ten minutes earlier!", "vi": "Giá mà chúng ta đi sớm hơn mười phút!", "highlights": ["If only we had left"] },
+        { "en": "I wish I hadn't sent that email.", "vi": "Biết thế tôi đã không gửi email đó.", "highlights": ["wish I hadn't sent"] }
+      ]
+    },
+    {
+      "headingVi": "wish + would, và khi nào phải dùng hope",
+      "bodyVi": "Dùng wish + would khi muốn người khác (hoặc một thứ như thời tiết, máy móc) thay đổi, thường vì bạn đang bực. Không dùng would cho chính mình: không nói I wish I would, mà nói I wish I could.\nWould chỉ đi với hành động, không đi với trạng thái như have, know, be tall.\nVới điều có thể xảy ra thật trong tương lai, dùng hope chứ không dùng wish: I hope you pass.",
+      "patterns": [
+        { "pattern": "wish + người/vật khác + would + động từ", "useVi": "Muốn ai đó hoặc cái gì thay đổi, thường là phàn nàn" },
+        { "pattern": "hope + hiện tại đơn / will", "useVi": "Mong điều có thể xảy ra thật" }
+      ],
+      "examples": [
+        { "en": "I wish my neighbours would turn the music down.", "vi": "Ước gì hàng xóm vặn nhỏ nhạc xuống.", "highlights": ["wish my neighbours would turn"] },
+        { "en": "I wish it would stop raining.", "vi": "Ước gì trời tạnh mưa.", "highlights": ["wish it would stop"] },
+        { "en": "I hope you find a good place to live.", "vi": "Mong bạn tìm được chỗ ở tốt.", "highlights": ["hope you find"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "I wish I have more time to read.", "correct": "I wish I had more time to read.", "explanationVi": "Ước về hiện tại thì động từ lùi về quá khứ đơn." },
+    { "incorrect": "I wish I didn't eat so much last night.", "correct": "I wish I hadn't eaten so much last night.", "explanationVi": "Last night là quá khứ, nên dùng had + V3." },
+    { "incorrect": "I wish I would be better at maths.", "correct": "I wish I were better at maths.", "explanationVi": "Không dùng wish + would cho chính mình. Nói về trạng thái hiện tại của mình thì dùng quá khứ đơn." },
+    { "incorrect": "I wish you will have a good trip.", "correct": "I hope you have a good trip.", "explanationVi": "Chuyến đi vui là điều có thể xảy ra, nên dùng hope." }
+  ],
+  "ieltsTipVi": "Trong Speaking, wish giúp câu trả lời có cảm xúc và thêm ý: \"I wish I had started learning English earlier\" hoặc \"I wish the city had more parks\". Đây cũng là cách mở rộng tốt cho câu hỏi \"Is there anything you would like to change?\". Trong Writing Task 2, giọng văn trang trọng hơn nên hiếm khi cần wish.",
+  "exercises": [
+    { "type": "choice", "prompt": "My room is tiny. I wish I ___ more space.", "options": ["have", "would have", "had", "will have"], "answer": 2, "explanationVi": "Hiện tại phòng chật, nên ước bằng quá khứ đơn. Không dùng would cho chính mình." },
+    { "type": "choice", "prompt": "I was rude to you last night, and I'm sorry. I wish I ___ those things.", "options": ["didn't say", "wouldn't say", "don't say", "hadn't said"], "answer": 3, "explanationVi": "Lời nói đó thuộc về tối qua nên dùng hadn't + V3. Didn't say chỉ hợp khi nói về hiện tại." },
+    { "type": "gap", "prompt": "I love music, but I don't play any instrument. I wish I ___ play the guitar.", "cue": "can (one word)", "accepted": ["could"], "explanationVi": "Ước về khả năng ở hiện tại: can lùi thành could." },
+    { "type": "choice", "prompt": "That dog has been barking for an hour. I wish it ___!", "options": ["stops", "would stop", "will stop", "can stop"], "answer": 1, "explanationVi": "Bạn bực và muốn con chó thôi sủa, nên dùng wish + would + động từ." },
+    { "type": "gap", "prompt": "I didn't bring an umbrella this morning, and now I'm soaked. I wish I ___ one.", "cue": "bring", "accepted": ["had brought", "'d brought"], "explanationVi": "Tiếc việc đã không làm sáng nay, nên dùng had + V3." },
+    { "type": "choice", "prompt": "Good luck with your interview tomorrow! I ___ it goes well.", "options": ["hope", "wish", "want", "would like"], "answer": 0, "explanationVi": "Buổi phỏng vấn có thể suôn sẻ thật, nên dùng hope + hiện tại đơn. Wish cần động từ lùi thì." },
+    { "type": "choice", "prompt": "My manager never pays attention in meetings. If only she ___ to other people's ideas!", "options": ["listens", "will listen", "listened", "has listened"], "answer": 2, "explanationVi": "If only về một thói quen ở hiện tại dùng quá khứ đơn." },
+    { "type": "gap", "prompt": "My brother always leaves dirty plates in the sink, and it annoys me. I wish he ___ them after dinner.", "cue": "would / wash", "accepted": ["would wash", "'d wash"], "explanationVi": "Phàn nàn và muốn người khác thay đổi: wish + người đó + would + động từ." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Câu với wish và if only: ba câu đúng, một câu sai.", "options": ["I wish I were taller.", "If only I had listened to my parents.", "I wish you would answer my messages.", "I wish I would speak French better."], "answer": 3, "explanationVi": "Không dùng wish + would cho chính mình: I wish I could speak French better." },
+    { "type": "gap", "prompt": "I can't concentrate this morning. I wish I ___ up so late last night.", "cue": "not / stay", "accepted": ["hadn't stayed", "had not stayed", "'d not stayed"], "explanationVi": "Tiếc việc đã làm tối qua: wish + hadn't + V3." }
+  ]
+}

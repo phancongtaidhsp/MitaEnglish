@@ -1,0 +1,83 @@
+{
+  "key": "passive-voice",
+  "title": "The passive voice",
+  "titleVi": "Câu bị động",
+  "cefr": "B1",
+  "summaryVi": "Dùng câu bị động ở các thì chính và với động từ khuyết thiếu, biết khi nào nên dùng và những động từ không bao giờ có dạng bị động.",
+  "sections": [
+    {
+      "headingVi": "Cấu tạo: be + V3, chia thì ở be",
+      "bodyVi": "Câu chủ động nói ai làm gì. Câu bị động đưa người hoặc vật nhận hành động lên làm chủ ngữ. Công thức luôn là be + V3 (quá khứ phân từ): chỉ be thay đổi theo thì và chủ ngữ, còn V3 giữ nguyên.\nTiếng Việt có thể nói \"Cầu này xây năm 2010\" mà không cần \"được\". Tiếng Anh thì phải có be: The bridge was built in 2010.",
+      "patterns": [
+        { "pattern": "am/is/are + V3", "useVi": "Hiện tại đơn: việc thường xuyên, sự thật" },
+        { "pattern": "am/is/are being + V3", "useVi": "Hiện tại tiếp diễn: việc đang được làm" },
+        { "pattern": "was/were + V3", "useVi": "Quá khứ đơn: việc đã xong tại một thời điểm trong quá khứ" },
+        { "pattern": "have/has been + V3", "useVi": "Hiện tại hoàn thành: việc đã xong, không nói rõ lúc nào" }
+      ],
+      "examples": [
+        { "en": "Coffee is grown in the Central Highlands.", "vi": "Cà phê được trồng ở Tây Nguyên.", "highlights": ["is grown"] },
+        { "en": "Two new metro lines are being built in the city.", "vi": "Hai tuyến metro mới đang được xây trong thành phố.", "highlights": ["are being built"] },
+        { "en": "My bike was stolen outside the library yesterday.", "vi": "Hôm qua xe đạp của tôi bị lấy trộm ở ngoài thư viện.", "highlights": ["was stolen"] },
+        { "en": "The meeting has been moved to Thursday.", "vi": "Cuộc họp đã được dời sang thứ Năm.", "highlights": ["has been moved"] }
+      ]
+    },
+    {
+      "headingVi": "Khi nào dùng bị động và khi nào thêm by",
+      "bodyVi": "Dùng bị động khi không biết ai làm, khi ai làm không quan trọng, hoặc khi bạn muốn nói về kết quả hay quy trình chứ không phải về người làm.\nChỉ thêm by + người/vật gây ra hành động khi thông tin đó đáng nói. Đừng viết by someone hay by people, vì chúng không cho người đọc biết thêm điều gì.\nTiếng Việt phân biệt \"được\" (tốt) và \"bị\" (xấu). Tiếng Anh dùng cùng một cấu trúc cho cả hai.",
+      "patterns": [
+        { "pattern": "be + V3 (không có by)", "useVi": "Người làm không rõ, hiển nhiên hoặc không quan trọng" },
+        { "pattern": "be + V3 + by + người/vật", "useVi": "Người làm là thông tin mới, đáng chú ý" }
+      ],
+      "examples": [
+        { "en": "Rubbish is collected twice a week in my neighbourhood.", "vi": "Ở khu tôi, rác được thu gom hai lần một tuần.", "highlights": ["is collected"] },
+        { "en": "The mural was painted by local schoolchildren.", "vi": "Bức tranh tường đó do học sinh trong vùng vẽ.", "highlights": ["was painted by"] },
+        { "en": "Several flights were delayed by heavy fog.", "vi": "Nhiều chuyến bay bị hoãn vì sương mù dày đặc.", "highlights": ["were delayed by"] }
+      ]
+    },
+    {
+      "headingVi": "Bị động với can, must, should, will...",
+      "bodyVi": "Sau động từ khuyết thiếu, be luôn ở dạng nguyên mẫu: must be done, can be used. Không chia be và không thêm to. Phủ định thì đặt not ngay sau động từ khuyết thiếu: cannot be opened.",
+      "patterns": [
+        { "pattern": "can / must / should / will + be + V3", "useVi": "Việc có thể, phải, nên hoặc sẽ được làm" },
+        { "pattern": "have to be + V3", "useVi": "Việc cần phải được làm" }
+      ],
+      "examples": [
+        { "en": "This form can be completed online.", "vi": "Mẫu đơn này có thể điền trực tuyến.", "highlights": ["can be completed"] },
+        { "en": "Plastic waste should be sorted at home.", "vi": "Rác thải nhựa nên được phân loại tại nhà.", "highlights": ["should be sorted"] },
+        { "en": "The old software will be replaced next spring.", "vi": "Phần mềm cũ sẽ được thay vào mùa xuân tới.", "highlights": ["will be replaced"] }
+      ]
+    },
+    {
+      "headingVi": "Động từ không có dạng bị động",
+      "bodyVi": "Chỉ động từ có tân ngữ mới chuyển sang bị động được. Những động từ như happen, occur, arrive, rise, fall, appear, disappear, die không có tân ngữ nên luôn ở dạng chủ động, dù tiếng Việt có thể nói \"bị\": \"bị tăng\", \"bị biến mất\".\nCẩn thận với cặp rise và raise: prices rose (giá tự tăng), còn prices were raised (có người tăng giá).",
+      "patterns": [
+        { "pattern": "S + happened / occurred / rose / fell", "useVi": "Luôn chủ động, không thêm was/were" },
+        { "pattern": "S + was/were raised", "useVi": "Raise có tân ngữ nên dùng bị động được" }
+      ],
+      "examples": [
+        { "en": "The error occurred during the final test.", "vi": "Lỗi xảy ra trong lần kiểm thử cuối cùng.", "highlights": ["occurred"] },
+        { "en": "House prices rose by ten per cent, so many families moved away.", "vi": "Giá nhà tăng mười phần trăm nên nhiều gia đình đã chuyển đi.", "highlights": ["rose"] },
+        { "en": "The minimum wage was raised last July.", "vi": "Mức lương tối thiểu được tăng vào tháng Bảy vừa rồi.", "highlights": ["was raised"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "This house built in 1995.", "correct": "This house was built in 1995.", "explanationVi": "Ngôi nhà không tự xây. Tiếng Việt có thể bỏ \"được\", nhưng tiếng Anh phải có be: was built." },
+    { "incorrect": "The accident was happened near my school.", "correct": "The accident happened near my school.", "explanationVi": "Happen không có tân ngữ nên không có dạng bị động." },
+    { "incorrect": "The problem must be solve today.", "correct": "The problem must be solved today.", "explanationVi": "Sau be trong câu bị động phải là V3: solved." },
+    { "incorrect": "The report is writing by my colleague now.", "correct": "The report is being written by my colleague now.", "explanationVi": "Is writing là chủ động (báo cáo đang viết). Bị động tiếp diễn cần being + V3." }
+  ],
+  "ieltsTipVi": "Trong Writing Task 1 dạng quy trình, bạn gần như phải dùng bị động: The beans are dried and then roasted. Trong Task 2, bị động giúp câu khách quan hơn: More trees should be planted. Tuy vậy đừng lạm dụng: khi người làm quan trọng, câu chủ động rõ và ngắn hơn. Khi tả biểu đồ, nhớ viết the figure rose, không viết was risen.",
+  "exercises": [
+    { "type": "choice", "prompt": "The office ___ every evening after everyone goes home.", "options": ["cleans", "is cleaned", "is cleaning", "has cleaned"], "answer": 1, "explanationVi": "Văn phòng nhận hành động nên dùng bị động. Every evening là việc thường xuyên: is + V3." },
+    { "type": "gap", "prompt": "These gardens ___ by thousands of tourists every year.", "cue": "visit (present simple)", "accepted": ["are visited"], "explanationVi": "Khu vườn được khách đến thăm, chủ ngữ số nhiều, hiện tại đơn: are visited." },
+    { "type": "choice", "prompt": "The bridge ___ in 2019 after three years of work.", "options": ["was built", "has been built", "is built", "built"], "answer": 0, "explanationVi": "In 2019 là thời điểm đã qua nên dùng quá khứ đơn bị động. Has been built không đi với mốc thời gian đã kết thúc." },
+    { "type": "gap", "prompt": "The lifts ___ at the moment, so please use the stairs.", "cue": "repair (present continuous)", "accepted": ["are being repaired"], "explanationVi": "Thang máy đang được sửa: are being + V3. Are repairing sẽ có nghĩa là thang máy đang đi sửa thứ khác." },
+    { "type": "choice", "prompt": "For security reasons, all passwords ___ every six months.", "options": ["must be change", "must changed", "must be changing", "must be changed"], "answer": 3, "explanationVi": "Mật khẩu được người dùng đổi nên cần bị động. Sau must là be + V3." },
+    { "type": "gap", "prompt": "The reports ___ yet, so we can't send them to the client.", "cue": "not / finish (present perfect)", "accepted": ["have not been finished", "haven't been finished"], "explanationVi": "Báo cáo chưa được làm xong, có yet: have not been + V3." },
+    { "type": "choice", "prompt": "The competition was won ___ a nineteen-year-old student.", "options": ["at", "of", "by", "to"], "answer": 2, "explanationVi": "Người thực hiện hành động trong câu bị động đứng sau by. Ở đây người thắng là thông tin đáng chú ý nên cần nêu." },
+    { "type": "choice", "prompt": "A serious accident ___ on the highway last night.", "options": ["was happened", "has been happened", "happened", "is happened"], "answer": 2, "explanationVi": "Happen không có tân ngữ nên luôn ở dạng chủ động. Last night cần quá khứ đơn: happened." },
+    { "type": "gap", "taskVi": "Viết lại câu ở dạng bị động, giữ nguyên thì.", "prompt": "The company will pay all travel costs. → All travel costs ___ by the company.", "cue": "will / pay", "accepted": ["will be paid"], "explanationVi": "Will + be + V3. V3 của pay là paid." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Một trong bốn câu dưới đây dùng sai thể bị động:", "options": ["The match was cancelled because of the rain.", "The price of petrol was risen sharply in March.", "Three people were injured in the crash.", "The results will be published next week."], "answer": 1, "explanationVi": "Rise không có tân ngữ nên không có bị động. Viết: The price of petrol rose sharply in March." }
+  ]
+}

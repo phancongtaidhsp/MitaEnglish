@@ -414,6 +414,13 @@ const LEARNER_TABLES: LearnerTable[] = [
     existing: (r, userId) => [{ userId, dayKey: r.dayKey }],
   },
   {
+    name: "grammarProgress",
+    fields: Prisma.GrammarProgressScalarFieldEnum,
+    owned: true,
+    hasId: false,
+    existing: (r, userId) => [{ userId, lessonKey: r.lessonKey }],
+  },
+  {
     name: "xpEvent",
     fields: Prisma.XpEventScalarFieldEnum,
     owned: true,
@@ -516,6 +523,7 @@ async function deleteOwnData(tx: Tx, userId: string) {
   await tx.userAchievement.deleteMany(owned);
   await tx.xpEvent.deleteMany(owned);
   await tx.dailyProgress.deleteMany(owned);
+  await tx.grammarProgress.deleteMany(owned);
   await tx.exerciseAttempt.deleteMany(owned);
   await tx.reviewLog.deleteMany(owned);
   await tx.learningSession.deleteMany(owned);

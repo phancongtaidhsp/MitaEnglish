@@ -596,6 +596,15 @@ export const MANIFEST: IsolationCase[] = [
     body: (fx) => ({ action: "update", ids: [fx.sharedId], favorite: true, addToCollection: MARKERS.collection }),
   },
 
+  // ── grammar (lessons are shared; the saved score is the caller's own) ──
+  {
+    route: "/api/grammar/[key]",
+    method: "POST",
+    kind: "own-list",
+    params: () => ({ key: "articles" }),
+    body: () => ({ answers: Array(10).fill(0) }),
+  },
+
   // ── start from the beginning (last: it erases B's own learning progress) ──
   { route: "/api/progress/reset", method: "POST", kind: "own-list", body: () => ({ confirm: "RESET" }) },
 ];

@@ -1,0 +1,71 @@
+{
+  "key": "cleft-sentences",
+  "title": "Cleft sentences",
+  "titleVi": "Câu chẻ để nhấn mạnh",
+  "cefr": "C1",
+  "summaryVi": "Dùng It is/was … that và What … is để làm nổi bật đúng phần bạn muốn người đọc chú ý.",
+  "sections": [
+    {
+      "headingVi": "It is / was + phần nhấn mạnh + that",
+      "bodyVi": "Tiếng Việt nhấn mạnh bằng \"chính\": \"Chính Nam đã tìm ra lỗi\". Tiếng Anh tách câu làm hai: It was Nam who found the mistake. Phần đứng sau be là phần được nhấn mạnh, có thể là người, vật, thời gian, nơi chốn hoặc lý do.\nThat dùng được cho mọi trường hợp; với người có thể dùng who. Với thời gian, nơi chốn hoặc cụm giới từ, hãy dùng that: It was in Hue that we met. Không dùng what ở vị trí này.\nĐộng từ sau who/that chia theo phần được nhấn mạnh: It is the parents who decide.",
+      "patterns": [
+        { "pattern": "It is / was + người + who / that ...", "useVi": "Chính ai đó (chứ không phải người khác)" },
+        { "pattern": "It is / was + vật + that ...", "useVi": "Chính cái đó" },
+        { "pattern": "It is / was + in / on / at ... + that ...", "useVi": "Nhấn mạnh thời gian, nơi chốn" },
+        { "pattern": "It is not A but B that ...", "useVi": "Không phải A mà chính B" }
+      ],
+      "examples": [
+        { "en": "It was my grandmother who taught me to cook.", "vi": "Chính bà đã dạy tôi nấu ăn.", "highlights": ["It was my grandmother who"] },
+        { "en": "It was on the way home that I noticed the noise.", "vi": "Chính trên đường về nhà tôi mới để ý thấy tiếng động.", "highlights": ["It was on the way home that"] },
+        { "en": "It is not talent but practice that makes the difference.", "vi": "Không phải tài năng mà chính sự luyện tập mới tạo nên khác biệt.", "highlights": ["It is not talent but practice that"] }
+      ]
+    },
+    {
+      "headingVi": "What ... is / was + phần nhấn mạnh",
+      "bodyVi": "Ở đây what nghĩa là \"điều mà\". Cả mệnh đề What ... làm chủ ngữ, rồi đến be, cuối cùng là thông tin quan trọng. Người nghe phải chờ đến cuối câu nên phần cuối được nhấn mạnh.\nHai lỗi hay gặp: quên be, hoặc thêm it trước be (What I need it is time). Mệnh đề What đã là chủ ngữ rồi, không cần it nữa.\nNếu phần nhấn mạnh là cả một mệnh đề, dùng is that.",
+      "patterns": [
+        { "pattern": "What + S + V + is / was + danh từ", "useVi": "Điều mà ... là ..." },
+        { "pattern": "What + V + is / was + danh từ", "useVi": "What làm chủ ngữ: What worries me is ..." },
+        { "pattern": "What + S + V + is that + mệnh đề", "useVi": "Khi phần nhấn mạnh là một câu" }
+      ],
+      "examples": [
+        { "en": "What I miss most is my mother's cooking.", "vi": "Điều tôi nhớ nhất là món ăn mẹ nấu.", "highlights": ["What I miss most is"] },
+        { "en": "What worries many parents is the cost of childcare.", "vi": "Điều khiến nhiều phụ huynh lo lắng là chi phí trông trẻ.", "highlights": ["What worries many parents is"] },
+        { "en": "What we found was that most users never opened the menu.", "vi": "Điều chúng tôi phát hiện là phần lớn người dùng không bao giờ mở menu.", "highlights": ["What we found was that"] }
+      ]
+    },
+    {
+      "headingVi": "Các cách mở đầu tương tự",
+      "bodyVi": "Ngoài What, bạn có thể mở đầu bằng The reason, The only thing, All. Công thức giống nhau: phần mở đầu + be + thông tin quan trọng. All ở đây nghĩa là \"tất cả những gì, chỉ\".\nDùng câu chẻ khi có sự đối lập hoặc cần sửa một hiểu lầm: không phải cái kia mà là cái này. Nếu không có gì để nhấn mạnh, câu bình thường gọn hơn.",
+      "patterns": [
+        { "pattern": "The reason (why) S + V + is that ...", "useVi": "Nhấn mạnh lý do" },
+        { "pattern": "The only thing (that) ... is ...", "useVi": "Điều duy nhất" },
+        { "pattern": "All (that) S + V + is ...", "useVi": "Chỉ ... mà thôi" }
+      ],
+      "examples": [
+        { "en": "The reason why I left was that the commute was too long.", "vi": "Lý do tôi nghỉ việc là quãng đường đi làm quá xa.", "highlights": ["The reason why I left was that"] },
+        { "en": "All he wants is a good night's sleep.", "vi": "Anh ấy chỉ muốn một giấc ngủ ngon.", "highlights": ["All he wants is"] },
+        { "en": "The only thing that helped was a long rest.", "vi": "Điều duy nhất có tác dụng là nghỉ ngơi thật lâu.", "highlights": ["The only thing that helped was"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "It was Nam what found the mistake.", "correct": "It was Nam who found the mistake.", "explanationVi": "Sau phần nhấn mạnh dùng who hoặc that, không dùng what." },
+    { "incorrect": "What I need it is more time.", "correct": "What I need is more time.", "explanationVi": "\"What I need\" đã là chủ ngữ, không thêm it." },
+    { "incorrect": "What makes me happy my family.", "correct": "What makes me happy is my family.", "explanationVi": "Thiếu be giữa mệnh đề What và phần nhấn mạnh." },
+    { "incorrect": "Is my brother who fixed the car.", "correct": "It was my brother who fixed the car.", "explanationVi": "Câu chẻ phải có chủ ngữ It ở đầu. Việc đã xong nên dùng was." }
+  ],
+  "ieltsTipVi": "Câu chẻ rất tự nhiên trong Speaking: \"What I like most about my hometown is the food\" vừa trả lời đúng câu hỏi vừa cho bạn thêm chút thời gian nghĩ. Trong Writing Task 2, \"It is governments, not individuals, that should ...\" nêu quan điểm rất rõ. Chỉ dùng một, hai lần để phần nhấn mạnh còn có tác dụng.",
+  "exercises": [
+    { "type": "choice", "prompt": "It was my teacher ___ encouraged me to apply.", "options": ["which", "who", "what", "whom"], "answer": 1, "explanationVi": "Nhấn mạnh người, lại là chủ ngữ của encouraged, nên dùng who. Whom chỉ làm tân ngữ." },
+    { "type": "gap", "prompt": "___ I need right now is a quiet place to work.", "cue": "từ wh-, nghĩa là \"điều mà\"", "accepted": ["What"], "explanationVi": "What I need = điều tôi cần. Cả mệnh đề này làm chủ ngữ của is." },
+    { "type": "choice", "prompt": "It was in 2010 ___ the company opened its first shop.", "options": ["that", "which", "what", "where"], "answer": 0, "explanationVi": "Sau cụm chỉ thời gian trong câu chẻ, dùng that. Which và what không dùng ở đây, còn where chỉ nơi chốn." },
+    { "type": "choice", "taskVi": "Chọn câu đúng.", "prompt": "Điều làm tôi ngạc nhiên là giá cả:", "options": ["What surprised me it was the price.", "That surprised me was the price.", "What surprised me was the price."], "answer": 2, "explanationVi": "What surprised me là chủ ngữ, theo sau trực tiếp là was. Không thêm it, và không thay What bằng That." },
+    { "type": "gap", "prompt": "It ___ the noise that kept me awake last night, not the heat.", "cue": "be, quá khứ đơn", "accepted": ["was"], "explanationVi": "Câu chẻ: It was + phần nhấn mạnh + that. Chủ ngữ It đi với was." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Ba câu đúng, một câu sai:", "options": ["It was Lan that I met at the station.", "What he said was not true.", "What matters is how you use your time.", "It is the teachers who needs more support."], "answer": 3, "explanationVi": "Động từ sau who chia theo phần được nhấn mạnh. The teachers là số nhiều nên dùng need." },
+    { "type": "choice", "taskVi": "Chọn câu nhấn mạnh THỜI GIAN.", "prompt": "Minh finished the project in May.", "options": ["It was in May that Minh finished the project.", "It was Minh who finished the project in May.", "It was the project that Minh finished in May."], "answer": 0, "explanationVi": "Phần đứng ngay sau It was là phần được nhấn mạnh: in May. Hai câu kia nhấn mạnh người làm và công việc." },
+    { "type": "gap", "prompt": "What the city needs ___ better public transport, not more roads.", "cue": "be, hiện tại đơn", "accepted": ["is"], "explanationVi": "Giữa mệnh đề What và phần nhấn mạnh phải có be. Public transport không đếm được nên dùng is." },
+    { "type": "choice", "prompt": "What I like about this job ___ I can work from anywhere.", "options": ["that is", "is that", "is what", "it is that"], "answer": 1, "explanationVi": "Phần nhấn mạnh là cả một mệnh đề (I can work from anywhere) nên dùng is that. Không thêm it vì mệnh đề What đã là chủ ngữ." },
+    { "type": "gap", "prompt": "The only thing ___ worries me is the price.", "cue": "đại từ quan hệ thay cho \"thing\"", "accepted": ["that", "which"], "explanationVi": "The only thing that ... is ...: that làm chủ ngữ của worries nên không bỏ được. Which cũng đúng nhưng ít gặp hơn sau the only." }
+  ]
+}

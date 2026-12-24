@@ -163,6 +163,7 @@ model User {
   vocabularyProgress VocabularyProgress[]
   learningSessions   LearningSession[]
   dailyProgress      DailyProgress[]
+  grammarProgress    GrammarProgress[]
   xpEvents           XpEvent[]
   achievements       UserAchievement[]
   aiConversations    AIConversation[]
@@ -749,6 +750,24 @@ model DailyProgress {
   updatedAt           DateTime @updatedAt
 
   @@id([userId, dayKey])
+}
+
+/// One learner's progress on one grammar lesson (lessons are files in content/grammar).
+model GrammarProgress {
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lessonKey   String
+  attempts    Int      @default(0)
+  lastPercent Int
+  bestPercent Int
+  /// Passed rounds in a row; 0 = the last round was not passed.
+  passStreak  Int      @default(0)
+  /// Next review day (YYYY-MM-DD in the learner's timezone).
+  reviewOn    String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@id([userId, lessonKey])
 }
 
 // ───────────────────────── Gamification ─────────────────────────

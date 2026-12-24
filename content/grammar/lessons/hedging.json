@@ -1,0 +1,71 @@
+{
+  "key": "hedging",
+  "title": "Hedging: careful claims",
+  "titleVi": "Diễn đạt thận trọng",
+  "cefr": "C1",
+  "summaryVi": "Dùng may, tend to, appear to, be likely to, generally để đưa ra nhận định vừa phải, tránh khẳng định tuyệt đối trong bài luận.",
+  "sections": [
+    {
+      "headingVi": "May, might, could, can: có thể",
+      "bodyVi": "Câu \"Video games make children violent\" nói như thể đúng với mọi đứa trẻ, nên rất dễ bị phản bác. Thêm may, might hoặc could là bạn chuyển từ \"chắc chắn\" sang \"có khả năng\". Can dùng cho điều đôi khi xảy ra.\nCác từ này là động từ khuyết thiếu: sau chúng là động từ nguyên thể không to, không thêm s. Chú ý phân biệt may be (có thể là, hai từ) với maybe (có lẽ, trạng từ, hợp với văn nói hơn).",
+      "patterns": [
+        { "pattern": "may / might / could + V", "useVi": "Có khả năng, không chắc" },
+        { "pattern": "can + V", "useVi": "Đôi khi xảy ra, tuỳ trường hợp" },
+        { "pattern": "may / might not + V", "useVi": "Có thể không" }
+      ],
+      "examples": [
+        { "en": "A shorter working week may improve productivity.", "vi": "Tuần làm việc ngắn hơn có thể cải thiện năng suất.", "highlights": ["may improve"] },
+        { "en": "Long hours can damage people's health.", "vi": "Làm việc nhiều giờ có thể gây hại cho sức khoẻ.", "highlights": ["can damage"] },
+        { "en": "This approach might not work in smaller towns.", "vi": "Cách làm này có thể không hiệu quả ở các thị trấn nhỏ hơn.", "highlights": ["might not work"] }
+      ]
+    },
+    {
+      "headingVi": "Tend to, appear to, seem to, be likely to",
+      "bodyVi": "Tend to nói về xu hướng: thường là vậy nhưng không phải luôn luôn. Appear to và seem to nói điều bạn rút ra từ những gì quan sát được. Be likely to nói về khả năng cao.\nTend, appear, seem là động từ thường nên phải chia theo chủ ngữ. Likely ở đây là tính từ nên bắt buộc có be: \"is likely to\", không viết \"likely to\" ngay sau chủ ngữ.",
+      "patterns": [
+        { "pattern": "tend to + V", "useVi": "Xu hướng chung" },
+        { "pattern": "appear / seem to + V", "useVi": "Có vẻ, dựa trên bằng chứng" },
+        { "pattern": "It appears / seems that + mệnh đề", "useVi": "Cùng nghĩa, đặt ở đầu câu" },
+        { "pattern": "be likely / unlikely to + V", "useVi": "Nhiều / ít khả năng xảy ra" }
+      ],
+      "examples": [
+        { "en": "People tend to spend more when they pay by card.", "vi": "Người ta có xu hướng tiêu nhiều hơn khi trả bằng thẻ.", "highlights": ["tend to spend"] },
+        { "en": "The new timetable appears to be working well.", "vi": "Lịch trình mới có vẻ đang hoạt động tốt.", "highlights": ["appears to be"] },
+        { "en": "Sea levels are likely to rise further this century.", "vi": "Mực nước biển nhiều khả năng sẽ còn dâng trong thế kỷ này.", "highlights": ["are likely to rise"] }
+      ]
+    },
+    {
+      "headingVi": "Giới hạn phạm vi và tránh từ tuyệt đối",
+      "bodyVi": "Always, never, everyone, all, completely, prove chỉ cần một ngoại lệ là sai. Hãy thay bằng từ có giới hạn: generally, often, in many cases, most, some, suggest.\nNhưng đừng rào đón quá tay. \"It might possibly perhaps be true\" nghe như bạn không có ý kiến. Mỗi nhận định thường chỉ cần một từ rào đón. Điều hiển nhiên hoặc số liệu cụ thể thì cứ nói thẳng.",
+      "patterns": [
+        { "pattern": "generally / often / in many cases", "useVi": "Thay cho always, in every case" },
+        { "pattern": "many / most / some + danh từ", "useVi": "Thay cho all, everyone" },
+        { "pattern": "The evidence suggests that ...", "useVi": "Thay cho This proves that ..." }
+      ],
+      "examples": [
+        { "en": "Generally, larger firms offer better training.", "vi": "Nhìn chung, các công ty lớn đào tạo tốt hơn.", "highlights": ["Generally"] },
+        { "en": "Most teenagers own a smartphone these days.", "vi": "Ngày nay phần lớn thanh thiếu niên có điện thoại thông minh.", "highlights": ["Most teenagers"] },
+        { "en": "The evidence suggests that regular walks reduce stress.", "vi": "Bằng chứng cho thấy đi bộ đều đặn giúp giảm căng thẳng.", "highlights": ["suggests that"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "This may leads to higher prices.", "correct": "This may lead to higher prices.", "explanationVi": "Sau may là động từ nguyên thể, không thêm s." },
+    { "incorrect": "Young people likely to change jobs often.", "correct": "Young people are likely to change jobs often.", "explanationVi": "Likely là tính từ nên cần be phía trước." },
+    { "incorrect": "Children are tend to copy their parents.", "correct": "Children tend to copy their parents.", "explanationVi": "Tend là động từ thường, không đi sau be." },
+    { "incorrect": "It maybe difficult to find a solution.", "correct": "It may be difficult to find a solution.", "explanationVi": "Maybe là trạng từ (có lẽ). Ở đây cần động từ: may be, viết rời." }
+  ],
+  "ieltsTipVi": "Trong Writing Task 2, giám khảo đánh giá việc bạn phát triển và bảo vệ ý, và một nhận định vừa phải dễ bảo vệ hơn hẳn. Khi soát bài, tìm always, never, all, everyone, prove và tự hỏi có ngoại lệ không; nếu có, đổi sang often, many, tend to, suggest. Phần nêu quan điểm của bạn thì vẫn phải rõ ràng, đừng rào đón.",
+  "exercises": [
+    { "type": "choice", "taskVi": "Chọn câu diễn đạt thận trọng, không khẳng định tuyệt đối.", "prompt": "Về mạng xã hội và giấc ngủ:", "options": ["Social media always ruins people's sleep.", "Social media may affect some people's sleep.", "Everyone who uses social media sleeps badly.", "Social media destroys sleep completely."], "answer": 1, "explanationVi": "May và some giới hạn nhận định. Always, everyone và completely đều là từ tuyệt đối." },
+    { "type": "gap", "prompt": "Children who read a lot tend ___ better at school.", "cue": "do", "accepted": ["to do"], "explanationVi": "Sau tend là to V." },
+    { "type": "choice", "prompt": "House prices are likely ___ again next year.", "options": ["to rise", "rising", "rise", "that rise"], "answer": 0, "explanationVi": "Cấu trúc là be likely to + V." },
+    { "type": "gap", "prompt": "It ___ that the new speed limit has reduced accidents.", "cue": "appear, hiện tại đơn", "accepted": ["appears"], "explanationVi": "It appears that + mệnh đề. Chủ ngữ It nên động từ thêm s." },
+    { "type": "choice", "taskVi": "Tìm câu SAI ngữ pháp.", "prompt": "Ba câu đúng, một câu sai:", "options": ["The figures seem to support this view.", "The results are likely to be similar.", "This policy may causes serious problems.", "City residents tend to walk less than they think."], "answer": 2, "explanationVi": "Sau may là động từ nguyên thể: may cause." },
+    { "type": "choice", "prompt": "___, people in cities earn more than people in rural areas, although there are many exceptions.", "options": ["Without exception", "In every case", "In all cases", "Generally"], "answer": 3, "explanationVi": "Câu nói có nhiều ngoại lệ, nên chỉ Generally (nhìn chung) là hợp. Ba cụm kia đều nghĩa là không có ngoại lệ nào." },
+    { "type": "gap", "prompt": "There ___ to be a link between stress and poor diet.", "cue": "seem, hiện tại đơn", "accepted": ["seems"], "explanationVi": "Cấu trúc there seems to be + danh từ số ít. Động từ seem chia theo a link (số ít)." },
+    { "type": "choice", "taskVi": "Chọn câu viết lại vừa đúng ngữ pháp vừa thận trọng hơn câu gốc.", "prompt": "Working from home makes employees lonely.", "options": ["Working from home can make some employees feel lonely.", "Working from home can makes some employees feel lonely.", "Working from home certainly makes all employees lonely.", "Working from home may to make some employees lonely."], "answer": 0, "explanationVi": "Can make đúng dạng và some giới hạn phạm vi. Sau can, may không có s hay to; certainly và all làm câu mạnh thêm chứ không thận trọng hơn." },
+    { "type": "gap", "prompt": "Many experts believe that this trend is ___ to continue for several years.", "cue": "lik… (tính từ, nghĩa là \"nhiều khả năng\")", "accepted": ["likely"], "explanationVi": "Be likely to + V: nhiều khả năng sẽ xảy ra." },
+    { "type": "choice", "taskVi": "Chọn câu khẳng định TUYỆT ĐỐI, không có từ rào đón.", "prompt": "Bốn nhận định về du lịch:", "options": ["Cheap flights have probably encouraged more people to travel.", "In some cases, tourism can damage local culture.", "Tourism invariably destroys local traditions.", "Tourists tend to visit the same few places."], "answer": 2, "explanationVi": "Invariably nghĩa là luôn luôn, không có ngoại lệ. Các câu khác đều có từ rào đón: probably, in some cases, tend to." }
+  ]
+}

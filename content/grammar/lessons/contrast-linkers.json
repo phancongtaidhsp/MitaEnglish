@@ -1,0 +1,69 @@
+{
+  "key": "contrast-linkers",
+  "title": "Contrast: although, despite, however, whereas",
+  "titleVi": "Từ nối tương phản: although, despite, however, whereas",
+  "cefr": "B2",
+  "summaryVi": "Nối hai ý trái ngược đúng ngữ pháp và đúng dấu câu, và bỏ được lỗi although ... but.",
+  "sections": [
+    {
+      "headingVi": "although, even though, though + mệnh đề",
+      "bodyVi": "Sau các từ này là một mệnh đề đủ chủ ngữ và động từ. Even though nhấn mạnh hơn: kết quả thật bất ngờ. Though thân mật hơn although.\nTiếng Việt nói \"tuy ... nhưng\", còn tiếng Anh chỉ cần một từ nối: đã có although thì không có but. Nếu mệnh đề although đứng trước, đặt dấu phẩy sau nó.",
+      "patterns": [
+        { "pattern": "Although + mệnh đề, mệnh đề", "useVi": "Tuy ... nhưng ..." },
+        { "pattern": "mệnh đề + even though + mệnh đề", "useVi": "Dù ... vẫn ..., nhấn mạnh sự bất ngờ" }
+      ],
+      "examples": [
+        { "en": "Although the exam was difficult, most students passed.", "vi": "Tuy bài thi khó nhưng hầu hết sinh viên đều đỗ.", "highlights": ["Although the exam was difficult"] },
+        { "en": "She went to work even though she had a high fever.", "vi": "Cô ấy vẫn đi làm dù sốt cao.", "highlights": ["even though she had"] },
+        { "en": "I enjoyed the film, although the ending was weak.", "vi": "Tôi thích bộ phim, dù đoạn kết hơi dở.", "highlights": ["although the ending was"] }
+      ]
+    },
+    {
+      "headingVi": "despite, in spite of + danh từ hoặc V-ing",
+      "bodyVi": "Nghĩa giống although nhưng cấu trúc khác: theo sau là danh từ, cụm danh từ hoặc V-ing, không phải mệnh đề. Hai từ này nghĩa như nhau; chỉ in spite mới có of, không có despite of.\nMuốn dùng mệnh đề, thêm the fact that.",
+      "patterns": [
+        { "pattern": "despite / in spite of + danh từ", "useVi": "Bất chấp điều gì" },
+        { "pattern": "despite / in spite of + V-ing", "useVi": "Hai vế có cùng chủ ngữ" },
+        { "pattern": "despite / in spite of the fact that + mệnh đề", "useVi": "Khi cần cả mệnh đề" }
+      ],
+      "examples": [
+        { "en": "Despite the heavy traffic, we arrived on time.", "vi": "Dù kẹt xe nặng, chúng tôi vẫn đến đúng giờ.", "highlights": ["Despite the heavy traffic"] },
+        { "en": "In spite of feeling nervous, he gave an excellent speech.", "vi": "Dù hồi hộp, anh ấy vẫn có bài phát biểu rất hay.", "highlights": ["In spite of feeling"] },
+        { "en": "Despite the fact that prices have doubled, demand is still growing.", "vi": "Mặc dù giá đã tăng gấp đôi, nhu cầu vẫn đang tăng.", "highlights": ["Despite the fact that prices have doubled"] }
+      ]
+    },
+    {
+      "headingVi": "however và whereas",
+      "bodyVi": "However nối ý giữa hai câu, không nối hai mệnh đề trong một câu như but. Trước nó là dấu chấm hoặc dấu chấm phẩy, sau nó là dấu phẩy.\nWhereas so sánh hai đối tượng khác nhau trong cùng một câu, giống \"còn\" trong tiếng Việt: anh tôi thích biển, còn tôi thích núi. While cũng dùng được với nghĩa này.",
+      "patterns": [
+        { "pattern": "Câu 1. However, câu 2.", "useVi": "Sang câu mới, trang trọng hơn but" },
+        { "pattern": "mệnh đề 1; however, mệnh đề 2", "useVi": "Hai ý gắn chặt, dùng dấu chấm phẩy" },
+        { "pattern": "mệnh đề về A, whereas mệnh đề về B", "useVi": "Đối chiếu hai đối tượng" }
+      ],
+      "examples": [
+        { "en": "Online courses are cheap. However, many learners never finish them.", "vi": "Khóa học trực tuyến thì rẻ. Tuy nhiên, nhiều người học không bao giờ học hết.", "highlights": ["However,"] },
+        { "en": "Living in a big city is convenient; however, it can be lonely.", "vi": "Sống ở thành phố lớn thì tiện; tuy nhiên, cũng có thể cô đơn.", "highlights": ["; however,"] },
+        { "en": "My brother loves crowds, whereas I prefer quiet places.", "vi": "Anh tôi thích chỗ đông người, còn tôi thích nơi yên tĩnh.", "highlights": ["whereas"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "Although it was raining, but we went out.", "correct": "Although it was raining, we went out.", "explanationVi": "Đã có although thì bỏ but. Tiếng Anh chỉ dùng một từ nối cho hai vế." },
+    { "incorrect": "Despite of the bad weather, the match continued.", "correct": "Despite the bad weather, the match continued.", "explanationVi": "Despite không đi với of. Chỉ có in spite of." },
+    { "incorrect": "Despite he was tired, he kept working.", "correct": "Although he was tired, he kept working.", "explanationVi": "Sau despite không phải là mệnh đề. Dùng although, hoặc viết Despite being tired." },
+    { "incorrect": "The course is expensive, however it is popular.", "correct": "The course is expensive. However, it is popular.", "explanationVi": "However không nối hai mệnh đề bằng dấu phẩy. Dùng dấu chấm hoặc dấu chấm phẩy trước nó." }
+  ],
+  "ieltsTipVi": "Trong Writing Task 2, bạn luôn cần nêu ý trái chiều: dùng although hoặc despite trong một câu và however giữa hai câu, đừng lặp lại một kiểu. Trong Task 1, whereas rất hợp để so sánh hai nhóm số liệu. Khi soát bài, tìm từng chữ however và kiểm tra dấu câu trước, sau nó.",
+  "exercises": [
+    { "type": "choice", "prompt": "___ the soup was cold, he ate all of it.", "options": ["Despite", "However", "Although", "In spite of"], "answer": 2, "explanationVi": "Theo sau là mệnh đề (the soup was cold) nên dùng although. Despite và in spite of cần danh từ hoặc V-ing." },
+    { "type": "choice", "prompt": "___ the noise outside, the baby slept well.", "options": ["Although", "Despite", "Even though", "However"], "answer": 1, "explanationVi": "The noise outside là cụm danh từ, không có động từ, nên dùng despite." },
+    { "type": "choice", "prompt": "Although the hotel was cheap, ___.", "options": ["but the rooms were clean", "however the rooms were clean", "despite the rooms were clean", "the rooms were clean"], "answer": 3, "explanationVi": "Đã có although thì vế sau là một mệnh đề bình thường, không thêm từ nối nào nữa." },
+    { "type": "gap", "prompt": "Despite ___ only four hours, she felt full of energy.", "cue": "sleep", "accepted": ["sleeping", "having slept"], "explanationVi": "Sau despite dùng V-ing. Cũng có thể dùng having slept để nhấn mạnh việc ngủ xảy ra trước." },
+    { "type": "choice", "prompt": "The north of the country is cold and wet, ___ the south is hot and dry.", "options": ["whereas", "despite", "however", "in spite of"], "answer": 0, "explanationVi": "Đối chiếu hai vùng trong một câu, sau chỗ trống là mệnh đề, nên dùng whereas. However cần dấu chấm hoặc chấm phẩy phía trước." },
+    { "type": "gap", "prompt": "___ of the rain, thousands of people joined the parade.", "cue": "two words with: spite", "accepted": ["In spite"], "explanationVi": "Cụm đúng là in spite of. Despite đứng một mình, không có of." },
+    { "type": "choice", "taskVi": "Chọn câu có dấu câu đúng.", "prompt": "Vé đắt, nhưng buổi diễn vẫn bán hết vé:", "options": ["The tickets were expensive, however the show sold out.", "The tickets were expensive however, the show sold out.", "The tickets were expensive. However, the show sold out.", "The tickets were expensive, however, the show sold out."], "answer": 2, "explanationVi": "However mở đầu câu mới và có dấu phẩy theo sau. Chỉ dùng dấu phẩy để nối hai mệnh đề là sai." },
+    { "type": "gap", "prompt": "In spite of the fact ___ he had a map, he got lost.", "cue": "one word", "accepted": ["that"], "explanationVi": "Sau in spite of muốn dùng mệnh đề thì phải có the fact that." },
+    { "type": "choice", "prompt": "Nam got the job ___ his lack of experience.", "options": ["although", "even though", "however", "in spite of"], "answer": 3, "explanationVi": "His lack of experience là cụm danh từ nên dùng in spite of. Although và even though cần mệnh đề." },
+    { "type": "gap", "taskVi": "Viết lại câu, giữ nguyên nghĩa.", "prompt": "Despite being ill, Quang went to work. → Although he ___ ill, Quang went to work.", "cue": "be", "accepted": ["was"], "explanationVi": "Although cần mệnh đề có động từ chia thì; went ở quá khứ nên being thành was." }
+  ]
+}

@@ -447,8 +447,8 @@ function ResetProgressSection() {
     >
       <ul className="text-muted-foreground list-disc space-y-1 pl-5 text-[13px]">
         <li>
-          Removed: learned words, review cards and their schedule, review and practice history, sessions, daily statistics, streak, XP and
-          achievements.
+          Removed: learned words, review cards and their schedule, review and practice history, sessions, grammar progress, daily
+          statistics, streak, XP and achievements.
         </li>
         <li>Kept: your account, settings and profile, your own words, collections, favourites, personal notes and hidden words.</li>
       </ul>

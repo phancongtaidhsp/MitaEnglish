@@ -1,0 +1,67 @@
+{
+  "key": "present-perfect-continuous",
+  "title": "Present perfect continuous",
+  "titleVi": "Hiện tại hoàn thành tiếp diễn",
+  "cefr": "B2",
+  "summaryVi": "Dùng have been doing để nhấn mạnh việc kéo dài bao lâu, và phân biệt với have done khi nói về kết quả hoặc số lượng.",
+  "sections": [
+    {
+      "headingVi": "Kéo dài từ trước đến bây giờ",
+      "bodyVi": "Dùng have/has been + V-ing cho hành động bắt đầu trong quá khứ và vẫn đang tiếp diễn, nhất là khi nói việc đó kéo dài bao lâu. Thì này hay đi với for, since, all day, lately và câu hỏi How long.\nTiếng Việt nói \"tôi đang đợi hai mươi phút rồi\", nhưng tiếng Anh không dùng \"I am waiting for twenty minutes\" với nghĩa đó. Đã có độ dài tính đến bây giờ thì phải có have been.",
+      "patterns": [
+        { "pattern": "have / has been + V-ing + for / since", "useVi": "Việc bắt đầu trước đây và vẫn đang tiếp diễn" },
+        { "pattern": "How long have you been + V-ing?", "useVi": "Hỏi việc đã kéo dài bao lâu" },
+        { "pattern": "haven't / hasn't been + V-ing", "useVi": "Phủ định, thường đi với lately, recently" }
+      ],
+      "examples": [
+        { "en": "I've been learning to swim since March.", "vi": "Tôi học bơi từ tháng Ba đến giờ.", "highlights": ["I've been learning"] },
+        { "en": "Scientists have been studying this disease for decades.", "vi": "Các nhà khoa học đã nghiên cứu căn bệnh này hàng chục năm nay.", "highlights": ["have been studying"] },
+        { "en": "How long has your brother been looking for a job?", "vi": "Anh trai bạn tìm việc bao lâu rồi?", "highlights": ["has your brother been looking"] }
+      ]
+    },
+    {
+      "headingVi": "Vừa làm xong và còn thấy dấu vết",
+      "bodyVi": "Thì này cũng dùng cho hoạt động vừa mới dừng, khi bây giờ vẫn còn thấy hậu quả: người mệt, tay bẩn, đường ướt. Điều bạn muốn nói là hoạt động gây ra tình trạng đó, không phải việc đã hoàn thành hay chưa.",
+      "patterns": [
+        { "pattern": "tình trạng bây giờ + because + have been + V-ing", "useVi": "Giải thích vì sao hiện giờ lại như vậy" }
+      ],
+      "examples": [
+        { "en": "My hands are dirty because I've been repairing my bike.", "vi": "Tay tôi bẩn vì nãy giờ tôi sửa xe đạp.", "highlights": ["I've been repairing"] },
+        { "en": "The streets are wet. It's been raining.", "vi": "Đường ướt kìa. Trời vừa mưa xong.", "highlights": ["It's been raining"] }
+      ]
+    },
+    {
+      "headingVi": "have been doing hay have done?",
+      "bodyVi": "Muốn nói kéo dài bao lâu thì dùng have been doing. Muốn nói đã xong, được bao nhiêu, mấy lần thì dùng have done. So sánh: \"I've been writing emails all morning\" (bận cả buổi sáng) và \"I've written ten emails\" (đếm được mười cái).\nĐộng từ chỉ trạng thái như know, own, believe không dùng tiếp diễn, dù có for hay since: \"I've known her for years\".\nVới live và work thì cả hai dạng đều được: \"I've lived here for years\" và \"I've been living here for years\" gần như cùng nghĩa.",
+      "patterns": [
+        { "pattern": "have been + V-ing + for two hours", "useVi": "Nhấn mạnh quá trình, độ dài" },
+        { "pattern": "have + V3 + số lượng / số lần", "useVi": "Nhấn mạnh kết quả, đã được bao nhiêu" },
+        { "pattern": "have known / owned / been + for / since", "useVi": "Trạng thái: chỉ dùng dạng đơn" }
+      ],
+      "examples": [
+        { "en": "She's been reading that novel for weeks.", "vi": "Cô ấy đọc cuốn tiểu thuyết đó mấy tuần nay rồi.", "highlights": ["She's been reading"] },
+        { "en": "She's read three novels this month.", "vi": "Tháng này cô ấy đã đọc xong ba cuốn tiểu thuyết.", "highlights": ["She's read", "three novels"] },
+        { "en": "My uncle has owned this restaurant for fifteen years.", "vi": "Chú tôi làm chủ nhà hàng này được mười lăm năm rồi.", "highlights": ["has owned"] }
+      ]
+    }
+  ],
+  "mistakes": [
+    { "incorrect": "I am studying English for five years.", "correct": "I have been studying English for five years.", "explanationVi": "Có độ dài tính đến bây giờ (for five years) thì phải dùng have been + V-ing, không dùng am + V-ing." },
+    { "incorrect": "I have been knowing him since 2017.", "correct": "I have known him since 2017.", "explanationVi": "Know là động từ chỉ trạng thái nên không dùng dạng -ing." },
+    { "incorrect": "He has been visiting Thailand five times.", "correct": "He has visited Thailand five times.", "explanationVi": "Đã nói số lần thì dùng have/has + V3." },
+    { "incorrect": "They have been wait for an hour.", "correct": "They have been waiting for an hour.", "explanationVi": "Sau have been phải là V-ing." }
+  ],
+  "ieltsTipVi": "Trong Speaking, hãy dùng thì này khi nói về sở thích hoặc việc học: \"I've been playing the guitar for about three years\". Câu này tự nhiên và cho giám khảo thấy bạn dùng được thì khó hơn. Trong Writing Task 2, dùng nó cho xu hướng kéo dài đến nay: \"The population has been ageing for decades\". Nếu có con số kết quả thì đổi sang have + V3.",
+  "exercises": [
+    { "type": "choice", "prompt": "It ___ for three hours, and it still hasn't stopped.", "options": ["is snowing", "has been snowing", "snows", "has been snowed"], "answer": 1, "explanationVi": "Tuyết rơi từ ba tiếng trước và vẫn chưa ngừng nên dùng has been + V-ing. \"Is snowing\" không đi với độ dài tính đến bây giờ." },
+    { "type": "gap", "taskVi": "Điền dạng tiếp diễn của thì hiện tại hoàn thành.", "prompt": "The children are exhausted because they ___ football all afternoon.", "cue": "play", "accepted": ["have been playing", "'ve been playing"], "explanationVi": "Hoạt động kéo dài giải thích vì sao bây giờ bọn trẻ mệt: have been + V-ing." },
+    { "type": "choice", "prompt": "A: How long ___ for the bus? B: About twenty minutes, and there's still no sign of it.", "options": ["are you waiting", "do you wait", "have you been waited", "have you been waiting"], "answer": 3, "explanationVi": "How long hỏi độ dài tính đến bây giờ nên dùng have you been + V-ing." },
+    { "type": "choice", "prompt": "I ___ Minh since we were at university together.", "options": ["have known", "have been knowing", "know", "am knowing"], "answer": 0, "explanationVi": "Since cần thì hoàn thành, và know chỉ trạng thái nên không dùng -ing." },
+    { "type": "gap", "prompt": "Linh ___ four chapters of her thesis so far, and she has two left.", "cue": "finish", "accepted": ["has finished", "'s finished"], "explanationVi": "Bốn chương là kết quả đếm được tính đến bây giờ nên dùng has + V3, không dùng dạng tiếp diễn." },
+    { "type": "choice", "prompt": "The job is done: my dad ___ the whole kitchen, and we can use it again.", "options": ["has been painting", "is painting", "has painted", "paints"], "answer": 2, "explanationVi": "Việc đã xong hoàn toàn (the job is done) nên dùng has + V3 để nói kết quả." },
+    { "type": "choice", "prompt": "I ___ well for the past two weeks, so I feel tired all the time.", "options": ["don't sleep", "haven't been sleeping", "am not sleeping", "hadn't been sleeping"], "answer": 1, "explanationVi": "For the past two weeks kéo dài đến bây giờ nên dùng haven't been + V-ing. \"Hadn't been\" chỉ dùng khi kể về một thời điểm trong quá khứ." },
+    { "type": "gap", "taskVi": "Điền dạng tiếp diễn của thì hiện tại hoàn thành.", "prompt": "Sea levels ___ for more than a century.", "cue": "rise", "accepted": ["have been rising", "'ve been rising"], "explanationVi": "Xu hướng bắt đầu từ lâu và vẫn tiếp tục. Sea levels là số nhiều nên dùng have been rising." },
+    { "type": "choice", "prompt": "Trang ___ her speech since breakfast, but she's only halfway through it.", "options": ["has written", "is writing", "writes", "has been writing"], "answer": 3, "explanationVi": "Bài phát biểu chưa xong (only halfway through), câu nhấn mạnh quá trình kéo dài nên dùng has been writing. \"Has written her speech\" nghĩa là đã viết xong." },
+    { "type": "choice", "taskVi": "Tìm câu SAI.", "prompt": "Ba câu đúng, một câu sai:", "options": ["He has been breaking his leg, so he can't drive.", "We've had this car for ten years.", "I've been working here since May.", "She has won the competition twice."], "answer": 0, "explanationVi": "Gãy chân xảy ra trong chốc lát, không kéo dài, và câu nói về kết quả: He has broken his leg." }
+  ]
+}
