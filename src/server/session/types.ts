@@ -33,7 +33,8 @@ export interface SessionConfig {
   extra?: Record<string, string>;
   /**
    * How often each item was reopened by "Restart" or "Back": itemId → count. Answering a reopened item
-   * uses a new idempotency key (`item:<id>:r<count>`), so it records a new review or attempt.
+   * uses a new idempotency key (`item:<id>:r<count>`), so an exercise records a new attempt.
+   * A flashcard rated before it was reopened is practice only: its schedule does not change again.
    */
   reopens?: Record<string, number>;
   /** Set once the session was completed; a restarted session does not count as a second completion. */

@@ -27,6 +27,8 @@ export interface FlashcardData {
   front: CardFront;
   answer: CardAnswer;
   intervals: IntervalPreview[];
+  /** Already rated in this session, then reopened by Back or Restart: the rating changes nothing. */
+  practiceOnly?: boolean;
   vocabulary: VocabularyView;
 }
 
@@ -311,11 +313,16 @@ export function Flashcard({
                 )}
               >
                 <span className="text-[14px] font-semibold">{busy ? <Loader2 className="size-4 animate-spin" /> : iv.label}</span>
-                <span className="tabular text-[12px] opacity-80">{iv.intervalLabel}</span>
+                {!card.practiceOnly && <span className="tabular text-[12px] opacity-80">{iv.intervalLabel}</span>}
                 <Kbd className="mt-0.5 hidden sm:inline-flex">{iv.rating}</Kbd>
               </button>
             ))}
           </div>
+        )}
+        {revealed && card.practiceOnly && (
+          <p className="text-muted-foreground mt-2 text-center text-[12.5px]">
+            Practice only: you already rated this word, so its review date stays the same.
+          </p>
         )}
         <p className="text-muted-foreground mt-2 hidden text-center text-[11.5px] sm:block">
           <Kbd>Space</Kbd> reveal · <Kbd>1</Kbd>–<Kbd>4</Kbd> rate · <Kbd>P</Kbd> pronunciation · <Kbd>⌘/Ctrl Z</Kbd> undo

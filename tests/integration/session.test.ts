@@ -415,13 +415,21 @@ describe("back and restart", () => {
   const step = async (id: string) => (await getSessionState(user.id, id)).current?.step;
   const patch = (id: string, action: string) => sessionPatch(authedRequest(user, "PATCH", `/api/sessions/${id}`, { action }), ctx({ id }));
 
-  it("goes back from Immediate recall to New vocabulary and records the answers again", async () => {
+  it("goes back from Immediate recall to New vocabulary without changing the schedule again", async () => {
     const { id } = await startDailySession(user);
     expect((await getSessionState(user.id, id)).canGoBack).toBe(false);
     while ((await step(id)) !== "RETRIEVAL") await answerCurrent(user.id, id);
     // Answer the first recall item (a recognition flashcard) before going back.
     await answerCurrent(user.id, id);
-    const reviewsBefore = await prisma.reviewLog.count({ where: { userId: user.id, sessionId: id } });
+    const reviewLogs = () => prisma.reviewLog.count({ where: { userId: user.id, sessionId: id } });
+    const schedule = () =>
+      prisma.flashcard.findMany({
+        where: { userId: user.id },
+        orderBy: { id: "asc" },
+        select: { id: true, due: true, stability: true, reps: true },
+      });
+    expect(await reviewLogs()).toBe(1);
+    const scheduleBefore = await schedule();
     expect((await getSessionState(user.id, id)).canGoBack).toBe(true);
 
     const res = await patch(id, "back");
@@ -431,10 +439,17 @@ describe("back and restart", () => {
     expect(state.steps.find((s) => s.step === "NEW")!.done).toBe(0);
     expect(state.steps.find((s) => s.step === "RETRIEVAL")!.done).toBe(0);
 
-    // Going through again records a new review for the reopened flashcard, not the stored one.
+    // The card that was already rated is practice only, even when it is now forgotten.
     while ((await step(id)) === "NEW") await answerCurrent(user.id, id);
+    const card = async () => (await getSessionState(user.id, id)).current as { flashcard?: { practiceOnly: boolean } } | null;
+    expect((await card())?.flashcard?.practiceOnly).toBe(true);
+    await answerCurrent(user.id, id, true);
+    expect(await reviewLogs()).toBe(1);
+    expect(await schedule()).toEqual(scheduleBefore);
+    // The next card had not been rated yet: its first rating counts.
+    expect((await card())?.flashcard?.practiceOnly).toBe(false);
     await answerCurrent(user.id, id);
-    expect(await prisma.reviewLog.count({ where: { userId: user.id, sessionId: id } })).toBe(reviewsBefore + 1);
+    expect(await reviewLogs()).toBe(2);
   });
 
   it("restarts a completed session without counting it twice", async () => {
@@ -445,6 +460,8 @@ describe("back and restart", () => {
     const completed = async () =>
       (await prisma.dailyProgress.findUniqueOrThrow({ where: { userId_dayKey: { userId: user.id, dayKey: key } } })).sessionsCompleted;
     const before = await completed();
+    const reviews = () => prisma.reviewLog.count({ where: { userId: user.id, sessionId: id } });
+    const reviewsBefore = await reviews();
     expect((await getSessionState(user.id, id)).canRestart).toBe(true);
 
     expect((await patch(id, "restart")).status).toBe(200);
@@ -458,6 +475,7 @@ describe("back and restart", () => {
     await sessionControl(user.id, id, { action: "finish" });
     expect((await prisma.learningSession.findUniqueOrThrow({ where: { id } })).status).toBe("COMPLETED");
     expect(await completed()).toBe(before);
+    expect(await reviews()).toBe(reviewsBefore);
   });
 
   it("refuses Back with no earlier step and another user's session", async () => {

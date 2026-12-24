@@ -652,7 +652,7 @@ async function resolveCard(userId: string, vocabularyId: string, senseIndex: num
   );
 }
 
-async function itemView(actor: Actor, item: LearningSessionItem, sessionId: string) {
+async function itemView(actor: Actor, item: LearningSessionItem, sessionId: string, sessionConfig: Prisma.JsonValue) {
   const userId = actor.id;
   const p = payloadOf(item);
   const base = { id: item.id, step: item.step, kind: item.kind, optional: item.optional, status: item.status };
@@ -683,6 +683,7 @@ async function itemView(actor: Actor, item: LearningSessionItem, sessionId: stri
           isLeech: card.isLeech,
           ...cv,
           intervals: await getIntervalPreview(userId, card),
+          practiceOnly: await isPracticeOnly(userId, item.id, sessionConfig),
           vocabulary: view,
         },
       };
@@ -773,7 +774,7 @@ export async function getSessionState(userId: string, id: string) {
       doneItems: done,
     },
     steps,
-    current: current ? await itemView(actor, current, id) : null,
+    current: current ? await itemView(actor, current, id, session.config) : null,
     // Words already introduced in this session, in order: the learning screen's previous/next navigation.
     introduced: session.items
       .filter((i) => i.kind === "INTRODUCE" && i.status === "DONE" && i.vocabularyId && !(payloadOf(i) as { revisit?: boolean }).revisit)
@@ -827,6 +828,17 @@ async function markItem(tx: Tx, itemId: string, status: "DONE" | "SKIPPED", resu
 function itemRequestKey(itemId: string, config: Prisma.JsonValue) {
   const n = (config as unknown as SessionConfig | null)?.reopens?.[itemId] ?? 0;
   return n ? `item:${itemId}:r${n}` : `item:${itemId}`;
+}
+
+/**
+ * True when this flashcard item was already rated and then reopened by "Back" or "Restart". Going through
+ * it again is practice only: just the first rating reaches FSRS. (An undone rating no longer counts.)
+ */
+async function isPracticeOnly(userId: string, itemId: string, config: Prisma.JsonValue): Promise<boolean> {
+  const n = (config as unknown as SessionConfig | null)?.reopens?.[itemId] ?? 0;
+  if (n === 0) return false;
+  const keys = Array.from({ length: n }, (_, i) => (i ? `item:${itemId}:r${i}` : `item:${itemId}`));
+  return (await prisma.reviewLog.count({ where: { userId, clientRequestId: { in: keys } } })) > 0;
 }
 
 export async function performItemAction(
@@ -925,6 +937,10 @@ export async function performItemAction(
         if (item.status !== "PENDING") return { done: true, review: item.result };
         const card = await resolveCard(userId, p.vocabularyId, p.senseIndex, p.cardKind);
         if (!card) throw new AppError("CARD_MISSING", "This word has not been introduced yet.", 409);
+        if (await isPracticeOnly(userId, itemId, item.session.config)) {
+          await withWriteLock(() => prisma.$transaction((tx) => markItem(tx, itemId, "DONE", { rating: input.rating, practice: true })));
+          return { done: true };
+        }
         const r = await submitReview(userId, {
           cardId: card.id,
           rating: input.rating,
@@ -1105,7 +1121,14 @@ async function generateMistakeItems(actor: Actor, sessionId: string) {
       }),
       prisma.reviewLog.findMany({ where: { userId, sessionId, rating: 1 }, select: { vocabularyId: true } }),
     ]);
-    const ids = [...new Set([...wrong.map((w) => w.vocabularyId!), ...again.map((a) => a.vocabularyId)])].slice(0, 8);
+    // "Again" on a card gone through a second time (practice only) is in the item, not in the review log.
+    const practiceAgain = session.items.filter((i) => {
+      const r = i.result as { practice?: boolean; rating?: number } | null;
+      return r?.practice && r.rating === 1 && i.vocabularyId;
+    });
+    const ids = [
+      ...new Set([...wrong.map((w) => w.vocabularyId!), ...again.map((a) => a.vocabularyId), ...practiceAgain.map((i) => i.vocabularyId!)]),
+    ].slice(0, 8);
     const targets = await loadTargets(actor, ids);
     const pool = targets.length ? await loadDistractorPool(actor) : [];
     const drafts: ItemDraft[] = [];
@@ -1171,7 +1194,8 @@ export async function sessionControl(userId: string, sessionId: string, input: {
  * Move back in a session. "previous-step" reopens everything from the start of the step before the
  * current one (review blocks are passed over); "start" reopens the whole session, drops the generated
  * mistake-review items and reopens a completed session. Reviews and answers already given stay recorded
- * (FSRS is not rolled back); answering a reopened item records a new review or attempt.
+ * (FSRS is not rolled back). Answering a reopened exercise records a new practice attempt; rating a
+ * flashcard that was already rated in this session is practice only and does not change its schedule.
  */
 export async function rewindSession(userId: string, sessionId: string, to: "start" | "previous-step") {
   return withWriteLock(async () => {
