@@ -86,11 +86,11 @@ export function PronunciationRow({ text, uk, us, className }: { text: string; uk
         if (!ipa) return null;
         const available = !ready || hasAccent(accent);
         return (
-          <div key={accent} className="flex items-center gap-1.5">
+          <div key={accent} className="flex max-w-full items-center gap-1.5">
             <span className="bg-muted text-muted-foreground rounded-md px-1.5 py-0.5 text-[11px] font-semibold tracking-wide">
               {accent}
             </span>
-            <span className="font-ipa text-foreground/90 text-[17px]">{ipa}</span>
+            <span className="font-ipa text-foreground/90 min-w-0 text-[17px] wrap-anywhere">{ipa}</span>
             <AudioButton text={text} accent={accent} />
             {!available && <span className="text-muted-foreground text-[11px]">(voice unavailable)</span>}
           </div>
@@ -98,6 +98,11 @@ export function PronunciationRow({ text, uk, us, className }: { text: string; uk
       })}
     </div>
   );
+}
+
+/** A word this long does not fit a phone screen at the normal headword size. */
+export function hasLongWord(text: string): boolean {
+  return text.split(/[\s-]+/).some((w) => w.length >= 11);
 }
 
 export function Highlighted({ text, highlights, className }: { text: string; highlights: readonly string[]; className?: string }) {

@@ -32,7 +32,7 @@ import { api, errorMessage } from "@/lib/client/api";
 import { FORMALITY_LABELS, VOCAB_TYPE_LABELS, type ExampleKind } from "@/lib/vocabulary/constants";
 import { normalizedKey, type Sense } from "@/lib/vocabulary/schema";
 import type { VocabularyView } from "@/server/vocabulary/queries";
-import { AudioButton, CefrBadge, ExampleLine, Highlighted, PosLabel, PronunciationRow, posLabel } from "./primitives";
+import { AudioButton, CefrBadge, ExampleLine, hasLongWord, Highlighted, PosLabel, PronunciationRow, posLabel } from "./primitives";
 
 export type ViewMode = "learn" | "detail" | "reveal";
 
@@ -457,10 +457,10 @@ function AdditionalInfo({ view, sense, defaultShowVi }: { view: VocabularyView; 
       content: (
         <ul className="grid gap-1.5 sm:grid-cols-2">
           {d.wordFamily.map((w) => (
-            <li key={w.word + w.partOfSpeech} className="flex items-center gap-2 rounded-lg border px-3 py-2 text-[14px]">
+            <li key={w.word + w.partOfSpeech} className="flex flex-wrap items-center gap-x-2 rounded-lg border px-3 py-2 text-[14px]">
               <span className="font-medium">{w.word}</span>
               <span className="text-muted-foreground">{posLabel(w.partOfSpeech).en}</span>
-              {w.meaningVi && <span className="text-muted-foreground ml-auto text-right">{w.meaningVi}</span>}
+              {w.meaningVi && <span className="text-muted-foreground sm:ml-auto sm:text-right">{w.meaningVi}</span>}
             </li>
           ))}
         </ul>
@@ -673,8 +673,9 @@ export function VocabularyLearningView({
         <div className="mt-2 flex flex-wrap items-end gap-x-3 gap-y-2">
           <h2
             className={cn(
-              "headword font-medium break-words",
-              mode === "reveal" ? "text-4xl sm:text-5xl" : "text-[42px] leading-[1.05] sm:text-6xl",
+              "headword min-w-0 font-medium wrap-anywhere",
+              mode === "reveal" ? "sm:text-5xl" : "leading-[1.05] sm:text-6xl",
+              hasLongWord(doc.headword) ? "text-[30px]" : mode === "reveal" ? "text-4xl" : "text-[42px]",
             )}
             lang="en"
           >
@@ -690,7 +691,7 @@ export function VocabularyLearningView({
       </header>
 
       {senseTabs.length > 1 && (
-        <div role="tablist" aria-label="Senses" className="-mx-1 flex scrollbar-none gap-1.5 overflow-x-auto px-1 pb-1">
+        <div role="tablist" aria-label="Senses" className="flex flex-wrap gap-1.5">
           {senseTabs.map((t) => (
             <button
               key={t.i}
@@ -698,7 +699,7 @@ export function VocabularyLearningView({
               aria-selected={t.i === senseIndex}
               onClick={() => setSenseIndex(t.i)}
               className={cn(
-                "max-w-[260px] shrink-0 truncate rounded-full border px-3 py-1.5 text-[13px] transition-colors",
+                "max-w-full truncate rounded-full border px-3 py-1.5 text-[13px] transition-colors sm:max-w-[260px]",
                 t.i === senseIndex
                   ? "border-primary/50 bg-accent text-accent-foreground font-medium"
                   : "text-muted-foreground hover:bg-muted",

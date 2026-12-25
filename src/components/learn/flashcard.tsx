@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Kbd } from "@/components/learn/kbd";
 import { usePreferences } from "@/components/preferences";
-import { AudioButton, Highlighted, PosLabel } from "@/components/vocab/primitives";
+import { AudioButton, hasLongWord, Highlighted, PosLabel } from "@/components/vocab/primitives";
 import { VocabularyLearningView } from "@/components/vocab/vocabulary-view";
 import { useSpeech } from "@/hooks/use-speech";
 import { useShortcuts } from "@/hooks/use-shortcuts";
@@ -135,7 +135,9 @@ export function Flashcard({
           {f.kind === "RECOGNITION" && f.variant !== "CONTEXT" && (
             <>
               {f.headword ? (
-                <h2 className="headword text-5xl font-medium break-words sm:text-6xl">{f.headword}</h2>
+                <h2 className={cn("headword font-medium wrap-anywhere sm:text-6xl", hasLongWord(f.headword) ? "text-[32px]" : "text-5xl")}>
+                  {f.headword}
+                </h2>
               ) : (
                 <p className="text-muted-foreground text-[15px]">Listen and recall the word and its meaning</p>
               )}
@@ -253,7 +255,14 @@ export function Flashcard({
                   </div>
                 )}
                 <div className="flex items-center justify-center gap-2">
-                  <h3 className="headword text-4xl font-medium">{card.answer.headword}</h3>
+                  <h3
+                    className={cn(
+                      "headword min-w-0 font-medium wrap-anywhere sm:text-4xl",
+                      hasLongWord(card.answer.headword) ? "text-[28px]" : "text-4xl",
+                    )}
+                  >
+                    {card.answer.headword}
+                  </h3>
                   <AudioButton text={card.answer.headword} />
                 </div>
                 {card.answer.clozeAnswer && card.answer.clozeAnswer.toLowerCase() !== card.answer.headword.toLowerCase() && (

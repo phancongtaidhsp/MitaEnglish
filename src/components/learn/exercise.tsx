@@ -357,8 +357,8 @@ export function ExerciseCard({
         {/* Prompts */}
         <div className="mt-4 space-y-3">
           {type === "MCQ_MEANING" && (
-            <div className="flex items-center gap-3">
-              <span className="headword text-4xl font-medium">{String(d.word)}</span>
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+              <span className="headword min-w-0 text-3xl font-medium wrap-anywhere sm:text-4xl">{String(d.word)}</span>
               {typeof d.ipa === "string" && <span className="font-ipa text-muted-foreground">{d.ipa}</span>}
               <AudioButton text={String(d.word)} />
             </div>
@@ -545,7 +545,7 @@ export function ExerciseCard({
                       disabled={!!feedback}
                       onClick={() => setActiveLeft(i)}
                       className={cn(
-                        "flex w-full items-center justify-between rounded-xl border px-3 py-2.5 text-left text-[14.5px] font-medium",
+                        "flex w-full items-center justify-between rounded-xl border px-3 py-2.5 text-left text-[14.5px] font-medium wrap-anywhere",
                         activeLeft === i && "border-primary bg-accent",
                         flags && (flags[i] ? "border-success/50 bg-success/10" : "border-status-weak/50 bg-status-weak/10"),
                       )}
@@ -579,8 +579,10 @@ export function ExerciseCard({
                       lang="vi"
                     >
                       <span className="bg-muted tabular rounded-md px-1.5 text-[11px]">{j + 1}</span>
-                      <span className="flex-1">{r}</span>
-                      {used >= 0 && <span className="text-muted-foreground text-[11px]">← {(d.left as string[])[used]}</span>}
+                      <span className="min-w-0 flex-1 wrap-anywhere">{r}</span>
+                      {used >= 0 && (
+                        <span className="text-muted-foreground hidden text-[11px] sm:inline">← {(d.left as string[])[used]}</span>
+                      )}
                     </button>
                   );
                 })}

@@ -536,7 +536,7 @@ function IntroducedBrowser({ ids, open, onOpenChange }: { ids: string[]; open: b
   const view = id ? views[id] : undefined;
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="max-h-[90dvh] overflow-y-auto sm:max-w-2xl">
+      <DialogContent className="max-h-[90dvh] grid-cols-[minmax(0,1fr)] overflow-y-auto sm:max-w-2xl">
         <DialogHeader>
           <DialogTitle>Words from this session</DialogTitle>
           <DialogDescription>
@@ -632,11 +632,21 @@ function IntroduceItem({
             disabled={busy}
             title="Skip introduction: recognition is scheduled as known; production is checked later"
           >
-            <Check /> I already know this
+            <Check />
+            <span>
+              I <span className="hidden sm:inline">already </span>know this
+            </span>
           </Button>
         )}
         <Button size="lg" className="h-12 flex-1 text-[15px]" onClick={onContinue} disabled={busy}>
-          {busy ? <Loader2 className="animate-spin" /> : <CheckCircle2 />} {revisit ? "Continue" : "Got it — practise this word"}{" "}
+          {busy ? <Loader2 className="animate-spin" /> : <CheckCircle2 />}
+          {revisit ? (
+            "Continue"
+          ) : (
+            <span>
+              Got it — practise<span className="hidden sm:inline"> this word</span>
+            </span>
+          )}
           <Kbd className="ml-1 hidden sm:inline-flex">Enter</Kbd>
         </Button>
       </div>
