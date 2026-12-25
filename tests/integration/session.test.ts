@@ -1,6 +1,6 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { GET as sessionGet, PATCH as sessionPatch } from "@/app/api/sessions/[id]/route";
-import { POST as itemPost } from "@/app/api/sessions/[id]/items/[itemId]/route";
+import { GET as itemGet, POST as itemPost } from "@/app/api/sessions/[id]/items/[itemId]/route";
 import { POST as sessionsPost } from "@/app/api/sessions/route";
 import { introduceVocabulary, markAsKnown } from "@/server/srs/review-service";
 import { setFavorite, setHidden } from "@/server/vocabulary/repository";
@@ -414,42 +414,80 @@ describe("back and restart", () => {
 
   const step = async (id: string) => (await getSessionState(user.id, id)).current?.step;
   const patch = (id: string, action: string) => sessionPatch(authedRequest(user, "PATCH", `/api/sessions/${id}`, { action }), ctx({ id }));
-
-  it("goes back from Immediate recall to New vocabulary without changing the schedule again", async () => {
-    const { id } = await startDailySession(user);
-    expect((await getSessionState(user.id, id)).canGoBack).toBe(false);
-    while ((await step(id)) !== "RETRIEVAL") await answerCurrent(user.id, id);
-    // Answer the first recall item (a recognition flashcard) before going back.
-    await answerCurrent(user.id, id);
-    const reviewLogs = () => prisma.reviewLog.count({ where: { userId: user.id, sessionId: id } });
-    const schedule = () =>
-      prisma.flashcard.findMany({
-        where: { userId: user.id },
-        orderBy: { id: "asc" },
-        select: { id: true, due: true, stability: true, reps: true },
-      });
-    expect(await reviewLogs()).toBe(1);
-    const scheduleBefore = await schedule();
-    expect((await getSessionState(user.id, id)).canGoBack).toBe(true);
-
-    const res = await patch(id, "back");
+  const look = (id: string, itemId: string, reviewLogId?: string, who: TestUser = user) =>
+    itemGet(
+      authedRequest(who, "GET", `/api/sessions/${id}/items/${itemId}${reviewLogId ? `?review=${reviewLogId}` : ""}`),
+      ctx({ id, itemId }),
+    );
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any -- shape checked by the assertions
+  const body = async (res: Response): Promise<any> => {
     expect(res.status).toBe(200);
-    const state = await getSessionState(user.id, id);
-    expect(state.current?.step).toBe("NEW");
-    expect(state.steps.find((s) => s.step === "NEW")!.done).toBe(0);
-    expect(state.steps.find((s) => s.step === "RETRIEVAL")!.done).toBe(0);
+    return res.json();
+  };
 
-    // The card that was already rated is practice only, even when it is now forgotten.
-    while ((await step(id)) === "NEW") await answerCurrent(user.id, id);
-    const card = async () => (await getSessionState(user.id, id)).current as { flashcard?: { practiceOnly: boolean } } | null;
-    expect((await card())?.flashcard?.practiceOnly).toBe(true);
-    await answerCurrent(user.id, id, true);
-    expect(await reviewLogs()).toBe(1);
-    expect(await schedule()).toEqual(scheduleBefore);
-    // The next card had not been rated yet: its first rating counts.
-    expect((await card())?.flashcard?.practiceOnly).toBe(false);
-    await answerCurrent(user.id, id);
-    expect(await reviewLogs()).toBe(2);
+  it("looks back at passed screens without changing the session or the schedule", async () => {
+    const { id } = await startDailySession(user);
+    expect((await getSessionState(user.id, id)).passed).toEqual([]);
+    while ((await step(id)) !== "RETRIEVAL") await answerCurrent(user.id, id);
+    // Pass a recall flashcard and an exercise.
+    const seen = new Map<string, string>();
+    while (!seen.has("EXERCISE") || !seen.has("FLASHCARD")) {
+      const current = (await getSessionState(user.id, id)).current!;
+      seen.set(current.kind, current.id);
+      await answerCurrent(user.id, id);
+    }
+    const before = await getSessionState(user.id, id);
+    expect(before.passed).toHaveLength(before.session.doneItems);
+
+    const intro = await body(await look(id, before.passed[0]!.itemId));
+    expect(intro.vocabulary).toBeTruthy();
+    const card = await body(await look(id, seen.get("FLASHCARD")!));
+    expect(card.flashcard.answer.headword).toBeTruthy();
+    expect(card.rating).toBeGreaterThan(0);
+    const exercise = await body(await look(id, seen.get("EXERCISE")!));
+    expect(exercise.feedback.correct).toBe(true);
+    expect(exercise.answer).not.toBeNull();
+    // The screen still open is not readable: that would give the answer away.
+    expect((await look(id, before.current!.id)).status).toBe(404);
+
+    expect(await getSessionState(user.id, id)).toEqual(before);
+    // "Back" no longer rewinds the session on the server.
+    expect((await patch(id, "back")).status).toBe(422);
+  });
+
+  it("looks back at each rated card of a review block, until the session is restarted", async () => {
+    const learner = await createTestUser();
+    await updateSettings(learner.id, { dailyNewTarget: 1, newWordGroupSize: 5 });
+    for (const v of await prisma.vocabulary.findMany({ where: { contentStatus: "READY" }, take: 2 }))
+      await introduceVocabulary(learner.id, v.id);
+    await prisma.flashcard.updateMany({
+      where: { userId: learner.id },
+      data: {
+        state: 2,
+        reps: 3,
+        stability: 5,
+        difficulty: 5,
+        due: new Date(Date.now() - 86_400_000),
+        lastReview: new Date(Date.now() - 6 * 86_400_000),
+      },
+    });
+    const { id } = await startDailySession(learner);
+    for (let i = 0; i < 50 && (await getSessionState(learner.id, id)).current?.kind !== "REVIEW_BLOCK"; i++)
+      await answerCurrent(learner.id, id);
+    const start = (await getSessionState(learner.id, id)).passed.length;
+    await answerCurrent(learner.id, id);
+    const { passed } = await getSessionState(learner.id, id);
+    expect(passed).toHaveLength(start + 1);
+    const last = passed.at(-1)!;
+    expect(last.reviewLogId).toBeTruthy();
+    const screen = await body(await look(id, last.itemId, last.reviewLogId, learner));
+    expect(screen.flashcard.answer.headword).toBeTruthy();
+    expect(screen.rating).toBeGreaterThan(0);
+    expect((await look(id, last.itemId, undefined, learner)).status).toBe(404);
+
+    const res = await sessionPatch(authedRequest(learner, "PATCH", `/api/sessions/${id}`, { action: "restart" }), ctx({ id }));
+    expect(res.status).toBe(200);
+    expect((await getSessionState(learner.id, id)).passed).toEqual([]);
   });
 
   it("restarts a completed session without counting it twice", async () => {
@@ -478,10 +516,8 @@ describe("back and restart", () => {
     expect(await reviews()).toBe(reviewsBefore);
   });
 
-  it("refuses Back with no earlier step and another user's session", async () => {
-    // A fresh extra session starts at its first step: nothing to go back to.
+  it("hides another user's session", async () => {
     const { id } = await startDailySession(user, { extra: true });
-    expect((await patch(id, "back")).status).toBe(409);
     const other = await createTestUser();
     const res = await sessionPatch(authedRequest(other, "PATCH", `/api/sessions/${id}`, { action: "restart" }), ctx({ id }));
     expect(res.status).toBe(404);

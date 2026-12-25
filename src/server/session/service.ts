@@ -1,4 +1,4 @@
-import { Prisma, type LearningSessionItem } from "@/generated/prisma/client";
+import { Prisma, type Flashcard, type LearningSessionItem } from "@/generated/prisma/client";
 import { prisma, withWriteLock } from "@/server/db";
 import type { Actor } from "@/server/auth/types";
 import { AppError, notFound } from "@/server/errors";
@@ -22,8 +22,8 @@ import { EXERCISE_META, type ExerciseFeedback, type ExerciseType, type Generated
 import { createRng } from "@/lib/practice/random";
 import { XP_RULES } from "@/lib/gamification";
 import { addDaysToKey, dayKey, startOfDayKey } from "@/lib/time";
-import { buildCardView } from "./card-view";
-import { currentIndex, itemsToReopen, previousStepStart } from "@/lib/session/rewind";
+import { buildCardView, type CardVariant } from "./card-view";
+import { itemsToReopen } from "@/lib/session/rewind";
 import { orderByLevel, remedialTypes, wordLevel } from "@/lib/practice/adaptive";
 import { SESSION_STEPS, STEP_LABELS, type ItemPayload, type SessionConfig, type SessionStep } from "./types";
 
@@ -780,11 +780,140 @@ export async function getSessionState(userId: string, id: string) {
       .filter((i) => i.kind === "INTRODUCE" && i.status === "DONE" && i.vocabularyId && !(payloadOf(i) as { revisit?: boolean }).revisit)
       .map((i) => i.vocabularyId!),
     extraPractice: Object.keys(config.extra ?? {}),
-    // "Back" (to the start of the previous step) and "Restart" (from the beginning), see rewindSession.
-    canGoBack: (session.status === "ACTIVE" || session.status === "PAUSED") && previousStepStart(session.items) !== null,
+    // Screens already passed, oldest first: "Back" shows them read-only (getPassedScreen).
+    passed: await passedScreens(userId, id, session.items, config),
+    // "Restart" from the beginning, see restartSession.
     canRestart: session.status !== "ABANDONED" && done > 0,
     finished: !current,
     summary: session.summary ?? null,
+  };
+}
+
+// ───────────────────────── Looking back ─────────────────────────
+
+/** A screen the learner went through: a finished item, or one rated card of a review block. */
+export interface PassedScreen {
+  itemId: string;
+  reviewLogId?: string;
+}
+
+/** Items skipped automatically (known or unavailable words) were never on screen. */
+function wasOnScreen(item: LearningSessionItem) {
+  return (
+    item.status === "DONE" || (item.status === "SKIPPED" && !!(item.result as { skippedByLearner?: boolean } | null)?.skippedByLearner)
+  );
+}
+
+/** Reviews given in this session's review blocks since it was last restarted (flashcard items use `item:` keys). */
+function blockReviewsWhere(userId: string, sessionId: string, cardIds: string[], config: SessionConfig): Prisma.ReviewLogWhereInput {
+  return {
+    userId,
+    sessionId,
+    cardId: { in: cardIds },
+    NOT: { clientRequestId: { startsWith: "item:" } },
+    ...(config.restartedAt ? { reviewedAt: { gte: new Date(config.restartedAt) } } : {}),
+  };
+}
+
+async function passedScreens(
+  userId: string,
+  sessionId: string,
+  items: LearningSessionItem[],
+  config: SessionConfig,
+): Promise<PassedScreen[]> {
+  const cardsOf = (item: LearningSessionItem) => {
+    const p = payloadOf(item);
+    return p.kind === "REVIEW_BLOCK" ? p.cardIds : [];
+  };
+  const cardIds = items.flatMap(cardsOf);
+  const logs = cardIds.length
+    ? await prisma.reviewLog.findMany({
+        where: blockReviewsWhere(userId, sessionId, cardIds, config),
+        orderBy: [{ reviewedAt: "asc" }, { id: "asc" }],
+        select: { id: true, cardId: true },
+      })
+    : [];
+  return items.flatMap((item): PassedScreen[] => {
+    if (item.kind !== "REVIEW_BLOCK") return wasOnScreen(item) ? [{ itemId: item.id }] : [];
+    const cards = new Set(cardsOf(item));
+    return logs.filter((l) => cards.has(l.cardId)).map((l) => ({ itemId: item.id, reviewLogId: l.id }));
+  });
+}
+
+/**
+ * One screen the learner already went through, as they left it (their answer or rating included).
+ * Read-only: looking back never changes the session, the answers or the review schedule.
+ */
+export async function getPassedScreen(userId: string, sessionId: string, itemId: string, reviewLogId?: string) {
+  const item = await prisma.learningSessionItem.findFirst({
+    where: { id: itemId, sessionId, session: { userId } },
+    include: { session: { select: { config: true } } },
+  });
+  if (!item) throw notFound("Session item");
+  const actor = await actorById(userId);
+  const p = payloadOf(item);
+  const base = { id: item.id, step: item.step, kind: item.kind };
+
+  if (p.kind === "REVIEW_BLOCK") {
+    const log = reviewLogId
+      ? await prisma.reviewLog.findFirst({
+          where: {
+            AND: [{ id: reviewLogId }, blockReviewsWhere(userId, sessionId, p.cardIds, item.session.config as unknown as SessionConfig)],
+          },
+          include: { card: true },
+        })
+      : null;
+    if (!log) throw notFound("Passed screen");
+    return { ...base, flashcard: await passedCard(actor, log.card, log.variant), rating: log.rating };
+  }
+
+  // The answer of a screen that is still open must not be readable here.
+  if (!wasOnScreen(item)) throw notFound("Passed screen");
+  switch (p.kind) {
+    case "INTRODUCE":
+      return { ...base, vocabulary: await getVocabularyView(actor, p.vocabularyId) };
+    case "FLASHCARD": {
+      const card = await resolveCard(userId, p.vocabularyId, p.senseIndex, p.cardKind);
+      if (!card) throw notFound("Passed screen");
+      const rating = (item.result as { rating?: number } | null)?.rating ?? null;
+      return { ...base, flashcard: await passedCard(actor, card, p.variant), rating };
+    }
+    case "EXERCISE": {
+      const r = (item.result ?? {}) as { answer?: string | null; feedback?: ExerciseFeedback; aiFeedback?: unknown };
+      return {
+        ...base,
+        exercise: p.exercise.public,
+        answer: r.answer ?? null,
+        feedback: r.feedback ?? null,
+        aiFeedback: r.aiFeedback ?? null,
+      };
+    }
+  }
+}
+
+async function passedCard(actor: Actor, card: Flashcard, variant: string | null | undefined) {
+  const view = await getVocabularyView(actor, card.vocabularyId);
+  const cv = buildCardView({
+    cardId: card.id,
+    kind: card.kind,
+    reps: card.reps,
+    doc: view.doc,
+    senseIndex: Math.max(
+      0,
+      view.doc.senses.findIndex((s) => s.id === card.senseId),
+    ),
+    variant: (variant ?? undefined) as CardVariant | undefined,
+  });
+  return {
+    cardId: card.id,
+    version: card.version,
+    state: card.state,
+    reps: card.reps,
+    lapses: card.lapses,
+    isLeech: card.isLeech,
+    ...cv,
+    intervals: [],
+    vocabulary: view,
   };
 }
 
@@ -824,14 +953,14 @@ async function markItem(tx: Tx, itemId: string, status: "DONE" | "SKIPPED", resu
   });
 }
 
-/** Idempotency key for answering an item; a reopened item ("Restart"/"Back") gets a fresh one. */
+/** Idempotency key for answering an item; a reopened item ("Restart") gets a fresh one. */
 function itemRequestKey(itemId: string, config: Prisma.JsonValue) {
   const n = (config as unknown as SessionConfig | null)?.reopens?.[itemId] ?? 0;
   return n ? `item:${itemId}:r${n}` : `item:${itemId}`;
 }
 
 /**
- * True when this flashcard item was already rated and then reopened by "Back" or "Restart". Going through
+ * True when this flashcard item was already rated and then reopened by "Restart". Going through
  * it again is practice only: just the first rating reaches FSRS. (An undone rating no longer counts.)
  */
 async function isPracticeOnly(userId: string, itemId: string, config: Prisma.JsonValue): Promise<boolean> {
@@ -870,7 +999,7 @@ export async function performItemAction(
       const missingCard = p.kind === "FLASHCARD" && !(await resolveCard(userId, p.vocabularyId, p.senseIndex, p.cardKind));
       if (!item.optional && p.kind !== "INTRODUCE" && !missingCard)
         throw new AppError("NOT_OPTIONAL", "Only optional exercises can be skipped.", 400);
-      await withWriteLock(() => prisma.$transaction((tx) => markItem(tx, itemId, "SKIPPED")));
+      await withWriteLock(() => prisma.$transaction((tx) => markItem(tx, itemId, "SKIPPED", { skippedByLearner: true })));
       return { done: true };
     }
 
@@ -1191,44 +1320,33 @@ export async function sessionControl(userId: string, sessionId: string, input: {
 }
 
 /**
- * Move back in a session. "previous-step" reopens everything from the start of the step before the
- * current one (review blocks are passed over); "start" reopens the whole session, drops the generated
- * mistake-review items and reopens a completed session. Reviews and answers already given stay recorded
- * (FSRS is not rolled back). Answering a reopened exercise records a new practice attempt; rating a
- * flashcard that was already rated in this session is practice only and does not change its schedule.
+ * "Restart": reopen the whole session from the beginning, drop the generated mistake-review items and
+ * reopen a completed session. Reviews and answers already given stay recorded (FSRS is not rolled back).
+ * Answering a reopened exercise records a new practice attempt; rating a flashcard that was already rated
+ * in this session is practice only and does not change its schedule.
  */
-export async function rewindSession(userId: string, sessionId: string, to: "start" | "previous-step") {
+export async function restartSession(userId: string, sessionId: string) {
   return withWriteLock(async () => {
     const session = await prisma.learningSession.findFirst({
       where: { id: sessionId, userId },
       include: { items: { orderBy: { order: "asc" } } },
     });
     if (!session) throw notFound("Session");
-    if (session.status === "ABANDONED" || (to === "previous-step" && session.status === "COMPLETED"))
-      throw new AppError("SESSION_CLOSED", "This session has ended.", 409);
+    if (session.status === "ABANDONED") throw new AppError("SESSION_CLOSED", "This session has ended.", 409);
     const config = session.config as unknown as SessionConfig;
-    const restart = to === "start";
-    const dropped = restart ? session.items.filter((i) => i.step === "MISTAKES").map((i) => i.id) : [];
-    const items = restart ? session.items.filter((i) => i.step !== "MISTAKES") : session.items;
-    let reopen: string[];
-    if (restart) reopen = itemsToReopen(items, 0, items.length);
-    else {
-      const from = previousStepStart(items);
-      if (from === null) throw new AppError("NO_PREVIOUS_STEP", "There is no earlier step to go back to.", 409);
-      reopen = itemsToReopen(items, from, currentIndex(items));
-    }
+    const dropped = session.items.filter((i) => i.step === "MISTAKES").map((i) => i.id);
+    const reopen = itemsToReopen(session.items.filter((i) => i.step !== "MISTAKES"));
     const reopens = { ...config.reopens };
     for (const id of reopen) reopens[id] = (reopens[id] ?? 0) + 1;
-    const nextConfig: SessionConfig = restart
-      ? {
-          ...config,
-          reopens,
-          mistakesGenerated: false,
-          retries: {},
-          extra: {},
-          completedOnce: !!config.completedOnce || session.status === "COMPLETED",
-        }
-      : { ...config, reopens };
+    const nextConfig: SessionConfig = {
+      ...config,
+      reopens,
+      restartedAt: new Date().toISOString(),
+      mistakesGenerated: false,
+      retries: {},
+      extra: {},
+      completedOnce: !!config.completedOnce || session.status === "COMPLETED",
+    };
     await prisma.$transaction(async (tx) => {
       if (dropped.length) await tx.learningSessionItem.deleteMany({ where: { sessionId, id: { in: dropped } } });
       if (reopen.length)
@@ -1240,7 +1358,10 @@ export async function rewindSession(userId: string, sessionId: string, to: "star
         where: { id: sessionId },
         data: {
           config: nextConfig as unknown as Prisma.InputJsonValue,
-          ...(restart ? { status: "ACTIVE" as const, pausedAt: null, completedAt: null, summary: Prisma.DbNull } : {}),
+          status: "ACTIVE",
+          pausedAt: null,
+          completedAt: null,
+          summary: Prisma.DbNull,
         },
       });
     });

@@ -27,7 +27,7 @@ export interface FlashcardData {
   front: CardFront;
   answer: CardAnswer;
   intervals: IntervalPreview[];
-  /** Already rated in this session, then reopened by Back or Restart: the rating changes nothing. */
+  /** Already rated in this session, then reopened by Restart: the rating changes nothing. */
   practiceOnly?: boolean;
   vocabulary: VocabularyView;
 }
@@ -39,6 +39,8 @@ const RATING_STYLE: Record<number, string> = {
   4: "border-status-active/40 hover:bg-status-active/10 text-status-active",
 };
 
+const RATING_LABEL: Record<number, string> = { 1: "Again", 2: "Hard", 3: "Good", 4: "Easy" };
+
 /**
  * Flashcard with active recall: the answer stays hidden until an attempt or an
  * explicit reveal. Ratings show predicted next intervals before submission.
@@ -49,16 +51,19 @@ export function Flashcard({
   onUndo,
   busy,
   canUndo,
+  past,
 }: {
   card: FlashcardData;
-  onRate: (rating: 1 | 2 | 3 | 4, meta: { durationMs: number; variant: string }) => void;
+  /** Looking back at a card already rated: the answer is shown and nothing can be rated. */
+  past?: { rating: number | null };
+  onRate?: (rating: 1 | 2 | 3 | 4, meta: { durationMs: number; variant: string }) => void;
   onUndo?: () => void;
   busy?: boolean;
   canUndo?: boolean;
 }) {
   const prefs = usePreferences();
   const { speak } = useSpeech();
-  const [revealed, setRevealed] = useState(false);
+  const [revealed, setRevealed] = useState(!!past);
   const [typed, setTyped] = useState("");
   const [checked, setChecked] = useState<null | { correct: boolean; typo: boolean; wrongForm: boolean }>(null);
   const [hint, setHint] = useState(false);
@@ -70,6 +75,7 @@ export function Flashcard({
 
   useEffect(() => {
     started.current = Date.now();
+    if (past) return;
     if (f.variant === "LISTEN" && f.audioText) speak(f.audioText);
     else if (prefs.autoPlayPronunciation && f.kind === "RECOGNITION" && f.audioText) speak(f.audioText);
     if (production) inputRef.current?.focus();
@@ -86,7 +92,7 @@ export function Flashcard({
   };
 
   const rate = (rating: 1 | 2 | 3 | 4) => {
-    if (!revealed || busy) return;
+    if (!revealed || busy || !onRate) return;
     // eslint-disable-next-line react-hooks/purity -- runs in an event handler, not during render
     onRate(rating, { durationMs: Date.now() - started.current, variant: f.variant });
   };
@@ -124,9 +130,11 @@ export function Flashcard({
           <span className="bg-muted rounded-full px-2.5 py-1 font-medium">{f.variantLabel}</span>
           <span className="flex items-center gap-2">
             {card.isLeech && <span className="bg-status-weak/12 text-status-weak rounded-full px-2 py-0.5 font-medium">Leech</span>}
-            {card.state === 0
-              ? "New card"
-              : `${card.reps} review${card.reps === 1 ? "" : "s"} · ${card.lapses} lapse${card.lapses === 1 ? "" : "s"}`}
+            {past
+              ? null
+              : card.state === 0
+                ? "New card"
+                : `${card.reps} review${card.reps === 1 ? "" : "s"} · ${card.lapses} lapse${card.lapses === 1 ? "" : "s"}`}
           </span>
         </div>
 
@@ -294,49 +302,58 @@ export function Flashcard({
         </AnimatePresence>
       </motion.div>
 
-      {/* Controls */}
-      <div className="from-background via-background to-background/0 sticky bottom-0 mt-4 bg-gradient-to-t pt-3 pb-[max(env(safe-area-inset-bottom),12px)]">
-        {!revealed ? (
-          <div className="flex items-center gap-2">
-            {canUndo && onUndo && (
-              <Button variant="ghost" size="lg" onClick={onUndo} aria-label="Undo last answer" title="Undo (Ctrl/⌘ Z)">
-                <Undo2 />
-              </Button>
-            )}
-            <Button size="lg" className="h-12 flex-1 text-[15px]" onClick={reveal}>
-              <Eye /> {production && typed.trim() ? "Check answer" : "Show answer"} <Kbd className="ml-1 hidden sm:inline-flex">Space</Kbd>
-            </Button>
-          </div>
-        ) : (
-          <div className="grid grid-cols-4 gap-2" role="group" aria-label="How well did you remember?">
-            {card.intervals.map((iv) => (
-              <button
-                key={iv.rating}
-                type="button"
-                disabled={busy}
-                onClick={() => rate(iv.rating as 1 | 2 | 3 | 4)}
-                className={cn(
-                  "bg-card focus-visible:ring-ring flex flex-col items-center gap-0.5 rounded-xl border px-1 py-2.5 transition-colors focus-visible:ring-2 focus-visible:outline-none disabled:opacity-60",
-                  RATING_STYLE[iv.rating],
-                  suggested === iv.rating && "ring-2 ring-current/40",
-                )}
-              >
-                <span className="text-[14px] font-semibold">{busy ? <Loader2 className="size-4 animate-spin" /> : iv.label}</span>
-                {!card.practiceOnly && <span className="tabular text-[12px] opacity-80">{iv.intervalLabel}</span>}
-                <Kbd className="mt-0.5 hidden sm:inline-flex">{iv.rating}</Kbd>
-              </button>
-            ))}
-          </div>
-        )}
-        {revealed && card.practiceOnly && (
-          <p className="text-muted-foreground mt-2 text-center text-[12.5px]">
-            Practice only: you already rated this word, so its review date stays the same.
-          </p>
-        )}
-        <p className="text-muted-foreground mt-2 hidden text-center text-[11.5px] sm:block">
-          <Kbd>Space</Kbd> reveal · <Kbd>1</Kbd>–<Kbd>4</Kbd> rate · <Kbd>P</Kbd> pronunciation · <Kbd>⌘/Ctrl Z</Kbd> undo
+      {past?.rating && (
+        <p className="text-muted-foreground mt-3 text-center text-[13px]">
+          You rated this card <span className="text-foreground font-medium">{RATING_LABEL[past.rating]}</span>.
         </p>
-      </div>
+      )}
+
+      {/* Controls */}
+      {!past && (
+        <div className="from-background via-background to-background/0 sticky bottom-0 mt-4 bg-gradient-to-t pt-3 pb-[max(env(safe-area-inset-bottom),12px)]">
+          {!revealed ? (
+            <div className="flex items-center gap-2">
+              {canUndo && onUndo && (
+                <Button variant="ghost" size="lg" onClick={onUndo} aria-label="Undo last answer" title="Undo (Ctrl/⌘ Z)">
+                  <Undo2 />
+                </Button>
+              )}
+              <Button size="lg" className="h-12 flex-1 text-[15px]" onClick={reveal}>
+                <Eye /> {production && typed.trim() ? "Check answer" : "Show answer"}{" "}
+                <Kbd className="ml-1 hidden sm:inline-flex">Space</Kbd>
+              </Button>
+            </div>
+          ) : (
+            <div className="grid grid-cols-4 gap-2" role="group" aria-label="How well did you remember?">
+              {card.intervals.map((iv) => (
+                <button
+                  key={iv.rating}
+                  type="button"
+                  disabled={busy}
+                  onClick={() => rate(iv.rating as 1 | 2 | 3 | 4)}
+                  className={cn(
+                    "bg-card focus-visible:ring-ring flex flex-col items-center gap-0.5 rounded-xl border px-1 py-2.5 transition-colors focus-visible:ring-2 focus-visible:outline-none disabled:opacity-60",
+                    RATING_STYLE[iv.rating],
+                    suggested === iv.rating && "ring-2 ring-current/40",
+                  )}
+                >
+                  <span className="text-[14px] font-semibold">{busy ? <Loader2 className="size-4 animate-spin" /> : iv.label}</span>
+                  {!card.practiceOnly && <span className="tabular text-[12px] opacity-80">{iv.intervalLabel}</span>}
+                  <Kbd className="mt-0.5 hidden sm:inline-flex">{iv.rating}</Kbd>
+                </button>
+              ))}
+            </div>
+          )}
+          {revealed && card.practiceOnly && (
+            <p className="text-muted-foreground mt-2 text-center text-[12.5px]">
+              Practice only: you already rated this word, so its review date stays the same.
+            </p>
+          )}
+          <p className="text-muted-foreground mt-2 hidden text-center text-[11.5px] sm:block">
+            <Kbd>Space</Kbd> reveal · <Kbd>1</Kbd>–<Kbd>4</Kbd> rate · <Kbd>P</Kbd> pronunciation · <Kbd>⌘/Ctrl Z</Kbd> undo
+          </p>
+        </div>
+      )}
     </div>
   );
 }

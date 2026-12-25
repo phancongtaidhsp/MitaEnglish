@@ -229,6 +229,24 @@ function SpeechInput({ onText, expected }: { onText: (t: string) => void; expect
   );
 }
 
+/** An exercise already answered, shown again as the learner left it. */
+export interface PastAnswer {
+  answer: string | null;
+  feedback: ExerciseFeedback | null;
+  aiFeedback: AiEvaluation | null;
+}
+
+/** Answers are stored as text: options, blanks and pairs as JSON. */
+function parseStored<T>(answer: string | null | undefined, valid: (v: unknown) => boolean): T | null {
+  if (!answer) return null;
+  try {
+    const v: unknown = JSON.parse(answer);
+    return valid(v) ? (v as T) : null;
+  } catch {
+    return null;
+  }
+}
+
 /**
  * Renders any exercise type. Objective answers are graded by the server; open
  * answers can be evaluated by AI (when configured) or self-assessed against model answers.
@@ -241,33 +259,42 @@ export function ExerciseCard({
   onAiEvaluate,
   onSkip,
   onContinue,
-  initialFeedback,
+  past,
 }: {
   exercise: ExercisePublic;
   optional?: boolean;
-  onSubmit: (answer: unknown, meta: SubmitMeta) => Promise<ExerciseFeedback | undefined>;
-  onSelfAssess: (correct: boolean, answer: string, meta: SubmitMeta) => Promise<void>;
+  onSubmit?: (answer: unknown, meta: SubmitMeta) => Promise<ExerciseFeedback | undefined>;
+  onSelfAssess?: (correct: boolean, answer: string, meta: SubmitMeta) => Promise<void>;
   onAiEvaluate?: (answer: string) => Promise<AiEvaluation | null>;
   onSkip?: () => void;
-  onContinue: () => void;
-  initialFeedback?: ExerciseFeedback | null;
+  onContinue?: () => void;
+  /** Looking back: read-only, nothing can be answered or changed. */
+  past?: PastAnswer;
 }) {
   const prefs = usePreferences();
   const { speak } = useSpeech();
   const d = exercise.data as Record<string, unknown>;
   const type = exercise.type;
   const options = (d.options as string[] | undefined) ?? [];
-  const [choice, setChoice] = useState<number | null>(null);
-  const [text, setText] = useState(type === "ERROR_CORRECTION" ? String(d.incorrect ?? "") : "");
+  const [choice, setChoice] = useState<number | null>(() =>
+    CHOICE_TYPES.has(type) ? parseStored<number>(past?.answer, (v) => typeof v === "number") : null,
+  );
+  const [text, setText] = useState(past ? (past.answer ?? "") : type === "ERROR_CORRECTION" ? String(d.incorrect ?? "") : "");
   const blanksCount = Number(d.blanks ?? 0);
-  const [blanks, setBlanks] = useState<string[]>(() => Array.from({ length: blanksCount }, () => ""));
-  const [pairs, setPairs] = useState<(number | null)[]>(() => ((d.left as string[]) ?? []).map(() => null));
+  const [blanks, setBlanks] = useState<string[]>(
+    () => parseStored<string[]>(past?.answer, Array.isArray) ?? Array.from({ length: blanksCount }, () => ""),
+  );
+  const [pairs, setPairs] = useState<(number | null)[]>(
+    () => parseStored<(number | null)[]>(past?.answer, Array.isArray) ?? ((d.left as string[]) ?? []).map(() => null),
+  );
   const [activeLeft, setActiveLeft] = useState<number | null>(null);
   const [hintUsed, setHintUsed] = useState(false);
-  const [feedback, setFeedback] = useState<ExerciseFeedback | null>(initialFeedback ?? null);
-  const [evaluation, setEvaluation] = useState<AiEvaluation | null>(null);
+  const [feedback, setFeedback] = useState<ExerciseFeedback | null>(past?.feedback ?? null);
+  const [evaluation, setEvaluation] = useState<AiEvaluation | null>(past?.aiFeedback ?? null);
   const [busy, setBusy] = useState(false);
-  const [assessed, setAssessed] = useState(false);
+  const [assessed, setAssessed] = useState(!!past);
+  /** Inputs are closed once answered, and always when looking back. */
+  const locked = !!feedback || !!past;
   const started = useRef(0);
   const firstInput = useRef<HTMLInputElement | HTMLTextAreaElement | null>(null);
   const subjective = SUBJECTIVE_TYPES.has(type);
@@ -275,6 +302,7 @@ export function ExerciseCard({
 
   useEffect(() => {
     started.current = Date.now();
+    if (past) return;
     if (type === "DICTATION" && d.audioText) speak(String(d.audioText));
     firstInput.current?.focus();
     // eslint-disable-next-line react-hooks/exhaustive-deps -- once per exercise
@@ -290,7 +318,7 @@ export function ExerciseCard({
   }, [type, choice, blanks, pairs, text]);
 
   const submit = async (overrideChoice?: number) => {
-    if (busy || feedback) return;
+    if (busy || locked || !onSubmit) return;
     if (overrideChoice !== undefined) setChoice(overrideChoice);
     const c = overrideChoice ?? choice;
     const answer = CHOICE_TYPES.has(type) ? c : BLANK_TYPES.has(type) ? blanks : type === "MATCHING" ? pairs : text;
@@ -306,6 +334,7 @@ export function ExerciseCard({
   };
 
   const selfAssess = async (correct: boolean) => {
+    if (!onSelfAssess) return;
     setBusy(true);
     try {
       await onSelfAssess(correct, text, meta());
@@ -330,7 +359,7 @@ export function ExerciseCard({
   };
 
   useShortcuts({
-    enter: () => (done ? onContinue() : CHOICE_TYPES.has(type) || type === "MATCHING" ? submit() : undefined),
+    enter: () => (done ? onContinue?.() : CHOICE_TYPES.has(type) || type === "MATCHING" ? submit() : undefined),
     "1": () => (CHOICE_TYPES.has(type) && !feedback && options.length > 0 ? submit(0) : undefined),
     "2": () => (CHOICE_TYPES.has(type) && !feedback && options.length > 1 ? submit(1) : undefined),
     "3": () => (CHOICE_TYPES.has(type) && !feedback && options.length > 2 ? submit(2) : undefined),
@@ -397,7 +426,7 @@ export function ExerciseCard({
                         <Input
                           ref={i === 0 ? (el) => void (firstInput.current = el) : undefined}
                           value={blanks[i] ?? ""}
-                          disabled={!!feedback}
+                          disabled={locked}
                           onChange={(e) => setBlanks((b) => b.map((v, j) => (j === i ? e.target.value : v)))}
                           onKeyDown={(e) => e.key === "Enter" && (e.preventDefault(), submit())}
                           aria-label={`Blank ${i + 1}`}
@@ -508,7 +537,7 @@ export function ExerciseCard({
                     type="button"
                     role="radio"
                     aria-checked={choice === i}
-                    disabled={!!feedback || busy}
+                    disabled={locked || busy}
                     onClick={() => {
                       setChoice(i);
                       void submit(i);
@@ -542,7 +571,7 @@ export function ExerciseCard({
                     <button
                       key={i}
                       type="button"
-                      disabled={!!feedback}
+                      disabled={locked}
                       onClick={() => setActiveLeft(i)}
                       className={cn(
                         "flex w-full items-center justify-between rounded-xl border px-3 py-2.5 text-left text-[14.5px] font-medium wrap-anywhere",
@@ -565,7 +594,7 @@ export function ExerciseCard({
                     <button
                       key={j}
                       type="button"
-                      disabled={!!feedback || activeLeft === null}
+                      disabled={locked || activeLeft === null}
                       onClick={() => {
                         if (activeLeft === null) return;
                         setPairs((p) => p.map((v, k) => (k === activeLeft ? j : v === j ? null : v)));
@@ -609,7 +638,7 @@ export function ExerciseCard({
               <Input
                 ref={(el) => void (firstInput.current = el)}
                 value={text}
-                disabled={!!feedback}
+                disabled={locked}
                 onChange={(e) => setText(e.target.value)}
                 placeholder={
                   type === "ERROR_CORRECTION"
@@ -625,7 +654,7 @@ export function ExerciseCard({
                 className="h-11 text-[16px]"
               />
               {/* Recall through speech: say the word instead of typing it (no expected text: it would reveal the answer). */}
-              {(type === "RECALL_WORD" || type === "COLLOCATION") && !feedback && (
+              {(type === "RECALL_WORD" || type === "COLLOCATION") && !locked && (
                 <div className="mt-2">
                   <SpeechInput onText={(t) => setText(t.replace(/[.!?,]+$/, "").trim())} />
                 </div>
@@ -638,7 +667,7 @@ export function ExerciseCard({
               <Textarea
                 ref={(el) => void (firstInput.current = el)}
                 value={text}
-                disabled={!!feedback}
+                disabled={locked}
                 onChange={(e) => setText(e.target.value)}
                 rows={type === "IELTS_WRITING" || type === "IELTS_SPEAKING" ? 5 : 3}
                 placeholder={
@@ -652,14 +681,14 @@ export function ExerciseCard({
                 className="text-[15.5px]"
                 lang={type === "TRANSLATE_EN_VI" ? "vi" : "en"}
               />
-              {(type === "IELTS_SPEAKING" || type === "SPEAK_REPEAT" || type === "WORKPLACE_SIM") && !feedback && (
+              {(type === "IELTS_SPEAKING" || type === "SPEAK_REPEAT" || type === "WORKPLACE_SIM") && !locked && (
                 <SpeechInput onText={setText} expected={type === "SPEAK_REPEAT" ? String(d.sentence) : undefined} />
               )}
             </div>
           )}
         </div>
 
-        {exercise.hint && prefs.showHints && !feedback && (
+        {exercise.hint && prefs.showHints && !locked && (
           <button
             type="button"
             onClick={() => setHintUsed(true)}
@@ -693,6 +722,11 @@ export function ExerciseCard({
               </p>
             </div>
             {evaluation && <AiEvaluationView evaluation={evaluation} />}
+            {past && !evaluation && feedback.correct !== null && (
+              <p className="text-muted-foreground text-[13px]">
+                You marked this: <span className="text-foreground font-medium">{feedback.correct ? "I got it right" : "Not quite"}</span>
+              </p>
+            )}
             {!assessed && (
               <div className="flex flex-wrap items-center gap-2">
                 {onAiEvaluate && prefs.aiEnabled && type !== "SPEAK_REPEAT" && (
@@ -713,24 +747,27 @@ export function ExerciseCard({
             )}
           </div>
         )}
+        {past && !feedback && <p className="text-muted-foreground mt-4 text-[13px]">You skipped this exercise.</p>}
       </motion.div>
 
-      <div className="from-background via-background to-background/0 sticky bottom-0 mt-4 flex items-center gap-2 bg-gradient-to-t pt-3 pb-[max(env(safe-area-inset-bottom),12px)]">
-        {optional && !done && onSkip && (
-          <Button variant="ghost" size="lg" onClick={onSkip}>
-            <SkipForward /> Skip
-          </Button>
-        )}
-        {done ? (
-          <Button size="lg" className="h-12 flex-1 text-[15px]" onClick={onContinue} autoFocus>
-            Continue <ArrowRight /> <Kbd className="ml-1 hidden sm:inline-flex">Enter</Kbd>
-          </Button>
-        ) : !feedback && !CHOICE_TYPES.has(type) ? (
-          <Button size="lg" className="h-12 flex-1 text-[15px]" onClick={() => submit()} disabled={!canSubmit || busy}>
-            {busy ? <Loader2 className="animate-spin" /> : <Check />} {subjective ? "Submit answer" : "Check"}
-          </Button>
-        ) : null}
-      </div>
+      {!past && (
+        <div className="from-background via-background to-background/0 sticky bottom-0 mt-4 flex items-center gap-2 bg-gradient-to-t pt-3 pb-[max(env(safe-area-inset-bottom),12px)]">
+          {optional && !done && onSkip && (
+            <Button variant="ghost" size="lg" onClick={onSkip}>
+              <SkipForward /> Skip
+            </Button>
+          )}
+          {done ? (
+            <Button size="lg" className="h-12 flex-1 text-[15px]" onClick={onContinue} autoFocus>
+              Continue <ArrowRight /> <Kbd className="ml-1 hidden sm:inline-flex">Enter</Kbd>
+            </Button>
+          ) : !feedback && !CHOICE_TYPES.has(type) ? (
+            <Button size="lg" className="h-12 flex-1 text-[15px]" onClick={() => submit()} disabled={!canSubmit || busy}>
+              {busy ? <Loader2 className="animate-spin" /> : <Check />} {subjective ? "Submit answer" : "Check"}
+            </Button>
+          ) : null}
+        </div>
+      )}
     </div>
   );
 }

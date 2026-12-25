@@ -1,6 +1,8 @@
 "use client";
 
 import {
+  ArrowLeft,
+  ArrowRight,
   Check,
   CheckCircle2,
   ChevronLeft,
@@ -12,12 +14,11 @@ import {
   Pause,
   Play,
   RotateCcw,
-  Undo2,
   X,
 } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { toast } from "sonner";
 import { cn } from "cn";
 import {
@@ -34,12 +35,13 @@ import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Kbd } from "@/components/learn/kbd";
 import { VocabularyLearningView } from "@/components/vocab/vocabulary-view";
-import { useShortcuts } from "@/hooks/use-shortcuts";
+import { ShortcutsActive, useShortcuts } from "@/hooks/use-shortcuts";
 import { api, errorMessage, requestId } from "@/lib/client/api";
 import type { ExerciseFeedback, ExercisePublic } from "@/lib/practice/types";
 import type { VocabularyView } from "@/server/vocabulary/queries";
 import { ExerciseCard, type AiEvaluation } from "./exercise";
 import { Flashcard, type FlashcardData } from "./flashcard";
+import { PassedScreenView, type PassedScreenData } from "./passed-screen";
 import { SessionSummaryView, type SessionSummary } from "./session-summary";
 
 interface StepInfo {
@@ -87,8 +89,8 @@ export interface SessionState {
   introduced: string[];
   /** Words with an extra exercise queued via "Practise more". */
   extraPractice: string[];
-  /** "Back": reopen the previous step (review blocks are passed over). */
-  canGoBack?: boolean;
+  /** Screens already passed, oldest first: "Back" shows them again, read-only. */
+  passed: { itemId: string; reviewLogId?: string }[];
   /** "Restart": go through the whole session again from the beginning. */
   canRestart?: boolean;
   finished: boolean;
@@ -143,6 +145,9 @@ export function SessionRunner({ initial }: { initial: SessionState }) {
   const [canUndo, setCanUndo] = useState(false);
   const [finishing, setFinishing] = useState(false);
   const [confirmRestart, setConfirmRestart] = useState(false);
+  /** The passed screen being looked at (index in `state.passed`); null on the current screen. */
+  const [past, setPast] = useState<{ index: number; screen: PassedScreenData } | null>(null);
+  const scrollBeforeLookingBack = useRef(0);
   const id = state.session.id;
   const flush = useSessionControl(id);
 
@@ -208,15 +213,44 @@ export function SessionRunner({ initial }: { initial: SessionState }) {
     await flush(next ? "pause" : "resume");
   };
 
-  const rewind = async (action: "back" | "restart") => {
+  /** Show a screen already passed. Nothing in the session changes, and the current screen keeps its state. */
+  const lookBack = async (index: number) => {
+    const target = state.passed[index];
+    if (!target || busy) return;
     setBusy(true);
     try {
-      await api(`/api/sessions/${id}`, { method: "PATCH", body: { action } });
+      const query = target.reviewLogId ? `?review=${encodeURIComponent(target.reviewLogId)}` : "";
+      const screen = await api<PassedScreenData>(`/api/sessions/${id}/items/${target.itemId}${query}`);
+      if (!past) scrollBeforeLookingBack.current = window.scrollY;
+      setPast({ index, screen });
+    } catch (e) {
+      toast.error(errorMessage(e));
+    } finally {
+      setBusy(false);
+    }
+  };
+  const pastIndex = past?.index ?? null;
+  const lastPast = state.passed.length - 1;
+  const goBack = () => void lookBack((pastIndex ?? state.passed.length) - 1);
+  const goForward = () => (pastIndex !== null && pastIndex < lastPast ? void lookBack(pastIndex + 1) : setPast(null));
+
+  // A passed screen opens at its top; the current one comes back where it was scrolled to.
+  const wasLookingBack = useRef(false);
+  useLayoutEffect(() => {
+    if (pastIndex !== null) window.scrollTo(0, 0);
+    else if (wasLookingBack.current) window.scrollTo(0, scrollBeforeLookingBack.current);
+    wasLookingBack.current = pastIndex !== null;
+  }, [pastIndex]);
+
+  const restart = async () => {
+    setBusy(true);
+    try {
+      await api(`/api/sessions/${id}`, { method: "PATCH", body: { action: "restart" } });
+      setPast(null);
       setCanUndo(false);
       setPaused(false);
-      const next = await reload();
-      const step = next.steps.find((s) => s.step === next.current?.step)?.title;
-      toast.success(action === "restart" ? "Session restarted from the beginning" : step ? `Back to ${step}` : "Back to the previous step");
+      await reload();
+      toast.success("Session restarted from the beginning");
     } catch (e) {
       toast.error(errorMessage(e));
     } finally {
@@ -236,13 +270,17 @@ export function SessionRunner({ initial }: { initial: SessionState }) {
         </AlertDialogHeader>
         <AlertDialogFooter>
           <AlertDialogCancel>Cancel</AlertDialogCancel>
-          <AlertDialogAction onClick={() => void rewind("restart")}>Restart</AlertDialogAction>
+          <AlertDialogAction onClick={() => void restart()}>Restart</AlertDialogAction>
         </AlertDialogFooter>
       </AlertDialogContent>
     </AlertDialog>
   );
 
-  useShortcuts({ escape: () => setConfirmExit(true) });
+  useShortcuts({
+    escape: () => setConfirmExit(true),
+    arrowleft: () => (past && past.index > 0 ? goBack() : false),
+    arrowright: () => (past ? goForward() : false),
+  });
 
   const current = state.current;
   const progress = state.session.totalItems ? state.session.doneItems / state.session.totalItems : 0;
@@ -286,12 +324,12 @@ export function SessionRunner({ initial }: { initial: SessionState }) {
           <Button
             variant="ghost"
             size="icon-sm"
-            aria-label="Back to the previous step"
-            title="Back to the previous step"
-            disabled={busy || paused || !state.canGoBack}
-            onClick={() => void rewind("back")}
+            aria-label="Back to the previous screen"
+            title="Back to the previous screen"
+            disabled={busy || paused || (pastIndex ?? state.passed.length) <= 0}
+            onClick={goBack}
           >
-            <Undo2 />
+            <ArrowLeft />
           </Button>
           <Button
             variant="ghost"
@@ -325,142 +363,187 @@ export function SessionRunner({ initial }: { initial: SessionState }) {
             Wrapping up your session…
           </div>
         ) : (
-          <div key={current.id}>
-            {current.step && (
-              <p className="text-muted-foreground mb-4 text-center text-[12.5px] font-medium tracking-wide uppercase">
-                {state.steps.find((s) => s.step === current.step)?.title}
-                {current.introduce && !current.introduce.revisit && ` · group ${current.introduce.group}`}
-              </p>
-            )}
-
-            {current.introduce && (
-              <IntroduceItem
-                view={current.introduce.vocabulary}
-                revisit={current.introduce.revisit}
-                busy={busy}
-                introduced={state.introduced ?? []}
-                extraQueued={(state.extraPractice ?? []).includes(current.introduce.vocabulary.id)}
-                onContinue={() => act(current.id, { action: "complete" })}
-                onKnown={() => act(current.id, { action: "known" })}
-                onExtra={async () => {
-                  if (await act(current.id, { action: "extra" }))
-                    toast.success("Added to practice", {
-                      description: "An extra exercise for this word is waiting at the end of the session.",
-                    });
-                }}
-              />
-            )}
-
-            {current.flashcard && (
-              <Flashcard
-                key={current.flashcard.cardId + current.id}
-                card={current.flashcard}
-                busy={busy}
-                canUndo={canUndo}
-                onUndo={undo}
-                onRate={async (rating, meta) => {
-                  const r = await act(current.id, {
-                    action: "review",
-                    rating,
-                    clientRequestId: requestId(),
-                    durationMs: meta.durationMs,
-                    expectedVersion: current.flashcard!.version,
-                    variant: meta.variant,
-                  });
-                  // Practice only: there is no review to undo.
-                  if (r) setCanUndo(!!r.review);
-                }}
-              />
-            )}
-
-            {current.missingCard && (
-              <div className="text-center">
-                <p className="text-muted-foreground">This card is not available (the word may have been marked as known).</p>
-                <Button className="mt-4" onClick={() => act(current.id, { action: "skip" })}>
-                  Continue
-                </Button>
+          <>
+            {past && (
+              <div>
+                <p className="text-muted-foreground mb-4 text-center text-[12.5px] font-medium tracking-wide uppercase">
+                  Looking back · {state.steps.find((s) => s.step === past.screen.step)?.title}
+                </p>
+                <PassedScreenView key={past.index} screen={past.screen} />
+                <div className="from-background via-background to-background/0 sticky bottom-0 mt-4 flex items-center gap-2 bg-gradient-to-t pt-3 pb-[max(env(safe-area-inset-bottom),12px)]">
+                  <Button
+                    variant="outline"
+                    size="lg"
+                    className="h-12"
+                    aria-label="Previous screen"
+                    disabled={busy || past.index <= 0}
+                    onClick={goBack}
+                  >
+                    <ChevronLeft />
+                  </Button>
+                  <Button
+                    variant="outline"
+                    size="lg"
+                    className="h-12"
+                    aria-label="Next screen"
+                    disabled={busy || past.index >= lastPast}
+                    onClick={goForward}
+                  >
+                    <ChevronRight />
+                  </Button>
+                  <Button size="lg" className="h-12 flex-1 text-[15px]" disabled={busy} onClick={() => setPast(null)}>
+                    Continue learning <ArrowRight />
+                  </Button>
+                </div>
               </div>
             )}
-
-            {current.reviewBlock &&
-              (current.reviewBlock.card ? (
-                <>
-                  <p className="text-muted-foreground tabular mb-3 text-center text-[13px]">
-                    {current.reviewBlock.remaining} card{current.reviewBlock.remaining === 1 ? "" : "s"} left in this review block
+            {/* Stays mounted while looking back, so a half-typed answer is still there afterwards. */}
+            <ShortcutsActive value={!past}>
+              <div key={current.id} className={cn(past && "hidden")}>
+                {current.step && (
+                  <p className="text-muted-foreground mb-4 text-center text-[12.5px] font-medium tracking-wide uppercase">
+                    {state.steps.find((s) => s.step === current.step)?.title}
+                    {current.introduce && !current.introduce.revisit && ` · group ${current.introduce.group}`}
                   </p>
+                )}
+
+                {current.introduce && (
+                  <IntroduceItem
+                    view={current.introduce.vocabulary}
+                    revisit={current.introduce.revisit}
+                    busy={busy}
+                    introduced={state.introduced ?? []}
+                    extraQueued={(state.extraPractice ?? []).includes(current.introduce.vocabulary.id)}
+                    onContinue={() => act(current.id, { action: "complete" })}
+                    onKnown={() => act(current.id, { action: "known" })}
+                    onExtra={async () => {
+                      if (await act(current.id, { action: "extra" }))
+                        toast.success("Added to practice", {
+                          description: "An extra exercise for this word is waiting at the end of the session.",
+                        });
+                    }}
+                  />
+                )}
+
+                {current.flashcard && (
                   <Flashcard
-                    key={current.reviewBlock.card.cardId + current.reviewBlock.card.version}
-                    card={current.reviewBlock.card}
+                    key={current.flashcard.cardId + current.id}
+                    card={current.flashcard}
                     busy={busy}
                     canUndo={canUndo}
                     onUndo={undo}
                     onRate={async (rating, meta) => {
-                      const card = current.reviewBlock!.card!;
                       const r = await act(current.id, {
                         action: "review",
                         rating,
-                        cardId: card.cardId,
                         clientRequestId: requestId(),
                         durationMs: meta.durationMs,
-                        expectedVersion: card.version,
+                        expectedVersion: current.flashcard!.version,
                         variant: meta.variant,
                       });
-                      if (r) setCanUndo(true);
+                      // Practice only: there is no review to undo.
+                      if (r) setCanUndo(!!r.review);
                     }}
                   />
-                </>
-              ) : (
-                <div className="bg-card mx-auto max-w-md rounded-3xl border p-8 text-center">
-                  <Hourglass className="text-primary mx-auto size-8" />
-                  <h2 className="mt-3 text-lg font-semibold">Reviews done for now</h2>
-                  <p className="text-muted-foreground mt-1 text-sm">
-                    {current.reviewBlock.waiting
-                      ? `${current.reviewBlock.waiting} card(s) are in short learning steps and will come back in a few minutes on the Review page.`
-                      : "All due cards in this block are reviewed."}
-                  </p>
-                  <Button className="mt-5" onClick={() => act(current.id, { action: "finish-block" })} disabled={busy}>
-                    Continue to the next step
-                  </Button>
-                </div>
-              ))}
+                )}
 
-            {current.exercise && (
-              <ExerciseCard
-                key={current.id}
-                exercise={current.exercise}
-                optional={current.optional}
-                onSubmit={async (answer, meta) => {
-                  const r = await act(
-                    current.id,
-                    { action: "answer", answer, clientRequestId: requestId(), hintUsed: meta.hintUsed, responseMs: meta.responseMs },
-                    { reload: false },
-                  );
-                  return r?.feedback;
-                }}
-                onSelfAssess={async (correct, answer, meta) => {
-                  await act(
-                    current.id,
-                    { action: "self", correct, answer, clientRequestId: requestId(), hintUsed: meta.hintUsed, responseMs: meta.responseMs },
-                    { reload: false },
-                  );
-                }}
-                onAiEvaluate={async (answer) => {
-                  try {
-                    const r = await api<{ evaluation: AiEvaluation }>(`/api/sessions/${id}/evaluate`, {
-                      method: "POST",
-                      body: { itemId: current.id, answer, clientRequestId: requestId() },
-                    });
-                    return r.evaluation;
-                  } catch (e) {
-                    toast.error(errorMessage(e), { description: "You can still compare with the model answer and assess yourself." });
-                    return null;
-                  }
-                }}
-                onSkip={() => act(current.id, { action: "skip" })}
-                onContinue={() => void reload()}
-              />
-            )}
-          </div>
+                {current.missingCard && (
+                  <div className="text-center">
+                    <p className="text-muted-foreground">This card is not available (the word may have been marked as known).</p>
+                    <Button className="mt-4" onClick={() => act(current.id, { action: "skip" })}>
+                      Continue
+                    </Button>
+                  </div>
+                )}
+
+                {current.reviewBlock &&
+                  (current.reviewBlock.card ? (
+                    <>
+                      <p className="text-muted-foreground tabular mb-3 text-center text-[13px]">
+                        {current.reviewBlock.remaining} card{current.reviewBlock.remaining === 1 ? "" : "s"} left in this review block
+                      </p>
+                      <Flashcard
+                        key={current.reviewBlock.card.cardId + current.reviewBlock.card.version}
+                        card={current.reviewBlock.card}
+                        busy={busy}
+                        canUndo={canUndo}
+                        onUndo={undo}
+                        onRate={async (rating, meta) => {
+                          const card = current.reviewBlock!.card!;
+                          const r = await act(current.id, {
+                            action: "review",
+                            rating,
+                            cardId: card.cardId,
+                            clientRequestId: requestId(),
+                            durationMs: meta.durationMs,
+                            expectedVersion: card.version,
+                            variant: meta.variant,
+                          });
+                          if (r) setCanUndo(true);
+                        }}
+                      />
+                    </>
+                  ) : (
+                    <div className="bg-card mx-auto max-w-md rounded-3xl border p-8 text-center">
+                      <Hourglass className="text-primary mx-auto size-8" />
+                      <h2 className="mt-3 text-lg font-semibold">Reviews done for now</h2>
+                      <p className="text-muted-foreground mt-1 text-sm">
+                        {current.reviewBlock.waiting
+                          ? `${current.reviewBlock.waiting} card(s) are in short learning steps and will come back in a few minutes on the Review page.`
+                          : "All due cards in this block are reviewed."}
+                      </p>
+                      <Button className="mt-5" onClick={() => act(current.id, { action: "finish-block" })} disabled={busy}>
+                        Continue to the next step
+                      </Button>
+                    </div>
+                  ))}
+
+                {current.exercise && (
+                  <ExerciseCard
+                    key={current.id}
+                    exercise={current.exercise}
+                    optional={current.optional}
+                    onSubmit={async (answer, meta) => {
+                      const r = await act(
+                        current.id,
+                        { action: "answer", answer, clientRequestId: requestId(), hintUsed: meta.hintUsed, responseMs: meta.responseMs },
+                        { reload: false },
+                      );
+                      return r?.feedback;
+                    }}
+                    onSelfAssess={async (correct, answer, meta) => {
+                      await act(
+                        current.id,
+                        {
+                          action: "self",
+                          correct,
+                          answer,
+                          clientRequestId: requestId(),
+                          hintUsed: meta.hintUsed,
+                          responseMs: meta.responseMs,
+                        },
+                        { reload: false },
+                      );
+                    }}
+                    onAiEvaluate={async (answer) => {
+                      try {
+                        const r = await api<{ evaluation: AiEvaluation }>(`/api/sessions/${id}/evaluate`, {
+                          method: "POST",
+                          body: { itemId: current.id, answer, clientRequestId: requestId() },
+                        });
+                        return r.evaluation;
+                      } catch (e) {
+                        toast.error(errorMessage(e), { description: "You can still compare with the model answer and assess yourself." });
+                        return null;
+                      }
+                    }}
+                    onSkip={() => act(current.id, { action: "skip" })}
+                    onContinue={() => void reload()}
+                  />
+                )}
+              </div>
+            </ShortcutsActive>
+          </>
         )}
       </main>
 

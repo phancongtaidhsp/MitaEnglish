@@ -402,6 +402,14 @@ export const MANIFEST: IsolationCase[] = [
     params: (fx) => ({ id: fx.sessionId }),
     body: () => ({ action }),
   })),
+  { route: "/api/sessions/[id]/items/[itemId]", method: "GET", kind: "by-id", params: sessionAndItem },
+  {
+    route: "/api/sessions/[id]/items/[itemId]",
+    method: "GET",
+    kind: "by-id",
+    note: "B's session, A's item",
+    params: (fx) => ({ id: fx.intruder.sessionId, itemId: fx.sessionItemId }),
+  },
   ...(
     [
       ["complete", () => ({ action: "complete" })],

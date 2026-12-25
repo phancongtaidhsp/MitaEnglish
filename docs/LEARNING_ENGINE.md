@@ -55,6 +55,8 @@ full entry) is revealed only after an attempt or an explicit reveal.
 5. **Learning screen actions** — favourite, "Practise more" (appends one extra exercise for the word to the
    end of the session, idempotent), "I already know this", and a read-only previous/next browser over the
    words already introduced in the session (it never changes the session position).
+   **Back** (header) shows the screens already passed, one at a time and read-only, with the learner's answer or
+   rating (`getPassedScreen`); it never reopens an item or touches a schedule. **Restart** reopens the session.
 6. **Summary XP** — counts every XP event of the session: reviews, exercises (keyed by the request id even
    when an exercise produced several attempts), new words, completion and daily goal.
 

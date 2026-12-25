@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { readJson, route } from "@/server/http";
-import { performItemAction } from "@/server/session/service";
+import { getPassedScreen, performItemAction } from "@/server/session/service";
 
 const rid = z.string().min(8).max(100);
 const schema = z.discriminatedUnion("action", [
@@ -34,6 +34,11 @@ const schema = z.discriminatedUnion("action", [
     responseMs: z.number().int().min(0).max(3_600_000).optional(),
   }),
 ]);
+
+/** A screen already passed, read-only ("Back"). `review` picks one rated card of a review block. */
+export const GET = route<{ id: string; itemId: string }>(async (req, { id, itemId }, user) =>
+  getPassedScreen(user.id, id, itemId, new URL(req.url).searchParams.get("review") ?? undefined),
+);
 
 export const POST = route<{ id: string; itemId: string }>(async (req, { id, itemId }, user) =>
   performItemAction(user.id, id, itemId, await readJson(req, schema)),

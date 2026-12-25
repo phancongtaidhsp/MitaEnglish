@@ -1,10 +1,13 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { createContext, useContext, useEffect, useRef } from "react";
 import { usePreferences } from "@/components/preferences";
 
 /** Return `false` to signal "not handled": the browser default (e.g. native undo) then runs. */
 type Handler = (event: KeyboardEvent) => unknown;
+
+/** Set to false around content that stays mounted while hidden, so its shortcuts do not fire. */
+export const ShortcutsActive = createContext(true);
 
 /** True when focus is in a text field, so single-key shortcuts must not fire. */
 export function isTypingTarget(target: EventTarget | null): boolean {
@@ -21,12 +24,13 @@ export function isTypingTarget(target: EventTarget | null): boolean {
  */
 export function useShortcuts(map: Record<string, Handler | undefined>, enabled = true) {
   const prefs = usePreferences();
+  const active = useContext(ShortcutsActive);
   const ref = useRef(map);
   useEffect(() => {
     ref.current = map;
   });
   useEffect(() => {
-    if (!enabled || !prefs.keyboardShortcuts) return;
+    if (!enabled || !active || !prefs.keyboardShortcuts) return;
     const onKey = (e: KeyboardEvent) => {
       const mod = e.metaKey || e.ctrlKey;
       const key = e.key === " " ? "space" : e.key.toLowerCase();
@@ -48,5 +52,5 @@ export function useShortcuts(map: Record<string, Handler | undefined>, enabled =
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [enabled, prefs.keyboardShortcuts]);
+  }, [enabled, active, prefs.keyboardShortcuts]);
 }
